@@ -15380,3 +15380,16 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Confused Trump Tells Fox Host Feds Are Watching Her Words - The Daily Beast
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Confused Trump Tells Fox Host Feds Are Watching Her Words
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWkh0RWl0YTBlTTVVV3BfUGxYTEd2WjRqRGQzSnJlSzVMYWZQc2VER0VCV2hoRjBsSzkyOW81WkZKZXdXMFJnSGNwTUxVQ19kMUt4SG5UZW9NUVRYY2xjODh6czRUUWhUd0s1VXAtUnhrQlJULU0xT3JwMXZwRkxkanNnR1FndC1EN3Z5Qnl5Z0xuUjJHMVRzZXZYbkRKdkFWR0dtZ3k5N2FVOHV3TF9zd3pjbEg0LS1iUldlcGNCemc?oc=5)
+
+---
+
