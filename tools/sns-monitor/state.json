@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-11-28T22:01:14.200Z",
+  "lastCheckedAt": "2026-11-28T22:11:16.945Z",
   "seenPostIds": {
     "c3a57484fad01031d9ad3c655b888fb6dfec389562cfb4d1dfef91f51102d115": {
       "seenAt": "2026-11-26T02:51:18.118Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-11-28T21:51:18.499Z",
       "title": "Trump says SEC’s Atkins will make the use of the term ‘SI’ mandatory - The Hill",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "c3ba36635743ab4445728fac0a2cf05b2c6ff80e5fc60830c8e0aa2b11273ca8": {
+      "seenAt": "2026-11-28T22:11:18.567Z",
+      "title": "조국혁신당 서왕진 의원, 김병내 전남광주 남구청장 만나 지방재정 위기 대응 논의 - 브레이크뉴스",
+      "targetName": "조국"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "392b14d83903cb61e69053cb2b64bdc7a30aa9f8cb8c01120070ff98a9b1bc6e",
-    "title": "Trump says SEC’s Atkins will make the use of the term ‘SI’ mandatory - The Hill",
+    "postId": "c3ba36635743ab4445728fac0a2cf05b2c6ff80e5fc60830c8e0aa2b11273ca8",
+    "title": "조국혁신당 서왕진 의원, 김병내 전남광주 남구청장 만나 지방재정 위기 대응 논의 - 브레이크뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "46193661984",
-    "sentAt": "2026-11-28T21:51:17.938Z"
+    "runId": "46195351001",
+    "sentAt": "2026-11-28T22:11:17.900Z"
   }
 }
