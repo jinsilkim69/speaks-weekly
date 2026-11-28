@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-28T21:41:19.298Z",
+  "lastCheckedAt": "2026-11-28T21:51:16.981Z",
   "seenPostIds": {
-    "fa20fc58536851adf0bbcb83cc910564b1d5837ceb623a09be9a398acdec7818": {
-      "seenAt": "2026-11-26T02:41:15.040Z",
-      "title": "한동훈 “탄핵 확신? 직 걸라” 김용민 “중대사에 판돈”…조희대 탄핵 신경전 - 시사저널",
-      "targetName": "한동훈"
-    },
     "9afe416f56049f5ada50125eb7610209acca5282e11421fc674f22525e1cf95c": {
       "seenAt": "2026-11-26T02:51:17.417Z",
       "title": "김민석 민주당 대표 \"조희대 탄핵 5당 연대·민생 총력\" - 브레이크뉴스",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-11-28T21:41:20.788Z",
       "title": "Trump tells the American people ‘I told you so’ in ‘pathetic’ Truth Social post - Indy100",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "392b14d83903cb61e69053cb2b64bdc7a30aa9f8cb8c01120070ff98a9b1bc6e": {
+      "seenAt": "2026-11-28T21:51:18.499Z",
+      "title": "Trump says SEC’s Atkins will make the use of the term ‘SI’ mandatory - The Hill",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "1d0c76f5301b663bd8dd46800b1717ed48a2507d26be4b61e0c68b6066ad43b9",
-    "title": "Trump tells the American people ‘I told you so’ in ‘pathetic’ Truth Social post - Indy100",
+    "postId": "392b14d83903cb61e69053cb2b64bdc7a30aa9f8cb8c01120070ff98a9b1bc6e",
+    "title": "Trump says SEC’s Atkins will make the use of the term ‘SI’ mandatory - The Hill",
     "bot": "jongsuk_pol_bot",
-    "runId": "46192824111",
-    "sentAt": "2026-11-28T21:41:20.074Z"
+    "runId": "46193661984",
+    "sentAt": "2026-11-28T21:51:17.938Z"
   }
 }
