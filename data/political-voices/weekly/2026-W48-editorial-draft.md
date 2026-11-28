@@ -15367,3 +15367,16 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 ˝병원 후기 조작은 중대 불법행위…국민 기만 범죄 엄정 대응˝:중수청일보 - 중수청일보
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 ˝병원 후기 조작은 중대 불법행위…국민 기만 범죄 엄정 대응˝:중수청일보
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiSEFVX3lxTE0tYU9TclVpc0dFUExkdXpERlcxOUJGdTFMZ3NWUC1FTVNDNGswZk51dXktZFE3eWlvdEYtbnZSV2hSaURBQUxCMNIBZEFVX3lxTE5HejVvaHFPZ3dDcjZybWw4bEF6TDROZ2lKQkFJSW1seGVjYzhwZ2NsUE1DMEh1ZWE2ME1YSmlaN05kZHA1THFZWm16TDdvemRabGNqUDN5ZTFuSC1ZN3dvcDVHV0s?oc=5)
+
+---
+
