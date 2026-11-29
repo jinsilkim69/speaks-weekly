@@ -16537,3 +16537,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 與의원 152명 “내부 분열 멈춰야” 성명…김민석·정청래는 빠졌다 - 동아일보
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 與의원 152명 “내부 분열 멈춰야” 성명…김민석·정청래는 빠졌다
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTE90LVJ5RXJCSXd4TDI2eFRpc0xpOUVlMzB1YjhXQml5NTI3UVJ3dWVrQ3otTDMwSDRUUjhHX212YUpNYUNRM1k0WUx3dGQzaVMyN2dhUEhjVVlhc3c0cy12Slc1d09ycEYxVjZqTHY1cWk1YXFpWVFF0gFmQVVfeXFMTjB5RjVxQVQtWlhzWEczLTJqOGg1MXB6ZVpTeUU2NTFjQTFpYS1CYmZ1RTRzOWVYTEJXaVkzd0NkcWxybGNEOWFZaVZvZy1MV2VxYU1tUzZIblhST1VIdFFNUWtrWnNR?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 문재인 전 대통령, 조국혁신당 창당 1천일 축사서 "민주개혁 진영 결집·이재명 정부 성공 힘 모아달라" - 스페셜타임스
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 문재인 전 대통령, 조국혁신당 창당 1천일 축사서 "민주개혁 진영 결집·이재명 정부 성공 힘 모아달라"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMickFVX3lxTE9nN3BTaGdHZTVZaTlWODE3V0xDeUZVN3JQY2V1RzQ0QmZtaDFJb1NNRmZCaUhTaGk0cVpUMmRrTHZCdTIzU0w3OUtjcWFOVl9kODhvbjRtbFNsN3JFcXgzWGFQNTJKTWgyX3FSUThhOFowQQ?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 창당 1000일 혁신당, 조국 "우리는 동아리 아니다" - OhmyNews
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 창당 1000일 혁신당, 조국 "우리는 동아리 아니다"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTFBIMmh0Yk1fSWxKcmdOeG9iVHZreWxUbjFEUmViTF9MUmlaVkVQVnNtSU5fLXVfWUt1VnVoY0Q3WGNPWG5fRXBCUUJpVFZ5a0d0MDZJbzRXVWpWSHlwazVGSVpTdEVIOGpuV2dxQUpoeDJjZUh4QXFn0gF0QVVfeXFMUE8yRU1kaU14QUZHa2x3VFhnZnFjTWgxOTVub2YwN0ZxMFpZOG10bHUxVWRybDJZajZRZ0M2Z25odlBhcnAzTmJrMzdiMFNoV2hvZ1cxMUFoV2JteVd1a0stT1drSjFxaFlrWEdjSllVYjZNcTA?oc=5)
+
+---
+
