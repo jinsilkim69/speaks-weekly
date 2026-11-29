@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-29T08:41:22.384Z",
+  "lastCheckedAt": "2026-11-29T08:51:19.851Z",
   "seenPostIds": {
-    "0d663af037905c408a567d98ed1abf812110f625d6d22a610a46876e0ac14aea": {
-      "seenAt": "2026-11-26T09:41:17.050Z",
-      "title": "장동혁은 계엄사과 NO, 한동훈은 복당 발판…‘曺 탄핵 활용법’ - 중앙일보",
-      "targetName": "한동훈"
-    },
-    "93013fe523c01462cc17f7f24d57dee95163509b5a943509beae56ae53f9e16f": {
-      "seenAt": "2026-11-26T09:51:23.902Z",
-      "title": "Trump condemned over ‘gutter racism’ in shocking Truth Social post - Indy100",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "0885de0fe28fd9671bd0506ec1652be6a8fb0b7963f932cf24471cebf8376c7f": {
-      "seenAt": "2026-11-26T10:11:16.867Z",
-      "title": "송영길-정청래 '난타전'의 역사...오늘 만찬 참석자는? [앵커리포트] - YTN",
-      "targetName": "정청래"
-    },
     "bec31332835b38b3c895bc412286df1bf3fcbd25d74e53a162f79669e4e46207": {
       "seenAt": "2026-11-26T10:21:15.743Z",
       "title": "친청 지지층 28일 김민석 사퇴 촉구 집회…여권 분열 심화 - 법치뉴스",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-11-29T08:41:26.005Z",
       "title": "文, 조국혁신당에 \"민주당과 통합 주저말고 단결 이끌어달라\" - 머니투데이 - 머니투데이",
       "targetName": "조국"
+    },
+    "ac8e9f3a41a3685a76757e6bc080d2d3c5076772643047fa3379436e4f1fc042": {
+      "seenAt": "2026-11-29T08:51:21.447Z",
+      "title": "이호선 국민의힘 당무감사위원장 \"68년생 한동훈은 없다\" 못박아 - 파이낸스투데이",
+      "targetName": "한동훈"
+    },
+    "1ed0581f1710c13d4d388428ed3fd7d0ff4795efe8bebd30d07612a96ac76b5c": {
+      "seenAt": "2026-11-29T08:51:22.260Z",
+      "title": "김민석 퇴진 집회, 대통령 공격 논란에 역풍…강성 친청계 향한 비판 확산 - 신문고뉴스",
+      "targetName": "김민석"
+    },
+    "661ec84199cff9539f0077334dfd5474e572c06c79e650011b47025060261c6b": {
+      "seenAt": "2026-11-29T08:51:23.035Z",
+      "title": "문재인 전 대통령, 조국혁신당 창당 1천일 축사서 \"민주개혁 진영 결집·이재명 정부 성공 힘 모아달라\" - 스페셜타임스",
+      "targetName": "조국"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "ac8e9f3a41a3685a76757e6bc080d2d3c5076772643047fa3379436e4f1fc042",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "이호선 국민의힘 당무감사위원장 \"68년생 한동훈은 없다\" 못박아 - 파이낸스투데이",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFB6cGtxRWktRVlfMmVuelJqQVBHRnZLS295bG4xZjMweDNlcXlfenpSdk9vV0pmSU44UWdqdndRX2RrcGpJUnBsTTgtZWozbzFubHhfTzNpcmFrY09JMFAxa2xkemtpNUpxci1iMg?oc=5\" target=\"_blank\">이호선 국민의힘 당무감사위원장 \"68년생 한동훈은 없다\" 못박아</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">파이낸스투데이</font>",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6cGtxRWktRVlfMmVuelJqQVBHRnZLS295bG4xZjMweDNlcXlfenpSdk9vV0pmSU44UWdqdndRX2RrcGpJUnBsTTgtZWozbzFubHhfTzNpcmFrY09JMFAxa2xkemtpNUpxci1iMg?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 08:10:48 GMT",
-        "source": "파이낸스투데이",
-        "ageHours": 0.3
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "1ed0581f1710c13d4d388428ed3fd7d0ff4795efe8bebd30d07612a96ac76b5c",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "김민석 퇴진 집회, 대통령 공격 논란에 역풍…강성 친청계 향한 비판 확산 - 신문고뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiQkFVX3lxTE1jdzlqYUpabkdjakVUN3RhSVFNdEtKcUp1MnlaYV9ZQzduZUd0cXQ4TXl4ZGpmOWJwcDgtNTlUeVd4UQ?oc=5\" target=\"_blank\">김민석 퇴진 집회, 대통령 공격 논란에 역풍…강성 친청계 향한 비판 확산</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">신문고뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1jdzlqYUpabkdjakVUN3RhSVFNdEtKcUp1MnlaYV9ZQzduZUd0cXQ4TXl4ZGpmOWJwcDgtNTlUeVd4UQ?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 07:37:00 GMT",
-        "source": "신문고뉴스",
-        "ageHours": 0.9
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "661ec84199cff9539f0077334dfd5474e572c06c79e650011b47025060261c6b",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "문재인 전 대통령, 조국혁신당 창당 1천일 축사서 \"민주개혁 진영 결집·이재명 정부 성공 힘 모아달라\" - 스페셜타임스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE9BU05OdC1GRVp6SkRPSkt0NWZ2clMtNUxCYjFTVGx3T1FULUxTdTNNNFY1Z2hRVnVmUkdHcnFtQkJWTkRYNl9QM3Frb01fN2EzVkRmelJXQllBblF2OXpzQ3NnOG1Cc3NIb21CYkRLeTFLcW8?oc=5\" target=\"_blank\">문재인 전 대통령, 조국혁신당 창당 1천일 축사서 \"민주개혁 진영 결집·이재명 정부 성공 힘 모아달라\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">스페셜타임스</font>",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9BU05OdC1GRVp6SkRPSkt0NWZ2clMtNUxCYjFTVGx3T1FULUxTdTNNNFY1Z2hRVnVmUkdHcnFtQkJWTkRYNl9QM3Frb01fN2EzVkRmelJXQllBblF2OXpzQ3NnOG1Cc3NIb21CYkRLeTFLcW8?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 08:01:27 GMT",
-        "source": "스페셜타임스",
-        "ageHours": 0.5
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "1b389fdd121b33471d018dfcfe13a8186d6a507f8b4ba6d9a6517a4a5c3f25a0",
@@ -2613,13 +2565,45 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "72171f95eeb2766c6cb9d1f60d142eed07a3d2ae0192f643263136507a5c6895",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "文 \"퇴행적 세력 여전히 강고…민주·조국혁신당 힘합쳐 정권 재창출\" - 조선일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQSjUxSkM2Y3FuWVo2bDRsVktZZGhROXhacVZ1aEVoNC1oZWczeWZNa0pLMk5RbzM2X2U3YWxaRXVSUWZ3RWxoc2ptWFI2eUZnUS1QeTFOTVFxMnBHRzM0aVZCM0VnUE51QWtkMzh0eW9WQzlxYVpvWDhKQXV1MzAwdl9SMlA5dw?oc=5\" target=\"_blank\">文 \"퇴행적 세력 여전히 강고…민주·조국혁신당 힘합쳐 정권 재창출\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">조선일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSjUxSkM2Y3FuWVo2bDRsVktZZGhROXhacVZ1aEVoNC1oZWczeWZNa0pLMk5RbzM2X2U3YWxaRXVSUWZ3RWxoc2ptWFI2eUZnUS1QeTFOTVFxMnBHRzM0aVZCM0VnUE51QWtkMzh0eW9WQzlxYVpvWDhKQXV1MzAwdl9SMlA5dw?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 08:43:00 GMT",
+        "source": "조선일보",
+        "ageHours": 0.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "1f146ce6b0d6876ba68105408a03977370e585cbfc1900ae0e4026d5dd68bc7d",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "문 전 대통령 “조국혁신당, 민주당과 연대 주저하지 않아야” - 채널A",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE5EWF83X0JYcFdaMmgwQ1FqQkRWLWhselhQeXEwVVdXVjZEN0RnSlZ3S3owTmhCYUcwd0hzbDBIaHYzUXBQc3lNZThJUnRaeDlRcEFVY3R4dThlSm5tUFHSAWNBVV95cUxNN0R1TF9uR3loY0ZDbVNTUXdqVkd4Q3Z5emlzWHZzUFFnSmN1bTBQVEdKMGNTTThKQmN3SUpYODlYNFQ5YjVMM0tmZnRUUEV0VDI1S3gxcHdmUGZ2SmJjdHo5UGM?oc=5\" target=\"_blank\">문 전 대통령 “조국혁신당, 민주당과 연대 주저하지 않아야”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">채널A</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5EWF83X0JYcFdaMmgwQ1FqQkRWLWhselhQeXEwVVdXVjZEN0RnSlZ3S3owTmhCYUcwd0hzbDBIaHYzUXBQc3lNZThJUnRaeDlRcEFVY3R4dThlSm5tUFHSAWNBVV95cUxNN0R1TF9uR3loY0ZDbVNTUXdqVkd4Q3Z5emlzWHZzUFFnSmN1bTBQVEdKMGNTTThKQmN3SUpYODlYNFQ5YjVMM0tmZnRUUEV0VDI1S3gxcHdmUGZ2SmJjdHo5UGM?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 06:57:00 GMT",
+        "source": "채널A",
+        "ageHours": 1.9
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "e93ca4aa81f1e4624dc7a1e7b67fd030c076b845e7ccd2cb91d3136d8a7d9e9a",
-    "title": "文, 조국혁신당에 \"민주당과 통합 주저말고 단결 이끌어달라\" - 머니투데이 - 머니투데이",
+    "postId": "661ec84199cff9539f0077334dfd5474e572c06c79e650011b47025060261c6b",
+    "title": "문재인 전 대통령, 조국혁신당 창당 1천일 축사서 \"민주개혁 진영 결집·이재명 정부 성공 힘 모아달라\" - 스페셜타임스",
     "bot": "jongsuk_pol_bot",
-    "runId": "46243759505",
-    "sentAt": "2026-11-29T08:41:25.613Z"
+    "runId": "46244540939",
+    "sentAt": "2026-11-29T08:51:22.645Z"
   }
 }

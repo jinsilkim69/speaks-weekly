@@ -16615,3 +16615,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 이호선 국민의힘 당무감사위원장 "68년생 한동훈은 없다" 못박아 - 파이낸스투데이
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이호선 국민의힘 당무감사위원장 "68년생 한동훈은 없다" 못박아
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTFB6cGtxRWktRVlfMmVuelJqQVBHRnZLS295bG4xZjMweDNlcXlfenpSdk9vV0pmSU44UWdqdndRX2RrcGpJUnBsTTgtZWozbzFubHhfTzNpcmFrY09JMFAxa2xkemtpNUpxci1iMg?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 퇴진 집회, 대통령 공격 논란에 역풍…강성 친청계 향한 비판 확산 - 신문고뉴스
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 퇴진 집회, 대통령 공격 논란에 역풍…강성 친청계 향한 비판 확산
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1jdzlqYUpabkdjakVUN3RhSVFNdEtKcUp1MnlaYV9ZQzduZUd0cXQ4TXl4ZGpmOWJwcDgtNTlUeVd4UQ?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 문재인 전 대통령, 조국혁신당 창당 1천일 축사서 "민주개혁 진영 결집·이재명 정부 성공 힘 모아달라" - 스페셜타임스
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 문재인 전 대통령, 조국혁신당 창당 1천일 축사서 "민주개혁 진영 결집·이재명 정부 성공 힘 모아달라"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMic0FVX3lxTE9BU05OdC1GRVp6SkRPSkt0NWZ2clMtNUxCYjFTVGx3T1FULUxTdTNNNFY1Z2hRVnVmUkdHcnFtQkJWTkRYNl9QM3Frb01fN2EzVkRmelJXQllBblF2OXpzQ3NnOG1Cc3NIb21CYkRLeTFLcW8?oc=5)
+
+---
+
