@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-29T09:51:14.734Z",
+  "lastCheckedAt": "2026-11-29T10:01:14.197Z",
   "seenPostIds": {
-    "450a59125bd0bb633fcf11ddb66091b8423e6cefcd98784d487c8cc738c8844d": {
-      "seenAt": "2026-11-26T12:51:20.420Z",
-      "title": "개혁신당, 천하람 순천 출마 수용…공천 조기 확정 - 쿠키뉴스",
-      "targetName": "천하람"
-    },
-    "665457e5e2a81ab9a81cb02baf581442820ea54c01c3fd63bc5d4cca5bf49bd0": {
-      "seenAt": "2026-11-26T12:51:21.022Z",
-      "title": "Sleepless Trump, 80, Unravels in Seething Thanksgiving Truth Social Tirade - Yahoo",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "3fefbb5d59d19c8806f8e8e32d1ab93f00a2f59f58603df285895a7f878398cd": {
-      "seenAt": "2026-11-26T12:51:21.619Z",
-      "title": "최민희 징계 결정 임박에 긴장 고조…중진 만찬, 김민석·정청래 다 불참 - 한겨레",
-      "targetName": "김민석"
-    },
     "6ea8d702e1d587310a2b95ad121a113f81416a662841cf28edcfcf175aa24e2e": {
       "seenAt": "2026-11-26T13:01:14.244Z",
       "title": "민주당 중진 12명 만찬 회동…김민석·정청래 만남은 불발 - 뉴스1",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-11-29T09:51:18.062Z",
       "title": "“문 따고 들어가야” 가처분 나선 한동훈 …장동혁 “당게 사건 드러날 것” - 중앙일보",
       "targetName": "한동훈"
+    },
+    "0eac4ca09040e48061023c8d4d46d7df3d54c3710dc59352b4e4735b4a34af82": {
+      "seenAt": "2026-11-29T10:01:15.415Z",
+      "title": "민주 '계파 충돌'·국힘 '한동훈 징계'...여야 내홍 계속 - YTN",
+      "targetName": "한동훈"
+    },
+    "b6e254be001c06786acd028d9f887be5842449adbe161a2e65f866686fcf364b": {
+      "seenAt": "2026-11-29T10:01:16.064Z",
+      "title": "민주당 의원 152명 '당 단합·민생 전념' 공동성명…김민석·정청래 '불참' - 데일리안",
+      "targetName": "정청래"
+    },
+    "286cb86dd9f9e46d69d187340efeaa56a4be8fe4c4b0a5a16958c534f2b7cc55": {
+      "seenAt": "2026-11-29T10:01:16.703Z",
+      "title": "이재명 대통령, 북악산서 출입기자단과 즉석 간담회 - www.kyongbuk.co.kr",
+      "targetName": "이재명"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "0eac4ca09040e48061023c8d4d46d7df3d54c3710dc59352b4e4735b4a34af82",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "민주 '계파 충돌'·국힘 '한동훈 징계'...여야 내홍 계속 - YTN",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE52d2VrenJXTWlnd3dCUk5VUC1nVmVtTFN2WnVZc0d4MjJRTFlUNmNzTWhqMWcxVkJNSVNEWnNZMmRaV1p4LTQ5SjFzTHZBdmJQak96dG5tWGNfWmFsSWc?oc=5\" target=\"_blank\">민주 '계파 충돌'·국힘 '한동훈 징계'...여야 내홍 계속</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">YTN</font>",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52d2VrenJXTWlnd3dCUk5VUC1nVmVtTFN2WnVZc0d4MjJRTFlUNmNzTWhqMWcxVkJNSVNEWnNZMmRaV1p4LTQ5SjFzTHZBdmJQak96dG5tWGNfWmFsSWc?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 08:17:00 GMT",
-        "source": "YTN",
-        "ageHours": 1.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "b6e254be001c06786acd028d9f887be5842449adbe161a2e65f866686fcf364b",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "민주당 의원 152명 '당 단합·민생 전념' 공동성명…김민석·정청래 '불참' - 데일리안",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMi-AFBVV95cUxNMGtFWUk5dEljeDNWNEZfS1V4aENkMEU5RHRKWTZlc0Nwbnh0eFNUWk5LeDlsdExDM2M4ay11Q3FXYmRqYzN4OENQM240Q25YRFZlcDFYV3dScjEwWHp2VXB4YkM0ZEUzTEpMTU5JNW5CUE9rV2xaWjBRTDZWVHhUQzhIbmVXSjZldXlaeU50aFBqcklhNEt5LXVjckgxMDRTemhzV0dLS29LZEVKR2NMdzJjeVlINlFDTnNrcTlGTWs2cDVHdnlOVEM5aS02WWxQTE1PMG5peGdJalRhUFBseTV1VC16OVVGcktKQVhJTHk2WTV0T2JJWg?oc=5\" target=\"_blank\">민주당 의원 152명 '당 단합·민생 전념' 공동성명…김민석·정청래 '불참'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">데일리안</font>",
-        "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNMGtFWUk5dEljeDNWNEZfS1V4aENkMEU5RHRKWTZlc0Nwbnh0eFNUWk5LeDlsdExDM2M4ay11Q3FXYmRqYzN4OENQM240Q25YRFZlcDFYV3dScjEwWHp2VXB4YkM0ZEUzTEpMTU5JNW5CUE9rV2xaWjBRTDZWVHhUQzhIbmVXSjZldXlaeU50aFBqcklhNEt5LXVjckgxMDRTemhzV0dLS29LZEVKR2NMdzJjeVlINlFDTnNrcTlGTWs2cDVHdnlOVEM5aS02WWxQTE1PMG5peGdJalRhUFBseTV1VC16OVVGcktKQVhJTHk2WTV0T2JJWg?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 08:01:00 GMT",
-        "source": "데일리안",
-        "ageHours": 1.5
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "286cb86dd9f9e46d69d187340efeaa56a4be8fe4c4b0a5a16958c534f2b7cc55",
-        "targetId": "lee_jaemyung",
-        "targetName": "이재명",
-        "targetTitle": "대통령",
-        "title": "이재명 대통령, 북악산서 출입기자단과 즉석 간담회 - www.kyongbuk.co.kr",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE9BRzlxNG4zdU0waWxMNmxrbnc2SmVUbEVEVndudXFOUGFHeEJYLWd1MHNBT3RJYkhxbmVDd29MNFg4elNZT2x2ejFuLUY5bFZXX20wWXhVUHY3VmRHVVZKWEQzeGlhOC1pRlc1ZWhEQQ?oc=5\" target=\"_blank\">이재명 대통령, 북악산서 출입기자단과 즉석 간담회</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.kyongbuk.co.kr</font>",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BRzlxNG4zdU0waWxMNmxrbnc2SmVUbEVEVndudXFOUGFHeEJYLWd1MHNBT3RJYkhxbmVDd29MNFg4elNZT2x2ejFuLUY5bFZXX20wWXhVUHY3VmRHVVZKWEQzeGlhOC1pRlc1ZWhEQQ?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 09:00:48 GMT",
-        "source": "www.kyongbuk.co.kr",
-        "ageHours": 0.7
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "8f7b70d2019af7dae6ea206c5b5f6cfe9a15254354dbb96d93190869cd4e2ec9",
@@ -2645,13 +2597,45 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "80f6283cc28b14f8564a4d9c2275fd59adf3e646c679b889f6e53d1e79f221ae",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "김민석·정청래 뺀 민주당 152명 “단합” - 채널A",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UdHBoQWItWG9zcXFnY29icVZBeEdvbUVLNU9nXzVyNGZ5dFRLY1JwdDZQX29TRWlqUFk0M1J6RG9FZTcwMkdNZUYwcV80cVVPTU4ycnY0VjQydV9UV0HSAWNBVV95cUxQeXZtZG5BMklFY2VCZmxXaVowX0VGZktaWlJQa3B2dWFBajBnZ181am4td3ZpRmRUNDMyWTJXOEpkWlVNeEhzVW4weVRnTkR0MGkzQ1FpakhacFVnMUJmckN1U2s?oc=5\" target=\"_blank\">김민석·정청래 뺀 민주당 152명 “단합”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">채널A</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UdHBoQWItWG9zcXFnY29icVZBeEdvbUVLNU9nXzVyNGZ5dFRLY1JwdDZQX29TRWlqUFk0M1J6RG9FZTcwMkdNZUYwcV80cVVPTU4ycnY0VjQydV9UV0HSAWNBVV95cUxQeXZtZG5BMklFY2VCZmxXaVowX0VGZktaWlJQa3B2dWFBajBnZ181am4td3ZpRmRUNDMyWTJXOEpkWlVNeEhzVW4weVRnTkR0MGkzQ1FpakhacFVnMUJmckN1U2s?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 09:32:00 GMT",
+        "source": "채널A",
+        "ageHours": 0.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "e84722c2525fa1a260afea91b951d975a2079a356783378796804891e345d307",
+        "targetId": "shin_jangsik",
+        "targetName": "신장식",
+        "targetTitle": "조국혁신당 원내대변인",
+        "title": "조국혁신당, 창당 1000일 맞아…신장식 “민주당과 경쟁하겠다” - 매일경제",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE50U21idlpoUVZjX3NRMHVzbWtfV0hqVXZOdDlJbnBZSGdwWHNOS0VZZzFYZktZUEc2djdVUDBUZ21YT0djRlFwOEpnY01maGlhOXNLSHVB?oc=5\" target=\"_blank\">조국혁신당, 창당 1000일 맞아…신장식 “민주당과 경쟁하겠다”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일경제</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50U21idlpoUVZjX3NRMHVzbWtfV0hqVXZOdDlJbnBZSGdwWHNOS0VZZzFYZktZUEc2djdVUDBUZ21YT0djRlFwOEpnY01maGlhOXNLSHVB?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 09:53:16 GMT",
+        "source": "매일경제",
+        "ageHours": 0.1
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "b1c5c5795b099bbe6cf66c1e84aafbfb8d32918226e62e6f556b02464edb8751",
-    "title": "“문 따고 들어가야” 가처분 나선 한동훈 …장동혁 “당게 사건 드러날 것” - 중앙일보",
+    "postId": "286cb86dd9f9e46d69d187340efeaa56a4be8fe4c4b0a5a16958c534f2b7cc55",
+    "title": "이재명 대통령, 북악산서 출입기자단과 즉석 간담회 - www.kyongbuk.co.kr",
     "bot": "jongsuk_pol_bot",
-    "runId": "46249407559",
-    "sentAt": "2026-11-29T09:51:17.677Z"
+    "runId": "46250198459",
+    "sentAt": "2026-11-29T10:01:16.367Z"
   }
 }

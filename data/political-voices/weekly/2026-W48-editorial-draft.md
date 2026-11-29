@@ -16888,3 +16888,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 민주 '계파 충돌'·국힘 '한동훈 징계'...여야 내홍 계속 - YTN
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 민주 '계파 충돌'·국힘 '한동훈 징계'...여야 내홍 계속
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE52d2VrenJXTWlnd3dCUk5VUC1nVmVtTFN2WnVZc0d4MjJRTFlUNmNzTWhqMWcxVkJNSVNEWnNZMmRaV1p4LTQ5SjFzTHZBdmJQak96dG5tWGNfWmFsSWc?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 민주당 의원 152명 '당 단합·민생 전념' 공동성명…김민석·정청래 '불참' - 데일리안
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 민주당 의원 152명 '당 단합·민생 전념' 공동성명…김민석·정청래 '불참'
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNMGtFWUk5dEljeDNWNEZfS1V4aENkMEU5RHRKWTZlc0Nwbnh0eFNUWk5LeDlsdExDM2M4ay11Q3FXYmRqYzN4OENQM240Q25YRFZlcDFYV3dScjEwWHp2VXB4YkM0ZEUzTEpMTU5JNW5CUE9rV2xaWjBRTDZWVHhUQzhIbmVXSjZldXlaeU50aFBqcklhNEt5LXVjckgxMDRTemhzV0dLS29LZEVKR2NMdzJjeVlINlFDTnNrcTlGTWs2cDVHdnlOVEM5aS02WWxQTE1PMG5peGdJalRhUFBseTV1VC16OVVGcktKQVhJTHk2WTV0T2JJWg?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령, 북악산서 출입기자단과 즉석 간담회 - www.kyongbuk.co.kr
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령, 북악산서 출입기자단과 즉석 간담회
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE9BRzlxNG4zdU0waWxMNmxrbnc2SmVUbEVEVndudXFOUGFHeEJYLWd1MHNBT3RJYkhxbmVDd29MNFg4elNZT2x2ejFuLUY5bFZXX20wWXhVUHY3VmRHVVZKWEQzeGlhOC1pRlc1ZWhEQQ?oc=5)
+
+---
+
