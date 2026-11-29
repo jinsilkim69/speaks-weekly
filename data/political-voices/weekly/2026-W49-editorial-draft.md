@@ -274,3 +274,29 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** [포토] 인사말하는 김준형 조국혁신당 원내대표 - 뉴데일리
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 인사말하는 김준형 조국혁신당 원내대표
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMie0FVX3lxTE92LUNTdzlyTnpGOUhoNzAweTkzVVRiMTV5YmZnYUFNNWFRWUE1NDMzTDdxa3B6X3E5RUQyUnpQS0hPTkVCdnVpY0Y4TXQ4SDJvbzEwU2g5c2U3aWdBRzRzcm9BVmFsQ2Z4Rk1oTGFEUFJzSEd4NnJhT0ktVdIBgAFBVV95cUxNR0ZjZ1RGWWlJcTlOZFdPbkxzZEFkcWt2ZWFlUDJSMDJKdnVMbWVYTmgxNFJHYzVSLU1rbVFrTGRIZHdveEVUcnNPQ3ZJWWh3dlh0dExVRkoyemtRM2FNOGJsX1pBSzdYcE01UVh1aUs1b0xqTUUtOWZvWW9hUTIwYQ?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Fox News host refers to ‘AI’ after Trump criticized her for not saying ‘super intelligence’ - The Washington Post
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Fox News host refers to ‘AI’ after Trump criticized her for not saying ‘super intelligence’
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMizAFBVV95cUxPWUNMVFRUTmRrcm5TMVdneUlGTkRULUZDQUVTdTdqekJlR0xZR0hqWnc5WmFzeXhPQkZ4TE9BQ1dFSFRBUThOTWNDLTJMZVlPcnh1NXp3SXJwSnNrT3BsYUVseWRNZGVFZEc1OFVZMHdqZjFQREtOYlk5ZzZBdkdldWp0OXRfcFF5Sjc0S1RjVDB3Yml3dzNNRWdJOVdLZXg2d21PRXlKVEx6aFdGXzVEMzNYRG9paThVNUMtbENhb1cwbXJzbDRsU0JOdUs?oc=5)
+
+---
+
