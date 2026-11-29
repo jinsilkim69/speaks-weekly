@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-29T11:31:13.065Z",
+  "lastCheckedAt": "2026-11-29T11:41:14.324Z",
   "seenPostIds": {
-    "7b431ec18c9469a12976cee9501d5937925f0a2d4547d82a9e2edf5ecc615289": {
-      "seenAt": "2026-11-26T14:21:17.093Z",
-      "title": "與중진들, 만찬회동서 \"단결·민생전념\"…김민석·정청래는 불참 - 연합뉴스 한민족센터",
-      "targetName": "정청래"
-    },
     "253c1ec326747d909c8ba6a2d9cf02ab9b88fddd39752383ca0c3b991dec5379": {
       "seenAt": "2026-11-26T14:31:15.766Z",
       "title": "President Trump kicks off Thanksgiving with screed a gainst ‘lowlife’ NY Times reporter - New York Post",
@@ -2505,14 +2500,24 @@
       "seenAt": "2026-11-29T11:31:14.255Z",
       "title": "與 의원 152명, “하나 된 민주당으로” 공동성명…김민석·정청래는 불참 - www.dt.co.kr",
       "targetName": "정청래"
+    },
+    "91c3c5d059a6039b5484ebe5c87712d441e13dac447fef9f9dcbadaa06330422": {
+      "seenAt": "2026-11-29T11:41:15.460Z",
+      "title": "한동훈, 법적 대응 카드 꺼내며 복당 시도…장동혁과 '정면 충돌' - 뉴시스",
+      "targetName": "한동훈"
+    },
+    "fe46e231ccd5e87ac9626abb23fe5f5ea67860b6f910139e228ef8a750858827": {
+      "seenAt": "2026-11-29T11:41:16.099Z",
+      "title": "Trump says SEC will mandate use of term 'super intelligence' - TradingView",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "0899b18ae6fea1f93b9691a0b5995b4414f125cf9af3bf4c9e9f9bb8b8160cfb",
-    "title": "與 의원 152명, “하나 된 민주당으로” 공동성명…김민석·정청래는 불참 - www.dt.co.kr",
+    "postId": "fe46e231ccd5e87ac9626abb23fe5f5ea67860b6f910139e228ef8a750858827",
+    "title": "Trump says SEC will mandate use of term 'super intelligence' - TradingView",
     "bot": "jongsuk_pol_bot",
-    "runId": "46257619265",
-    "sentAt": "2026-11-29T11:31:13.657Z"
+    "runId": "46258446653",
+    "sentAt": "2026-11-29T11:41:15.778Z"
   }
 }
