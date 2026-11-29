@@ -300,3 +300,16 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 與, 최민희 중징계 후 첫 최고위…김민석, 민생 행보로 논란 거리두기 - 뉴시스
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 與, 최민희 중징계 후 첫 최고위…김민석, 민생 행보로 논란 거리두기
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NZUZtZ3BpNWp6NGxpbVlyNDRVRGlnN2dnbzllVWF3d1NEcEVrWnVKZzZzMjRBVS0xZ2lCSTc4TFpZTkU3cFF6NUhlNkxLZDZlQWZuRGNqMDNhcTVSSWxkaNIBeEFVX3lxTFBEY2R3RDA4ZkNsaHpRVGItalk0cjFvd2pkQ0tKQzZidWFscVJ1anNTcGpNRElfczFOV0hlWm1NWkNPX2tNcWduY1hSRUk1eEQzbnJiMUhTQ3ZmNlh6UzJIRUxXMkRYVllzSlBTVEkzNklzSE51SWV2Sg?oc=5)
+
+---
+
