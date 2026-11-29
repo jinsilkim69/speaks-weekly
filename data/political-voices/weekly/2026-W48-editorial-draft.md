@@ -17447,3 +17447,16 @@
 
 ---
 
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 이준석 `李, 용인평택엔 전력·용수 `회의적`, 호남엔 `정치적 운명`…자국 핵심산업 저주하나` - 매일신문
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이준석 `李, 용인평택엔 전력·용수 `회의적`, 호남엔 `정치적 운명`…자국 핵심산업 저주하나`
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZWGdGVUJVS08tei1EU2QyUVliZmdVR0hHbkNUdnAxbXNhVjl1TE1LT0pNSjBzaEk4c1BWVENDUVFsa0haSkduMFZFbE12ZnBrYmV0Qm9EUnZJR0FSMmI4LXFn?oc=5)
+
+---
+
