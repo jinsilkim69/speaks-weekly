@@ -15484,3 +15484,29 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** '최민희 중징계' 당내 후폭풍‥"김민석 사퇴" 집회까지 - MBC 뉴스
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '최민희 중징계' 당내 후폭풍‥"김민석 사퇴" 집회까지
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTFBPRS1HZmpXODJGcUNGY3F1UThGSFRBejJESTdaVVNhTFZocmtXVE9sMWlnRTVIcUc3TnIzamdUc1VIQXFFYnpPYUo0bHEzU0pzbGtaT1BBU19NRjhxX3UxMV9XOVJyd3hlQlhySmhyMHl1bEtMYTJfU9IBeEFVX3lxTE9DdS1RXy1zXzl6dUVEdVZZVDA0UVFJU1BiSTBzVVhaUU94S2I4U1FlLWJiWGhrM0lQQzVBVHhrNGZMSDFJY0xlR2RQT1Q4THdGR0Y5aTJKLVZsWlhPZ1JxcjAwQzY1a1BLZTg4N3hXN3RselhRenIzZg?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 박지원 "한동훈, 조희대 탄핵 얻다 대고 뭘 걸라 말라...尹 땐 입도 뻥끗 못 하고, 시끄러"[여의도초대석] - KBC광주방송
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 박지원 "한동훈, 조희대 탄핵 얻다 대고 뭘 걸라 말라...尹 땐 입도 뻥끗 못 하고, 시끄러"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMie0FVX3lxTFAwSkQ4SG1IbDE0SEJqb2cyTldYRHlvLUtiMU5lbWZRNUVXOElYSHdHUVZpWWduZnNkVUEyemhtUEF2WFVWbjlzZGh5QkxmNjc2YVlSM2ZubmJubl9iQmtOMVJ1RGR5LWhSOVAwTExUdnFrWjQtOXFjRjczTQ?oc=5)
+
+---
+

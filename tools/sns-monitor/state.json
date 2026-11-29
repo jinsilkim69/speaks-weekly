@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-29T01:01:14.344Z",
+  "lastCheckedAt": "2026-11-29T01:11:20.649Z",
   "seenPostIds": {
-    "9ab87f70795c9cd62c95e17e860c792868725fa5555d712a662ca04a6a4c8935": {
-      "seenAt": "2026-11-26T03:21:24.564Z",
-      "title": "Trump Says US Will Not Attack Iran Before Midterm Elections in November - EnergyNow.com",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "b1461af42e2eb9d77ec927798100cf31de36c736c79431e29c5a15e0daaf5080": {
-      "seenAt": "2026-11-26T03:21:25.217Z",
-      "title": "Halt ‘Shameful’ $10B Lukoil Deal, Top House Democrat Demands of Trump - Kyiv Post",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "8abf45e5b2f2459f737fc2a18e5b34e9fa46891d6cd518d6663712c3d5617241": {
-      "seenAt": "2026-11-26T03:31:15.175Z",
-      "title": "이재명 대통령 국정 지지율 43%...민주 35%·국힘 23% - M이코노미뉴스",
-      "targetName": "이재명"
-    },
     "12a5f2c1fb7dfe1c387ff01f83ca5b61ce10bc118c854d918837fda4e60a1caa": {
       "seenAt": "2026-11-26T03:41:15.672Z",
       "title": "혁신당 신장식, '조희대 탄핵' 김민석 범진보 연대 제안에 \"환영\" - 머니투데이 - 머니투데이",
@@ -2515,31 +2500,24 @@
       "seenAt": "2026-11-29T01:01:16.978Z",
       "title": "‘최민희 징계’에 입닫은 김민석…친청계는 ‘대표사퇴’ 집회 - 문화일보",
       "targetName": "김민석"
+    },
+    "6abd1c5ec658961acb443f7835497b7531998528dab28aa5e309af20eba5c442": {
+      "seenAt": "2026-11-29T01:11:22.330Z",
+      "title": "'최민희 중징계' 당내 후폭풍‥\"김민석 사퇴\" 집회까지 - MBC 뉴스",
+      "targetName": "김민석"
+    },
+    "8085d94825c1be0ac967dcff5dffda0448855812bf5535b5215653f1934bb8eb": {
+      "seenAt": "2026-11-29T01:11:23.098Z",
+      "title": "박지원 \"한동훈, 조희대 탄핵 얻다 대고 뭘 걸라 말라...尹 땐 입도 뻥끗 못 하고, 시끄러\"[여의도초대석] - KBC광주방송",
+      "targetName": "한동훈"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "6abd1c5ec658961acb443f7835497b7531998528dab28aa5e309af20eba5c442",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "'최민희 중징계' 당내 후폭풍‥\"김민석 사퇴\" 집회까지 - MBC 뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFBPRS1HZmpXODJGcUNGY3F1UThGSFRBejJESTdaVVNhTFZocmtXVE9sMWlnRTVIcUc3TnIzamdUc1VIQXFFYnpPYUo0bHEzU0pzbGtaT1BBU19NRjhxX3UxMV9XOVJyd3hlQlhySmhyMHl1bEtMYTJfU9IBeEFVX3lxTE9DdS1RXy1zXzl6dUVEdVZZVDA0UVFJU1BiSTBzVVhaUU94S2I4U1FlLWJiWGhrM0lQQzVBVHhrNGZMSDFJY0xlR2RQT1Q4THdGR0Y5aTJKLVZsWlhPZ1JxcjAwQzY1a1BLZTg4N3hXN3RselhRenIzZg?oc=5\" target=\"_blank\">'최민희 중징계' 당내 후폭풍‥\"김민석 사퇴\" 집회까지</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MBC 뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPRS1HZmpXODJGcUNGY3F1UThGSFRBejJESTdaVVNhTFZocmtXVE9sMWlnRTVIcUc3TnIzamdUc1VIQXFFYnpPYUo0bHEzU0pzbGtaT1BBU19NRjhxX3UxMV9XOVJyd3hlQlhySmhyMHl1bEtMYTJfU9IBeEFVX3lxTE9DdS1RXy1zXzl6dUVEdVZZVDA0UVFJU1BiSTBzVVhaUU94S2I4U1FlLWJiWGhrM0lQQzVBVHhrNGZMSDFJY0xlR2RQT1Q4THdGR0Y5aTJKLVZsWlhPZ1JxcjAwQzY1a1BLZTg4N3hXN3RselhRenIzZg?oc=5",
-        "pubDate": "Sat, 28 Nov 2026 11:03:56 GMT",
-        "source": "MBC 뉴스",
-        "ageHours": 14
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "74c62ddb84f3f808213bffe283e44c971dc52c1d8226e83a4a8ef96ced284684",
-    "title": "‘최민희 징계’에 입닫은 김민석…친청계는 ‘대표사퇴’ 집회 - 문화일보",
+    "postId": "8085d94825c1be0ac967dcff5dffda0448855812bf5535b5215653f1934bb8eb",
+    "title": "박지원 \"한동훈, 조희대 탄핵 얻다 대고 뭘 걸라 말라...尹 땐 입도 뻥끗 못 하고, 시끄러\"[여의도초대석] - KBC광주방송",
     "bot": "jongsuk_pol_bot",
-    "runId": "46209160856",
-    "sentAt": "2026-11-29T01:01:16.641Z"
+    "runId": "46209961057",
+    "sentAt": "2026-11-29T01:11:22.710Z"
   }
 }
