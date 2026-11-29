@@ -16186,3 +16186,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 김민석에 '간담상조', 정청래에 '솔로몬 지혜'…與의원 152명, 뜻 모았다 - 머니투데이 - 머니투데이
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석에 '간담상조', 정청래에 '솔로몬 지혜'…與의원 152명, 뜻 모았다
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE9OcGU0NGtRVG5MdVJDUFV3akpscW9fSlZEQmtwejFBdnhrNHhhQl9UR09SOHdlUnBsMXBxZk02YmpseVlwZkJMRTdUQkk3dHdYUVB1WTlIWDJUM1NxRGlLMC14RFU4WUliN2RDY9IBckFVX3lxTE9qSG5QZkpjcU1MbnBGTThhQ0ZNWVBxbjRuTk1fVHhlQkZTM1hsal9BUlRpMV9SQ1FaN1NmaEFDVHl3VFJadEExTmNoWWpNR3EtSEhhcWpfeFowem9lSWlKZjhXbzVBb0RNYTNabUlfNU0wZw?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 與 152명 "당내 갈등 중단" 공동성명…김민석·정청래는 빠져 - 노컷뉴스
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 與 152명 "당내 갈등 중단" 공동성명…김민석·정청래는 빠져
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oZ1d5RjRBVGVTYV9SZUExMXphLU1EQzFGWEdWNHJqUl9mTFdrb0RLTmp5VFBuZC1UYmFteDdIampkbmNXQUN1Yi1qLXBPWFpfTVE?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당 "조희대 탄핵안 5당 공동 추진…12월 3일 처리해야" - 프레시안
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당 "조희대 탄핵안 5당 공동 추진…12월 3일 처리해야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMif0FVX3lxTFB6a2NlLWFxQ3Z0TGdxaWtkbTE4djUySXhqSU1TZGI5aFdhaG82a29HWVhFRHBhM2RLU3ZpeEpwSE81UUd5MGxvSnJueTdWS09mejBrV2VOTTdqTlFWM0NQaEszd2VSMjVvb1BfYmJPZzRhay1XZlNVVWdqV2x5WE0?oc=5)
+
+---
+
