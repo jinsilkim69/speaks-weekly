@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-29T15:01:13.732Z",
+  "lastCheckedAt": "2026-11-29T15:11:21.103Z",
   "seenPostIds": {
-    "a2d5a3f113417ee30c241533354a1f6fcfb4d339125900bcf58a7ecfe103a6e0": {
-      "seenAt": "2026-11-26T17:41:14.739Z",
-      "title": "Donald Trump Rants About ‘Radical Far Left,’ Ballroom Critics in Thanksgiving Post - Rolling Stone",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "f2e6c12d97aaf036ea55c5ed617f1fd844f9bb55dcf86df5b0048573c3db2c70": {
-      "seenAt": "2026-11-26T18:01:15.488Z",
-      "title": "Trump says he urged Putin to 'pull back' military aggression in Europe - DW.com",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "16667898f6b62f07f7c870ce31d3239dce35046275b776c6bec2e8b9b6f33f26": {
       "seenAt": "2026-11-26T18:31:15.407Z",
       "title": "Trump uses Thanksgiving message to lash out at political foes, immigrants, federal government - Reuters",
@@ -2510,14 +2500,24 @@
       "seenAt": "2026-11-29T15:01:15.770Z",
       "title": "Trump condemned over ‘gutter racism’ in shocking Truth Social post - Indy100",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "a19a1ab21a31bb9b75ba902315946827d6cf28c0ca6bc5e683a8714c40f8438d": {
+      "seenAt": "2026-11-29T15:11:22.569Z",
+      "title": "한동훈, 제명 무효 소송·효력 정지 가처분 신청···\"조작 숙청 바로잡겠다“ - https://www.newfilenews.com/",
+      "targetName": "한동훈"
+    },
+    "d32ae6eeb35d8d59e8e095dd72b2a7a2b2e6ca205851eb9985b5d6ddfe925eac": {
+      "seenAt": "2026-11-29T15:11:23.186Z",
+      "title": "Truth Social has stripped Trump of his humour - UnHerd",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "0bf593607669fe99ff53609cfc4737a694638cf66b1e65ba967d90417953faba",
-    "title": "Trump condemned over ‘gutter racism’ in shocking Truth Social post - Indy100",
+    "postId": "d32ae6eeb35d8d59e8e095dd72b2a7a2b2e6ca205851eb9985b5d6ddfe925eac",
+    "title": "Truth Social has stripped Trump of his humour - UnHerd",
     "bot": "jongsuk_pol_bot",
-    "runId": "46275984439",
-    "sentAt": "2026-11-29T15:01:15.429Z"
+    "runId": "46276949350",
+    "sentAt": "2026-11-29T15:11:22.864Z"
   }
 }

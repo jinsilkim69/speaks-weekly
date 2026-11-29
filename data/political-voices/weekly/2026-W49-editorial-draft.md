@@ -27,3 +27,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈, 제명 무효 소송·효력 정지 가처분 신청···"조작 숙청 바로잡겠다“ - https://www.newfilenews.com/
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈, 제명 무효 소송·효력 정지 가처분 신청···"조작 숙청 바로잡겠다“
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTFBULXA3QzZvX2R3OTFwa3ByUWw2bTNoUV9PSTUzdV9pTzRCVThOV0tZa1FLYzZScjFXTFc0Q3ZJTzBoWF9UMHNxY0w5V1R6ajVfR3NyVU5pS3lhZkNxQ1UxTEE3dkRkWU9wS3h1NlV3?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Truth Social has stripped Trump of his humour - UnHerd
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Truth Social has stripped Trump of his humour
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMif0FVX3lxTE5HbWtoSmhrRTA5azZhNTIxb2E2a0FUWks4clRWZlROQU5fMnU4QTVsLUZKSWxib1NEOHMxX0dCSGpDSVhaMVpqRDV4a0JWLTU3aWhKcmJUVlJZQTlLV0dDTURCZ1RubHVIV1ZoVUgwcTNUbHRQc1JlR2QxcVVFTmM?oc=5)
+
+---
+
