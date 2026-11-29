@@ -15445,3 +15445,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령, 자본시장대전환위원회 '김용범 원톱' 체제 지시…민간 100%로 관료주의 타파 - https://www.2news.co.kr/
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령, 자본시장대전환위원회 '김용범 원톱' 체제 지시…민간 100%로 관료주의 타파
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RRXIxdTlQbE55ZnVCNlNnNWFtMUQzSzBWZm53bUZDQUJmdnJLTk5iNThYVTVBQWNWMUJ5aHZheWM1MXh0bkxSVFZZZS0yazA0SHJjTGxKS1llbnE3bnZkMVMxUlRBNXVP?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 박지원 "한동훈, 조희대 탄핵 얻다 대고 뭘 걸라 말라...尹 땐 입도 뻥끗 못 하고, 시끄러"[여의도초대석] - KBC광주방송
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 박지원 "한동훈, 조희대 탄핵 얻다 대고 뭘 걸라 말라...尹 땐 입도 뻥끗 못 하고, 시끄러"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yd3pCRDJ1VzdkTHBINEpFb2EzMEVvNl83YUpVZXhiMm1GbEVlWlVrYU5adVV0WnNjVng5Z004RmhXNE5yWWpWakwwTVZPN1ZRV2dielZueEF1bFBSWDVvWA?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** ‘최민희 징계’에 입닫은 김민석…친청계는 ‘대표사퇴’ 집회 - 문화일보
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] ‘최민희 징계’에 입닫은 김민석…친청계는 ‘대표사퇴’ 집회
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5XRnBlTkhubl9LcGpqSzdweVVHdVdPVWFITG12VEdKM1BVOVNyQWlzc0U5alJHOTZRSDRtbWh6UzFWbmdDMnFOUkI5RUFVVkJj?oc=5)
+
+---
+

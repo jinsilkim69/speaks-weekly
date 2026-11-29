@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-11-29T00:51:16.632Z",
+  "lastCheckedAt": "2026-11-29T01:01:14.344Z",
   "seenPostIds": {
     "9ab87f70795c9cd62c95e17e860c792868725fa5555d712a662ca04a6a4c8935": {
       "seenAt": "2026-11-26T03:21:24.564Z",
@@ -2500,14 +2500,46 @@
       "seenAt": "2026-11-29T00:21:15.256Z",
       "title": "이재명 대통령은 역사에서 무엇으로 평가받게 될까 - 한겨레",
       "targetName": "이재명"
+    },
+    "b0f28267a31f37c5135bdc9949bd75df777f53faadf1efcc04fac6c8345217dd": {
+      "seenAt": "2026-11-29T01:01:15.595Z",
+      "title": "이재명 대통령, 자본시장대전환위원회 '김용범 원톱' 체제 지시…민간 100%로 관료주의 타파 - https://www.2news.co.kr/",
+      "targetName": "이재명"
+    },
+    "c14e6ef41f66d4754391824a75111043ef41cf0b872ad3b14bf55c280992572a": {
+      "seenAt": "2026-11-29T01:01:16.287Z",
+      "title": "박지원 \"한동훈, 조희대 탄핵 얻다 대고 뭘 걸라 말라...尹 땐 입도 뻥끗 못 하고, 시끄러\"[여의도초대석] - KBC광주방송",
+      "targetName": "한동훈"
+    },
+    "74c62ddb84f3f808213bffe283e44c971dc52c1d8226e83a4a8ef96ced284684": {
+      "seenAt": "2026-11-29T01:01:16.978Z",
+      "title": "‘최민희 징계’에 입닫은 김민석…친청계는 ‘대표사퇴’ 집회 - 문화일보",
+      "targetName": "김민석"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "6abd1c5ec658961acb443f7835497b7531998528dab28aa5e309af20eba5c442",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "'최민희 중징계' 당내 후폭풍‥\"김민석 사퇴\" 집회까지 - MBC 뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFBPRS1HZmpXODJGcUNGY3F1UThGSFRBejJESTdaVVNhTFZocmtXVE9sMWlnRTVIcUc3TnIzamdUc1VIQXFFYnpPYUo0bHEzU0pzbGtaT1BBU19NRjhxX3UxMV9XOVJyd3hlQlhySmhyMHl1bEtMYTJfU9IBeEFVX3lxTE9DdS1RXy1zXzl6dUVEdVZZVDA0UVFJU1BiSTBzVVhaUU94S2I4U1FlLWJiWGhrM0lQQzVBVHhrNGZMSDFJY0xlR2RQT1Q4THdGR0Y5aTJKLVZsWlhPZ1JxcjAwQzY1a1BLZTg4N3hXN3RselhRenIzZg?oc=5\" target=\"_blank\">'최민희 중징계' 당내 후폭풍‥\"김민석 사퇴\" 집회까지</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MBC 뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPRS1HZmpXODJGcUNGY3F1UThGSFRBejJESTdaVVNhTFZocmtXVE9sMWlnRTVIcUc3TnIzamdUc1VIQXFFYnpPYUo0bHEzU0pzbGtaT1BBU19NRjhxX3UxMV9XOVJyd3hlQlhySmhyMHl1bEtMYTJfU9IBeEFVX3lxTE9DdS1RXy1zXzl6dUVEdVZZVDA0UVFJU1BiSTBzVVhaUU94S2I4U1FlLWJiWGhrM0lQQzVBVHhrNGZMSDFJY0xlR2RQT1Q4THdGR0Y5aTJKLVZsWlhPZ1JxcjAwQzY1a1BLZTg4N3hXN3RselhRenIzZg?oc=5",
+        "pubDate": "Sat, 28 Nov 2026 11:03:56 GMT",
+        "source": "MBC 뉴스",
+        "ageHours": 14
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "f302ca00ebff8927b5f437788f197be05780607104c7a646b2f3a652824e238c",
-    "title": "이재명 대통령은 역사에서 무엇으로 평가받게 될까 - 한겨레",
+    "postId": "74c62ddb84f3f808213bffe283e44c971dc52c1d8226e83a4a8ef96ced284684",
+    "title": "‘최민희 징계’에 입닫은 김민석…친청계는 ‘대표사퇴’ 집회 - 문화일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "46205951203",
-    "sentAt": "2026-11-29T00:21:14.728Z"
+    "runId": "46209160856",
+    "sentAt": "2026-11-29T01:01:16.641Z"
   }
 }
