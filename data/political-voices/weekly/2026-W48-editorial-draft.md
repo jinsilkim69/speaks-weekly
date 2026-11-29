@@ -17473,3 +17473,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** “지금껏 충분히 인내…이제는 행동하겠다”…한동훈, 국힘 제명 10개월 만에 법적 대응 - 경향신문
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] “지금껏 충분히 인내…이제는 행동하겠다”…한동훈, 국힘 제명 10개월 만에 법적 대응
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE50UElXZXZkVmZINFIzTHV6ME1RM2V5MGY1QzVFcW9pSjdNdHVEc3M0SC01aE43WVZrQXdsdDYwUm40UWV5T3FsNzFSbFRFUTROT3JzZ3NjQ0Zfd9IBX0FVX3lxTFBMVnNtRkdDWlNxdXFONnp1aU9qeFRCa0FmQTlhNlduYU8yVmhHeWlOMHBiR0kwQUM4RWozSjM3MmFCSUY4MlVvOENSd2t3OHJxLWNZRDZycU94a0hMa29R?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈의 ‘귀환 오디세이’…국민의힘 3가지 시나리오 - 시사저널
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈의 ‘귀환 오디세이’…국민의힘 3가지 시나리오
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE1MTzNqSWR5TW52Slp4VGwtR01GVFZxcVkwZ1k4eUZsWWZ1R09CSEZYZ1B5MVV4aWNEaXE2SHRJODZZREV5VVRPc1dmN25FNWEza2xpTk5KNG1xbkNpUWdNdm9DLTdUcVFKQWNMMzZ2VdIBc0FVX3lxTFBQczdtOUlObWM3cV9zTVZaaGZOT2g0SWcwT3plemtHM3ZwdVpjd0xOTkthN3pHR0ZsZlcza2JBcEFrZk5sOXhtei05Ti1fTTlwNm1zQnlWeHRWYWRpSzdkOVJVTTNCSFAxYzN0ZjhRT01xTEE?oc=5)
+
+---
+
