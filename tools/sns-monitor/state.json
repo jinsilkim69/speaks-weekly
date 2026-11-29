@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-29T10:51:13.874Z",
+  "lastCheckedAt": "2026-11-29T11:01:14.797Z",
   "seenPostIds": {
-    "1d72c4d466cb0099a7ef77dd36a19c9a5a613aefa80032ed6fc3551feb29aa2e": {
-      "seenAt": "2026-11-26T13:51:21.672Z",
-      "title": "민주 중진들 김빠진 만찬 회동, 김민석·정청래 빠진 자리에서 “단합하고 단결” - 주간경향",
-      "targetName": "정청래"
-    },
-    "ae0c62901706e21c62b2c9806f6d1cefca03090815b3fa235ea334ac6ac5a81a": {
-      "seenAt": "2026-11-26T13:51:22.418Z",
-      "title": "Trump’s Secret Fury Revealed After Frantic White House Scramble - The Daily Beast",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "1c0912491df409efdd5ff1914a427da6c627a97765f2ff099c101688cb63ca3b": {
-      "seenAt": "2026-11-26T14:01:15.465Z",
-      "title": "與 중진 만찬에 김민석·정청래 불참…정청래 \"화해 빙자 몽둥이 찜질\" - 머니투데이 - 머니투데이",
-      "targetName": "김민석"
-    },
     "cd0720cd090dd1fd4dec4c5ac62c2fc2abfc52ea648d5d90e5475249b94b1043": {
       "seenAt": "2026-11-26T14:01:16.123Z",
       "title": "정청래, 김민석과 화해 요구에 \"악수한다고 해결되나\" - 대전일보",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-11-29T10:51:16.445Z",
       "title": "與의원 152명 “내부 분열 멈춰야” 성명…김민석·정청래는 빠졌다 - 동아일보",
       "targetName": "김민석"
+    },
+    "36b5fb9fb0f758af9fcc86f04ed158e4b99bdea9f037841f637d7899c2e9518c": {
+      "seenAt": "2026-11-29T11:01:15.914Z",
+      "title": "조국혁신당 창당 1000일, 당명 변경 공식화…\"민주당과 경쟁할 것\" | - 스트레이트뉴스",
+      "targetName": "조국"
+    },
+    "92a145ac8beffaec0742edb4950eac7800964f92cf9326b89c02e2c609cb2b0b": {
+      "seenAt": "2026-11-29T11:01:16.583Z",
+      "title": "이재명 대통령, 2차 공공기관 지방 이전에 집중 배치 강조 - 경북일보",
+      "targetName": "이재명"
+    },
+    "b4facb2ad777f3a0c0ceec7e2737cf47aec338a3b8aedb1a2e5dd2e0131ff8d6": {
+      "seenAt": "2026-11-29T11:01:17.262Z",
+      "title": "與 최민희 중징계 파장…친청계 “김민석 영구 제명” 반발 - 국제신문",
+      "targetName": "김민석"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "36b5fb9fb0f758af9fcc86f04ed158e4b99bdea9f037841f637d7899c2e9518c",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "조국혁신당 창당 1000일, 당명 변경 공식화…\"민주당과 경쟁할 것\" | - 스트레이트뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE8wTTV4M1Axc1k0b2ZQN3FOTnFMMW9TNWE2bmhVc3BUOFpycmtZZWxsZ0dZcGxEZEhvbnZ3WWMwOWlHUUs0c0VKeFc1NFpCLXdwbzlRWl9OR2pIWWhySXYzS2NrZ0JkZHJKRHF2NEVUVlg0bnhBN1hn?oc=5\" target=\"_blank\">조국혁신당 창당 1000일, 당명 변경 공식화…\"민주당과 경쟁할 것\" |</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">스트레이트뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wTTV4M1Axc1k0b2ZQN3FOTnFMMW9TNWE2bmhVc3BUOFpycmtZZWxsZ0dZcGxEZEhvbnZ3WWMwOWlHUUs0c0VKeFc1NFpCLXdwbzlRWl9OR2pIWWhySXYzS2NrZ0JkZHJKRHF2NEVUVlg0bnhBN1hn?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 09:17:13 GMT",
-        "source": "스트레이트뉴스",
-        "ageHours": 1.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "92a145ac8beffaec0742edb4950eac7800964f92cf9326b89c02e2c609cb2b0b",
-        "targetId": "lee_jaemyung",
-        "targetName": "이재명",
-        "targetTitle": "대통령",
-        "title": "이재명 대통령, 2차 공공기관 지방 이전에 집중 배치 강조 - 경북일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5ScHJNaEtlMTgxc19fYnZEb0ZpWTRzRUtfRDJLSjl1VnQ5OFJXdEtmdWtFRzVZSU9SVlFobGMtTmpOdGZEUXpLU2pCc1FnV3lDQUJWbjctamZRMHh2S3BLcXZ1SkZJTXJxQ1ZTRVNzcw?oc=5\" target=\"_blank\">이재명 대통령, 2차 공공기관 지방 이전에 집중 배치 강조</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">경북일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ScHJNaEtlMTgxc19fYnZEb0ZpWTRzRUtfRDJLSjl1VnQ5OFJXdEtmdWtFRzVZSU9SVlFobGMtTmpOdGZEUXpLU2pCc1FnV3lDQUJWbjctamZRMHh2S3BLcXZ1SkZJTXJxQ1ZTRVNzcw?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 10:20:19 GMT",
-        "source": "경북일보",
-        "ageHours": 0.3
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "b4facb2ad777f3a0c0ceec7e2737cf47aec338a3b8aedb1a2e5dd2e0131ff8d6",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "與 최민희 중징계 파장…친청계 “김민석 영구 제명” 반발 - 국제신문",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOWjVtQUxnVzg3Z0YxajFPdzlRMlBtYWczMnBpUXZkS1BmWFVEVUR4RmRjOEJoY2ozVXc4ZkY2WWhKeUtqUjMzRHU1N2M3ZFBWSEZDM1RVVkZ0THRONzJrQjZvTVh5UnE1eFdITVlEbDNlYW8ydVZoNDY4dGpvdFU5blhjYktWNzhUZ216cjVSR19mYzg?oc=5\" target=\"_blank\">與 최민희 중징계 파장…친청계 “김민석 영구 제명” 반발</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">국제신문</font>",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWjVtQUxnVzg3Z0YxajFPdzlRMlBtYWczMnBpUXZkS1BmWFVEVUR4RmRjOEJoY2ozVXc4ZkY2WWhKeUtqUjMzRHU1N2M3ZFBWSEZDM1RVVkZ0THRONzJrQjZvTVh5UnE1eFdITVlEbDNlYW8ydVZoNDY4dGpvdFU5blhjYktWNzhUZ216cjVSR19mYzg?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 10:31:00 GMT",
-        "source": "국제신문",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "5b66a95bd840e249cee2621d0619b9162aac693e1cff9f7871fbf8a8147132e0",
@@ -2600,10 +2552,10 @@
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "07db50064b59ec8cc0bc4021355f3d4d9bbd7f5a1310b429294e37dffc930b17",
-    "title": "與의원 152명 “내부 분열 멈춰야” 성명…김민석·정청래는 빠졌다 - 동아일보",
+    "postId": "b4facb2ad777f3a0c0ceec7e2737cf47aec338a3b8aedb1a2e5dd2e0131ff8d6",
+    "title": "與 최민희 중징계 파장…친청계 “김민석 영구 제명” 반발 - 국제신문",
     "bot": "jongsuk_pol_bot",
-    "runId": "46254315867",
-    "sentAt": "2026-11-29T10:51:16.112Z"
+    "runId": "46255116921",
+    "sentAt": "2026-11-29T11:01:16.892Z"
   }
 }
