@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-29T16:31:13.678Z",
+  "lastCheckedAt": "2026-11-29T16:41:17.629Z",
   "seenPostIds": {
-    "5e27ea7cf0d6dcb30a0e352b09960e8bad61e4045d90961283afbcdf6c7df181": {
-      "seenAt": "2026-11-26T23:11:15.192Z",
-      "title": "개혁신당 천하람 원내대표, 개정 형사소송법 제정 과정 \"결코 옳지 않았다\" 비판 - 한국사회복지저널",
-      "targetName": "천하람"
-    },
     "35324e70ca5ed8a7a496bd2edb76a19e3bd12daa72714607f05d8938611ad400": {
       "seenAt": "2026-11-26T23:21:13.837Z",
       "title": "박지원 \"한동훈 나가면 국힘서 박수 칠 것…직 걸 데다 걸라\" - 파이낸셜뉴스",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-11-29T16:31:15.201Z",
       "title": "Trump roasted after losing it over Fox News for not calling AI his favored ‘SI’ - The Independent",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "de8a2c3267ad8a71aa499196a1bcf08b5ff7499c719a39950e8bc930858877a1": {
+      "seenAt": "2026-11-29T16:41:19.143Z",
+      "title": "창당 천일 맞은 조국...\"민생복지 대연합 만들 것\" - YTN",
+      "targetName": "조국"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "856ee0aba12e098d0335e78c04df3efd5a3a92e85152ccf03a7fc6685b312d81",
-    "title": "Trump roasted after losing it over Fox News for not calling AI his favored ‘SI’ - The Independent",
+    "postId": "de8a2c3267ad8a71aa499196a1bcf08b5ff7499c719a39950e8bc930858877a1",
+    "title": "창당 천일 맞은 조국...\"민생복지 대연합 만들 것\" - YTN",
     "bot": "jongsuk_pol_bot",
-    "runId": "46284441764",
-    "sentAt": "2026-11-29T16:31:14.480Z"
+    "runId": "46285379674",
+    "sentAt": "2026-11-29T16:41:18.581Z"
   }
 }
