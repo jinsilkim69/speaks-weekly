@@ -17317,3 +17317,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 윤상현 "판사 출신 장동혁, 검사 출신 한동훈 법정 다툼 안돼…정치로 풀어야" - 뉴시스
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 윤상현 "판사 출신 장동혁, 검사 출신 한동훈 법정 다툼 안돼…정치로 풀어야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTE9STTJjR095blVXckYyWHViX2tvVl9lWXN3cmtGaENqMmZyenpoRWN3eEd4ZmlONU9ORFRUVzVlTFd4NGVQRU1ZRFZlQWx1S2xMTHVnVWFPdFE0T3dUd1Rfd0pNcktvOVdYajNJVWM3S0JQY28ydGFHb9IBeEFVX3lxTE9STTJjR095blVXckYyWHViX2tvVl9lWXN3cmtGaENqMmZyenpoRWN3eEd4ZmlONU9ORFRUVzVlTFd4NGVQRU1ZRFZlQWx1S2xMTHVnVWFPdFE0T3dUd1Rfd0pNcktvOVdYajNJVWM3S0JQY28ydGFHbw?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈, 제명 10개월만에 법적 대응 “당게에 가입한 적도 글을 쓴 적도 없다” - 경향신문
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈, 제명 10개월만에 법적 대응 “당게에 가입한 적도 글을 쓴 적도 없다”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkRHpISjYyaUFObEFsczlVRkl6b25Tb0NwRFFIemd4VnNOd2dobWxsMFd2Y05LdERQZ3ZiVkJrVk44UzFEX3VtbDFIT1BnVVpNeWdHcjhpeWJ1Zw?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** [전정희의 행간] 11월을 지나는 길목에서, 송영길 국회의원을 만나다...‘진실과 소통의 무게’ - 쿠키뉴스
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 11월을 지나는 길목에서, 송영길 국회의원을 만나다...‘진실과 소통의 무게’
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Eb3cyZUpVM2UxUVZBT3pOYlVlTkNNNlY2TVlRT2xPNGdacFhiclYyX015RnNLSWU5U1NaQWQtQXJ4Tm5CUC1yZ3VwRFpNM2Y2UWlSR1BNTnhSalRUQlNOeks2TQ?oc=5)
+
+---
+
