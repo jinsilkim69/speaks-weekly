@@ -17265,3 +17265,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 與의원 152명 "하나 된 민주당으로 민생 전념"…김민석·정청래는 불참 - 매일일보
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 與의원 152명 "하나 된 민주당으로 민생 전념"…김민석·정청래는 불참
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FbWJTampMdnpYUzRwaTk2a2dSdHM0NHNPR3QzeTdsbWlmcWNwcjl5R1hIRFN6Rm52VzJabVo1YWllUkNZaWZkSjRkOXQ5YnJOZEY4NGpjNFh5UEcwdC12ZG0tT2o?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 한라중 김민석, 전국종별신인복싱선수권대회 '우승' - 제주일보
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한라중 김민석, 전국종별신인복싱선수권대회 '우승'
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE5qdjhVLUJmZmJLRTk3QlZmZ2E1ZVZSSkh1ZmhoeXJ1X1NWV2MwS2hERnpGU2JFNHlBTlJHMXBxWDgzdUZUcEtldXVSNk9maU04R3B4a0xBN1MyanFxUnNNVU9LQXNUQ1htckIyLQ?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 與 152명 "갈등 안돼"…김민석·정청래는 불참 - 연합뉴스TV
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 與 152명 "갈등 안돼"…김민석·정청래는 불참
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZZFVPbWU5TkhBclhZNWdNTFFhQXRWM19scVRKVnlZd1g0S2FnQTBYM1Z0dWdtek4yRDNWY3N4WXNKU1VqVlVFR2RGZlZCZWkzQlA1QUtFRm1rcnVrb1psV0thVFpzRUU?oc=5)
+
+---
+

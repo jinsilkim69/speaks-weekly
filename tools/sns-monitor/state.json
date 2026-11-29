@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-29T11:51:13.596Z",
+  "lastCheckedAt": "2026-11-29T12:01:20.261Z",
   "seenPostIds": {
-    "b61f8b3677da3047af3e33b4775177cdcb47af97d4ce21cb9f6f4aca59fd3afb": {
-      "seenAt": "2026-11-26T14:41:14.655Z",
-      "title": "與중진들, 만찬회동서 \"단결·민생전념\"…김민석·정청래는 불참 - 연합뉴스",
-      "targetName": "김민석"
-    },
     "9dcacb79209e9fea99fff25c547016fdc8e5eed87d952e4af7db557fb8e2673d": {
       "seenAt": "2026-11-26T14:41:15.329Z",
       "title": "與중진들, 만찬회동서 \"단결·민생전념\"…김민석·정청래는 불참 - 연합뉴스",
@@ -2505,14 +2500,46 @@
       "seenAt": "2026-11-29T11:51:14.893Z",
       "title": "김민석·정청래 빠진 단합 선언…재심이 고비 - SBS 뉴스",
       "targetName": "정청래"
+    },
+    "393dc63a09362a453d9a35b73c094c839e6ee46f991809923201ac9dedb008f6": {
+      "seenAt": "2026-11-29T12:01:21.557Z",
+      "title": "與의원 152명 \"하나 된 민주당으로 민생 전념\"…김민석·정청래는 불참 - 매일일보",
+      "targetName": "김민석"
+    },
+    "ea070aff240a06185b72da78ee87d9e3dbe085e613b22d3035f8bf39a1bf1bf0": {
+      "seenAt": "2026-11-29T12:01:22.190Z",
+      "title": "한라중 김민석, 전국종별신인복싱선수권대회 '우승' - 제주일보",
+      "targetName": "김민석"
+    },
+    "62be14fb51e784204da96a276f34caa990b4830e847d3a414ad19dc4163c89c1": {
+      "seenAt": "2026-11-29T12:01:22.885Z",
+      "title": "與 152명 \"갈등 안돼\"…김민석·정청래는 불참 - 연합뉴스TV",
+      "targetName": "김민석"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "1eda26720fdc4c4306fe111edd7f15d2c62479ec00409baa025b7b89d418037b",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "與 152명 \"갈등 안돼\"…김민석·정청래는 불참 - 연합뉴스TV",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZZFVPbWU5TkhBclhZNWdNTFFhQXRWM19scVRKVnlZd1g0S2FnQTBYM1Z0dWdtek4yRDNWY3N4WXNKU1VqVlVFR2RGZlZCZWkzQlA1QUtFRm1rcnVrb1psV0thVFpzRUU?oc=5\" target=\"_blank\">與 152명 \"갈등 안돼\"…김민석·정청래는 불참</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스TV</font>",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZZFVPbWU5TkhBclhZNWdNTFFhQXRWM19scVRKVnlZd1g0S2FnQTBYM1Z0dWdtek4yRDNWY3N4WXNKU1VqVlVFR2RGZlZCZWkzQlA1QUtFRm1rcnVrb1psV0thVFpzRUU?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 11:54:00 GMT",
+        "source": "연합뉴스TV",
+        "ageHours": 0.1
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "74a71cd0aa74af0943b4f2c8f3e8161d6316e7c3b4f84dd36090aeaf9a7913eb",
-    "title": "김민석·정청래 빠진 단합 선언…재심이 고비 - SBS 뉴스",
+    "postId": "62be14fb51e784204da96a276f34caa990b4830e847d3a414ad19dc4163c89c1",
+    "title": "與 152명 \"갈등 안돼\"…김민석·정청래는 불참 - 연합뉴스TV",
     "bot": "jongsuk_pol_bot",
-    "runId": "46259257141",
-    "sentAt": "2026-11-29T11:51:14.256Z"
+    "runId": "46260065538",
+    "sentAt": "2026-11-29T12:01:22.564Z"
   }
 }
