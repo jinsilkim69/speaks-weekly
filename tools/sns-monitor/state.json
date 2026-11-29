@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-29T07:03:35.307Z",
+  "lastCheckedAt": "2026-11-29T07:11:12.984Z",
   "seenPostIds": {
-    "d49dd15637c3e6576f8901a539e21564f9404faac6b2b2c6b04d983b81e83b02": {
-      "seenAt": "2026-11-26T07:51:22.293Z",
-      "title": "친청계 유튜버 무력시위 예고…정청래, 김민석과 장기전 태세 - 중앙일보",
-      "targetName": "김민석"
-    },
-    "f31329a566104950de5340d1898209e94be81292db1687384f06a6e4ef8e670d": {
-      "seenAt": "2026-11-26T08:01:20.213Z",
-      "title": "조희대 탄핵은 '정권 몰락 트리거' \"김민석 대표 독약 먹는 것\" ㅣ이현종의 뉴스쇼 [문화일보] #shorts - 문화일보",
-      "targetName": "김민석"
-    },
-    "fd37103a00f62079470062252fc61ab0c68b91236af6f47b6f88b2b3f4c87d43": {
-      "seenAt": "2026-11-26T08:01:21.011Z",
-      "title": "친청계 유튜버 무력시위 예고…정청래, 김민석과 장기전 태세 - 중앙일보",
-      "targetName": "정청래"
-    },
     "ab9fc43e2ee7037b99c0a1e25ac90c05248d063c7434d2eaa8a3f8fcffe73cb0": {
       "seenAt": "2026-11-26T08:01:21.859Z",
       "title": "정청래·송영길 공개 충돌… 與내부 갈등 구도 ‘복잡’ - 천지일보",
@@ -2515,14 +2500,78 @@
       "seenAt": "2026-11-29T07:03:38.907Z",
       "title": "조국혁신당 \"조희대 탄핵안 5당 공동 추진…12월 3일 처리해야\" - 프레시안",
       "targetName": "조국"
+    },
+    "79ff8040be525b3fbb7f183159b80601ea570b8f4bc966819fb61023d5c4c140": {
+      "seenAt": "2026-11-29T07:11:14.103Z",
+      "title": "한동훈 \"제명 무효 소송·효력정지 가처분 신청…'조작 제명' 원천 무효\"(종합) - 뉴시스",
+      "targetName": "한동훈"
+    },
+    "da23f9852d8ed4aa040e5ac28a5313226e18edf66fdc48e4eea8176a8cebeab3": {
+      "seenAt": "2026-11-29T07:11:14.747Z",
+      "title": "與의원 152명 \"하나 된 민주당으로 민생 전념\"…김민석·정청래 불참 - 대전일보",
+      "targetName": "정청래"
+    },
+    "10e04910d52f2f5825ab65365c7c6992a3d45739f11297e2e64b6ed25443bb5c": {
+      "seenAt": "2026-11-29T07:11:15.424Z",
+      "title": "문재인, '조국혁신당 1천일' 축사‥\"민주개혁 진영 하나 돼야\" - MBC 뉴스",
+      "targetName": "조국"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "a3df5b0592bac1fe797a7a2c230df3996864cdf2c4e08f5891c8ec8847d44dcb",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "文 전 대통령 \"조국혁신당, 민주당과 연대 주저하지 않아야\" - 뉴스핌",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFA3WGlkSWIxVDFoRFlWSV9vOERPVW8tZW5UR09rMXdHREFfaUNPZFQ5Ry1nUmc1WXhBdDRvTkN5VkFpNzV3VHNqR2tTaVppTDA1YUx1UElrd2g3UjJm?oc=5\" target=\"_blank\">文 전 대통령 \"조국혁신당, 민주당과 연대 주저하지 않아야\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스핌</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA3WGlkSWIxVDFoRFlWSV9vOERPVW8tZW5UR09rMXdHREFfaUNPZFQ5Ry1nUmc1WXhBdDRvTkN5VkFpNzV3VHNqR2tTaVppTDA1YUx1UElrd2g3UjJm?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 06:49:00 GMT",
+        "source": "뉴스핌",
+        "ageHours": 0.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "e48ae8b7d16df261879d99d9d2020c0962a7a0085cf8507aaad12dc613458074",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국혁신당 창당 1000일 기념식에서 대화하는 조국-최인호 - 선데이타임즈",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fMU15eGdULTBtbi11VnltMjUzYzdzWWtIMXhOSTJCSmNmSFhBUThPWUpBcFJXZ2FFcGFoZmtrLU1vYjI0aFQ4LU1hSkNCRzA4b3pSOTJB?oc=5\" target=\"_blank\">조국혁신당 창당 1000일 기념식에서 대화하는 조국-최인호</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">선데이타임즈</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fMU15eGdULTBtbi11VnltMjUzYzdzWWtIMXhOSTJCSmNmSFhBUThPWUpBcFJXZ2FFcGFoZmtrLU1vYjI0aFQ4LU1hSkNCRzA4b3pSOTJB?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 07:01:49 GMT",
+        "source": "선데이타임즈",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "90cdd5ec1537031ea84d84a85b652279783d6d0f9038809fd720dbe101cc5a88",
+        "targetId": "shin_jangsik",
+        "targetName": "신장식",
+        "targetTitle": "조국혁신당 원내대변인",
+        "title": "문재인, 혁신당에 '민주·혁신 통합' 주문…신장식 독자노선에 변수 - OBC 뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1mNkxkSjdtdHJwYnZvckltR2FVb0VkZkRicjVJdm5nODVGR21DRVZNZjh3UDRHRE1zcFhEbks0UVhXcGRyNF9GS3dLMG9veWUzOXZJMEhxeWxKaGkxVWVXT2xXcGlyVEZTWEE?oc=5\" target=\"_blank\">문재인, 혁신당에 '민주·혁신 통합' 주문…신장식 독자노선에 변수</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OBC 뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mNkxkSjdtdHJwYnZvckltR2FVb0VkZkRicjVJdm5nODVGR21DRVZNZjh3UDRHRE1zcFhEbks0UVhXcGRyNF9GS3dLMG9veWUzOXZJMEhxeWxKaGkxVWVXT2xXcGlyVEZTWEE?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 07:00:07 GMT",
+        "source": "OBC 뉴스",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "c95cda2c1b6aaf2eaafb4499ccf4f8b1f5e6ea75e27c289e2ad7ef7609ddc96a",
-    "title": "조국혁신당 \"조희대 탄핵안 5당 공동 추진…12월 3일 처리해야\" - 프레시안",
+    "postId": "10e04910d52f2f5825ab65365c7c6992a3d45739f11297e2e64b6ed25443bb5c",
+    "title": "문재인, '조국혁신당 1천일' 축사‥\"민주개혁 진영 하나 돼야\" - MBC 뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "46236044906",
-    "sentAt": "2026-11-29T07:03:38.442Z"
+    "runId": "46236807987",
+    "sentAt": "2026-11-29T07:11:15.106Z"
   }
 }
