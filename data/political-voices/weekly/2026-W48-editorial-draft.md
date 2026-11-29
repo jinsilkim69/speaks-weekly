@@ -15991,3 +15991,42 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당 "조희대 탄핵소추안 12월 2일 보고·3일 표결하자!" - 굿모닝충청
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당 "조희대 탄핵소추안 12월 2일 보고·3일 표결하자!"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMickFVX3lxTE1vNjhmNHh5YWpvMzJDdURWR2Z0S0NoeGtoZjRlc2o1QVo4Vmludy1ZWjRtd1RnVkpCWTB0TjVWVlpyd1ExcU1kZHJrNm9xZk5QeU00M2ZIenNBZVNIOHFYUE9RRXI4d3VCZkd6ZUtEOHdfZw?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당 "사법부의 정치화로 독립성 훼손…진보 5당 조희대 탄핵추진단 구성" - 데일리안
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당 "사법부의 정치화로 독립성 훼손…진보 5당 조희대 탄핵추진단 구성"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiowJBVV95cUxNQ3N2eExuMXNaV09oUVBkOEREOVFIdE01a1NRdk1Kb0NmRXFDaWRzQzhlTWMwVnZHU2lwQWdrSzBBbV9mX3hiMllub3RiTVh4NF9iT2VEM3YwYTFhVjNuNzQ3Q1FBMWI1b1A3eU4xbmJ4TXZpaFMyVnR0UjdidU9RbnVBNy02NmJnS0xSNkZRaWNXLWZWNGtLVjZGelRoMHpoaXNoZGpfcVNjX0g0TEpOYTFyUExvaloyLWZVLXBIU0VrcU50Z1AwUS0zeWgzWXU5QmlvQjhZV0ZiSmh1RmhmMWUtbWEwcmoySFM1NXhYTUJmWnIzV0xoOXlsVEJkS2FyeXRlNWwycWlmS3ZaT2tranZBNDQ0R1BVODVkR2cyNVJOWEE?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 양양군, 접경지역 신규 지정 총력…이재명 대통령에게 건의 - 연합뉴스
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 양양군, 접경지역 신규 지정 총력…이재명 대통령에게 건의
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nS20wd2c5MVQ4RU1kRlJyWmNFZ1dkMHpqRUhHX2hKR0Q0NnhPTlJyV3Z5NHhraGxCT2VSeEs4NDFVZWFETTJiMGY2eHR3UzM5d3ZhajBwUExBNFXSAWBBVV95cUxPQU9nbGQxLTE1WmJ1YWh6Qms0QTJVMnhQY3EtMXNSZ0JkUGlZZVI2SDljV0Z6OTBtRnhIdnNOakRscGlKeEt5a19fVXFCQnV0dlNRaUdNUkpBa2Rxc3ZIWEc?oc=5)
+
+---
+
