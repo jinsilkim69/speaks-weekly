@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-29T04:01:13.088Z",
+  "lastCheckedAt": "2026-11-29T04:11:13.758Z",
   "seenPostIds": {
-    "11d359787765dbea365637feddc8b106ed35f70a64264a9e1ef16e94bae28f0e": {
-      "seenAt": "2026-11-26T05:41:14.013Z",
-      "title": "'日 입국 거부' 조국, 다음 달 독도 간다… \"우리 땅 방문도 내 자유\" - 한국일보",
-      "targetName": "조국"
-    },
     "94bebc214c0bfd3b602b7ef1cbcc9e31c06be3514e88c20caa0af23a1d4c0606": {
       "seenAt": "2026-11-26T05:51:13.761Z",
       "title": "민주당 내홍, 송영길·정청래 공개 설전…중진 회동서 수습 주목 - 국제뉴스",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-11-29T04:01:14.199Z",
       "title": "조국혁신당 \"曺, 사법 정치화로 독립성 훼손…다음달 3일 소추안 의결해야\" - 매일일보",
       "targetName": "조국"
+    },
+    "5e78d7f0ef785ec8b032c638e0597b75edac8c3fdab85774fb3ea99b1d38b58f": {
+      "seenAt": "2026-11-29T04:11:15.002Z",
+      "title": "조국혁신당, 조희대 대법원장 탄핵추진단 기자간담회 - www.gukjenews.com",
+      "targetName": "조국"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "5e0dd6e0b47159ee3f98631b90323f93a4027931d6ecbe539df05eece0441348",
-    "title": "조국혁신당 \"曺, 사법 정치화로 독립성 훼손…다음달 3일 소추안 의결해야\" - 매일일보",
+    "postId": "5e78d7f0ef785ec8b032c638e0597b75edac8c3fdab85774fb3ea99b1d38b58f",
+    "title": "조국혁신당, 조희대 대법원장 탄핵추진단 기자간담회 - www.gukjenews.com",
     "bot": "jongsuk_pol_bot",
-    "runId": "46222906379",
-    "sentAt": "2026-11-29T04:01:13.602Z"
+    "runId": "46223658354",
+    "sentAt": "2026-11-29T04:11:14.495Z"
   }
 }
