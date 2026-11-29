@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-29T06:11:14.625Z",
+  "lastCheckedAt": "2026-11-29T06:21:13.218Z",
   "seenPostIds": {
-    "727fc5094571ae6e9c0cfadffd4da9bc415ae3829ee1ae6d32ed6c08565afada": {
-      "seenAt": "2026-11-26T07:01:16.502Z",
-      "title": "[고수다] 송영길-정청래 또 설전 \"대통령이 다독여\"‥\"다언이 병\" - MBC 뉴스",
-      "targetName": "송영길"
-    },
-    "ea4112f9556af711c8818942d17127d6b000eef67aab603ec16c43b6b46008d1": {
-      "seenAt": "2026-11-26T07:11:14.549Z",
-      "title": "김민석 “조희대 탄핵, 범여 ‘5당 연대’로”…혁신·진보당 “환영” - 경향신문",
-      "targetName": "김민석"
-    },
-    "b851441ea0ac28b525d24aa11d29e4d8c6934e75f0fc45dd2b7d459a631a8b3e": {
-      "seenAt": "2026-11-26T07:11:15.191Z",
-      "title": "'日 입국 거부' 조국, 다음 달 독도 간다… \"우리 땅 방문도 내 자유\" - 한국일보",
-      "targetName": "조국"
-    },
     "8cbd3aa6f5b7b74e2478ca570cb23b52ff8417ce1b9df2abf02ad8639fcd8fc1": {
       "seenAt": "2026-11-26T07:11:15.861Z",
       "title": "송영길 \"李대통령 鄭 억울함 4시간 들어줘\"…정청래 \"입조심하라\" - 라디오코리아",
@@ -2515,31 +2500,94 @@
       "seenAt": "2026-11-29T06:11:17.501Z",
       "title": "양양군, 접경지역 신규 지정 총력…이재명 대통령에게 건의 - 연합뉴스",
       "targetName": "이재명"
+    },
+    "32428b4bfbdbe8d3e692d12bdec7815a9626f7016fee1afba53eedd5b80e10f8": {
+      "seenAt": "2026-11-29T06:21:14.478Z",
+      "title": "Trump Media & Technology Group | Truth Social, DJT, History, & TAE - Britannica",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "3d000947270da1bb8e16b9684abd0db1074d1acc9d0b436fb82b0cfec1f20027": {
+      "seenAt": "2026-11-29T06:21:15.156Z",
+      "title": "[속보] 한동훈 \"조작 제명 바로잡겠다‥법원에 가처분 신청\" - MBC 뉴스",
+      "targetName": "한동훈"
+    },
+    "c5816c4c482beec6a5d4a98a6b505b89d2d34e9b9a5b7ca36fe3d3309566123a": {
+      "seenAt": "2026-11-29T06:21:15.830Z",
+      "title": "與의원 152명 \"하나 된 민주당으로 민생 전념\"…정청래는 불참 - 연합뉴스",
+      "targetName": "정청래"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "32428b4bfbdbe8d3e692d12bdec7815a9626f7016fee1afba53eedd5b80e10f8",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Trump Media & Technology Group | Truth Social, DJT, History, & TAE - Britannica",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE5lT2dhSXRTdXhSaGh2djRnVUFnTUdVRlZzRzdxdXdjTElyMF9ZeWJUUG1kbWJIYUlpWkhJVTdoREJsWU9TaEdibjNIdE4wdjFwQTk4bmZaU2lNRm4tM1Z1M0trcFdhZ2kyM1ZDYWZwQmphRDg?oc=5\" target=\"_blank\">Trump Media & Technology Group | Truth Social, DJT, History, & TAE</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Britannica</font>",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lT2dhSXRTdXhSaGh2djRnVUFnTUdVRlZzRzdxdXdjTElyMF9ZeWJUUG1kbWJIYUlpWkhJVTdoREJsWU9TaEdibjNIdE4wdjFwQTk4bmZaU2lNRm4tM1Z1M0trcFdhZ2kyM1ZDYWZwQmphRDg?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 05:01:17 GMT",
-        "source": "Britannica",
-        "ageHours": 1.2
+        "id": "8ec248743fb65f3e1773019e4013be2ae227e758f725d66cd974201cf54926eb",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "민주당 의원 152명 공동성명 \"내부 갈등 안 돼\"…김민석·정청래 참여 안 해 - 뉴시스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE04RVd6WjhWUHNILWRQOVFvYW9rZ1RlbU5GRklWendBNThBTUpKWlF2d29LeGlTdVZYbnBsQTUyR3c4M3FRb2JtU3FuWlJWQ3pCanRzYXNZbmZiX1Q4WVUwTVBn?oc=5\" target=\"_blank\">민주당 의원 152명 공동성명 \"내부 갈등 안 돼\"…김민석·정청래 참여 안 해</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴시스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE04RVd6WjhWUHNILWRQOVFvYW9rZ1RlbU5GRklWendBNThBTUpKWlF2d29LeGlTdVZYbnBsQTUyR3c4M3FRb2JtU3FuWlJWQ3pCanRzYXNZbmZiX1Q4WVUwTVBn?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 05:46:18 GMT",
+        "source": "뉴시스",
+        "ageHours": 0.6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "ffd6a029bcd77fd98a944f6801521e6afeb2a787b3fae81ef23b1efd36128ae5",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국혁신당 \"진보 5당 조희대 탄핵소추안 내달 3일 의결하자\" 제안 - 머니투데이 - 머니투데이",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE9Cd3lmUnFHQ01EQ3dKbjA3VjJnRnA4RWMtZkdUZFdmbzJ4bUhuUzhFemNlVUVTYVppcDl0Mm01bUUzSG5ZZnBWeXpkZlZFSlJyTm5SOG5UdkllNm85NGdkS2Z6Y2x1c2laU1lRV2F6YlpvOWhsS0lsdjV30gF_QVVfeXFMTm1qd0RGbzlxWm95Z2VleWlmQmY3MktTNV9kNklCM2RyNWtrMEdIOHJwcmlGREp2ZHJVajBSQklNQ1JtcW4wNV8zU3hiVllQX1ZxOEJBN1p3eVl1OXJlOVVQbm1IQmxCckFxYXFOSkRpSnlvWm93U28yVmdjSHFLVQ?oc=5\" target=\"_blank\">조국혁신당 \"진보 5당 조희대 탄핵소추안 내달 3일 의결하자\" 제안 - 머니투데이</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">머니투데이</font>",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Cd3lmUnFHQ01EQ3dKbjA3VjJnRnA4RWMtZkdUZFdmbzJ4bUhuUzhFemNlVUVTYVppcDl0Mm01bUUzSG5ZZnBWeXpkZlZFSlJyTm5SOG5UdkllNm85NGdkS2Z6Y2x1c2laU1lRV2F6YlpvOWhsS0lsdjV30gF_QVVfeXFMTm1qd0RGbzlxWm95Z2VleWlmQmY3MktTNV9kNklCM2RyNWtrMEdIOHJwcmlGREp2ZHJVajBSQklNQ1JtcW4wNV8zU3hiVllQX1ZxOEJBN1p3eVl1OXJlOVVQbm1IQmxCckFxYXFOSkRpSnlvWm93U28yVmdjSHFLVQ?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 06:09:36 GMT",
+        "source": "머니투데이",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "91f22e246a4e8ebae7c9440f826e080c663e1041d5b7e392b2f96a5930b64e99",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국혁신당 \"진보 5당 조희대 탄핵추진단 구성…3일 소추안 의결하자\" [뉴시스Pic] - 뉴시스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE44Rkh2NkMtcEdYS0h1YWJCNy1VYTNacmxTYURIeVEyQ2xyRGFTZjNfdkZKMGpGRW4wT2FwM2RnWFVyWjNsUkJjUE13WWVKMTNHdHpWcEVPRlNzSXQzeThWbEV3?oc=5\" target=\"_blank\">조국혁신당 \"진보 5당 조희대 탄핵추진단 구성…3일 소추안 의결하자\" [뉴시스Pic]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴시스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE44Rkh2NkMtcEdYS0h1YWJCNy1VYTNacmxTYURIeVEyQ2xyRGFTZjNfdkZKMGpGRW4wT2FwM2RnWFVyWjNsUkJjUE13WWVKMTNHdHpWcEVPRlNzSXQzeThWbEV3?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 05:40:46 GMT",
+        "source": "뉴시스",
+        "ageHours": 0.7
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "fc33394b461ce3278099426308e61f5048bc33c3762952ca54ba5de231b89888",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국혁신당 \"사법부의 정치화로 독립성 훼손…진보 5당 조희대 탄핵추진단 구성\" - 데일리안",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zeU5ZMzhPYzFoX2Y5ZEsweFo1X1lGWml1UGVRWW9WT1NyaGxLS2hKT3EyVThmT3VrMVUyZ29KU05MS00tZ2Z6ekRydHpxSlZYNm4wcVFZOA?oc=5\" target=\"_blank\">조국혁신당 \"사법부의 정치화로 독립성 훼손…진보 5당 조희대 탄핵추진단 구성\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">데일리안</font>",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zeU5ZMzhPYzFoX2Y5ZEsweFo1X1lGWml1UGVRWW9WT1NyaGxLS2hKT3EyVThmT3VrMVUyZ29KU05MS00tZ2Z6ekRydHpxSlZYNm4wcVFZOA?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 05:51:00 GMT",
+        "source": "데일리안",
+        "ageHours": 0.5
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "46f1aebb3fb530b6e840e4c0744f281b7238321faca6d7d32359dbbfc49c0049",
-    "title": "양양군, 접경지역 신규 지정 총력…이재명 대통령에게 건의 - 연합뉴스",
+    "postId": "c5816c4c482beec6a5d4a98a6b505b89d2d34e9b9a5b7ca36fe3d3309566123a",
+    "title": "與의원 152명 \"하나 된 민주당으로 민생 전념\"…정청래는 불참 - 연합뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "46232331313",
-    "sentAt": "2026-11-29T06:11:17.128Z"
+    "runId": "46233074446",
+    "sentAt": "2026-11-29T06:21:15.475Z"
   }
 }

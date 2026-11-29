@@ -16030,3 +16030,42 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump Media & Technology Group | Truth Social, DJT, History, & TAE - Britannica
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump Media & Technology Group | Truth Social, DJT, History, & TAE
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMic0FVX3lxTE5lT2dhSXRTdXhSaGh2djRnVUFnTUdVRlZzRzdxdXdjTElyMF9ZeWJUUG1kbWJIYUlpWkhJVTdoREJsWU9TaEdibjNIdE4wdjFwQTk4bmZaU2lNRm4tM1Z1M0trcFdhZ2kyM1ZDYWZwQmphRDg?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** [속보] 한동훈 "조작 제명 바로잡겠다‥법원에 가처분 신청" - MBC 뉴스
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 "조작 제명 바로잡겠다‥법원에 가처분 신청"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTE5pQ05PXzlzLThKN0xpNkFsU2xfWDY4cndGN2NNWnJ2VTJ0Rk5JaEJycDBIRS1HS0xnWTN4UzdxcFBZR2hWaUt1UXZJcmF3RmpSdTU1ZkwxVUpaOEpVb1pKSHBsVWdaVXkzbVlQSHFRcTdud3JzaXhKZtIBeEFVX3lxTE9wM1pYRTFLV1poUzA4T2NBcHZpUkYxZ0VXQ0FuQmhLNVJtNGlPTzZUbjJDRGViZ2V5eWxhcWRCS3l4TkRGVHVleF9aU1ZzLXZQUVdfc003OWQ5MVhJZ2RwNFE2WFZNdXQzU2xmNUdlZm5mU01HXzQ5MQ?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 與의원 152명 "하나 된 민주당으로 민생 전념"…정청래는 불참 - 연합뉴스
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 與의원 152명 "하나 된 민주당으로 민생 전념"…정청래는 불참
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vQ2c3b29QMUFJdEJKZ1RDZnlSUGlpVWJOY0FIaE1NeXlOZkV4dXRLNXU2OGJhSHUzeDA5WFRacEMxc2Y5WlZId3RRZEJZODdEcjNrd09zT3l5TjTSAWBBVV95cUxOeDZkbklhRE5uZzc5akRfeTdwVDYtUURiaEtVTE8wTHVWcUF2bE5WNUJXWDIwVG1hRnhXVGF2M0RvcnJZV3dzMFVkQm9vdWNoRk1MVkxUdDYtX0RGWlNuRnQ?oc=5)
+
+---
+
