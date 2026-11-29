@@ -599,3 +599,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** "이재명 대통령과 따뜻한 대화" 복권 1등 당첨자가 밝힌 길몽 - 머니투데이 - 머니투데이
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] "이재명 대통령과 따뜻한 대화" 복권 1등 당첨자가 밝힌 길몽
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE5JS2pSQXhwMlJKZHFKZUVreXlSZlRReXZZeTg4dmprSnU5c3pWd0ZwV1RORUJFQ0FQaTZsc1RYMjF0SjVMM0RMbTBWVFVFaHhTTnpEWnJ5UXNISjN5ZHBMZ0VBQWhfamNwSDVv0gFwQVVfeXFMUFNOb1ZUYTkzUWVxX1BqWVJCVWNRWXZNZnBuT01seUZRRVhlOFVPUjU3cTdkOUg4VWdaN2xMamdTb1BYd3cxYnlGejBGZC1GZG9tS2VwRXVwaFJ6dVpVbnlQWFhRX0NsSVRTWW9ORk9raw?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** “한동훈, 1000개 이상 저질 게시물을 양산한 명의 도용자 에 법적 조치하라” - 주간경향
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] “한동훈, 1000개 이상 저질 게시물을 양산한 명의 도용자 에 법적 조치하라”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9kNnMwMWktUVNSUHlKZF9YblhkOVhhNVVBaGU5OGxpdFB0MEsybGtZLTlvLVhCNDA3a0Jyand6MDB4UE1YT2N3YU10M1hkSExnNDNkUkFZbkFkRWJleGc?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** '당대표 리스크'에 빠진 여야…'김민석~장동혁' 누가 먼저 퇴장할까 - 데일리안
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '당대표 리스크'에 빠진 여야…'김민석~장동혁' 누가 먼저 퇴장할까
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiogJBVV95cUxPYWcwbjR0SW9YQXF3bUhlR3JwQmp1enBiTDF1ZlFHRF9KM29sMUk5SGxtZm1LUklnN09iMDJRR18ySWlTVzlVRWloVmpVYzR0ampWczRkRWg0dTBqT0ZIZnFaMlQ3OFp0cFJEVUpfUjJGNzRBcmQ5eUJjb1g0REZYeGMtczVoRzhlMk9HOTdxaURDX0QyUW1jeU0tcmk2aHo2TUpDcUtMLWtaVGljT0Z3bVRaWV9CQWt4UDYweWV2ZkpHTmpyWjJkZE1HODBVQmhGc042OTBUcW9FN2NKTUZ3YTlnMThQazM2Rl9OYV84N01jWDFWaU9naDJNSVdPUmEzZHBfeEJST1JjRFduS3UtR29pLU5hZGNTVjVZemx0ak81QQ?oc=5)
+
+---
+
