@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-29T16:11:14.471Z",
+  "lastCheckedAt": "2026-11-29T16:21:13.624Z",
   "seenPostIds": {
-    "f8adcb9c00d0bf924010dffab49318504c9622b6e8d0bb289b08c91e4e47b7f6": {
-      "seenAt": "2026-11-26T21:31:15.770Z",
-      "title": "국힘, 30일 의총서 '한동훈 조작징계 의혹' 다룬다 - 뉴스1",
-      "targetName": "한동훈"
-    },
     "198df20951e04bc0c5918d278a61c7e0ffb80a16a945cdbbbfa61e33a278be5b": {
       "seenAt": "2026-11-26T21:41:25.585Z",
       "title": "이재호 구청장 “토양정화 먼저”… 송영길의원 송도 부영부지 활용 구상 비판 - THE인천​",
@@ -2505,14 +2500,46 @@
       "seenAt": "2026-11-29T16:11:15.933Z",
       "title": "\"김민석 사퇴하라\"… 거리로 번진 與與갈등 - 조선일보",
       "targetName": "김민석"
+    },
+    "66a47376273066c4e28acd39fbc4c7fa46dc12d67aaeca32e2edd4a7d721ad22": {
+      "seenAt": "2026-11-29T16:21:14.956Z",
+      "title": "김용범, 한국거래소 이사장 제안 고사…이재명 대통령 “자본시장 대전환위에 전권” - CBC뉴스",
+      "targetName": "이재명"
+    },
+    "1590a899cb287ef47250fcddb7f6589ef30d86782aec86fb9533646578ec6fec": {
+      "seenAt": "2026-11-29T16:21:15.670Z",
+      "title": "조국혁신당, 창당 1000일 맞아 재도약 시동…당명 변경·진영 재편 추진 - 투데이신문",
+      "targetName": "조국"
+    },
+    "ec7d864f338065f2d3e17c06d6b99dd0359ebe3c29418800bd250b3ac8cb9348": {
+      "seenAt": "2026-11-29T16:21:16.461Z",
+      "title": "신장식, 조국혁신당 ‘제2창당’ 선언…“분열된 진영 다시 하나로, 민주당과 경쟁” - 엔디엔뉴스",
+      "targetName": "조국"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "856ee0aba12e098d0335e78c04df3efd5a3a92e85152ccf03a7fc6685b312d81",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump roasted after losing it over Fox News for not calling AI his favored ‘SI’ - The Independent",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQVURJVzV6TVVsSU53RFBzNUNFWmdhOHA0VmtSVHBlZGlkSl9YMWdlYXJNeDB1NFYzbFJLN0hCM0ktcWdDNjlEVGpGR0h5dEVfNGt4bU1DWUtUTmk5Tm5DRFh6RFp5QVljSFM3YW1GWXk0WWh1aGxCbG1MLXFOaDhndDM2WlpHY1ZfeUtzQk1YeUVwcjNxLUlqUjUtR0U4UVFvRFFDS0xocDFyVXluS3I2b1Nn?oc=5\" target=\"_blank\">Trump roasted after losing it over Fox News for not calling AI his favored ‘SI’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Independent</font>",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVURJVzV6TVVsSU53RFBzNUNFWmdhOHA0VmtSVHBlZGlkSl9YMWdlYXJNeDB1NFYzbFJLN0hCM0ktcWdDNjlEVGpGR0h5dEVfNGt4bU1DWUtUTmk5Tm5DRFh6RFp5QVljSFM3YW1GWXk0WWh1aGxCbG1MLXFOaDhndDM2WlpHY1ZfeUtzQk1YeUVwcjNxLUlqUjUtR0U4UVFvRFFDS0xocDFyVXluS3I2b1Nn?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 15:48:00 GMT",
+        "source": "The Independent",
+        "ageHours": 0.6
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "555d10c9a53b00948f54a6fe082739fb46bf1add9ebf6fb02393d69fe1571c4b",
-    "title": "\"김민석 사퇴하라\"… 거리로 번진 與與갈등 - 조선일보",
+    "postId": "ec7d864f338065f2d3e17c06d6b99dd0359ebe3c29418800bd250b3ac8cb9348",
+    "title": "신장식, 조국혁신당 ‘제2창당’ 선언…“분열된 진영 다시 하나로, 민주당과 경쟁” - 엔디엔뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "46282548571",
-    "sentAt": "2026-11-29T16:11:15.219Z"
+    "runId": "46283505796",
+    "sentAt": "2026-11-29T16:21:16.088Z"
   }
 }

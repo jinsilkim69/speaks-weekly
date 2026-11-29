@@ -144,3 +144,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 김용범, 한국거래소 이사장 제안 고사…이재명 대통령 “자본시장 대전환위에 전권” - CBC뉴스
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김용범, 한국거래소 이사장 제안 고사…이재명 대통령 “자본시장 대전환위에 전권”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiaEFVX3lxTE81Yjd6WHMwMW1nT3pENFRmS0pzUkNSOVB1NWFyaGh0Zk14UjJZZUM2V3FWZW4wbWtzMFhDVjlzSTJ6VzJFRFBnXzZJdjJrWUZZcE1fS0NhdWZGek8zSmlCU013M3dHcjNZ?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당, 창당 1000일 맞아 재도약 시동…당명 변경·진영 재편 추진 - 투데이신문
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당, 창당 1000일 맞아 재도약 시동…당명 변경·진영 재편 추진
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE50V2xTWkNYcWZ4cExkemVIeGJiOExRalVDVjZ3SkYwcHBRZ0ZpelhFNFBGV3VSQnJEZGlkX3BfU29CSDBHZDhBbWZuTGk1cGNwQ21Valg3XzR3cGpGMEdwWTN6MnFFWlVUb2Ew0gFvQVVfeXFMUGNSMnc1WHZDVTkxN0Jwamc4bHhIMzhxSHZQMHlkQlg3bTIxaDhXQUVjakNsaGhWbFBkZ1lCUTExYzloNVhhb3BuVHkwT0FsTGx0TDN1eHhmUUxfcXdQWU5WMUZ4OFBWRGlWRXB0YWVn?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 신장식, 조국혁신당 ‘제2창당’ 선언…“분열된 진영 다시 하나로, 민주당과 경쟁” - 엔디엔뉴스
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 신장식, 조국혁신당 ‘제2창당’ 선언…“분열된 진영 다시 하나로, 민주당과 경쟁”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTFBjUTBPSE92RDQyNWxJYmlWc2ZsU1VSQUxzdmhVbW9vcVdBd3NKUEVzY1dmemdibjZ2dWxUaURKWFE3N1FaT2o0ZHJfVFFjTHZpV2x4Nm9scW9VQUJQRzUtekVaODktUWJzWHVGdi1B0gFyQVVfeXFMTUVMRXNSS05WV0lrbWJGVVlINi1HVUpWY2k3cGF5enEtQXVPVFFzV2daRXVvemhUM1JCbFJwNF92M3VYa0lzSUo4NHVmUU9CcXo1QnF5dzhkdm9jcmlhaEhyc3RlaHBETzZHbm9TRkZobGN3?oc=5)
+
+---
+
