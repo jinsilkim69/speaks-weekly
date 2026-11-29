@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-11-29T21:41:21.678Z",
+  "lastCheckedAt": "2026-11-29T21:51:12.922Z",
   "seenPostIds": {
     "4bd059913ee5c510898d3d58cc40181523b52d15118d9f397e5221bde1f4d323": {
       "seenAt": "2026-11-27T00:41:16.158Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-11-29T21:31:18.286Z",
       "title": "Fox News’ Brit Hume Rips Trump’s AI Renaming Demand: ‘This Is America’ - Newsweek",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "992c194fed08e967c5daef13a13e7aa9c4b3bb0394f0109344a86c400d0039b7": {
+      "seenAt": "2026-11-29T21:51:13.930Z",
+      "title": "이재명 대통령 “임기 아직 3년 6개월 남았다... 사필귀정 믿는다” - 위키트리",
+      "targetName": "이재명"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "0a202595383a4c297f6b8c81fe3901be864a685c6817e4348177d1e1a84a5ba0",
-    "title": "Fox News’ Brit Hume Rips Trump’s AI Renaming Demand: ‘This Is America’ - Newsweek",
+    "postId": "992c194fed08e967c5daef13a13e7aa9c4b3bb0394f0109344a86c400d0039b7",
+    "title": "이재명 대통령 “임기 아직 3년 6개월 남았다... 사필귀정 믿는다” - 위키트리",
     "bot": "jongsuk_pol_bot",
-    "runId": "46312565593",
-    "sentAt": "2026-11-29T21:31:17.667Z"
+    "runId": "46314428809",
+    "sentAt": "2026-11-29T21:51:13.454Z"
   }
 }
