@@ -456,3 +456,16 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 文, 조국혁신당에 "민주당과 통합 주저말고 단결 이끌어달라" - 머니투데이 - 머니투데이
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 文, 조국혁신당에 "민주당과 통합 주저말고 단결 이끌어달라"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiekFVX3lxTE9tcnRKZ2JmbzZDYldRZTRXakdfSWZ4MHRGalNqOFRKOF9vdTVkZ0t0eW9Pb3o0bEk4SkZiRDdLazUtNHlUdEFoRXF6VDRIWVlXeERpR1ZNUjF1UDBPdExnY2IwX0hvWDViU3ptSGstc0xwY19GYjkyc05B0gF_QVVfeXFMTUF3MVU0d0NRSnlnWFBaMmZNbXNybXVHYTFZUjYtWTZEV0VkZHluZ1NTcGdmU0RUUTFlWTJvM3dCLTRBUS1qeTRpeXJ2LW5MNUZ5OGV2WjJYSDBZWmJlZnU5RmNQZmhXS2Q4Ujg1cEhXbHl5eFJ0aUtqbURDbi1ndw?oc=5)
+
+---
+
