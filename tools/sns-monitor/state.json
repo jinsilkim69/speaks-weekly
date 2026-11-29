@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-29T11:41:14.324Z",
+  "lastCheckedAt": "2026-11-29T11:51:13.596Z",
   "seenPostIds": {
-    "253c1ec326747d909c8ba6a2d9cf02ab9b88fddd39752383ca0c3b991dec5379": {
-      "seenAt": "2026-11-26T14:31:15.766Z",
-      "title": "President Trump kicks off Thanksgiving with screed a gainst ‘lowlife’ NY Times reporter - New York Post",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "dea8e833a012f982f5ba8873d26e7e67c1a458d789c071f722bac4df8eb7e233": {
-      "seenAt": "2026-11-26T14:31:16.493Z",
-      "title": "Trump kicks off Thanksgiving ranting about his successes and attacking ‘lowlife’ journalist - The Independent",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "b61f8b3677da3047af3e33b4775177cdcb47af97d4ce21cb9f6f4aca59fd3afb": {
       "seenAt": "2026-11-26T14:41:14.655Z",
       "title": "與중진들, 만찬회동서 \"단결·민생전념\"…김민석·정청래는 불참 - 연합뉴스",
@@ -2510,14 +2500,19 @@
       "seenAt": "2026-11-29T11:41:16.099Z",
       "title": "Trump says SEC will mandate use of term 'super intelligence' - TradingView",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "74a71cd0aa74af0943b4f2c8f3e8161d6316e7c3b4f84dd36090aeaf9a7913eb": {
+      "seenAt": "2026-11-29T11:51:14.893Z",
+      "title": "김민석·정청래 빠진 단합 선언…재심이 고비 - SBS 뉴스",
+      "targetName": "정청래"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "fe46e231ccd5e87ac9626abb23fe5f5ea67860b6f910139e228ef8a750858827",
-    "title": "Trump says SEC will mandate use of term 'super intelligence' - TradingView",
+    "postId": "74a71cd0aa74af0943b4f2c8f3e8161d6316e7c3b4f84dd36090aeaf9a7913eb",
+    "title": "김민석·정청래 빠진 단합 선언…재심이 고비 - SBS 뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "46258446653",
-    "sentAt": "2026-11-29T11:41:15.778Z"
+    "runId": "46259257141",
+    "sentAt": "2026-11-29T11:51:14.256Z"
   }
 }
