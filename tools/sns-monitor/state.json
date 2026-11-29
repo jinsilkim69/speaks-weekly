@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-29T10:01:14.197Z",
+  "lastCheckedAt": "2026-11-29T10:11:12.556Z",
   "seenPostIds": {
-    "6ea8d702e1d587310a2b95ad121a113f81416a662841cf28edcfcf175aa24e2e": {
-      "seenAt": "2026-11-26T13:01:14.244Z",
-      "title": "민주당 중진 12명 만찬 회동…김민석·정청래 만남은 불발 - 뉴스1",
-      "targetName": "김민석"
-    },
-    "470e0e07d2b3e96254896a74fddceb769a825d2d985387d6adcb1626f9ad52a4": {
-      "seenAt": "2026-11-26T13:01:14.866Z",
-      "title": "정청래 \"나는 '반분신' 몽둥이로 맞아, 위로도 없어\"…중진회동 겨냥 - 뉴스1",
-      "targetName": "정청래"
-    },
-    "3b487843373722f98b2de745c398d7b477b9e837ad8803b3ffaba346246d949b": {
-      "seenAt": "2026-11-26T13:01:15.520Z",
-      "title": "Trump Demands Lower Gas Prices From Oil Companies, Chides Chevron CEO - EnergyNow.com",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "5afb9a0ebec409b3d4c34fae90234f7c1d493927185b149296061d1495053849": {
       "seenAt": "2026-11-26T13:14:06.518Z",
       "title": "[여담야담] 판사들 집단행동 시작?..'5당 연대' 띄운 김민석 / SBS / #shorts - Howl.Link",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-11-29T10:01:16.703Z",
       "title": "이재명 대통령, 북악산서 출입기자단과 즉석 간담회 - www.kyongbuk.co.kr",
       "targetName": "이재명"
+    },
+    "8f7b70d2019af7dae6ea206c5b5f6cfe9a15254354dbb96d93190869cd4e2ec9": {
+      "seenAt": "2026-11-29T10:11:13.792Z",
+      "title": "與 152명 “계파 갈등 멈춰야”…‘당사자’ 김민석·정청래는 빠졌다 - 중앙일보",
+      "targetName": "김민석"
+    },
+    "393ffc8c566a8d64dc27f14176643e1957247d7cf3109ed2226c9fa934d597e0": {
+      "seenAt": "2026-11-29T10:11:14.553Z",
+      "title": "與 152명 “계파 갈등 멈춰야”…‘당사자’ 김민석·정청래는 빠졌다 - 중앙일보",
+      "targetName": "정청래"
+    },
+    "2ca3117628ade4a905c86e871c4795a115aaf6d69950c9f687c607899481dfcf": {
+      "seenAt": "2026-11-29T10:11:15.211Z",
+      "title": "조국혁신당 창당 1000일, 당명 변경 공식화…\"민주당과 경쟁할 것\" - 스트레이트뉴스",
+      "targetName": "조국"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "8f7b70d2019af7dae6ea206c5b5f6cfe9a15254354dbb96d93190869cd4e2ec9",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "與 152명 “계파 갈등 멈춰야”…‘당사자’ 김민석·정청래는 빠졌다 - 중앙일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IQ1dDNHFaWm4wOXpLLS1iUU5jeDBHSmRBRWYtMWZMUExzXy0tS0VuTzE4dTZCZ0s0MXFBTnkzYmJKN1htOWVZOVhZbEdULV9ETWcxZHh3?oc=5\" target=\"_blank\">與 152명 “계파 갈등 멈춰야”…‘당사자’ 김민석·정청래는 빠졌다</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중앙일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IQ1dDNHFaWm4wOXpLLS1iUU5jeDBHSmRBRWYtMWZMUExzXy0tS0VuTzE4dTZCZ0s0MXFBTnkzYmJKN1htOWVZOVhZbEdULV9ETWcxZHh3?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 09:25:46 GMT",
-        "source": "중앙일보",
-        "ageHours": 0.3
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "393ffc8c566a8d64dc27f14176643e1957247d7cf3109ed2226c9fa934d597e0",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "與 152명 “계파 갈등 멈춰야”…‘당사자’ 김민석·정청래는 빠졌다 - 중앙일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IQ1dDNHFaWm4wOXpLLS1iUU5jeDBHSmRBRWYtMWZMUExzXy0tS0VuTzE4dTZCZ0s0MXFBTnkzYmJKN1htOWVZOVhZbEdULV9ETWcxZHh3?oc=5\" target=\"_blank\">與 152명 “계파 갈등 멈춰야”…‘당사자’ 김민석·정청래는 빠졌다</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중앙일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IQ1dDNHFaWm4wOXpLLS1iUU5jeDBHSmRBRWYtMWZMUExzXy0tS0VuTzE4dTZCZ0s0MXFBTnkzYmJKN1htOWVZOVhZbEdULV9ETWcxZHh3?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 09:25:46 GMT",
-        "source": "중앙일보",
-        "ageHours": 0.3
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "2ca3117628ade4a905c86e871c4795a115aaf6d69950c9f687c607899481dfcf",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "조국혁신당 창당 1000일, 당명 변경 공식화…\"민주당과 경쟁할 것\" - 스트레이트뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFB2a0YxYzFPN2dMa2VrTUFBVTZ0cTZnQW9mX0tHbUx1dXNYYjNSUjA4YlJSYjhWN0RITDZKeTEzcDM1YWc5RlJKazRZYk9NSk5fTTQ4QjhBNVk4MHI0NHpTTEhfNWdqbVRHRnl0cXo1WVNrSUE?oc=5\" target=\"_blank\">조국혁신당 창당 1000일, 당명 변경 공식화…\"민주당과 경쟁할 것\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">스트레이트뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2a0YxYzFPN2dMa2VrTUFBVTZ0cTZnQW9mX0tHbUx1dXNYYjNSUjA4YlJSYjhWN0RITDZKeTEzcDM1YWc5RlJKazRZYk9NSk5fTTQ4QjhBNVk4MHI0NHpTTEhfNWdqbVRHRnl0cXo1WVNrSUE?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 08:59:45 GMT",
-        "source": "스트레이트뉴스",
-        "ageHours": 0.7
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "1491e5255165e348384bd9ee6e5530060ce1b701b113018ff089609e5f1259b7",
@@ -2629,13 +2581,109 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "f1976077ba4adfebbe63cc3b6028d1b90d22f451e2f4dd4773ea92aa87cf97d2",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "이재명 대통령 “공공기관 이전 원칙대로” - 제민일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XZ3NqTktBM0Y3UUlvUTJnNnhIUnFoUXBDSFFXZzZkS0lwcmtfNTNhTzRWeW12eXRiV0FDOEtySjgzREw0VU9CLW0yRFpEVWF1UHdodGsyQUZKZ3NRMTlZNWNEdUlxZHM?oc=5\" target=\"_blank\">이재명 대통령 “공공기관 이전 원칙대로”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">제민일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XZ3NqTktBM0Y3UUlvUTJnNnhIUnFoUXBDSFFXZzZkS0lwcmtfNTNhTzRWeW12eXRiV0FDOEtySjgzREw0VU9CLW0yRFpEVWF1UHdodGsyQUZKZ3NRMTlZNWNEdUlxZHM?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 08:55:53 GMT",
+        "source": "제민일보",
+        "ageHours": 1.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "b4f6e2e8d6387d18271cbc33a40f477d3dcd4c95a5575030e0092ec15cf96497",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈, 제명 불복 법정행 예고… 국힘 내홍 격화 계속되나 - 천지일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE10WHZPT19IcURwX1pvNzh2WkJjSnNCWE5wTFlUamFvSV9sZVVQSHI4cHdUclZORXpyWFRJTHhEeTNCaW80UjRjUm1OclFJVGRha1JSZHhYRG9MYUFfSkp3bDZTa1MxQUQ0X2c?oc=5\" target=\"_blank\">한동훈, 제명 불복 법정행 예고… 국힘 내홍 격화 계속되나</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">천지일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10WHZPT19IcURwX1pvNzh2WkJjSnNCWE5wTFlUamFvSV9sZVVQSHI4cHdUclZORXpyWFRJTHhEeTNCaW80UjRjUm1OclFJVGRha1JSZHhYRG9MYUFfSkp3bDZTa1MxQUQ0X2c?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 10:00:00 GMT",
+        "source": "천지일보",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "e1c22792a26f9f40cb0283918027eb3ddb70d67964b53ccf5378285c4e92dd45",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "“노무현 정신으로 쓸어내자” 민주당내 김민석 사퇴 집회…장성민 “반명의 정권교체론” - www.dt.co.kr",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zOFNuOEdSWmtCN2wzenMyS2VzX3RYN01NcEF5NUJFNlV5Z0FIT2JyczRYNzJWUldpSmZnUE9LWnB2b3RKT3ROVm1mMlJRQQ?oc=5\" target=\"_blank\">“노무현 정신으로 쓸어내자” 민주당내 김민석 사퇴 집회…장성민 “반명의 정권교체론”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.dt.co.kr</font>",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zOFNuOEdSWmtCN2wzenMyS2VzX3RYN01NcEF5NUJFNlV5Z0FIT2JyczRYNzJWUldpSmZnUE9LWnB2b3RKT3ROVm1mMlJRQQ?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 03:16:39 GMT",
+        "source": "www.dt.co.kr",
+        "ageHours": 6.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "677953014eaef94537fb0bbd9e43c0601be4d847cafaa35c66ad8a843c41619d",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "최민희 중징계에 장외 반발…답변 피한 김민석 - SBS 뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2S0lIVk1IeXB4U3Vna3RiUVMzQzZzOFFfbDRFVVNmb3BFODJkRl9mNE5XQ05KaG91cktCdGxkYnJQMms4Rnh3RUZDOUVOSGdHdFZvbFhudGNYc29KaFdtck80dmxhZ9IBZkFVX3lxTFB2S0lIVk1IeXB4U3Vna3RiUVMzQzZzOFFfbDRFVVNmb3BFODJkRl9mNE5XQ05KaG91cktCdGxkYnJQMms4Rnh3RUZDOUVOSGdHdFZvbFhudGNYc29KaFdtck80dmxhZw?oc=5\" target=\"_blank\">최민희 중징계에 장외 반발…답변 피한 김민석</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SBS 뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2S0lIVk1IeXB4U3Vna3RiUVMzQzZzOFFfbDRFVVNmb3BFODJkRl9mNE5XQ05KaG91cktCdGxkYnJQMms4Rnh3RUZDOUVOSGdHdFZvbFhudGNYc29KaFdtck80dmxhZ9IBZkFVX3lxTFB2S0lIVk1IeXB4U3Vna3RiUVMzQzZzOFFfbDRFVVNmb3BFODJkRl9mNE5XQ05KaG91cktCdGxkYnJQMms4Rnh3RUZDOUVOSGdHdFZvbFhudGNYc29KaFdtck80dmxhZw?oc=5",
+        "pubDate": "Sat, 28 Nov 2026 22:09:00 GMT",
+        "source": "SBS 뉴스",
+        "ageHours": 12
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "763df82067d9bd34a15d71ed1cf3a5086e5635d647d17bdbca4ecc0e605c2ebd",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "與의원 152명 \"하나 된 민주당으로 민생 전념\"…김민석·정청래는 불참 - 매일일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FbWJTampMdnpYUzRwaTk2a2dSdHM0NHNPR3QzeTdsbWlmcWNwcjl5R1hIRFN6Rm52VzJabVo1YWllUkNZaWZkSjRkOXQ5YnJOZEY4NGpjNFh5UEcwdC12ZG0tT2o?oc=5\" target=\"_blank\">與의원 152명 \"하나 된 민주당으로 민생 전념\"…김민석·정청래는 불참</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FbWJTampMdnpYUzRwaTk2a2dSdHM0NHNPR3QzeTdsbWlmcWNwcjl5R1hIRFN6Rm52VzJabVo1YWllUkNZaWZkSjRkOXQ5YnJOZEY4NGpjNFh5UEcwdC12ZG0tT2o?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 09:52:18 GMT",
+        "source": "매일일보",
+        "ageHours": 0.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "bb8f7624af8199d9c1673205a402a50c162543d161f409d39ac61ca274419c34",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Obsessive Trump Launches Wild Attack on Judge in Golf Course Feud - The Daily Beast",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQRnRsR09RLXJlU0xoUVUwWk12QmQ5djdYci1pZEljVWpLU1RCal9lTzNZOENpVmlOX1VOcnYzYkxRUGpUTGowNVRSZU9MZ2VYQU5ocjNTYXBjRmlfYS0yZDRERTJBMS1PQ0tRTmFiVG5fd1R2cnM4TXhtNWxDdkxJaGdxci1ic3dKSG9iZnBlT3g3bUlfRUJQY1Fadk9ENWNsVlJMcG9iOG03MVRyY2taNXRR?oc=5\" target=\"_blank\">Obsessive Trump Launches Wild Attack on Judge in Golf Course Feud</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Daily Beast</font>",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRnRsR09RLXJlU0xoUVUwWk12QmQ5djdYci1pZEljVWpLU1RCal9lTzNZOENpVmlOX1VOcnYzYkxRUGpUTGowNVRSZU9MZ2VYQU5ocjNTYXBjRmlfYS0yZDRERTJBMS1PQ0tRTmFiVG5fd1R2cnM4TXhtNWxDdkxJaGdxci1ic3dKSG9iZnBlT3g3bUlfRUJQY1Fadk9ENWNsVlJMcG9iOG03MVRyY2taNXRR?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 08:21:00 GMT",
+        "source": "The Daily Beast",
+        "ageHours": 1.8
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "286cb86dd9f9e46d69d187340efeaa56a4be8fe4c4b0a5a16958c534f2b7cc55",
-    "title": "이재명 대통령, 북악산서 출입기자단과 즉석 간담회 - www.kyongbuk.co.kr",
+    "postId": "2ca3117628ade4a905c86e871c4795a115aaf6d69950c9f687c607899481dfcf",
+    "title": "조국혁신당 창당 1000일, 당명 변경 공식화…\"민주당과 경쟁할 것\" - 스트레이트뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "46250198459",
-    "sentAt": "2026-11-29T10:01:16.367Z"
+    "runId": "46251037589",
+    "sentAt": "2026-11-29T10:11:14.873Z"
   }
 }
