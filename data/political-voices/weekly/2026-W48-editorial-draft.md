@@ -15718,3 +15718,29 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump says flooding at East Potomac golf course should push courts to allow renovations - NBC News
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump says flooding at East Potomac golf course should push courts to allow renovations
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMixgFBVV95cUxQOVRZcExvVkRXRjZEdHcwMVZLcUluYnFKTHh4aEFwMkI2TWtjSzRpY3h0MWV5WHI4U0M4Zm9VanNJZk1SanktQjA1X2tsajdlc3k3UzgwTzI5RFJkclU1SUs3R29UdGVZLXZFZElQUF93c0FhdjdKTEFveXEyVWc0UDVfbkRWQ1hoNUFXeFYtcGJPSzlJbktkME5Ka1BtdU1xeFA2bVdTNVc4ay1MU09BNVo0RG1iMTRUNXZjRWdJMC1EMXJHTVE?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Marjorie Taylor Greene Takes Jab at Trump Over AI Terminology, Invokes First Amendment: 'Need to Remind t - Benzinga
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Marjorie Taylor Greene Takes Jab at Trump Over AI Terminology, Invokes First Amendment: 'Need to Remind t
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQb1d6NG1PMjRGN0lMX2lIUTM4Y0QxR09tdE5CX3BrY1JJaXBWRU1BczBxekdPUDFUcDQzM0gyd1I4RmVheC1SbXVfT2hHalJ2aWd3UUpJMG5hb0V3M0FaMENXZTh3R3MxU09hWHBKdTdfNUtyY3NZSW5kYVphVHNXdEx0N2Q5dTZnN3VxWHRfZHQ5SGx5eXE0WkQ3SG9jM2lpTFdvaW5tUHgzcEVZRTM0cVRUUk1ZT1Jielo4VFd6LVZtdEw4WTYxa1ZXczFYTVpnMkE?oc=5)
+
+---
+

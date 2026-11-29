@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-29T03:31:13.039Z",
+  "lastCheckedAt": "2026-11-29T03:41:16.764Z",
   "seenPostIds": {
-    "a66795cdec371b43c135187cab7ee09e5972fd4ef59bafc500de4b01d4fdffec": {
-      "seenAt": "2026-11-26T05:21:14.016Z",
-      "title": "조국 [공공기관 이전 부지에 공공주택 짓자…-제2의 무상급식-으로] - 매일경제",
-      "targetName": "조국"
-    },
     "0fdaa00953c17aa0162dd256c59c7dc3e31ff1fd4b918a14cf4cb2153f1bc9de": {
       "seenAt": "2026-11-26T05:31:21.517Z",
       "title": "김민석 \"오세훈, 서울시정이 대권 준비 징검다리? 자성해야\" - MBC 뉴스",
@@ -2505,14 +2500,24 @@
       "seenAt": "2026-11-29T03:31:14.120Z",
       "title": "한동훈 징계 개입 의혹 확산…당 지도부 책임론으로 번져 - 국제뉴스",
       "targetName": "한동훈"
+    },
+    "f6c563f08ef74948368fbd256a458fa9400ec909912232b7fdcb3ab4fb570b11": {
+      "seenAt": "2026-11-29T03:41:18.421Z",
+      "title": "Trump says flooding at East Potomac golf course should push courts to allow renovations - NBC News",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "f794354615f890c66e716e95bb06f46e77344cdcec096d74fe26e02bcbe6b356": {
+      "seenAt": "2026-11-29T03:41:19.269Z",
+      "title": "Marjorie Taylor Greene Takes Jab at Trump Over AI Terminology, Invokes First Amendment: 'Need to Remind t - Benzinga",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "af92e3a13f39dce1df26aa47076d0b52bf52ed246aad7ddd2260f883cc1735ea",
-    "title": "한동훈 징계 개입 의혹 확산…당 지도부 책임론으로 번져 - 국제뉴스",
+    "postId": "f794354615f890c66e716e95bb06f46e77344cdcec096d74fe26e02bcbe6b356",
+    "title": "Marjorie Taylor Greene Takes Jab at Trump Over AI Terminology, Invokes First Amendment: 'Need to Remind t - Benzinga",
     "bot": "jongsuk_pol_bot",
-    "runId": "46220715600",
-    "sentAt": "2026-11-29T03:31:13.612Z"
+    "runId": "46221468795",
+    "sentAt": "2026-11-29T03:41:18.814Z"
   }
 }
