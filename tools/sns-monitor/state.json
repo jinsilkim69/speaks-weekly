@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-29T09:01:19.103Z",
+  "lastCheckedAt": "2026-11-29T09:11:22.621Z",
   "seenPostIds": {
-    "fc972ae686d1172bf1f44b039e75ebc2d5b7b9f5d3f39545a14adffe56c20c79": {
-      "seenAt": "2026-11-26T10:31:16.450Z",
-      "title": "How Trump has marked Thanksgiving by launching into Truth Social rant - The Independent",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "338abe9fe37df66cfc1c1ad71f0bfefbadaa8678ae838272d3783755b75aa450": {
-      "seenAt": "2026-11-26T10:51:22.600Z",
-      "title": "이재명 대통령 “SNS 폭언·욕설은 차단…지적은 수용” : 정치 - 재경일보",
-      "targetName": "이재명"
-    },
-    "821c97ee83683ba4baf7b5b754ebd2d337ba1cb39391302528aa141b846ac994": {
-      "seenAt": "2026-11-26T10:51:23.261Z",
-      "title": "전화 피한 정청래? - 채널A",
-      "targetName": "정청래"
-    },
     "e8bb2293b5d97d0a7bddca97efe129732f73511f6aca9fba3ced2eb8a08c9c3c": {
       "seenAt": "2026-11-26T10:51:23.930Z",
       "title": "이준석 “장동혁, 황교안의 길 가나”｜국민의힘 부정선거 논란·장외투쟁, 차기 총선 대패 경고 - 진주인터넷뉴스",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-11-29T09:01:21.531Z",
       "title": "What’s behind Trump’s post about Iraq? - Egypt Independent",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "72171f95eeb2766c6cb9d1f60d142eed07a3d2ae0192f643263136507a5c6895": {
+      "seenAt": "2026-11-29T09:11:24.239Z",
+      "title": "文 \"퇴행적 세력 여전히 강고…민주·조국혁신당 힘합쳐 정권 재창출\" - 조선일보",
+      "targetName": "조국"
+    },
+    "1f146ce6b0d6876ba68105408a03977370e585cbfc1900ae0e4026d5dd68bc7d": {
+      "seenAt": "2026-11-29T09:11:24.903Z",
+      "title": "문 전 대통령 “조국혁신당, 민주당과 연대 주저하지 않아야” - 채널A",
+      "targetName": "조국"
+    },
+    "612fb953025096a3fcf011c9440535b3fa78dc2df6b14f8a9c633c38f071b048": {
+      "seenAt": "2026-11-29T09:11:25.512Z",
+      "title": "창당 1000일 조국혁신당…문재인은 ‘연대와 통합’, 신장식은 ‘민주당과 경쟁’ - 주간경향",
+      "targetName": "조국"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "72171f95eeb2766c6cb9d1f60d142eed07a3d2ae0192f643263136507a5c6895",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "文 \"퇴행적 세력 여전히 강고…민주·조국혁신당 힘합쳐 정권 재창출\" - 조선일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQSjUxSkM2Y3FuWVo2bDRsVktZZGhROXhacVZ1aEVoNC1oZWczeWZNa0pLMk5RbzM2X2U3YWxaRXVSUWZ3RWxoc2ptWFI2eUZnUS1QeTFOTVFxMnBHRzM0aVZCM0VnUE51QWtkMzh0eW9WQzlxYVpvWDhKQXV1MzAwdl9SMlA5dw?oc=5\" target=\"_blank\">文 \"퇴행적 세력 여전히 강고…민주·조국혁신당 힘합쳐 정권 재창출\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">조선일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSjUxSkM2Y3FuWVo2bDRsVktZZGhROXhacVZ1aEVoNC1oZWczeWZNa0pLMk5RbzM2X2U3YWxaRXVSUWZ3RWxoc2ptWFI2eUZnUS1QeTFOTVFxMnBHRzM0aVZCM0VnUE51QWtkMzh0eW9WQzlxYVpvWDhKQXV1MzAwdl9SMlA5dw?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 08:43:00 GMT",
-        "source": "조선일보",
-        "ageHours": 0.1
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "1f146ce6b0d6876ba68105408a03977370e585cbfc1900ae0e4026d5dd68bc7d",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "문 전 대통령 “조국혁신당, 민주당과 연대 주저하지 않아야” - 채널A",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE5EWF83X0JYcFdaMmgwQ1FqQkRWLWhselhQeXEwVVdXVjZEN0RnSlZ3S3owTmhCYUcwd0hzbDBIaHYzUXBQc3lNZThJUnRaeDlRcEFVY3R4dThlSm5tUFHSAWNBVV95cUxNN0R1TF9uR3loY0ZDbVNTUXdqVkd4Q3Z5emlzWHZzUFFnSmN1bTBQVEdKMGNTTThKQmN3SUpYODlYNFQ5YjVMM0tmZnRUUEV0VDI1S3gxcHdmUGZ2SmJjdHo5UGM?oc=5\" target=\"_blank\">문 전 대통령 “조국혁신당, 민주당과 연대 주저하지 않아야”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">채널A</font>",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5EWF83X0JYcFdaMmgwQ1FqQkRWLWhselhQeXEwVVdXVjZEN0RnSlZ3S3owTmhCYUcwd0hzbDBIaHYzUXBQc3lNZThJUnRaeDlRcEFVY3R4dThlSm5tUFHSAWNBVV95cUxNN0R1TF9uR3loY0ZDbVNTUXdqVkd4Q3Z5emlzWHZzUFFnSmN1bTBQVEdKMGNTTThKQmN3SUpYODlYNFQ5YjVMM0tmZnRUUEV0VDI1S3gxcHdmUGZ2SmJjdHo5UGM?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 06:57:00 GMT",
-        "source": "채널A",
-        "ageHours": 1.9
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "612fb953025096a3fcf011c9440535b3fa78dc2df6b14f8a9c633c38f071b048",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "창당 1000일 조국혁신당…문재인은 ‘연대와 통합’, 신장식은 ‘민주당과 경쟁’ - 주간경향",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIRjhxZG8wMkE2RXEwSzlPSGVEQ2NFS1VnV0hSb1JheGpNV3pEUWR3NFZoYmhkbUZuSTVCdVFvNjdySFZ0TlExbnlQQU1oVmRPc216alloT0tlODRRU0E?oc=5\" target=\"_blank\">창당 1000일 조국혁신당…문재인은 ‘연대와 통합’, 신장식은 ‘민주당과 경쟁’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">주간경향</font>",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIRjhxZG8wMkE2RXEwSzlPSGVEQ2NFS1VnV0hSb1JheGpNV3pEUWR3NFZoYmhkbUZuSTVCdVFvNjdySFZ0TlExbnlQQU1oVmRPc216alloT0tlODRRU0E?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 08:56:00 GMT",
-        "source": "주간경향",
-        "ageHours": 0.1
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "bffb0cb988bffa3632149805880456c04b268a49761eff766dbd1b971b6c8691",
@@ -2597,13 +2549,141 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "dcd7957ae436dd332edfb8c7d7f3e17aa1bb69ce6cf324c194e859af7fec047a",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "[속보]이재명 대통령 “집값 폭락 땐 공공 매입 검토” - 한경매거진",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBYb3BFQ0lLTGtBMk5sVTZLdmdmZnFCbjBDRTlYYjMzU1dsNmoyd1A3bUhiRzNUaVpyZXowWkMxZWJ6MEl4UFFPTkt6dUk3SWRSc2RjUkJibHNqRzVGb2JvN3ZNTEVVaE1Ca2ttQw?oc=5\" target=\"_blank\">[속보]이재명 대통령 “집값 폭락 땐 공공 매입 검토”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한경매거진</font>",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYb3BFQ0lLTGtBMk5sVTZLdmdmZnFCbjBDRTlYYjMzU1dsNmoyd1A3bUhiRzNUaVpyZXowWkMxZWJ6MEl4UFFPTkt6dUk3SWRSc2RjUkJibHNqRzVGb2JvN3ZNTEVVaE1Ca2ttQw?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 08:20:00 GMT",
+        "source": "한경매거진",
+        "ageHours": 0.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "452529519bae8692845856b4279860866ff18a4a265cfd03dbbda3c10f7476ec",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "'조작제명 의혹' 법적대응 나서는 한동훈…당권파와 '전면전' 예고 - 연합뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pcEgzajBoUVdFaThWUzhOZFpzT1hVNGZrMFhGaml6ZzZJYXpxMXpJQkNLNDMzQnFYUW12VVg0TnhvRmgybUJaS21vMnVhbUUxMlU2V29Ock9Wc0d2R2pIZ9IBYEFVX3lxTE9pcEgzajBoUVdFaThWUzhOZFpzT1hVNGZrMFhGaml6ZzZJYXpxMXpJQkNLNDMzQnFYUW12VVg0TnhvRmgybUJaS21vMnVhbUUxMlU2V29Ock9Wc0d2R2pIZw?oc=5\" target=\"_blank\">'조작제명 의혹' 법적대응 나서는 한동훈…당권파와 '전면전' 예고</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pcEgzajBoUVdFaThWUzhOZFpzT1hVNGZrMFhGaml6ZzZJYXpxMXpJQkNLNDMzQnFYUW12VVg0TnhvRmgybUJaS21vMnVhbUUxMlU2V29Ock9Wc0d2R2pIZ9IBYEFVX3lxTE9pcEgzajBoUVdFaThWUzhOZFpzT1hVNGZrMFhGaml6ZzZJYXpxMXpJQkNLNDMzQnFYUW12VVg0TnhvRmgybUJaS21vMnVhbUUxMlU2V29Ock9Wc0d2R2pIZw?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 07:47:09 GMT",
+        "source": "연합뉴스",
+        "ageHours": 1.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "ebb55d18fe027a169fadce6fc904b6ec0de8d8aeb7081ad3316cb560d2ac5936",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈 \"제명 효력정지 가처분 신청…조작 숙청 바로잡겠다\" - 데일리메이커",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qbDlSdnA3TFZGaG44aHdmNEhUenNFZ2dzWU0weFpod05GQUpvWHR0SEtTTkVpODRvZWVHVEc2bWJBa0xhcE4wV3FEbVg3TERFVUpIWU41cS1kWWhfME0yeTc0QWZZZw?oc=5\" target=\"_blank\">한동훈 \"제명 효력정지 가처분 신청…조작 숙청 바로잡겠다\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">데일리메이커</font>",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qbDlSdnA3TFZGaG44aHdmNEhUenNFZ2dzWU0weFpod05GQUpvWHR0SEtTTkVpODRvZWVHVEc2bWJBa0xhcE4wV3FEbVg3TERFVUpIWU41cS1kWWhfME0yeTc0QWZZZw?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 09:05:59 GMT",
+        "source": "데일리메이커",
+        "ageHours": 0.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "5c5d1dbb2235ddc76303436cc6f3448a3715a71ee914362fb9862a925e6a0779",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "“노무현 정신으로 쓸어내자” 민주당내 김민석 사퇴 집회…장성민 “반명의 정권교체론” - www.dt.co.kr",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nZDZPZ01fYjVqZ0JtdTlkM3FPbGNVeTEwM2NfS1c1Q3JPSHhodVZ4dGpoZGozM2FweVhDcDVId0RzUmRKamUyR3BtSVp1aWgtTENUQ09BNVpnS3M?oc=5\" target=\"_blank\">“노무현 정신으로 쓸어내자” 민주당내 김민석 사퇴 집회…장성민 “반명의 정권교체론”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.dt.co.kr</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nZDZPZ01fYjVqZ0JtdTlkM3FPbGNVeTEwM2NfS1c1Q3JPSHhodVZ4dGpoZGozM2FweVhDcDVId0RzUmRKamUyR3BtSVp1aWgtTENUQ09BNVpnS3M?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 03:16:39 GMT",
+        "source": "www.dt.co.kr",
+        "ageHours": 5.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "9d53e111e90ace3041fb19e928fe5b715abae1eebab043c1cc13eda6bcde163c",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "여당 의원 152명 '당내 갈등 중단' 성명‥김민석·정청래는 불참 - MBC 뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE1WUEl4MGxlVEdxM3o4TDZlMUxqWUxxa05FMXJfS1liQUlrRXBKa3hJWVhMZU5DZk9jcTZDaUx0enQwd255Mmo5UFNYaW95ZWowX2l5NlprajB5OF9aMkxFdGhpSzUtWnFNd0F3R2VGYnNWdGMzQjItUdIBeEFVX3lxTE00aVZZaWI1NjdZY1VBLTdkc1RQcG9DZXV1NEpWVHBMeXBtdWZvX21OaWZPMnRlU0NESVR2c0k4YWZ0bEhXUXMyQ09JV1ZSTjd4SUJJNlJxbzR3SVFsTktsckRONGZTbFpyN1YzWDhpcWNOOGpNTHBGWA?oc=5\" target=\"_blank\">여당 의원 152명 '당내 갈등 중단' 성명‥김민석·정청래는 불참</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MBC 뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1WUEl4MGxlVEdxM3o4TDZlMUxqWUxxa05FMXJfS1liQUlrRXBKa3hJWVhMZU5DZk9jcTZDaUx0enQwd255Mmo5UFNYaW95ZWowX2l5NlprajB5OF9aMkxFdGhpSzUtWnFNd0F3R2VGYnNWdGMzQjItUdIBeEFVX3lxTE00aVZZaWI1NjdZY1VBLTdkc1RQcG9DZXV1NEpWVHBMeXBtdWZvX21OaWZPMnRlU0NESVR2c0k4YWZ0bEhXUXMyQ09JV1ZSTjd4SUJJNlJxbzR3SVFsTktsckRONGZTbFpyN1YzWDhpcWNOOGpNTHBGWA?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 06:27:08 GMT",
+        "source": "MBC 뉴스",
+        "ageHours": 2.7
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "391112f935610ab40ab1271f036076c457360db1ff8a510996146afab538b214",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "\"이재명 날 버린다? 그럼 나도\"끈 떨어진 김민석 결심 굳혀...?! [주말 몰아보기] - 펜앤마이크",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE5MMHoxTDZERzFZWXhhN1o2dm56V1B1UWt5dVBMMGxoTFFvcnBIbHNzOW5HZ19rSFlkR0FtaUMzLTlHbVcxZDJxUGg5Nk05MlZSa0F0UjBZYlNNNXQzMkl1d0ZWbGM0QzZtYjFR0gFvQVVfeXFMTjhNaDJyMTYzekdkanhqNFVqbWw0SVk4ZEhLLThOVEdac283TmUwaEU4WjZHbWtnZGloaVdvbXBaTmxzeVdlUG9sU1ZvLWM0M1dmdHBwWlJEb0YyM0JTMnpGQU9FQlR6My02Q0NnN3VN?oc=5\" target=\"_blank\">\"이재명 날 버린다? 그럼 나도\"끈 떨어진 김민석 결심 굳혀...?! [주말 몰아보기]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">펜앤마이크</font>",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MMHoxTDZERzFZWXhhN1o2dm56V1B1UWt5dVBMMGxoTFFvcnBIbHNzOW5HZ19rSFlkR0FtaUMzLTlHbVcxZDJxUGg5Nk05MlZSa0F0UjBZYlNNNXQzMkl1d0ZWbGM0QzZtYjFR0gFvQVVfeXFMTjhNaDJyMTYzekdkanhqNFVqbWw0SVk4ZEhLLThOVEdac283TmUwaEU4WjZHbWtnZGloaVdvbXBaTmxzeVdlUG9sU1ZvLWM0M1dmdHBwWlJEb0YyM0JTMnpGQU9FQlR6My02Q0NnN3VN?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 04:00:00 GMT",
+        "source": "펜앤마이크",
+        "ageHours": 5.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "372a611acae63bbf786923b5b75c3d84ecd71907d705068f16988172596c2c66",
+        "targetId": "shin_jangsik",
+        "targetName": "신장식",
+        "targetTitle": "조국혁신당 원내대변인",
+        "title": "혁신당 신장식 “차기 총선서 민주당과 경쟁…‘반개혁 지역구’에 후보 낼 것” - KBS 뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Dczl1RTY0OVR2eWxjRkRPSl9BVE8yN241eGQ1d0xQc0tPNzk1eFhwdlY0ZWlUVXRSYlpFQ2duM3hlRjBGcmZTZTRSZUVxeGxiTzZmckJsYkZDVjQ?oc=5\" target=\"_blank\">혁신당 신장식 “차기 총선서 민주당과 경쟁…‘반개혁 지역구’에 후보 낼 것”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBS 뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Dczl1RTY0OVR2eWxjRkRPSl9BVE8yN241eGQ1d0xQc0tPNzk1eFhwdlY0ZWlUVXRSYlpFQ2duM3hlRjBGcmZTZTRSZUVxeGxiTzZmckJsYkZDVjQ?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 08:50:00 GMT",
+        "source": "KBS 뉴스",
+        "ageHours": 0.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "ec552e9adb90bb8bf4898df1a2673bc5064861a5edfea045ee751ca5c31e7109",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump calls flooding of Washington golf course act of God, urges judge to allow disputed renovation - A News",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSkRTWGFiY3I1TmVTRGVuTjhkYllWVjhqc3VMc19ZRlIzM2FYODRISmd2cWdUVlBVRm9tckEwSzZhYXV1ejg2aXBFaUZ5aGg3R09IckpHS055OWxZcEVPN1hScEx4TER2WTJBUzcyRHlFNWlaR20ydWJkSVNpVU9DcWlBSzlZMjE3RXh4bU5RUUNpWWJxY0g3RlpWVm5xOVZNVFFmY2UyMHYtT3l5SEtrSVZ3X1N3cUcwd2IyUnJGZ1dLdjlQN0I0TmE1SmlEdzNyS0JvVUZMYw?oc=5\" target=\"_blank\">Trump calls flooding of Washington golf course act of God, urges judge to allow disputed renovation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">A News</font>",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSkRTWGFiY3I1TmVTRGVuTjhkYllWVjhqc3VMc19ZRlIzM2FYODRISmd2cWdUVlBVRm9tckEwSzZhYXV1ejg2aXBFaUZ5aGg3R09IckpHS055OWxZcEVPN1hScEx4TER2WTJBUzcyRHlFNWlaR20ydWJkSVNpVU9DcWlBSzlZMjE3RXh4bU5RUUNpWWJxY0g3RlpWVm5xOVZNVFFmY2UyMHYtT3l5SEtrSVZ3X1N3cUcwd2IyUnJGZ1dLdjlQN0I0TmE1SmlEdzNyS0JvVUZMYw?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 08:56:28 GMT",
+        "source": "A News",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "5af5e2c8b6de08d7094d1cd2cfeca2036b15ed63c4068a0e9811ee6809d5bd87",
-    "title": "What’s behind Trump’s post about Iraq? - Egypt Independent",
+    "postId": "612fb953025096a3fcf011c9440535b3fa78dc2df6b14f8a9c633c38f071b048",
+    "title": "창당 1000일 조국혁신당…문재인은 ‘연대와 통합’, 신장식은 ‘민주당과 경쟁’ - 주간경향",
     "bot": "jongsuk_pol_bot",
-    "runId": "46245303788",
-    "sentAt": "2026-11-29T09:01:21.195Z"
+    "runId": "46246123218",
+    "sentAt": "2026-11-29T09:11:25.189Z"
   }
 }
