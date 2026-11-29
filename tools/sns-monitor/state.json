@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-29T15:21:15.363Z",
+  "lastCheckedAt": "2026-11-29T15:31:24.742Z",
   "seenPostIds": {
-    "071304b7f55084975ac945ec6cb943520c23db04a21e28e8e196f2370331bda8": {
-      "seenAt": "2026-11-26T20:21:14.658Z",
-      "title": "Trump alleges ‘fake’ economic figures released before US midterms but doesn’t provide evidence - The Guardian",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "125832e5a7691ec781b2e1185d7606217d5a158d6877ce257d182b9764e9f212": {
-      "seenAt": "2026-11-26T20:31:19.946Z",
-      "title": "이재호 인천 연수구청장, 송영길 의원에 공개 사과 요구…송도 테마파크 개발 갈등 확산 - 에너지경제신문",
-      "targetName": "송영길"
-    },
     "b22e4a36b8da32a51047b9c7acc5adc64f6e6bdb62697acab936136bf3214390": {
       "seenAt": "2026-11-26T20:31:20.535Z",
       "title": "Trump unloads on critics in wide-ranging Thanksgiving Day rant - The Hill",
@@ -2510,14 +2500,24 @@
       "seenAt": "2026-11-29T15:21:17.597Z",
       "title": "Trump doubles down on Reflecting Pool vandalism claims without providing evidence - ABC News - Breaking News, Latest News and Videos",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "7bafe61005d0a8f696cef62bad9ee371a60fab4ff75f4c56b4e7588f11b70feb": {
+      "seenAt": "2026-11-29T15:31:26.842Z",
+      "title": "한동훈, 복당 위해 법정 간다…“제명 무효 소송 낼 것” - 중앙일보",
+      "targetName": "한동훈"
+    },
+    "f49fe8fb4b814d93b239d6efee07d407215a8919ad95b902305aad4bb45ad72f": {
+      "seenAt": "2026-11-29T15:31:27.628Z",
+      "title": "여당 161명 중 152명 “분열 멈춰야” 성명…김민석·정청래는 빠졌다 - 중앙일보",
+      "targetName": "김민석"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "68beeb756f51ee5fe66a6a2a0c99200ccd990d1aa6876bb7d24eeb78c1263e8f",
-    "title": "Trump doubles down on Reflecting Pool vandalism claims without providing evidence - ABC News - Breaking News, Latest News and Videos",
+    "postId": "f49fe8fb4b814d93b239d6efee07d407215a8919ad95b902305aad4bb45ad72f",
+    "title": "여당 161명 중 152명 “분열 멈춰야” 성명…김민석·정청래는 빠졌다 - 중앙일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "46277912779",
-    "sentAt": "2026-11-29T15:21:17.202Z"
+    "runId": "46278841826",
+    "sentAt": "2026-11-29T15:31:27.252Z"
   }
 }
