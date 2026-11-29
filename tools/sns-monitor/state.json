@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-29T16:21:13.624Z",
+  "lastCheckedAt": "2026-11-29T16:31:13.678Z",
   "seenPostIds": {
-    "198df20951e04bc0c5918d278a61c7e0ffb80a16a945cdbbbfa61e33a278be5b": {
-      "seenAt": "2026-11-26T21:41:25.585Z",
-      "title": "이재호 구청장 “토양정화 먼저”… 송영길의원 송도 부영부지 활용 구상 비판 - THE인천​",
-      "targetName": "송영길"
-    },
-    "c37cb82003ef2e20359c97243fbe5a0749480faaf74c0cb7da9a8fed99f668d5": {
-      "seenAt": "2026-11-26T22:31:14.539Z",
-      "title": "[뉴스 즉설]다른 문 찾는 한동훈, '배수의 진' 친 장동혁…'장·한 대전' 새 국면 - 대전일보",
-      "targetName": "한동훈"
-    },
-    "0fe3b54be068d3fd492520106ca124bd56931b4ea7daad2384dfaa73003c02f5": {
-      "seenAt": "2026-11-26T22:31:15.137Z",
-      "title": "이재호 인천 연수구청장, 송영길 의원에 공개 사과 요구…송도 테마파크 개발 갈등 확산 - 에너지경제신문",
-      "targetName": "송영길"
-    },
     "5e27ea7cf0d6dcb30a0e352b09960e8bad61e4045d90961283afbcdf6c7df181": {
       "seenAt": "2026-11-26T23:11:15.192Z",
       "title": "개혁신당 천하람 원내대표, 개정 형사소송법 제정 과정 \"결코 옳지 않았다\" 비판 - 한국사회복지저널",
@@ -2515,31 +2500,19 @@
       "seenAt": "2026-11-29T16:21:16.461Z",
       "title": "신장식, 조국혁신당 ‘제2창당’ 선언…“분열된 진영 다시 하나로, 민주당과 경쟁” - 엔디엔뉴스",
       "targetName": "조국"
+    },
+    "856ee0aba12e098d0335e78c04df3efd5a3a92e85152ccf03a7fc6685b312d81": {
+      "seenAt": "2026-11-29T16:31:15.201Z",
+      "title": "Trump roasted after losing it over Fox News for not calling AI his favored ‘SI’ - The Independent",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "856ee0aba12e098d0335e78c04df3efd5a3a92e85152ccf03a7fc6685b312d81",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Trump roasted after losing it over Fox News for not calling AI his favored ‘SI’ - The Independent",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQVURJVzV6TVVsSU53RFBzNUNFWmdhOHA0VmtSVHBlZGlkSl9YMWdlYXJNeDB1NFYzbFJLN0hCM0ktcWdDNjlEVGpGR0h5dEVfNGt4bU1DWUtUTmk5Tm5DRFh6RFp5QVljSFM3YW1GWXk0WWh1aGxCbG1MLXFOaDhndDM2WlpHY1ZfeUtzQk1YeUVwcjNxLUlqUjUtR0U4UVFvRFFDS0xocDFyVXluS3I2b1Nn?oc=5\" target=\"_blank\">Trump roasted after losing it over Fox News for not calling AI his favored ‘SI’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Independent</font>",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVURJVzV6TVVsSU53RFBzNUNFWmdhOHA0VmtSVHBlZGlkSl9YMWdlYXJNeDB1NFYzbFJLN0hCM0ktcWdDNjlEVGpGR0h5dEVfNGt4bU1DWUtUTmk5Tm5DRFh6RFp5QVljSFM3YW1GWXk0WWh1aGxCbG1MLXFOaDhndDM2WlpHY1ZfeUtzQk1YeUVwcjNxLUlqUjUtR0U4UVFvRFFDS0xocDFyVXluS3I2b1Nn?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 15:48:00 GMT",
-        "source": "The Independent",
-        "ageHours": 0.6
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "ec7d864f338065f2d3e17c06d6b99dd0359ebe3c29418800bd250b3ac8cb9348",
-    "title": "신장식, 조국혁신당 ‘제2창당’ 선언…“분열된 진영 다시 하나로, 민주당과 경쟁” - 엔디엔뉴스",
+    "postId": "856ee0aba12e098d0335e78c04df3efd5a3a92e85152ccf03a7fc6685b312d81",
+    "title": "Trump roasted after losing it over Fox News for not calling AI his favored ‘SI’ - The Independent",
     "bot": "jongsuk_pol_bot",
-    "runId": "46283505796",
-    "sentAt": "2026-11-29T16:21:16.088Z"
+    "runId": "46284441764",
+    "sentAt": "2026-11-29T16:31:14.480Z"
   }
 }
