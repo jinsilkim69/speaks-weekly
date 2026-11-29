@@ -16381,3 +16381,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 민주당 의원 152명 “내부 갈등 안 돼”… 김민석·정청래 참여 안 해 - 산경일보
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 민주당 의원 152명 “내부 갈등 안 돼”… 김민석·정청래 참여 안 해
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMicEFVX3lxTE5ybU1ad1NSNnkzQXhld3R3czJPOWNXd3pyRkhzV0VLMTBGbjFrbWdtcHR6aGJvdnZlWDdQcGdFQ0szLU8zdTZpSWxNLWNkQlVxWi02c2F4VlMzdUgzbDZ0dlh6RWN4d0xRZVpNRGREMFQ?oc=5)
+
+---
+
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** 신장식 혁신당, 4대 혁신 통해 발돋움…민주·진보 진영 구하겠다 - 아주경제
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 신장식 혁신당, 4대 혁신 통해 발돋움…민주·진보 진영 구하겠다
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlbFF0VlB1b1gzaTRyWXI5bkN6dGxiZ0lrYXVnQTZNaXdXN0ZXSk5BdzI2dDg1d1ZBQWhNVlZWaTBvRklTUXV5Y2xWbk1RLTYyYlVHQmxqb1hTQdIBWEFVX3lxTE1TM2g2MVFMZ1R0amp5ZGYydFpnTEh2UjQzYzVNbXZvemdpYlhmbDZqY3hrQlJ2ZWVlZjUwXzJOQW5UN3RsQW1XZ2lyUFBhbWZGTTRhVHQyUVo?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령, 이용철 법무부장관 임명안 재가 - 법률신문
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령, 이용철 법무부장관 임명안 재가
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE51NFFqZXZrR3VQVm5SeU5USXRJbkJUQUxhUjlQejJILVhSVFVVLTh0ZFJfTU1DbUxZOFRCQm9udWEtNDVNMS1YNnZVUnpnREFsRUhzRjY2eXc2aXc1Ym52UUJtZmZpVGNtMzZlaTlR0gFyQVVfeXFMTjVQZFp6UVY5dGU2RUpWQkJaWDg0cFFicGlGSm1QeTFnajc5WlYwTVZ0Z0dHNXgyOWdkYVE3RWFjTWNOcmFxNmM0TENzV2t6V2dwTGVCTXlncHBYTVdYRGhsdjNDejhVOE9ud2l0anZVcFZn?oc=5)
+
+---
+

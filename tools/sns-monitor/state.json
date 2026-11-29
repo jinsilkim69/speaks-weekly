@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-29T07:41:17.158Z",
+  "lastCheckedAt": "2026-11-29T07:51:13.553Z",
   "seenPostIds": {
-    "715b94e489c23f85cd40669feee28492f2e0b09ab44ec19618aa3344d3c44d93": {
-      "seenAt": "2026-11-26T08:31:19.417Z",
-      "title": "송영길-정청래 '난타전'의 역사...오늘 만찬 참석자는? [앵커리포트] - YTN",
-      "targetName": "송영길"
-    },
-    "535521496a42497bd05a373dc3209ab4e54628b044f4b86cfd0ea81523f81f35": {
-      "seenAt": "2026-11-26T08:41:15.713Z",
-      "title": "‘日입국 거부’ 조국, 다음 달 7일 독도 재방문 - 헤럴드경제",
-      "targetName": "조국"
-    },
-    "883565fa0017571b6d66d72147a34d580a84675ceb2282cab5a7d8d5da7afa07": {
-      "seenAt": "2026-11-26T08:41:16.327Z",
-      "title": "국민의힘, 오는 30일 의원총회 개최…‘한동훈 조작징계’ 의혹 파장 - 시사저널",
-      "targetName": "한동훈"
-    },
     "6358e76f204dc3eaf1d27ed03d24ee2e120a0ee241c3342d845ed9cfa780643c": {
       "seenAt": "2026-11-26T08:41:16.946Z",
       "title": "송영길 “李, 鄭 억울함 청취” 정청래 “분수 알아라” - 세계일보",
@@ -2515,47 +2500,126 @@
       "seenAt": "2026-11-29T07:41:19.820Z",
       "title": "열 달 참은 한동훈의 선전포고... \"법원 판단 구하겠다\" - OhmyNews",
       "targetName": "한동훈"
+    },
+    "2796c344bd7f2c941d162d1118586c91f98004ef8ddbdb20ca0f2d9b6c394a46": {
+      "seenAt": "2026-11-29T07:51:14.665Z",
+      "title": "민주당 의원 152명 “내부 갈등 안 돼”… 김민석·정청래 참여 안 해 - 산경일보",
+      "targetName": "정청래"
+    },
+    "845a6289a2fb8aa86df9a6252454038725c4cdf0968f7b54dae128a1e9840ab2": {
+      "seenAt": "2026-11-29T07:51:15.356Z",
+      "title": "신장식 혁신당, 4대 혁신 통해 발돋움…민주·진보 진영 구하겠다 - 아주경제",
+      "targetName": "신장식"
+    },
+    "595174480b9e82783f6e15813b97a8676d135c1a769432739e5a2111ba444c00": {
+      "seenAt": "2026-11-29T07:51:16.006Z",
+      "title": "이재명 대통령, 이용철 법무부장관 임명안 재가 - 법률신문",
+      "targetName": "이재명"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "2796c344bd7f2c941d162d1118586c91f98004ef8ddbdb20ca0f2d9b6c394a46",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "민주당 의원 152명 “내부 갈등 안 돼”… 김민석·정청래 참여 안 해 - 산경일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5ybU1ad1NSNnkzQXhld3R3czJPOWNXd3pyRkhzV0VLMTBGbjFrbWdtcHR6aGJvdnZlWDdQcGdFQ0szLU8zdTZpSWxNLWNkQlVxWi02c2F4VlMzdUgzbDZ0dlh6RWN4d0xRZVpNRGREMFQ?oc=5\" target=\"_blank\">민주당 의원 152명 “내부 갈등 안 돼”… 김민석·정청래 참여 안 해</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">산경일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ybU1ad1NSNnkzQXhld3R3czJPOWNXd3pyRkhzV0VLMTBGbjFrbWdtcHR6aGJvdnZlWDdQcGdFQ0szLU8zdTZpSWxNLWNkQlVxWi02c2F4VlMzdUgzbDZ0dlh6RWN4d0xRZVpNRGREMFQ?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 07:21:43 GMT",
-        "source": "산경일보",
-        "ageHours": 0.3
+        "id": "0cb3b819f9cc8d33d3aaa83b2e4927bb4c3d2db595837bc7f27864bb2c27d86c",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "[속보]한동훈 \"국힘 당원게시판 가입한 적도 없고 글 쓴 적도 없다\" - 머니투데이 - 머니투데이",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1qbW52SG5kQ0pyci10d0NqMTlNNlBwWFZkNVBzeXl1U3RqWVJ1cVprbVdQblNFWWFJT3RKSUtEWUktWG50S0xlOExYSDBYckt2c3E0d19zMGNmdUwtYjFGQmw3TVpBTkJHV2lXd9IBckFVX3lxTFA1Z25ITDB2NHllM1ZDZjh6MkhZNXVRYU9wTVZBREc0NWlYX0tJbTBGZ1RVSHJEck9DS2RFNFpNU0NOS3YxLW1vUWxtTEppeEkyczdhZy1UeW9RSFFvaGUwQXhLZGl2REJnVVIzV3JDWUkyUQ?oc=5\" target=\"_blank\">[속보]한동훈 \"국힘 당원게시판 가입한 적도 없고 글 쓴 적도 없다\" - 머니투데이</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">머니투데이</font>",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qbW52SG5kQ0pyci10d0NqMTlNNlBwWFZkNVBzeXl1U3RqWVJ1cVprbVdQblNFWWFJT3RKSUtEWUktWG50S0xlOExYSDBYckt2c3E0d19zMGNmdUwtYjFGQmw3TVpBTkJHV2lXd9IBckFVX3lxTFA1Z25ITDB2NHllM1ZDZjh6MkhZNXVRYU9wTVZBREc0NWlYX0tJbTBGZ1RVSHJEck9DS2RFNFpNU0NOS3YxLW1vUWxtTEppeEkyczdhZy1UeW9RSFFvaGUwQXhLZGl2REJnVVIzV3JDWUkyUQ?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 05:29:13 GMT",
+        "source": "머니투데이",
+        "ageHours": 2.4
       },
       "delivered": [],
       "archived": false
     },
     {
       "post": {
-        "id": "845a6289a2fb8aa86df9a6252454038725c4cdf0968f7b54dae128a1e9840ab2",
+        "id": "c4d09c8d8e62b489e8dd4e0e8f847fcd674ebabbda95cc829f4c0d8b2bcc1b43",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "민주당 의원 152명 “당내 갈등 딛고 민생 대전환 해야”…정청래는 불참 - KBS 뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE85UW5CNU1sZGxQMmhpTUMxWUlteG12aGF2UF9KdjBjc2xDR1lTMVhBa0xCNmtGZDZNckhNZFFsNzNNUjAyb2NDR0F2TzNWTHBaTjl6SnlEeTBJZFpnUjdpOThxcjFaUQ?oc=5\" target=\"_blank\">민주당 의원 152명 “당내 갈등 딛고 민생 대전환 해야”…정청래는 불참</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBS 뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85UW5CNU1sZGxQMmhpTUMxWUlteG12aGF2UF9KdjBjc2xDR1lTMVhBa0xCNmtGZDZNckhNZFFsNzNNUjAyb2NDR0F2TzNWTHBaTjl6SnlEeTBJZFpnUjdpOThxcjFaUQ?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 06:18:00 GMT",
+        "source": "KBS 뉴스",
+        "ageHours": 1.6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "6e35cc3d3cf051036b74fff55fc059920a72ff774844c44ff6bea05a59bb0cc0",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "[포토] 조국혁신당 창당 1,000일, 인사말하는 조국 전 대표 - 뉴데일리",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE1EYk1XNld2eDdhSEh3NzB4VUg2cC1fV1dUX0k0WWM1SDMtdEQ5VHhNN3lZcUxfWDNCNDRmSG52TGQ3YklIeU1McE9uTi1ORVlaZTVDQVNld3JfeERUWjJuLVkzS1Z2bTlieXE0MzZDSW1PRHJLQmItWFNmVdIBgAFBVV95cUxON2pSV0MyNkhkLVpXNE9xNUI3c3FwR0NLa0FpQVpXRVNUVk55TzdNcUhoNmlPZWFPSDRyU3RuUUxFMURNX1BSQ1I5UWY0dFNQcVlqcFZjV3M3VVkxcnVPdzFmY0dsZXV3WE5OYTRtTkxpanc5ZnVpLVp6Z2ZkVEtTSw?oc=5\" target=\"_blank\">[포토] 조국혁신당 창당 1,000일, 인사말하는 조국 전 대표</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴데일리</font>",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1EYk1XNld2eDdhSEh3NzB4VUg2cC1fV1dUX0k0WWM1SDMtdEQ5VHhNN3lZcUxfWDNCNDRmSG52TGQ3YklIeU1McE9uTi1ORVlaZTVDQVNld3JfeERUWjJuLVkzS1Z2bTlieXE0MzZDSW1PRHJLQmItWFNmVdIBgAFBVV95cUxON2pSV0MyNkhkLVpXNE9xNUI3c3FwR0NLa0FpQVpXRVNUVk55TzdNcUhoNmlPZWFPSDRyU3RuUUxFMURNX1BSQ1I5UWY0dFNQcVlqcFZjV3M3VVkxcnVPdzFmY0dsZXV3WE5OYTRtTkxpanc5ZnVpLVp6Z2ZkVEtTSw?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 06:52:00 GMT",
+        "source": "뉴데일리",
+        "ageHours": 1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "180d7cb5b3a89caa972052aee8d9053b84576b2cb58850a8deddbe40b3a93fac",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국혁신당 “조희대는 법복귀족의 민주공화국 침탈, 엘리트 법관의 정권 찬탈 시도한 것” 맹비난 [현장영상] - 채널A",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZY19RNVJyTU5jRThmbzZBSzE2c0F4dURmejZfMV9jYjVJOTRzWUMwXzdEZEFsaS1zQUhzcXlLVndQTjU2Y3NYLXdiemFnTUNNeXdoSkhySGE0eU04blHSAWNBVV95cUxNSnZYTDdfVS1ER0xkX3VkdUd4QThhdWkxS3BqUEloVlN5dmN2N1pqWW9EOEk3R1p4M3I3YU80ZkxtbVk0UHJvdGNuLWEwTGstOFhvcVZ4Y3NvbnRrbEhMcDF3c0U?oc=5\" target=\"_blank\">조국혁신당 “조희대는 법복귀족의 민주공화국 침탈, 엘리트 법관의 정권 찬탈 시도한 것” 맹비난 [현장영상]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">채널A</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZY19RNVJyTU5jRThmbzZBSzE2c0F4dURmejZfMV9jYjVJOTRzWUMwXzdEZEFsaS1zQUhzcXlLVndQTjU2Y3NYLXdiemFnTUNNeXdoSkhySGE0eU04blHSAWNBVV95cUxNSnZYTDdfVS1ER0xkX3VkdUd4QThhdWkxS3BqUEloVlN5dmN2N1pqWW9EOEk3R1p4M3I3YU80ZkxtbVk0UHJvdGNuLWEwTGstOFhvcVZ4Y3NvbnRrbEhMcDF3c0U?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 06:38:00 GMT",
+        "source": "채널A",
+        "ageHours": 1.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "b48b3159eae97b62500fe934871914ffb6cc4c132577d38116f8ff3ee4687e55",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국 李 정부 성공·정권 재창출 이어가야…민생·복지 대연합 제시 - 아주경제",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kRUJEX3M0T095bF83cnJ1M2M3LWhEYWxNR01qSU5FNHRQc0JPX0hkdTV4ZGVNcXNRdEVzYXVDZ1g0ZE1Gc0ZCZ3ZCRU03ZkpNcXFVY0RtVHF4Z9IBWEFVX3lxTFAtbEg3bGJkUXNjOXJlMnk1RVU4Z1F6UWlCeDFyeFh6R09UMTFQUWJVQmd6UXZfZDVvT2dFXzI2V2VlX2h0NjFGQXZneW1vWThiempXMHB1MWI?oc=5\" target=\"_blank\">조국 李 정부 성공·정권 재창출 이어가야…민생·복지 대연합 제시</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">아주경제</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kRUJEX3M0T095bF83cnJ1M2M3LWhEYWxNR01qSU5FNHRQc0JPX0hkdTV4ZGVNcXNRdEVzYXVDZ1g0ZE1Gc0ZCZ3ZCRU03ZkpNcXFVY0RtVHF4Z9IBWEFVX3lxTFAtbEg3bGJkUXNjOXJlMnk1RVU4Z1F6UWlCeDFyeFh6R09UMTFQUWJVQmd6UXZfZDVvT2dFXzI2V2VlX2h0NjFGQXZneW1vWThiempXMHB1MWI?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 06:59:11 GMT",
+        "source": "아주경제",
+        "ageHours": 0.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "7d6f6085cb25510b04e30340be0f9ac9b7cab448f8e7e2b2006fa4d15da2b3d0",
         "targetId": "shin_jangsik",
         "targetName": "신장식",
         "targetTitle": "조국혁신당 원내대변인",
-        "title": "신장식 혁신당, 4대 혁신 통해 발돋움…민주·진보 진영 구하겠다 - 아주경제",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlbFF0VlB1b1gzaTRyWXI5bkN6dGxiZ0lrYXVnQTZNaXdXN0ZXSk5BdzI2dDg1d1ZBQWhNVlZWaTBvRklTUXV5Y2xWbk1RLTYyYlVHQmxqb1hTQdIBWEFVX3lxTE1TM2g2MVFMZ1R0amp5ZGYydFpnTEh2UjQzYzVNbXZvemdpYlhmbDZqY3hrQlJ2ZWVlZjUwXzJOQW5UN3RsQW1XZ2lyUFBhbWZGTTRhVHQyUVo?oc=5\" target=\"_blank\">신장식 혁신당, 4대 혁신 통해 발돋움…민주·진보 진영 구하겠다</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">아주경제</font>",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlbFF0VlB1b1gzaTRyWXI5bkN6dGxiZ0lrYXVnQTZNaXdXN0ZXSk5BdzI2dDg1d1ZBQWhNVlZWaTBvRklTUXV5Y2xWbk1RLTYyYlVHQmxqb1hTQdIBWEFVX3lxTE1TM2g2MVFMZ1R0amp5ZGYydFpnTEh2UjQzYzVNbXZvemdpYlhmbDZqY3hrQlJ2ZWVlZjUwXzJOQW5UN3RsQW1XZ2lyUFBhbWZGTTRhVHQyUVo?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 07:33:25 GMT",
-        "source": "아주경제",
-        "ageHours": 0.1
+        "title": "[포토] 조국혁신당 창당 1,000일, 인사말하는 신장식 당대표 - 뉴데일리",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE1OcHJ1aHBEMTBEeXowd0poaThjenpCaU9yV0wzLTVvcksyQmY0ZjNBTnZBX1dVM0t5NV9vN1pTX2lNSDhqWmxHa0hVeFFJNkRHdnktb3FXSkUzaXVhVWFScHVEQW5Uel90NmZBdnAydlhlSVVycmUzT2Y0NNIBgAFBVV95cUxNeFROYmNDRlU2RVN3a1RZNWZfSTZkVzMxSHM4Q0UxWTdfRnRxU0FGSm1wbk9TblZaS1V2SXBhNVhYTHNpTTBIc1NZSjdDXzBLb0dCc0pRRllDVmR6Rk91S2RLNFI2dk5XNGJmeXdfYmdMRGhWRTYxVDZJSlRxdFFvaw?oc=5\" target=\"_blank\">[포토] 조국혁신당 창당 1,000일, 인사말하는 신장식 당대표</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴데일리</font>",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1OcHJ1aHBEMTBEeXowd0poaThjenpCaU9yV0wzLTVvcksyQmY0ZjNBTnZBX1dVM0t5NV9vN1pTX2lNSDhqWmxHa0hVeFFJNkRHdnktb3FXSkUzaXVhVWFScHVEQW5Uel90NmZBdnAydlhlSVVycmUzT2Y0NNIBgAFBVV95cUxNeFROYmNDRlU2RVN3a1RZNWZfSTZkVzMxSHM4Q0UxWTdfRnRxU0FGSm1wbk9TblZaS1V2SXBhNVhYTHNpTTBIc1NZSjdDXzBLb0dCc0pRRllDVmR6Rk91S2RLNFI2dk5XNGJmeXdfYmdMRGhWRTYxVDZJSlRxdFFvaw?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 06:51:00 GMT",
+        "source": "뉴데일리",
+        "ageHours": 1
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "b9b27a51aacfa0424f6d0f7aa9f6cec4554347bd9340f130244f3455f78fbc73",
-    "title": "열 달 참은 한동훈의 선전포고... \"법원 판단 구하겠다\" - OhmyNews",
+    "postId": "595174480b9e82783f6e15813b97a8676d135c1a769432739e5a2111ba444c00",
+    "title": "이재명 대통령, 이용철 법무부장관 임명안 재가 - 법률신문",
     "bot": "jongsuk_pol_bot",
-    "runId": "46239109535",
-    "sentAt": "2026-11-29T07:41:19.498Z"
+    "runId": "46239860060",
+    "sentAt": "2026-11-29T07:51:15.683Z"
   }
 }
