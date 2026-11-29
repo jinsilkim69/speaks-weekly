@@ -469,3 +469,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 가처분에…안철수 "명의 도용자 밝히면 논란 종식" - 한국경제
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 가처분에…안철수 "명의 도용자 밝히면 논란 종식"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lSjZ3RnVUbE5CQ1o5bWJIMUpRaVVfZ21CTGhMYXBLWWlFaHNvbUwzYlFkMFhpTzI3YlhETF95UDBETjBvNWJyeFMtcFFWMnhxdEh0T1RxcjJkQQ?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 안철수 “한동훈, ‘당게 명의 도용자’ 먼저 고소하라” - 헤럴드경제
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 안철수 “한동훈, ‘당게 명의 도용자’ 먼저 고소하라”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xOG12RTdvaDVRMDdBYnlMVlloU3FuWmVKVmU4bVgwaEJkakJXSDltcGt5LUFRb19WaFM0LVN3RkVhQVBibkRLbERYUTIta3FUV3dLMzNB?oc=5)
+
+---
+
