@@ -16771,3 +16771,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** '조작제명 의혹' 법적대응 나서는 한동훈…당권파와 '전면전' 예고 - 연합뉴스
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '조작제명 의혹' 법적대응 나서는 한동훈…당권파와 '전면전' 예고
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pcEgzajBoUVdFaThWUzhOZFpzT1hVNGZrMFhGaml6ZzZJYXpxMXpJQkNLNDMzQnFYUW12VVg0TnhvRmgybUJaS21vMnVhbUUxMlU2V29Ock9Wc0d2R2pIZ9IBYEFVX3lxTE9pcEgzajBoUVdFaThWUzhOZFpzT1hVNGZrMFhGaml6ZzZJYXpxMXpJQkNLNDMzQnFYUW12VVg0TnhvRmgybUJaS21vMnVhbUUxMlU2V29Ock9Wc0d2R2pIZw?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 "제명 효력정지 가처분 신청…조작 숙청 바로잡겠다" - 데일리메이커
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 "제명 효력정지 가처분 신청…조작 숙청 바로잡겠다"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qbDlSdnA3TFZGaG44aHdmNEhUenNFZ2dzWU0weFpod05GQUpvWHR0SEtTTkVpODRvZWVHVEc2bWJBa0xhcE4wV3FEbVg3TERFVUpIWU41cS1kWWhfME0yeTc0QWZZZw?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** “노무현 정신으로 쓸어내자” 민주당내 김민석 사퇴 집회…장성민 “반명의 정권교체론” - www.dt.co.kr
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] “노무현 정신으로 쓸어내자” 민주당내 김민석 사퇴 집회…장성민 “반명의 정권교체론”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nZDZPZ01fYjVqZ0JtdTlkM3FPbGNVeTEwM2NfS1c1Q3JPSHhodVZ4dGpoZGozM2FweVhDcDVId0RzUmRKamUyR3BtSVp1aWgtTENUQ09BNVpnS3M?oc=5)
+
+---
+
