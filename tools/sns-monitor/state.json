@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-29T23:11:13.033Z",
+  "lastCheckedAt": "2026-11-29T23:21:24.134Z",
   "seenPostIds": {
-    "10ee9c075be7bbecc0817434b43ba16d92f2ef49b57895c3600a1a358fd406bf": {
-      "seenAt": "2026-11-27T01:12:37.163Z",
-      "title": "경찰, '한동훈 자료유출 의혹' 법무부·공소청 등 압수수색 - 연합뉴스",
-      "targetName": "한동훈"
-    },
-    "83cd4faf7c3a1597f2926617b4fcfaa7230a00444a1c5e27f101f3e1e50406f5": {
-      "seenAt": "2026-11-27T01:12:37.882Z",
-      "title": "'조희대 탄핵' 책임 안 지겠다는 與?…한동훈 \"대놓고 '아니면 말고'란 것\" - 데일리안",
-      "targetName": "한동훈"
-    },
     "392ab535aeffd916f93facc40bb256b899819857b893089ee4a2f622327895f1": {
       "seenAt": "2026-11-27T01:21:14.249Z",
       "title": "[속보] 경찰, '한동훈 자료유출 의혹' 법무부·공소청 등 압수수색 - 머니투데이 - 머니투데이",
@@ -2510,14 +2500,29 @@
       "seenAt": "2026-11-29T23:11:14.696Z",
       "title": "Donald Trump Pays Tribute to Beach Boys’ Mike Love: He Was a ‘Good Friend of Mine’ and a ‘Spectacular Person’ - Variety",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "c95e19e9a3b83b0476887d28d362bd21a7a360b66db1d9d7432c42945952530a": {
+      "seenAt": "2026-11-29T23:21:26.078Z",
+      "title": "與 의원 152명 \"갈등 끝내고 민생에 전념\"…정청래는 '불참' - 프레시안",
+      "targetName": "정청래"
+    },
+    "e3a0e06a3862f56099ddd8ed25bac6a8253c360097316037161d24c636a03745": {
+      "seenAt": "2026-11-29T23:21:26.832Z",
+      "title": "이준석 \"반도체 미래, 정치적 승부수 삼지 말라\" - 데일리메이커",
+      "targetName": "이준석"
+    },
+    "8cae77a16a1d057746f0957f4de4643b275e54bbbaece77919ca2cc7962a0ab5": {
+      "seenAt": "2026-11-29T23:21:27.553Z",
+      "title": "이준석 \"李대통령, 반도체 미래를 개인의 정치적 승부수로 삼지 말아야\" - 뉴스1",
+      "targetName": "이준석"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "485fc2b55ecb3b95f0192a34a038072018ecde3d86d03ae00c034469f3d6f1fb",
-    "title": "Donald Trump Pays Tribute to Beach Boys’ Mike Love: He Was a ‘Good Friend of Mine’ and a ‘Spectacular Person’ - Variety",
+    "postId": "8cae77a16a1d057746f0957f4de4643b275e54bbbaece77919ca2cc7962a0ab5",
+    "title": "이준석 \"李대통령, 반도체 미래를 개인의 정치적 승부수로 삼지 말아야\" - 뉴스1",
     "bot": "jongsuk_pol_bot",
-    "runId": "46321892256",
-    "sentAt": "2026-11-29T23:11:14.384Z"
+    "runId": "46322831433",
+    "sentAt": "2026-11-29T23:21:27.193Z"
   }
 }

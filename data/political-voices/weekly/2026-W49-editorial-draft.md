@@ -521,3 +521,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 與 의원 152명 "갈등 끝내고 민생에 전념"…정청래는 '불참' - 프레시안
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 與 의원 152명 "갈등 끝내고 민생에 전념"…정청래는 '불참'
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE0zWlNxbkdaZVBDY1dyaktUTVlaVzNrTlpGaTU0VkpwSzBqdFJZZFBJNVpUQTNqcWFqSDVfa3NZSmNNUHJfMlhGV0U5Vk41cF9JVi1jWTZGSVIwbjlCeXlQdDVPNkpBY19xNmZB?oc=5)
+
+---
+
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 이준석 "반도체 미래, 정치적 승부수 삼지 말라" - 데일리메이커
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이준석 "반도체 미래, 정치적 승부수 삼지 말라"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XWnVWY21lSkpkbmx3WVBVVXpWN0wtazVsV3otVEtsMllJN2JvbjAzM0FKZW1rd3JDWGZiUHpwUGNISFpFZ3JSSVZkRnludXZhVXNOOTgwcmFaR25DTVg1aTR4UGVhQQ?oc=5)
+
+---
+
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 이준석 "李대통령, 반도체 미래를 개인의 정치적 승부수로 삼지 말아야" - 뉴스1
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이준석 "李대통령, 반도체 미래를 개인의 정치적 승부수로 삼지 말아야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sZTVjNzNoMmR0OXNxU0o2bW9YR3I0OWlEeDgyZnZiTWEtZDNnaVJsRm5ScFpYaG56aUxLS1RSak5od2QtbGZibFpqTnJJejk3QTFlVEFab08xUQ?oc=5)
+
+---
+
