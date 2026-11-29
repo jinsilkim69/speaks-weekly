@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-29T11:11:18.023Z",
+  "lastCheckedAt": "2026-11-29T11:21:15.083Z",
   "seenPostIds": {
-    "fa975a53c110c5eeba58b719d8da7e4c74f1fba21a707dbe99f956fc0a8947fb": {
-      "seenAt": "2026-11-26T14:11:15.863Z",
-      "title": "與 중진 만찬에 김민석·정청래 불참…정청래 \"화해 빙자 몽둥이 찜질\" - 머니투데이 - 머니투데이",
-      "targetName": "정청래"
-    },
-    "6551df673176d0b19ff1be0f0d4184f8a5727d62459c688f3ed5db4115e62896": {
-      "seenAt": "2026-11-26T14:11:16.525Z",
-      "title": "정청래, 김민석과 화해 요구에 \"악수한다고 해결되나\" - 대전일보",
-      "targetName": "정청래"
-    },
     "83767b773d09df27c74bbff04a8f87f26b0aee9edcfa19db38d2862c84d9bc2a": {
       "seenAt": "2026-11-26T14:21:15.563Z",
       "title": "Trump Says Iran’s Leaked Deal Terms are Untrue - EnergyNow",
@@ -2510,14 +2500,24 @@
       "seenAt": "2026-11-29T11:11:20.513Z",
       "title": "“국가 약속을 돈 달라는 흥정으로”…무안 범군민위, 송영길·박선원 맹비난 - 쿠키뉴스",
       "targetName": "송영길"
+    },
+    "41b874c7c9711ec4d41452974056c9cb818ac1d4f2c549492e1eb3f000d409da": {
+      "seenAt": "2026-11-29T11:21:16.531Z",
+      "title": "'창당 1천일' 조국혁신당 \"민주당과 경쟁‥국민의힘은 심판\" - MBC 뉴스",
+      "targetName": "조국"
+    },
+    "7140d971bb9b9b9b92e494140d2d20a2ba7b35882f2210d84df8833b362e3b1c": {
+      "seenAt": "2026-11-29T11:21:17.391Z",
+      "title": "문재인, 조국혁신당 창당 1000일 축사…\"민주개혁 진영 단결해야\" - 국제뉴스",
+      "targetName": "조국"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "e92f895f94729f7bbfd15f766e3a6ab122be4319baafc10b6b88877954952ee0",
-    "title": "“국가 약속을 돈 달라는 흥정으로”…무안 범군민위, 송영길·박선원 맹비난 - 쿠키뉴스",
+    "postId": "7140d971bb9b9b9b92e494140d2d20a2ba7b35882f2210d84df8833b362e3b1c",
+    "title": "문재인, 조국혁신당 창당 1000일 축사…\"민주개혁 진영 단결해야\" - 국제뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "46255961895",
-    "sentAt": "2026-11-29T11:11:20.122Z"
+    "runId": "46256797254",
+    "sentAt": "2026-11-29T11:21:16.909Z"
   }
 }

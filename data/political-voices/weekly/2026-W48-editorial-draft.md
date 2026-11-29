@@ -17187,3 +17187,29 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** '창당 1천일' 조국혁신당 "민주당과 경쟁‥국민의힘은 심판" - MBC 뉴스
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '창당 1천일' 조국혁신당 "민주당과 경쟁‥국민의힘은 심판"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTFBZOVR4QU5Nc08yTWp4Qnp4ZWo1dm16U0M3N3VMYmQxM0V4VEVOUHZOZHlFV0pEelVFWklpMnl1R05wZ2F5UEtKQ3RyaGdqSk43Qk1sTVVzX2tPOWlvQnJMNml5TGRYejUySTItZkhmSDRWWDFKSFdQVtIBeEFVX3lxTFBSbEFnd3pKdmIxR0tNSGpIYlItc09yLTRyaHNxUDJEdXM5NHIyRlpzUE81OUhmRXZCd0ZEUmlBMHJmUVprRkw0LTNBbGZVQXNjYlhISng5cnRReURUY0RNcG5QVkNxRXZXVHI0Rk0wOU1EYW41M0p5QQ?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 문재인, 조국혁신당 창당 1000일 축사…"민주개혁 진영 단결해야" - 국제뉴스
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 문재인, 조국혁신당 창당 1000일 축사…"민주개혁 진영 단결해야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTFB1RU5zak9QRndZTGowRnhRcGZwUThjOXlYZ1hpYm1JV0lIbWlzejBRQ2VoelIwT3E2bTlpZ1BWMTlTX282eElTWU0yNmJvWTlPbGZYc21Halc3U19uTnBGYlpLWEhDaGx2Nk1BWDZR?oc=5)
+
+---
+
