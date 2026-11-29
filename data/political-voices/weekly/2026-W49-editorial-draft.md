@@ -339,3 +339,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈, 국힘 제명 관련 “무효소송-가처분 신청” - 동아일보
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈, 국힘 제명 관련 “무효소송-가처분 신청”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTE9ranhKWnR4blAwWklVWHowU1hLY3lyc1BveVJzS1R4THpvSnVXb1k2ZDNLM0NXWmdIcjdfamdzWmp0ck1qLVh3YnJMTFhuUzRqQm1WaFdTZXUxU19RQnI1aXVmbUF6ZTJ2dlhwdW94MTJEeU14R3VV0gFmQVVfeXFMTjc2OUdzVU50Qi1RX1I5RkVleVlwa2t5cnhBLWI1RGEwN19MVWpZa3Zpa3NReDBJeG5CaFJ1M29KUC04elhxZHFoR1NUbmF4VlpOdmdZSFFESzl5b2VRaHg5QllzM2hB?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 사퇴 요구까지…최민희 징계에 與 갈등 격화 - 노컷뉴스
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 사퇴 요구까지…최민희 징계에 與 갈등 격화
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Zbmg2MjR2WU95dGQxaGRuOVVaMzF1SEt0U25lczBrYXVFbmh4V09rUXZ5aV9yWFpjNGhHb2FlR1pxWURUT18xWldtNmY5OXRkQUE?oc=5)
+
+---
+
