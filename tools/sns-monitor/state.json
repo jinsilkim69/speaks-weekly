@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-29T11:21:15.083Z",
+  "lastCheckedAt": "2026-11-29T11:31:13.065Z",
   "seenPostIds": {
-    "83767b773d09df27c74bbff04a8f87f26b0aee9edcfa19db38d2862c84d9bc2a": {
-      "seenAt": "2026-11-26T14:21:15.563Z",
-      "title": "Trump Says Iran’s Leaked Deal Terms are Untrue - EnergyNow",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "0aaa62afad4d26fada4b581fa9fbd506095245cbfefdeef177da8b6a89e05362": {
-      "seenAt": "2026-11-26T14:21:16.307Z",
-      "title": "與중진들, 만찬회동서 \"단결·민생전념\"…김민석·정청래는 불참 - 연합뉴스 한민족센터",
-      "targetName": "김민석"
-    },
     "7b431ec18c9469a12976cee9501d5937925f0a2d4547d82a9e2edf5ecc615289": {
       "seenAt": "2026-11-26T14:21:17.093Z",
       "title": "與중진들, 만찬회동서 \"단결·민생전념\"…김민석·정청래는 불참 - 연합뉴스 한민족센터",
@@ -2510,14 +2500,19 @@
       "seenAt": "2026-11-29T11:21:17.391Z",
       "title": "문재인, 조국혁신당 창당 1000일 축사…\"민주개혁 진영 단결해야\" - 국제뉴스",
       "targetName": "조국"
+    },
+    "0899b18ae6fea1f93b9691a0b5995b4414f125cf9af3bf4c9e9f9bb8b8160cfb": {
+      "seenAt": "2026-11-29T11:31:14.255Z",
+      "title": "與 의원 152명, “하나 된 민주당으로” 공동성명…김민석·정청래는 불참 - www.dt.co.kr",
+      "targetName": "정청래"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "7140d971bb9b9b9b92e494140d2d20a2ba7b35882f2210d84df8833b362e3b1c",
-    "title": "문재인, 조국혁신당 창당 1000일 축사…\"민주개혁 진영 단결해야\" - 국제뉴스",
+    "postId": "0899b18ae6fea1f93b9691a0b5995b4414f125cf9af3bf4c9e9f9bb8b8160cfb",
+    "title": "與 의원 152명, “하나 된 민주당으로” 공동성명…김민석·정청래는 불참 - www.dt.co.kr",
     "bot": "jongsuk_pol_bot",
-    "runId": "46256797254",
-    "sentAt": "2026-11-29T11:21:16.909Z"
+    "runId": "46257619265",
+    "sentAt": "2026-11-29T11:31:13.657Z"
   }
 }
