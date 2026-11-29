@@ -17356,3 +17356,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 “당게에 가입한 적도 글 쓴 적도 없다” 제명 10개월만에 법적 대응 - 경향신문
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 “당게에 가입한 적도 글 쓴 적도 없다” 제명 10개월만에 법적 대응
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkRHpISjYyaUFObEFsczlVRkl6b25Tb0NwRFFIemd4VnNOd2dobWxsMFd2Y05LdERQZ3ZiVkJrVk44UzFEX3VtbDFIT1BnVVpNeWdHcjhpeWJ1Z9IBX0FVX3lxTFBLQ1VKUnZ5MjJTMjVoZXBPNkxMTzREeGVpOE5aQUViN2FJUGZTa3FZYzZveUVWMUhJdE0yVWM5dkxVOERZRk1FakcxWWtIQ1BDa2pNcUVwSEE4bUxCZ1pj?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 "제명 효력정지 가처분 신청…조작 숙청 바로잡겠다" - 데일리메이커
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 "제명 효력정지 가처분 신청…조작 숙청 바로잡겠다"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83VzZ1T0dhZHBtR3dvOXdPZWN4T3lzNE15THY1cWxyWHQxWEJjeDNhajFJSlkzbE5MYWg5dGlhRTZCNlA2RldEX2ZHQUd6ZnlwNmd5WHBscUF3WEdCUF9zT25pdmdueG8?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 與 최민희 중징계 파장…친청계 “김민석 영구 제명” 반발 - 국제신문
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 與 최민희 중징계 파장…친청계 “김민석 영구 제명” 반발
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMijAFBVV95cUxOU3hUVHBMV0tNbmp4NDhtVFhvLVd3aXFsbFYzd3c4emNTLXNQeTlzSW5pZ1lPTDhWWmQydms0R2hySmRER1l5RDBONnpLdG5EbXRrM2p3M3NtTUJVYlpyRE9yemdNUWpqTDZtY1FiTmt2eURQRnJ6Z2RJZ3dGQ3A2SVZDVHhtd0RpZmJkTA?oc=5)
+
+---
+

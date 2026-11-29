@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-29T12:14:31.269Z",
+  "lastCheckedAt": "2026-11-29T12:21:13.562Z",
   "seenPostIds": {
-    "8ee4d46903f485e28e983f11dc4d929ba1007168f27b51e8f478d5042f17d54c": {
-      "seenAt": "2026-11-26T15:11:13.690Z",
-      "title": "與중진 의원들 만찬 회동…'반·분·신' 갈등 김민석·정청래는 불참 - 뉴시스",
-      "targetName": "김민석"
-    },
-    "38579bbd8e1d4e09f0624b6a09707be7ce41e445440d9fc9dd0f7b9f67bdd0b1": {
-      "seenAt": "2026-11-26T15:11:14.321Z",
-      "title": "與 중진 만찬 \"단합해 민생 전념\"…김민석·정청래 불참에 회동 불발 - 노컷뉴스",
-      "targetName": "김민석"
-    },
-    "f2525382c42edc8cc085c72bb7a08e726d27126f3ed11911a12fc6fe2fe1e697": {
-      "seenAt": "2026-11-26T15:11:14.984Z",
-      "title": "“한동훈, 명태균 때 오세훈·이준석에 칼 꽂으려···‘뭐 어쩌라’는 표정 더 한 맺혀” - 주간경향",
-      "targetName": "이준석"
-    },
     "216ecdff24dead43d745674ccef56fde54043c875df35002fde034f01072d79b": {
       "seenAt": "2026-11-26T15:21:17.341Z",
       "title": "‘신천지 의혹’ 갈등에 모인 중진들…김민석·정청래는 자리 비웠다 - 중앙일보",
@@ -2515,14 +2500,46 @@
       "seenAt": "2026-11-29T12:14:34.585Z",
       "title": "[전정희의 행간] 11월을 지나는 길목에서, 송영길 국회의원을 만나다...‘진실과 소통의 무게’ - 쿠키뉴스",
       "targetName": "송영길"
+    },
+    "956960fbef85c9163a649f73f9caa97ea74908506527bc6712ef72ded3e850e1": {
+      "seenAt": "2026-11-29T12:21:14.632Z",
+      "title": "한동훈 “당게에 가입한 적도 글 쓴 적도 없다” 제명 10개월만에 법적 대응 - 경향신문",
+      "targetName": "한동훈"
+    },
+    "4efbc0bb68371dfc68bdd7640d48f8bc6263bfa6e446a96c24756efc10bd3d8b": {
+      "seenAt": "2026-11-29T12:21:15.262Z",
+      "title": "한동훈 \"제명 효력정지 가처분 신청…조작 숙청 바로잡겠다\" - 데일리메이커",
+      "targetName": "한동훈"
+    },
+    "b315ffaf2b47a4f43b6a5fe0eb8e80e406241f215289b7a0461b477e7ac0ae36": {
+      "seenAt": "2026-11-29T12:21:15.870Z",
+      "title": "與 최민희 중징계 파장…친청계 “김민석 영구 제명” 반발 - 국제신문",
+      "targetName": "김민석"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "0da0212aa1000494dcaffb04be5532f66e36faac0d3eb190e186112f0361c4e5",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump defends controversial Ramaswamy ad as top Republicans call for taking it down - ABC News - Breaking News, Latest News and Videos",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOWWdRWUZaNElhU19rRC10RXZVenItNHJBckpHay16TUs4el84LW9oNm9EZ2ZMNUZPMUNERlB3dkhONl9hSjl4MVNHRml1TDlybzkzLU5vU2FzUzBfeFVJN0RJZ05PMDBnaUo3RGZ1WHA2THBFM0NRQm1adVVhRWc1X25yRXYzbGJVNEZsUk9lT2tzNW9rdmM1V1djZjXSAaIBQVVfeXFMT0pUTTl0OUFuWm1yYnNaZWlkM2k4dGlkRkd5NVVTMXF1bkV2cWlMTzNWdUhYVGtGV01TSHF6d0hteU1MVjNvOTVNTzdqZ3ZwRFkzMTJNdFg5MEMtbkVhNGtLRG5lNnpKc3hQenpKeTNHZGMtb1Y4YmY3bFI5YS05QkZwdE9ocV9YTllMRjE5WXo3cXF3emRTNm1Nd0s3NzJKVEtn?oc=5\" target=\"_blank\">Trump defends controversial Ramaswamy ad as top Republicans call for taking it down</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC News - Breaking News, Latest News and Videos</font>",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWWdRWUZaNElhU19rRC10RXZVenItNHJBckpHay16TUs4el84LW9oNm9EZ2ZMNUZPMUNERlB3dkhONl9hSjl4MVNHRml1TDlybzkzLU5vU2FzUzBfeFVJN0RJZ05PMDBnaUo3RGZ1WHA2THBFM0NRQm1adVVhRWc1X25yRXYzbGJVNEZsUk9lT2tzNW9rdmM1V1djZjXSAaIBQVVfeXFMT0pUTTl0OUFuWm1yYnNaZWlkM2k4dGlkRkd5NVVTMXF1bkV2cWlMTzNWdUhYVGtGV01TSHF6d0hteU1MVjNvOTVNTzdqZ3ZwRFkzMTJNdFg5MEMtbkVhNGtLRG5lNnpKc3hQenpKeTNHZGMtb1Y4YmY3bFI5YS05QkZwdE9ocV9YTllMRjE5WXo3cXF3emRTNm1Nd0s3NzJKVEtn?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 10:40:15 GMT",
+        "source": "ABC News - Breaking News, Latest News and Videos",
+        "ageHours": 1.7
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "4259a33e6403f51e041053626f5d93d49341c56ffd8151135717f4aef96684bb",
-    "title": "[전정희의 행간] 11월을 지나는 길목에서, 송영길 국회의원을 만나다...‘진실과 소통의 무게’ - 쿠키뉴스",
+    "postId": "b315ffaf2b47a4f43b6a5fe0eb8e80e406241f215289b7a0461b477e7ac0ae36",
+    "title": "與 최민희 중징계 파장…친청계 “김민석 영구 제명” 반발 - 국제신문",
     "bot": "jongsuk_pol_bot",
-    "runId": "46261208180",
-    "sentAt": "2026-11-29T12:14:34.202Z"
+    "runId": "46261796432",
+    "sentAt": "2026-11-29T12:21:15.560Z"
   }
 }
