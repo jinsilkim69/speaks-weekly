@@ -235,3 +235,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 "조작징계, 법적 대응"...특검 자동임명 가능성? - YTN
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 "조작징계, 법적 대응"...특검 자동임명 가능성?
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VQUJTLWJ1ZDluUDhveXlPWVRiUFBVb0hNdUdHODJlRzU1LVpodXhlNFZBbFU4VFBxV1Z1b2tTc01QWVRlVE5rMWlibFhqdU5yaGdTNTlqMUJKTGZwbmc?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Donald Trump Slams Fox News’ Shannon Bream’s Artificial Intelligence Mentions - TV Insider
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Donald Trump Slams Fox News’ Shannon Bream’s Artificial Intelligence Mentions
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMimgFBVV95cUxPUnJ0WFg1eXdfajRaSUJQV2NnOHVHb0lGbTd0MjRZRFBycDhxOHd6aGh4WnoxWGFZWHhFSXN4YVdXVkFDemRzT3ZDQVZpVmdQY2t4d0EzeXlfdno0bkJ4SG9Ta0RDaHNSQ0pWT2lDcS11OG5rSThaN1VsNTh6QmYzRXZFblpCa3hxTXhTdEVFVmNoazE1N0pSWkVB?oc=5)
+
+---
+
