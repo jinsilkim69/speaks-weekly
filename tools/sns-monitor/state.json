@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-11-29T17:11:22.441Z",
+  "lastCheckedAt": "2026-11-29T17:21:14.864Z",
   "seenPostIds": {
     "def2258b9e77f19d99227c7143a550a01a3634a9181af754035af6c8ce3bed9d": {
       "seenAt": "2026-11-26T23:21:14.491Z",
@@ -2500,33 +2500,19 @@
       "seenAt": "2026-11-29T16:41:19.143Z",
       "title": "창당 천일 맞은 조국...\"민생복지 대연합 만들 것\" - YTN",
       "targetName": "조국"
+    },
+    "c6066e5b53473fdebf266539717241414149a2ceea37edc0b48674da329e9523": {
+      "seenAt": "2026-11-29T17:21:15.581Z",
+      "title": "Golfers return to DC's East Potomac despite Trump claims that course was \"completely destroyed\" by storm - CBS News",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "c6066e5b53473fdebf266539717241414149a2ceea37edc0b48674da329e9523",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Golfers return to DC's East Potomac despite Trump claims that course was \"completely destroyed\" by storm - CBS News",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE4wSV9uUW1DUDlNRDFZS3NjODkyXzZiUE1ZSHh2TXBRWmtZT0RWZFl1UVJYa0tiTW1Ja0dDQUpzd1FuRC1VU3JvM2VrNENYa2ZVeXJuNHMxZ3hwcHkwbWF5YmtqQ3Nab3ZNODNZSEFTZzlNT0Fr?oc=5\" target=\"_blank\">Golfers return to DC's East Potomac despite Trump claims that course was \"completely destroyed\" by storm</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CBS News</font>",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wSV9uUW1DUDlNRDFZS3NjODkyXzZiUE1ZSHh2TXBRWmtZT0RWZFl1UVJYa0tiTW1Ja0dDQUpzd1FuRC1VU3JvM2VrNENYa2ZVeXJuNHMxZ3hwcHkwbWF5YmtqQ3Nab3ZNODNZSEFTZzlNT0Fr?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 15:46:16 GMT",
-        "source": "CBS News",
-        "ageHours": 1.4
-      },
-      "delivered": [
-        "8fdc3f4b1dbf2dc5122f780054dd64fe1a8a0fcaad00c76ceb9e5b758b49ecc3"
-      ],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "de8a2c3267ad8a71aa499196a1bcf08b5ff7499c719a39950e8bc930858877a1",
-    "title": "창당 천일 맞은 조국...\"민생복지 대연합 만들 것\" - YTN",
+    "postId": "c6066e5b53473fdebf266539717241414149a2ceea37edc0b48674da329e9523",
+    "title": "Golfers return to DC's East Potomac despite Trump claims that course was \"completely destroyed\" by storm - CBS News",
     "bot": "jongsuk_pol_bot",
-    "runId": "46285379674",
-    "sentAt": "2026-11-29T16:41:18.581Z"
+    "runId": "46289097039",
+    "sentAt": "2026-11-29T17:21:15.577Z"
   }
 }
