@@ -222,3 +222,16 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 與 최민희 중징계 파장…친청계 “김민석 영구 제명” 반발 - 국제신문
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 與 최민희 중징계 파장…친청계 “김민석 영구 제명” 반발
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYUpiM3p4cEJEeGVnQ29YY25EZDJJcXg0ZmtJdDlfT1ZMZkxDN0hROVU2bnNkLXM1dUFIWVc5Q1FUaTk5QlJQSnBGekJXWndGX01vRFZYbkZwSklWXzdURVpDV1NvcWx1Y0xMUjk1ZjhwRHFKYUhDNGJvOWR4c1RIa25aT2tmRmdBU2FHbk9n?oc=5)
+
+---
+
