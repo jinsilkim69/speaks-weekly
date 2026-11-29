@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-29T08:31:12.935Z",
+  "lastCheckedAt": "2026-11-29T08:41:22.384Z",
   "seenPostIds": {
-    "c8c9bf7fbf2f2634b004993bf03e2b22ecfcc49893256d430c32ca6afe4293e0": {
-      "seenAt": "2026-11-26T09:31:16.707Z",
-      "title": "송영길 “李, 鄭 억울함 청취” 정청래 “분수 알아라” - 세계일보",
-      "targetName": "송영길"
-    },
-    "8f8aa4aca4466e8d4357b0d51c32fb59b7f0fcf38b74989f530bed61a8b93f17": {
-      "seenAt": "2026-11-26T09:31:17.493Z",
-      "title": "Donald Trump Spends Wee Hours Of Thanksgiving Ranting About New York Times Reporter - Yahoo News Singapore",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "a165db3265f0bc4de5226b082c51056a9c214b5faef299ed564c6b4dbce23a96": {
-      "seenAt": "2026-11-26T09:31:18.270Z",
-      "title": "Sleepless Trump, 80, Unravels in Seething Thanksgiving Tirade About NYT Reporter David E. Sanger - The Daily Beast",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "0d663af037905c408a567d98ed1abf812110f625d6d22a610a46876e0ac14aea": {
       "seenAt": "2026-11-26T09:41:17.050Z",
       "title": "장동혁은 계엄사과 NO, 한동훈은 복당 발판…‘曺 탄핵 활용법’ - 중앙일보",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-11-29T08:31:15.446Z",
       "title": "창당 1000일 혁신당, 조국 \"우리는 동아리 아니다\" - OhmyNews",
       "targetName": "조국"
+    },
+    "cdf83ea2701cffe8591e5422a69902187fda081b8ba5611551709598c3f04ce7": {
+      "seenAt": "2026-11-29T08:41:24.416Z",
+      "title": "이재명 대통령 “부동산은 폭탄 돌리기”…집값 급락 대비 공공 매입 재강조 - 인천일보",
+      "targetName": "이재명"
+    },
+    "a54d180f9e7c9bd008994228d95c28d2270fb2681e96a1e77b477ac8b395e26e": {
+      "seenAt": "2026-11-29T08:41:25.225Z",
+      "title": "與 의원 152명 \"계파 갈등 멈추고, 민생 전념해야\"… 김민석·정청래는 불참 - 조선일보",
+      "targetName": "정청래"
+    },
+    "e93ca4aa81f1e4624dc7a1e7b67fd030c076b845e7ccd2cb91d3136d8a7d9e9a": {
+      "seenAt": "2026-11-29T08:41:26.005Z",
+      "title": "文, 조국혁신당에 \"민주당과 통합 주저말고 단결 이끌어달라\" - 머니투데이 - 머니투데이",
+      "targetName": "조국"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "cdf83ea2701cffe8591e5422a69902187fda081b8ba5611551709598c3f04ce7",
-        "targetId": "lee_jaemyung",
-        "targetName": "이재명",
-        "targetTitle": "대통령",
-        "title": "이재명 대통령 “부동산은 폭탄 돌리기”…집값 급락 대비 공공 매입 재강조 - 인천일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1sWUc2WEZ5aklxR0pmcWlnV01ZcENwc0FoSENmdUNhUWtnSDh2dXdKWXlFNnRZaUN6cXB2LXlRVkRsblBxOXBlb3hNRFJWV1NIQ1VJVHpkN00zVnNBbzJFSUtObmo5LWJYaXJ1VjlzWEw?oc=5\" target=\"_blank\">이재명 대통령 “부동산은 폭탄 돌리기”…집값 급락 대비 공공 매입 재강조</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">인천일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sWUc2WEZ5aklxR0pmcWlnV01ZcENwc0FoSENmdUNhUWtnSDh2dXdKWXlFNnRZaUN6cXB2LXlRVkRsblBxOXBlb3hNRFJWV1NIQ1VJVHpkN00zVnNBbzJFSUtObmo5LWJYaXJ1VjlzWEw?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 07:59:00 GMT",
-        "source": "인천일보",
-        "ageHours": 0.4
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "a54d180f9e7c9bd008994228d95c28d2270fb2681e96a1e77b477ac8b395e26e",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "與 의원 152명 \"계파 갈등 멈추고, 민생 전념해야\"… 김민석·정청래는 불참 - 조선일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxNdkpkRzBwTWp3MFAwX1Bwd1UzV0pjMG1aMkNzR1h3ZXp0SndhYVRveVhqQzV6NFlSOTlSVmREOXBLM3VIek5VcVk1Q1owSmZDMmFLcFg0R2tSc1BTQUFjMU5fSmk0MUdiSUFjT2toWDhNZ19kWU9ZYkRCM0xNTF9sU2RZa19iZw?oc=5\" target=\"_blank\">與 의원 152명 \"계파 갈등 멈추고, 민생 전념해야\"… 김민석·정청래는 불참</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">조선일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdkpkRzBwTWp3MFAwX1Bwd1UzV0pjMG1aMkNzR1h3ZXp0SndhYVRveVhqQzV6NFlSOTlSVmREOXBLM3VIek5VcVk1Q1owSmZDMmFLcFg0R2tSc1BTQUFjMU5fSmk0MUdiSUFjT2toWDhNZ19kWU9ZYkRCM0xNTF9sU2RZa19iZw?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 07:31:19 GMT",
-        "source": "조선일보",
-        "ageHours": 0.8
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "e93ca4aa81f1e4624dc7a1e7b67fd030c076b845e7ccd2cb91d3136d8a7d9e9a",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "文, 조국혁신당에 \"민주당과 통합 주저말고 단결 이끌어달라\" - 머니투데이 - 머니투데이",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5fT1ZfRzRQQTlZejMxNy1lc1JRMDQteTFoNW1vckJualEyS3Y0OEI3SkdLNmpPaGduMG9kLU44dHR0Zkw3Z2Y3MmU0blgtZ0lDbUVpSi1fTmVaS3VhQUk0endvSGhhcmJEcXlUUdIBckFVX3lxTE13N05WVU9pcS1hNUZYaTdKN1hEUDljRkJHV1JUZjRPQ1p1OWNHZHJWejdwZHotQ3FOUkJJZGFPMF96UHZBN0VudkttMkh3X2xJb3FuQVRuam9CTllDWElMV01GaUJXT1Z6ZHdWMXY3NWQ5QQ?oc=5\" target=\"_blank\">文, 조국혁신당에 \"민주당과 통합 주저말고 단결 이끌어달라\" - 머니투데이</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">머니투데이</font>",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fT1ZfRzRQQTlZejMxNy1lc1JRMDQteTFoNW1vckJualEyS3Y0OEI3SkdLNmpPaGduMG9kLU44dHR0Zkw3Z2Y3MmU0blgtZ0lDbUVpSi1fTmVaS3VhQUk0endvSGhhcmJEcXlUUdIBckFVX3lxTE13N05WVU9pcS1hNUZYaTdKN1hEUDljRkJHV1JUZjRPQ1p1OWNHZHJWejdwZHotQ3FOUkJJZGFPMF96UHZBN0VudkttMkh3X2xJb3FuQVRuam9CTllDWElMV01GaUJXT1Z6ZHdWMXY3NWQ5QQ?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 08:09:32 GMT",
-        "source": "머니투데이",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "ac8e9f3a41a3685a76757e6bc080d2d3c5076772643047fa3379436e4f1fc042",
@@ -2664,10 +2616,10 @@
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "412878967ff245b822c11282fbe07a43e07b7200e78e3638534ef891901299ea",
-    "title": "창당 1000일 혁신당, 조국 \"우리는 동아리 아니다\" - OhmyNews",
+    "postId": "e93ca4aa81f1e4624dc7a1e7b67fd030c076b845e7ccd2cb91d3136d8a7d9e9a",
+    "title": "文, 조국혁신당에 \"민주당과 통합 주저말고 단결 이끌어달라\" - 머니투데이 - 머니투데이",
     "bot": "jongsuk_pol_bot",
-    "runId": "46242971690",
-    "sentAt": "2026-11-29T08:31:15.115Z"
+    "runId": "46243759505",
+    "sentAt": "2026-11-29T08:41:25.613Z"
   }
 }
