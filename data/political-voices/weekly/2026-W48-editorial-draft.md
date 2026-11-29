@@ -16459,3 +16459,42 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당 “조희대는 법복귀족의 민주공화국 침탈, 엘리트 법관의 정권 찬탈 시도한 것” 맹비난 [현장영상] - 채널A
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당 “조희대는 법복귀족의 민주공화국 침탈, 엘리트 법관의 정권 찬탈 시도한 것” 맹비난
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZY19RNVJyTU5jRThmbzZBSzE2c0F4dURmejZfMV9jYjVJOTRzWUMwXzdEZEFsaS1zQUhzcXlLVndQTjU2Y3NYLXdiemFnTUNNeXdoSkhySGE0eU04blHSAWNBVV95cUxNSnZYTDdfVS1ER0xkX3VkdUd4QThhdWkxS3BqUEloVlN5dmN2N1pqWW9EOEk3R1p4M3I3YU80ZkxtbVk0UHJvdGNuLWEwTGstOFhvcVZ4Y3NvbnRrbEhMcDF3c0U?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국 李 정부 성공·정권 재창출 이어가야…민생·복지 대연합 제시 - 아주경제
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국 李 정부 성공·정권 재창출 이어가야…민생·복지 대연합 제시
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kRUJEX3M0T095bF83cnJ1M2M3LWhEYWxNR01qSU5FNHRQc0JPX0hkdTV4ZGVNcXNRdEVzYXVDZ1g0ZE1Gc0ZCZ3ZCRU03ZkpNcXFVY0RtVHF4Z9IBWEFVX3lxTFAtbEg3bGJkUXNjOXJlMnk1RVU4Z1F6UWlCeDFyeFh6R09UMTFQUWJVQmd6UXZfZDVvT2dFXzI2V2VlX2h0NjFGQXZneW1vWThiempXMHB1MWI?oc=5)
+
+---
+
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** [포토] 조국혁신당 창당 1,000일, 인사말하는 신장식 당대표 - 뉴데일리
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당 창당 1,000일, 인사말하는 신장식 당대표
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMie0FVX3lxTE1OcHJ1aHBEMTBEeXowd0poaThjenpCaU9yV0wzLTVvcksyQmY0ZjNBTnZBX1dVM0t5NV9vN1pTX2lNSDhqWmxHa0hVeFFJNkRHdnktb3FXSkUzaXVhVWFScHVEQW5Uel90NmZBdnAydlhlSVVycmUzT2Y0NNIBgAFBVV95cUxNeFROYmNDRlU2RVN3a1RZNWZfSTZkVzMxSHM4Q0UxWTdfRnRxU0FGSm1wbk9TblZaS1V2SXBhNVhYTHNpTTBIc1NZSjdDXzBLb0dCc0pRRllDVmR6Rk91S2RLNFI2dk5XNGJmeXdfYmdMRGhWRTYxVDZJSlRxdFFvaw?oc=5)
+
+---
+
