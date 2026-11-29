@@ -16108,3 +16108,42 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당 "사법부의 정치화로 독립성 훼손…진보 5당 조희대 탄핵추진단 구성" - 데일리안
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당 "사법부의 정치화로 독립성 훼손…진보 5당 조희대 탄핵추진단 구성"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zeU5ZMzhPYzFoX2Y5ZEsweFo1X1lGWml1UGVRWW9WT1NyaGxLS2hKT3EyVThmT3VrMVUyZ29KU05MS00tZ2Z6ekRydHpxSlZYNm4wcVFZOA?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** [속보]한동훈 "국힘 제명은 조작"…무효 소송·효력정지 가처분 예고 - KBC광주방송
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 "국힘 제명은 조작"…무효 소송·효력정지 가처분 예고
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MUGYwWlcxUTk0ZVJxR2FwNTVoVWFwYWRtX2VBNWFIMl8zZDJVTWFKOGlLYV9qWmNpay11UTJ4dGdhdkFpZkpxYzZvYzMyLWxwMUdndF9JV0x4blR0RXpodw?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** [속보]한동훈 “조작 제명 바로잡겠다…징계 무효소송·가처분 신청” - 동아일보
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 “조작 제명 바로잡겠다…징계 무효소송·가처분 신청”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTE9HYXJqRGcxTE9MTFNZbFhFVjNLMWRES0ExNU1FaDZZT2lkbzF4V3NwLUtHOWJNOWpIc0N5clJvRF9aTzZpM01aZjhHQkpYcERMaW92emJuU1dLcDlpLU85XzExalVKd3Q0YkFSM0xHamptUXdnVmlR0gFmQVVfeXFMTzZlZ3B3Q1FkeTFrWlhaQlFwT2VKN3YxSmNXV0YtTC0tTk5kMlE3SEMzOEZ1SWx5dy1ZalRqb2lDRk81bV9uZzJMYXBHTHFsUmVuNWYwaGJzVFRhVFVwMERTZ210MEVR?oc=5)
+
+---
+
