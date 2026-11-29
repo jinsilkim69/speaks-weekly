@@ -15562,3 +15562,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 수출·물가·가계 자산 성적표 나온다…美 고용도 촉각 [한동훈의 위클리 전망대] - 서울경제
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 수출·물가·가계 자산 성적표 나온다…美 고용도 촉각
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUkFVX3lxTE53V29lT1VIRDJoVTYtdjBBM2JyYk9aZ2tkXzUtZ1lUaGpFX1ptcVBtdXhQa2VXX0JZbzlzaDFHVkRqc2FiSUtoVEFuQW9PNVhoVkHSAVNBVV95cUxQS0tPV3NvRHd4TXRTb18xRVlBUV9odk5kWkZTdWxHVlluVXJTSzRJV3ZyQ09hSTItVFhrZmt4NXEwSkxTSDZBRjRzbDRoY1M5TkhGOA?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** [속보] 이러다 장동혁-한동훈 법정 다툼할 판…윤상현 "올해 안에 매듭짓자" - 프레시안
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이러다 장동혁-한동훈 법정 다툼할 판…윤상현 "올해 안에 매듭짓자"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE9OTDYzakx0RTB5SXFKU056OGk5UHRBM0JacC1qNC0xRkFzaHFpQ1NRNURBQnozUEdkLVcwcy00Um9jT2Fnc2lyQnRncmkyLXFvU1FhcmdmX1pEd0ZXWEt5YW1QUkNQOWE2cE1j?oc=5)
+
+---
+
