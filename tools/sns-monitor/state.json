@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-29T15:11:21.103Z",
+  "lastCheckedAt": "2026-11-29T15:21:15.363Z",
   "seenPostIds": {
-    "16667898f6b62f07f7c870ce31d3239dce35046275b776c6bec2e8b9b6f33f26": {
-      "seenAt": "2026-11-26T18:31:15.407Z",
-      "title": "Trump uses Thanksgiving message to lash out at political foes, immigrants, federal government - Reuters",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "135723a68418731910d2706e0ae8cec0ca651a25b62b7c32aab83b8fa8e2b9b6": {
-      "seenAt": "2026-11-26T18:51:14.943Z",
-      "title": "Trump calls GDP data released before midterms ‘fake’, demands investigation - Al Jazeera",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "071304b7f55084975ac945ec6cb943520c23db04a21e28e8e196f2370331bda8": {
       "seenAt": "2026-11-26T20:21:14.658Z",
       "title": "Trump alleges ‘fake’ economic figures released before US midterms but doesn’t provide evidence - The Guardian",
@@ -2510,14 +2500,24 @@
       "seenAt": "2026-11-29T15:11:23.186Z",
       "title": "Truth Social has stripped Trump of his humour - UnHerd",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "61fc297da782bb7015a864b38124d1ffa9570e9170fecfdae0e342983f61c1fe": {
+      "seenAt": "2026-11-29T15:21:16.774Z",
+      "title": "홍준표 “조작징계 우기는 자들 지적 수준 의심”…한동훈 소송에도 장동혁 측 “인용돼도 재징계” - 인터넷타임즈",
+      "targetName": "한동훈"
+    },
+    "68beeb756f51ee5fe66a6a2a0c99200ccd990d1aa6876bb7d24eeb78c1263e8f": {
+      "seenAt": "2026-11-29T15:21:17.597Z",
+      "title": "Trump doubles down on Reflecting Pool vandalism claims without providing evidence - ABC News - Breaking News, Latest News and Videos",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "d32ae6eeb35d8d59e8e095dd72b2a7a2b2e6ca205851eb9985b5d6ddfe925eac",
-    "title": "Truth Social has stripped Trump of his humour - UnHerd",
+    "postId": "68beeb756f51ee5fe66a6a2a0c99200ccd990d1aa6876bb7d24eeb78c1263e8f",
+    "title": "Trump doubles down on Reflecting Pool vandalism claims without providing evidence - ABC News - Breaking News, Latest News and Videos",
     "bot": "jongsuk_pol_bot",
-    "runId": "46276949350",
-    "sentAt": "2026-11-29T15:11:22.864Z"
+    "runId": "46277912779",
+    "sentAt": "2026-11-29T15:21:17.202Z"
   }
 }
