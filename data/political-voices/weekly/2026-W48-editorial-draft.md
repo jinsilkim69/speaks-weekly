@@ -17460,3 +17460,16 @@
 
 ---
 
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 이준석 "이제 모두 단일대오"…김정철 "경기남부 전략과 함께" - 머니투데이 - 머니투데이
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이준석 "이제 모두 단일대오"…김정철 "경기남부 전략과 함께"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE0xeFlQT0ZiUjZYaHJ4a2VJS3pZVmc5dHVKUDhXQzBBMS1Bd3ZYN25NdjFwZjM2R2ZHOWpOMFpNdDVKUVlQMG85WENQdUlHUC1MM1NxWEp0S2RQa1hHc2FWb3dsbnN5NTU0eVBubtIBckFVX3lxTE9kbWcxWmZFY0Q0blhVVW5mb1FtN0xwbmJvNW4wN2pFQVdkZURzblhwVXk5Sm9WNTljaWlreG5kWW5pRlMxb0ZWaElVMjFMU1VSRlMwdGpWNDBGaVlabUktNTBrYmJhbG1rdTZBZ19pc1R6QQ?oc=5)
+
+---
+
