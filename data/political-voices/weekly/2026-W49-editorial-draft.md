@@ -443,3 +443,16 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석·정청래 빠진 단합 선언…재심이 고비 - SBS 뉴스
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석·정청래 빠진 단합 선언…재심이 고비
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE94QlVUVEdTaGw2WElvcEV3OWNZOGtRZHNXM3NHcFpxd0t0eURfTUZfYnFDaktLazNnTUdmWDdIUkJHSGFDX0pyVjhTOWt5Ny1XTVk2RHRqcndKcEJ4bk5CQ2JnTGxkMlFPbWfSAWZBVV95cUxPUnZGdng1Vy13bzJyQWxHU19YdjRsOV83Mlk3bWVGSmI5YUJJcWp2RzVhX2d6QWdRaDdBUWpfM0x1c05hTk9xX2RSdUtMcjNQSUdrSHBRNEhqYkE5ckJZSFVWTlJYMXc?oc=5)
+
+---
+
