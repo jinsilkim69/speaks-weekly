@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-29T12:21:13.562Z",
+  "lastCheckedAt": "2026-11-29T12:31:17.557Z",
   "seenPostIds": {
-    "216ecdff24dead43d745674ccef56fde54043c875df35002fde034f01072d79b": {
-      "seenAt": "2026-11-26T15:21:17.341Z",
-      "title": "‘신천지 의혹’ 갈등에 모인 중진들…김민석·정청래는 자리 비웠다 - 중앙일보",
-      "targetName": "김민석"
-    },
-    "3c2fec4d0509ba3462fcbc5300b2c6a87acf27a63d24fadd6c0c02b2eb3ada0d": {
-      "seenAt": "2026-11-26T15:21:18.112Z",
-      "title": "‘신천지 의혹’ 갈등에 모인 중진들…김민석·정청래는 자리 비웠다 - 중앙일보",
-      "targetName": "정청래"
-    },
-    "92df409553a8912c295a8d51a836baed1acaf4e80bcd8742f0baa32907f0b743": {
-      "seenAt": "2026-11-26T15:28:35.411Z",
-      "title": "與 중진 만찬에 김민석·정청래 불참…정청래 \"화해 빙자 몽둥이 찜질\" - 머니투데이 - 머니투데이",
-      "targetName": "정청래"
-    },
     "3620112305f33dbafe32892ec2c0504cc4b8e09a7401bc9bb52baa50588d88a7": {
       "seenAt": "2026-11-26T15:31:16.645Z",
       "title": "이젠 대놓고 ‘김민석 사퇴’ 외친다…거칠어지는 친청 - 중앙일보",
@@ -2515,31 +2500,19 @@
       "seenAt": "2026-11-29T12:21:15.870Z",
       "title": "與 최민희 중징계 파장…친청계 “김민석 영구 제명” 반발 - 국제신문",
       "targetName": "김민석"
+    },
+    "0da0212aa1000494dcaffb04be5532f66e36faac0d3eb190e186112f0361c4e5": {
+      "seenAt": "2026-11-29T12:31:19.282Z",
+      "title": "Trump defends controversial Ramaswamy ad as top Republicans call for taking it down - ABC News - Breaking News, Latest News and Videos",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "0da0212aa1000494dcaffb04be5532f66e36faac0d3eb190e186112f0361c4e5",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Trump defends controversial Ramaswamy ad as top Republicans call for taking it down - ABC News - Breaking News, Latest News and Videos",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOWWdRWUZaNElhU19rRC10RXZVenItNHJBckpHay16TUs4el84LW9oNm9EZ2ZMNUZPMUNERlB3dkhONl9hSjl4MVNHRml1TDlybzkzLU5vU2FzUzBfeFVJN0RJZ05PMDBnaUo3RGZ1WHA2THBFM0NRQm1adVVhRWc1X25yRXYzbGJVNEZsUk9lT2tzNW9rdmM1V1djZjXSAaIBQVVfeXFMT0pUTTl0OUFuWm1yYnNaZWlkM2k4dGlkRkd5NVVTMXF1bkV2cWlMTzNWdUhYVGtGV01TSHF6d0hteU1MVjNvOTVNTzdqZ3ZwRFkzMTJNdFg5MEMtbkVhNGtLRG5lNnpKc3hQenpKeTNHZGMtb1Y4YmY3bFI5YS05QkZwdE9ocV9YTllMRjE5WXo3cXF3emRTNm1Nd0s3NzJKVEtn?oc=5\" target=\"_blank\">Trump defends controversial Ramaswamy ad as top Republicans call for taking it down</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC News - Breaking News, Latest News and Videos</font>",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWWdRWUZaNElhU19rRC10RXZVenItNHJBckpHay16TUs4el84LW9oNm9EZ2ZMNUZPMUNERlB3dkhONl9hSjl4MVNHRml1TDlybzkzLU5vU2FzUzBfeFVJN0RJZ05PMDBnaUo3RGZ1WHA2THBFM0NRQm1adVVhRWc1X25yRXYzbGJVNEZsUk9lT2tzNW9rdmM1V1djZjXSAaIBQVVfeXFMT0pUTTl0OUFuWm1yYnNaZWlkM2k4dGlkRkd5NVVTMXF1bkV2cWlMTzNWdUhYVGtGV01TSHF6d0hteU1MVjNvOTVNTzdqZ3ZwRFkzMTJNdFg5MEMtbkVhNGtLRG5lNnpKc3hQenpKeTNHZGMtb1Y4YmY3bFI5YS05QkZwdE9ocV9YTllMRjE5WXo3cXF3emRTNm1Nd0s3NzJKVEtn?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 10:40:15 GMT",
-        "source": "ABC News - Breaking News, Latest News and Videos",
-        "ageHours": 1.7
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "b315ffaf2b47a4f43b6a5fe0eb8e80e406241f215289b7a0461b477e7ac0ae36",
-    "title": "與 최민희 중징계 파장…친청계 “김민석 영구 제명” 반발 - 국제신문",
+    "postId": "0da0212aa1000494dcaffb04be5532f66e36faac0d3eb190e186112f0361c4e5",
+    "title": "Trump defends controversial Ramaswamy ad as top Republicans call for taking it down - ABC News - Breaking News, Latest News and Videos",
     "bot": "jongsuk_pol_bot",
-    "runId": "46261796432",
-    "sentAt": "2026-11-29T12:21:15.560Z"
+    "runId": "46262678209",
+    "sentAt": "2026-11-29T12:31:18.591Z"
   }
 }
