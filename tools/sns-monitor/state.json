@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-29T04:11:13.758Z",
+  "lastCheckedAt": "2026-11-29T04:21:13.633Z",
   "seenPostIds": {
-    "94bebc214c0bfd3b602b7ef1cbcc9e31c06be3514e88c20caa0af23a1d4c0606": {
-      "seenAt": "2026-11-26T05:51:13.761Z",
-      "title": "민주당 내홍, 송영길·정청래 공개 설전…중진 회동서 수습 주목 - 국제뉴스",
-      "targetName": "정청래"
-    },
     "fcd0c972865ed203c511f8919453dc24fbdc9df0518b9262e5247098a457b431": {
       "seenAt": "2026-11-26T06:01:14.577Z",
       "title": "정청래, 대통령에겐 '베리 굿' 송영길,김민석에겐 맹공!' (261125 수요일 방송) 김용남 박진영 장성철 허재무 - 경향신문",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-11-29T04:11:15.002Z",
       "title": "조국혁신당, 조희대 대법원장 탄핵추진단 기자간담회 - www.gukjenews.com",
       "targetName": "조국"
+    },
+    "3511a17fce846dd3fde2b7e73753c0614e15d532f78ab7e94d16bdea02176f9f": {
+      "seenAt": "2026-11-29T04:21:15.069Z",
+      "title": "이재명 대통령, 마약범죄 전면전 선언…범정부 대응 강화 - 일간투데이",
+      "targetName": "이재명"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "5e78d7f0ef785ec8b032c638e0597b75edac8c3fdab85774fb3ea99b1d38b58f",
-    "title": "조국혁신당, 조희대 대법원장 탄핵추진단 기자간담회 - www.gukjenews.com",
+    "postId": "3511a17fce846dd3fde2b7e73753c0614e15d532f78ab7e94d16bdea02176f9f",
+    "title": "이재명 대통령, 마약범죄 전면전 선언…범정부 대응 강화 - 일간투데이",
     "bot": "jongsuk_pol_bot",
-    "runId": "46223658354",
-    "sentAt": "2026-11-29T04:11:14.495Z"
+    "runId": "46224406468",
+    "sentAt": "2026-11-29T04:21:14.516Z"
   }
 }

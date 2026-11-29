@@ -15783,3 +15783,16 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령, 마약범죄 전면전 선언…범정부 대응 강화 - 일간투데이
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령, 마약범죄 전면전 선언…범정부 대응 강화
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTFBPcnRZeTVXaWxIeGNvSkNWNjNyREdDa240S3FBVEpwb0JLckFLSm8tcTZGRjBpRlRUeGt4UmRjbVdCSkRxOU9oejlZTU9DUl9KZWxpUWUzY2ZpQVE3WkthNmNkNHVxV2dQSm9Z?oc=5)
+
+---
+
