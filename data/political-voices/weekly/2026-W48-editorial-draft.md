@@ -17044,3 +17044,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** “노무현 정신으로 쓸어내자” 민주당내 김민석 사퇴 집회…장성민 “반명의 정권교체론” - www.dt.co.kr
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] “노무현 정신으로 쓸어내자” 민주당내 김민석 사퇴 집회…장성민 “반명의 정권교체론”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zOFNuOEdSWmtCN2wzenMyS2VzX3RYN01NcEF5NUJFNlV5Z0FIT2JyczRYNzJWUldpSmZnUE9LWnB2b3RKT3ROVm1mMlJRQQ?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 최민희 중징계에 장외 반발…답변 피한 김민석 - SBS 뉴스
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 최민희 중징계에 장외 반발…답변 피한 김민석
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2S0lIVk1IeXB4U3Vna3RiUVMzQzZzOFFfbDRFVVNmb3BFODJkRl9mNE5XQ05KaG91cktCdGxkYnJQMms4Rnh3RUZDOUVOSGdHdFZvbFhudGNYc29KaFdtck80dmxhZ9IBZkFVX3lxTFB2S0lIVk1IeXB4U3Vna3RiUVMzQzZzOFFfbDRFVVNmb3BFODJkRl9mNE5XQ05KaG91cktCdGxkYnJQMms4Rnh3RUZDOUVOSGdHdFZvbFhudGNYc29KaFdtck80dmxhZw?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 與의원 152명 "하나 된 민주당으로 민생 전념"…김민석·정청래는 불참 - 매일일보
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 與의원 152명 "하나 된 민주당으로 민생 전념"…김민석·정청래는 불참
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FbWJTampMdnpYUzRwaTk2a2dSdHM0NHNPR3QzeTdsbWlmcWNwcjl5R1hIRFN6Rm52VzJabVo1YWllUkNZaWZkSjRkOXQ5YnJOZEY4NGpjNFh5UEcwdC12ZG0tT2o?oc=5)
+
+---
+

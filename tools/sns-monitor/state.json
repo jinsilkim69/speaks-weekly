@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-29T10:31:17.176Z",
+  "lastCheckedAt": "2026-11-29T10:41:16.161Z",
   "seenPostIds": {
-    "d95efa4a886995109f77c603cbf088341e1bb326c4923409b29f6d1b6684d4f7": {
-      "seenAt": "2026-11-26T13:31:18.670Z",
-      "title": "조국, 12월 울릉도·독도 방문 추진…`독도원정대` 일정 공개 - 매일신문",
-      "targetName": "조국"
-    },
-    "300f52479c7f0d94c68db7fe4bab9c19b5d2222ed0e17e67cd20239b02829e3a": {
-      "seenAt": "2026-11-26T13:31:19.434Z",
-      "title": "조국 “공공기관 이전 부지 매각 말고 공공주택 지어야” - 조세일보",
-      "targetName": "조국"
-    },
-    "e676d41d17bb6645e600476bc7811aac00b3a7087a1f5efb4b877cf7fdfd26ce": {
-      "seenAt": "2026-11-26T13:41:15.312Z",
-      "title": "與중진들, 만찬회동서 \"단결·민생전념\"…김민석·정청래는 불참 - 연합뉴스",
-      "targetName": "김민석"
-    },
     "e12ec423ca184fdd10c29f8f1878c808fbbc3934c7c1398793e361459ba36a4d": {
       "seenAt": "2026-11-26T13:41:15.993Z",
       "title": "민주당 중진 12명 만찬 회동…김민석·정청래 만남은 불발 - 뉴스1",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-11-29T10:31:19.982Z",
       "title": "한동훈, 제명 불복 법정행 예고… 국힘 내홍 격화 계속되나 - 천지일보",
       "targetName": "한동훈"
+    },
+    "e1c22792a26f9f40cb0283918027eb3ddb70d67964b53ccf5378285c4e92dd45": {
+      "seenAt": "2026-11-29T10:41:17.866Z",
+      "title": "“노무현 정신으로 쓸어내자” 민주당내 김민석 사퇴 집회…장성민 “반명의 정권교체론” - www.dt.co.kr",
+      "targetName": "김민석"
+    },
+    "677953014eaef94537fb0bbd9e43c0601be4d847cafaa35c66ad8a843c41619d": {
+      "seenAt": "2026-11-29T10:41:18.688Z",
+      "title": "최민희 중징계에 장외 반발…답변 피한 김민석 - SBS 뉴스",
+      "targetName": "김민석"
+    },
+    "763df82067d9bd34a15d71ed1cf3a5086e5635d647d17bdbca4ecc0e605c2ebd": {
+      "seenAt": "2026-11-29T10:41:19.519Z",
+      "title": "與의원 152명 \"하나 된 민주당으로 민생 전념\"…김민석·정청래는 불참 - 매일일보",
+      "targetName": "정청래"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "e1c22792a26f9f40cb0283918027eb3ddb70d67964b53ccf5378285c4e92dd45",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "“노무현 정신으로 쓸어내자” 민주당내 김민석 사퇴 집회…장성민 “반명의 정권교체론” - www.dt.co.kr",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zOFNuOEdSWmtCN2wzenMyS2VzX3RYN01NcEF5NUJFNlV5Z0FIT2JyczRYNzJWUldpSmZnUE9LWnB2b3RKT3ROVm1mMlJRQQ?oc=5\" target=\"_blank\">“노무현 정신으로 쓸어내자” 민주당내 김민석 사퇴 집회…장성민 “반명의 정권교체론”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.dt.co.kr</font>",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zOFNuOEdSWmtCN2wzenMyS2VzX3RYN01NcEF5NUJFNlV5Z0FIT2JyczRYNzJWUldpSmZnUE9LWnB2b3RKT3ROVm1mMlJRQQ?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 03:16:39 GMT",
-        "source": "www.dt.co.kr",
-        "ageHours": 6.9
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "677953014eaef94537fb0bbd9e43c0601be4d847cafaa35c66ad8a843c41619d",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "최민희 중징계에 장외 반발…답변 피한 김민석 - SBS 뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2S0lIVk1IeXB4U3Vna3RiUVMzQzZzOFFfbDRFVVNmb3BFODJkRl9mNE5XQ05KaG91cktCdGxkYnJQMms4Rnh3RUZDOUVOSGdHdFZvbFhudGNYc29KaFdtck80dmxhZ9IBZkFVX3lxTFB2S0lIVk1IeXB4U3Vna3RiUVMzQzZzOFFfbDRFVVNmb3BFODJkRl9mNE5XQ05KaG91cktCdGxkYnJQMms4Rnh3RUZDOUVOSGdHdFZvbFhudGNYc29KaFdtck80dmxhZw?oc=5\" target=\"_blank\">최민희 중징계에 장외 반발…답변 피한 김민석</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SBS 뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2S0lIVk1IeXB4U3Vna3RiUVMzQzZzOFFfbDRFVVNmb3BFODJkRl9mNE5XQ05KaG91cktCdGxkYnJQMms4Rnh3RUZDOUVOSGdHdFZvbFhudGNYc29KaFdtck80dmxhZ9IBZkFVX3lxTFB2S0lIVk1IeXB4U3Vna3RiUVMzQzZzOFFfbDRFVVNmb3BFODJkRl9mNE5XQ05KaG91cktCdGxkYnJQMms4Rnh3RUZDOUVOSGdHdFZvbFhudGNYc29KaFdtck80dmxhZw?oc=5",
-        "pubDate": "Sat, 28 Nov 2026 22:09:00 GMT",
-        "source": "SBS 뉴스",
-        "ageHours": 12
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "763df82067d9bd34a15d71ed1cf3a5086e5635d647d17bdbca4ecc0e605c2ebd",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "與의원 152명 \"하나 된 민주당으로 민생 전념\"…김민석·정청래는 불참 - 매일일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FbWJTampMdnpYUzRwaTk2a2dSdHM0NHNPR3QzeTdsbWlmcWNwcjl5R1hIRFN6Rm52VzJabVo1YWllUkNZaWZkSjRkOXQ5YnJOZEY4NGpjNFh5UEcwdC12ZG0tT2o?oc=5\" target=\"_blank\">與의원 152명 \"하나 된 민주당으로 민생 전념\"…김민석·정청래는 불참</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FbWJTampMdnpYUzRwaTk2a2dSdHM0NHNPR3QzeTdsbWlmcWNwcjl5R1hIRFN6Rm52VzJabVo1YWllUkNZaWZkSjRkOXQ5YnJOZEY4NGpjNFh5UEcwdC12ZG0tT2o?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 09:52:18 GMT",
-        "source": "매일일보",
-        "ageHours": 0.3
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "bb8f7624af8199d9c1673205a402a50c162543d161f409d39ac61ca274419c34",
@@ -2629,13 +2581,61 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "92a145ac8beffaec0742edb4950eac7800964f92cf9326b89c02e2c609cb2b0b",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "이재명 대통령, 2차 공공기관 지방 이전에 집중 배치 강조 - 경북일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5ScHJNaEtlMTgxc19fYnZEb0ZpWTRzRUtfRDJLSjl1VnQ5OFJXdEtmdWtFRzVZSU9SVlFobGMtTmpOdGZEUXpLU2pCc1FnV3lDQUJWbjctamZRMHh2S3BLcXZ1SkZJTXJxQ1ZTRVNzcw?oc=5\" target=\"_blank\">이재명 대통령, 2차 공공기관 지방 이전에 집중 배치 강조</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">경북일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ScHJNaEtlMTgxc19fYnZEb0ZpWTRzRUtfRDJLSjl1VnQ5OFJXdEtmdWtFRzVZSU9SVlFobGMtTmpOdGZEUXpLU2pCc1FnV3lDQUJWbjctamZRMHh2S3BLcXZ1SkZJTXJxQ1ZTRVNzcw?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 10:20:19 GMT",
+        "source": "경북일보",
+        "ageHours": 0.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "b4facb2ad777f3a0c0ceec7e2737cf47aec338a3b8aedb1a2e5dd2e0131ff8d6",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "與 최민희 중징계 파장…친청계 “김민석 영구 제명” 반발 - 국제신문",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOWjVtQUxnVzg3Z0YxajFPdzlRMlBtYWczMnBpUXZkS1BmWFVEVUR4RmRjOEJoY2ozVXc4ZkY2WWhKeUtqUjMzRHU1N2M3ZFBWSEZDM1RVVkZ0THRONzJrQjZvTVh5UnE1eFdITVlEbDNlYW8ydVZoNDY4dGpvdFU5blhjYktWNzhUZ216cjVSR19mYzg?oc=5\" target=\"_blank\">與 최민희 중징계 파장…친청계 “김민석 영구 제명” 반발</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">국제신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWjVtQUxnVzg3Z0YxajFPdzlRMlBtYWczMnBpUXZkS1BmWFVEVUR4RmRjOEJoY2ozVXc4ZkY2WWhKeUtqUjMzRHU1N2M3ZFBWSEZDM1RVVkZ0THRONzJrQjZvTVh5UnE1eFdITVlEbDNlYW8ydVZoNDY4dGpvdFU5blhjYktWNzhUZ216cjVSR19mYzg?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 10:31:00 GMT",
+        "source": "국제신문",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "5b66a95bd840e249cee2621d0619b9162aac693e1cff9f7871fbf8a8147132e0",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "與의원 152명 \"내분 멈춰야\"... 김민석·정청래는 불참 - 조선일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxNdkpkRzBwTWp3MFAwX1Bwd1UzV0pjMG1aMkNzR1h3ZXp0SndhYVRveVhqQzV6NFlSOTlSVmREOXBLM3VIek5VcVk1Q1owSmZDMmFLcFg0R2tSc1BTQUFjMU5fSmk0MUdiSUFjT2toWDhNZ19kWU9ZYkRCM0xNTF9sU2RZa19iZw?oc=5\" target=\"_blank\">與의원 152명 \"내분 멈춰야\"... 김민석·정청래는 불참</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">조선일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdkpkRzBwTWp3MFAwX1Bwd1UzV0pjMG1aMkNzR1h3ZXp0SndhYVRveVhqQzV6NFlSOTlSVmREOXBLM3VIek5VcVk1Q1owSmZDMmFLcFg0R2tSc1BTQUFjMU5fSmk0MUdiSUFjT2toWDhNZ19kWU9ZYkRCM0xNTF9sU2RZa19iZw?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 07:39:53 GMT",
+        "source": "조선일보",
+        "ageHours": 3
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "b4f6e2e8d6387d18271cbc33a40f477d3dcd4c95a5575030e0092ec15cf96497",
-    "title": "한동훈, 제명 불복 법정행 예고… 국힘 내홍 격화 계속되나 - 천지일보",
+    "postId": "763df82067d9bd34a15d71ed1cf3a5086e5635d647d17bdbca4ecc0e605c2ebd",
+    "title": "與의원 152명 \"하나 된 민주당으로 민생 전념\"…김민석·정청래는 불참 - 매일일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "46252693371",
-    "sentAt": "2026-11-29T10:31:19.632Z"
+    "runId": "46253514791",
+    "sentAt": "2026-11-29T10:41:19.112Z"
   }
 }
