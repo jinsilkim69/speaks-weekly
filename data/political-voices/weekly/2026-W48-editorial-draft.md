@@ -16810,3 +16810,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 여당 의원 152명 '당내 갈등 중단' 성명‥김민석·정청래는 불참 - MBC 뉴스
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 여당 의원 152명 '당내 갈등 중단' 성명‥김민석·정청래는 불참
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTE1WUEl4MGxlVEdxM3o4TDZlMUxqWUxxa05FMXJfS1liQUlrRXBKa3hJWVhMZU5DZk9jcTZDaUx0enQwd255Mmo5UFNYaW95ZWowX2l5NlprajB5OF9aMkxFdGhpSzUtWnFNd0F3R2VGYnNWdGMzQjItUdIBeEFVX3lxTE00aVZZaWI1NjdZY1VBLTdkc1RQcG9DZXV1NEpWVHBMeXBtdWZvX21OaWZPMnRlU0NESVR2c0k4YWZ0bEhXUXMyQ09JV1ZSTjd4SUJJNlJxbzR3SVFsTktsckRONGZTbFpyN1YzWDhpcWNOOGpNTHBGWA?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** "이재명 날 버린다? 그럼 나도"끈 떨어진 김민석 결심 굳혀...?! [주말 몰아보기] - 펜앤마이크
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] "이재명 날 버린다? 그럼 나도"끈 떨어진 김민석 결심 굳혀...?!
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE5MMHoxTDZERzFZWXhhN1o2dm56V1B1UWt5dVBMMGxoTFFvcnBIbHNzOW5HZ19rSFlkR0FtaUMzLTlHbVcxZDJxUGg5Nk05MlZSa0F0UjBZYlNNNXQzMkl1d0ZWbGM0QzZtYjFR0gFvQVVfeXFMTjhNaDJyMTYzekdkanhqNFVqbWw0SVk4ZEhLLThOVEdac283TmUwaEU4WjZHbWtnZGloaVdvbXBaTmxzeVdlUG9sU1ZvLWM0M1dmdHBwWlJEb0YyM0JTMnpGQU9FQlR6My02Q0NnN3VN?oc=5)
+
+---
+
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** 혁신당 신장식 “차기 총선서 민주당과 경쟁…‘반개혁 지역구’에 후보 낼 것” - KBS 뉴스
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 혁신당 신장식 “차기 총선서 민주당과 경쟁…‘반개혁 지역구’에 후보 낼 것”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Dczl1RTY0OVR2eWxjRkRPSl9BVE8yN241eGQ1d0xQc0tPNzk1eFhwdlY0ZWlUVXRSYlpFQ2duM3hlRjBGcmZTZTRSZUVxeGxiTzZmckJsYkZDVjQ?oc=5)
+
+---
+
