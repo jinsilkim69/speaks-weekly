@@ -16264,3 +16264,42 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 文 전 대통령 "조국혁신당, 민주당과 연대 주저하지 않아야" - 뉴스핌
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 文 전 대통령 "조국혁신당, 민주당과 연대 주저하지 않아야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXEFVX3lxTFA3WGlkSWIxVDFoRFlWSV9vOERPVW8tZW5UR09rMXdHREFfaUNPZFQ5Ry1nUmc1WXhBdDRvTkN5VkFpNzV3VHNqR2tTaVppTDA1YUx1UElrd2g3UjJm?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당 창당 1000일 기념식에서 대화하는 조국-최인호 - 선데이타임즈
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당 창당 1000일 기념식에서 대화하는 조국-최인호
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fMU15eGdULTBtbi11VnltMjUzYzdzWWtIMXhOSTJCSmNmSFhBUThPWUpBcFJXZ2FFcGFoZmtrLU1vYjI0aFQ4LU1hSkNCRzA4b3pSOTJB?oc=5)
+
+---
+
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** 문재인, 혁신당에 '민주·혁신 통합' 주문…신장식 독자노선에 변수 - OBC 뉴스
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 문재인, 혁신당에 '민주·혁신 통합' 주문…신장식 독자노선에 변수
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE1mNkxkSjdtdHJwYnZvckltR2FVb0VkZkRicjVJdm5nODVGR21DRVZNZjh3UDRHRE1zcFhEbks0UVhXcGRyNF9GS3dLMG9veWUzOXZJMEhxeWxKaGkxVWVXT2xXcGlyVEZTWEE?oc=5)
+
+---
+
