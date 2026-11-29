@@ -15406,3 +15406,29 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령, 강원 동해시 'GS 인공지능 데이터센터' 착공식 참석… "AI 선도국가 내일 비출 것" - 뉴스21 통신
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령, 강원 동해시 'GS 인공지능 데이터센터' 착공식 참석… "AI 선도국가 내일 비출 것"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DQUt4bkthd05CYXBHRlpKWGxVckdnRWhDc0hxTTYxVzItamM3WlpvZkhpQ0tmUjBjZWJXcnRzT2JFbnUzN0dZVXlRam42TkxZX24xZldB?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 최민희 당원권 정지 2년…친청계 반발·김민석 사퇴 요구 확산 - 국제뉴스
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 최민희 당원권 정지 2년…친청계 반발·김민석 사퇴 요구 확산
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE9zenJ3dFpwYl9RSXJrQ2hMZldHVVNQd3E1ZjlpUVJETWdkZFZPYUl2aHdZUnVqa0Q2aUI1NTY3UmptUEFnQ3ExUGRoMTRhVElpb1JTcEVHVHVZcWxXQTZreElQVjlXd2luVlJFRmxn?oc=5)
+
+---
+
