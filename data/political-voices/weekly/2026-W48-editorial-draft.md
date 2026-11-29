@@ -15666,3 +15666,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** (최인식 AI경영이야기) 민주당 권력투쟁, 잡아먹느냐 잡아먹히느냐… 정청래의 다음 수는? - 한국소통저널
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] (최인식 AI경영이야기) 민주당 권력투쟁, 잡아먹느냐 잡아먹히느냐… 정청래의 다음 수는?
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FaVBUaXJvLVNTLTlEMm5NN1c4bUltYjRVeHBIZTdvLVFCcm40dTBsY0ZlZDk0b3Z6NjhVc0dVbWxvYmFremlrOHQ0bDhwQV9rdng5b3c4Qk9kWklsWklmT2VHSmgwOV9l?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당, 조희대 대법원장 탄핵추진단 기자간담회 - 뉴시스
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당, 조희대 대법원장 탄핵추진단 기자간담회
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Xa3VvbnFRZm5mOWJjcE1XTDJjbHRzRzM2S3pmSFR5b1B4a2pNQmVYTEF6bnFwaXZvUF9ocHBob01xUVp0VVVMazdxSUthTU9vT3hOcFdSODJ3UlBSSGhnb0V3?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당 "진보5당 曺 탄핵추진단 구성…3일 소추안 의결하자" - 이데일리
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당 "진보5당 曺 탄핵추진단 구성…3일 소추안 의결하자"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMigAFBVV95cUxQaXN4MXd3cURraEpSZ3ZhUEU5dmFEVTY1N18tTUEyUlRubEY4TXVJV2J4UkNTRS1Qd3FkWjlSSHNReDBjSHQycnh6ZXByZmlrZ0JPU1ZSdnN6ZE1RaFBVcTIzLWItOU03QUJHU2dGYlZwc0FZTkpWWFotd2VldmFGMg?oc=5)
+
+---
+
