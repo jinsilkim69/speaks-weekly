@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-29T08:51:19.851Z",
+  "lastCheckedAt": "2026-11-29T09:01:19.103Z",
   "seenPostIds": {
-    "bec31332835b38b3c895bc412286df1bf3fcbd25d74e53a162f79669e4e46207": {
-      "seenAt": "2026-11-26T10:21:15.743Z",
-      "title": "친청 지지층 28일 김민석 사퇴 촉구 집회…여권 분열 심화 - 법치뉴스",
-      "targetName": "김민석"
-    },
-    "c88082cc16d40a266d4bd8cb5432c24d53ad858b8cacec08487d8db9d503f044": {
-      "seenAt": "2026-11-26T10:21:16.459Z",
-      "title": "\"정청래 결자해지 (=김민석 사퇴해!)\" #shorts - OhmyNews",
-      "targetName": "김민석"
-    },
-    "764159df460ff4197ddd205f6b015b73bb2d9d7e333ca80258188526ecf92e24": {
-      "seenAt": "2026-11-26T10:31:15.790Z",
-      "title": "이재호 연수구청장, 송영길 의원 사과 촉구...“부영 부지 토양정화 먼저” - 미디어인천신문",
-      "targetName": "송영길"
-    },
     "fc972ae686d1172bf1f44b039e75ebc2d5b7b9f5d3f39545a14adffe56c20c79": {
       "seenAt": "2026-11-26T10:31:16.450Z",
       "title": "How Trump has marked Thanksgiving by launching into Truth Social rant - The Independent",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-11-29T08:51:23.035Z",
       "title": "문재인 전 대통령, 조국혁신당 창당 1천일 축사서 \"민주개혁 진영 결집·이재명 정부 성공 힘 모아달라\" - 스페셜타임스",
       "targetName": "조국"
+    },
+    "1b389fdd121b33471d018dfcfe13a8186d6a507f8b4ba6d9a6517a4a5c3f25a0": {
+      "seenAt": "2026-11-29T09:01:20.208Z",
+      "title": "'창당 1000일' 조국혁신당 \"민주당과 경쟁·국힘 심판…내란격퇴연합 복원\" - news.sbs.co.kr",
+      "targetName": "조국"
+    },
+    "027ce8e22fd7f7e1d3e209633c1b42bf7fc30cf545b176090db6d03b74b62c57": {
+      "seenAt": "2026-11-29T09:01:20.861Z",
+      "title": "문재인 전 대통령 “조국혁신당, 민주당과 연대·통합 주저 말아야” - 세계일보",
+      "targetName": "조국"
+    },
+    "5af5e2c8b6de08d7094d1cd2cfeca2036b15ed63c4068a0e9811ee6809d5bd87": {
+      "seenAt": "2026-11-29T09:01:21.531Z",
+      "title": "What’s behind Trump’s post about Iraq? - Egypt Independent",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "1b389fdd121b33471d018dfcfe13a8186d6a507f8b4ba6d9a6517a4a5c3f25a0",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "'창당 1000일' 조국혁신당 \"민주당과 경쟁·국힘 심판…내란격퇴연합 복원\" - news.sbs.co.kr",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOYm5IcWpvOXBpLWpHaTJ4RmhYeDVTVVFCQnNiX2tKRURINFFPVmdyeFZndFNEMFlMdzlrRDhONExuelFtSmNVM0dHZGxqcFpPV3dzN2pyb0J0bjBZV00zcHdfelVfenh3OWRrdl9Ua25aYnRacnFVaEtqX0p3dlUzMHpDcmMxb0xESnVxNE12bw?oc=5\" target=\"_blank\">'창당 1000일' 조국혁신당 \"민주당과 경쟁·국힘 심판…내란격퇴연합 복원\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">news.sbs.co.kr</font>",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYm5IcWpvOXBpLWpHaTJ4RmhYeDVTVVFCQnNiX2tKRURINFFPVmdyeFZndFNEMFlMdzlrRDhONExuelFtSmNVM0dHZGxqcFpPV3dzN2pyb0J0bjBZV00zcHdfelVfenh3OWRrdl9Ua25aYnRacnFVaEtqX0p3dlUzMHpDcmMxb0xESnVxNE12bw?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 08:18:39 GMT",
-        "source": "news.sbs.co.kr",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "027ce8e22fd7f7e1d3e209633c1b42bf7fc30cf545b176090db6d03b74b62c57",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "문재인 전 대통령 “조국혁신당, 민주당과 연대·통합 주저 말아야” - 세계일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOYTVJYmZLVm5za3h1RE1OMVBySnJadWNIYmJuWXBiZnRHaF9oNTVCZ01YUm9iVkhXTWdDclFwQ2MxYTl1S3NGRWdKam1ZUWwxaGdlaVNndmrSAVRBVV95cUxORjFDS2lPMzYyZmJPeDhPSml3YlpvdHJfTWotaEJ5bVFnYVVCSXJCbW1Ba21mLXRiNjE4R0FMenJkYTVMbE5sQzUzbklLWFlCaTJ0a1M?oc=5\" target=\"_blank\">문재인 전 대통령 “조국혁신당, 민주당과 연대·통합 주저 말아야”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">세계일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOYTVJYmZLVm5za3h1RE1OMVBySnJadWNIYmJuWXBiZnRHaF9oNTVCZ01YUm9iVkhXTWdDclFwQ2MxYTl1S3NGRWdKam1ZUWwxaGdlaVNndmrSAVRBVV95cUxORjFDS2lPMzYyZmJPeDhPSml3YlpvdHJfTWotaEJ5bVFnYVVCSXJCbW1Ba21mLXRiNjE4R0FMenJkYTVMbE5sQzUzbklLWFlCaTJ0a1M?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 08:11:09 GMT",
-        "source": "세계일보",
-        "ageHours": 0.3
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "5af5e2c8b6de08d7094d1cd2cfeca2036b15ed63c4068a0e9811ee6809d5bd87",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "What’s behind Trump’s post about Iraq? - Egypt Independent",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFBPdF9YYmFVTWhFbTV5ZnQzWUJTOU5NWG9UNkFzWEppMnZPS2dhWmJocWc4UXkxSDMxcHprUXdyNmhuS1RuTTJkSW85ZENwVUpHV0REV0FfLWg5RW8zeDdscGUtaFdqRVZGYktqSmZYX1JXanR2RlBNaA?oc=5\" target=\"_blank\">What’s behind Trump’s post about Iraq?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Egypt Independent</font>",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPdF9YYmFVTWhFbTV5ZnQzWUJTOU5NWG9UNkFzWEppMnZPS2dhWmJocWc4UXkxSDMxcHprUXdyNmhuS1RuTTJkSW85ZENwVUpHV0REV0FfLWg5RW8zeDdscGUtaFdqRVZGYktqSmZYX1JXanR2RlBNaA?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 07:51:27 GMT",
-        "source": "Egypt Independent",
-        "ageHours": 0.7
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "72171f95eeb2766c6cb9d1f60d142eed07a3d2ae0192f643263136507a5c6895",
@@ -2597,13 +2549,61 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "612fb953025096a3fcf011c9440535b3fa78dc2df6b14f8a9c633c38f071b048",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "창당 1000일 조국혁신당…문재인은 ‘연대와 통합’, 신장식은 ‘민주당과 경쟁’ - 주간경향",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIRjhxZG8wMkE2RXEwSzlPSGVEQ2NFS1VnV0hSb1JheGpNV3pEUWR3NFZoYmhkbUZuSTVCdVFvNjdySFZ0TlExbnlQQU1oVmRPc216alloT0tlODRRU0E?oc=5\" target=\"_blank\">창당 1000일 조국혁신당…문재인은 ‘연대와 통합’, 신장식은 ‘민주당과 경쟁’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">주간경향</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIRjhxZG8wMkE2RXEwSzlPSGVEQ2NFS1VnV0hSb1JheGpNV3pEUWR3NFZoYmhkbUZuSTVCdVFvNjdySFZ0TlExbnlQQU1oVmRPc216alloT0tlODRRU0E?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 08:56:00 GMT",
+        "source": "주간경향",
+        "ageHours": 0.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "bffb0cb988bffa3632149805880456c04b268a49761eff766dbd1b971b6c8691",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "창당 1000일 혁신당, 조국 \"우리는 동아리 아니다\" - OhmyNews",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5ucGltcFhnYjdsUVZFZDVNVG9ic1hhU0oyT2RuWi11S0xQdTdUUmItREJHaXpkSVlBVlRMVkJURWpMc0VkUTQySmFKZnZ0cjluNW0tNWZabGszRjBvMVBTZjFWNTFUd293UWNKNDg2UXg3SmRDWThXVDNB0gF0QVVfeXFMUE8yRU1kaU14QUZHa2x3VFhnZnFjTWgxOTVub2YwN0ZxMFpZOG10bHUxVWRybDJZajZRZ0M2Z25odlBhcnAzTmJrMzdiMFNoV2hvZ1cxMUFoV2JteVd1a0stT1drSjFxaFlrWEdjSllVYjZNcTA?oc=5\" target=\"_blank\">창당 1000일 혁신당, 조국 \"우리는 동아리 아니다\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OhmyNews</font>",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ucGltcFhnYjdsUVZFZDVNVG9ic1hhU0oyT2RuWi11S0xQdTdUUmItREJHaXpkSVlBVlRMVkJURWpMc0VkUTQySmFKZnZ0cjluNW0tNWZabGszRjBvMVBTZjFWNTFUd293UWNKNDg2UXg3SmRDWThXVDNB0gF0QVVfeXFMUE8yRU1kaU14QUZHa2x3VFhnZnFjTWgxOTVub2YwN0ZxMFpZOG10bHUxVWRybDJZajZRZ0M2Z25odlBhcnAzTmJrMzdiMFNoV2hvZ1cxMUFoV2JteVd1a0stT1drSjFxaFlrWEdjSllVYjZNcTA?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 07:59:00 GMT",
+        "source": "OhmyNews",
+        "ageHours": 1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "fb252b1c090eef1183d4f40dc86d932ce3053971c43fc2a799da1221b36500a3",
+        "targetId": "shin_jangsik",
+        "targetName": "신장식",
+        "targetTitle": "조국혁신당 원내대변인",
+        "title": "창당 1000일 조국혁신당…문재인은 ‘연대와 통합’, 신장식은 ‘민주당과 경쟁’ - 주간경향",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIRjhxZG8wMkE2RXEwSzlPSGVEQ2NFS1VnV0hSb1JheGpNV3pEUWR3NFZoYmhkbUZuSTVCdVFvNjdySFZ0TlExbnlQQU1oVmRPc216alloT0tlODRRU0E?oc=5\" target=\"_blank\">창당 1000일 조국혁신당…문재인은 ‘연대와 통합’, 신장식은 ‘민주당과 경쟁’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">주간경향</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIRjhxZG8wMkE2RXEwSzlPSGVEQ2NFS1VnV0hSb1JheGpNV3pEUWR3NFZoYmhkbUZuSTVCdVFvNjdySFZ0TlExbnlQQU1oVmRPc216alloT0tlODRRU0E?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 08:56:00 GMT",
+        "source": "주간경향",
+        "ageHours": 0.1
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "661ec84199cff9539f0077334dfd5474e572c06c79e650011b47025060261c6b",
-    "title": "문재인 전 대통령, 조국혁신당 창당 1천일 축사서 \"민주개혁 진영 결집·이재명 정부 성공 힘 모아달라\" - 스페셜타임스",
+    "postId": "5af5e2c8b6de08d7094d1cd2cfeca2036b15ed63c4068a0e9811ee6809d5bd87",
+    "title": "What’s behind Trump’s post about Iraq? - Egypt Independent",
     "bot": "jongsuk_pol_bot",
-    "runId": "46244540939",
-    "sentAt": "2026-11-29T08:51:22.645Z"
+    "runId": "46245303788",
+    "sentAt": "2026-11-29T09:01:21.195Z"
   }
 }

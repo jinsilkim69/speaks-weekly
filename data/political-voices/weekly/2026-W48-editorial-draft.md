@@ -16654,3 +16654,42 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** '창당 1000일' 조국혁신당 "민주당과 경쟁·국힘 심판…내란격퇴연합 복원" - news.sbs.co.kr
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '창당 1000일' 조국혁신당 "민주당과 경쟁·국힘 심판…내란격퇴연합 복원"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMijwFBVV95cUxOYm5IcWpvOXBpLWpHaTJ4RmhYeDVTVVFCQnNiX2tKRURINFFPVmdyeFZndFNEMFlMdzlrRDhONExuelFtSmNVM0dHZGxqcFpPV3dzN2pyb0J0bjBZV00zcHdfelVfenh3OWRrdl9Ua25aYnRacnFVaEtqX0p3dlUzMHpDcmMxb0xESnVxNE12bw?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 문재인 전 대통령 “조국혁신당, 민주당과 연대·통합 주저 말아야” - 세계일보
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 문재인 전 대통령 “조국혁신당, 민주당과 연대·통합 주저 말아야”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOYTVJYmZLVm5za3h1RE1OMVBySnJadWNIYmJuWXBiZnRHaF9oNTVCZ01YUm9iVkhXTWdDclFwQ2MxYTl1S3NGRWdKam1ZUWwxaGdlaVNndmrSAVRBVV95cUxORjFDS2lPMzYyZmJPeDhPSml3YlpvdHJfTWotaEJ5bVFnYVVCSXJCbW1Ba21mLXRiNjE4R0FMenJkYTVMbE5sQzUzbklLWFlCaTJ0a1M?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** What’s behind Trump’s post about Iraq? - Egypt Independent
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] What’s behind Trump’s post about Iraq?
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTFBPdF9YYmFVTWhFbTV5ZnQzWUJTOU5NWG9UNkFzWEppMnZPS2dhWmJocWc4UXkxSDMxcHprUXdyNmhuS1RuTTJkSW85ZENwVUpHV0REV0FfLWg5RW8zeDdscGUtaFdqRVZGYktqSmZYX1JXanR2RlBNaA?oc=5)
+
+---
+
