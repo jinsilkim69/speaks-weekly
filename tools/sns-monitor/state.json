@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-29T15:31:24.742Z",
+  "lastCheckedAt": "2026-11-29T15:41:14.753Z",
   "seenPostIds": {
-    "b22e4a36b8da32a51047b9c7acc5adc64f6e6bdb62697acab936136bf3214390": {
-      "seenAt": "2026-11-26T20:31:20.535Z",
-      "title": "Trump unloads on critics in wide-ranging Thanksgiving Day rant - The Hill",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "3666557c11ca3586591fb9a0b1584a127ff6cfcdf4e135b33bf418617bb128d0": {
-      "seenAt": "2026-11-26T20:31:21.111Z",
-      "title": "Trump demands investigation into GDP data revisions - Axios",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "160a8829b2ec19a5260e7808b343a0065b3898ab49cb9f605f8113d4d8680252": {
       "seenAt": "2026-11-26T20:51:14.691Z",
       "title": "Trump urges Putin to end 'military aggression' in Europe - AFP.com",
@@ -2510,14 +2500,19 @@
       "seenAt": "2026-11-29T15:31:27.628Z",
       "title": "여당 161명 중 152명 “분열 멈춰야” 성명…김민석·정청래는 빠졌다 - 중앙일보",
       "targetName": "김민석"
+    },
+    "aa4deddfc3b3dbf6d29fcf07799ec5edcd054b65950917d2ed3d2160ca63903d": {
+      "seenAt": "2026-11-29T15:41:15.990Z",
+      "title": "여당 161명 중 152명 “분열 멈춰야” 성명…김민석·정청래는 빠졌다 - 중앙일보",
+      "targetName": "정청래"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "f49fe8fb4b814d93b239d6efee07d407215a8919ad95b902305aad4bb45ad72f",
+    "postId": "aa4deddfc3b3dbf6d29fcf07799ec5edcd054b65950917d2ed3d2160ca63903d",
     "title": "여당 161명 중 152명 “분열 멈춰야” 성명…김민석·정청래는 빠졌다 - 중앙일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "46278841826",
-    "sentAt": "2026-11-29T15:31:27.252Z"
+    "runId": "46279779151",
+    "sentAt": "2026-11-29T15:41:15.378Z"
   }
 }
