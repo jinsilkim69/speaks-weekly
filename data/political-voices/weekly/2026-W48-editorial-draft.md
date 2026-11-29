@@ -15705,3 +15705,16 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 징계 개입 의혹 확산…당 지도부 책임론으로 번져 - 국제뉴스
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 징계 개입 의혹 확산…당 지도부 책임론으로 번져
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE5VNmt3WU5YOFlLbFpIQjB4SG9GbW5CWnMxUU5tVzNqaTQ2eWx5Z3UwWjE5SXVmbExIWWVqWmVnUE8yTlFhY0dac29zeHdjV0Frc2pnT3kyMi1lLWJqVVN1dU5yNzhoU1NIZkRkUXV3?oc=5)
+
+---
+
