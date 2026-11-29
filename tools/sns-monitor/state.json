@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-29T10:21:13.081Z",
+  "lastCheckedAt": "2026-11-29T10:31:17.176Z",
   "seenPostIds": {
-    "58e21e235c490cbca9d597abefdfc1b00a58ff91a06f9186f3d8ffdadf00903b": {
-      "seenAt": "2026-11-26T13:21:17.689Z",
-      "title": "박홍근 \"김민석·한병도 만나 예산안 법정기한 내 처리 간곡히 부탁\" - 뉴스1",
-      "targetName": "김민석"
-    },
-    "8552b23e5ffb734dcb2bc94cf5d2367618990362b31d861034ae4bd9274ee07a": {
-      "seenAt": "2026-11-26T13:21:18.370Z",
-      "title": "최민희 징계 심의 앞두고 與 중진 모임...김민석·정청래 불참 - 조선일보",
-      "targetName": "정청래"
-    },
-    "75e72bebff370e3187450f59b2b2aa1c9a62a60f68ab95cd0815f54fe3f68d05": {
-      "seenAt": "2026-11-26T13:31:17.889Z",
-      "title": "정청래, 중진 회동 불참→‘친명’ 직격…“몽둥이로 맞고 위로도 없었다” - 헤럴드경제",
-      "targetName": "정청래"
-    },
     "d95efa4a886995109f77c603cbf088341e1bb326c4923409b29f6d1b6684d4f7": {
       "seenAt": "2026-11-26T13:31:18.670Z",
       "title": "조국, 12월 울릉도·독도 방문 추진…`독도원정대` 일정 공개 - 매일신문",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-11-29T10:21:15.618Z",
       "title": "김민석·정청래 뺀 민주당 152명 “단합” - 채널A",
       "targetName": "정청래"
+    },
+    "e84722c2525fa1a260afea91b951d975a2079a356783378796804891e345d307": {
+      "seenAt": "2026-11-29T10:31:18.624Z",
+      "title": "조국혁신당, 창당 1000일 맞아…신장식 “민주당과 경쟁하겠다” - 매일경제",
+      "targetName": "신장식"
+    },
+    "f1976077ba4adfebbe63cc3b6028d1b90d22f451e2f4dd4773ea92aa87cf97d2": {
+      "seenAt": "2026-11-29T10:31:19.311Z",
+      "title": "이재명 대통령 “공공기관 이전 원칙대로” - 제민일보",
+      "targetName": "이재명"
+    },
+    "b4f6e2e8d6387d18271cbc33a40f477d3dcd4c95a5575030e0092ec15cf96497": {
+      "seenAt": "2026-11-29T10:31:19.982Z",
+      "title": "한동훈, 제명 불복 법정행 예고… 국힘 내홍 격화 계속되나 - 천지일보",
+      "targetName": "한동훈"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "e84722c2525fa1a260afea91b951d975a2079a356783378796804891e345d307",
-        "targetId": "shin_jangsik",
-        "targetName": "신장식",
-        "targetTitle": "조국혁신당 원내대변인",
-        "title": "조국혁신당, 창당 1000일 맞아…신장식 “민주당과 경쟁하겠다” - 매일경제",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE50U21idlpoUVZjX3NRMHVzbWtfV0hqVXZOdDlJbnBZSGdwWHNOS0VZZzFYZktZUEc2djdVUDBUZ21YT0djRlFwOEpnY01maGlhOXNLSHVB?oc=5\" target=\"_blank\">조국혁신당, 창당 1000일 맞아…신장식 “민주당과 경쟁하겠다”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일경제</font>",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50U21idlpoUVZjX3NRMHVzbWtfV0hqVXZOdDlJbnBZSGdwWHNOS0VZZzFYZktZUEc2djdVUDBUZ21YT0djRlFwOEpnY01maGlhOXNLSHVB?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 09:53:16 GMT",
-        "source": "매일경제",
-        "ageHours": 0.1
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "f1976077ba4adfebbe63cc3b6028d1b90d22f451e2f4dd4773ea92aa87cf97d2",
-        "targetId": "lee_jaemyung",
-        "targetName": "이재명",
-        "targetTitle": "대통령",
-        "title": "이재명 대통령 “공공기관 이전 원칙대로” - 제민일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XZ3NqTktBM0Y3UUlvUTJnNnhIUnFoUXBDSFFXZzZkS0lwcmtfNTNhTzRWeW12eXRiV0FDOEtySjgzREw0VU9CLW0yRFpEVWF1UHdodGsyQUZKZ3NRMTlZNWNEdUlxZHM?oc=5\" target=\"_blank\">이재명 대통령 “공공기관 이전 원칙대로”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">제민일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XZ3NqTktBM0Y3UUlvUTJnNnhIUnFoUXBDSFFXZzZkS0lwcmtfNTNhTzRWeW12eXRiV0FDOEtySjgzREw0VU9CLW0yRFpEVWF1UHdodGsyQUZKZ3NRMTlZNWNEdUlxZHM?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 08:55:53 GMT",
-        "source": "제민일보",
-        "ageHours": 1.3
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "b4f6e2e8d6387d18271cbc33a40f477d3dcd4c95a5575030e0092ec15cf96497",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "한동훈, 제명 불복 법정행 예고… 국힘 내홍 격화 계속되나 - 천지일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE10WHZPT19IcURwX1pvNzh2WkJjSnNCWE5wTFlUamFvSV9sZVVQSHI4cHdUclZORXpyWFRJTHhEeTNCaW80UjRjUm1OclFJVGRha1JSZHhYRG9MYUFfSkp3bDZTa1MxQUQ0X2c?oc=5\" target=\"_blank\">한동훈, 제명 불복 법정행 예고… 국힘 내홍 격화 계속되나</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">천지일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10WHZPT19IcURwX1pvNzh2WkJjSnNCWE5wTFlUamFvSV9sZVVQSHI4cHdUclZORXpyWFRJTHhEeTNCaW80UjRjUm1OclFJVGRha1JSZHhYRG9MYUFfSkp3bDZTa1MxQUQ0X2c?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 10:00:00 GMT",
-        "source": "천지일보",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "e1c22792a26f9f40cb0283918027eb3ddb70d67964b53ccf5378285c4e92dd45",
@@ -2661,13 +2613,29 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "36b5fb9fb0f758af9fcc86f04ed158e4b99bdea9f037841f637d7899c2e9518c",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국혁신당 창당 1000일, 당명 변경 공식화…\"민주당과 경쟁할 것\" | - 스트레이트뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE8wTTV4M1Axc1k0b2ZQN3FOTnFMMW9TNWE2bmhVc3BUOFpycmtZZWxsZ0dZcGxEZEhvbnZ3WWMwOWlHUUs0c0VKeFc1NFpCLXdwbzlRWl9OR2pIWWhySXYzS2NrZ0JkZHJKRHF2NEVUVlg0bnhBN1hn?oc=5\" target=\"_blank\">조국혁신당 창당 1000일, 당명 변경 공식화…\"민주당과 경쟁할 것\" |</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">스트레이트뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wTTV4M1Axc1k0b2ZQN3FOTnFMMW9TNWE2bmhVc3BUOFpycmtZZWxsZ0dZcGxEZEhvbnZ3WWMwOWlHUUs0c0VKeFc1NFpCLXdwbzlRWl9OR2pIWWhySXYzS2NrZ0JkZHJKRHF2NEVUVlg0bnhBN1hn?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 09:17:13 GMT",
+        "source": "스트레이트뉴스",
+        "ageHours": 1.2
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "80f6283cc28b14f8564a4d9c2275fd59adf3e646c679b889f6e53d1e79f221ae",
-    "title": "김민석·정청래 뺀 민주당 152명 “단합” - 채널A",
+    "postId": "b4f6e2e8d6387d18271cbc33a40f477d3dcd4c95a5575030e0092ec15cf96497",
+    "title": "한동훈, 제명 불복 법정행 예고… 국힘 내홍 격화 계속되나 - 천지일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "46251876892",
-    "sentAt": "2026-11-29T10:21:15.234Z"
+    "runId": "46252693371",
+    "sentAt": "2026-11-29T10:31:19.632Z"
   }
 }

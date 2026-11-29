@@ -17005,3 +17005,42 @@
 
 ---
 
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** 조국혁신당, 창당 1000일 맞아…신장식 “민주당과 경쟁하겠다” - 매일경제
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당, 창당 1000일 맞아…신장식 “민주당과 경쟁하겠다”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE50U21idlpoUVZjX3NRMHVzbWtfV0hqVXZOdDlJbnBZSGdwWHNOS0VZZzFYZktZUEc2djdVUDBUZ21YT0djRlFwOEpnY01maGlhOXNLSHVB?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 “공공기관 이전 원칙대로” - 제민일보
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 “공공기관 이전 원칙대로”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XZ3NqTktBM0Y3UUlvUTJnNnhIUnFoUXBDSFFXZzZkS0lwcmtfNTNhTzRWeW12eXRiV0FDOEtySjgzREw0VU9CLW0yRFpEVWF1UHdodGsyQUZKZ3NRMTlZNWNEdUlxZHM?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈, 제명 불복 법정행 예고… 국힘 내홍 격화 계속되나 - 천지일보
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈, 제명 불복 법정행 예고… 국힘 내홍 격화 계속되나
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE10WHZPT19IcURwX1pvNzh2WkJjSnNCWE5wTFlUamFvSV9sZVVQSHI4cHdUclZORXpyWFRJTHhEeTNCaW80UjRjUm1OclFJVGRha1JSZHhYRG9MYUFfSkp3bDZTa1MxQUQ0X2c?oc=5)
+
+---
+
