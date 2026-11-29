@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-29T05:01:12.545Z",
+  "lastCheckedAt": "2026-11-29T05:11:14.720Z",
   "seenPostIds": {
-    "facae753943297f6a100fc711f64ec96ed896fc652bbb0509178a56f367b6e71": {
-      "seenAt": "2026-11-26T06:01:15.282Z",
-      "title": "이준석 \"탄핵 추진하면 법원은 이 대통령 재판 재개해야\"[시사쇼] - 아시아경제",
-      "targetName": "이준석"
-    },
     "24ef446d8c6f88c7998ead8a6379a85580f9e41b228ec9cde3acd002cc8c3374": {
       "seenAt": "2026-11-26T06:01:15.995Z",
       "title": "Trump posts picture of the sign of the road named after him - The Palm Beach Post",
@@ -2505,14 +2500,24 @@
       "seenAt": "2026-11-29T05:01:13.732Z",
       "title": "Trump erupts at Fox host for not using ‘SI’ when talking about AI - The Independent",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "92c084885fbbee91937f54f2ed251b6f8fec8d4f7ede31f63569dd7df84cfba5": {
+      "seenAt": "2026-11-29T05:11:16.191Z",
+      "title": "이재명 자본시장 개혁 주도권 민간에 맡겼다 : 금융위 공동위원장안 거부하고 김용범 '원톱' 체제로 - Howl.Link",
+      "targetName": "이재명"
+    },
+    "d1c338eeef981fe9b86650108318a01cdcbcaf3456fa64b847dc152ebd02876d": {
+      "seenAt": "2026-11-29T05:11:17.030Z",
+      "title": "조국혁신당 \"진보5당 曺 탄핵추진단 구성…3일 소추안 의결하자\" - 이데일리",
+      "targetName": "조국"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "1af335c4ef7c4c6f390e58cab022548fb2c58b09ec25bd9738034bc58ee90d3f",
-    "title": "Trump erupts at Fox host for not using ‘SI’ when talking about AI - The Independent",
+    "postId": "d1c338eeef981fe9b86650108318a01cdcbcaf3456fa64b847dc152ebd02876d",
+    "title": "조국혁신당 \"진보5당 曺 탄핵추진단 구성…3일 소추안 의결하자\" - 이데일리",
     "bot": "jongsuk_pol_bot",
-    "runId": "46227274755",
-    "sentAt": "2026-11-29T05:01:13.180Z"
+    "runId": "46228014530",
+    "sentAt": "2026-11-29T05:11:16.671Z"
   }
 }
