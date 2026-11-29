@@ -15510,3 +15510,16 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 윤상현 "판사 출신 장동혁, 검사 출신 한동훈 法으로 안 돼…정치로 풀자" - 뉴스1
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 윤상현 "판사 출신 장동혁, 검사 출신 한동훈 法으로 안 돼…정치로 풀자"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FUXUxcjZySFM4SFozSmdXQzYxV1pLYUJjTG5rODhVc1h2Rm5TQzRGSVUtLWtSaGdnbGJzQjYxVVdSdEw0QzhmME41OUtLdGdOWXdWdHVlcDYwdw?oc=5)
+
+---
+
