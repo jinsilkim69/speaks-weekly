@@ -15835,3 +15835,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** [속보] 한동훈 "조작 제명 바로잡겠다…法 소송·가처분" - 한국경제
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 "조작 제명 바로잡겠다…法 소송·가처분"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaMHJvaXBDeTBWVnkwbFJxZ1dWTndQaDQwcU1iX3VfNVYtMXo0RnhPTmlDWDhHamItWlBmdmtSUDU1My1uWGNtSEJyaVRDMGVZaE9saFVDLVA0UQ?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** [속보]한동훈 "법적 방법밖에…제명 무효 소송 제기, 효력정지 가처분도" - 머니투데이 - 머니투데이
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 "법적 방법밖에…제명 무효 소송 제기, 효력정지 가처분도"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiekFVX3lxTE4xMFFVaTlzNS1DOTNBMTVXekpSWHhydlZFQ1oyUHhILVZ4bS02U3VoSEhKSjJSMWhEQzhJVmFwengtd3h1RmJhQXBBakRDYkQ2TkpMTjVuQ043c0lpLS1GQnVuT3pQVXFScHVRSmdZOG1zS3ZFSGFhT3p30gF_QVVfeXFMTVNuNHlKb3VBcWN6aTFjYUxxamNIWS1qTE8xWVo5Vy0zVjhBUy1hWVJicldLRVFyUm1UTk93aldBR3pqeUpIUThFQURvSW1WcHlUcWpVc1I4SWNmY0d3d3E3UE1MX012bkgza3ZjcUlhVDJtdjd2TVM2RDhBMzJPZw?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 기자간담회 갖는 김형연 조국혁신당 대법원장 탄핵추진단장 - 국제뉴스
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 기자간담회 갖는 김형연 조국혁신당 대법원장 탄핵추진단장
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE1JLWxKbjcyUG9DdEtEWGVUNTVhbjR0eV9pbEJVajFLU3hWNTBzVHRYZDVYLWpTNE5sUUxCQ1hiNzlSaWI4QVNuMGlPRTU1QkJzRmVyc0tLeDh1T2xoWlRCa2hkT1ZMb3hPUVpxRmxR?oc=5)
+
+---
+

@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-11-29T05:21:13.556Z",
+  "lastCheckedAt": "2026-11-29T05:31:14.437Z",
   "seenPostIds": {
     "09b05654e183278834ed5a37ea94837742ab799fccd86f8d41fdacf097bbfdc5": {
       "seenAt": "2026-11-26T06:21:19.993Z",
@@ -2500,14 +2500,29 @@
       "seenAt": "2026-11-29T05:11:17.030Z",
       "title": "조국혁신당 \"진보5당 曺 탄핵추진단 구성…3일 소추안 의결하자\" - 이데일리",
       "targetName": "조국"
+    },
+    "dcfdcbaf0f0a3a7a51c9ad110baad90abf1fb4d22d0d19ffff00db971c3ff42c": {
+      "seenAt": "2026-11-29T05:31:15.865Z",
+      "title": "[속보] 한동훈 \"조작 제명 바로잡겠다…法 소송·가처분\" - 한국경제",
+      "targetName": "한동훈"
+    },
+    "ddcef86643f5fd1185cb8d1368521671aa7e6f82d1172779c2a680f0f10a7dec": {
+      "seenAt": "2026-11-29T05:31:16.673Z",
+      "title": "[속보]한동훈 \"법적 방법밖에…제명 무효 소송 제기, 효력정지 가처분도\" - 머니투데이 - 머니투데이",
+      "targetName": "한동훈"
+    },
+    "eeb36c3d699a797aa0113ab6f7c12b194be16e663b9625bb5f3e2f4f4deae3f7": {
+      "seenAt": "2026-11-29T05:31:17.424Z",
+      "title": "기자간담회 갖는 김형연 조국혁신당 대법원장 탄핵추진단장 - 국제뉴스",
+      "targetName": "조국"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "d1c338eeef981fe9b86650108318a01cdcbcaf3456fa64b847dc152ebd02876d",
-    "title": "조국혁신당 \"진보5당 曺 탄핵추진단 구성…3일 소추안 의결하자\" - 이데일리",
+    "postId": "eeb36c3d699a797aa0113ab6f7c12b194be16e663b9625bb5f3e2f4f4deae3f7",
+    "title": "기자간담회 갖는 김형연 조국혁신당 대법원장 탄핵추진단장 - 국제뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "46228014530",
-    "sentAt": "2026-11-29T05:11:16.671Z"
+    "runId": "46229482469",
+    "sentAt": "2026-11-29T05:31:17.060Z"
   }
 }
