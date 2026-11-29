@@ -16849,3 +16849,42 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump calls flooding of Washington golf course act of God, urges judge to allow disputed renovation - A News
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump calls flooding of Washington golf course act of God, urges judge to allow disputed renovation
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSkRTWGFiY3I1TmVTRGVuTjhkYllWVjhqc3VMc19ZRlIzM2FYODRISmd2cWdUVlBVRm9tckEwSzZhYXV1ejg2aXBFaUZ5aGg3R09IckpHS055OWxZcEVPN1hScEx4TER2WTJBUzcyRHlFNWlaR20ydWJkSVNpVU9DcWlBSzlZMjE3RXh4bU5RUUNpWWJxY0g3RlpWVm5xOVZNVFFmY2UyMHYtT3l5SEtrSVZ3X1N3cUcwd2IyUnJGZ1dLdjlQN0I0TmE1SmlEdzNyS0JvVUZMYw?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 "증안펀드 효과 의문"…증액 힘실려 - 한국경제
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 "증안펀드 효과 의문"…증액 힘실려
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mZ2pjMFo5Wi13X2JMLVBfUDlsbXBrMFBOd3NWREp1MUZXV3dQbEM3Qm9WOGZNNkt2RHNsMHoxbWIzOExEZFJkQkhTT3RiODhpX2UzMjV0Z0tGdw?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** “문 따고 들어가야” 가처분 나선 한동훈 …장동혁 “당게 사건 드러날 것” - 중앙일보
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] “문 따고 들어가야” 가처분 나선 한동훈 …장동혁 “당게 사건 드러날 것”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE90YWJfUjBFYnFVQmpCRXRuZzhnazF1X1p1OEVma01ZaGVoazFLQkx2ZnpMN21PMHhCUG1IVlJEU1N2R1R6STNFaVg1NDZSbGVQMGtLbm5B?oc=5)
+
+---
+
