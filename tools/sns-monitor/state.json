@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-29T20:11:13.136Z",
+  "lastCheckedAt": "2026-11-29T20:21:14.537Z",
   "seenPostIds": {
-    "88200de284f64cc07e54b7a155136802477f7f447a80ce52eb9ebef1f3f659ad": {
-      "seenAt": "2026-11-27T00:11:17.855Z",
-      "title": "Trump takes on Somali welfare dependency in Thanksgiving message, lays out who should stay in US - Fox News",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "781ed9fa387b6dcc2eb0f616bc95ec8fe18dd6002207033db4c91051e8521075": {
       "seenAt": "2026-11-27T00:21:16.061Z",
       "title": "김태호 \"한동훈 복당 대승적 추진해야\"…윤상현 \"오동석장 BTS 연대 띄우자\" > 뉴스포커스 - SeattleN",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-11-29T20:11:14.341Z",
       "title": "與, 최민희 중징계 후 첫 최고위…김민석, 민생 행보로 논란 거리두기 - 뉴시스",
       "targetName": "김민석"
+    },
+    "b2eb9220e135cd4c785c3827874ebb4035ce68d81366fbdff9181998e0f774b2": {
+      "seenAt": "2026-11-29T20:21:15.938Z",
+      "title": "Trump blasts MAGA influencers who have split with him over Iran - ABC News - Breaking News, Latest News and Videos",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "c1c5e2dce284b035d015ccfc002d10bbdd398ab9f54c4c0eecfaa3a132627bcb",
-    "title": "與, 최민희 중징계 후 첫 최고위…김민석, 민생 행보로 논란 거리두기 - 뉴시스",
+    "postId": "b2eb9220e135cd4c785c3827874ebb4035ce68d81366fbdff9181998e0f774b2",
+    "title": "Trump blasts MAGA influencers who have split with him over Iran - ABC News - Breaking News, Latest News and Videos",
     "bot": "jongsuk_pol_bot",
-    "runId": "46305038907",
-    "sentAt": "2026-11-29T20:11:13.766Z"
+    "runId": "46306000243",
+    "sentAt": "2026-11-29T20:21:15.328Z"
   }
 }
