@@ -17161,3 +17161,29 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 與의원 152명 "내분 멈춰야"... 김민석·정청래는 불참 - 조선일보
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 與의원 152명 "내분 멈춰야"... 김민석·정청래는 불참
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMihgFBVV95cUxNdkpkRzBwTWp3MFAwX1Bwd1UzV0pjMG1aMkNzR1h3ZXp0SndhYVRveVhqQzV6NFlSOTlSVmREOXBLM3VIek5VcVk1Q1owSmZDMmFLcFg0R2tSc1BTQUFjMU5fSmk0MUdiSUFjT2toWDhNZ19kWU9ZYkRCM0xNTF9sU2RZa19iZw?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** “국가 약속을 돈 달라는 흥정으로”…무안 범군민위, 송영길·박선원 맹비난 - 쿠키뉴스
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] “국가 약속을 돈 달라는 흥정으로”…무안 범군민위, 송영길·박선원 맹비난
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5sbnBBT3NKQzhJVDJOOERDWDBaN1pIWm9MOTlpMDhoQjBHcnYxM29kay1Hc1U0M2JYUG5rMjhUcGhGWnJ2WjRPc2MxV01LT212RHNSb2NiZ3BfOUJ1Q0Vrd25Oaw?oc=5)
+
+---
+

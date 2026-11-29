@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-29T11:01:14.797Z",
+  "lastCheckedAt": "2026-11-29T11:11:18.023Z",
   "seenPostIds": {
-    "cd0720cd090dd1fd4dec4c5ac62c2fc2abfc52ea648d5d90e5475249b94b1043": {
-      "seenAt": "2026-11-26T14:01:16.123Z",
-      "title": "정청래, 김민석과 화해 요구에 \"악수한다고 해결되나\" - 대전일보",
-      "targetName": "김민석"
-    },
-    "957e1e5e1e0b27259259511a2c1e37dcd1f14e07f8abf4f1c02cd74e457dbbc3": {
-      "seenAt": "2026-11-26T14:01:16.739Z",
-      "title": "민주 중진들 김빠진 만찬 회동, 김민석·정청래 빠진 자리에서 “단합하고 단결” - 주간경향",
-      "targetName": "김민석"
-    },
-    "eccebc6d8eb182ee011b7573b274153c23201ace057e0bcace2513e099a77b3a": {
-      "seenAt": "2026-11-26T14:11:15.238Z",
-      "title": "중진 만찬 불참한 정청래 \"화해를 빙자한 몽둥이 찜질\" - 연합뉴스TV",
-      "targetName": "정청래"
-    },
     "fa975a53c110c5eeba58b719d8da7e4c74f1fba21a707dbe99f956fc0a8947fb": {
       "seenAt": "2026-11-26T14:11:15.863Z",
       "title": "與 중진 만찬에 김민석·정청래 불참…정청래 \"화해 빙자 몽둥이 찜질\" - 머니투데이 - 머니투데이",
@@ -2515,47 +2500,24 @@
       "seenAt": "2026-11-29T11:01:17.262Z",
       "title": "與 최민희 중징계 파장…친청계 “김민석 영구 제명” 반발 - 국제신문",
       "targetName": "김민석"
+    },
+    "5b66a95bd840e249cee2621d0619b9162aac693e1cff9f7871fbf8a8147132e0": {
+      "seenAt": "2026-11-29T11:11:19.743Z",
+      "title": "與의원 152명 \"내분 멈춰야\"... 김민석·정청래는 불참 - 조선일보",
+      "targetName": "김민석"
+    },
+    "e92f895f94729f7bbfd15f766e3a6ab122be4319baafc10b6b88877954952ee0": {
+      "seenAt": "2026-11-29T11:11:20.513Z",
+      "title": "“국가 약속을 돈 달라는 흥정으로”…무안 범군민위, 송영길·박선원 맹비난 - 쿠키뉴스",
+      "targetName": "송영길"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "5b66a95bd840e249cee2621d0619b9162aac693e1cff9f7871fbf8a8147132e0",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "與의원 152명 \"내분 멈춰야\"... 김민석·정청래는 불참 - 조선일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxNdkpkRzBwTWp3MFAwX1Bwd1UzV0pjMG1aMkNzR1h3ZXp0SndhYVRveVhqQzV6NFlSOTlSVmREOXBLM3VIek5VcVk1Q1owSmZDMmFLcFg0R2tSc1BTQUFjMU5fSmk0MUdiSUFjT2toWDhNZ19kWU9ZYkRCM0xNTF9sU2RZa19iZw?oc=5\" target=\"_blank\">與의원 152명 \"내분 멈춰야\"... 김민석·정청래는 불참</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">조선일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdkpkRzBwTWp3MFAwX1Bwd1UzV0pjMG1aMkNzR1h3ZXp0SndhYVRveVhqQzV6NFlSOTlSVmREOXBLM3VIek5VcVk1Q1owSmZDMmFLcFg0R2tSc1BTQUFjMU5fSmk0MUdiSUFjT2toWDhNZ19kWU9ZYkRCM0xNTF9sU2RZa19iZw?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 07:39:53 GMT",
-        "source": "조선일보",
-        "ageHours": 3
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "e92f895f94729f7bbfd15f766e3a6ab122be4319baafc10b6b88877954952ee0",
-        "targetId": "song_younggil",
-        "targetName": "송영길",
-        "targetTitle": "소나무당 대표",
-        "title": "“국가 약속을 돈 달라는 흥정으로”…무안 범군민위, 송영길·박선원 맹비난 - 쿠키뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE5sbnBBT3NKQzhJVDJOOERDWDBaN1pIWm9MOTlpMDhoQjBHcnYxM29kay1Hc1U0M2JYUG5rMjhUcGhGWnJ2WjRPc2MxV01LT212RHNSb2NiZ3BfOUJ1Q0Vrd25Oaw?oc=5\" target=\"_blank\">“국가 약속을 돈 달라는 흥정으로”…무안 범군민위, 송영길·박선원 맹비난</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">쿠키뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5sbnBBT3NKQzhJVDJOOERDWDBaN1pIWm9MOTlpMDhoQjBHcnYxM29kay1Hc1U0M2JYUG5rMjhUcGhGWnJ2WjRPc2MxV01LT212RHNSb2NiZ3BfOUJ1Q0Vrd25Oaw?oc=5",
-        "pubDate": "Sat, 28 Nov 2026 22:47:57 GMT",
-        "source": "쿠키뉴스",
-        "ageHours": 12.1
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "b4facb2ad777f3a0c0ceec7e2737cf47aec338a3b8aedb1a2e5dd2e0131ff8d6",
-    "title": "與 최민희 중징계 파장…친청계 “김민석 영구 제명” 반발 - 국제신문",
+    "postId": "e92f895f94729f7bbfd15f766e3a6ab122be4319baafc10b6b88877954952ee0",
+    "title": "“국가 약속을 돈 달라는 흥정으로”…무안 범군민위, 송영길·박선원 맹비난 - 쿠키뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "46255116921",
-    "sentAt": "2026-11-29T11:01:16.892Z"
+    "runId": "46255961895",
+    "sentAt": "2026-11-29T11:11:20.122Z"
   }
 }
