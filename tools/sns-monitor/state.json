@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-29T20:21:14.537Z",
+  "lastCheckedAt": "2026-11-29T20:31:14.039Z",
   "seenPostIds": {
-    "781ed9fa387b6dcc2eb0f616bc95ec8fe18dd6002207033db4c91051e8521075": {
-      "seenAt": "2026-11-27T00:21:16.061Z",
-      "title": "김태호 \"한동훈 복당 대승적 추진해야\"…윤상현 \"오동석장 BTS 연대 띄우자\" > 뉴스포커스 - SeattleN",
-      "targetName": "한동훈"
-    },
     "8e85d2acc6b7e143d663af77ceaa18425bc47ac6b947991e3fef8e5926ca7ac1": {
       "seenAt": "2026-11-27T00:21:16.770Z",
       "title": "김민석·정청래 빠진 만찬 회동‥與 중진들 \"단결·민생 전념\" - MBC 뉴스",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-11-29T20:21:15.938Z",
       "title": "Trump blasts MAGA influencers who have split with him over Iran - ABC News - Breaking News, Latest News and Videos",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "679094c56d13846e24267bd94b77c6c0148f027be0dcdc514e9944eee9f19834": {
+      "seenAt": "2026-11-29T20:31:15.592Z",
+      "title": "김민석, 천안서 반도체 소부장 기업 간담회 개최 - 연합뉴스",
+      "targetName": "김민석"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "b2eb9220e135cd4c785c3827874ebb4035ce68d81366fbdff9181998e0f774b2",
-    "title": "Trump blasts MAGA influencers who have split with him over Iran - ABC News - Breaking News, Latest News and Videos",
+    "postId": "679094c56d13846e24267bd94b77c6c0148f027be0dcdc514e9944eee9f19834",
+    "title": "김민석, 천안서 반도체 소부장 기업 간담회 개최 - 연합뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "46306000243",
-    "sentAt": "2026-11-29T20:21:15.328Z"
+    "runId": "46306933813",
+    "sentAt": "2026-11-29T20:31:14.866Z"
   }
 }
