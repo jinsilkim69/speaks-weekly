@@ -495,3 +495,29 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 '밑창' 떨어진 등산화...20년 된 애착템 - 이데일리
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 '밑창' 떨어진 등산화...20년 된 애착템
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMigAFBVV95cUxONUdRS05UZXhKanRIdkhVU1ZJN1NqMGhQdGRsa2VJcTRlTGx2OVdRZnpvRmNjT19LS0hiYWdzVU9WYWxSd0tyWG9abFFVc2pfbkhrYjNBVW5mZ09sVGFlT2l5dTR5UnR2UEJCZXpfWWlCb1RPLXhGZHR5WDc3QmVLWg?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Donald Trump Pays Tribute to Beach Boys’ Mike Love: He Was a ‘Good Friend of Mine’ and a ‘Spectacular Person’ - Variety
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Donald Trump Pays Tribute to Beach Boys’ Mike Love: He Was a ‘Good Friend of Mine’ and a ‘Spectacular Person’
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMimgFBVV95cUxQdllUOEEzbU1rckJVYS1JVHZDX0VSRGdFRGRNVDlZamJqZUcxcVFET29KTmticWExUktKZWdRUkFjM1kzQmxoX3FaR2pNOTVvQjh3YjZPN0RhWE5NSTNDT1ZPNFlPXzVLWmduVkJjZm56QWVFODRCTmhxTmgyeVV2cWlCSzYwMWFpOS1BQ0d6OXk4eG53VkxvbUhB?oc=5)
+
+---
+
