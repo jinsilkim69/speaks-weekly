@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-29T07:31:13.233Z",
+  "lastCheckedAt": "2026-11-29T07:41:17.158Z",
   "seenPostIds": {
-    "5143a46567b1f3029e64b89f02111a2c78c0bdeaa56ab81c5c84cdfe9eecdb4b": {
-      "seenAt": "2026-11-26T08:21:20.553Z",
-      "title": "국회를 카지노로 '착각'하는 한동훈 #shorts - 오마이TV - OhmyNews",
-      "targetName": "한동훈"
-    },
-    "42689d0d434d88c1520a4030851949e028d10e54a0caadd129bc924bdcd16c1b": {
-      "seenAt": "2026-11-26T08:31:17.898Z",
-      "title": "국힘 사분오열…의혹 뭉개는 장동혁 vs 소송 기우는 한동훈 - KPI뉴스",
-      "targetName": "한동훈"
-    },
-    "2802c329137b85c8b081f8bd8771d93d2bdd663200416ffe8265fe41d0604934": {
-      "seenAt": "2026-11-26T08:31:18.712Z",
-      "title": "김민석, 오세훈 겨냥 \"서울시정 대권준비 징검다리로 활용...자성해야\" - KBC광주방송",
-      "targetName": "김민석"
-    },
     "715b94e489c23f85cd40669feee28492f2e0b09ab44ec19618aa3344d3c44d93": {
       "seenAt": "2026-11-26T08:31:19.417Z",
       "title": "송영길-정청래 '난타전'의 역사...오늘 만찬 참석자는? [앵커리포트] - YTN",
@@ -2515,14 +2500,62 @@
       "seenAt": "2026-11-29T07:31:15.704Z",
       "title": "文 전 대통령 \"민주개혁 진영 하나 돼야…조국혁신당에도 각별한 마음\" - 뉴시스",
       "targetName": "조국"
+    },
+    "c8ea7f278511afe240b632f1a3fe346fedb637fa5d1dcb77f582fe54ad4e2d38": {
+      "seenAt": "2026-11-29T07:41:18.522Z",
+      "title": "이재명 대통령, 강릉 천연물 바이오 연구소 방문 및 직원 격려 - 코리아 이슈저널",
+      "targetName": "이재명"
+    },
+    "cdd602135053f39231cc38ec33abde04010296db5463451b51d07ef066253394": {
+      "seenAt": "2026-11-29T07:41:19.170Z",
+      "title": "[속보] 한동훈 \"조작 제명 바로잡겠다…법원에 소송·가처분\" - 연합뉴스",
+      "targetName": "한동훈"
+    },
+    "b9b27a51aacfa0424f6d0f7aa9f6cec4554347bd9340f130244f3455f78fbc73": {
+      "seenAt": "2026-11-29T07:41:19.820Z",
+      "title": "열 달 참은 한동훈의 선전포고... \"법원 판단 구하겠다\" - OhmyNews",
+      "targetName": "한동훈"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "2796c344bd7f2c941d162d1118586c91f98004ef8ddbdb20ca0f2d9b6c394a46",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "민주당 의원 152명 “내부 갈등 안 돼”… 김민석·정청래 참여 안 해 - 산경일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5ybU1ad1NSNnkzQXhld3R3czJPOWNXd3pyRkhzV0VLMTBGbjFrbWdtcHR6aGJvdnZlWDdQcGdFQ0szLU8zdTZpSWxNLWNkQlVxWi02c2F4VlMzdUgzbDZ0dlh6RWN4d0xRZVpNRGREMFQ?oc=5\" target=\"_blank\">민주당 의원 152명 “내부 갈등 안 돼”… 김민석·정청래 참여 안 해</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">산경일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ybU1ad1NSNnkzQXhld3R3czJPOWNXd3pyRkhzV0VLMTBGbjFrbWdtcHR6aGJvdnZlWDdQcGdFQ0szLU8zdTZpSWxNLWNkQlVxWi02c2F4VlMzdUgzbDZ0dlh6RWN4d0xRZVpNRGREMFQ?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 07:21:43 GMT",
+        "source": "산경일보",
+        "ageHours": 0.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "845a6289a2fb8aa86df9a6252454038725c4cdf0968f7b54dae128a1e9840ab2",
+        "targetId": "shin_jangsik",
+        "targetName": "신장식",
+        "targetTitle": "조국혁신당 원내대변인",
+        "title": "신장식 혁신당, 4대 혁신 통해 발돋움…민주·진보 진영 구하겠다 - 아주경제",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlbFF0VlB1b1gzaTRyWXI5bkN6dGxiZ0lrYXVnQTZNaXdXN0ZXSk5BdzI2dDg1d1ZBQWhNVlZWaTBvRklTUXV5Y2xWbk1RLTYyYlVHQmxqb1hTQdIBWEFVX3lxTE1TM2g2MVFMZ1R0amp5ZGYydFpnTEh2UjQzYzVNbXZvemdpYlhmbDZqY3hrQlJ2ZWVlZjUwXzJOQW5UN3RsQW1XZ2lyUFBhbWZGTTRhVHQyUVo?oc=5\" target=\"_blank\">신장식 혁신당, 4대 혁신 통해 발돋움…민주·진보 진영 구하겠다</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">아주경제</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlbFF0VlB1b1gzaTRyWXI5bkN6dGxiZ0lrYXVnQTZNaXdXN0ZXSk5BdzI2dDg1d1ZBQWhNVlZWaTBvRklTUXV5Y2xWbk1RLTYyYlVHQmxqb1hTQdIBWEFVX3lxTE1TM2g2MVFMZ1R0amp5ZGYydFpnTEh2UjQzYzVNbXZvemdpYlhmbDZqY3hrQlJ2ZWVlZjUwXzJOQW5UN3RsQW1XZ2lyUFBhbWZGTTRhVHQyUVo?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 07:33:25 GMT",
+        "source": "아주경제",
+        "ageHours": 0.1
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "5f0963ad3f405edb2f939d509f32ebddbd0b9dfefdb8d5d86fa2a3d587d4960b",
-    "title": "文 전 대통령 \"민주개혁 진영 하나 돼야…조국혁신당에도 각별한 마음\" - 뉴시스",
+    "postId": "b9b27a51aacfa0424f6d0f7aa9f6cec4554347bd9340f130244f3455f78fbc73",
+    "title": "열 달 참은 한동훈의 선전포고... \"법원 판단 구하겠다\" - OhmyNews",
     "bot": "jongsuk_pol_bot",
-    "runId": "46238354716",
-    "sentAt": "2026-11-29T07:31:15.381Z"
+    "runId": "46239109535",
+    "sentAt": "2026-11-29T07:41:19.498Z"
   }
 }

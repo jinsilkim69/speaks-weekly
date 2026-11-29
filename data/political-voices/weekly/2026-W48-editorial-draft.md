@@ -16342,3 +16342,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령, 강릉 천연물 바이오 연구소 방문 및 직원 격려 - 코리아 이슈저널
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령, 강릉 천연물 바이오 연구소 방문 및 직원 격려
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMifEFVX3lxTE1aUlVXY0VLTVZ4R3ZBVE1KTWdoWjdDZlNJcXNvLTRYekpFd1A3aC1OTXFrUHVJVkQtT2E1ZUMtTDVBTFBXcXVJRWQxZFd0Qm5MUXBheWxyUEN5YzUycV9yY09rb2FJcFloX1hjaHlFNnZWSnM4N2tyT0lveC0?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** [속보] 한동훈 "조작 제명 바로잡겠다…법원에 소송·가처분" - 연합뉴스
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 "조작 제명 바로잡겠다…법원에 소송·가처분"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6WUpiWGxkbGR5T0tCRkdfMGc5NUd6OFR3QTJ5NmltaTJtUGRxN3hEeTAzWUFkNXdfV2duUHEzc2xxbFhvekJFdUdfOTQwN3l0bEhwYmNsTERKSlBBeHplLdIBYEFVX3lxTFB6WUpiWGxkbGR5T0tCRkdfMGc5NUd6OFR3QTJ5NmltaTJtUGRxN3hEeTAzWUFkNXdfV2duUHEzc2xxbFhvekJFdUdfOTQwN3l0bEhwYmNsTERKSlBBeHplLQ?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 열 달 참은 한동훈의 선전포고... "법원 판단 구하겠다" - OhmyNews
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 열 달 참은 한동훈의 선전포고... "법원 판단 구하겠다"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTFBEek9DbTRWdUlRZWZ1dVd3bGpoM3hveXM5LVFPUmVFT0cxQnRCV2s0RDdXUU5WSjRuNGYySmdId3V0SThfeGpuOHc4MGxocHVFRGdhdklwNGN4RGhMOGFLVTlnNWhWbzQ0cEs1TWxVeVJKenE1YUNv0gF0QVVfeXFMTmlXeTR4NEhCNUpMQ2xjb2dMMUdqREtmbXlzcVY3bV9rb1luMld0VHJYbjA1REpTWkcta2M5bTlyeEZtZG1OdnctWlBLaDgyWnN1bjJWUF9Td3k3T1QtLUxlSFkzNjlMN0xzRUFUbmI3a3ZCQ2I?oc=5)
+
+---
+
