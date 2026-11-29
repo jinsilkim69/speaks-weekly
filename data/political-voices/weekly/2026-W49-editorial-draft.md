@@ -404,3 +404,16 @@
 
 ---
 
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 이준석 “삼전닉스 흔들리는데 李대통령, 자국의 핵심산업을 저주” - 문화일보
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이준석 “삼전닉스 흔들리는데 李대통령, 자국의 핵심산업을 저주”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5aQjhSVzh2R3VMRlppZU04UG5HdWhWTWgwVVNWTks0SDFlSW9mYUUyVG9KOTFMT2pEU09Jdi1nVjVUM2NyTnVYdC1yMWN6aFlo?oc=5)
+
+---
+
