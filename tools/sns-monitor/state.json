@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-29T03:41:16.764Z",
+  "lastCheckedAt": "2026-11-29T03:51:16.251Z",
   "seenPostIds": {
-    "0fdaa00953c17aa0162dd256c59c7dc3e31ff1fd4b918a14cf4cb2153f1bc9de": {
-      "seenAt": "2026-11-26T05:31:21.517Z",
-      "title": "김민석 \"오세훈, 서울시정이 대권 준비 징검다리? 자성해야\" - MBC 뉴스",
-      "targetName": "김민석"
-    },
-    "f16e8686f0e3bbacf0281dfafd218aa31fb2415b90f56bd8ac078e2b3b5019cf": {
-      "seenAt": "2026-11-26T05:31:22.090Z",
-      "title": "“입조심하라” 정청래, 송영길 공개 비판…李대통령과 만찬 발언 발단 - 경기일보",
-      "targetName": "정청래"
-    },
     "9f44d51245331ad8fc6debad939866d09165d823e16c2bdc2db89ce6c358406b": {
       "seenAt": "2026-11-26T05:31:22.698Z",
       "title": "\"이 대통령, 정청래 억울함 4시간 들어\"...\"송영길, 입조심하라\" [앵커리포트] - YTN",
@@ -2510,14 +2500,19 @@
       "seenAt": "2026-11-29T03:41:19.269Z",
       "title": "Marjorie Taylor Greene Takes Jab at Trump Over AI Terminology, Invokes First Amendment: 'Need to Remind t - Benzinga",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "ed664a63510cc679587e30d4235e92e03bc0c75fb31d4d362d8b64c555084a4d": {
+      "seenAt": "2026-11-29T03:51:17.910Z",
+      "title": "윤상현 \"판사 출신 장동혁vs검사 출신 한동훈, 정치로 풀어야\" | - 대전일보",
+      "targetName": "한동훈"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "f794354615f890c66e716e95bb06f46e77344cdcec096d74fe26e02bcbe6b356",
-    "title": "Marjorie Taylor Greene Takes Jab at Trump Over AI Terminology, Invokes First Amendment: 'Need to Remind t - Benzinga",
+    "postId": "ed664a63510cc679587e30d4235e92e03bc0c75fb31d4d362d8b64c555084a4d",
+    "title": "윤상현 \"판사 출신 장동혁vs검사 출신 한동훈, 정치로 풀어야\" | - 대전일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "46221468795",
-    "sentAt": "2026-11-29T03:41:18.814Z"
+    "runId": "46222193450",
+    "sentAt": "2026-11-29T03:51:17.198Z"
   }
 }
