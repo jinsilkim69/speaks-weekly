@@ -15536,3 +15536,29 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령도 챙긴다, “AI 새 중심은 강원” > 뉴스 - 지데일리
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령도 챙긴다, “AI 새 중심은 강원” > 뉴스
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE9MT1Y5cGN4S3l0eWJ1UlNkc1V0dFF4LXhmNlBjNEhMM0ZkRWdHVXhhUzFSNzZyWWJBdEtMeTlHel9OWjlPZGQ5MjFaUkgtMDM4dlQxclc0UU1DT0Rrcm16MWZOa3o4amVSaW4tag?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** “한동훈, 윤석열 정권 때는 입도 뻥긋 못하더니···조희대 탄핵에 뭘 걸라고 하느냐” - 주간경향
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] “한동훈, 윤석열 정권 때는 입도 뻥긋 못하더니···조희대 탄핵에 뭘 걸라고 하느냐”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KdUVudEVlZkF0bzVobHRnb0VWSERwdDlRSXo1ZG45RUtja1NBX00xUmx2R0dMeTl6aW12R0RBSkkyT2d5aXlRc0NDY2RSd0x0V2VLTmJLeXgxVllUY0E?oc=5)
+
+---
+
