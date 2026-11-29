@@ -15952,3 +15952,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** [속보] 한동훈 "조작 제명 바로잡겠다…법원에 소송·가처분" - 연합뉴스
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 "조작 제명 바로잡겠다…법원에 소송·가처분"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJbW5nSHV3M3dBOEZ4bk5KWTQtVHpUemlKWlAzWUxrV1o3SzhOQmczVlhYZFplTVFuLUNiZmNRQk4tNW1Ra0ItRkN3eXJ2N29kdnVXaUY3TE8wVjDSAWBBVV95cUxQellKYlhsZGxkeU9LQkZHXzBnOTVHejhUd0EyeTZpbWkybVBkcTd4RHkwM1lBZDV3X1dnblBxM3NscWxYb3pCRXVHXzk0MDd5dGxIcGJjbExESkpQQXh6ZS0?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump Calls Storm Damage At DC Golf Course an 'Act Of God' as Judge Blocks His Renovation Plans - Benzinga
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump Calls Storm Damage At DC Golf Course an 'Act Of God' as Judge Blocks His Renovation Plans
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMingFBVV95cUxNcEhHQ2poS2QyOW5DaXBMU015MUoyUjRIOG5aQVNXOXJxWlJwV3RzN0dyd01TNkE1VWdpaWlockptT3RxS0V5dlp1clF6aXhtVmt3elVkMkwweGkxYWp2dEhGaWVCTDc0dUZzUmdfREN0T0p1ckpCY2RaZ1lQZHBtMVEtQkdzd0g4c0hvSjB2clJ6NmtuQ2l6bVlpX0IwZw?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** [속보]한동훈 “제명 징계 무효 소송·가처분 신청하겠다” - 동아일보
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 “제명 징계 무효 소송·가처분 신청하겠다”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTE9HYXJqRGcxTE9MTFNZbFhFVjNLMWRES0ExNU1FaDZZT2lkbzF4V3NwLUtHOWJNOWpIc0N5clJvRF9aTzZpM01aZjhHQkpYcERMaW92emJuU1dLcDlpLU85XzExalVKd3Q0YkFSM0xHamptUXdnVmlR?oc=5)
+
+---
+

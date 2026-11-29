@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-29T05:51:16.642Z",
+  "lastCheckedAt": "2026-11-29T06:01:16.208Z",
   "seenPostIds": {
-    "9bf1381987036b4421b9d918a1dc47d4c67be3bdf9b32117aa63a60211f5713e": {
-      "seenAt": "2026-11-26T06:41:18.868Z",
-      "title": "민주당 내홍, 송영길·정청래 공개 설전…중진 회동서 수습 주목 - 국제뉴스",
-      "targetName": "송영길"
-    },
-    "4a73e260e39f364c091997241a52997423dd61f2d4fd2a733a1ecb54d4c9d7b3": {
-      "seenAt": "2026-11-26T06:51:14.888Z",
-      "title": "조국 \"공공기관 이전한 수도권 알짜 땅에 고품질 공공주택 짓자\" 제안 - 국제신문",
-      "targetName": "조국"
-    },
-    "822afce91f2acaa0b34372e2af7f22c51ddfca5e0d6db092a107edcc9b617b53": {
-      "seenAt": "2026-11-26T06:51:15.493Z",
-      "title": "김민석 '5당 연대' 제안…조희대 탄핵 '12·3 의결' 가능할까 - 노컷뉴스",
-      "targetName": "김민석"
-    },
     "4d4e093d349b8a874f590a9709accfb94b05d137f47fdbe389385508eb2088ed": {
       "seenAt": "2026-11-26T06:51:16.100Z",
       "title": "정청래 \"李 대통령은 사선 넘은 전우…李정부 성공 위해 최선\" - 뉴스1",
@@ -2515,47 +2500,62 @@
       "seenAt": "2026-11-29T05:51:19.542Z",
       "title": "[속보] 한동훈 \"조작 제명 바로잡겠다…법원에 소송·가처분\" - 경기일보",
       "targetName": "한동훈"
+    },
+    "f7d4542c24761a956795e3d1692bcd7db7dce0f1751d7975c1b3fca4e3d2eec4": {
+      "seenAt": "2026-11-29T06:01:17.492Z",
+      "title": "[속보] 한동훈 \"조작 제명 바로잡겠다…법원에 소송·가처분\" - 연합뉴스",
+      "targetName": "한동훈"
+    },
+    "3198c1b2bf9edee41e5fc0d84fd0ee2ac4b2f1fccb1603347d855fa87687c50b": {
+      "seenAt": "2026-11-29T06:01:18.117Z",
+      "title": "Trump Calls Storm Damage At DC Golf Course an 'Act Of God' as Judge Blocks His Renovation Plans - Benzinga",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "05800d7f959b4aeb7db0a5380bb5019e1c25c3fad0f4ee426622f57481c6123d": {
+      "seenAt": "2026-11-29T06:01:18.762Z",
+      "title": "[속보]한동훈 “제명 징계 무효 소송·가처분 신청하겠다” - 동아일보",
+      "targetName": "한동훈"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "f7d4542c24761a956795e3d1692bcd7db7dce0f1751d7975c1b3fca4e3d2eec4",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "[속보] 한동훈 \"조작 제명 바로잡겠다…법원에 소송·가처분\" - 연합뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJbW5nSHV3M3dBOEZ4bk5KWTQtVHpUemlKWlAzWUxrV1o3SzhOQmczVlhYZFplTVFuLUNiZmNRQk4tNW1Ra0ItRkN3eXJ2N29kdnVXaUY3TE8wVjDSAWBBVV95cUxQellKYlhsZGxkeU9LQkZHXzBnOTVHejhUd0EyeTZpbWkybVBkcTd4RHkwM1lBZDV3X1dnblBxM3NscWxYb3pCRXVHXzk0MDd5dGxIcGJjbExESkpQQXh6ZS0?oc=5\" target=\"_blank\">[속보] 한동훈 \"조작 제명 바로잡겠다…법원에 소송·가처분\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJbW5nSHV3M3dBOEZ4bk5KWTQtVHpUemlKWlAzWUxrV1o3SzhOQmczVlhYZFplTVFuLUNiZmNRQk4tNW1Ra0ItRkN3eXJ2N29kdnVXaUY3TE8wVjDSAWBBVV95cUxQellKYlhsZGxkeU9LQkZHXzBnOTVHejhUd0EyeTZpbWkybVBkcTd4RHkwM1lBZDV3X1dnblBxM3NscWxYb3pCRXVHXzk0MDd5dGxIcGJjbExESkpQQXh6ZS0?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 05:19:39 GMT",
-        "source": "연합뉴스",
-        "ageHours": 0.5
+        "id": "000fea6f3178732f5956356e22b8787a08356b3875c4b8e23634e94181bc3e4d",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국혁신당 \"조희대 탄핵소추안 12월 2일 보고·3일 표결하자!\" - 굿모닝충청",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE1vNjhmNHh5YWpvMzJDdURWR2Z0S0NoeGtoZjRlc2o1QVo4Vmludy1ZWjRtd1RnVkpCWTB0TjVWVlpyd1ExcU1kZHJrNm9xZk5QeU00M2ZIenNBZVNIOHFYUE9RRXI4d3VCZkd6ZUtEOHdfZw?oc=5\" target=\"_blank\">조국혁신당 \"조희대 탄핵소추안 12월 2일 보고·3일 표결하자!\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">굿모닝충청</font>",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1vNjhmNHh5YWpvMzJDdURWR2Z0S0NoeGtoZjRlc2o1QVo4Vmludy1ZWjRtd1RnVkpCWTB0TjVWVlpyd1ExcU1kZHJrNm9xZk5QeU00M2ZIenNBZVNIOHFYUE9RRXI4d3VCZkd6ZUtEOHdfZw?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 04:51:38 GMT",
+        "source": "굿모닝충청",
+        "ageHours": 1.2
       },
       "delivered": [],
       "archived": false
     },
     {
       "post": {
-        "id": "3198c1b2bf9edee41e5fc0d84fd0ee2ac4b2f1fccb1603347d855fa87687c50b",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Trump Calls Storm Damage At DC Golf Course an 'Act Of God' as Judge Blocks His Renovation Plans - Benzinga",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNcEhHQ2poS2QyOW5DaXBMU015MUoyUjRIOG5aQVNXOXJxWlJwV3RzN0dyd01TNkE1VWdpaWlockptT3RxS0V5dlp1clF6aXhtVmt3elVkMkwweGkxYWp2dEhGaWVCTDc0dUZzUmdfREN0T0p1ckpCY2RaZ1lQZHBtMVEtQkdzd0g4c0hvSjB2clJ6NmtuQ2l6bVlpX0IwZw?oc=5\" target=\"_blank\">Trump Calls Storm Damage At DC Golf Course an 'Act Of God' as Judge Blocks His Renovation Plans</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Benzinga</font>",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcEhHQ2poS2QyOW5DaXBMU015MUoyUjRIOG5aQVNXOXJxWlJwV3RzN0dyd01TNkE1VWdpaWlockptT3RxS0V5dlp1clF6aXhtVmt3elVkMkwweGkxYWp2dEhGaWVCTDc0dUZzUmdfREN0T0p1ckpCY2RaZ1lQZHBtMVEtQkdzd0g4c0hvSjB2clJ6NmtuQ2l6bVlpX0IwZw?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 05:32:39 GMT",
-        "source": "Benzinga",
-        "ageHours": 0.3
+        "id": "0bccbfd004e6bdcc09c2ae5815026cd083dda251184aff20d8ebf5d702769323",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국혁신당 \"사법부의 정치화로 독립성 훼손…진보 5당 조희대 탄핵추진단 구성\" - 데일리안",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiowJBVV95cUxNQ3N2eExuMXNaV09oUVBkOEREOVFIdE01a1NRdk1Kb0NmRXFDaWRzQzhlTWMwVnZHU2lwQWdrSzBBbV9mX3hiMllub3RiTVh4NF9iT2VEM3YwYTFhVjNuNzQ3Q1FBMWI1b1A3eU4xbmJ4TXZpaFMyVnR0UjdidU9RbnVBNy02NmJnS0xSNkZRaWNXLWZWNGtLVjZGelRoMHpoaXNoZGpfcVNjX0g0TEpOYTFyUExvaloyLWZVLXBIU0VrcU50Z1AwUS0zeWgzWXU5QmlvQjhZV0ZiSmh1RmhmMWUtbWEwcmoySFM1NXhYTUJmWnIzV0xoOXlsVEJkS2FyeXRlNWwycWlmS3ZaT2tranZBNDQ0R1BVODVkR2cyNVJOWEE?oc=5\" target=\"_blank\">조국혁신당 \"사법부의 정치화로 독립성 훼손…진보 5당 조희대 탄핵추진단 구성\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">데일리안</font>",
+        "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNQ3N2eExuMXNaV09oUVBkOEREOVFIdE01a1NRdk1Kb0NmRXFDaWRzQzhlTWMwVnZHU2lwQWdrSzBBbV9mX3hiMllub3RiTVh4NF9iT2VEM3YwYTFhVjNuNzQ3Q1FBMWI1b1A3eU4xbmJ4TXZpaFMyVnR0UjdidU9RbnVBNy02NmJnS0xSNkZRaWNXLWZWNGtLVjZGelRoMHpoaXNoZGpfcVNjX0g0TEpOYTFyUExvaloyLWZVLXBIU0VrcU50Z1AwUS0zeWgzWXU5QmlvQjhZV0ZiSmh1RmhmMWUtbWEwcmoySFM1NXhYTUJmWnIzV0xoOXlsVEJkS2FyeXRlNWwycWlmS3ZaT2tranZBNDQ0R1BVODVkR2cyNVJOWEE?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 05:51:00 GMT",
+        "source": "데일리안",
+        "ageHours": 0.2
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "54d262b4ac40d313109eb2d15ce7fa5dcaad749d7035ec55db4902b1d5dce2f1",
-    "title": "[속보] 한동훈 \"조작 제명 바로잡겠다…법원에 소송·가처분\" - 경기일보",
+    "postId": "05800d7f959b4aeb7db0a5380bb5019e1c25c3fad0f4ee426622f57481c6123d",
+    "title": "[속보]한동훈 “제명 징계 무효 소송·가처분 신청하겠다” - 동아일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "46230900433",
-    "sentAt": "2026-11-29T05:51:19.134Z"
+    "runId": "46231588074",
+    "sentAt": "2026-11-29T06:01:18.415Z"
   }
 }
