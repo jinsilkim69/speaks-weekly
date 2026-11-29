@@ -417,3 +417,29 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 장동혁, 연일 '거친 입'…"이재명은 주인 무는 종, 탄핵해야" - 프레시안
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 장동혁, 연일 '거친 입'…"이재명은 주인 무는 종, 탄핵해야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE5zYUVuVFF5WFhNTXBFdGMta1loNGZod0lwdlBVOURuSDFqclZoQTIxNVdzQVpjcWNmUXJUeVE1bEx4ZjM1YURpN2hlOFl3T2RNZXBZdWpVVFdGZjk2MUszN3psNXBKS3hQUUxN?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 판사 장동혁 vs 검사 한동훈 ‘법정 충돌’ 초읽기…윤상현 “정치로 풀어야” - 채널A
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 판사 장동혁 vs 검사 한동훈 ‘법정 충돌’ 초읽기…윤상현 “정치로 풀어야”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkcXBocS01Y2dKaVpWT1dlRE4xbDd5YWYxdjJfQVZ4Wl80b1d6bkFaVUZ2dmZiV3k0SENjYjBFNEl3Zm50ckdMLWF3X2NGRTlCc2VGYzg1dTVOLUFEb0HSAWNBVV95cUxOckFQcnJZUHBhTjBlZUo2Ulp1Skd0bTBhSS1SY1RYaUR2aW9Kb0lERV9uWXRYb3RHbDRSS3pWTjhTQ0FvRzFnOGRjeFBMUVlnelE3TTF5OWRIR1ZxWnZwN18wdGc?oc=5)
+
+---
+
