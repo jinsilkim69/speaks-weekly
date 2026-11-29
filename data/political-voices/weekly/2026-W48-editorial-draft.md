@@ -16303,3 +16303,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 장동혁 쏘던 홍준표, 한동훈 앞에선 방패 - OBC 뉴스
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 장동혁 쏘던 홍준표, 한동훈 앞에선 방패
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE1Ybk9JOXl6MkhFbWRrcGUxYXlUM0QzU1ZoR2NmWVJ0Z3N1bzJzc3VQRFlFdnZPdERCSWJGekhlcnNOZ3NWdWJVN2hFS3gzb19aTGZsSG9rOGxrQVc5QmVZWl81MXRDbXRWZWc?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 與의원 152명 "하나 된 민주당으로 민생 전념"…정청래는 불참 - 연합뉴스
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 與의원 152명 "하나 된 민주당으로 민생 전념"…정청래는 불참
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE54NmRuSWFETm5nNzlqRF95N3BUNi1RRGJoS1VMTzBMdVZxQXZsTlY1QldYMjBUbWFGeFdUYXYzRG9ycllXd3MwVWRCb291Y2hGTUxWTFR0Ni1fREZaU25GdNIBYEFVX3lxTE54NmRuSWFETm5nNzlqRF95N3BUNi1RRGJoS1VMTzBMdVZxQXZsTlY1QldYMjBUbWFGeFdUYXYzRG9ycllXd3MwVWRCb291Y2hGTUxWTFR0Ni1fREZaU25GdA?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 文 전 대통령 "민주개혁 진영 하나 돼야…조국혁신당에도 각별한 마음" - 뉴시스
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 文 전 대통령 "민주개혁 진영 하나 돼야…조국혁신당에도 각별한 마음"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfV2tQR0pPeU5GZFFHaG9yb2ZnbE93STNSZTF4djJjam1jWHIzUTNaaUM5MXFud0tkN3FNbFRRTGhUVjA4WnhpalRhWnhDNHNUWlhkcHhXbmo5R3VmTDJSVzVB?oc=5)
+
+---
+
