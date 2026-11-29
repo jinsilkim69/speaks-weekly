@@ -15640,3 +15640,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 민주당, 국민의힘 내홍에 “콩가루 집안… 장동혁·한동훈 진실 공개해야” - 천지일보
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 민주당, 국민의힘 내홍에 “콩가루 집안… 장동혁·한동훈 진실 공개해야”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTFB5cF8yQ3BBcjEyMndGOFFvaWVCUkRBTnNVUkVDeWlXYW5pUEpsVWllME5VSVdXUWFqeXhKWXJIVEptX3VNMnBjUlp1WlhWcUJuMzJMeVVncHVXT080LThhcWxHOHliRGN1M2c?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 윤상현 "판사 출신 장동혁, 검사 출신 한동훈 법정 다툼 안 돼…정치로 풀어야" - 데일리안
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 윤상현 "판사 출신 장동혁, 검사 출신 한동훈 법정 다툼 안 돼…정치로 풀어야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMimAJBVV95cUxPd1ljbG9CdFpxWkROSGZudnN1NzZQck5UU01YU0gwQTRRcTJUVnhvZ0xyWnBiNDR5WTRSWlAwNUQ1X0RJcUNLZnpySWRCdkZ1QmhjR2JaYXN1aGduUnNzOTBGSW01d1BudExlT0pyeFRzTWNpeW9OYXVEaUJPQkFsNGk3YnltUFp3bGlhNmR4Q2ktdG93WkxGTXJodVNlT1F2NDRTN2t5SUZNTmhSQ25mUkptNkZqSjNKZUplTldaREluXzVBbHkxSFgxRXJxWmZXMmg3akMybThvdmV3TGNsV0JnaTB2YWNjOFZJQ3dESmxTUmpqaDhQYzZEUkhtZ1NPbmR4QVFmblZYQWgtM0hOeDlMTVBBM0VB?oc=5)
+
+---
+
