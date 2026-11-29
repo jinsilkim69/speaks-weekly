@@ -378,3 +378,16 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Fox News’ Brit Hume Rips Trump’s AI Renaming Demand: ‘This Is America’ - Newsweek
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Fox News’ Brit Hume Rips Trump’s AI Renaming Demand: ‘This Is America’
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMinAFBVV95cUxNaGVGRFdrcURkVzdoQTJOa3RXVXl2WmdVOG1LdGZsWEdvYm51UGZ4QnNJYlB3UUxob3FxRTRpUnB1U3ZkaVVBT19QcnV5NW5ET3BPbnl2OWxteGtSb1k3OGVDYVJ1Z1NaLWtFNmNXZ2VMWHo2LU0wUENBZk5aVHo1TWVWaXZLQzBwWG5hMkI5dGVHSEJ1ZWZJU2h4Zkg?oc=5)
+
+---
+
