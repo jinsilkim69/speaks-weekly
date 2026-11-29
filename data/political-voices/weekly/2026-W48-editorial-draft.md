@@ -16498,3 +16498,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** '조작제명 의혹' 법적대응 나서는 한동훈…당권파와 '전면전' 예고 - 연합뉴스
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '조작제명 의혹' 법적대응 나서는 한동훈…당권파와 '전면전' 예고
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kcUlnYVVVOU5pQnFXSnU4eGoyNXZ5TVg2OGRYUEFjaVg0MnkycDk5cEh1bnpqT2t5d3VpVWk3YU11SXM5QkxkWFV2eXJRVkd5Tk1Ha1FuU1QwOTDSAWBBVV95cUxPaXBIM2owaFFXRWk4VlM4TmRac09YVTRmazBYRmppemc2SWF6cTF6SUJDSzQzM0JxWFFtdlVYNE54b0ZoMm1CWkttbzJ1YW1FMTJVNldvTnJPVnNHdkdqSGc?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 국민의힘, 한동훈 제명 무효 소송 예고에 갑론을박 - 아주경제
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 국민의힘, 한동훈 제명 무효 소송 예고에 갑론을박
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DOXdPSXMyeE0yY2tOYk5TVFBpSUltaEZxX3hzZENlTERybm54TFhqWVgtbld2LW5ITXUxRmVSdng2T1NVTzdGbVMwVGRURmozdHRXQzBNcmrSAVhBVV95cUxNQzl3T0lzMnhNMmNrTmJOU1RQaUlJbWhGcV94c2RDZUxEcm5ueExYallYLW5Xdi1uSE11MUZlUnZ4Nk9TVU83Rm1TMFRkVEZqM3R0V0MwTXJq?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 與 내홍, 최민희 중징계에 최고조… 커지는 김민석 책임론 - 천지일보
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 與 내홍, 최민희 중징계에 최고조… 커지는 김민석 책임론
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTFA5OEVWaUd3RnJNZDdRQVFDVkthT3FyODhjWVBubV9LdURaVlNpMVMzenhJVXZDV2tKdXNtUElUUEwzWTZHVjF5X1E2MUlZR3pVWUFKVGxReld6eGtUR0FhOGR2TEtLd1RxOFE?oc=5)
+
+---
+
