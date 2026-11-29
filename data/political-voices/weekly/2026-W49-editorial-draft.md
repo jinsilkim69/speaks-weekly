@@ -560,3 +560,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 권순활 전 동아일보 논설위원 "한동훈 복당 불가능…함께할 인사들은 신당 차려야" - 프리진뉴스
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 권순활 전 동아일보 논설위원 "한동훈 복당 불가능…함께할 인사들은 신당 차려야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE1WcG9VckVYb3pzaUhaVzJVUzJkbnpsQ0xGbUJ4T3BRT2Fzc05yRnpaZUtNX2x5bUpDUTdXbklicXVDUHdwTnV6R2JqYzRvR2ZBbUtLS3BfTWtZOUg0b1BsVnB5cXJac0NXVEVsUHNQOA?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 안철수 "한동훈, 당게 명의 도용자 고소해야…왜 당과 싸우나" - 이데일리
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 안철수 "한동훈, 당게 명의 도용자 고소해야…왜 당과 싸우나"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMigAFBVV95cUxNMGZuY0NjdDFqc2h6LW42c2R4Q1g4MVgtSXRJdXNiZEt1X09kQ2JSd01oTWVHV3g0a1ZfVGFubTZuUUs0azdLZ3Jra0ZMeHJPWjdwM0ZLemZ3bHpSOHJKNV8wcVl5MXJtU2NzeVR6bnBscXhZal93SmhXMnhkTGZNTQ?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 3개월째 호남서 민심대장정…조국의 잦은 '남행열차' 이유는 - 뉴스1
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 3개월째 호남서 민심대장정…조국의 잦은 '남행열차' 이유는
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Zbmp2cnc5N0NndVhaQlFyeU5RZzRpMTVIWE1JRVVvQ2h3cTk2anU5ekU1T05jTHhpM1dHbmhid0dyZnpzZVdxSkJSTGZKTjFEd3NhWVhMaENtZGQwcUQ4?oc=5)
+
+---
+
