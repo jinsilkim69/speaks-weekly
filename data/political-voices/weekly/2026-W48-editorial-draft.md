@@ -16732,3 +16732,42 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 창당 1000일 혁신당, 조국 "우리는 동아리 아니다" - OhmyNews
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 창당 1000일 혁신당, 조국 "우리는 동아리 아니다"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiekFVX3lxTE5ucGltcFhnYjdsUVZFZDVNVG9ic1hhU0oyT2RuWi11S0xQdTdUUmItREJHaXpkSVlBVlRMVkJURWpMc0VkUTQySmFKZnZ0cjluNW0tNWZabGszRjBvMVBTZjFWNTFUd293UWNKNDg2UXg3SmRDWThXVDNB0gF0QVVfeXFMUE8yRU1kaU14QUZHa2x3VFhnZnFjTWgxOTVub2YwN0ZxMFpZOG10bHUxVWRybDJZajZRZ0M2Z25odlBhcnAzTmJrMzdiMFNoV2hvZ1cxMUFoV2JteVd1a0stT1drSjFxaFlrWEdjSllVYjZNcTA?oc=5)
+
+---
+
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** 창당 1000일 조국혁신당…문재인은 ‘연대와 통합’, 신장식은 ‘민주당과 경쟁’ - 주간경향
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 창당 1000일 조국혁신당…문재인은 ‘연대와 통합’, 신장식은 ‘민주당과 경쟁’
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIRjhxZG8wMkE2RXEwSzlPSGVEQ2NFS1VnV0hSb1JheGpNV3pEUWR3NFZoYmhkbUZuSTVCdVFvNjdySFZ0TlExbnlQQU1oVmRPc216alloT0tlODRRU0E?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** [속보]이재명 대통령 “집값 폭락 땐 공공 매입 검토” - 한경매거진
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 “집값 폭락 땐 공공 매입 검토”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTFBYb3BFQ0lLTGtBMk5sVTZLdmdmZnFCbjBDRTlYYjMzU1dsNmoyd1A3bUhiRzNUaVpyZXowWkMxZWJ6MEl4UFFPTkt6dUk3SWRSc2RjUkJibHNqRzVGb2JvN3ZNTEVVaE1Ca2ttQw?oc=5)
+
+---
+
