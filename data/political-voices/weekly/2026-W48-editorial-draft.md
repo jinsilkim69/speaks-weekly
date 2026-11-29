@@ -16147,3 +16147,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 "제명 징계 무효 소송·가처분 신청하겠다" - 매일일보
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 "제명 징계 무효 소송·가처분 신청하겠다"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vcGZMcDViYXhNTzVkeUhyc0lvZ2RBUWNJYVptb3Y0djlTc05PZ19HZ29neXBNaFRrbWE1anFTaUpmSkRNdk9lTGpfZDllNkZsdmo5U0I4SUo5TlBQVE5RWTVEUFI?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** [속보] 한동훈, 제명 징계에 “가처분·본안 소송” 제기 - 경향신문
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈, 제명 징계에 “가처분·본안 소송” 제기
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOQTM2MDI4Z0hqbmFpRDdUOXp3Yi14amdfSVU2ZVI5WllBck9UMHV0Y0Zkd1gyXzUwLVJWY0pwWGdHLTZ2X19FcTF0T0RXcFhVUGpkRU01aGZTZ9IBX0FVX3lxTE9ONF9wSHM4LVVrdGc1S191ZE1uQkNpU2JuWTY2X29mS2lOX3N3THlvWENSYk1sckpUV0x1RmlZSHYzVzhqWjZtOTNsUGdWQkNyYi13UmthaEQwRGw3bHpB?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 여당 의원 152명 '당내 갈등 중단' 성명‥김민석·정청래는 불참 - MBC 뉴스
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 여당 의원 152명 '당내 갈등 중단' 성명‥김민석·정청래는 불참
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTE1WUEl4MGxlVEdxM3o4TDZlMUxqWUxxa05FMXJfS1liQUlrRXBKa3hJWVhMZU5DZk9jcTZDaUx0enQwd255Mmo5UFNYaW95ZWowX2l5NlprajB5OF9aMkxFdGhpSzUtWnFNd0F3R2VGYnNWdGMzQjItUdIBeEFVX3lxTE00aVZZaWI1NjdZY1VBLTdkc1RQcG9DZXV1NEpWVHBMeXBtdWZvX21OaWZPMnRlU0NESVR2c0k4YWZ0bEhXUXMyQ09JV1ZSTjd4SUJJNlJxbzR3SVFsTktsckRONGZTbFpyN1YzWDhpcWNOOGpNTHBGWA?oc=5)
+
+---
+
