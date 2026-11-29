@@ -15588,3 +15588,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 윤상현 "판사 출신 장동혁vs검사 출신 한동훈, 정치로 풀어야" - 대전일보
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 윤상현 "판사 출신 장동혁vs검사 출신 한동훈, 정치로 풀어야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE1JVE5nSFl6NXQzLTlDODdJUE1YbTJ3NnV4THJpNlZ5bVJ0T0NNbTQ1R1ljR05kOW80SlBQRHNCdzZhRlNwZVhsZVZGZVItYWFIWmRuNHMzYWZscFJfUE9Td2Z0T0h4YVltUFl0bnhWTQ?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** 'Act of God': Trump calls East Potomac Park storm damage divine intervention amid dispute - WPEC
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 'Act of God': Trump calls East Potomac Park storm damage divine intervention amid dispute
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMi4AJBVV95cUxOaHFrbTJRR0lyc1I0WXoxZi11VG8zUkJiN1c4d1dIVndMOWRqWjhBWHJrUXJZaFVzOWw1X0QwSFNUeEZZTk5QbEFONmJySFhBdlNnMmxjWGIzWFcya0NmVURMZ1JwM1pDMWh1OERIUmhHWUlMelZWbGF3NnIxcDlUNmVEZGdJQlJKNDJJbFVIeDJzOThQdjVpZF95SE5iRXBZS0Z4SEduSlNvQ0FxTnJCbU55MGJpUkx5amtuWnJ4NENna3o3YWU0cThpY1BwVVJTQXR3MU5UVngxY2NWbjRFQ3FMNkFLdnlZVmhRYVJBbFR1NGJZaU1tMEFQcWlYcXpxS3pCcEF3eWppRzZ0MC1fSzl3QUpYZ3JNS0NfdVFxdHBrWEpOZ3Jpa0lIbFE2UmJpd2wxbjl1Y2dTZGtZSU5xODBFS0RPdFVTZGJNcVJSb1lsdTE1UUJqWTlvWWZnYXdD?oc=5)
+
+---
+
