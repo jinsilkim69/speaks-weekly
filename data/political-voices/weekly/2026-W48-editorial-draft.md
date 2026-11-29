@@ -15614,3 +15614,29 @@
 
 ---
 
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** [정치현안] 송영길, 민주당 메가성장특위 위원장에 임명 … 인천 이중소외 해소 과제 - 인천뉴스
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길, 민주당 메가성장특위 위원장에 임명 … 인천 이중소외 해소 과제
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTFBsSTVXdDhSR2dmV1FhckhJb0VIRGpNMlVKcDczZm1VTXlMbTNuU25VUFd6d0R5bmpSMi1OQVJpLVpOUTdHNUtMcFlKeEZMZkh2N2RHZkkya0FGWEFFcDhOVk5qSkl3ZWNSV2M2Z0dzaw?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** [포토] 김형연 조국혁신당 조희대 대법원장 탄핵추진단장 기자간담회 - 아시아투데이
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김형연 조국혁신당 조희대 대법원장 탄핵추진단장 기자간담회
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE5DTVJ6aXhYUHNEOU83b0U3c0NCTmZNNFExMUl3amhZTDkzY0hyY2hWaWlXNmtnZElfeXIwR0dkSzNSQVdOM201YU1xZEhVdGVydmQzd1gxZ2JSalY5dTFuYlc1SERuOTF0dW92UFFR?oc=5)
+
+---
+
