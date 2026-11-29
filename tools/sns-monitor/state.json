@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-29T05:31:14.437Z",
+  "lastCheckedAt": "2026-11-29T05:41:15.288Z",
   "seenPostIds": {
-    "09b05654e183278834ed5a37ea94837742ab799fccd86f8d41fdacf097bbfdc5": {
-      "seenAt": "2026-11-26T06:21:19.993Z",
-      "title": "‘日입국 거부’ 조국, 다음 달 7일 독도 재방문 - 헤럴드경제",
-      "targetName": "조국"
-    },
-    "d97a5da22e2b4ce4d81640e0034865cc81fa738dc56af579f649e4bde8c0b4ba": {
-      "seenAt": "2026-11-26T06:31:17.268Z",
-      "title": "이재명 대통령 국정 긍정 43%..소폭 하락 - 일간경기",
-      "targetName": "이재명"
-    },
-    "20d4fc6754b7f08049212dc2467123aa4421f68b836369fe2ba94d00be4b3a37": {
-      "seenAt": "2026-11-26T06:31:17.926Z",
-      "title": "민주당 \"정청래가 만나야\", 김민수 \"의견 개진\" vs. 윤상현 \"이건 또 무슨 애기?\" [앵커리포트] - YTN",
-      "targetName": "정청래"
-    },
     "bb6400772960a44d38da2c54f9b0434704e3b921b697c392e0d2415f3f8aa4b1": {
       "seenAt": "2026-11-26T06:31:18.608Z",
       "title": "정성호 “중진 만찬 참석하라고 정청래에 전화했는데 안 받더라” - 주간경향",
@@ -2515,14 +2500,46 @@
       "seenAt": "2026-11-29T05:31:17.424Z",
       "title": "기자간담회 갖는 김형연 조국혁신당 대법원장 탄핵추진단장 - 국제뉴스",
       "targetName": "조국"
+    },
+    "b3dbcdef11efcb091e17f4f5217e563bcf9ab7d0fa6823adb4c25fa5970e2867": {
+      "seenAt": "2026-11-29T05:41:16.714Z",
+      "title": "[속보] 한동훈 “국힘에 반드시 복귀…소수 당권파 조작징계 드러나” - 중앙일보",
+      "targetName": "한동훈"
+    },
+    "3ac2b0c2fdede73dfb9f492ecb5ca6fa0c31b7b1e4002e4b8e1fd6c6b0bfe2af": {
+      "seenAt": "2026-11-29T05:41:17.322Z",
+      "title": "한동훈, '조작 징계' 관련 기자회견...\"정치적 해결 위해 노력\" [현장영상+] - YTN",
+      "targetName": "한동훈"
+    },
+    "08f5b0c775e0c6cb1088eae19b3a8ed8d4930ef5c4b5b465dd639530ead13dc6": {
+      "seenAt": "2026-11-29T05:41:17.941Z",
+      "title": "[속보]'제명 가처분' 한동훈 \"당권 같은 정치 공학 지금 생각 안 해\" - 머니투데이 - 머니투데이",
+      "targetName": "한동훈"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "651d1a33bd76c71b37064541912ba0de23451db38e97284149b72577ff38205d",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "[속보] 한동훈 \"국힘에 반드시 복귀…소수 당권파 조작징계 드러나\" - 한국경제",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBacmotc05TcFBqQUVkZWJGUHJJRmxFUk9GYmVqQmxPcDByWm04cXAwNTFyM25yaFIyZnM4dE1VWjRYbEJVa3VaaXJERnhCLVlCRTMtQ2NOUXZEQQ?oc=5\" target=\"_blank\">[속보] 한동훈 \"국힘에 반드시 복귀…소수 당권파 조작징계 드러나\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한국경제</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBacmotc05TcFBqQUVkZWJGUHJJRmxFUk9GYmVqQmxPcDByWm04cXAwNTFyM25yaFIyZnM4dE1VWjRYbEJVa3VaaXJERnhCLVlCRTMtQ2NOUXZEQQ?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 05:26:15 GMT",
+        "source": "한국경제",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "eeb36c3d699a797aa0113ab6f7c12b194be16e663b9625bb5f3e2f4f4deae3f7",
-    "title": "기자간담회 갖는 김형연 조국혁신당 대법원장 탄핵추진단장 - 국제뉴스",
+    "postId": "08f5b0c775e0c6cb1088eae19b3a8ed8d4930ef5c4b5b465dd639530ead13dc6",
+    "title": "[속보]'제명 가처분' 한동훈 \"당권 같은 정치 공학 지금 생각 안 해\" - 머니투데이 - 머니투데이",
     "bot": "jongsuk_pol_bot",
-    "runId": "46229482469",
-    "sentAt": "2026-11-29T05:31:17.060Z"
+    "runId": "46230193514",
+    "sentAt": "2026-11-29T05:41:17.641Z"
   }
 }

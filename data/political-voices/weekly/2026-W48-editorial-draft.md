@@ -15874,3 +15874,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** [속보] 한동훈 “국힘에 반드시 복귀…소수 당권파 조작징계 드러나” - 중앙일보
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 “국힘에 반드시 복귀…소수 당권파 조작징계 드러나”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CLW0xUzhaUlBEWW9DbnVWQ0I1eTN3Nzc5WFQ3dDhfYmZQcVZBLVBqRU1MdDRuZjZHa0llSlRZTXBSazR0eWFSWS01Vm1PZU1zWHcxb1dn?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈, '조작 징계' 관련 기자회견..."정치적 해결 위해 노력" [현장영상+] - YTN
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈, '조작 징계' 관련 기자회견..."정치적 해결 위해 노력"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1vbXE1Vm81YzhqWkhlMU9LTzRnWlJ6dHNVTzVoZ0ROSGhlaHpNYzRVT0JrYmVMbkJYdm9OYnAzRllfeTlHX2p6YnV2TFo1OTZiNjBKb25sY1NBek8zdnc?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** [속보]'제명 가처분' 한동훈 "당권 같은 정치 공학 지금 생각 안 해" - 머니투데이 - 머니투데이
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '제명 가처분' 한동훈 "당권 같은 정치 공학 지금 생각 안 해"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE5BV1oxZ181dVlzendKRnAzQ20xYU5INkVZc3N0MWhvdTN6amxqaE1sYkFqM3h5ak53SV9WeGV6RlJoVnN3ajYySDVROUZEQjQtbXNBWXJRbkVwczEwQ1VWQlVaaU80RkNCekVTdtIBckFVX3lxTE9USHZwVWMtczhmaVZNUHgzUXFQanl4aTRLaHc5SW9UQkl3SXZ2THZISEk3amhhNU1qazl2S3MwczVNSTVEY1JPZ1ZCN2EwbDh3YUlRUllWZkJPbW1LYU1wM1p0d3FtM1BMS0YyWHVkWXp0Zw?oc=5)
+
+---
+
