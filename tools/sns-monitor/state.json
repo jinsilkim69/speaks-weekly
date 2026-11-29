@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-29T06:21:13.218Z",
+  "lastCheckedAt": "2026-11-29T06:31:14.794Z",
   "seenPostIds": {
-    "8cbd3aa6f5b7b74e2478ca570cb23b52ff8417ce1b9df2abf02ad8639fcd8fc1": {
-      "seenAt": "2026-11-26T07:11:15.861Z",
-      "title": "송영길 \"李대통령 鄭 억울함 4시간 들어줘\"…정청래 \"입조심하라\" - 라디오코리아",
-      "targetName": "송영길"
-    },
-    "7db3df1eb43f77ffb8413d7f5d1dae469fb7238ecbe00ae9e8e1ca272e2bc6ab": {
-      "seenAt": "2026-11-26T07:21:13.978Z",
-      "title": "\"대통령에 4시간 성토\" \"입조심하라\"…송영길·정청래 '정면충돌' - 뉴스토마토",
-      "targetName": "송영길"
-    },
-    "7a246b54b95a3a0b70205d13c399f6911093dd19cf12d68f21d58ebdb38736d6": {
-      "seenAt": "2026-11-26T07:21:14.697Z",
-      "title": "특검에 가이드라인? 이재명 대통령 ‘대장동’ 여론전 막후 - 일요신문",
-      "targetName": "이재명"
-    },
     "d2a73a046d0dcb38735bc5a10f8bf4a93a157b317b992fc42d512f3c18513c23": {
       "seenAt": "2026-11-26T07:21:15.354Z",
       "title": "조병옥 음성군수, 김민석 민주당 대표에 3대 핵심 현안 건의 - 음성뉴스",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-11-29T06:21:15.830Z",
       "title": "與의원 152명 \"하나 된 민주당으로 민생 전념\"…정청래는 불참 - 연합뉴스",
       "targetName": "정청래"
+    },
+    "8ec248743fb65f3e1773019e4013be2ae227e758f725d66cd974201cf54926eb": {
+      "seenAt": "2026-11-29T06:31:16.330Z",
+      "title": "민주당 의원 152명 공동성명 \"내부 갈등 안 돼\"…김민석·정청래 참여 안 해 - 뉴시스",
+      "targetName": "정청래"
+    },
+    "ffd6a029bcd77fd98a944f6801521e6afeb2a787b3fae81ef23b1efd36128ae5": {
+      "seenAt": "2026-11-29T06:31:17.108Z",
+      "title": "조국혁신당 \"진보 5당 조희대 탄핵소추안 내달 3일 의결하자\" 제안 - 머니투데이 - 머니투데이",
+      "targetName": "조국"
+    },
+    "91f22e246a4e8ebae7c9440f826e080c663e1041d5b7e392b2f96a5930b64e99": {
+      "seenAt": "2026-11-29T06:31:17.916Z",
+      "title": "조국혁신당 \"진보 5당 조희대 탄핵추진단 구성…3일 소추안 의결하자\" [뉴시스Pic] - 뉴시스",
+      "targetName": "조국"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "8ec248743fb65f3e1773019e4013be2ae227e758f725d66cd974201cf54926eb",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "민주당 의원 152명 공동성명 \"내부 갈등 안 돼\"…김민석·정청래 참여 안 해 - 뉴시스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE04RVd6WjhWUHNILWRQOVFvYW9rZ1RlbU5GRklWendBNThBTUpKWlF2d29LeGlTdVZYbnBsQTUyR3c4M3FRb2JtU3FuWlJWQ3pCanRzYXNZbmZiX1Q4WVUwTVBn?oc=5\" target=\"_blank\">민주당 의원 152명 공동성명 \"내부 갈등 안 돼\"…김민석·정청래 참여 안 해</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴시스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE04RVd6WjhWUHNILWRQOVFvYW9rZ1RlbU5GRklWendBNThBTUpKWlF2d29LeGlTdVZYbnBsQTUyR3c4M3FRb2JtU3FuWlJWQ3pCanRzYXNZbmZiX1Q4WVUwTVBn?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 05:46:18 GMT",
-        "source": "뉴시스",
-        "ageHours": 0.6
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "ffd6a029bcd77fd98a944f6801521e6afeb2a787b3fae81ef23b1efd36128ae5",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "조국혁신당 \"진보 5당 조희대 탄핵소추안 내달 3일 의결하자\" 제안 - 머니투데이 - 머니투데이",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE9Cd3lmUnFHQ01EQ3dKbjA3VjJnRnA4RWMtZkdUZFdmbzJ4bUhuUzhFemNlVUVTYVppcDl0Mm01bUUzSG5ZZnBWeXpkZlZFSlJyTm5SOG5UdkllNm85NGdkS2Z6Y2x1c2laU1lRV2F6YlpvOWhsS0lsdjV30gF_QVVfeXFMTm1qd0RGbzlxWm95Z2VleWlmQmY3MktTNV9kNklCM2RyNWtrMEdIOHJwcmlGREp2ZHJVajBSQklNQ1JtcW4wNV8zU3hiVllQX1ZxOEJBN1p3eVl1OXJlOVVQbm1IQmxCckFxYXFOSkRpSnlvWm93U28yVmdjSHFLVQ?oc=5\" target=\"_blank\">조국혁신당 \"진보 5당 조희대 탄핵소추안 내달 3일 의결하자\" 제안 - 머니투데이</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">머니투데이</font>",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Cd3lmUnFHQ01EQ3dKbjA3VjJnRnA4RWMtZkdUZFdmbzJ4bUhuUzhFemNlVUVTYVppcDl0Mm01bUUzSG5ZZnBWeXpkZlZFSlJyTm5SOG5UdkllNm85NGdkS2Z6Y2x1c2laU1lRV2F6YlpvOWhsS0lsdjV30gF_QVVfeXFMTm1qd0RGbzlxWm95Z2VleWlmQmY3MktTNV9kNklCM2RyNWtrMEdIOHJwcmlGREp2ZHJVajBSQklNQ1JtcW4wNV8zU3hiVllQX1ZxOEJBN1p3eVl1OXJlOVVQbm1IQmxCckFxYXFOSkRpSnlvWm93U28yVmdjSHFLVQ?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 06:09:36 GMT",
-        "source": "머니투데이",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "91f22e246a4e8ebae7c9440f826e080c663e1041d5b7e392b2f96a5930b64e99",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "조국혁신당 \"진보 5당 조희대 탄핵추진단 구성…3일 소추안 의결하자\" [뉴시스Pic] - 뉴시스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE44Rkh2NkMtcEdYS0h1YWJCNy1VYTNacmxTYURIeVEyQ2xyRGFTZjNfdkZKMGpGRW4wT2FwM2RnWFVyWjNsUkJjUE13WWVKMTNHdHpWcEVPRlNzSXQzeThWbEV3?oc=5\" target=\"_blank\">조국혁신당 \"진보 5당 조희대 탄핵추진단 구성…3일 소추안 의결하자\" [뉴시스Pic]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴시스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE44Rkh2NkMtcEdYS0h1YWJCNy1VYTNacmxTYURIeVEyQ2xyRGFTZjNfdkZKMGpGRW4wT2FwM2RnWFVyWjNsUkJjUE13WWVKMTNHdHpWcEVPRlNzSXQzeThWbEV3?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 05:40:46 GMT",
-        "source": "뉴시스",
-        "ageHours": 0.7
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "fc33394b461ce3278099426308e61f5048bc33c3762952ca54ba5de231b89888",
@@ -2581,13 +2533,61 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "e08ec324d2a27e3f1b1c7fdf530e61051f26035c9596edb551a2db21c60f0cee",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "[속보]한동훈 \"국힘 제명은 조작\"…무효 소송·효력정지 가처분 예고 - KBC광주방송",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MUGYwWlcxUTk0ZVJxR2FwNTVoVWFwYWRtX2VBNWFIMl8zZDJVTWFKOGlLYV9qWmNpay11UTJ4dGdhdkFpZkpxYzZvYzMyLWxwMUdndF9JV0x4blR0RXpodw?oc=5\" target=\"_blank\">[속보]한동훈 \"국힘 제명은 조작\"…무효 소송·효력정지 가처분 예고</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBC광주방송</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MUGYwWlcxUTk0ZVJxR2FwNTVoVWFwYWRtX2VBNWFIMl8zZDJVTWFKOGlLYV9qWmNpay11UTJ4dGdhdkFpZkpxYzZvYzMyLWxwMUdndF9JV0x4blR0RXpodw?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 06:06:01 GMT",
+        "source": "KBC광주방송",
+        "ageHours": 0.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "8ecc4fb5b3def45102b398146bf57a6a2ec716235d466eba6732f70fe77c68f2",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "[속보]한동훈 “조작 제명 바로잡겠다…징계 무효소송·가처분 신청” - 동아일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE9HYXJqRGcxTE9MTFNZbFhFVjNLMWRES0ExNU1FaDZZT2lkbzF4V3NwLUtHOWJNOWpIc0N5clJvRF9aTzZpM01aZjhHQkpYcERMaW92emJuU1dLcDlpLU85XzExalVKd3Q0YkFSM0xHamptUXdnVmlR0gFmQVVfeXFMTzZlZ3B3Q1FkeTFrWlhaQlFwT2VKN3YxSmNXV0YtTC0tTk5kMlE3SEMzOEZ1SWx5dy1ZalRqb2lDRk81bV9uZzJMYXBHTHFsUmVuNWYwaGJzVFRhVFVwMERTZ210MEVR?oc=5\" target=\"_blank\">[속보]한동훈 “조작 제명 바로잡겠다…징계 무효소송·가처분 신청”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">동아일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HYXJqRGcxTE9MTFNZbFhFVjNLMWRES0ExNU1FaDZZT2lkbzF4V3NwLUtHOWJNOWpIc0N5clJvRF9aTzZpM01aZjhHQkpYcERMaW92emJuU1dLcDlpLU85XzExalVKd3Q0YkFSM0xHamptUXdnVmlR0gFmQVVfeXFMTzZlZ3B3Q1FkeTFrWlhaQlFwT2VKN3YxSmNXV0YtTC0tTk5kMlE3SEMzOEZ1SWx5dy1ZalRqb2lDRk81bV9uZzJMYXBHTHFsUmVuNWYwaGJzVFRhVFVwMERTZ210MEVR?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 05:37:36 GMT",
+        "source": "동아일보",
+        "ageHours": 0.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "e24c19533eb9a2f581d039f4c4676e125965cf1fd1104affbd9f809acbe4b6e3",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈 \"제명 징계 무효 소송·가처분 신청하겠다\" - 매일일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vcGZMcDViYXhNTzVkeUhyc0lvZ2RBUWNJYVptb3Y0djlTc05PZ19HZ29neXBNaFRrbWE1anFTaUpmSkRNdk9lTGpfZDllNkZsdmo5U0I4SUo5TlBQVE5RWTVEUFI?oc=5\" target=\"_blank\">한동훈 \"제명 징계 무효 소송·가처분 신청하겠다\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vcGZMcDViYXhNTzVkeUhyc0lvZ2RBUWNJYVptb3Y0djlTc05PZ19HZ29neXBNaFRrbWE1anFTaUpmSkRNdk9lTGpfZDllNkZsdmo5U0I4SUo5TlBQVE5RWTVEUFI?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 06:14:15 GMT",
+        "source": "매일일보",
+        "ageHours": 0.3
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "c5816c4c482beec6a5d4a98a6b505b89d2d34e9b9a5b7ca36fe3d3309566123a",
-    "title": "與의원 152명 \"하나 된 민주당으로 민생 전념\"…정청래는 불참 - 연합뉴스",
+    "postId": "91f22e246a4e8ebae7c9440f826e080c663e1041d5b7e392b2f96a5930b64e99",
+    "title": "조국혁신당 \"진보 5당 조희대 탄핵추진단 구성…3일 소추안 의결하자\" [뉴시스Pic] - 뉴시스",
     "bot": "jongsuk_pol_bot",
-    "runId": "46233074446",
-    "sentAt": "2026-11-29T06:21:15.475Z"
+    "runId": "46233824185",
+    "sentAt": "2026-11-29T06:31:17.504Z"
   }
 }

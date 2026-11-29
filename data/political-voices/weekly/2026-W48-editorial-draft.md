@@ -16069,3 +16069,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 민주당 의원 152명 공동성명 "내부 갈등 안 돼"…김민석·정청래 참여 안 해 - 뉴시스
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 민주당 의원 152명 공동성명 "내부 갈등 안 돼"…김민석·정청래 참여 안 해
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYkFVX3lxTE04RVd6WjhWUHNILWRQOVFvYW9rZ1RlbU5GRklWendBNThBTUpKWlF2d29LeGlTdVZYbnBsQTUyR3c4M3FRb2JtU3FuWlJWQ3pCanRzYXNZbmZiX1Q4WVUwTVBn?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당 "진보 5당 조희대 탄핵소추안 내달 3일 의결하자" 제안 - 머니투데이 - 머니투데이
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당 "진보 5당 조희대 탄핵소추안 내달 3일 의결하자" 제안
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiekFVX3lxTE9Cd3lmUnFHQ01EQ3dKbjA3VjJnRnA4RWMtZkdUZFdmbzJ4bUhuUzhFemNlVUVTYVppcDl0Mm01bUUzSG5ZZnBWeXpkZlZFSlJyTm5SOG5UdkllNm85NGdkS2Z6Y2x1c2laU1lRV2F6YlpvOWhsS0lsdjV30gF_QVVfeXFMTm1qd0RGbzlxWm95Z2VleWlmQmY3MktTNV9kNklCM2RyNWtrMEdIOHJwcmlGREp2ZHJVajBSQklNQ1JtcW4wNV8zU3hiVllQX1ZxOEJBN1p3eVl1OXJlOVVQbm1IQmxCckFxYXFOSkRpSnlvWm93U28yVmdjSHFLVQ?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당 "진보 5당 조희대 탄핵추진단 구성…3일 소추안 의결하자" [뉴시스Pic] - 뉴시스
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당 "진보 5당 조희대 탄핵추진단 구성…3일 소추안 의결하자"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYkFVX3lxTE44Rkh2NkMtcEdYS0h1YWJCNy1VYTNacmxTYURIeVEyQ2xyRGFTZjNfdkZKMGpGRW4wT2FwM2RnWFVyWjNsUkJjUE13WWVKMTNHdHpWcEVPRlNzSXQzeThWbEV3?oc=5)
+
+---
+
