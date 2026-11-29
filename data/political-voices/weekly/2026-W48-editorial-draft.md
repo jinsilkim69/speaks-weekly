@@ -16420,3 +16420,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** [속보]한동훈 "국힘 당원게시판 가입한 적도 없고 글 쓴 적도 없다" - 머니투데이 - 머니투데이
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 "국힘 당원게시판 가입한 적도 없고 글 쓴 적도 없다"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE1qbW52SG5kQ0pyci10d0NqMTlNNlBwWFZkNVBzeXl1U3RqWVJ1cVprbVdQblNFWWFJT3RKSUtEWUktWG50S0xlOExYSDBYckt2c3E0d19zMGNmdUwtYjFGQmw3TVpBTkJHV2lXd9IBckFVX3lxTFA1Z25ITDB2NHllM1ZDZjh6MkhZNXVRYU9wTVZBREc0NWlYX0tJbTBGZ1RVSHJEck9DS2RFNFpNU0NOS3YxLW1vUWxtTEppeEkyczdhZy1UeW9RSFFvaGUwQXhLZGl2REJnVVIzV3JDWUkyUQ?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 민주당 의원 152명 “당내 갈등 딛고 민생 대전환 해야”…정청래는 불참 - KBS 뉴스
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 민주당 의원 152명 “당내 갈등 딛고 민생 대전환 해야”…정청래는 불참
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZkFVX3lxTE85UW5CNU1sZGxQMmhpTUMxWUlteG12aGF2UF9KdjBjc2xDR1lTMVhBa0xCNmtGZDZNckhNZFFsNzNNUjAyb2NDR0F2TzNWTHBaTjl6SnlEeTBJZFpnUjdpOThxcjFaUQ?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** [포토] 조국혁신당 창당 1,000일, 인사말하는 조국 전 대표 - 뉴데일리
+
+- **수집일**: 2026-11-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당 창당 1,000일, 인사말하는 조국 전 대표
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMie0FVX3lxTE1EYk1XNld2eDdhSEh3NzB4VUg2cC1fV1dUX0k0WWM1SDMtdEQ5VHhNN3lZcUxfWDNCNDRmSG52TGQ3YklIeU1McE9uTi1ORVlaZTVDQVNld3JfeERUWjJuLVkzS1Z2bTlieXE0MzZDSW1PRHJLQmItWFNmVdIBgAFBVV95cUxON2pSV0MyNkhkLVpXNE9xNUI3c3FwR0NLa0FpQVpXRVNUVk55TzdNcUhoNmlPZWFPSDRyU3RuUUxFMURNX1BSQ1I5UWY0dFNQcVlqcFZjV3M3VVkxcnVPdzFmY0dsZXV3WE5OYTRtTkxpanc5ZnVpLVp6Z2ZkVEtTSw?oc=5)
+
+---
+
