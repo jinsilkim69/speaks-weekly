@@ -1132,3 +1132,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 "초과세수, 국민배당이나 K-보너스로 활용 검토해볼 때" - 뉴시스
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "초과세수, 국민배당이나 K-보너스로 활용 검토해볼 때"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BazQ2Y3NxVDJkeVl0QmM5V0RlT3F6ZVN3OHBrZ2NUcFZKcW0xd3JQOWhodzZQNlBhbzNOS2FmNGhyb05QaDl3Vk1ndUFSVEhIZVd6SlVTTFJXQUl6OEdJRtIBeEFVX3lxTE5CUlZjbENsbUxjaHphd185djRaTkJsMUNUbVpCN3JXUXRKelNpampWUHF2aXVjNVkybkI0SEVmREVXNDRmWGZmdlJGeVM1NjlHaXpSVkptaEZ6U0VGVmQ0UWl4YzkwTHhTdVFJMjRKc2ZmbTRYR0tIaQ?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 한국은행은 금리 올리는데...김민석 "반도체 초과세수, 국민배당·K-보너스로 활용 검토" - 펜앤마이크
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한국은행은 금리 올리는데...김민석 "반도체 초과세수, 국민배당·K-보너스로 활용 검토"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE54cERfbHE4QUt0QVRyTTJnSlpLY1V5cUNwN1FfamJXclhnQ294b09CeFBCSThMUVJPeE45NDlpN01BdDc2aWhCSmJpRjBUNTJrWmdVbi1jTnA5M3A2dUwxa2pBTXBhQ0o4cWRV0gFvQVVfeXFMTm1qbVhMMElVYXpWWXVMLVZuYWZNbUxPUVNFaXZZcG1WbnpBVGZtOWR5dFk4THV1d294WHloVU9JNVRxM1JnZFFhTEZSXzhaaXFIVWZQQnRzYlNaRzIzX0o1U3J4X1A1d2FrYTV5eDUw?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 “반도체 초과세수로 국민배당·K-보너스 활용 검토할 때” - 헤럴드경제
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 “반도체 초과세수로 국민배당·K-보너스 활용 검토할 때”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ld2VJd2NRY3NSRm9sZHBDbktxRlZfRlpUd3RKUnY4UkU2UnRINE5wUGE5ZV9IbVYtUENpVFJTamRqbHJEVWN3X0Etb3lySXN4M2NxS3Bn?oc=5)
+
+---
+
