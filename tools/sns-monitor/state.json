@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-30T13:51:16.257Z",
+  "lastCheckedAt": "2026-11-30T14:01:21.737Z",
   "seenPostIds": {
-    "58f4aa9b5c18c94e4ec3cfc972bb4f7be9b6f7a73119837d24a55ac7ed2b548a": {
-      "seenAt": "2026-11-27T22:41:24.711Z",
-      "title": "[여론조사on] 이재명 대통령 지지율 41% '7주째 횡보'…민주 37%·국힘 30% 격차 7%p로 축소 - ISSUE ON (이슈온)",
-      "targetName": "이재명"
-    },
-    "78a2679033d152b7e70ef81f29e4c12094e3f08f4a0b80d971ab9d9ff1b4a8f7": {
-      "seenAt": "2026-11-27T22:41:25.477Z",
-      "title": "최민희, 중징계 의결에 즉각 \"재심 신청\"‥정청래도 \"납득 어려워\" - MBC 뉴스",
-      "targetName": "정청래"
-    },
-    "7ea20617dc3ed7f7fb1d4129e6520ca59b20cccf5ff8556a8dc5ccf92ce53037": {
-      "seenAt": "2026-11-27T22:51:16.307Z",
-      "title": "이재명 대통령, R&D 지원 방식 바꾸나…성공 기업 성과 국가와 공유 강조 - 뉴스인",
-      "targetName": "이재명"
-    },
     "a9047ed7e56a099f32f65134789d930e5d524236fe24a544b5e67a129a35b650": {
       "seenAt": "2026-11-27T22:51:17.022Z",
       "title": "최민희 중징계 의결에 친청계 반발…정청래 \"납득할 수 없어\"(종합) - 뉴스1",
@@ -2515,14 +2500,19 @@
       "seenAt": "2026-11-30T13:51:21.008Z",
       "title": "Trump cheers Pedro Sánchez’s loss in Spain national election - The Hill",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "08a8fa2cc4bc2f17cc461a1636d833b13d9394ae98640856a74501b9b5b8c3f6": {
+      "seenAt": "2026-11-30T14:01:23.439Z",
+      "title": "신장식, 법관대표회의에 반격…“조희대 위헌·위법은 검토했나” - OBC 뉴스",
+      "targetName": "신장식"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "d8588c8da1c701597b26a850f34ad808ae2a4d815becc666a5337aa4fe95eb77",
-    "title": "Trump cheers Pedro Sánchez’s loss in Spain national election - The Hill",
+    "postId": "08a8fa2cc4bc2f17cc461a1636d833b13d9394ae98640856a74501b9b5b8c3f6",
+    "title": "신장식, 법관대표회의에 반격…“조희대 위헌·위법은 검토했나” - OBC 뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "46432591947",
-    "sentAt": "2026-11-30T13:51:20.456Z"
+    "runId": "46434313118",
+    "sentAt": "2026-11-30T14:01:22.640Z"
   }
 }
