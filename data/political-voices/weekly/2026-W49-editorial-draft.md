@@ -2224,3 +2224,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 최민희, 김민석 옆에서 “정청래 지지 후회 안 한다” [현장영상] - 채널A
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 최민희, 김민석 옆에서 “정청래 지지 후회 안 한다”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5KZHB1djN4bmNtbFhiU3dRUWpaMjVreTRxT0dSbDc1NmRSZ3Nnc3V4dk9XcXFSc2s2N3RadVpiNEkyTTB2a0lXejB1eEY0ME5uNmozbVYyeTl5RzJETjZwcmFpZ9IBY0FVX3lxTE5KZHB1djN4bmNtbFhiU3dRUWpaMjVreTRxT0dSbDc1NmRSZ3Nnc3V4dk9XcXFSc2s2N3RadVpiNEkyTTB2a0lXejB1eEY0ME5uNmozbVYyeTl5RzJETjZwcmFpZw?oc=5)
+
+---
+
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** 신장식 의원, `계절 이주노동자 노동인권보호 및 제도개선 과제 국회 토론회` 개최 - m.newszoom.kr
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 신장식 의원, `계절 이주노동자 노동인권보호 및 제도개선 과제 국회 토론회` 개최
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiREFVX3lxTE02RHNtd3M2ZkUycTh2ak1GOHVGbFJlVHN6UENQbWpBVjJEZ1I4R2xFRG4tbFBxT2pCNy13bkh2SGEzcFdK?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 지지율 36.3%로 3주 만에 하락…부정평가 60.6% - 머니투데이 - 머니투데이
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 지지율 36.3%로 3주 만에 하락…부정평가 60.6%
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE9lVWRPTnhtVF9TSXN6NDdvc2czZkI0N0pFa19wdzBpc2tDanFrelFDRFM4ano5aE8zZUZveEVIRW1rS3h0eXhOa2NnMlhWZm5mZGh4cGY3cDNVeHVYd0RZTkdSNDg4NkMxRXN4cNIBckFVX3lxTFBNNzRaVEZfMmdyTHFfNUJ6VGNLck1rT05XSUFZUWlCNERBdjRtQUNkV0xLMWlsM1pNWm1jZHZOSVhXYnpCX3cyRkFZYWN5dzFGT2NFOHpTTThSVVNGTXAtMkJoQWt1WDZ4dlp1NVBodTJhQQ?oc=5)
+
+---
+
