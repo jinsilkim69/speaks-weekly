@@ -3043,3 +3043,16 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 최민희, 징계 날 정청래와 술 "환하게 웃던 김민석, 나보다 더 큰 징계 받아야" - 매일신문
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 최민희, 징계 날 정청래와 술 "환하게 웃던 김민석, 나보다 더 큰 징계 받아야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9QMWdQYzZjWDd6YXBXMTVZNXJNMnRJRWQxWk1HQUc4MnhnOF9hU2VYc05tRVc4U1JEcTFUcHRJUjFRbGwxNTYxNW9sbmNlSzFNTWY1bkxJblNQWjM5V1FWdTdB?oc=5)
+
+---
+
