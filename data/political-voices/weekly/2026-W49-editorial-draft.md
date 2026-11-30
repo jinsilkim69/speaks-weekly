@@ -1184,3 +1184,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 "내수 부진에 초과세수 활용한 '국민배당·K-보너스' 검토할 때" - 뉴스핌
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "내수 부진에 초과세수 활용한 '국민배당·K-보너스' 검토할 때"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lY1AtaE81RGtTVUVVcURhZ19LQ1dLYzJtbmpNd1c1YXFYaXVrU0poaE5fYjc0VVU1QTZUUXRHeEhGTFhBbEhOOC1rNDU4R2ZCQnhLMEwyWmt1MkZn?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** '중징계' 최민희, 김어준 방송서 "정치적 사망 선고" … 김민석 면전서 "정청래 지지 후회 안 해" - 뉴데일리
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '중징계' 최민희, 김어준 방송서 "정치적 사망 선고" … 김민석 면전서 "정청래 지지 후회 안 해"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMie0FVX3lxTFBuN19SY1dDWlJPQlRfYnRQSUpWUHdfcTBXMTFjTFFhWGoyRFB6UEVxRGZQV2hUZTRIekh4NFluUW9zUDlxWnM1eWdHdXlyU1JJM1hYanNjWWlWMEx6cVVuLXY5N3gxZmFRN01SMmFnSjc2amp2X09sTVlZc9IBgAFBVV95cUxOYzV5bkxoSmNrc2o1ZEZkMUtPUDF0NDZ4N2J6bHFUVEJrN0NsTFpSWU5tZFJSdzJPeFF1Z0ZVSjlqMFU1N2huRTRxTXp3VE9CWlJKbS04cmhBYVNRQ3psR2dwelBEN25XV1J5MDFHV29ibDlOQWM1aDE2bnBnUWZ4Yw?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Donald Trump pays tribute to Mike Love after the death of The Beach Boys co-founder at age 85 in a Truth Social post - KarloBag.eu
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Donald Trump pays tribute to Mike Love after the death of The Beach Boys co-founder at age 85 in a Truth Social post
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMitwFBVV95cUxONU1ZdWJtZXctZTBDZ2c0LVMyZTVtNUdycXNYYm5uQ2JHRkZZZ0taSFY3MnpiYmk3TUU5TFctcGZYb2hmMzZtdndpUzV1UXNYTnRHMFkwWjRuZXpvVzF0LVJMc01uY0RMaWVSRGRtUkgxbzlrXzhPeEZSbU43SVNWbGNCT1hnSmxSZDdybUpkcUZsQ1RrUjhTMkl4SWx0c3A4VGNIV05wOEFBUzVsWkZJbzB2TXJKaDQ?oc=5)
+
+---
+
