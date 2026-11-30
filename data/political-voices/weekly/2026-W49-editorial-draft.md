@@ -1600,3 +1600,42 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당 전북도당, "선거법 의혹, 일부 송치로 끝낼 일 아냐" - 부안독립신문
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당 전북도당, "선거법 의혹, 일부 송치로 끝낼 일 아냐"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Wc0VSVUcyY1RtMm9lVjRnUHpreVpyeGhCWlRKLUNCWE5CM3BmTTZ5RmxaTEF5dEhBSkV1cll3WHNVcXRraG0wZHRDOEdnUVQ4b05VN2pycS1veWVyU3ctdnF0cXY?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** [속보] 홍준표 “한동훈 가처분 요건 안 돼…후계자 삼은 윤석열도 한심” - 경기일보
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 홍준표 “한동훈 가처분 요건 안 돼…후계자 삼은 윤석열도 한심”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SLWtJdGRIeV80WmhrNXlyMzA4VFRTTDQtY2RsMkxEeV9DMEVDVXVtb293NkFKZ2Y0TVpMYk80VmRMbi1CV0NWaHFqNWlfdHBBYnZzVldreFA2bzA?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 "초과세수로 국민배당·K-보너스 활용 등 검토해야" - 금융소비자뉴스
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "초과세수로 국민배당·K-보너스 활용 등 검토해야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE41dFVLWTlFZjJ3OWNsTG13MUlfNWR1eWN2M1NKRWxSQ1RYalZXakdESTFkNXUyYTEzRUFwQ0dVVjJYSG5rXzdDNFYxWm5HSS1xcnBqMkVVNENPeVViZjJDbnVTWjZWck5aVGc?oc=5)
+
+---
+
