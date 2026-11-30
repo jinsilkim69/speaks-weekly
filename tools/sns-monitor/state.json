@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-30T02:41:12.943Z",
+  "lastCheckedAt": "2026-11-30T02:51:13.935Z",
   "seenPostIds": {
-    "f1cba28cc222cccab1203fb63ded4f5e3e3c4880fed6f7a8ce952c88cdea43ec": {
-      "seenAt": "2026-11-27T03:51:18.758Z",
-      "title": "`세무냥이` 불똥 튄 63기 합격자들…이준석 `법에 없는 시험을 또?` - 매일신문",
-      "targetName": "이준석"
-    },
-    "fbf5f035431b2ac5ce7dff9e728821bc2292228e529e0db8d6254fa35e69b3c4": {
-      "seenAt": "2026-11-27T04:11:17.453Z",
-      "title": "이재호 연수구청장, 송도테마파크 오염토양 정화 없는 개발 반대…송영길 의원에 공개 사과 요구 - 자치의정브리핑",
-      "targetName": "송영길"
-    },
-    "71ff4e5a20710e2ceb209a5addc67e47d99061e68f8bcffbb97e50f4ad690922": {
-      "seenAt": "2026-11-27T04:21:17.363Z",
-      "title": "‘욕하면 차단’… 이재명 대통령의 SNS 활용법 - 시사위크",
-      "targetName": "이재명"
-    },
     "9a9fa97496739d649189b8414355fb7a0f3e23c105d58c3b6f3c38a595306952": {
       "seenAt": "2026-11-27T04:41:16.367Z",
       "title": "한동훈 ‘수사자료 유출’ 압수수색에 “경찰, 민주당의 지팡이” - 서울경제",
@@ -2515,31 +2500,29 @@
       "seenAt": "2026-11-30T02:41:15.216Z",
       "title": "김민석 \"초과세수, 국민배당으로 활용하는 방식 검토해볼 때\" - 조선일보",
       "targetName": "김민석"
+    },
+    "5c2e9f54a8d80a4d6e06938b42024074876053988f1da522a2d3fabab96010ac": {
+      "seenAt": "2026-11-30T02:51:15.083Z",
+      "title": "김민석 “반도체 초과세수, 국민배당 검토할 때”…환원 시사 - 아시아투데이",
+      "targetName": "김민석"
+    },
+    "3e94db1c05a073583ca534d3f8938a28b4b98544adbc41738808844cc1c30376": {
+      "seenAt": "2026-11-30T02:51:15.721Z",
+      "title": "이재명 대통령 집값 하락 발언 반박…장동혁 “종부세는 왜 올렸나” - CBC뉴스",
+      "targetName": "이재명"
+    },
+    "145b15681fd644f4b24a58223b4697eea7d8fc676d0cae5d2042751aec68e9dd": {
+      "seenAt": "2026-11-30T02:51:16.353Z",
+      "title": "[스틸컷] 김용범 위원장에 대한 이재명-임광현 등 청와대 생각은?[전문] - 데일리브리프",
+      "targetName": "이재명"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "5c2e9f54a8d80a4d6e06938b42024074876053988f1da522a2d3fabab96010ac",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "김민석 “반도체 초과세수, 국민배당 검토할 때”…환원 시사 - 아시아투데이",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFBOajdHQzlCUWtEZ1MtQlJVZzdWdkZ4R2plX3hlcU1uWndNV0FwOW9ZSUZ3VXVON1laOFdvbTVXZzNPalpic05aQktaU2JLSTVwV05fTUhEaXlXWXd1MEMtUWJpQndLYWpvZ1VyX3Bn?oc=5\" target=\"_blank\">김민석 “반도체 초과세수, 국민배당 검토할 때”…환원 시사</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">아시아투데이</font>",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOajdHQzlCUWtEZ1MtQlJVZzdWdkZ4R2plX3hlcU1uWndNV0FwOW9ZSUZ3VXVON1laOFdvbTVXZzNPalpic05aQktaU2JLSTVwV05fTUhEaXlXWXd1MEMtUWJpQndLYWpvZ1VyX3Bn?oc=5",
-        "pubDate": "Mon, 30 Nov 2026 02:27:49 GMT",
-        "source": "아시아투데이",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "fbb207bc6d6746b6ef10744d6a2b1872f6d90b85064135f5f0645a3af929c07f",
-    "title": "김민석 \"초과세수, 국민배당으로 활용하는 방식 검토해볼 때\" - 조선일보",
+    "postId": "145b15681fd644f4b24a58223b4697eea7d8fc676d0cae5d2042751aec68e9dd",
+    "title": "[스틸컷] 김용범 위원장에 대한 이재명-임광현 등 청와대 생각은?[전문] - 데일리브리프",
     "bot": "jongsuk_pol_bot",
-    "runId": "46342385753",
-    "sentAt": "2026-11-30T02:41:14.906Z"
+    "runId": "46343391490",
+    "sentAt": "2026-11-30T02:51:16.033Z"
   }
 }

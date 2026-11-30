@@ -1093,3 +1093,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 “반도체 초과세수, 국민배당 검토할 때”…환원 시사 - 아시아투데이
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 “반도체 초과세수, 국민배당 검토할 때”…환원 시사
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTFBOajdHQzlCUWtEZ1MtQlJVZzdWdkZ4R2plX3hlcU1uWndNV0FwOW9ZSUZ3VXVON1laOFdvbTVXZzNPalpic05aQktaU2JLSTVwV05fTUhEaXlXWXd1MEMtUWJpQndLYWpvZ1VyX3Bn?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 집값 하락 발언 반박…장동혁 “종부세는 왜 올렸나” - CBC뉴스
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 집값 하락 발언 반박…장동혁 “종부세는 왜 올렸나”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rbGNueTVYcEpISG9rVzZqRmw2dEhRSDVYYzAwc2duNWlTMzlJZjZaa2FYSF93dnA0bTl3dDF1YU1sODRZV1pkSzNmYzlsMUJDUHl0Z2lTZHhWeTJiQmdMbnpiWTVkTlE?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** [스틸컷] 김용범 위원장에 대한 이재명-임광현 등 청와대 생각은?[전문] - 데일리브리프
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김용범 위원장에 대한 이재명-임광현 등 청와대 생각은?
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE80UHFBaXppLVdfQ1dBLUlOaFBkbEVibjVDNDJQb1Y2blh6dFh2aW5pOTAtcU5NM2oxZlhxSGhuZk10N1FuOEhHcVJUSWJVTFpsMFhBS0l3LU8xN3dHS2xGaFJuNjBIc1VoY3dYbFh3?oc=5)
+
+---
+
