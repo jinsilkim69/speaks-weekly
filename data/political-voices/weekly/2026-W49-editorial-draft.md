@@ -2705,3 +2705,29 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump Posts That He’s “Working On Legislation To Bring Back Film & TV To United States” - Deadline
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump Posts That He’s “Working On Legislation To Bring Back Film & TV To United States”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMinAFBVV95cUxNaUpSS28yVEJydXY5VldLSVBiUXNucDFBQUtLOWZENzZ1dGlXQU5DU2lqNzEtdUlXcV9lM2hoNFhudzFRZEo0dmFFOGNpQzMwMDNKM3hMZF9zQVRqNHNjbjBVbFQ1Z2F1ajEwRy1qdDRQbl9Cd0xCTVd5Z2xaakhkb1BFQU91bWszWC0xNjYtY3R2bmZ6RndGUXBxSUw?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Opinion | What’s in a name? Trump wants everyone to stop calling AI artificial intelligence - Poynter
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Opinion | What’s in a name? Trump wants everyone to stop calling AI artificial intelligence
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMilAFBVV95cUxPQkR0dmw3WjJjb19GeEVwc3dISWN3RjI1QnYyY2w5M2x5aFF1OVJhdVZhWHMtb3VVVmh2cnZLMHJOU1ZqUDNCWDNNblRjdnQ2b042VTRqalJsVElYTTc4RlZvY19kNl9NdXVOS25DOENpMndCLXV2a2F4eVJVR0tET19WODhQbjlvTUY0UkRveFhWd29I?oc=5)
+
+---
+
