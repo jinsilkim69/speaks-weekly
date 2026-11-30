@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-30T01:01:16.918Z",
+  "lastCheckedAt": "2026-11-30T01:11:13.047Z",
   "seenPostIds": {
-    "72a701ad9a9faa512f5950618f2e849ccee1c6868757c0f5e78a710ef748bfc4": {
-      "seenAt": "2026-11-27T02:21:18.369Z",
-      "title": "[김창권 여의도 훈수] 정청래의 작심발언, 민주당의 ‘봉합 정치’에 던진 경고 - 뉴스인",
-      "targetName": "정청래"
-    },
-    "774b07ddf00e1cb570c6b0aedef348071837fc65e48ff970cc2df690a1b655aa": {
-      "seenAt": "2026-11-27T02:21:19.061Z",
-      "title": "조국 “주가 반토막에 국민 피눈물…소각형 증안펀드 도입” - 세계일보",
-      "targetName": "조국"
-    },
     "602c3b3fe2897d94cb77497ac7fd2371d1a7a1db36328557f8e54232e1d5056f": {
       "seenAt": "2026-11-27T02:31:16.220Z",
       "title": "경찰, 공소청 압수수색에 한동훈 “민중의 지팡이가 아니라 ‘민주당의 지팡이’” - 조선일보",
@@ -2510,14 +2500,24 @@
       "seenAt": "2026-11-30T01:01:18.710Z",
       "title": "Donald Trump Reacts to ‘Good Friend’ Mike Love’s Death - Yahoo",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "26f27ac922f875587642ab7ddb38c5051f7631b0ff483408b3a67e67ae799ba8": {
+      "seenAt": "2026-11-30T01:11:23.816Z",
+      "title": "안철수 \"당게 사태 피해자는 당…한동훈, 명의 도용자 고소하길\" - 매일일보",
+      "targetName": "한동훈"
+    },
+    "3a68cfaf83ad00610230a0ca6b71a3a12dbb8a057b1c1bcbccf5d7674d2015e3": {
+      "seenAt": "2026-11-30T01:11:24.495Z",
+      "title": "Donald Trump Reacts to ‘Good Friend’ Mike Love’s Death - Billboard",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "3a75a87da109658a34b2fca107f325c7f65c5980f5ffac837dc4fdc148d7cfd6",
-    "title": "Donald Trump Reacts to ‘Good Friend’ Mike Love’s Death - Yahoo",
+    "postId": "3a68cfaf83ad00610230a0ca6b71a3a12dbb8a057b1c1bcbccf5d7674d2015e3",
+    "title": "Donald Trump Reacts to ‘Good Friend’ Mike Love’s Death - Billboard",
     "bot": "jongsuk_pol_bot",
-    "runId": "46332316294",
-    "sentAt": "2026-11-30T01:01:18.412Z"
+    "runId": "46333327121",
+    "sentAt": "2026-11-30T01:11:24.160Z"
   }
 }

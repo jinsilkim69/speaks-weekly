@@ -794,3 +794,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 안철수 "당게 사태 피해자는 당…한동훈, 명의 도용자 고소하길" - 매일일보
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 안철수 "당게 사태 피해자는 당…한동훈, 명의 도용자 고소하길"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZEFVX3lxTE85ZTR3c2VlbmRXRzFNbWd2RXpaMUhvYjh0dmhlR1dGaDhEOVByXzh1azl4SDF2Q0NEOGc2RkE4MUhFLUo5SjBjb1YtcUpRbjNoeFJMcTRMLUtMYXFEN1NCQnBuazM?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Donald Trump Reacts to ‘Good Friend’ Mike Love’s Death - Billboard
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Donald Trump Reacts to ‘Good Friend’ Mike Love’s Death
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMimgFBVV95cUxOVDczSEJkMlZNa1FFdHBaQU9nVXFpcWFzcGNqSmtkQWlMMmJGenNDRU1OWVFqMFQzMnY3d2tpYkdfdzJSQnNJRnE5M1ZCYXBNOXR1Y2MwS2Uzb0luY0w4Z2hOcUduSDBYYk8xcHpWM1BjVzF1SjR0b2RUNGJRM1lQQ0RUcjBlbDVfQlkxYWhWZWtyTC1KM09IajFR?oc=5)
+
+---
+
