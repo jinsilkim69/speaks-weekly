@@ -2367,3 +2367,16 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 최민희 "당원권 정지 2년은 사형 선고"…정청래 "똑같은 잣대라면 반분신은?"(종합2보) - 뉴시스
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 최민희 "당원권 정지 2년은 사형 선고"…정청래 "똑같은 잣대라면 반분신은?"(종합2보)
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTE1DWjJhVE9vQnZyX0ZTU3lqbkM3M2dYRmJ0eXFLZm1Gc1ZsYWhVV0ZjOUlGdkdUbXNfYTRfeTFoOEVZWl8tckRIbk56a0ZZbWwzLWxkV3NCd2Y0WVZjLVRINDRLNG5xVXFuZHlTYnMxbHRWRmhUdWxuYdIBeEFVX3lxTE1DWjJhVE9vQnZyX0ZTU3lqbkM3M2dYRmJ0eXFLZm1Gc1ZsYWhVV0ZjOUlGdkdUbXNfYTRfeTFoOEVZWl8tckRIbk56a0ZZbWwzLWxkV3NCd2Y0WVZjLVRINDRLNG5xVXFuZHlTYnMxbHRWRmhUdWxuYQ?oc=5)
+
+---
+

@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-30T09:51:15.353Z",
+  "lastCheckedAt": "2026-11-30T10:01:13.366Z",
   "seenPostIds": {
-    "99fbb19ba5cb20cc367bc58132a45a961b85cf08b84eb9ed48c8d75bb7596ff7": {
-      "seenAt": "2026-11-27T13:01:21.122Z",
-      "title": "Trump defends Putin friendship that Zelensky calls ‘strange’ - The Washington Post",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "05c38caa558731aa477512c65018646f76ffd84cce07f74af6a0b4de9b3aea6a": {
-      "seenAt": "2026-11-27T13:11:15.316Z",
-      "title": "경찰, ‘한동훈 자료 유출 의혹’ 법무부·공소청 압수수색 - KBS 뉴스",
-      "targetName": "한동훈"
-    },
-    "b0b5e18221ea9edae3b18a71f10564dd877cb42a505ef64d0d278a342411f250": {
-      "seenAt": "2026-11-27T13:31:15.926Z",
-      "title": "[단독] '검찰 내부문건'을 한동훈에?‥\"유출자 찾는다\" 압수수색 - MBC 뉴스",
-      "targetName": "한동훈"
-    },
     "89150d7755c0afc1970cdcb6cc35731546e89d7db501cd6b9a50fd379cc1093b": {
       "seenAt": "2026-11-27T13:41:14.500Z",
       "title": "‘최민희 중징계’에 친청계 \"김민석은?\"…계파갈등 벼랑끝으로 - JTBC",
@@ -2515,14 +2500,19 @@
       "seenAt": "2026-11-30T09:51:17.787Z",
       "title": "Fox News host praised for what she did next after being called out by Trump - Indy100",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "b823c80a48c3c852a79c42492ca2dcb38e0e52e1af7eec46e377ad698ad8ff78": {
+      "seenAt": "2026-11-30T10:01:14.616Z",
+      "title": "최민희 \"당원권 정지 2년은 사형 선고\"…정청래 \"똑같은 잣대라면 반분신은?\"(종합2보) - 뉴시스",
+      "targetName": "정청래"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "4edca2e8ef64cdf78aa63416d1ee52f466dc43e9fcfe2793bf9287bc8bea636d",
-    "title": "Fox News host praised for what she did next after being called out by Trump - Indy100",
+    "postId": "b823c80a48c3c852a79c42492ca2dcb38e0e52e1af7eec46e377ad698ad8ff78",
+    "title": "최민희 \"당원권 정지 2년은 사형 선고\"…정청래 \"똑같은 잣대라면 반분신은?\"(종합2보) - 뉴시스",
     "bot": "jongsuk_pol_bot",
-    "runId": "46394416998",
-    "sentAt": "2026-11-30T09:51:17.480Z"
+    "runId": "46395968547",
+    "sentAt": "2026-11-30T10:01:14.000Z"
   }
 }
