@@ -768,3 +768,29 @@
 
 ---
 
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 이준석 "삼전닉스 주가 흔들리는데…대통령이 자국 핵심산업 저주하나" - 뉴시스
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이준석 "삼전닉스 주가 흔들리는데…대통령이 자국 핵심산업 저주하나"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTE1PVU9sQV9jTW1lX1k2Q0ZQb2ZKNWtmd0NpTm9lU0RnT0xscW9rWVlnNDdrMFBQRkZBY1AtU0xBclExbTVVcFJXVEZjd3BRRE1TMENIN0d3Q1FnR21DcUtSZ2c5SGNzSnlWbldWRlRfXzMzZy1OM2lxTtIBeEFVX3lxTE1PVU9sQV9jTW1lX1k2Q0ZQb2ZKNWtmd0NpTm9lU0RnT0xscW9rWVlnNDdrMFBQRkZBY1AtU0xBclExbTVVcFJXVEZjd3BRRE1TMENIN0d3Q1FnR21DcUtSZ2c5SGNzSnlWbldWRlRfXzMzZy1OM2lxTg?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Donald Trump Reacts to ‘Good Friend’ Mike Love’s Death - Yahoo
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Donald Trump Reacts to ‘Good Friend’ Mike Love’s Death
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWDN3X2J2X3NlTmVCMi1tNWdhWXpDaldCWmRYTzVtU1pRd1RXajY0UlFhak9tVlRreFZCSEUyeDRQR3YzaVAyNlhZaVZjUjBMbHRxeldka3JqMDMzeWRyeDBTMHdJZWg4VGZoemdFMTAwejJlcFZlSWFORkhhLWpOUTJ3czVtT21PXzZ4SkVreWw0UTlpOHlhRHQ5a21RUUljZGJ5QXZxRlhXajVuYUFoT2lERGwtQ2R6TEhN?oc=5)
+
+---
+
