@@ -2419,3 +2419,16 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국당, 수도권·호남에 30곳 거점 마련…與 인사에 표적 공천도 불사 - 자유일보
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국당, 수도권·호남에 30곳 거점 마련…與 인사에 표적 공천도 불사
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTFBxX2M0bDVOMGRDY1lMb2xqc21CTmlaSDNBQmJFNk9XbFV6b284T2toaHljak9Nci11WEUzNUhZcnpJS09YSmY1NGFId3V6bXZuclFoY09ZLXppOE0yV09NOWhpVEJBbjlUWFRz0gFvQVVfeXFMT3lXbXJBWkZLdDlocGF2NjR6UzF2bUZPZ1hYbDRHSmEwcjZrTmd4eVEtcDZ6QzhMbEdaRUp2eHoxQ3ZCblEzS0J2cHBXampTeDZwRW52ZXl6dml3T3VkQmc0cVlCTUNyQW53b2NsZldv?oc=5)
+
+---
+
