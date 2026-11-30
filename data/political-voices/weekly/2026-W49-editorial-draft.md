@@ -963,3 +963,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** ‘지금이 기회’ 정청래 다음 스텝 - 일요시사
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] ‘지금이 기회’ 정청래 다음 스텝
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QVEYwaUJISzV0WGo2bDhFRFhQb3R6aUhhTFFXZjFOQ04xYXJrUXBTbEVtd2Y3R3N6R1lkLXZBNl9lazJIREQ1S2V6bWp2b0ZMUnFkVklsVEIwb2NIXzdiZFFWZTQ?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** [속보]김민석 "반도체 초과세수, 국민배당이나 K-보너스로 활용 검토" - 머니투데이 - 머니투데이
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "반도체 초과세수, 국민배당이나 K-보너스로 활용 검토"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE5jbGc1My1QaTJfd0pSWGJXMnFOOVg4TVlRZE9rWXhxYVBZUlFJT1NFZXNrQ2NBdkZvN2h6UDhzbVZWZ2Izd05TNEFVN3k0ZTZPOWViM2cwX2ZfYTczTzhRNGlaZXk5UC1tM0xBcdIBckFVX3lxTFBoWVBUUFVObVZYdGlYTEZLaWJZOUxsS2U5SFZKLXh0MVBPQ3Brc0VLRDRkRDNyMFZvUjVJaV9QbjFfRnBQR0dPUlBySm9RTW5JdWFjZVd1bmhOWnJxWF9HbUphdTZNb3J5TWtPWGI1c0R4UQ?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 "당내 소통 더욱 힘쓰겠다" - 국회뉴스
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "당내 소통 더욱 힘쓰겠다"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE5mMFVIMmFqelJ3MHZGaHZENDkyemVmdFhabGJGOThZeEZXTWdqLTQ2Rzlza1N0ZmJURFlGc013d3NiTUF1bnlfUE4wTnUxdVZFUFJObmRnM05NVTdkdnhmNzdDWUxMaGJSb0E?oc=5)
+
+---
+

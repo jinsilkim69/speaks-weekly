@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-30T02:11:13.792Z",
+  "lastCheckedAt": "2026-11-30T02:13:21.407Z",
   "seenPostIds": {
-    "81ac3b0d33ef3902ac084cce47ba2072676d73e6e8ba238e69d4324168817142": {
-      "seenAt": "2026-11-27T03:01:21.262Z",
-      "title": "“오세훈 한동훈 이준석 저 씹다 찌그러져” 국민의힘 前 윤리위원들 또 폭로 [자막뉴스] - 채널A",
-      "targetName": "이준석"
-    },
-    "5a2f647dd7c20b518f4b59d1d59294fc05935854788de90f9f2690c7933519fe": {
-      "seenAt": "2026-11-27T03:01:21.949Z",
-      "title": "경찰, '한동훈 자료유출 의혹' 법무부·공소청 등 압수수색 - 머니투데이 - 머니투데이",
-      "targetName": "한동훈"
-    },
-    "4e5eb17d4ae7408e603167c7ba344ed33e6d3c9720247039a7c1993ceecf2679": {
-      "seenAt": "2026-11-27T03:11:18.555Z",
-      "title": "[단독] 장동혁 \"한동훈 가처분, 인용돼도 즉시 항고·본안까지 다툴 것 … '내란 몰이'로 추가 징계 단행\" - 뉴데일리",
-      "targetName": "한동훈"
-    },
     "b1d5a19335b7ea64adc6b2ce7009c2f3a8536c0257de7ec6b9a006bd84e3fb52": {
       "seenAt": "2026-11-27T03:11:19.467Z",
       "title": "이재호 연수구청장 , 송도테마파크 부지 관련 송영길 의원에게 사과 요구 - 경인뉴스통신",
@@ -2515,31 +2500,46 @@
       "seenAt": "2026-11-30T02:11:16.217Z",
       "title": "최민희 \"정치적 사망 선고 받았지만, 정청래 지지 후회 안 해\" - 조선일보",
       "targetName": "정청래"
+    },
+    "1e2e658019419969d30eaa49a1c993a8da41d93a51b1a75ea3ae5d08d2d97891": {
+      "seenAt": "2026-11-30T02:13:22.819Z",
+      "title": "‘지금이 기회’ 정청래 다음 스텝 - 일요시사",
+      "targetName": "정청래"
+    },
+    "7a2adef633e5d9ac136c25d8c990af877b1d1e4a0f6d3b30f7cca3d221661f18": {
+      "seenAt": "2026-11-30T02:13:23.471Z",
+      "title": "[속보]김민석 \"반도체 초과세수, 국민배당이나 K-보너스로 활용 검토\" - 머니투데이 - 머니투데이",
+      "targetName": "김민석"
+    },
+    "0e5a37d4cc903142d7364a607b09e34bd4e53f9b5516f789edd6ebed6ed0e393": {
+      "seenAt": "2026-11-30T02:13:24.153Z",
+      "title": "김민석 \"당내 소통 더욱 힘쓰겠다\" - 국회뉴스",
+      "targetName": "김민석"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "1e2e658019419969d30eaa49a1c993a8da41d93a51b1a75ea3ae5d08d2d97891",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "‘지금이 기회’ 정청래 다음 스텝 - 일요시사",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QVEYwaUJISzV0WGo2bDhFRFhQb3R6aUhhTFFXZjFOQ04xYXJrUXBTbEVtd2Y3R3N6R1lkLXZBNl9lazJIREQ1S2V6bWp2b0ZMUnFkVklsVEIwb2NIXzdiZFFWZTQ?oc=5\" target=\"_blank\">‘지금이 기회’ 정청래 다음 스텝</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">일요시사</font>",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QVEYwaUJISzV0WGo2bDhFRFhQb3R6aUhhTFFXZjFOQ04xYXJrUXBTbEVtd2Y3R3N6R1lkLXZBNl9lazJIREQ1S2V6bWp2b0ZMUnFkVklsVEIwb2NIXzdiZFFWZTQ?oc=5",
-        "pubDate": "Mon, 30 Nov 2026 01:49:27 GMT",
-        "source": "일요시사",
-        "ageHours": 0.4
+        "id": "19f43ac51650f8c026cbd4d2689769b0b7207303508d8790d00c73f1a60b563e",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "김민석, '화합 요구' 152명 성명에 \"당내 소통 힘쓸 것\" - MBC 뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE1SM0JSN3RsT1hSYVpRV1BTdzdDSGNnZ21yX0JWUWFpanNzRUdDUWtzTGlMRElESXFic2h4MkxYdnJURTZDdkZvZE1rczdJUllBOW1Hczd4bGJYdGRqX0VFSkQ5T0FmVEpZdTF5RmlpLVBUWndrQ0xiQtIBeEFVX3lxTE1kZnpxTWtuUmZBOUgtQjNERDdRa0g5aDJlT1dhTmFqczZYVmxYa0U0ZzRuWEhZQ2tzZnN6RUJPZ3M0TjJVeHFVNlBNXzBTQXppcjdOQmY1OEw5Z19URHlYZ2I1dGRPRm5PSzVjVjYxNi01Q3dPSEhiRQ?oc=5\" target=\"_blank\">김민석, '화합 요구' 152명 성명에 \"당내 소통 힘쓸 것\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MBC 뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1SM0JSN3RsT1hSYVpRV1BTdzdDSGNnZ21yX0JWUWFpanNzRUdDUWtzTGlMRElESXFic2h4MkxYdnJURTZDdkZvZE1rczdJUllBOW1Hczd4bGJYdGRqX0VFSkQ5T0FmVEpZdTF5RmlpLVBUWndrQ0xiQtIBeEFVX3lxTE1kZnpxTWtuUmZBOUgtQjNERDdRa0g5aDJlT1dhTmFqczZYVmxYa0U0ZzRuWEhZQ2tzZnN6RUJPZ3M0TjJVeHFVNlBNXzBTQXppcjdOQmY1OEw5Z19URHlYZ2I1dGRPRm5PSzVjVjYxNi01Q3dPSEhiRQ?oc=5",
+        "pubDate": "Mon, 30 Nov 2026 01:21:30 GMT",
+        "source": "MBC 뉴스",
+        "ageHours": 0.9
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "4320d3d141e257c85dfe09cbfa40043a39ab89e413537a52ae6ea404290dfa24",
-    "title": "최민희 \"정치적 사망 선고 받았지만, 정청래 지지 후회 안 해\" - 조선일보",
+    "postId": "0e5a37d4cc903142d7364a607b09e34bd4e53f9b5516f789edd6ebed6ed0e393",
+    "title": "김민석 \"당내 소통 더욱 힘쓰겠다\" - 국회뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "46339280238",
-    "sentAt": "2026-11-30T02:11:15.911Z"
+    "runId": "46339494073",
+    "sentAt": "2026-11-30T02:13:23.779Z"
   }
 }
