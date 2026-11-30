@@ -2068,3 +2068,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 유승민 “김민석 ‘국민배당’은 ‘빚내서 퍼주기’” - 헤럴드경제
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 유승민 “김민석 ‘국민배당’은 ‘빚내서 퍼주기’”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiV0FVX3lxTE94cGoxWGxaT1N1eEVnTHVpS0U2T0JHaGkxc3ZBMEFnMmg5TlFNeHpSNjFURlV4dGhVOXB0X0lPelAtWnM5bU1fU2hVTHA2MUdCVHVCSldHQQ?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 최민희 “민주당서 정치적 사망선고…정청래 지지 후회안해” - 동아일보
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 최민희 “민주당서 정치적 사망선고…정청래 지지 후회안해”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTFBrZHVGWHBBc2VJQnhzUzBoZ0szWW1QRHRYNzM3anBLcEtwUktRbW1HdGl4VUM3Z3BDR1Bhbi1DUFZPc3gybzl4aWY2OVNkSHdfNnlsaFhKTkx6SmNleGZaZGVrakdXejZRWTJDcGZmdE1tZURpdVFR0gFmQVVfeXFMTlEwYjBMSG94MFQzWGxDYVFkNE0wMUtoR2dJUjBLYzd1SWZXSG92X2NhN2VURkRGOHRxZVVwaXR2TmRvTWdDSWVUZUYxX3ZXYnY4cy1obFU5V2gyNEFlbU93RHl1MlFB?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** [쇼츠] 중징계 받은 최민희, 김민석 면전서 “정청래 지지 후회 안해” - 천지일보
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 중징계 받은 최민희, 김민석 면전서 “정청래 지지 후회 안해”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE9NbEVzOWZ4R0JfZ1h0THJUUUFZREhlYkNYajEtdG10X3JqMXZ2YlFCZUhnWEJqaGdwOXNBZ25BZC1JaXpVRXNKYVVxT3FBYlBxY2liZ29YRk5qNGtsU3l0SFdSdWVvTm9XeEE?oc=5)
+
+---
+
