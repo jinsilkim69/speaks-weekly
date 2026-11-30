@@ -1002,3 +1002,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석, '화합 요구' 152명 성명에 "당내 소통 힘쓸 것" - MBC 뉴스
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석, '화합 요구' 152명 성명에 "당내 소통 힘쓸 것"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTE1SM0JSN3RsT1hSYVpRV1BTdzdDSGNnZ21yX0JWUWFpanNzRUdDUWtzTGlMRElESXFic2h4MkxYdnJURTZDdkZvZE1rczdJUllBOW1Hczd4bGJYdGRqX0VFSkQ5T0FmVEpZdTF5RmlpLVBUWndrQ0xiQtIBeEFVX3lxTE1kZnpxTWtuUmZBOUgtQjNERDdRa0g5aDJlT1dhTmFqczZYVmxYa0U0ZzRuWEhZQ2tzZnN6RUJPZ3M0TjJVeHFVNlBNXzBTQXppcjdOQmY1OEw5Z19URHlYZ2I1dGRPRm5PSzVjVjYxNi01Q3dPSEhiRQ?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 안철수 "한동훈, 국힘이 아니라 당게 가족 명의 도용자를 고소하라" - 뉴데일리
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 안철수 "한동훈, 국힘이 아니라 당게 가족 명의 도용자를 고소하라"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMie0FVX3lxTFBuVGhTeUhiYnhvamdhTUg3a2pWQnhJS1ZXZk1zT3MzQ19DMHNmWVJnbjl4a2J3M3JZSW5XTUprVHpzTzlBWWU0azVMc2I2OEdhbi1rTjBZRGdEOC0teWFnNXlGNVQ2WG1aODVOQjRXQVhPbUp5QzRQQVo3d9IBgAFBVV95cUxPY0MyTGVHdjNzZHJKYTQwSHlndDJMbFdyWHVROEt1U1lvTzN4bG1NQkRwckZfeENBYU9wNHlEQzJ2bzR1YUdXcFRKT3pUdUNUeUhJM0t3WGxibnFpeTdYTjl6YzR6MXhiMWZCT2dWMll5V2NqQ3d0ME1jdVgwXzdJUA?oc=5)
+
+---
+
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 이준석 "반도체 미래, 정치적 승부수 삼지 말라" | - 연합투데이
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이준석 "반도체 미래, 정치적 승부수 삼지 말라" |
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE13bWNEbG5EVXRFT0dFUHM5UUFRTzdfSDgtVnNCejNndE4tRXNESHFQemRGTXRyS0VUY2lXLWtURERZel82YUdtRlBZY0hLcDRBaTRvWHZZWURqQjdVbldJdmt5b2RLOERDLXhzdG5rRQ?oc=5)
+
+---
+
