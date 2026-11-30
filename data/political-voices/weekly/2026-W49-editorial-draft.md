@@ -2146,3 +2146,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 국힘, 김민석 '국민배당' 제안에 "지지율 바닥에 돈 뿌리기" - 연합뉴스
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 국힘, 김민석 '국민배당' 제안에 "지지율 바닥에 돈 뿌리기"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xemlMMWdQMXZIc2U5QzdIMHZmWEZYeVJaTHdiNVViclpSNmp4enJObElHUlRuYkZ1b2pZNnREeldZT3YwVXAxbWZpYzFNY1BXMFdvMUo0LWMwaHfSAWBBVV95cUxPT25jNUFxT1FMUE5KSnNRT0hiN2RBUVZYLXoxWTkwRnd1R0Y4NE5nYzY4Y0JjVVdCRS1wUHhlbnU5dkY2dnVGN1kxT1d3OGdZZjZ5ODFrLTVmaVNSSTBsTkc?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 초과세수 다 풀면 1인당 173만원…김민석은 왜 지금 'K-보너스' 띄웠나 - 머니투데이
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 초과세수 다 풀면 1인당 173만원…김민석은 왜 지금 'K-보너스' 띄웠나
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMicEFVX3lxTFBrZ0RhRzFmVVBaaks5WTIzREFwM1EwTVNQSm9SU3ZKT3pfdDZ3ancyT2hOMWJ1eThmcXVEV1dGNXVDNHhrRGtVdGQwT0hCMWd5V1l0SkROZHB6cHBiVVl6VFBXZUpjSTF4VWZ1ZzZyWS3SAXBBVV95cUxQa2dEYUcxZlVQWmpLOVkyM0RBcDNRME1TUEpvUlN2Sk96X3Q2d2p3Mk9oTjFidXk4ZnF1RFdXRjV1QzR4a0RrVXRkME9IQjFneVdZdEpETmRwenBwYlVZelRQV2VKY0kxeFVmdWc2clkt?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 "의원 152명 공동선언, 무겁게 받들겠다”…당내 소통 강화 약속 - 신문고뉴스
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "의원 152명 공동선언, 무겁게 받들겠다”…당내 소통 강화 약속
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1lYlFzcXo0MkFfVUFuaW9jVjNUVUMteHFtSHcwRlQwZkFYdW1jTk1QUFBaRUxxZUN0U2JmdER1ZVlKUQ?oc=5)
+
+---
+
