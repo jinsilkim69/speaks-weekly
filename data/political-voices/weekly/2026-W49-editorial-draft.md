@@ -742,3 +742,29 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 장동혁 “‘이재명 탈옥팀’완성 직전…조희대 탄핵, 나라망신 X망신” - 중앙일보
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 장동혁 “‘이재명 탈옥팀’완성 직전…조희대 탄핵, 나라망신 X망신”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2aHpKX3Zwa0pkb3A0dXNLSTBwbzlzcXFNUnhocmJEb3A5bFdQWDRueV9pbVlFTkxfcFRoNTZjdkt6Tm1JREU4SE9QS0lSbGhjcDQyUk9B?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 가처분 예고에…윤상현 "지금은 서로를 이길 때 아냐" - 데일리안
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 가처분 예고에…윤상현 "지금은 서로를 이길 때 아냐"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiowJBVV95cUxQc253ZlJXRzlQWGFlYlZGSWpMZU5wMXhBbEFwZVBaelpmbEpGNngzbjZJYmZwWXllejhhaC1qT2pjSHhyMEJTZ243Z1V0dXpXRG1oeG9HSHU5Zkp0X05vWlFtMXhVVXZIQlVmSnZ1dkk4MUZ4WENHU01OamU4U2toZHh5Z3pSLUMwQTFnRUxZejNOZFVLZVVoWVd5RGIwMk80d3JHVVB5Tmk1aEF1SVJCcW0xUjQ2b2c0R2VSNGM3Y0hNSWFmbFp4ZHBMQnBZVkx2dDNqZjhfUjdmMk1DT2tyeU50eWhSZlhwWW9wbE1fOWpvS1FyVDhYVEw5V1FEeGNhV213c2hnVWp3RV9qdVhOLWdqWFRvTmVqaXZqS2FPQWU4Zkk?oc=5)
+
+---
+
