@@ -1535,3 +1535,16 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** 'Big Modi fan': Trump praises Indian prime minister for economy after calling it ‘dead’ last year - CNBC
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 'Big Modi fan': Trump praises Indian prime minister for economy after calling it ‘dead’ last year
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMie0FVX3lxTE9ZbzhIWFYwcEhad1d4WFNZUUtySGpyUmtNMU1TSllBYldIemUyQk1qd01hZ3RSQ0VZLXRmTW91VUI2OTBHZVNnQ2d5a0Z3Tnp3OGFYV1NITmVmdHJoTnJreG1WWG42ay00WjJHUEd2Yzk3bVQya1dMSDV3NNIBgAFBVV95cUxOUUlMTjh3UTZYTExpZEM2QjA2bFNJYUFWU2Nfc3JEVEZHeF9YZFpNTEN5NVhOM21GRGNvSFNLVFFHbXQ4UTRTeVRaTHZod2F3cVdpbnVPVDBoMGtCZnhVT3A1Q05DVTdndnFLVzhxeUlvWWtHS1dvaE5XTHVLY1RXZw?oc=5)
+
+---
+

@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-30T05:11:16.173Z",
+  "lastCheckedAt": "2026-11-30T05:21:14.146Z",
   "seenPostIds": {
-    "96bdc8d969c5e32306b4ce02bf1126e8e90a68af0514364dde433b2e4c5a33d7": {
-      "seenAt": "2026-11-27T06:51:17.162Z",
-      "title": "한동훈, 압수수색에 \"치졸한 정권\"…김승원 \"책임 받아야\" - 신아일보",
-      "targetName": "한동훈"
-    },
-    "1cbb1c12b8c12d994899ce8b013e5fd9718baca6de9fe3007acdc3a09304df1d": {
-      "seenAt": "2026-11-27T06:51:17.911Z",
-      "title": "일본서 입국 거부당한 조국, 독도로 향한다…12월 7일 울릉 방문 추진 - 영남일보",
-      "targetName": "조국"
-    },
-    "1bdf1ebb60f1f1e71885d9e36a638a2d2be5a9fd59e59afd75ebedf313b30f0f": {
-      "seenAt": "2026-11-27T06:51:18.653Z",
-      "title": "신장식 \"조희대 탄핵안, 12월2일 본회의서 보고하자…與 일정 견해차\" - 부산파이낸셜뉴스",
-      "targetName": "신장식"
-    },
     "6a09d7f43fd8503286215262b56b520c73726175d2eeb6856b6c4eb4bd72a6f4": {
       "seenAt": "2026-11-27T07:01:20.028Z",
       "title": "김승원 \"韓 철저히 수사해야\"…한동훈 \"金을 수사해야\" - 한국경제",
@@ -2515,31 +2500,19 @@
       "seenAt": "2026-11-30T05:11:19.017Z",
       "title": "조국혁신당 최고위원회의 - 서울뉴스통신",
       "targetName": "조국"
+    },
+    "22ae625037fb34f95eba1d9894bf806f6014dcf3c147957e37f83b741561cdb0": {
+      "seenAt": "2026-11-30T05:21:15.459Z",
+      "title": "'Big Modi fan': Trump praises Indian prime minister for economy after calling it ‘dead’ last year - CNBC",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "22ae625037fb34f95eba1d9894bf806f6014dcf3c147957e37f83b741561cdb0",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "'Big Modi fan': Trump praises Indian prime minister for economy after calling it ‘dead’ last year - CNBC",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE9ZbzhIWFYwcEhad1d4WFNZUUtySGpyUmtNMU1TSllBYldIemUyQk1qd01hZ3RSQ0VZLXRmTW91VUI2OTBHZVNnQ2d5a0Z3Tnp3OGFYV1NITmVmdHJoTnJreG1WWG42ay00WjJHUEd2Yzk3bVQya1dMSDV3NNIBgAFBVV95cUxOUUlMTjh3UTZYTExpZEM2QjA2bFNJYUFWU2Nfc3JEVEZHeF9YZFpNTEN5NVhOM21GRGNvSFNLVFFHbXQ4UTRTeVRaTHZod2F3cVdpbnVPVDBoMGtCZnhVT3A1Q05DVTdndnFLVzhxeUlvWWtHS1dvaE5XTHVLY1RXZw?oc=5\" target=\"_blank\">'Big Modi fan': Trump praises Indian prime minister for economy after calling it ‘dead’ last year</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ZbzhIWFYwcEhad1d4WFNZUUtySGpyUmtNMU1TSllBYldIemUyQk1qd01hZ3RSQ0VZLXRmTW91VUI2OTBHZVNnQ2d5a0Z3Tnp3OGFYV1NITmVmdHJoTnJreG1WWG42ay00WjJHUEd2Yzk3bVQya1dMSDV3NNIBgAFBVV95cUxOUUlMTjh3UTZYTExpZEM2QjA2bFNJYUFWU2Nfc3JEVEZHeF9YZFpNTEN5NVhOM21GRGNvSFNLVFFHbXQ4UTRTeVRaTHZod2F3cVdpbnVPVDBoMGtCZnhVT3A1Q05DVTdndnFLVzhxeUlvWWtHS1dvaE5XTHVLY1RXZw?oc=5",
-        "pubDate": "Mon, 30 Nov 2026 04:57:00 GMT",
-        "source": "CNBC",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "4cf9d0dd579d17890c5fe50e5e53aab560ceeb980f12a82b1af729c8d8f39d89",
-    "title": "조국혁신당 최고위원회의 - 서울뉴스통신",
+    "postId": "22ae625037fb34f95eba1d9894bf806f6014dcf3c147957e37f83b741561cdb0",
+    "title": "'Big Modi fan': Trump praises Indian prime minister for economy after calling it ‘dead’ last year - CNBC",
     "bot": "jongsuk_pol_bot",
-    "runId": "46357867031",
-    "sentAt": "2026-11-30T05:11:18.679Z"
+    "runId": "46358983037",
+    "sentAt": "2026-11-30T05:21:14.829Z"
   }
 }
