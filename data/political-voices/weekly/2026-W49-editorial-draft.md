@@ -2107,3 +2107,42 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조희대 탄핵 위해 손맞은 더불어민주당·조국혁신당·진보당·기본소득당·사회민주당 - OhmyNews
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조희대 탄핵 위해 손맞은 더불어민주당·조국혁신당·진보당·기본소득당·사회민주당
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZZlBDR05FM1BqVk9JdmhhWTd0bHJqNjc1NThkZFdZSXFabzFSenJMLXdTQUV2clJET1F5VEFKcUdvMW5MYk5waU5VRTRoNDN5NlV6TWwyWks0UkJhYkhSQlJscGFhS2x3cHMtYVV1Vmw4ekFuYlVaZg?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** [기자수첩] 자영업자는 폐업 걱정하는데…이재명은 등산화 밑창 떨어진 사진 게재 - 펜앤마이크
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 자영업자는 폐업 걱정하는데…이재명은 등산화 밑창 떨어진 사진 게재
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTFBOeThYRDRpcTlEZlhXU1ctdDJiZ0dCQ0tobDhDQlYwLTNId3hNbXJIaHZncnZ0OVZQU18yOGYtMXRHbWMxbGFUWmtaa3BfLXRiWG56Yk9QXzNiZmkxeE9YSVZ3ZV9LOGNLRDlF0gFvQVVfeXFMT1U2cFdpaWJKNGxmWEIzZEo1VTBXWTI1OGNiY2szaGNZTl9jS0pGcmg1THFfd19DOTRlOXlpY0dnY0hvOG84YlZweEhXdjU3eXd1d0t5NHhjaDRhbHJnUUFJM1gzSHhWQ3JVQm1PQ0Zr?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** “차기 당권 불씨”“감정은 그대로”…소송 칼 빼든 한동훈 득실은 - 중앙일보
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] “차기 당권 불씨”“감정은 그대로”…소송 칼 빼든 한동훈 득실은
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE93enNBS1dwd1dPRTRjWjdXeDg3Y1YwWUpXSE56Y1g5UVBDQWNvZlpUVkNtbFBGQ0VZN0dUSExPTVNpTWZlZ2lKZHVaak1qWXFaaTRvdnFn?oc=5)
+
+---
+
