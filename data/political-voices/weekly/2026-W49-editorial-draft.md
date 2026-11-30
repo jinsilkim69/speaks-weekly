@@ -1743,3 +1743,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 코너 몰린 김민석 "반도체 세수로 국민에 K-보너스" … 결국 '선심용 돈 뿌리기' - 뉴데일리
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 코너 몰린 김민석 "반도체 세수로 국민에 K-보너스" … 결국 '선심용 돈 뿌리기'
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMie0FVX3lxTE82aEM0MXBISlpEeGVwMFdxMG5qVGVMNXJsUlUxeEF6ZnZwTUF4WFV4Zms0STFyWXZqazJnejNhSW40dlhOY2tSbWtycnB6LXFWTi1JWm13XzgwTmhqRWpfQkRfV2JvLW91SlQyT1hQb3FzUnJBbWVxUkFKONIBgAFBVV95cUxNOXFzVmxDMTZkTTN1R3BQMVhIZEpSV1E3QlJCQk9JYy1PaWRRamFJRTg2NDJlb1R3VzRuRjZObnlNdVhzd292S2J1QklaUU00a19Vdl9zSHJiTDVfMUtlQ19BNm42c0EtUS05c1QteWtjY1hOTWNpWkVSV1ZmNXZvbQ?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 최민희 “정치적 사망선고 홀가분… 정청래 지지 후회 안 해” - 미디어오늘
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 최민희 “정치적 사망선고 홀가분… 정청래 지지 후회 안 해”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMicEFVX3lxTE1XUFpoOEpYRThXcmVDRHROaFlDajl4akloNUcyQmphXzllYlhZRWNpLXB4OHMzck9Fb1ZpdXJzdGpVSzhTeXJnNWMzU3JSVGppeFBVU01lVE5FT0ZsdFlGckI4MWxzUm9WY0ozN3p0UTE?oc=5)
+
+---
+
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 이준석 “대통령이 자국 핵심산업 저주하나”… 경기도 산업 기반 흔드는 ‘경기도 포기’ - 천지일보
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이준석 “대통령이 자국 핵심산업 저주하나”… 경기도 산업 기반 흔드는 ‘경기도 포기’
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE41TEJCcklOWFlkZGZiNUlySFdPNFhFQktzV2tWM3czLWxiZ3B1Vm9NeDZZLTFiOXhMSEw5NTBKQ2F2dTFNQlJURGZQdlo2SzVmcWJ1alhnTnlURjhsWDJYc0FFQWxaanBMMGc?oc=5)
+
+---
+
