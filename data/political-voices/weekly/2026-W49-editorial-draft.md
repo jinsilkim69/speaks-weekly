@@ -2380,3 +2380,29 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 국힘, 김민석 '국민배당' 제안에 "지지율 바닥에 돈 뿌리기" - 연합뉴스
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 국힘, 김민석 '국민배당' 제안에 "지지율 바닥에 돈 뿌리기"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PbmM1QXFPUUxQTkpKc1FPSGI3ZEFRVlgtejFZOTBGd3VHRjg0TmdjNjhjQmNVV0JFLXBQeGVudTl2RjZ2dUY3WTFPV3c4Z1lmNnk4MWstNWZpU1JJMGxOR9IBYEFVX3lxTE9PbmM1QXFPUUxQTkpKc1FPSGI3ZEFRVlgtejFZOTBGd3VHRjg0TmdjNjhjQmNVV0JFLXBQeGVudTl2RjZ2dUY3WTFPV3c4Z1lmNnk4MWstNWZpU1JJMGxORw?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** [속보] 김민석 `국민배당` 제안에 장동혁 `지지율 꼬라박으니 돈 뿌리고 싶나…애처롭다` 직격 - 매일신문
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 `국민배당` 제안에 장동혁 `지지율 꼬라박으니 돈 뿌리고 싶나…애처롭다` 직격
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBYZURYOTBQd0pURWNiZGpvWkJFTl84TFZqSUVWNGdjbmh1VVhJNFRJbTN2bnF0UWZfODlBNk1HVEpJUnJvRzJWNHBOLURwUENJeVdoU2pCbHd3cnJSOXFHbGpR?oc=5)
+
+---
+
