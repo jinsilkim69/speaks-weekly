@@ -1418,3 +1418,42 @@
 
 ---
 
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** [포토] 발언하는 신장식 대표 - 천지일보
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 발언하는 신장식 대표
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE5QQW5IUmpGdWg4VWhPUDNZM1AtNERWY0ZTMlhqYVg0cmk0bTdnTVpzOGhsNmJJSG5PV1RvQ2h2M3hESG9kX2tVOU0wbkVnNmtFc0NRMlBNTlVZU25lcWs1SEJ4RnhoT09scmc?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump says he is working on legislation to bring film, TV production back to US - Lexington Herald Leader
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump says he is working on legislation to bring film, TV production back to US
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMifkFVX3lxTE51N3hQZzZfRUp2OHRPVWV3TEg3ZU1DYlhBRW5JZVNGb2hmOTJfNm90OGZoUkE0Rm9pYmp1SVpFNjRZMThaM0pscVdyQklmSWFHMmZhcU5mM2NYSjhSc1N2R0MzcDhNeEJURVlUUk5sakhxeXBFNkZwa3NrczNvQQ?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 "초과세수로 국민배당·K-보너스 활용 등 검토해야" - 연합뉴스
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "초과세수로 국민배당·K-보너스 활용 등 검토해야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KMTVlQ2tpTTVTRnlmZnVZZEVfTWxPQ1EzWjk1dlltcmZHLUJtYmFUdzlZVlhXUXhCVkFWcEhKanRRR0pJN0JnZTBodUZIb19TNUMwWk1KR1ZsRUnSAWBBVV95cUxPbkY1dHZ3SXpnaVFSS2xYV3RnU3lnelBZNVZ0cGVNTTQwcHFWSzE1YjZ2bmlvQmdRQmhCd21YVlo1TXJ2RHRjSEVXMDJoRE9xaVhMUExMOTZBOTliMC1aakM?oc=5)
+
+---
+
