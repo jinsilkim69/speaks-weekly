@@ -2471,3 +2471,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 풍향계｜이재명은 왜 지금 마약과의 전쟁을 선포했나 - OBC 뉴스
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 풍향계｜이재명은 왜 지금 마약과의 전쟁을 선포했나
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE1rR2E1enhmdmlvbFZzVjVOMzBTSW82RktwNW9CYjhaYmNyLUpaeERyMzFyaXM0bGZHVG04VVQ2dTBuemJYTFo1bVhsai16Z3pkMkhvN3FWT2g0Mmx6QlNUU0lVOFV2SmVaWnc?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 범여 5당, '대법원장 탄핵' 공동 추진 … 조국당, 3일 표결 제안 - 뉴데일리
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 범여 5당, '대법원장 탄핵' 공동 추진 … 조국당, 3일 표결 제안
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMie0FVX3lxTE1zVDVuc0JRRjR6R3J5cUROcFJ4Sm82eFlqaV9Jc21jOHFkVllHTzhmTWpTeEJBdnd6dXVoQi1pNlZGZi00dWI5dkRnM0ZVRHJQcFhWQnl5Rm16Z19ZUG5Zb0lkTlNjRDZOUS0yc1RxbGtIYlR0MWtlRF80RdIBgAFBVV95cUxNV01iZk9iTjVZSjZ0VkRGVGx2dlRrOWNOb3FzdWh0SUdXWDVlRWV0Y2ZBTFNfdms0Y3dZZmJLQWh4SUNsR1lPdFNlM1JJcG1BeEs1X3dCZkxpbno2SDNDYzZoNXdJWlVnVGI2U2oyaW9tVlNjd2VQSW5iSE8xcUtOQQ?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 與 주도 '조희대 탄핵 5당 연대' 첫회의…조국혁신당 "12.3에 의결" 주장, 호응은? - 프레시안
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 與 주도 '조희대 탄핵 5당 연대' 첫회의…조국혁신당 "12.3에 의결" 주장, 호응은?
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMie0FVX3lxTFBLVnR1SkZSQjU4NEloS01pc0dsVUVDX1NIYk9VdXhaWlhpaG1tbUNhT3lNQTF4a0N1enRReTNXN3ZNa2VRWDVjcDIxMlo4dWszaXhPSng3YU5zalIzNDAyem8wdHNvVUhENEwyWGhPODRRd01PX2MzMTlEWQ?oc=5)
+
+---
+
