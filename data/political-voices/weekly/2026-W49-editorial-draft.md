@@ -1821,3 +1821,42 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 文, 조국혁신당에 "민주당과 연대·통합 주저 말라"…창당 1000일 축사 - 조세일보
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 文, 조국혁신당에 "민주당과 연대·통합 주저 말라"…창당 1000일 축사
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wR1Vnb192YXJxS3VFRmFHSlczaXloQkpQb29ld2tIcTVKbTdBM0FmRnU5M05jSV9yeFlaTFhfQjkySGh5SThyNUN0eEttQnFqRHJyRnRYc3FaeHoyamNJ?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 "반도체 초과세수, 국민배당·K-보너스 활용 검토할 때" - 프라임경제
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "반도체 초과세수, 국민배당·K-보너스 활용 검토할 때"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE40QmNPVk1lajBJVDNZb3ZKU25DMWRwdU1NOURlSkxwUGdJQnBHQnd1WG81TDRHTHgxd1hUalpPV1FzS3BUNGQ3SHRfSVdqeXJOWHQ0eDVpNDdOUml1NS1YcQ?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당·개혁신당 자강 승부수 - 공공뉴스
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당·개혁신당 자강 승부수
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE0wa3VqSVZGaDR1UmdLblFLb1pXeU9Va0VsdDlmcVk0cnJKaG44NlRWdnluLWR6M1VraGZmS0Z0cnNZajBCUGpVZkRkdzZXWG90YjNPeXpWTEZEVXBuWVU5WDdvY2o5dkdGdFpn0gFuQVVfeXFMUERUbDBlZmJEcTJEZm4zQ21LMTR4YUh0bE9PYnF0OVRONmR6LUpEc0dKUXVJVDdVaTdpeVp6ZXkzckZBMnZCbW1CeEYzRmFxNDVMT3kyTlV4R3Y3bkx3eWllanYxRWRvRl83NzdFY2c?oc=5)
+
+---
+
