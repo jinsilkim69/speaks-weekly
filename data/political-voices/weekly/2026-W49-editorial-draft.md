@@ -1639,3 +1639,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 홍준표, 한동훈에 “제명 10개월 지났는데 무슨 긴급성?…尹도 참 한심” - 이데일리
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 홍준표, 한동훈에 “제명 10개월 지났는데 무슨 긴급성?…尹도 참 한심”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMigAFBVV95cUxNZXlnVV9ybHd0a2FwQm9kWEJWeTB3N1NvX1FDcmhaUEtpbkJ4OUNPZXV2dk9nakYyNUVNR3AzQVhnN2RLaEdqM1lfSng0VUgwN2VyRVQ2dl9lN0RJOHEweU9PY3loYkkxcjVLYTNmMlBUTENlWXRBZlV4RGhLVVJGeg?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 가처분에 최고위 충돌…국힘 끝모를 치킨게임 - 에너지경제신문
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 가처분에 최고위 충돌…국힘 끝모를 치킨게임
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WSGZZci0yV3FvR1lRelJFZFlTN1BsdGp1QV9xYUVhS0NoTGpfdW5maUxfNHNMTlFXRWlKLVRWbU55WWZ0eEtzX2ZSZm1pZTVSYlA4ZC1qSWk5eGtYNW5RUGdGcw?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 당도 직책도 없는 한동훈…정치 무대는 ‘페이스북’ - 쿠키뉴스
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 당도 직책도 없는 한동훈…정치 무대는 ‘페이스북’
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBRSWlaVUZiby1reDlWUXZjX2VkMDZLQ005bDVHYWYzWUNvaDY2c0RTdnRRZkNKYTEzOVZQaEFaUGtRZDhhMnE4T2t3NjZmdG5ieUctMHRSWjlzREFiNlRkMWZxMA?oc=5)
+
+---
+
