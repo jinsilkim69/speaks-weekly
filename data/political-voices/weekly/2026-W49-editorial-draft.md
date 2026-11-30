@@ -2549,3 +2549,42 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump Media Is in a World of Trouble - WIRED
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump Media Is in a World of Trouble
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMic0FVX3lxTE9DUlIwV3UwcU14YkstLVRuNE03Wmpsa2x6MUNodExoSUlxekpUVzkyZlV1YU5VZUVvZ1JyQWFmUFg1eHYtNjdINWRCVHhCUk96d3cwOVpRdUhkeFlCUU5BajRoS0FXWHE5Wl9qd2hFemQxZFk?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 노무현정부 민정수석 “조국 지지했다가 與윤리심판원 출석…나도 중징계하라” - 중앙일보
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 노무현정부 민정수석 “조국 지지했다가 與윤리심판원 출석…나도 중징계하라”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DclZHd2RjemxRSS1XRVBMLWtLczlObU8xTE9hakIzRl9IOFZJWEdaaVZCX0FMSDJFd0M5WGE1WUxUbVI2SXFqeXBYaWxRcEdqRnM0VFdn?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** '조국 지지' 이호철 전 수석, 與윤리심판원 출석…"나도 중징계하라" - 뉴스1
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '조국 지지' 이호철 전 수석, 與윤리심판원 출석…"나도 중징계하라"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4OGIteDR4dHhUcnJKbENub3hSdzIwbkNPYzk3dGZ2c3BTR19iRUhCMUt6WGZVdlVPRVY5QlVTWi1DZ0dUX1RDNGprRDZxYjl3d25aZ001U0QtZw?oc=5)
+
+---
+

@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-30T11:21:26.854Z",
+  "lastCheckedAt": "2026-11-30T11:31:15.412Z",
   "seenPostIds": {
-    "e0bcef0991d762bc1f88ec0002a9e36492c4d96a89b91c530cd5c3ae0f1cd7f1": {
-      "seenAt": "2026-11-27T15:51:16.685Z",
-      "title": "최민희 중징계에 정청래 \"김민석 해당 행위는 무엇이냐\" - www.gukjenews.com",
-      "targetName": "김민석"
-    },
-    "bce4635b596b425123cf81da16b5c0795af28d0347cfce61dad19d61f7621393": {
-      "seenAt": "2026-11-27T15:51:17.364Z",
-      "title": "최민희 중징계에 정청래 \"김민석 해당 행위는 무엇이냐\" - www.gukjenews.com",
-      "targetName": "정청래"
-    },
-    "834fc6f7657e5d03c62217b54d92e9bba8537c648d93f7cc39de379ed5bb3d8b": {
-      "seenAt": "2026-11-27T16:21:23.812Z",
-      "title": "‘최민희 중징계’에 친청계 \"김민석은?\"…계파갈등 벼랑끝으로 - JTBC",
-      "targetName": "김민석"
-    },
     "daae72f57f1e5e1f41a5ddde22c6a5dc1de25fd44cca6f10ddb36323de50ca50": {
       "seenAt": "2026-11-27T16:21:24.625Z",
       "title": "Trump backs Iraqi PM’s oil smuggling crackdown - Al Jazeera",
@@ -2515,31 +2500,29 @@
       "seenAt": "2026-11-30T11:21:30.457Z",
       "title": "′명청갈등′ 악화일로…＂김민석·정청래, 타협 안하면 파국＂ - KPI뉴스",
       "targetName": "정청래"
+    },
+    "974e4030f34bd1f6d349d241d9a542265189534170a1a7776537ab4c48ab7eef": {
+      "seenAt": "2026-11-30T11:31:16.714Z",
+      "title": "Trump Media Is in a World of Trouble - WIRED",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "8f2c1184cb77156ab4f3242d9e141dbd588a07b223c1e2433d9aa81ea6e3348d": {
+      "seenAt": "2026-11-30T11:31:17.441Z",
+      "title": "노무현정부 민정수석 “조국 지지했다가 與윤리심판원 출석…나도 중징계하라” - 중앙일보",
+      "targetName": "조국"
+    },
+    "0ed1484281e9432eebe2d58be49bbf6feee15d7d5da7efbf438a438458c6d320": {
+      "seenAt": "2026-11-30T11:31:18.252Z",
+      "title": "'조국 지지' 이호철 전 수석, 與윤리심판원 출석…\"나도 중징계하라\" - 뉴스1",
+      "targetName": "조국"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "974e4030f34bd1f6d349d241d9a542265189534170a1a7776537ab4c48ab7eef",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Trump Media Is in a World of Trouble - WIRED",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE9DUlIwV3UwcU14YkstLVRuNE03Wmpsa2x6MUNodExoSUlxekpUVzkyZlV1YU5VZUVvZ1JyQWFmUFg1eHYtNjdINWRCVHhCUk96d3cwOVpRdUhkeFlCUU5BajRoS0FXWHE5Wl9qd2hFemQxZFk?oc=5\" target=\"_blank\">Trump Media Is in a World of Trouble</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WIRED</font>",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DUlIwV3UwcU14YkstLVRuNE03Wmpsa2x6MUNodExoSUlxekpUVzkyZlV1YU5VZUVvZ1JyQWFmUFg1eHYtNjdINWRCVHhCUk96d3cwOVpRdUhkeFlCUU5BajRoS0FXWHE5Wl9qd2hFemQxZFk?oc=5",
-        "pubDate": "Mon, 30 Nov 2026 11:00:00 GMT",
-        "source": "WIRED",
-        "ageHours": 0.4
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "63c9ee039873c0e7555f17ea7cb176697ab7351e1363c10f086a817f1897ef29",
-    "title": "′명청갈등′ 악화일로…＂김민석·정청래, 타협 안하면 파국＂ - KPI뉴스",
+    "postId": "0ed1484281e9432eebe2d58be49bbf6feee15d7d5da7efbf438a438458c6d320",
+    "title": "'조국 지지' 이호철 전 수석, 與윤리심판원 출석…\"나도 중징계하라\" - 뉴스1",
     "bot": "jongsuk_pol_bot",
-    "runId": "46408495069",
-    "sentAt": "2026-11-30T11:21:30.059Z"
+    "runId": "46410044680",
+    "sentAt": "2026-11-30T11:31:17.865Z"
   }
 }
