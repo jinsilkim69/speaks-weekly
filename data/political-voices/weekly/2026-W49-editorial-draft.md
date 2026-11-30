@@ -1236,3 +1236,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 국회 ‘빛의 혁명’ 준비 분주… 김민석 “초과세수, 국민 K보너스 검토” - 문화일보
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 국회 ‘빛의 혁명’ 준비 분주… 김민석 “초과세수, 국민 K보너스 검토”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OZjZsSTVSZmc2aFdrN1dCYXdIaWJpaGltMDJTaElWZ3Nram1VTHdoak90XzlpQUpzanZ2VUtWMS1XOFFQaHpRN3ZxZUNrZHNE?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국당은 당명 바꾸고, 文은 합당 촉구 … 분열된 민주당에 잠복한 또 다른 '뇌관' - 뉴데일리
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국당은 당명 바꾸고, 文은 합당 촉구 … 분열된 민주당에 잠복한 또 다른 '뇌관'
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMie0FVX3lxTE1MMC1icloyWFJHUXFxQ2N0WE1YalRLOW5XM0steWMxQ2xyYUpNMlRBUEU4ODBlSlNtWm9KUXJqVGZBZDVUbjRIMGpUbERZZmdDaFppaV9ZeVEyQklfOWNrcERMYlF3MGQ0SjRFeDlNRFd0OU9UYzlyOUxLd9IBgAFBVV95cUxPYjkxMTMzR0NxZkQyQkdfQy1xa0UxZnVrWXdlNTB4X2xKTUdvYkx1YXZZczlaeXFwd2hQVGJYUk1Odk5mTElMWUdtS2VwdnlVcGFKamdiX1h6TXFRYno1RnJleEJGc0R5OHF3d1RPM0lfM3FBUEQzZ0dyWnplaXJKUA?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump Cheers Sánchez’s Loss in Spain: ‘He Deserves to Lose’ - Newsweek
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump Cheers Sánchez’s Loss in Spain: ‘He Deserves to Lose’
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMikwFBVV95cUxPRFVQUUhwdV9BS1hkN0tGSVphNHRxM2hfd0swZmR2eEFTaVc5ckxmaWRUSElfbmp2YXRZcWVpODEzNW9zWkxjbHRnajRoUHhBSXRzZ2tQUms5MVdkUG5nQWlta0hMOC1TbkppV3ZWT2h3NENxNnVKcFFLeUxpekFvSFhuQ1h6d09Sakp3bEdDS2ZlWTQ?oc=5)
+
+---
+
