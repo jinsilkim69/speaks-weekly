@@ -1379,3 +1379,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 국민의힘 "한동훈 가처분 신청, 친한계 내부 단속용" - 더팩트
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 국민의힘 "한동훈 가처분 신청, 친한계 내부 단속용"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5iZnFNcUxOVDNvd0s3czgtZ1NVeXpuVTROS19nanc5RHplRWQybklLWnBtZEs0MEtDR0Y2bEdPTzNwRnQwTXFhNklqSkZleTFMLXBB0gFTQVVfeXFMTmJmcU1xTE5UM293SzdzOC1nU1V5em5VNE5LX2dqdzlEemVFZDJuSUtacG1kSzQwS0NHRjZsR09PM3BGdDBNcWE2SWpKRmV5MUwtcEE?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 안철수, “한동훈, 명의 도용자부터 고소하라…왜 당과 싸우나” - 경기일보
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 안철수, “한동훈, 명의 도용자부터 고소하라…왜 당과 싸우나”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Bbm9ObmVGTXdrdXFJV1EtdjNTNVFLWTVCbnZNcng5V1hBVDJ6Ym1Tck0yQmp1SUItQ1ZJUEdzdUZuSGxnNHhhQzFXQlhBQXhIOG16cmQyekdLUWc?oc=5)
+
+---
+
+## [검색 후보] 천하람 (직함 확인 필요)
+**기사 제목:** 개혁신당 "양당이 버린 경기남부로, 총선 목표는 총 10석…천하람 질문은 이제 그만" - JTBC
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 개혁신당 "양당이 버린 경기남부로, 총선 목표는 총 10석…천하람 질문은 이제 그만"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1GdllpdS0tNzdlV1h5bnFHYlpkNW1XTFQwRnl4NWYzZEZiaHEzQTNLazZfYWNjdWhGTk0tOXFmMlUxMVBkNEstRXpRMzlPVE1qVllmTw?oc=5)
+
+---
+
