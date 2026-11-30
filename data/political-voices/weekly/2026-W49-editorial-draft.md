@@ -924,3 +924,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 집값 하락 발언 반박…장동혁 “종부세는 왜 올렸나” - CBC뉴스
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 집값 하락 발언 반박…장동혁 “종부세는 왜 올렸나”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhVFlqZTJCX0MzMTlJNzdHR1pxT3Vkak52alhFZVczYzF5U0d1UHNqclNQWXJLRXNwTkd3NE1ueC1vYUdCTFhObFlwTmRfdDRKZDNUc2xaMHBMLW05Q21wNmJ5dUM1S1V6?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 “강원, 대한민국 AI 산업 새 거점”…동해 GS 데이터센터 착공, 최대 120조원 규모 - 창업일보
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 “강원, 대한민국 AI 산업 새 거점”…동해 GS 데이터센터 착공, 최대 120조원 규모
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiaEFVX3lxTE40SnR6X3VqZGhGUWRBaEpiWlNyNkpBYUxfTG5va0loazBhZFVYdUNoVmMxNHhuNXJMQzBRSjg0N3NJcVRzbnlDdVkxWFBQekZXcThreWl3TzJ1QlI3Sy1GeUR0b0VPTWIz?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 최민희 "정치적 사망 선고 받았지만, 정청래 지지 후회 안 해" - 조선일보
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 최민희 "정치적 사망 선고 받았지만, 정청래 지지 후회 안 해"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMihgFBVV95cUxNLUphVkpxS1lsSWJUMEtzT3JPSFVfMXJIZ3FSNnB2TFNrZng1NzZNSzhzbFFJMWpXUnVVYVQxbUJXelFObURHTFJqdzItcWJvckF1QUJ5bWZObk9sT2VUd0NjMUNJbk84UFh3bnd0Y0ZTS29MamNtZHM2RXFUUDM3UEcxVkVHZw?oc=5)
+
+---
+

@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-30T02:01:14.685Z",
+  "lastCheckedAt": "2026-11-30T02:11:13.792Z",
   "seenPostIds": {
-    "2488979a7d458bcaf9613519e63c53849d3eb9cadd0dae9819886bedf71a85a6": {
-      "seenAt": "2026-11-27T03:01:20.568Z",
-      "title": "중진 회동에도 불참한 정청래…최민희 징계심의 후폭풍은 - 매일경제",
-      "targetName": "정청래"
-    },
     "81ac3b0d33ef3902ac084cce47ba2072676d73e6e8ba238e69d4324168817142": {
       "seenAt": "2026-11-27T03:01:21.262Z",
       "title": "“오세훈 한동훈 이준석 저 씹다 찌그러져” 국민의힘 前 윤리위원들 또 폭로 [자막뉴스] - 채널A",
@@ -2505,14 +2500,46 @@
       "seenAt": "2026-11-30T02:01:16.072Z",
       "title": "[정부家] 이재명 대통령 ㊷ㅣ 사법개혁·부동산 현안 대응…AI·바이오 산업 육성 박차 - CBC뉴스",
       "targetName": "이재명"
+    },
+    "4a76f0d4a27a5e7e0ed6b84cbe97a9c1f87fb4d3f5252b447fb42a35565e783e": {
+      "seenAt": "2026-11-30T02:11:14.966Z",
+      "title": "이재명 대통령 집값 하락 발언 반박…장동혁 “종부세는 왜 올렸나” - CBC뉴스",
+      "targetName": "이재명"
+    },
+    "1153be628196385ba15531e3635cded97043c48ae0dc256f4b1d6ee3ce9bf9d8": {
+      "seenAt": "2026-11-30T02:11:15.602Z",
+      "title": "이재명 “강원, 대한민국 AI 산업 새 거점”…동해 GS 데이터센터 착공, 최대 120조원 규모 - 창업일보",
+      "targetName": "이재명"
+    },
+    "4320d3d141e257c85dfe09cbfa40043a39ab89e413537a52ae6ea404290dfa24": {
+      "seenAt": "2026-11-30T02:11:16.217Z",
+      "title": "최민희 \"정치적 사망 선고 받았지만, 정청래 지지 후회 안 해\" - 조선일보",
+      "targetName": "정청래"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "1e2e658019419969d30eaa49a1c993a8da41d93a51b1a75ea3ae5d08d2d97891",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "‘지금이 기회’ 정청래 다음 스텝 - 일요시사",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QVEYwaUJISzV0WGo2bDhFRFhQb3R6aUhhTFFXZjFOQ04xYXJrUXBTbEVtd2Y3R3N6R1lkLXZBNl9lazJIREQ1S2V6bWp2b0ZMUnFkVklsVEIwb2NIXzdiZFFWZTQ?oc=5\" target=\"_blank\">‘지금이 기회’ 정청래 다음 스텝</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">일요시사</font>",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QVEYwaUJISzV0WGo2bDhFRFhQb3R6aUhhTFFXZjFOQ04xYXJrUXBTbEVtd2Y3R3N6R1lkLXZBNl9lazJIREQ1S2V6bWp2b0ZMUnFkVklsVEIwb2NIXzdiZFFWZTQ?oc=5",
+        "pubDate": "Mon, 30 Nov 2026 01:49:27 GMT",
+        "source": "일요시사",
+        "ageHours": 0.4
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "fe24f935ea3e6eedb0fc3fdc740232e11360fcb638476e8909132cdf967b7918",
-    "title": "[정부家] 이재명 대통령 ㊷ㅣ 사법개혁·부동산 현안 대응…AI·바이오 산업 육성 박차 - CBC뉴스",
+    "postId": "4320d3d141e257c85dfe09cbfa40043a39ab89e413537a52ae6ea404290dfa24",
+    "title": "최민희 \"정치적 사망 선고 받았지만, 정청래 지지 후회 안 해\" - 조선일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "46338257072",
-    "sentAt": "2026-11-30T02:01:15.448Z"
+    "runId": "46339280238",
+    "sentAt": "2026-11-30T02:11:15.911Z"
   }
 }
