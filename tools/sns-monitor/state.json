@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-30T04:21:13.967Z",
+  "lastCheckedAt": "2026-11-30T04:31:24.092Z",
   "seenPostIds": {
-    "3ea02c777110848385c9b741dd78a50884641a98428072ad6f458750999ba8c8": {
-      "seenAt": "2026-11-27T06:01:20.976Z",
-      "title": "한동훈, 경찰 법무부·공소청 압수수색에 “참 속보이고 치졸한 정권” - 강원도민일보",
-      "targetName": "한동훈"
-    },
-    "b1647771cc7dda4de96c88f3c0ad9becc9da2d28c481ff3109ec6cb873926893": {
-      "seenAt": "2026-11-27T06:11:17.376Z",
-      "title": "민주당 중진 12명 만찬에도 김민석·정청래 불참…정청래 “화해 빙자한 몽둥이 찜질” - 뉴스코리아",
-      "targetName": "정청래"
-    },
-    "61aed60c6f4272a79eb72153ccac9a04295a6e38beeebbd8c0ca890936143046": {
-      "seenAt": "2026-11-27T06:11:18.223Z",
-      "title": "경찰, ‘한동훈 자료유출 의혹’ 법무부·공소청 등 압수수색 - KBS 뉴스",
-      "targetName": "한동훈"
-    },
     "4016fcbeeda69b1a659943c280e8b694a9cfce0fcd5b72584af1c103aec0c2e7": {
       "seenAt": "2026-11-27T06:11:19.030Z",
       "title": "한동훈 \"공익제보자 색출 압수수색… 치졸한 정권\" - 뉴스클레임",
@@ -2515,31 +2500,19 @@
       "seenAt": "2026-11-30T04:21:16.342Z",
       "title": "김정철 전 최고위원 ‘남부벨트 개혁’ 합류…이준석 “이제 단일대오로” - 경인일보",
       "targetName": "이준석"
+    },
+    "e52279cbf3d643fe31fd75ba2b23b442d50e1fe38e867277087c9826f825a7ad": {
+      "seenAt": "2026-11-30T04:31:25.280Z",
+      "title": "Trump Pushes Legislation to Re‑Bring U.S. Film Production Home - Forth.News",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "e52279cbf3d643fe31fd75ba2b23b442d50e1fe38e867277087c9826f825a7ad",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Trump Pushes Legislation to Re‑Bring U.S. Film Production Home - Forth.News",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKaENES09paHJKU0NfMmpnUW8tRGtScjJNZzFKOXFvX3FwTjZoa3VYdWpaZFhCNlhjVmJZWTl3TlNBSHVtTFQtRm9NYi1tbGRPQ2pOUVNhT3R4cXFObkxMdXlR?oc=5\" target=\"_blank\">Trump Pushes Legislation to Re‑Bring U.S. Film Production Home</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Forth.News</font>",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKaENES09paHJKU0NfMmpnUW8tRGtScjJNZzFKOXFvX3FwTjZoa3VYdWpaZFhCNlhjVmJZWTl3TlNBSHVtTFQtRm9NYi1tbGRPQ2pOUVNhT3R4cXFObkxMdXlR?oc=5",
-        "pubDate": "Mon, 30 Nov 2026 04:13:59 GMT",
-        "source": "Forth.News",
-        "ageHours": 0.1
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "b26c3ef13cc0f2823fa178816075827f70b12f5cf2286dbdbf7e5e5ae1713327",
-    "title": "김정철 전 최고위원 ‘남부벨트 개혁’ 합류…이준석 “이제 단일대오로” - 경인일보",
+    "postId": "e52279cbf3d643fe31fd75ba2b23b442d50e1fe38e867277087c9826f825a7ad",
+    "title": "Trump Pushes Legislation to Re‑Bring U.S. Film Production Home - Forth.News",
     "bot": "jongsuk_pol_bot",
-    "runId": "46352689417",
-    "sentAt": "2026-11-30T04:21:16.006Z"
+    "runId": "46353749435",
+    "sentAt": "2026-11-30T04:31:24.716Z"
   }
 }
