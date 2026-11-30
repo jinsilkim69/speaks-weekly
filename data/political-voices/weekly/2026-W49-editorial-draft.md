@@ -2835,3 +2835,29 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** '초과세수 국민배당' 띄운 김민석...장동혁 "현금 살포" - YTN
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '초과세수 국민배당' 띄운 김민석...장동혁 "현금 살포"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9PRGlVV2ZxNkZHZEFVaGlPZkZXdmtDM3VDWjVRdEF2VnhHNEJ5SUpOd2RxUVBJX1dRSnZqSV9hV2piYTRfa2dDUGN1R0xoNVpvc0ZOMFhxV3FBWm0teHc?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 “최민희가 2년 당원정지 징계면, 반분신 3자 비밀연합은?” - 미주중앙일보
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 “최민희가 2년 당원정지 징계면, 반분신 3자 비밀연합은?”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvd2c2NTJ2ems1LVZqaVg1YVViQmVsckF0RzNqWFRPTXEwdVNxSXlnUlVmWUVHZmZNRmhoVG9Cb21aWjYxOV9wd20wdUJ4b3QzNU16TThpWXFnVlhsSExNTlR3?oc=5)
+
+---
+
