@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-30T02:21:15.791Z",
+  "lastCheckedAt": "2026-11-30T02:31:19.737Z",
   "seenPostIds": {
-    "ab5c1d89f8d208b7a5ce030e148208bce0c379d236518ff9783bb71d47b78f50": {
-      "seenAt": "2026-11-27T03:21:14.987Z",
-      "title": "신장식 “‘올 초 합당 안 하길 잘했다”는 당원들 많다” - 이데일리",
-      "targetName": "신장식"
-    },
-    "ab554b7c54f1c533eee4b8ee5d3dc68e7a1ab9fc7d09e3c663080baae04ba00f": {
-      "seenAt": "2026-11-27T03:21:15.573Z",
-      "title": "경찰, ‘한동훈 자료유출 의혹’ 법무부·공소청 등 압수수색 - KBS 뉴스",
-      "targetName": "한동훈"
-    },
-    "62b259bbee511d7500227947a3ad7f4e9c55c086501a34d01b5aff064065bad9": {
-      "seenAt": "2026-11-27T03:31:15.838Z",
-      "title": "신장식 \"조희대 탄핵안 12월 3일 처리해야…더 늦어지면 역풍\" - 민주신문",
-      "targetName": "신장식"
-    },
     "a05e6e320bdde6d135bdc18afe304f01257515f67d627ad49f744c42d595ef36": {
       "seenAt": "2026-11-27T03:51:17.998Z",
       "title": "‘욕하면 차단’… 이재명 대통령의 SNS 활용법 - 시사위크",
@@ -2515,14 +2500,19 @@
       "seenAt": "2026-11-30T02:21:18.362Z",
       "title": "이준석 \"반도체 미래, 정치적 승부수 삼지 말라\" | - 연합투데이",
       "targetName": "이준석"
+    },
+    "be11b69984ad2acf06c16fca3b9f8dbd2e1c83e252cfcb93cdb7f3f3faaaff05": {
+      "seenAt": "2026-11-30T02:31:21.354Z",
+      "title": "[포토] 함께 최고위 참석하는 김민석 대표와 최민희 최고위원 - 뉴데일리",
+      "targetName": "김민석"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "a7528593b944f4548ada3befaa27ee5343f85ee675981aa7e7b259c351d8bca6",
-    "title": "이준석 \"반도체 미래, 정치적 승부수 삼지 말라\" | - 연합투데이",
+    "postId": "be11b69984ad2acf06c16fca3b9f8dbd2e1c83e252cfcb93cdb7f3f3faaaff05",
+    "title": "[포토] 함께 최고위 참석하는 김민석 대표와 최민희 최고위원 - 뉴데일리",
     "bot": "jongsuk_pol_bot",
-    "runId": "46340318546",
-    "sentAt": "2026-11-30T02:21:18.058Z"
+    "runId": "46341358292",
+    "sentAt": "2026-11-30T02:31:20.709Z"
   }
 }
