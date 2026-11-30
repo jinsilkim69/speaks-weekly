@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-30T11:11:13.758Z",
+  "lastCheckedAt": "2026-11-30T11:21:26.854Z",
   "seenPostIds": {
-    "b37203c0c7af656b34ce2b2309485f8c02bdc51b6f6f15756fc09be0db17e875": {
-      "seenAt": "2026-11-27T14:51:23.849Z",
-      "title": "'Profoundly corrupt': Trump sued in federal court over selling early access to Truth Social posts - ABC News - Breaking News, Latest News and Videos",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "3e9839bd062df800f13440740bb1bf53daa5de0a263a15f88cbff9c9fc4a1149": {
-      "seenAt": "2026-11-27T15:01:24.916Z",
-      "title": "Trump rails against critics on Thanksgiving as approval remains low - The Providence Journal",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "c638c392289342f88ef0be95b6d2b1c2ae78a8e05bab158c4d4326e11a39b0bd": {
-      "seenAt": "2026-11-27T15:21:14.958Z",
-      "title": "[단독] '검찰 내부문건'을 한동훈에?‥\"유출자 찾는다\" 압수수색 - MBC 뉴스",
-      "targetName": "한동훈"
-    },
     "e0bcef0991d762bc1f88ec0002a9e36492c4d96a89b91c530cd5c3ae0f1cd7f1": {
       "seenAt": "2026-11-27T15:51:16.685Z",
       "title": "최민희 중징계에 정청래 \"김민석 해당 행위는 무엇이냐\" - www.gukjenews.com",
@@ -2515,14 +2500,46 @@
       "seenAt": "2026-11-30T11:11:16.022Z",
       "title": "與 주도 '조희대 탄핵 5당 연대' 첫회의…조국혁신당 \"12.3에 의결\" 주장, 호응은? - 프레시안",
       "targetName": "조국"
+    },
+    "0f410ee6eb64a0013625b49cb864ced3dc946744f0a37267706a7b52cd7854d7": {
+      "seenAt": "2026-11-30T11:21:28.954Z",
+      "title": "\"지지율 떨어지니 돈 뿌리나\"…국민의힘, 김민석 '국민배당' 맹비난 - KBC광주방송",
+      "targetName": "김민석"
+    },
+    "25041cde8512c492fa8c564ca6691a2918cebe9dc2db985c3380e1aca6ca0cd5": {
+      "seenAt": "2026-11-30T11:21:29.682Z",
+      "title": "\"정청래 1년 암걸리는 줄... 조국 책? 다 분리수거했다\" #shorts #오마이tv - 오마이TV - OhmyNews",
+      "targetName": "정청래"
+    },
+    "63c9ee039873c0e7555f17ea7cb176697ab7351e1363c10f086a817f1897ef29": {
+      "seenAt": "2026-11-30T11:21:30.457Z",
+      "title": "′명청갈등′ 악화일로…＂김민석·정청래, 타협 안하면 파국＂ - KPI뉴스",
+      "targetName": "정청래"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "974e4030f34bd1f6d349d241d9a542265189534170a1a7776537ab4c48ab7eef",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump Media Is in a World of Trouble - WIRED",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE9DUlIwV3UwcU14YkstLVRuNE03Wmpsa2x6MUNodExoSUlxekpUVzkyZlV1YU5VZUVvZ1JyQWFmUFg1eHYtNjdINWRCVHhCUk96d3cwOVpRdUhkeFlCUU5BajRoS0FXWHE5Wl9qd2hFemQxZFk?oc=5\" target=\"_blank\">Trump Media Is in a World of Trouble</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WIRED</font>",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DUlIwV3UwcU14YkstLVRuNE03Wmpsa2x6MUNodExoSUlxekpUVzkyZlV1YU5VZUVvZ1JyQWFmUFg1eHYtNjdINWRCVHhCUk96d3cwOVpRdUhkeFlCUU5BajRoS0FXWHE5Wl9qd2hFemQxZFk?oc=5",
+        "pubDate": "Mon, 30 Nov 2026 11:00:00 GMT",
+        "source": "WIRED",
+        "ageHours": 0.4
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "190ee7378824ac27b89c8d5bab3acfc3cf6348c02b2180c86aaa5c8b2b7dd5b1",
-    "title": "與 주도 '조희대 탄핵 5당 연대' 첫회의…조국혁신당 \"12.3에 의결\" 주장, 호응은? - 프레시안",
+    "postId": "63c9ee039873c0e7555f17ea7cb176697ab7351e1363c10f086a817f1897ef29",
+    "title": "′명청갈등′ 악화일로…＂김민석·정청래, 타협 안하면 파국＂ - KPI뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "46406903929",
-    "sentAt": "2026-11-30T11:11:15.713Z"
+    "runId": "46408495069",
+    "sentAt": "2026-11-30T11:21:30.059Z"
   }
 }

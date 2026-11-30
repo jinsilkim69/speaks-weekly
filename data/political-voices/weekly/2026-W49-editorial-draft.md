@@ -2510,3 +2510,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** "지지율 떨어지니 돈 뿌리나"…국민의힘, 김민석 '국민배당' 맹비난 - KBC광주방송
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] "지지율 떨어지니 돈 뿌리나"…국민의힘, 김민석 '국민배당' 맹비난
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1T2RPUmNiWVpWQ1N0S2RYekY3TkwxcGpROVZieTBiQ1QyWE80U2ctU0VCaGN5cU1rUll6YTJtTFM4UUFsQmNQbnloY0VHd1pJeTdFNEs1Ty1fLWVGeUJzSw?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** "정청래 1년 암걸리는 줄... 조국 책? 다 분리수거했다" #shorts #오마이tv - 오마이TV - OhmyNews
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] "정청래 1년 암걸리는 줄... 조국 책? 다 분리수거했다" #shorts #오마이tv
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMif0FVX3lxTE5IS0hCLXhteGlCVTVncWlGTjFGbThrc0VDeHVodWNDMnRmcXN4MC1paGdXdjVVMFpVZDdPS2sxRjQ4UGtWelhBdl96VzItemJvelRjSnByaXloYWRySFJ6U0JROTVFeWMwYlN6Slk2UEU5dmdDSVdQSzlWa3BmcG8?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** ′명청갈등′ 악화일로…＂김민석·정청래, 타협 안하면 파국＂ - KPI뉴스
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] ′명청갈등′ 악화일로…＂김민석·정청래, 타협 안하면 파국＂
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KVkVra1BYR2JWbDVGZmZXSnFOMVhXd0JGNzAtaEM1ay1qeW0ydUoyY1ZyT3gzX3JvOGloOFZpaUNEWTFnSDNsZ0UtNzJiS3lIM2Jj0gFTQVVfeXFMTkpWRWtrUFhHYlZsNUZmZldKcU4xWFd3QkY3MC1oQzVrLWp5bTJ1SjJjVnJPeDNfcm84aWg4VmlpQ0RZMWdIM2xnRS03MmJLeUgzYmM?oc=5)
+
+---
+
