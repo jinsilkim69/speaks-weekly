@@ -2328,3 +2328,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 '초과세수로 국민배당' 제안…장동혁 "지지율 꼬라박으니 현금 살포" - www.hidomin.com
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 '초과세수로 국민배당' 제안…장동혁 "지지율 꼬라박으니 현금 살포"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE9uejI5bkROWF85X1RDWlNuNmFvQjZVUHpJU2MwOHB3Q016M2pJeURId0VSU2EydUpuOEFSMUhrUnRNNFhKNU5YdGdWUUc2ZS05d0lTY3BidmcyM3hUNzZZeW1Ec2JFMk84Z2c?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 "초과 세수 국민 배당 검토해야"‥장동혁 "또 현금 구원투수" - MBC 뉴스
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "초과 세수 국민 배당 검토해야"‥장동혁 "또 현금 구원투수"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTE1sdkVFM1YtRlRvdlZFSG5SUGhSUDJZSUs2bVVod2pYQ2pMSkZYSmp5RVdZSjlWN1Q2Y1lQUnU0NVBsakV3eDREVjBQTnd5WWNPbnQ4QnEwU2k2Q3M0RU8waDVySTBFVXVtYkFFa0w0ang2Rko2UDU4QdIBeEFVX3lxTE1sZ2FsSlFxWWNsZHdnb2ZveUtrM21RSFFVYnEzMmkyNk5DTUNwU0FXdjJkdTRGWWR0NFY0WkFIV3pQd09ETWFQbXY4TEwxNHRhc2JTMGh4VGgzRlVXUGwybkNsNEl4bC1wYm5iZFNsTXkzb3ItYUtBbA?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Fox News host praised for what she did next after being called out by Trump - Indy100
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Fox News host praised for what she did next after being called out by Trump
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMifEFVX3lxTE8ya1hyOGp2b3hVTjJ0RjZIV01vMkJnelMxeTZrR1FJdDVqS1d4WEY3LTBlWHR5MGVmYldDM1EzdG9vYUl1THRoYlFaRnQteWE2NVREZGM4ZjZMRFJnYi10QllKT3FsRUtEWWptZ2ZDQVNaSTl6Z3h3WHI4RFo?oc=5)
+
+---
+
