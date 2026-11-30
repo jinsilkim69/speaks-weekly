@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-30T14:01:21.737Z",
+  "lastCheckedAt": "2026-11-30T14:11:15.389Z",
   "seenPostIds": {
-    "a9047ed7e56a099f32f65134789d930e5d524236fe24a544b5e67a129a35b650": {
-      "seenAt": "2026-11-27T22:51:17.022Z",
-      "title": "최민희 중징계 의결에 친청계 반발…정청래 \"납득할 수 없어\"(종합) - 뉴스1",
-      "targetName": "정청래"
-    },
     "54e6509daff1c61a55f27622e8b2e13914ad1b57dafcf526d00b4e83b997aae5": {
       "seenAt": "2026-11-27T23:11:17.068Z",
       "title": "A Single Netflix Ruined Donald Trump Jr.'s Thanksgiving - Yahoo",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-11-30T14:01:23.439Z",
       "title": "신장식, 법관대표회의에 반격…“조희대 위헌·위법은 검토했나” - OBC 뉴스",
       "targetName": "신장식"
+    },
+    "993fcd4f67d1902d760a79b46895fb303e7ee0619ec48d75823e7451767ac3d0": {
+      "seenAt": "2026-11-30T14:11:16.873Z",
+      "title": "이준석 전략? 천하람 “순천서”…개혁신당 ‘경기남부정당’ 선포 - 중앙일보",
+      "targetName": "천하람"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "08a8fa2cc4bc2f17cc461a1636d833b13d9394ae98640856a74501b9b5b8c3f6",
-    "title": "신장식, 법관대표회의에 반격…“조희대 위헌·위법은 검토했나” - OBC 뉴스",
+    "postId": "993fcd4f67d1902d760a79b46895fb303e7ee0619ec48d75823e7451767ac3d0",
+    "title": "이준석 전략? 천하람 “순천서”…개혁신당 ‘경기남부정당’ 선포 - 중앙일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "46434313118",
-    "sentAt": "2026-11-30T14:01:22.640Z"
+    "runId": "46436112391",
+    "sentAt": "2026-11-30T14:11:16.188Z"
   }
 }
