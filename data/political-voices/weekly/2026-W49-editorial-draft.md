@@ -1899,3 +1899,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 유승민, ‘K-보너스’ 제안 김민석에 “무슨 돈? 빚내 퍼주기” - 문화일보
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 유승민, ‘K-보너스’ 제안 김민석에 “무슨 돈? 빚내 퍼주기”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBSQUQtVDRIZl9PVlNCZFdhZ3RySmlSRkYtU195eFhmSUZMNnA1N3VLR2NrM3pGNE1hNllqcjNTZjhsUlVTeGtLdFgxV3E4dEdy?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump calls results of Spain’s snap election ‘great news’ as Israel hails right-wing victory - Anadolu Ajansı
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump calls results of Spain’s snap election ‘great news’ as Israel hails right-wing victory
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiygFBVV95cUxQN3Z5ejVDMThUa0s5ZTZiV3lOVFBwMlBrLTlXSmtmaUNSSjFua1prbGNnbUp3MS0yOVZHQzJ6cE1pUjFMa3VROWRjeFFFWk5zbmV3Q2hCZzA2R3lLR01JNjNlcVp2U3NfMUxpZjBVMDEyTnhMOGlnbXZodEhrQlNzQWRxaTFlejdSS251c2NiVEkyYU1TS29yX2hRSHJCQWw3SGVLb3NGM1dmRDg1d2tXRnJJOGRXSlpVUVdVbm9Xd2pYMmJkdGNRejhn?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 "초과세수, 국민배당·K-보너스 검토" 장동혁 "배당이 아니라 일자리가 필요"(종합) - 뉴시스
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "초과세수, 국민배당·K-보너스 검토" 장동혁 "배당이 아니라 일자리가 필요"(종합)
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jeXBxcUhEa2RoSUloZXpBaFpSampuc1Q5T3U1TG9rZ0FlSGd5YXh2SFUzZXBZMmM1aEZzU01aS1h4anBYTHQxeWk3SnAzRTdaMDZMWGRDQW9WcnRTRUhRbNIBeEFVX3lxTFBqT2IzTEUtQ2RKWTdsdUZqandoWVJXMFRaMXhIX0FzYkdBMzc4eWFPWGEzUWNyVWdyV2VjNzdMOVR6Z3dVU1dPUkc4ajViSGZ6dWd0NHpMMnlLTWlLR0JoUDBOeGZVendOMVQ4NDhkc1BxRzAzdEwxdg?oc=5)
+
+---
+

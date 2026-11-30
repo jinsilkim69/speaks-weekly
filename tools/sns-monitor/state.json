@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-30T07:21:13.653Z",
+  "lastCheckedAt": "2026-11-30T07:31:19.148Z",
   "seenPostIds": {
-    "13c0a819690a4cce7d6ef94fe6140c468877156b89c020304a1f86b05e1d49dd": {
-      "seenAt": "2026-11-27T09:31:18.294Z",
-      "title": "정청래, 최민희 중징계 의결에 \"납득할 수 없다\"…친청계 반발 - 파이낸셜뉴스",
-      "targetName": "정청래"
-    },
-    "9cc36936afa6df2a8ca5fe937d2ee251fc68d7957c5603941480c273498c7671": {
-      "seenAt": "2026-11-27T09:41:26.735Z",
-      "title": "김민석 민주당 대표 “민생 올인·사법 책임” - 브레이크뉴스",
-      "targetName": "김민석"
-    },
-    "a0844c0c4af182d50db33d37a668f4a08c45d4a5716867ea20033822a7b29ec1": {
-      "seenAt": "2026-11-27T09:41:27.538Z",
-      "title": "정청래 \"당대표라도 징계 앞에 예외일 수 없어\" 김민석 직격 - 데일리안",
-      "targetName": "김민석"
-    },
     "69d5e08143639e9299a8ecd82203dc92f775b7f4af419e5d4bda8a7e56e19189": {
       "seenAt": "2026-11-27T09:41:28.333Z",
       "title": "최민희 '당원자격 정지 2년'에 정청래 반발…\"납득할 수 없다\" - 한국경제",
@@ -2515,47 +2500,46 @@
       "seenAt": "2026-11-30T07:21:16.320Z",
       "title": "김민석-장동혁, 반도체 초과세수 정면 충돌 - 국제뉴스",
       "targetName": "김민석"
+    },
+    "05f7d0b3bdc9933aa224d5e55c8a4e76268ba6744f68e3aafbd3092c191a9b6a": {
+      "seenAt": "2026-11-30T07:31:20.529Z",
+      "title": "유승민, ‘K-보너스’ 제안 김민석에 “무슨 돈? 빚내 퍼주기” - 문화일보",
+      "targetName": "김민석"
+    },
+    "ac9a7e9bec809e83b8a65eac75ac875b5b37dfc94507c79dfcc0290662406449": {
+      "seenAt": "2026-11-30T07:31:21.261Z",
+      "title": "Trump calls results of Spain’s snap election ‘great news’ as Israel hails right-wing victory - Anadolu Ajansı",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "28b79ee2f6e7f2bb394c182875b7a67c32d4ce3ec5d6755727124aab043f1068": {
+      "seenAt": "2026-11-30T07:31:21.974Z",
+      "title": "김민석 \"초과세수, 국민배당·K-보너스 검토\" 장동혁 \"배당이 아니라 일자리가 필요\"(종합) - 뉴시스",
+      "targetName": "김민석"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "05f7d0b3bdc9933aa224d5e55c8a4e76268ba6744f68e3aafbd3092c191a9b6a",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "유승민, ‘K-보너스’ 제안 김민석에 “무슨 돈? 빚내 퍼주기” - 문화일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTFBSQUQtVDRIZl9PVlNCZFdhZ3RySmlSRkYtU195eFhmSUZMNnA1N3VLR2NrM3pGNE1hNllqcjNTZjhsUlVTeGtLdFgxV3E4dEdy?oc=5\" target=\"_blank\">유승민, ‘K-보너스’ 제안 김민석에 “무슨 돈? 빚내 퍼주기”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">문화일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBSQUQtVDRIZl9PVlNCZFdhZ3RySmlSRkYtU195eFhmSUZMNnA1N3VLR2NrM3pGNE1hNllqcjNTZjhsUlVTeGtLdFgxV3E4dEdy?oc=5",
-        "pubDate": "Mon, 30 Nov 2026 07:11:31 GMT",
-        "source": "문화일보",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "ac9a7e9bec809e83b8a65eac75ac875b5b37dfc94507c79dfcc0290662406449",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Trump calls results of Spain’s snap election ‘great news’ as Israel hails right-wing victory - Anadolu Ajansı",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxQN3Z5ejVDMThUa0s5ZTZiV3lOVFBwMlBrLTlXSmtmaUNSSjFua1prbGNnbUp3MS0yOVZHQzJ6cE1pUjFMa3VROWRjeFFFWk5zbmV3Q2hCZzA2R3lLR01JNjNlcVp2U3NfMUxpZjBVMDEyTnhMOGlnbXZodEhrQlNzQWRxaTFlejdSS251c2NiVEkyYU1TS29yX2hRSHJCQWw3SGVLb3NGM1dmRDg1d2tXRnJJOGRXSlpVUVdVbm9Xd2pYMmJkdGNRejhn?oc=5\" target=\"_blank\">Trump calls results of Spain’s snap election ‘great news’ as Israel hails right-wing victory</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anadolu Ajansı</font>",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQN3Z5ejVDMThUa0s5ZTZiV3lOVFBwMlBrLTlXSmtmaUNSSjFua1prbGNnbUp3MS0yOVZHQzJ6cE1pUjFMa3VROWRjeFFFWk5zbmV3Q2hCZzA2R3lLR01JNjNlcVp2U3NfMUxpZjBVMDEyTnhMOGlnbXZodEhrQlNzQWRxaTFlejdSS251c2NiVEkyYU1TS29yX2hRSHJCQWw3SGVLb3NGM1dmRDg1d2tXRnJJOGRXSlpVUVdVbm9Xd2pYMmJkdGNRejhn?oc=5",
-        "pubDate": "Mon, 30 Nov 2026 05:58:54 GMT",
-        "source": "Anadolu Ajansı",
-        "ageHours": 1.4
+        "id": "441b4435ce525b0417f17cf1f2d3792b17ece64cfb9abd9bba7db24ef53f8b83",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국혁신당, '조국'의 이름을 넘어 '국민의 삶'을 담는 대중정당으로 거듭나야 - 의회신문",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NYjBILXhVZFVMalBHN2hrYzlCRGFjQXFEaG1WSXdVY3ZfQThMZktTaTl4RlpOZFREbkYyeV9jRm1EVjF0a05ONUlDNmNfWUFUYUNJRGdfeDdYc3F6NXR1N1FqX1VEMkhI0gFrQVVfeXFMT1VNbFN1N2xLWGFhMVhucXRHeW4wSko2YVptQlhSOWpWeng1dGtIWGlaN2xBRnRGZjJIb2Y0TUV2bFNldEp2QjdsQ1RUbVNmMG82WlJ3c21DcVFvdDBDTVY4R3pqREZDNGpaU1E?oc=5\" target=\"_blank\">조국혁신당, '조국'의 이름을 넘어 '국민의 삶'을 담는 대중정당으로 거듭나야</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">의회신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NYjBILXhVZFVMalBHN2hrYzlCRGFjQXFEaG1WSXdVY3ZfQThMZktTaTl4RlpOZFREbkYyeV9jRm1EVjF0a05ONUlDNmNfWUFUYUNJRGdfeDdYc3F6NXR1N1FqX1VEMkhI0gFrQVVfeXFMT1VNbFN1N2xLWGFhMVhucXRHeW4wSko2YVptQlhSOWpWeng1dGtIWGlaN2xBRnRGZjJIb2Y0TUV2bFNldEp2QjdsQ1RUbVNmMG82WlJ3c21DcVFvdDBDTVY4R3pqREZDNGpaU1E?oc=5",
+        "pubDate": "Mon, 30 Nov 2026 03:18:23 GMT",
+        "source": "의회신문",
+        "ageHours": 4.2
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "4cb53c221c3f8515a35cda769fd4bc448fb5277080f569bd4aadb93adcadc86c",
-    "title": "김민석-장동혁, 반도체 초과세수 정면 충돌 - 국제뉴스",
+    "postId": "28b79ee2f6e7f2bb394c182875b7a67c32d4ce3ec5d6755727124aab043f1068",
+    "title": "김민석 \"초과세수, 국민배당·K-보너스 검토\" 장동혁 \"배당이 아니라 일자리가 필요\"(종합) - 뉴시스",
     "bot": "jongsuk_pol_bot",
-    "runId": "46373034336",
-    "sentAt": "2026-11-30T07:21:15.909Z"
+    "runId": "46374322206",
+    "sentAt": "2026-11-30T07:31:21.613Z"
   }
 }
