@@ -1288,3 +1288,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 안철수 "한동훈, 왜 '당게' 범인 아닌 당과 싸우나…부인 명의 도용자부터 고발해라" - 부산파이낸셜뉴스
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 안철수 "한동훈, 왜 '당게' 범인 아닌 당과 싸우나…부인 명의 도용자부터 고발해라"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXEFVX3lxTE12M3ExWlVJSlhOeERzeUQ5MjRKcEItYnI5azI0eTJxbmktWUl6Z0pXYTBZdUVvMS1xZmFXLWdFSlo0b3dJTzhKZm10eWhLN1dRZWQxaEJoVUdIdFRI?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** '분열 그만' 152명 성명에... 김민석 "무겁게 받들겠다" - OhmyNews
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '분열 그만' 152명 성명에... 김민석 "무겁게 받들겠다"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTE50eDA3LVp1bUlLQ2pyd2I0TV9HYzhtLUVVc1FReXNTUXlSdkM4aUNGVHVhdVFGenNHVHVxZ25fTFUtek11WkZ6T3gzUFVUVVdIYzVsUVpxeUtMTjZHdWsxaGtySU9EdmRXdURLc1ZRbERKSnpMN3lr0gF0QVVfeXFMTzFLUUYwM3BwSHFNMFlVNndEUGRtLTFpYklpOVdhczFKZm5DU3YxbVJKM2ZzMF9OZHd3NEJFNExHUFdkaERZSmVsRkgwbnU4R3BoRS1Pa09lcXJvaUtFeUhxMWVpVHc5VjNVYnhpdlBoMTZkODg?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 “내수 어려울 땐 초과세수 국민배당·K-보너스 활용 검토” - 서울경제
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 “내수 어려울 땐 초과세수 국민배당·K-보너스 활용 검토”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KbHlPUDJWdExGY2R4UjFqTUw4RzM0RE5haTgwQjhUeTN5eGloZ2t1VV9oLTF6S3N5bEFsX1FYQ1BndWRMcEk2UmdfdG1VbmhUQ1HSAVNBVV95cUxPZHFuQ3F4LTBxZWxib2dCOVpoTGxpS0RHeUtzYzlTV1BoNzJobzhoODdmOXRrLUpzMmRDMXZ5VVZ0VTR1ZGxhSXh3ay14cUd0czF6bw?oc=5)
+
+---
+
