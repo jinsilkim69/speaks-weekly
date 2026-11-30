@@ -2185,3 +2185,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 "초과세수로 '국민배당' 검토할 때"…유승민 "무슨 돈으로?" - 이데일리
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "초과세수로 '국민배당' 검토할 때"…유승민 "무슨 돈으로?"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMigAFBVV95cUxOSVJpM1FOZ3pLcGVvT21rNnAwM3ZfSUxVWlJfUU5nUUVTMFJuYWp3T2lTTnBrZDZSTnlVT1ZPQnhORGpNeFVCSFBhQXBrc1NwMFFUXzdNOGZQZFgyTFBPTEZ5SDFDSnV5VThqcUhja0FUNEhrb200dzFRbEdObDhSdQ?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 “초과세수 ‘K-보너스’ 검토해 볼 때”…현금성 지원 정책 공론화 - 한겨레
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 “초과세수 ‘K-보너스’ 검토해 볼 때”…현금성 지원 정책 공론화
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidEFVX3lxTE42SGdId0FJYTc2WEM5dWZ5U3FTM21vbFB4aFl1cUhiNzB6WnBZMFBFcVpaOWZoUDFmOWd3Sl9hbDQ3cTZLOXZudjc2YzdKVkFQNjFjMV9xREdMb2xDZTFNNHdXcVh4WkhIZGdaYlhORER5dzJI?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 최민희 "당원권 정지 2년은 사형 선고"…정청래 "똑같은 잣대라면 반분신은?"(종합2보) - 뉴시스
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 최민희 "당원권 정지 2년은 사형 선고"…정청래 "똑같은 잣대라면 반분신은?"(종합2보)
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE41eGNKX2ZoUFRxTVZMRlYxbndTM21rVURzSEFHaGRGNzFUNnZWTjNyOVdtemVjV0VGU1hTcldVVlk5XzRpWW9iTV9tZzNXbVRqSERoeXJxRUFqZDBnLWotcNIBeEFVX3lxTE1DWjJhVE9vQnZyX0ZTU3lqbkM3M2dYRmJ0eXFLZm1Gc1ZsYWhVV0ZjOUlGdkdUbXNfYTRfeTFoOEVZWl8tckRIbk56a0ZZbWwzLWxkV3NCd2Y0WVZjLVRINDRLNG5xVXFuZHlTYnMxbHRWRmhUdWxuYQ?oc=5)
+
+---
+
