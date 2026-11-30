@@ -846,3 +846,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 최민희 “징계 결과 통보 못 받아…정청래 명예회복 시켜야” [현장영상] - 채널A
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 최민희 “징계 결과 통보 못 받아…정청래 명예회복 시켜야”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTFB3YXVLUFlPQWx3NjhvVW1lT2FvUmdvYU5BR096d2hfMHFkTVhsUkJHb0dseXJ1X1gyTDN2elBhWlktQkZLc1FHdURjTFdnMmI3eEEtWW1MeGJBUjR6MlHSAWNBVV95cUxPNWxwdHNGcmt2UkpRMlFoeUZrNVdhQlZBcnF2dEJVSTZ2UXpab19NNmZVMlc3VFlQbXREQlNwNWdXTFM2ZnBaeVR1dUpfWU5iay1GVExoUURXc0pxeFVMQVJ1eDg?oc=5)
+
+---
+
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** [포토] 최고위원회의에서 발언하는 신장식 대표 - 파이낸스투데이
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 최고위원회의에서 발언하는 신장식 대표
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTFAzTEJSWXg0a3lYRkhwU0k5ZlJ5VkhZQmZ0U21UeEx2bURGbXVEaEV6ejBNN1ltZWZJYjc3eXNtZnlrVVZDSW15ZFBGRlZpcTdia19mQ21naWUxMWlpQjBITHlpR3AzdTVnZldvbQ?oc=5)
+
+---
+
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** 신장식 "아이폰 비번 숨은 의원"…조희대 탄핵 속도전 압박 - 한국신용신문
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 신장식 "아이폰 비번 숨은 의원"…조희대 탄핵 속도전 압박
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE5yR0c0aUNOVDNmZ3RmN01xUEplZ3lGUl9JNGx3VWc5akcwNlo1bUoxX2UzUzlabVl6UFpCbW1URUFFWUdDdWtoWmhKRkRXMTFmbkxsdWV0UnFZOXRkQjRFRTRBSXlCZGNaSVp3?oc=5)
+
+---
+
