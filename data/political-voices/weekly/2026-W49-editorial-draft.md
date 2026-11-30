@@ -2991,3 +2991,16 @@
 
 ---
 
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** 신장식 의원, '계절 이주노동자 노동인권보호 및 제도개선 과제 국회 토론회' 개최:중수청일보 - 중수청일보
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 신장식 의원, '계절 이주노동자 노동인권보호 및 제도개선 과제 국회 토론회' 개최:중수청일보
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiSEFVX3lxTE14VXdEcDR5dXF5Z3V2V09adl8zM3YwU3N0Y2pHYkM3MFlUM1UxVFpCOGppTkswN0UwSGVHMFRxQmpiUWsycGdzStIBZEFVX3lxTFBYZHpNY09iVGJYa3BsMWNxRm5pNDlLblBGazlQbWZyN3o1RDdqS2VkdFJqU3Q1c0hzT0hIV3dKUERiRXBWSHlqZjFzbjc1UWx6ckRNc1FCWXVjQzhYLU1ja0duSjk?oc=5)
+
+---
+
