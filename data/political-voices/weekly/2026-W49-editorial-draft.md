@@ -2965,3 +2965,29 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** '초과세수 국민배당' 띄운 김민석...장동혁 "현금 살포" - YTN
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '초과세수 국민배당' 띄운 김민석...장동혁 "현금 살포"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidkFVX3lxTE1fb25wcHdVdzhQOEVNM3RJT3JLTnlYclkybVl4Q1VuNlYzdnBJLWVMNnNrR1N3S3NTbHBCZTNWV1RtakgzUWo5MnJETl91aEtSaloyamZsSEFlOG5CNXNrSEljWWpYOWRFWUpPNnpDa1YxdDdKV3c?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Some of Trump’s Businesses Are in Big Trouble - Rolling Stone
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Some of Trump’s Businesses Are in Big Trouble
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSXoxZDM3UlpDNGlhY1VCZ0V6dWIzeDMyR1BQS20xYVAySFc0eVV3ODYwNHc1Z3VtSFE5eDZXVnFpbUduemVBRFlySjV4cjRubW1keG9fSGZ5a2N6cGN3Q0l6VGh4ZG5UbGdXNTV5Q1ZWYndSVGtJbkRIM3lZOUl1SmFpZ1JOX1M0aWo2T243b2RBZWM2Q1plOFJBb0RwM3pyUXFvaWhoSVlhQm8?oc=5)
+
+---
+
