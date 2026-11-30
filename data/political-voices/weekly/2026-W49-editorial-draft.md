@@ -2003,3 +2003,29 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** '중징계’ 최민희 "정치적 사형선고...정청래 지지 후회 없다" - 조세일보
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '중징계’ 최민희 "정치적 사형선고...정청래 지지 후회 없다"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE02RW13Mm8yX21PMmZBTlFYMGNCRVpDYmYzZDVkcDN6SkN0a3Nyb3NFOFJIZUY0cFQwbHZBNERlZU05bUI1aTZPQjFfZEFsUUphd2hNWmcxeEpPMHNVYUY4ZkNHZExmbUQyb3JZcnd4NA?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당, '지방선거 1호 인재' 안광호 영입..."9급 신화 쓴 행정 불도저" - KBC광주방송
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당, '지방선거 1호 인재' 안광호 영입..."9급 신화 쓴 행정 불도저"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiekFVX3lxTE1ERTBWUlItbDJuSURzUlpSalVhNXZvRFJ4aUNzU3FaZHNibm1LWFpSVzlma1NiX3NRRjhSck1YYV9penhneGdwUXFhMVFlNXE2dUVWdWc3Y3ZpcnVRTmFRSjJwaVRISndRcXg5WEdsZHhtM3cxQW15ZWd3?oc=5)
+
+---
+

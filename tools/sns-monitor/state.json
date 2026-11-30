@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-30T07:51:13.743Z",
+  "lastCheckedAt": "2026-11-30T08:01:13.460Z",
   "seenPostIds": {
-    "59a6d7bf720fed0730697a75832c7c7d0c8de2585158e43914519608e203b503": {
-      "seenAt": "2026-11-27T10:21:20.176Z",
-      "title": "Trump invokes the Godfather in latest social media post as he eyes bumpy ride with Democrats - The Independent",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "a45814f3468bf296264b5789bdb142d8f502ddbc8a0263c1fb8975fdb82e2af0": {
-      "seenAt": "2026-11-27T10:21:21.064Z",
-      "title": "한동훈 수사자료 유출 의혹, 경찰이 법무부·공소청 압수수색에 나선 이유는? 🔍 - 뉴닉",
-      "targetName": "한동훈"
-    },
     "5a447ebb3f82cba3ba438d1af9a74314c21de8f5fa0021cd664e7b57619cc987": {
       "seenAt": "2026-11-27T10:31:15.974Z",
       "title": "정청래, 김민석 겨냥 \"당대표라도 징계 앞에 예외일 수 없어\" - 머니투데이 - 머니투데이",
@@ -2510,14 +2500,24 @@
       "seenAt": "2026-11-30T07:51:15.384Z",
       "title": "조국혁신당 \"진보 5당 연대, 12월3일 조희대 탄핵안 의결로 이어져야\" - 뉴시스",
       "targetName": "조국"
+    },
+    "beb496e762524e4206ab73bea0add84949a1876bf9d55b7e91cbf74bc8536750": {
+      "seenAt": "2026-11-30T08:01:14.703Z",
+      "title": "'중징계’ 최민희 \"정치적 사형선고...정청래 지지 후회 없다\" - 조세일보",
+      "targetName": "정청래"
+    },
+    "f5a1ce58b9cbdb8048972c678438589d80aef563fbcdfd2cefb114bb1291c1e0": {
+      "seenAt": "2026-11-30T08:01:15.328Z",
+      "title": "조국혁신당, '지방선거 1호 인재' 안광호 영입...\"9급 신화 쓴 행정 불도저\" - KBC광주방송",
+      "targetName": "조국"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "1cb84a0b964a1fabe5b30c336b2d56aad0995375aaae26c50887a3a175813ebe",
-    "title": "조국혁신당 \"진보 5당 연대, 12월3일 조희대 탄핵안 의결로 이어져야\" - 뉴시스",
+    "postId": "f5a1ce58b9cbdb8048972c678438589d80aef563fbcdfd2cefb114bb1291c1e0",
+    "title": "조국혁신당, '지방선거 1호 인재' 안광호 영입...\"9급 신화 쓴 행정 불도저\" - KBC광주방송",
     "bot": "jongsuk_pol_bot",
-    "runId": "46376896777",
-    "sentAt": "2026-11-30T07:51:15.062Z"
+    "runId": "46378156251",
+    "sentAt": "2026-11-30T08:01:15.016Z"
   }
 }
