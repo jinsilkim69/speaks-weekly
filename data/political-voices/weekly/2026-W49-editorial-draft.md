@@ -2640,3 +2640,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 안철수, 한동훈 향해 “당원게시판 ‘명의 도용자’ 먼저 밝혀내라” - 전한길뉴스
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 안철수, 한동훈 향해 “당원게시판 ‘명의 도용자’ 먼저 밝혀내라”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtTExsdkhWNlNPTXh5WlNCekI0d0FxMFpHN3lkYVVLb3U3aVBtSkZ4bmJ3SGNrQ1VkR0pZNWF0QlpZSk5rNlR5UDU1Ym1DZHdaRmswc2pSR2JTNlJFRG14Wmg5WTBEWHJr?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** '초과세수 국민배당' 띄운 김민석...장동혁 "현금 살포" - YTN
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '초과세수 국민배당' 띄운 김민석...장동혁 "현금 살포"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBzQ0lMWGd6b3lDWXV5Q3BpaGdIZHh6aVBWR1FHLVdxTC1lYTl1azI2N1hzRnVacEhtUFp0Tlg4VlZweENMRkVHSEVWYWR0X2Z4Y0U2dm5iOGhMMGpzVGc?oc=5)
+
+---
+
