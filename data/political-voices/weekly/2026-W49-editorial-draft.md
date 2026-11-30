@@ -1678,3 +1678,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 국힘 경인 중진 안철수·윤상현, ‘한동훈 법적 대응 관련’ 설전 - 경기신문
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 국힘 경인 중진 안철수·윤상현, ‘한동훈 법적 대응 관련’ 설전
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RYjlEd2tJQjFKYldYa2lEZHVKeVZoX2pHWGJqV1VxWFZJUXZGaXJfNzd1RVdKdnpjWnlBZEc3VmpGUUZLN1dGRUxSakVYT2MyR3NPemV0dFNsY0Jfcko4MHV3?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 최민희 "정치적 사망선고 '홀가분'…정청래 지지 후회 안 해" - 아이뉴스24
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 최민희 "정치적 사망선고 '홀가분'…정청래 지지 후회 안 해"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1WSGdNRFczdTFhZmhCbkw1VTRBa3o0SE5xVHl5VHBGNkNXR1JQUzZjZElaZ3JBNVpkWGtxUU1UN2pxaFktWDBfRjZBYw?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당·개혁신당 자강 승부수 - 공공뉴스
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당·개혁신당 자강 승부수
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTFBEVGwwZWZiRHEyRGZuM0NtSzE0eGFIdGxPT2JxdDlUTjZkei1KRHNHSlF1SVQ3VWk3aXlaemV5M3JGQTJ2Qm1tQnhGM0ZhcTQ1TE95Mk5VeEd2N25Md3lpZWp2MUVkb0ZfNzc3RWNn0gFuQVVfeXFMUERUbDBlZmJEcTJEZm4zQ21LMTR4YUh0bE9PYnF0OVRONmR6LUpEc0dKUXVJVDdVaTdpeVp6ZXkzckZBMnZCbW1CeEYzRmFxNDVMT3kyTlV4R3Y3bkx3eWllanYxRWRvRl83NzdFY2c?oc=5)
+
+---
+
