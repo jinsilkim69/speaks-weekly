@@ -2679,3 +2679,29 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 최민희 “민주당 정치인으로서 사망 선고…정청래 지지 후회 안 해” - 경향신문
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 최민희 “민주당 정치인으로서 사망 선고…정청래 지지 후회 안 해”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GSkdKLUtRNEktRVh1SzQzQjBvRjFTSkI4ZmFhMHBzMDQ0VkdpU3BuSUtsc1hLbGJKMzZCUWVZMFVTVVRXcGMwLWxaaTVBcmdpd3h2dVQ2T2Q1QdIBX0FVX3lxTE8tbHlNX1N2ZUpvWHhUa08xMGhoOWI3NVpRU0ZaUkx4ZU13MWV4bFp5d2hzOFV4MG5EMnd0bmVJSllwaWZKWmdhenRmZm5XaGY0UVYyYV9ONTVPYVFSejlj?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Transcript: Angry Trump’s Delusions about GOP Losses Rattle Even Fox - The New Republic
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Transcript: Angry Trump’s Delusions about GOP Losses Rattle Even Fox
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMinwFBVV95cUxNSXNsZUdEbnVJY2Z6STUzYXpCYmFyazgyQkc1VVpEMTJhbUpjN2FsdnhqcEVUZkt0cXFvOWNJQU1CaTJTbFZjNzkzT0lMbjZCNW9WdnhfaFg3R1g2aS1tbmdxaWNhVkZJVFZsVkkzRkVxaEdlQldScWdMRkhTWTVHZWVFV1FOdDFDRnRPQ3NpcWZfcHlFZlNaR3RlR0x2TFk?oc=5)
+
+---
+
