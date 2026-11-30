@@ -2887,3 +2887,29 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 오늘 민주당 중진들 만찬 회동...정청래 오나? 안 오나? [뉴스와이드] - MBN 홈페이지
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 오늘 민주당 중진들 만찬 회동...정청래 오나? 안 오나?
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjc0pqTngzQTVEWFJzdW4zUm9Lc0w4VGcyZFlma3dGSlRRcW1CUl9PR0xWNUtJT2RzRHBaTzdFaTFZR1lUOFFLdlJSdVRabHBr?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump Posts That He's "Working On Legislation To Bring Back Film & TV To United States" Read more below. - Facebook
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump Posts That He's "Working On Legislation To Bring Back Film & TV To United States" Read more below.
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcDNRcnlXMlM3NDhfcVRJM1FXWTVibXRVOUh2VE01emZEWXB5MU0wQlBIbkpvRERxUmd0Y1RUMmZOLWFqNFpNR2NZRGVBTDRrbF85MVlaTzVwQzhDMUcyZUVQNHRLNHN3ajZoMXNsY2xNRUFBTXhrTVFNQ2YtWGtqUlQtNVBnblEwMVlacUt0YTBrSlRHdUpJMjJTNXdFTS1scUYyUU1uMUU3QTdOeUprbF9pdHYycUk3dnB3OUpDYWpfOUt1cWk4cC1kUkJFOXk1Sm50MFJn?oc=5)
+
+---
+
