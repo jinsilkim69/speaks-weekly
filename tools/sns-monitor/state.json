@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-11-30T13:41:13.921Z",
+  "lastCheckedAt": "2026-11-30T13:51:16.257Z",
   "seenPostIds": {
     "58f4aa9b5c18c94e4ec3cfc972bb4f7be9b6f7a73119837d24a55ac7ed2b548a": {
       "seenAt": "2026-11-27T22:41:24.711Z",
@@ -2500,14 +2500,29 @@
       "seenAt": "2026-11-30T13:11:23.510Z",
       "title": "조국혁신당 전북도당, \"선거법 의혹, 일부 송치로 끝낼 일 아냐\" - 부안독립신문",
       "targetName": "조국"
+    },
+    "8937f0468876a9e6d0398c7d704f56d27beeac6028bc1a5159a99c1ed6c129ec": {
+      "seenAt": "2026-11-30T13:51:18.760Z",
+      "title": "'초과세수 국민배당' 띄운 김민석...장동혁 \"현금 살포\" - YTN",
+      "targetName": "김민석"
+    },
+    "599cb875112436ceb0fe6e961f06c1be5b185efc3ac6c533c8730852b59a50d7": {
+      "seenAt": "2026-11-30T13:51:19.897Z",
+      "title": "조희대 대법원장 탄핵소추 손잡은 민주당-조국혁신당-진보당-기본소득당-사회민주당 - 국제뉴스",
+      "targetName": "조국"
+    },
+    "d8588c8da1c701597b26a850f34ad808ae2a4d815becc666a5337aa4fe95eb77": {
+      "seenAt": "2026-11-30T13:51:21.008Z",
+      "title": "Trump cheers Pedro Sánchez’s loss in Spain national election - The Hill",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "92adc7c760c084c3703510d0bdf0d45b22dc3b006dc417581b7db620891c2317",
-    "title": "조국혁신당 전북도당, \"선거법 의혹, 일부 송치로 끝낼 일 아냐\" - 부안독립신문",
+    "postId": "d8588c8da1c701597b26a850f34ad808ae2a4d815becc666a5337aa4fe95eb77",
+    "title": "Trump cheers Pedro Sánchez’s loss in Spain national election - The Hill",
     "bot": "jongsuk_pol_bot",
-    "runId": "46425814628",
-    "sentAt": "2026-11-30T13:11:23.192Z"
+    "runId": "46432591947",
+    "sentAt": "2026-11-30T13:51:20.456Z"
   }
 }

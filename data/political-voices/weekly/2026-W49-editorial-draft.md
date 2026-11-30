@@ -2770,3 +2770,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** '초과세수 국민배당' 띄운 김민석...장동혁 "현금 살포" - YTN
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '초과세수 국민배당' 띄운 김민석...장동혁 "현금 살포"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTFB3SWJTYndsdUt0akFhdkdLZU5xa0g4VGxQZjNtT0U1TlNzeUI1T1ZsSXY1d2djblVlLVpQLWVKZVp5RmJZeS1yUWtPbm9vSXdRM0R3eUJ0MUtpRnRObHc?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조희대 대법원장 탄핵소추 손잡은 민주당-조국혁신당-진보당-기본소득당-사회민주당 - 국제뉴스
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조희대 대법원장 탄핵소추 손잡은 민주당-조국혁신당-진보당-기본소득당-사회민주당
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTFBKVllyZ2QzSi1PNU9VQndlQXFabzJFQTRHTEUyVGpQYWc4VUpCaEdtWVRGSnJzWGNmbjNoRlFudlhRMzFycHIta2JMNHI4UkcxcFo1d0VKWFo4MnZ6RFU4enZNRmhDZ1dfTW9EWWV3?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump cheers Pedro Sánchez’s loss in Spain national election - The Hill
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump cheers Pedro Sánchez’s loss in Spain national election
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiswFBVV95cUxNaXIycEwtZEx5Tkx3RXVKV2tfMy01UWJpU3YzVnBseEEyVDBlRXd0a0xIeGxNVUtLOGItS09KbGVmMEtSdzJleW1TNnF6MVhFaFZldW53NnR6ZkkzZ3NhdjlIUGlKZnM2NTFHLUFBYU5ENWJIOWh4X1BUa1BncjlOczB0dlZ0ank5bE9RMWtuZlJlQnRRVGxEakx0VWJ4NFd2RHdCblZnX0luOHAwbWZEQlV4c9IBuAFBVV95cUxOdXFtX09PUVV2VWpmNVZCMTZ5cnRRSXRaYUtndG5pREhzMkRqR1dleXpkYXRBQ0VMeWFxU1liNkFyOHRKQmprbDN2a3laQlp3ODkydkpwckZEM2xkM3BLQl9nZXBrd0RBcllVLVg0OFAweUJVakNpVS1Zb25uelRKMFFsZEVGdGlWZ3FMeFlnbFlDa0NRaDJFUXVabk04V3B6cGJwLVFxLW1sdnNXbmtDc3lyaUlIVUlt?oc=5)
+
+---
+
