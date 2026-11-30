@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-30T04:51:21.818Z",
+  "lastCheckedAt": "2026-11-30T05:01:24.170Z",
   "seenPostIds": {
-    "8cbf0d77abb9180c0efe0e6a8daea19bfd2392518bcbc60962ed12b8be98384c": {
-      "seenAt": "2026-11-27T06:31:18.732Z",
-      "title": "이준석\"李 대통령 아파트로 25억 차익…청년들 내 집 마련은 고깝냐\" - 파이낸셜뉴스",
-      "targetName": "이준석"
-    },
-    "8e65ac037b085e6b015b00e9a4a9ae6ca0522a3d758613d666081dfcc4dea799": {
-      "seenAt": "2026-11-27T06:31:19.705Z",
-      "title": "일본서 입국 거부당한 조국, 독도로 향한다…12월 7일 울릉 방문 추진 - 영남일보",
-      "targetName": "조국"
-    },
-    "32fa3de9be8604e3ad3ab4e4fe1e2da6fe072264c343065e57055cb46dd490b6": {
-      "seenAt": "2026-11-27T06:31:21.198Z",
-      "title": "신장식 \"합당 안하길 잘했단 당원 많아…민주당이 개혁정당이냐\" - 데일리안",
-      "targetName": "신장식"
-    },
     "526fb43d1999e24cabce7e03a4668b80b7d5d88bb6aff9f99de30dded357d5ec": {
       "seenAt": "2026-11-27T06:41:16.815Z",
       "title": "민주당 중진 12명 만찬에도 김민석·정청래 불참…정청래 “화해 빙자한 몽둥이 찜질” - 뉴스코리아",
@@ -2515,47 +2500,62 @@
       "seenAt": "2026-11-30T04:51:24.886Z",
       "title": "김민석 \"초과세수로 국민배당·K-보너스 활용 등 검토해야\" - 연합뉴스",
       "targetName": "김민석"
+    },
+    "82f9da43d53761fd0997df41d203a7f0e36bd2f8eded382bf270d0a5d6bd25f3": {
+      "seenAt": "2026-11-30T05:01:26.089Z",
+      "title": "\"정청래 지지 후회 안해\" \"김민석 해당행위는 어떤 중징계냐\"…金 면전 들이받은 친청계 - 데일리안",
+      "targetName": "정청래"
+    },
+    "7c3955f89a49085a16145c8d9f8dadd344b3e8c7f0355ce11e906b0ee09af937": {
+      "seenAt": "2026-11-30T05:01:26.831Z",
+      "title": "Fox News Host Flouts Trump Demand After Truth Social Meltdown - Yahoo",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "845fc65f5c1e9401427f0be39de7f2d2ab6a08df1cbf07031d9f34ee06741cc5": {
+      "seenAt": "2026-11-30T05:01:27.638Z",
+      "title": "최민희 “민주당 정치인으로서 사망선고…정청래 지지 후회안해” - 동아일보",
+      "targetName": "정청래"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "82f9da43d53761fd0997df41d203a7f0e36bd2f8eded382bf270d0a5d6bd25f3",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "\"정청래 지지 후회 안해\" \"김민석 해당행위는 어떤 중징계냐\"…金 면전 들이받은 친청계 - 데일리안",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMimAJBVV95cUxPVHo5SEZOR0NJeUxCVkp6SGprYVZZbl81cVB4UEltcmZXelJYdkhsOTEwOERkblVFT2hBdDB2NDhRdXdqelhhTjI1dlNzMDh0U1RvNUlzT1l3bHZsb2FDamlRTXNaRGtqcmtIYi1tWFZjUnk2c1ltNFBkN3NqajM0WThmemt5NVZLUjVOYUJxTjJ6RHl3NllEbzUwWG1XbW5pNkpVSEV5OFJMWWl5TzFHakdLV0VLZ3B1b3pjNVZqemQ2ZmNHNURVNVdGUUhrQmJ1cWN4b3oxcHhzaGhObWFFS2RETEZuWHp1OWtOa2J6bGhlR3E2MkdYUG1oeks5UUVXcDhYaGFBNndrdUNKd0lUWXZlTndlVEts?oc=5\" target=\"_blank\">\"정청래 지지 후회 안해\" \"김민석 해당행위는 어떤 중징계냐\"…金 면전 들이받은 친청계</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">데일리안</font>",
-        "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPVHo5SEZOR0NJeUxCVkp6SGprYVZZbl81cVB4UEltcmZXelJYdkhsOTEwOERkblVFT2hBdDB2NDhRdXdqelhhTjI1dlNzMDh0U1RvNUlzT1l3bHZsb2FDamlRTXNaRGtqcmtIYi1tWFZjUnk2c1ltNFBkN3NqajM0WThmemt5NVZLUjVOYUJxTjJ6RHl3NllEbzUwWG1XbW5pNkpVSEV5OFJMWWl5TzFHakdLV0VLZ3B1b3pjNVZqemQ2ZmNHNURVNVdGUUhrQmJ1cWN4b3oxcHhzaGhObWFFS2RETEZuWHp1OWtOa2J6bGhlR3E2MkdYUG1oeks5UUVXcDhYaGFBNndrdUNKd0lUWXZlTndlVEts?oc=5",
-        "pubDate": "Mon, 30 Nov 2026 01:44:00 GMT",
-        "source": "데일리안",
-        "ageHours": 3.1
+        "id": "384cd39d74d7593e43273b3c1812c9a07dbc2876accfc3a764263a11b9108bff",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump says he is working on legislation to bring film, TV production back to US - Reuters",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxPZnBBSENzdjU0SFBzdGJyMTFwNVgtVU9vblZSYXF3VU5STHNsaHhTcnFTOTZMampXQnQzS2JIazQ3X3NOazNyWUJrcHZNbEk0bHBZZzlQUENHSmNiTF84ZDZTbE16bzNKM1dES09WQzA2OXlyUU9UXzNrbVVqU2tWTjhSY0MwMnV0ellkMHRMQ3licVZ0V1J6MkNDV1N4amxKN0lQNEp1YU9IVW5SUHR5cnNGSkNESWVvRTl5VHhXOXlHbzE3Tnlj?oc=5\" target=\"_blank\">Trump says he is working on legislation to bring film, TV production back to US</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZnBBSENzdjU0SFBzdGJyMTFwNVgtVU9vblZSYXF3VU5STHNsaHhTcnFTOTZMampXQnQzS2JIazQ3X3NOazNyWUJrcHZNbEk0bHBZZzlQUENHSmNiTF84ZDZTbE16bzNKM1dES09WQzA2OXlyUU9UXzNrbVVqU2tWTjhSY0MwMnV0ellkMHRMQ3licVZ0V1J6MkNDV1N4amxKN0lQNEp1YU9IVW5SUHR5cnNGSkNESWVvRTl5VHhXOXlHbzE3Tnlj?oc=5",
+        "pubDate": "Mon, 30 Nov 2026 04:11:00 GMT",
+        "source": "Reuters",
+        "ageHours": 0.8
       },
       "delivered": [],
       "archived": false
     },
     {
       "post": {
-        "id": "7c3955f89a49085a16145c8d9f8dadd344b3e8c7f0355ce11e906b0ee09af937",
+        "id": "9cfe069d40acba5fb712d15faddaf9ba40e55b7b800d9055b16c786b6effcf18",
         "targetId": "donald_trump",
         "targetName": "도널드 트럼프 (Donald Trump)",
         "targetTitle": "미국 대통령",
-        "title": "Fox News Host Flouts Trump Demand After Truth Social Meltdown - Yahoo",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOUmN0XzdmaExiZFBRaDJjYXRscFpRTF9jU19ob3FlZmZBa2hIWlUxUnZRdUlzc2x1UTVfbXJ4UmxSV1NuWFFYNE04WGdsV204MHY3d0FwaldnMElIeFZGME81M21lMTNZeUNjejBwNFhCbnAwdzNHU2NGVVlFYnRmVA?oc=5\" target=\"_blank\">Fox News Host Flouts Trump Demand After Truth Social Meltdown</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo</font>",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUmN0XzdmaExiZFBRaDJjYXRscFpRTF9jU19ob3FlZmZBa2hIWlUxUnZRdUlzc2x1UTVfbXJ4UmxSV1NuWFFYNE04WGdsV204MHY3d0FwaldnMElIeFZGME81M21lMTNZeUNjejBwNFhCbnAwdzNHU2NGVVlFYnRmVA?oc=5",
+        "title": "Fox News Host Flouts Trump Demand After Truth Social Meltdown - The Daily Beast",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQWjBqd2xxSWVDNVQyNWszUWlQZUtlWThaVUR6TWYyYjVEb2JQVjlxamRQSk9pT0w2c0hlZUU2ZzM2VlRHNURQVk15M203NWk1NHBVcTZoRnhhbjZWMlB4b2VQWmJkRHJBdjVqQmpWelRycU5lU0ZNRHR6UnJkSzdTWlA3U2htTmJyZ3lWX3ZMQVc3Y2ZPZkE?oc=5\" target=\"_blank\">Fox News Host Flouts Trump Demand After Truth Social Meltdown</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Daily Beast</font>",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWjBqd2xxSWVDNVQyNWszUWlQZUtlWThaVUR6TWYyYjVEb2JQVjlxamRQSk9pT0w2c0hlZUU2ZzM2VlRHNURQVk15M203NWk1NHBVcTZoRnhhbjZWMlB4b2VQWmJkRHJBdjVqQmpWelRycU5lU0ZNRHR6UnJkSzdTWlA3U2htTmJyZ3lWX3ZMQVc3Y2ZPZkE?oc=5",
         "pubDate": "Mon, 30 Nov 2026 04:21:00 GMT",
-        "source": "Yahoo",
-        "ageHours": 0.5
+        "source": "The Daily Beast",
+        "ageHours": 0.7
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "f5dccc8fa0d07b9d67ad2bd356f06c6355d53462111fb545ff0d14d7dcb82ebb",
-    "title": "김민석 \"초과세수로 국민배당·K-보너스 활용 등 검토해야\" - 연합뉴스",
+    "postId": "845fc65f5c1e9401427f0be39de7f2d2ab6a08df1cbf07031d9f34ee06741cc5",
+    "title": "최민희 “민주당 정치인으로서 사망선고…정청래 지지 후회안해” - 동아일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "46355824715",
-    "sentAt": "2026-11-30T04:51:24.488Z"
+    "runId": "46356816392",
+    "sentAt": "2026-11-30T05:01:27.249Z"
   }
 }

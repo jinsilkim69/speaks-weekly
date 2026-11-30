@@ -1457,3 +1457,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** "정청래 지지 후회 안해" "김민석 해당행위는 어떤 중징계냐"…金 면전 들이받은 친청계 - 데일리안
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] "정청래 지지 후회 안해" "김민석 해당행위는 어떤 중징계냐"…金 면전 들이받은 친청계
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMimAJBVV95cUxPVHo5SEZOR0NJeUxCVkp6SGprYVZZbl81cVB4UEltcmZXelJYdkhsOTEwOERkblVFT2hBdDB2NDhRdXdqelhhTjI1dlNzMDh0U1RvNUlzT1l3bHZsb2FDamlRTXNaRGtqcmtIYi1tWFZjUnk2c1ltNFBkN3NqajM0WThmemt5NVZLUjVOYUJxTjJ6RHl3NllEbzUwWG1XbW5pNkpVSEV5OFJMWWl5TzFHakdLV0VLZ3B1b3pjNVZqemQ2ZmNHNURVNVdGUUhrQmJ1cWN4b3oxcHhzaGhObWFFS2RETEZuWHp1OWtOa2J6bGhlR3E2MkdYUG1oeks5UUVXcDhYaGFBNndrdUNKd0lUWXZlTndlVEts?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Fox News Host Flouts Trump Demand After Truth Social Meltdown - Yahoo
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Fox News Host Flouts Trump Demand After Truth Social Meltdown
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMigAFBVV95cUxOUmN0XzdmaExiZFBRaDJjYXRscFpRTF9jU19ob3FlZmZBa2hIWlUxUnZRdUlzc2x1UTVfbXJ4UmxSV1NuWFFYNE04WGdsV204MHY3d0FwaldnMElIeFZGME81M21lMTNZeUNjejBwNFhCbnAwdzNHU2NGVVlFYnRmVA?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 최민희 “민주당 정치인으로서 사망선고…정청래 지지 후회안해” - 동아일보
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 최민희 “민주당 정치인으로서 사망선고…정청래 지지 후회안해”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTE1wcE9kbjRkNE9ILXBzZ0J2V0tDMnZ2VWNkMDJvb3g4SngzeDdSWld2WnhuenhOOF80RXNyaW56ZDdPdWwwV25TZV85YnI0dWJ2d0VELTJ0dXYyR242TVJWak9fZERiYTVhUlhEVWhCLVVMTW9IaTBJ0gFmQVVfeXFMUENUVm85REhPbm1HS2lQdXphV3BpQVVlZEM2OVZQczVBT1JXN0tHX0dkOTVjd3FLSnhPSzRIUzNQY1c4TDFnR1dEX3FlUFVZWTlkdVI4NEdjZHB1NlcxT0hoamRDQ1BR?oc=5)
+
+---
+
