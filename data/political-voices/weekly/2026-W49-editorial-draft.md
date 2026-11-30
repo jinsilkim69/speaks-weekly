@@ -638,3 +638,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 안철수, 한동훈에 “왜 당원게시판 피해자인 당과 싸우며 대여투쟁 발목 잡나” - 경향신문
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 안철수, 한동훈에 “왜 당원게시판 피해자인 당과 싸우며 대여투쟁 발목 잡나”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zWE1Zbk41amtITGhWTEMxSkN5R3RGYUM0d2lrNVRqay1DNlpvTFAwa3VZcENwZ1lITlVaQmZPNURmbnNTaTA5VDJwb2pjMHc1cDhhdzR5aEl1d9IBX0FVX3lxTE9Gd1FuWFJOcnhQdzhLUHludV9wWUNsb21hMm1jeVMwZG5IU21fZXhfcHkyaVdQOWQtb2N4d3NMRUpoZWJTNlNYWFhyb1k3RE9yeXQ3LTB5eFQ4SHl3UzFz?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 안철수 “한동훈, ‘당게 명의 도용자’ 먼저 고소하라” - 헤럴드경제
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 안철수 “한동훈, ‘당게 명의 도용자’ 먼저 고소하라”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1NZ0RhTWFNeXZXOXZZRzFBRXR4RDZjNmRSM2QzcUp0RmpTVktaeUJZU2xoa3FnOUF6RWNOOGdrR1JrQXVfM1hSZW5COEsydlBybGVQbDBNTQ?oc=5)
+
+---
+
