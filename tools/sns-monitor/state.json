@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-11-30T19:41:14.606Z",
+  "lastCheckedAt": "2026-11-30T19:51:14.630Z",
   "seenPostIds": {
     "d5f541124f32602628d410000a64f99b217a420f7b27a884369b3d888eb740af": {
       "seenAt": "2026-11-28T01:01:15.422Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-11-30T17:31:15.885Z",
       "title": "외교부, 조국 日 입국 거부에 유감·항의 전달…\"사실관계 확인 요청\" > 뉴스포커스 - SeattleN",
       "targetName": "조국"
+    },
+    "d86e70aec8f81de5664820cf877b145022eb28b635ab9f9dfd53f24ade53617e": {
+      "seenAt": "2026-11-30T19:51:15.841Z",
+      "title": "최민희 중징계에 친청계 반발…김민석 징계론 제기 - 더시사법률",
+      "targetName": "김민석"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "04016326508cc519cee2110c700871cf0af0fd380115f0389d2729f4f956eb9e",
-    "title": "외교부, 조국 日 입국 거부에 유감·항의 전달…\"사실관계 확인 요청\" > 뉴스포커스 - SeattleN",
+    "postId": "d86e70aec8f81de5664820cf877b145022eb28b635ab9f9dfd53f24ade53617e",
+    "title": "최민희 중징계에 친청계 반발…김민석 징계론 제기 - 더시사법률",
     "bot": "jongsuk_pol_bot",
-    "runId": "46474182121",
-    "sentAt": "2026-11-30T17:31:15.338Z"
+    "runId": "46499710042",
+    "sentAt": "2026-11-30T19:51:15.322Z"
   }
 }
