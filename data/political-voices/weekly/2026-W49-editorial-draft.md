@@ -2263,3 +2263,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 "초과세수, 국민배당·K-보너스 검토" 장동혁 "배당이 아니라 일자리가 필요"(종합) - 뉴시스
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "초과세수, 국민배당·K-보너스 검토" 장동혁 "배당이 아니라 일자리가 필요"(종합)
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTFBqT2IzTEUtQ2RKWTdsdUZqandoWVJXMFRaMXhIX0FzYkdBMzc4eWFPWGEzUWNyVWdyV2VjNzdMOVR6Z3dVU1dPUkc4ajViSGZ6dWd0NHpMMnlLTWlLR0JoUDBOeGZVendOMVQ4NDhkc1BxRzAzdEwxdtIBeEFVX3lxTFBqT2IzTEUtQ2RKWTdsdUZqandoWVJXMFRaMXhIX0FzYkdBMzc4eWFPWGEzUWNyVWdyV2VjNzdMOVR6Z3dVU1dPUkc4ajViSGZ6dWd0NHpMMnlLTWlLR0JoUDBOeGZVendOMVQ4NDhkc1BxRzAzdEwxdg?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 임은정 “한준호 장관 와도 쓴소리 멈추지 않겠다”…이재명 대통령에도 직언 - 중앙일보
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 임은정 “한준호 장관 와도 쓴소리 멈추지 않겠다”…이재명 대통령에도 직언
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE45TloxOVdDNW05bmtPaUY3STY5WG1CRUVkWXpKUmZjVmVzTXE0V084QXlwdG41UmxZV1lGdmJhWDhWNmRtRmpOZEtoc0lGMHBzSVN0Q2Fn?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 홍준표, 한동훈에 맹공…"제명 10개월 만에 가처분? 참 비열한 자" - 주간조선
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 홍준표, 한동훈에 맹공…"제명 10개월 만에 가처분? 참 비열한 자"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE9CUGVfZnFDUXBwZmY4X19BczdiSTZ4UUt3c1RfSU8zWFgtMUl4OFpTMDJrZGV2QnMxVEtEdjJwYXdwOXB5clBhQWlDbDBVWnRLaVJhYXZMazN6bXp1Tk1Jbi0xeUUwaXhQa0o0?oc=5)
+
+---
+
