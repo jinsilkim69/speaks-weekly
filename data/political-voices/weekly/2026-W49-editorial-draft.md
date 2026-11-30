@@ -1561,3 +1561,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 안철수, 한동훈 소송 예고에 "당게 명의 도용자부터 고소하라" - 뉴스웍스
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 안철수, 한동훈 소송 예고에 "당게 명의 도용자부터 고소하라"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZVGFLd2JEYkRNMi0tLUJBVnQ4OHg0SmxTNHM0WUk1dkJyUXpaUEVtZ3g0UnVTZllnWTdwTldoQWRHbGEtZWgta3dmdWc3TmEwU29JZGlueEtOQkNQc3ZIdnAzT2JYNWxUQ0ZMM2lMY9IBc0FVX3lxTE95Mzdhc2lndHYzR3JaT0N0cDgzc1Y2RThIVFJUMExQc2JheExMRDNjZUxiZjdPN2V5QmI1YVBDQl9ZNUp0cDZXSTJtSktNcEJKVjVrbG1BQUE4NDVaOHF4bDU1bmE0TnFHcG1BN1phQUJuMzQ?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 홍준표, 한동훈 직격 "제명 10개월 만에 무슨 가처분…참 비열한 자" - 뉴시스
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 홍준표, 한동훈 직격 "제명 10개월 만에 무슨 가처분…참 비열한 자"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PRFZLYkI1M0F0cXQwdmZBQnlLV1VEMjRJQzgxNDRObmpINGhXUTBsMjVXNzV2WTlTTHhQX1k0ZjdJRGFZeG5zQkttQVk2eEpUUjRsY0FsSXY2OFM3VUVCU9IBeEFVX3lxTE4xM3hUN2pUOENacGdOYXVhUjEyY1o1aVU1QUhjeFQxZ1lTbDdydDdwSXNUclZHX0lxVE5TUWVjdWZkUmJ4T2RWN3ozcEpOLXJMYlRoczBZWnZUQzI1cmJxWk9Jc0xZWWs3VlRzSVNNMlJZSU1obmc5LQ?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 “초과세수를 국민배당이나 K-보너스 같은 형식으로 활용 검토해야” - KBS 뉴스
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 “초과세수를 국민배당이나 K-보너스 같은 형식으로 활용 검토해야”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSeE95TXlnZnB5MVhPQkQ3SExIdk9XQzZabXEwaVA2ZnBjVTRDOFhTa2IydkFoS2R6b0h1WTZNbHNTZHg4Ri1pSWRNMmlfenlpb1RQelowMHBqNkU?oc=5)
+
+---
+
