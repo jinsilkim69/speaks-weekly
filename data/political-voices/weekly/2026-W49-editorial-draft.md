@@ -1938,3 +1938,42 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당, '조국'의 이름을 넘어 '국민의 삶'을 담는 대중정당으로 거듭나야 - 의회신문
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당, '조국'의 이름을 넘어 '국민의 삶'을 담는 대중정당으로 거듭나야
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NYjBILXhVZFVMalBHN2hrYzlCRGFjQXFEaG1WSXdVY3ZfQThMZktTaTl4RlpOZFREbkYyeV9jRm1EVjF0a05ONUlDNmNfWUFUYUNJRGdfeDdYc3F6NXR1N1FqX1VEMkhI0gFrQVVfeXFMT1VNbFN1N2xLWGFhMVhucXRHeW4wSko2YVptQlhSOWpWeng1dGtIWGlaN2xBRnRGZjJIb2Y0TUV2bFNldEp2QjdsQ1RUbVNmMG82WlJ3c21DcVFvdDBDTVY4R3pqREZDNGpaU1E?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 홍준표, 한동훈 '가처분'에 "10개월 지나 무슨 긴급성? 참 비열한 者" - 조세일보
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 홍준표, 한동훈 '가처분'에 "10개월 지나 무슨 긴급성? 참 비열한 者"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE44N2wzV0JGUUwwU1dqcjg2MFltNTlfMXlkRGZlTkpPcm9KellUY1dGbGNqYlEwUURtVzNuVU5aSDBMQlFlZkh4eURqREtjODlrU2ZIRnh1aHNheVk2ZlYwN2tZTmtDRmE5eVFVeGVacw?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 ‘국민배당’ 꺼내자 장동혁 “지지율 꼬라박으니 돈 뿌리고 싶은 모양” - 시사저널
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 ‘국민배당’ 꺼내자 장동혁 “지지율 꼬라박으니 돈 뿌리고 싶은 모양”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE1yXzdCNlBqcjJZVkpQcTQ1ZG1objBkbkRpa1hEcVRhb2VSTWpvMUM1TDY2VjJQX3BwazhoZUgzN25kMjlTYUlKdUduSWxBYS10Y3JzbTBONkxWcmw1YUx5clp1WEtmQVg2cmpseGlUa9IBc0FVX3lxTE80Q0UyajVJN1dyQVlmUEZ6LXRYQk45ZkdMZ0M4cjg1bDRwNkRSMlNHSnVLSkp0dUxNMHBRTzZfdUtpS3lyLWoxVVhwUG91N3ZTUkdWbHJhcTNtcHM5WHg1b3RMUFVnRGVrSXg1MkdDSzJFNUU?oc=5)
+
+---
+
