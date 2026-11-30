@@ -1327,3 +1327,42 @@
 
 ---
 
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 이준석, 이 대통령 반도체 정책 비판…“경기도 산업 기반 흔들면 경기도 포기” - 뉴스코리아
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이준석, 이 대통령 반도체 정책 비판…“경기도 산업 기반 흔들면 경기도 포기”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTFBKaDBaTDBQdlZyeDI5aDg0Mnp4TDFWc1VyUzFaYU1mVHJoSlF3WXdjTTdDcHB3U2lQT3AtMDFmWnVHWjZrdWlHeThrOUg2Vm1TMmF6ZTJMS2w1VVpnemc5b2tTTjdPb2pyLTlHVVlB?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 "반도체 초과세수, 국민배당 활용 검토할 때" | - 연합인포맥스
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "반도체 초과세수, 국민배당 활용 검토할 때" |
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidEFVX3lxTE96T05XR0V6QVU0LVlucTFDV3BBMWR0Rjl2OGtNUFhCTjdheFp6SVRhYkkxY0pjV053V0ZDMXRmMFhncUhuRjZLNmlZWXd0VFRwOUhtalZ3MnNaa2EzR2lxY2QyY3ptcFplOUR6VHZmX0V3SWI5?oc=5)
+
+---
+
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 김정철 전 최고위원 ‘남부벨트 개혁’ 합류…이준석 “이제 단일대오로” - 경인일보
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김정철 전 최고위원 ‘남부벨트 개혁’ 합류…이준석 “이제 단일대오로”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiVEJud003ZGZ6aG1NaWw0MWV6bklGYlg3U25Za3dSSXc0NkNHM3o3aE1hX1IxX2xqUGRjcGJoazEtRXREdDRSUzFlUTQzQ3ZwYlE?oc=5)
+
+---
+
