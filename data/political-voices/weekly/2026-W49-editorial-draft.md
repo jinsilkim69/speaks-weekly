@@ -1054,3 +1054,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 안철수, 한동훈 향해 “국힘과 싸우기 전에 명의 도용자부터 잡아라” - 시사저널
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 안철수, 한동훈 향해 “국힘과 싸우기 전에 명의 도용자부터 잡아라”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE5zOVk5WmpsSnp2VEFBcm95b1QzNzJwN0hBSnNUdmJsS2VOUW1PUExhZnp6UDFnandSTmd5cEpaaV9EYS1ub0NNcVJ3RjVtRG9GVU5OcmczeFl5YllReG9FZnJnT1kyeHByMzB2SVBWa9IBc0FVX3lxTE4xeEI0X3BZdW96ZWtZeEgtbTA5MFFUWTVGVjktLXZjWEdXS3NtOHQ5VWlWc3pHdF9Qc3JfTEJETWZXWF9GZ1RGRlZ4cmVXcU1lWjhybWtqNGl6LWFaTVBOVEJoWjhzRF82S2RTU29CWks0QW8?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 “반도체 초과세수, 국민배당·K-보너스로 활용 검토할 때” - 한겨레
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 “반도체 초과세수, 국민배당·K-보너스로 활용 검토할 때”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidEFVX3lxTE94cjlxdkFreHJ3bFdNWEd6RmlOY3BFX2x1RzUyeGhQV2o1bVVoSElLQ2llU0tFNTlYWmo0VXdJV3VpSzJxbW1EaG85ME1xbV9NLU5tUWdfWVUtUGQ1WkpLdVlGTV9PaERMT2tDMXNVZXJNWDdk?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 "초과세수, 국민배당으로 활용하는 방식 검토해볼 때" - 조선일보
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "초과세수, 국민배당으로 활용하는 방식 검토해볼 때"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMihgFBVV95cUxNM3lRT3BSNTd3SXFVTS1XcGlQb0JTal9wTmlkOVhfdVVUeGhjWF9NUVlzTXhvNURsNmhEZlFDVjVZM3RJNk13WHNNUkhvamtZZVBtVjBrM3ZTVjh4ejJzY1NYTTVhSjNRalhYQ1QtamFqS3N1bzBGeDNaZzVwU0dSOUprRHMtZw?oc=5)
+
+---
+

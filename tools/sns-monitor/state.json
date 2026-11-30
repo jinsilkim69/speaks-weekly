@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-30T02:31:19.737Z",
+  "lastCheckedAt": "2026-11-30T02:41:12.943Z",
   "seenPostIds": {
-    "a05e6e320bdde6d135bdc18afe304f01257515f67d627ad49f744c42d595ef36": {
-      "seenAt": "2026-11-27T03:51:17.998Z",
-      "title": "‘욕하면 차단’… 이재명 대통령의 SNS 활용법 - 시사위크",
-      "targetName": "이재명"
-    },
     "f1cba28cc222cccab1203fb63ded4f5e3e3c4880fed6f7a8ce952c88cdea43ec": {
       "seenAt": "2026-11-27T03:51:18.758Z",
       "title": "`세무냥이` 불똥 튄 63기 합격자들…이준석 `법에 없는 시험을 또?` - 매일신문",
@@ -2505,14 +2500,46 @@
       "seenAt": "2026-11-30T02:31:21.354Z",
       "title": "[포토] 함께 최고위 참석하는 김민석 대표와 최민희 최고위원 - 뉴데일리",
       "targetName": "김민석"
+    },
+    "f00ed637b95ef0c1d311c020a689d7932f34a3bd0eb7ba8971ca0394709d4c94": {
+      "seenAt": "2026-11-30T02:41:14.007Z",
+      "title": "안철수, 한동훈 향해 “국힘과 싸우기 전에 명의 도용자부터 잡아라” - 시사저널",
+      "targetName": "한동훈"
+    },
+    "910abc19e81041429462d38139b1f326e74bcb00a9a21816223adb72d45d840b": {
+      "seenAt": "2026-11-30T02:41:14.603Z",
+      "title": "김민석 “반도체 초과세수, 국민배당·K-보너스로 활용 검토할 때” - 한겨레",
+      "targetName": "김민석"
+    },
+    "fbb207bc6d6746b6ef10744d6a2b1872f6d90b85064135f5f0645a3af929c07f": {
+      "seenAt": "2026-11-30T02:41:15.216Z",
+      "title": "김민석 \"초과세수, 국민배당으로 활용하는 방식 검토해볼 때\" - 조선일보",
+      "targetName": "김민석"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "5c2e9f54a8d80a4d6e06938b42024074876053988f1da522a2d3fabab96010ac",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "김민석 “반도체 초과세수, 국민배당 검토할 때”…환원 시사 - 아시아투데이",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFBOajdHQzlCUWtEZ1MtQlJVZzdWdkZ4R2plX3hlcU1uWndNV0FwOW9ZSUZ3VXVON1laOFdvbTVXZzNPalpic05aQktaU2JLSTVwV05fTUhEaXlXWXd1MEMtUWJpQndLYWpvZ1VyX3Bn?oc=5\" target=\"_blank\">김민석 “반도체 초과세수, 국민배당 검토할 때”…환원 시사</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">아시아투데이</font>",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOajdHQzlCUWtEZ1MtQlJVZzdWdkZ4R2plX3hlcU1uWndNV0FwOW9ZSUZ3VXVON1laOFdvbTVXZzNPalpic05aQktaU2JLSTVwV05fTUhEaXlXWXd1MEMtUWJpQndLYWpvZ1VyX3Bn?oc=5",
+        "pubDate": "Mon, 30 Nov 2026 02:27:49 GMT",
+        "source": "아시아투데이",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "be11b69984ad2acf06c16fca3b9f8dbd2e1c83e252cfcb93cdb7f3f3faaaff05",
-    "title": "[포토] 함께 최고위 참석하는 김민석 대표와 최민희 최고위원 - 뉴데일리",
+    "postId": "fbb207bc6d6746b6ef10744d6a2b1872f6d90b85064135f5f0645a3af929c07f",
+    "title": "김민석 \"초과세수, 국민배당으로 활용하는 방식 검토해볼 때\" - 조선일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "46341358292",
-    "sentAt": "2026-11-30T02:31:20.709Z"
+    "runId": "46342385753",
+    "sentAt": "2026-11-30T02:41:14.906Z"
   }
 }
