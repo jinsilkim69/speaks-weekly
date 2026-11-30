@@ -1782,3 +1782,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 “초과세수, 국민배당·K-보너스 형식 활용 검토” - 경향신문
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 “초과세수, 국민배당·K-보너스 형식 활용 검토”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MV0ZyOFphNlh0cGh1WE1sZEJRT1lKUENZOG03LWZsMmlTSzF0UUQ5bGZBVU1yWVp4amNYb01vN2pOYkMtM3llbmItMVZycWlpU29mSWFVdDNtY000WF930gFfQVVfeXFMT0xXRnI4WmE2WHRwaHVYTWxkQlFPWUpQQ1k4bTctZmwyaVNLMXRRRDlsZkFVTXJZWnhqY1hvTW83ak5iQy0zeWVuYi0xVnJxaWlTb2ZJYVV0M21jTTRYX3c?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 최민희, 당원권 정지 2년 보도에 재심 신청 뜻…“정청래 지지 후회 안 해” - 스페셜타임스
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 최민희, 당원권 정지 2년 보도에 재심 신청 뜻…“정청래 지지 후회 안 해”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMic0FVX3lxTE0teVpuMTNSTmluQWtIU3dmeUZzWUJOTE9BcER0LWVRZ1BGRGlFQWRnWWM0cVhabk1hVUlWVWFzRWxHSnk3SXZmc2hUUlVSOWdIUW1xT044QTVTNDJ3NEhHSG52M2FRQnljMEJKUWlWenU2YmM?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당, 제40차 공개 최고위원회의서 4대 혁신 프로젝트와 미래대응기금 우려 제기 - 한국사회복지저널
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당, 제40차 공개 최고위원회의서 4대 혁신 프로젝트와 미래대응기금 우려 제기
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE5oTVJKTXAxWnNlYUY4X2w1dDZ1MnlobkUwdS11NV9ZaWRVZVJMUUVhLXJJc2Z2VU5tWV95aDNib2J1S2djR1F4dkpDa1RmNkhOWDhpOWw0WTZlMi12OF9WMmk3bGRpYzlBbjRR?oc=5)
+
+---
+
