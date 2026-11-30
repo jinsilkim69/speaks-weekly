@@ -664,3 +664,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 국정 지지율 36.3%…3주 만에 하락 - 세계뉴스통신
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 국정 지지율 36.3%…3주 만에 하락
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidEFVX3lxTE1lVWpmYlJuTlpLMmZQVE92ZkNtOWd3ZlVHakE2QjJGeHFXeHBqdkp4RnJUQ3AyMTVHcTF5anktZktwbkV5ZFYzdUl0SmtiQ1M4UFZ1UkJUTmVla1l6ZUZhQTNHMjRWckluVXBxSWRnQXZJaVk2?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 사퇴요구 집회… 경향 “이 지경까지 온 데는 김 대표 책임 가장 커” - 미디어오늘
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 사퇴요구 집회… 경향 “이 지경까지 온 데는 김 대표 책임 가장 커”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMicEFVX3lxTE1EQTBfa0M5WXVkZHBnb25MNksxWG1RRmV1NVpnaXVoNURsTWhsOEdUZUpwTjUyRFpPSU5BUVRsU1pZbU4wZkFMUnFyY3Awa1Axdzd1QjRxTjc0UlVuTjNsdENDdEEtTUxpVnpNVUZ4MHg?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 대표, 천안서 반도체 소부장 기업 간담회 개최 - TV서울
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 대표, 천안서 반도체 소부장 기업 간담회 개최
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CTnluWTBLZzZuUm9tV1FDeUE3UEliRndBdEdPYkFtSXZwUk5ueDYzbmZFUFhodHIxQ3lwZXRHeEtJWFFXTUNCRHZXMUs0NjQwajZmMkYxWHo?oc=5)
+
+---
+
