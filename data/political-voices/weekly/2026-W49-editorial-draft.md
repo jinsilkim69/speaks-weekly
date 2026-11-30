@@ -2588,3 +2588,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** ‘이재명 탄핵 4일차, 15만명 집회’인데 언론들이 침묵? - 주간경향
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] ‘이재명 탄핵 4일차, 15만명 집회’인데 언론들이 침묵?
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTFAySVhrZTVfNHFBVHk5NmpOVDhoQl9uTWNCVW9LazdxNXNfNHBnSkZMVEs1RVVGSU4yRGlDallTR0FzSkliNFkwM0xERTVYbG1JWUxDZDlJNVJ6X0FPVXc?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령, 마약과의 전면전 선포...“국민 병들게 하고 사회 전체 좀먹는 중대한 민생범죄” - 시사뉴스
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령, 마약과의 전면전 선포...“국민 병들게 하고 사회 전체 좀먹는 중대한 민생범죄”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiY0FVX3lxTE91LThERDdDV1BjT3NfTUhXdkV5V1M5T1Q0cm5wZjhTRnhBM25Rc3oxdkh2VVJUenVuUWpZb2FaU0NDX1ZyZ1VQMjRweHNMbGdZczJLNFMxNWJrRF9ZTXhVOTYxZw?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당 "진보 5당 조희대 탄핵소추안 내달 3일 의결하자" 제안 - 머니투데이
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당 "진보 5당 조희대 탄핵소추안 내달 3일 의결하자" 제안
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE1IS3hzYXVZTlZsU0QyTEFYTGtKLXVBX2t2VkdWSjlYSzdUV05sYW1PYm1mY0U3M2pyOFRYc0VaU09RRGgxTlljdkYxbjF3bFY2QWlyVmlqa2pwWnRaY3NHajV1VjBwRnpNbnhHStIBckFVX3lxTE44bnVQZnkxZDMzYkVWS25tTTZHVjVWcS1mQldLTUpBR0FjQmxocVRodVd5cnRfU01nX19oRUhCMkhRLUJ1T29GYTRpNktEcGxQc2lyZ1ZxVWItWlUzTVhXS002NDRCMWhiYl9zMU1ZNmwwZw?oc=5)
+
+---
+
