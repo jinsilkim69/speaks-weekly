@@ -2939,3 +2939,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 가처분에 최고위 충돌…국힘 끝모를 치킨게임 - 에너지경제신문
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 가처분에 최고위 충돌…국힘 끝모를 치킨게임
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6UGM5SURudE5tUVNtRThkY05HajJ4TlNtalJYRGNiUVVod29SLVBQN1RGVThUVlpFMEJXek9NajVRQkh4VWpfZXItM3p1TThzWVFybzNlSkFiVnc?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** "반도체 초과세수, 국민들 K보너스로"...김민석, '직접 배분' 또 띄웠다 - 머니투데이
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] "반도체 초과세수, 국민들 K보너스로"...김민석, '직접 배분' 또 띄웠다
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTFBudTluV2hueVBkb0R6QzNNdUIyUHFHNVNzamlIUndCSWtmUlJLT1l1N0pVMXdOVFUyeVo4bzNsbXVkMjV3VWhkTkV3Z0VfSVZXNXRZYmNqVGVMTE11bXhObDZiSklhOHIyZ2xHd9IBckFVX3lxTE1DUVRYNFJUZ2dOVUM5LVpkSnNJRHBnbXUyZzYzZjNWd1k2Y3dNSXVndk1NTVFJVjhsUDF6OXgzMkkwSkE4a0JDYjZwMWZNUjQxWlZkeDRQTkJ0VWNua1dHVHBCbVU5YUtKLURQdDBfLU1Wdw?oc=5)
+
+---
+
