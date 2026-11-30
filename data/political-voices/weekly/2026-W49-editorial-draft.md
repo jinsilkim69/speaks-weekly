@@ -1171,3 +1171,16 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 "초과세수로 국민배당·K-보너스 활용 등 검토해야" - 매일경제 마켓
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "초과세수로 국민배당·K-보너스 활용 등 검토해야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFbllLRE1kbHN6Y0F0QTZzdjE5TXluUlhEVjl5WWFkSHRYLTBNdWJPbEN3bF9YV3RlNXFtVWZHdTdDTFhobU9fakZTS2ZEM3BoRGc?oc=5)
+
+---
+
