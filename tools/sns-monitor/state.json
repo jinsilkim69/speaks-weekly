@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-30T01:11:13.047Z",
+  "lastCheckedAt": "2026-11-30T01:21:14.890Z",
   "seenPostIds": {
-    "602c3b3fe2897d94cb77497ac7fd2371d1a7a1db36328557f8e54232e1d5056f": {
-      "seenAt": "2026-11-27T02:31:16.220Z",
-      "title": "경찰, 공소청 압수수색에 한동훈 “민중의 지팡이가 아니라 ‘민주당의 지팡이’” - 조선일보",
-      "targetName": "한동훈"
-    },
-    "739b27fa2123b878597c620c9defce5761dd9692cbddc164d9e498a1dcf7d5b7": {
-      "seenAt": "2026-11-27T02:31:16.846Z",
-      "title": "“국민 재산 갖고 불장난한 대통령”…유승민, 이재명 정부 주가부양 정책 직격 - 디지털데일리",
-      "targetName": "이재명"
-    },
     "321ec6d12f5060748ab15797119cf665edfec67023bc53ab778e54cce46f2ada": {
       "seenAt": "2026-11-27T02:31:17.490Z",
       "title": "‘내부자료 유출’ 의혹에 공소청 압수수색 들어간 경찰…한동훈 \"국무회의서 잘못된 교육 받았나\" - JTBC",
@@ -2510,14 +2500,24 @@
       "seenAt": "2026-11-30T01:11:24.495Z",
       "title": "Donald Trump Reacts to ‘Good Friend’ Mike Love’s Death - Billboard",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "48b2287ea8b18a1dadfc4b89bff55dbd395edb7f8b9080edf41507c4a8039ecc": {
+      "seenAt": "2026-11-30T01:21:15.983Z",
+      "title": "안철수, 한동훈에 “당원게시판 명의 도용자 고소·고발하라” - 뉴스21 통신",
+      "targetName": "한동훈"
+    },
+    "00b995421b198e948e2c5cbbcb85e20e13f65d8f6ae5e31e92cc1eb16d3ce120": {
+      "seenAt": "2026-11-30T01:21:16.605Z",
+      "title": "김민석 \"자본시장 대전환 위원회 출범 환영…장기 구조 개혁 기대\" - 연합인포맥스",
+      "targetName": "김민석"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "3a68cfaf83ad00610230a0ca6b71a3a12dbb8a057b1c1bcbccf5d7674d2015e3",
-    "title": "Donald Trump Reacts to ‘Good Friend’ Mike Love’s Death - Billboard",
+    "postId": "00b995421b198e948e2c5cbbcb85e20e13f65d8f6ae5e31e92cc1eb16d3ce120",
+    "title": "김민석 \"자본시장 대전환 위원회 출범 환영…장기 구조 개혁 기대\" - 연합인포맥스",
     "bot": "jongsuk_pol_bot",
-    "runId": "46333327121",
-    "sentAt": "2026-11-30T01:11:24.160Z"
+    "runId": "46334350158",
+    "sentAt": "2026-11-30T01:21:16.302Z"
   }
 }
