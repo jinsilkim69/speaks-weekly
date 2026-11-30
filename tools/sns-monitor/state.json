@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-11-30T05:01:24.170Z",
+  "lastCheckedAt": "2026-11-30T05:11:16.173Z",
   "seenPostIds": {
-    "526fb43d1999e24cabce7e03a4668b80b7d5d88bb6aff9f99de30dded357d5ec": {
-      "seenAt": "2026-11-27T06:41:16.815Z",
-      "title": "민주당 중진 12명 만찬에도 김민석·정청래 불참…정청래 “화해 빙자한 몽둥이 찜질” - 뉴스코리아",
-      "targetName": "김민석"
-    },
-    "2fecad8774538c8e129e4ee104399b9d8cd46ebe5317de57e0707b45c0f92d77": {
-      "seenAt": "2026-11-27T06:41:17.600Z",
-      "title": "이준석 \"李 대통령 아파트로 25억 차익…청년들 내 집 마련은 고깝냐\" - 뉴시스",
-      "targetName": "이준석"
-    },
-    "6e007430f560283600762a2cac4df279171795f9c03fd1a45cb5ad30daa46c9f": {
-      "seenAt": "2026-11-27T06:41:18.328Z",
-      "title": "한동훈, '김승원 자료유출 의혹' 압수수색에 \"경찰, 與 지팡이 자처\" - 뉴시스",
-      "targetName": "한동훈"
-    },
     "96bdc8d969c5e32306b4ce02bf1126e8e90a68af0514364dde433b2e4c5a33d7": {
       "seenAt": "2026-11-27T06:51:17.162Z",
       "title": "한동훈, 압수수색에 \"치졸한 정권\"…김승원 \"책임 받아야\" - 신아일보",
@@ -2515,47 +2500,46 @@
       "seenAt": "2026-11-30T05:01:27.638Z",
       "title": "최민희 “민주당 정치인으로서 사망선고…정청래 지지 후회안해” - 동아일보",
       "targetName": "정청래"
+    },
+    "384cd39d74d7593e43273b3c1812c9a07dbc2876accfc3a764263a11b9108bff": {
+      "seenAt": "2026-11-30T05:11:17.682Z",
+      "title": "Trump says he is working on legislation to bring film, TV production back to US - Reuters",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "9cfe069d40acba5fb712d15faddaf9ba40e55b7b800d9055b16c786b6effcf18": {
+      "seenAt": "2026-11-30T05:11:18.345Z",
+      "title": "Fox News Host Flouts Trump Demand After Truth Social Meltdown - The Daily Beast",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "4cf9d0dd579d17890c5fe50e5e53aab560ceeb980f12a82b1af729c8d8f39d89": {
+      "seenAt": "2026-11-30T05:11:19.017Z",
+      "title": "조국혁신당 최고위원회의 - 서울뉴스통신",
+      "targetName": "조국"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "384cd39d74d7593e43273b3c1812c9a07dbc2876accfc3a764263a11b9108bff",
+        "id": "22ae625037fb34f95eba1d9894bf806f6014dcf3c147957e37f83b741561cdb0",
         "targetId": "donald_trump",
         "targetName": "도널드 트럼프 (Donald Trump)",
         "targetTitle": "미국 대통령",
-        "title": "Trump says he is working on legislation to bring film, TV production back to US - Reuters",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxPZnBBSENzdjU0SFBzdGJyMTFwNVgtVU9vblZSYXF3VU5STHNsaHhTcnFTOTZMampXQnQzS2JIazQ3X3NOazNyWUJrcHZNbEk0bHBZZzlQUENHSmNiTF84ZDZTbE16bzNKM1dES09WQzA2OXlyUU9UXzNrbVVqU2tWTjhSY0MwMnV0ellkMHRMQ3licVZ0V1J6MkNDV1N4amxKN0lQNEp1YU9IVW5SUHR5cnNGSkNESWVvRTl5VHhXOXlHbzE3Tnlj?oc=5\" target=\"_blank\">Trump says he is working on legislation to bring film, TV production back to US</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZnBBSENzdjU0SFBzdGJyMTFwNVgtVU9vblZSYXF3VU5STHNsaHhTcnFTOTZMampXQnQzS2JIazQ3X3NOazNyWUJrcHZNbEk0bHBZZzlQUENHSmNiTF84ZDZTbE16bzNKM1dES09WQzA2OXlyUU9UXzNrbVVqU2tWTjhSY0MwMnV0ellkMHRMQ3licVZ0V1J6MkNDV1N4amxKN0lQNEp1YU9IVW5SUHR5cnNGSkNESWVvRTl5VHhXOXlHbzE3Tnlj?oc=5",
-        "pubDate": "Mon, 30 Nov 2026 04:11:00 GMT",
-        "source": "Reuters",
-        "ageHours": 0.8
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "9cfe069d40acba5fb712d15faddaf9ba40e55b7b800d9055b16c786b6effcf18",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Fox News Host Flouts Trump Demand After Truth Social Meltdown - The Daily Beast",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQWjBqd2xxSWVDNVQyNWszUWlQZUtlWThaVUR6TWYyYjVEb2JQVjlxamRQSk9pT0w2c0hlZUU2ZzM2VlRHNURQVk15M203NWk1NHBVcTZoRnhhbjZWMlB4b2VQWmJkRHJBdjVqQmpWelRycU5lU0ZNRHR6UnJkSzdTWlA3U2htTmJyZ3lWX3ZMQVc3Y2ZPZkE?oc=5\" target=\"_blank\">Fox News Host Flouts Trump Demand After Truth Social Meltdown</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Daily Beast</font>",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWjBqd2xxSWVDNVQyNWszUWlQZUtlWThaVUR6TWYyYjVEb2JQVjlxamRQSk9pT0w2c0hlZUU2ZzM2VlRHNURQVk15M203NWk1NHBVcTZoRnhhbjZWMlB4b2VQWmJkRHJBdjVqQmpWelRycU5lU0ZNRHR6UnJkSzdTWlA3U2htTmJyZ3lWX3ZMQVc3Y2ZPZkE?oc=5",
-        "pubDate": "Mon, 30 Nov 2026 04:21:00 GMT",
-        "source": "The Daily Beast",
-        "ageHours": 0.7
+        "title": "'Big Modi fan': Trump praises Indian prime minister for economy after calling it ‘dead’ last year - CNBC",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE9ZbzhIWFYwcEhad1d4WFNZUUtySGpyUmtNMU1TSllBYldIemUyQk1qd01hZ3RSQ0VZLXRmTW91VUI2OTBHZVNnQ2d5a0Z3Tnp3OGFYV1NITmVmdHJoTnJreG1WWG42ay00WjJHUEd2Yzk3bVQya1dMSDV3NNIBgAFBVV95cUxOUUlMTjh3UTZYTExpZEM2QjA2bFNJYUFWU2Nfc3JEVEZHeF9YZFpNTEN5NVhOM21GRGNvSFNLVFFHbXQ4UTRTeVRaTHZod2F3cVdpbnVPVDBoMGtCZnhVT3A1Q05DVTdndnFLVzhxeUlvWWtHS1dvaE5XTHVLY1RXZw?oc=5\" target=\"_blank\">'Big Modi fan': Trump praises Indian prime minister for economy after calling it ‘dead’ last year</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ZbzhIWFYwcEhad1d4WFNZUUtySGpyUmtNMU1TSllBYldIemUyQk1qd01hZ3RSQ0VZLXRmTW91VUI2OTBHZVNnQ2d5a0Z3Tnp3OGFYV1NITmVmdHJoTnJreG1WWG42ay00WjJHUEd2Yzk3bVQya1dMSDV3NNIBgAFBVV95cUxOUUlMTjh3UTZYTExpZEM2QjA2bFNJYUFWU2Nfc3JEVEZHeF9YZFpNTEN5NVhOM21GRGNvSFNLVFFHbXQ4UTRTeVRaTHZod2F3cVdpbnVPVDBoMGtCZnhVT3A1Q05DVTdndnFLVzhxeUlvWWtHS1dvaE5XTHVLY1RXZw?oc=5",
+        "pubDate": "Mon, 30 Nov 2026 04:57:00 GMT",
+        "source": "CNBC",
+        "ageHours": 0.2
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "845fc65f5c1e9401427f0be39de7f2d2ab6a08df1cbf07031d9f34ee06741cc5",
-    "title": "최민희 “민주당 정치인으로서 사망선고…정청래 지지 후회안해” - 동아일보",
+    "postId": "4cf9d0dd579d17890c5fe50e5e53aab560ceeb980f12a82b1af729c8d8f39d89",
+    "title": "조국혁신당 최고위원회의 - 서울뉴스통신",
     "bot": "jongsuk_pol_bot",
-    "runId": "46356816392",
-    "sentAt": "2026-11-30T05:01:27.249Z"
+    "runId": "46357867031",
+    "sentAt": "2026-11-30T05:11:18.679Z"
   }
 }

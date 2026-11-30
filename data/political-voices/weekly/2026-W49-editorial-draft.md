@@ -1496,3 +1496,42 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump says he is working on legislation to bring film, TV production back to US - Reuters
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump says he is working on legislation to bring film, TV production back to US
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMixwFBVV95cUxPZnBBSENzdjU0SFBzdGJyMTFwNVgtVU9vblZSYXF3VU5STHNsaHhTcnFTOTZMampXQnQzS2JIazQ3X3NOazNyWUJrcHZNbEk0bHBZZzlQUENHSmNiTF84ZDZTbE16bzNKM1dES09WQzA2OXlyUU9UXzNrbVVqU2tWTjhSY0MwMnV0ellkMHRMQ3licVZ0V1J6MkNDV1N4amxKN0lQNEp1YU9IVW5SUHR5cnNGSkNESWVvRTl5VHhXOXlHbzE3Tnlj?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Fox News Host Flouts Trump Demand After Truth Social Meltdown - The Daily Beast
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Fox News Host Flouts Trump Demand After Truth Social Meltdown
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMilgFBVV95cUxQWjBqd2xxSWVDNVQyNWszUWlQZUtlWThaVUR6TWYyYjVEb2JQVjlxamRQSk9pT0w2c0hlZUU2ZzM2VlRHNURQVk15M203NWk1NHBVcTZoRnhhbjZWMlB4b2VQWmJkRHJBdjVqQmpWelRycU5lU0ZNRHR6UnJkSzdTWlA3U2htTmJyZ3lWX3ZMQVc3Y2ZPZkE?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당 최고위원회의 - 서울뉴스통신
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당 최고위원회의
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE02aFNWS0poY2ZBUEdYR1FiM1BaS3d2aWNGNTUzTm9FeVYyUmgtUk5hV1p5NWs2Qkg5UXZvRjlJNHVIRlhocnFodnM4MFN3TWdJdXpWYnpGaUVhVW1xWmRaNlJXLVFVQ0RmeElF?oc=5)
+
+---
+
