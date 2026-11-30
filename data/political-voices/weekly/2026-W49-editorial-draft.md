@@ -2432,3 +2432,29 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** ′명청갈등′ 악화일로…＂김민석·정청래, 타협 안하면 파국＂ - KPI뉴스
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] ′명청갈등′ 악화일로…＂김민석·정청래, 타협 안하면 파국＂
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9uOHVNTVEyMWFlUHhPWkZCTksxZ3J2QzJFSkFjLURpcFdPSGhhRTd0c0dKTHI1cGtOYi1CbzUwVlVhZW9zS25zQ2F2ZDVXM2V2ZkVsRFphY9IBU0FVX3lxTE5KVkVra1BYR2JWbDVGZmZXSnFOMVhXd0JGNzAtaEM1ay1qeW0ydUoyY1ZyT3gzX3JvOGloOFZpaUNEWTFnSDNsZ0UtNzJiS3lIM2Jj?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** "정청래 1년 암걸리는 줄... 조국 책? 다 분리수거했다" #shorts #오마이tv - 오마이TV - OhmyNews
+
+- **수집일**: 2026-11-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] "정청래 1년 암걸리는 줄... 조국 책? 다 분리수거했다" #shorts #오마이tv
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMif0FVX3lxTE5IS0hCLXhteGlCVTVncWlGTjFGbThrc0VDeHVodWNDMnRmcXN4MC1paGdXdjVVMFpVZDdPS2sxRjQ4UGtWelhBdl96VzItemJvelRjSnByaXloYWRySFJ6U0JROTVFeWMwYlN6Slk2UEU5dmdDSVdQSzlWa3BmcG8?oc=5)
+
+---
+
