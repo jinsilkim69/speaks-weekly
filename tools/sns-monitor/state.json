@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-01T11:41:20.811Z",
+  "lastCheckedAt": "2026-12-01T11:51:25.656Z",
   "seenPostIds": {
-    "5e78d7f0ef785ec8b032c638e0597b75edac8c3fdab85774fb3ea99b1d38b58f": {
-      "seenAt": "2026-11-29T04:11:15.002Z",
-      "title": "조국혁신당, 조희대 대법원장 탄핵추진단 기자간담회 - www.gukjenews.com",
-      "targetName": "조국"
-    },
     "3511a17fce846dd3fde2b7e73753c0614e15d532f78ab7e94d16bdea02176f9f": {
       "seenAt": "2026-11-29T04:21:15.069Z",
       "title": "이재명 대통령, 마약범죄 전면전 선언…범정부 대응 강화 - 일간투데이",
@@ -2505,14 +2500,24 @@
       "seenAt": "2026-12-01T11:41:22.034Z",
       "title": "최민희 “김민석은 더 큰 징계 받아야”…정청래 “징계 앞에 평등해야” - KBS 뉴스",
       "targetName": "정청래"
+    },
+    "2b214bc0fd66f4e139b5eae0eaec927645addcaae0152f54100e76d66196745d": {
+      "seenAt": "2026-12-01T11:51:26.914Z",
+      "title": "경찰, ‘한동훈 자료유출 의혹’ 공소청 포렌식 장비 회수…수사 속도 - KBS 뉴스",
+      "targetName": "한동훈"
+    },
+    "7c9b83b917e754353f4c0b00df95dbeff1f8429ecaa2340a8df9555430999353": {
+      "seenAt": "2026-12-01T11:51:27.588Z",
+      "title": "최민희 “윤심원 가혹, 재심 신청”…정청래 “당대표 징계도 공정하게” - 서울경제",
+      "targetName": "정청래"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "129f181e84fabe3b3859874354dfdd66cd89cefd2692a7eaba97136db9ec450e",
-    "title": "최민희 “김민석은 더 큰 징계 받아야”…정청래 “징계 앞에 평등해야” - KBS 뉴스",
+    "postId": "7c9b83b917e754353f4c0b00df95dbeff1f8429ecaa2340a8df9555430999353",
+    "title": "최민희 “윤심원 가혹, 재심 신청”…정청래 “당대표 징계도 공정하게” - 서울경제",
     "bot": "jongsuk_pol_bot",
-    "runId": "46638794625",
-    "sentAt": "2026-12-01T11:41:21.464Z"
+    "runId": "46640393184",
+    "sentAt": "2026-12-01T11:51:27.238Z"
   }
 }
