@@ -4226,3 +4226,42 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** [단독] “‘조국 지지’ 이호철 전 민정수석 징계 부결” - 부산일보
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] “‘조국 지지’ 이호철 전 민정수석 징계 부결”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidEFVX3lxTE5qN3Y0Q0tHSDA1LXdnWTZCclpBM2Q0NmxNNnd5VTNkd0pkdEVwTy0zSTBXaS1xTVdzR0RERTBMTjl1dWNYM2dEdjFCYmp0cnVPd25saGVfSldqNE5Cc1RINFBRTTl5dlhndFVnYzhySUVmLWRk?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 국힘 원외 당협위원장 "한동훈 복당, 배신의 정치 되풀이" - 노컷뉴스
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 국힘 원외 당협위원장 "한동훈 복당, 배신의 정치 되풀이"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYkFVX3lxTE96eGp2eFpaUlV4VVpKcjJibmRJZUFZcEd3YmNNLVBJZldLUXoyNkxwWmpXUXc5Ni1NekdoV1B2SUVsUGVMNGxLNU9fTDlPNVFWaW5fUkxOTUhYSjQ2d1Z6d09n?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** "화해...?" 질문에 급 손 맞잡은 정성호-정청래 #shorts - 오마이TV - OhmyNews
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] "화해...?" 질문에 급 손 맞잡은 정성호-정청래 #shorts
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMif0FVX3lxTFBsX2MzaXlZSnRBY1JaeVhmMjlNeHhtb0l1MVNwWXZWbU9LeXhlWGJ6S21hdXdKWDk2RUwtdlpkUHRQTmFfQkt5dlc1am1NR1FRUGZSYjJ0RzlnSlNuVE1kandCNTdHN1V0ZDEyQVZZMi1Na2lqY2ZNMmdGVjFsT0E?oc=5)
+
+---
+

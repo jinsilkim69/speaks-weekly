@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-01T08:21:14.892Z",
+  "lastCheckedAt": "2026-12-01T08:31:22.976Z",
   "seenPostIds": {
-    "6b594b8a2b242af1e55c87e437c0c59d541de9c5537154d67bead758ccf31991": {
-      "seenAt": "2026-11-28T20:21:16.126Z",
-      "title": "‘李, 유죄 가능성’ 언급한 조국에 박지원 “자다가 봉창 때리네?” - www.edaily.co.kr",
-      "targetName": "조국"
-    },
-    "3450bc22a860c4b1e1a85e644b198fc13ab50a3b3c62bdf3a0faf1eb70d83b57": {
-      "seenAt": "2026-11-28T20:21:17.488Z",
-      "title": "Donald Trump says ‘Act of God’ destroyed D.C. golf course amid bitter court fight - Yahoo Sports",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "299d31531c9852dc0a636d77abbdcb7cb6685a9fba7b0971bbd2a52f81f5906a": {
-      "seenAt": "2026-11-28T20:31:15.027Z",
-      "title": "Trump calls flooded DC golf course an ‘Act of God’ in push for makeover - New York Post",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "6220fe6ca00689e8fad50f0420591980fa3db08beccdfe092f3e849064e73f58": {
       "seenAt": "2026-11-28T20:31:15.668Z",
       "title": "Trump calls flooded DC golf course an ‘act of God’ while pressuring judge for makeover - New York Post",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-01T08:21:17.487Z",
       "title": "이준석 “정치서 입 닫는 AI, 중국으로 충분…눈치 볼 이유 없다” - 헤럴드경제",
       "targetName": "이준석"
+    },
+    "8797c6814df5f16a4283ac60ed573afedb1c2449d369e8c0f19e764e19e64ee2": {
+      "seenAt": "2026-12-01T08:31:24.471Z",
+      "title": "[단독] “‘조국 지지’ 이호철 전 민정수석 징계 부결” - 부산일보",
+      "targetName": "조국"
+    },
+    "95e858366b59808928378515b5af5de80bd2de92ab285ed5b258760039496931": {
+      "seenAt": "2026-12-01T08:31:25.116Z",
+      "title": "국힘 원외 당협위원장 \"한동훈 복당, 배신의 정치 되풀이\" - 노컷뉴스",
+      "targetName": "한동훈"
+    },
+    "b247e7cd871462051d60e8b2fd16efd0798ed072c581b44c22659d779f3f4891": {
+      "seenAt": "2026-12-01T08:31:25.764Z",
+      "title": "\"화해...?\" 질문에 급 손 맞잡은 정성호-정청래 #shorts - 오마이TV - OhmyNews",
+      "targetName": "정청래"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "8797c6814df5f16a4283ac60ed573afedb1c2449d369e8c0f19e764e19e64ee2",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "[단독] “‘조국 지지’ 이호철 전 민정수석 징계 부결” - 부산일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5qN3Y0Q0tHSDA1LXdnWTZCclpBM2Q0NmxNNnd5VTNkd0pkdEVwTy0zSTBXaS1xTVdzR0RERTBMTjl1dWNYM2dEdjFCYmp0cnVPd25saGVfSldqNE5Cc1RINFBRTTl5dlhndFVnYzhySUVmLWRk?oc=5\" target=\"_blank\">[단독] “‘조국 지지’ 이호철 전 민정수석 징계 부결”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">부산일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qN3Y0Q0tHSDA1LXdnWTZCclpBM2Q0NmxNNnd5VTNkd0pkdEVwTy0zSTBXaS1xTVdzR0RERTBMTjl1dWNYM2dEdjFCYmp0cnVPd25saGVfSldqNE5Cc1RINFBRTTl5dlhndFVnYzhySUVmLWRk?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 07:49:59 GMT",
-        "source": "부산일보",
-        "ageHours": 0.4
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "95e858366b59808928378515b5af5de80bd2de92ab285ed5b258760039496931",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "국힘 원외 당협위원장 \"한동훈 복당, 배신의 정치 되풀이\" - 노컷뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE96eGp2eFpaUlV4VVpKcjJibmRJZUFZcEd3YmNNLVBJZldLUXoyNkxwWmpXUXc5Ni1NekdoV1B2SUVsUGVMNGxLNU9fTDlPNVFWaW5fUkxOTUhYSjQ2d1Z6d09n?oc=5\" target=\"_blank\">국힘 원외 당협위원장 \"한동훈 복당, 배신의 정치 되풀이\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">노컷뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE96eGp2eFpaUlV4VVpKcjJibmRJZUFZcEd3YmNNLVBJZldLUXoyNkxwWmpXUXc5Ni1NekdoV1B2SUVsUGVMNGxLNU9fTDlPNVFWaW5fUkxOTUhYSjQ2d1Z6d09n?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 00:59:10 GMT",
-        "source": "노컷뉴스",
-        "ageHours": 7.4
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "b247e7cd871462051d60e8b2fd16efd0798ed072c581b44c22659d779f3f4891",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "\"화해...?\" 질문에 급 손 맞잡은 정성호-정청래 #shorts - 오마이TV - OhmyNews",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBsX2MzaXlZSnRBY1JaeVhmMjlNeHhtb0l1MVNwWXZWbU9LeXhlWGJ6S21hdXdKWDk2RUwtdlpkUHRQTmFfQkt5dlc1am1NR1FRUGZSYjJ0RzlnSlNuVE1kandCNTdHN1V0ZDEyQVZZMi1Na2lqY2ZNMmdGVjFsT0E?oc=5\" target=\"_blank\">\"화해...?\" 질문에 급 손 맞잡은 정성호-정청래 #shorts - 오마이TV</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OhmyNews</font>",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsX2MzaXlZSnRBY1JaeVhmMjlNeHhtb0l1MVNwWXZWbU9LeXhlWGJ6S21hdXdKWDk2RUwtdlpkUHRQTmFfQkt5dlc1am1NR1FRUGZSYjJ0RzlnSlNuVE1kandCNTdHN1V0ZDEyQVZZMi1Na2lqY2ZNMmdGVjFsT0E?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 07:35:36 GMT",
-        "source": "OhmyNews",
-        "ageHours": 0.8
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "1c7bd6aab8e0c81b2ca4823194fd490314c63951ab7d5b0e3e65d44391b0c908",
@@ -2581,13 +2533,29 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "67f6f52a2e242b19ac7ec8fa4eae672e107634de06fc5cb628b6c5c0b7ac2e15",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "김민석, ‘초과세수 국민배당’ 비판에 “추가 정책수단 없는지 충분히 토론” - 굿모닝경제",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBLYWFpR3pKTkFFSFN3WFowRDRfclJVaXRVSUdZakxuc3lRbl8wU2tBMllQRUozZ1dWV3gwem0yZVV5a3ZQV3QxVk9GaFJPZmQwNndPVHZMU2w3RlVCUUp3RG1tTkU3YUY5VVdkMg?oc=5\" target=\"_blank\">김민석, ‘초과세수 국민배당’ 비판에 “추가 정책수단 없는지 충분히 토론”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">굿모닝경제</font>",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLYWFpR3pKTkFFSFN3WFowRDRfclJVaXRVSUdZakxuc3lRbl8wU2tBMllQRUozZ1dWV3gwem0yZVV5a3ZQV3QxVk9GaFJPZmQwNndPVHZMU2w3RlVCUUp3RG1tTkU3YUY5VVdkMg?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 03:11:38 GMT",
+        "source": "굿모닝경제",
+        "ageHours": 5.3
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "6d1ca7ce727905fc865bd047bc08a9ca6dc0bb80ba21cbaaaf3f4d1ecace643a",
-    "title": "이준석 “정치서 입 닫는 AI, 중국으로 충분…눈치 볼 이유 없다” - 헤럴드경제",
+    "postId": "b247e7cd871462051d60e8b2fd16efd0798ed072c581b44c22659d779f3f4891",
+    "title": "\"화해...?\" 질문에 급 손 맞잡은 정성호-정청래 #shorts - 오마이TV - OhmyNews",
     "bot": "jongsuk_pol_bot",
-    "runId": "46606117516",
-    "sentAt": "2026-12-01T08:21:17.087Z"
+    "runId": "46607651959",
+    "sentAt": "2026-12-01T08:31:25.441Z"
   }
 }
