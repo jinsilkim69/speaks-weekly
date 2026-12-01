@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-01T23:01:18.071Z",
+  "lastCheckedAt": "2026-12-01T23:11:14.442Z",
   "seenPostIds": {
-    "6e35cc3d3cf051036b74fff55fc059920a72ff774844c44ff6bea05a59bb0cc0": {
-      "seenAt": "2026-11-29T08:01:15.344Z",
-      "title": "[포토] 조국혁신당 창당 1,000일, 인사말하는 조국 전 대표 - 뉴데일리",
-      "targetName": "조국"
-    },
     "180d7cb5b3a89caa972052aee8d9053b84576b2cb58850a8deddbe40b3a93fac": {
       "seenAt": "2026-11-29T08:11:13.360Z",
       "title": "조국혁신당 “조희대는 법복귀족의 민주공화국 침탈, 엘리트 법관의 정권 찬탈 시도한 것” 맹비난 [현장영상] - 채널A",
@@ -2505,14 +2500,29 @@
       "seenAt": "2026-12-01T23:01:19.473Z",
       "title": "송영길, 유시민 '민주당 망해 간다' 발언에 \"틀렸다, 바로서는 길\" - 뉴스1",
       "targetName": "송영길"
+    },
+    "aec32aa594e667cca10dae4642915195ab7bbc3ff7e3365902cc7c2616b82dbc": {
+      "seenAt": "2026-12-01T23:11:15.483Z",
+      "title": "최민희 “김민석은 더 큰 징계 받아야”…정청래 “징계 앞에 평등해야” - KBS 뉴스",
+      "targetName": "김민석"
+    },
+    "f887d98f794b6bb15c060b8d0af349af6025f426bf6ad4dfe4cab7a673b5d2dd": {
+      "seenAt": "2026-12-01T23:11:16.089Z",
+      "title": "'He Deserves It': Trump Celebrates Chuck Schumer Winning Majority Leader Vote a Week After Bashing Him on Truth Social - Yahoo",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "509715f72b367e1250708335738425688e20f96173b8f52c530caaa058507be7": {
+      "seenAt": "2026-12-01T23:11:16.680Z",
+      "title": "Trump Media Repays $883.5M Debt Ahead Of TAE Merger - Forbes Middle East",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "8cc1fa602d1729b1ced3af5d8c68beca95cbf03b13a43b5e6b6c98bf65bd908e",
-    "title": "송영길, 유시민 '민주당 망해 간다' 발언에 \"틀렸다, 바로서는 길\" - 뉴스1",
+    "postId": "509715f72b367e1250708335738425688e20f96173b8f52c530caaa058507be7",
+    "title": "Trump Media Repays $883.5M Debt Ahead Of TAE Merger - Forbes Middle East",
     "bot": "jongsuk_pol_bot",
-    "runId": "46765641101",
-    "sentAt": "2026-12-01T23:01:18.811Z"
+    "runId": "46767266504",
+    "sentAt": "2026-12-01T23:11:16.384Z"
   }
 }

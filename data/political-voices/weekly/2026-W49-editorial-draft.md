@@ -5409,3 +5409,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 최민희 “김민석은 더 큰 징계 받아야”…정청래 “징계 앞에 평등해야” - KBS 뉴스
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 최민희 “김민석은 더 큰 징계 받아야”…정청래 “징계 앞에 평등해야”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE40ZEFQNnphcDBCRmw0ektUSzRCVU5zdTFyREFWVXRGZjhVSEpPSktRdXZEQzBMUzh0b0dmZXk4TU9OMTUzZEt1Rkx3dlJ5WElNN3d2Z2hVSWViUE0?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** 'He Deserves It': Trump Celebrates Chuck Schumer Winning Majority Leader Vote a Week After Bashing Him on Truth Social - Yahoo
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 'He Deserves It': Trump Celebrates Chuck Schumer Winning Majority Leader Vote a Week After Bashing Him on Truth Social
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMikgFBVV95cUxPZVRHRm9CZDVLVm1TSEF4WTJRYlBQM3NHay1DNlV4MTc2Xy1QR09OWXM0UVlIWGJQMzJBR2pzaDktSUJsUVNZd0ttUzlJWDlpQW92MFJqTWRFOUN5UE1rZUU2bjk2akowb0EwVEx5T0lGU2doNFY2M0RsSUx6NFF0MUxJd3pFc2l0N0s0THVoOGN4UQ?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump Media Repays $883.5M Debt Ahead Of TAE Merger - Forbes Middle East
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump Media Repays $883.5M Debt Ahead Of TAE Merger
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbWZtdkhLWGdPZUdwM3lWWXVtcDN0T3ZHN3J0SDdTS2dTWlVOeThoaTFfR1NBN2xPRkZMODJ5eDlCdVhWZS03TnRXM3ZPM0pqRElLLUxBNHFabGZTTEFLR2hjTTFKSmdycXMzeWJzZy1Qc0lzdjBwbmdKUlo0cFMwT2ZLTngxMDJaLVhELXpTTnJVVDVTYkkwT1Y3TGJKSFZsV1hscTRDb3Y2QzFmYlBfTld3MWJkNmhnTGxMYkN5X2RFd0ZfVDBueFYwdER1cFNSMnBDQ2xCdVRUbTBuM0h1eTlOU1c0UUFXelltTU1rLUg?oc=5)
+
+---
+
