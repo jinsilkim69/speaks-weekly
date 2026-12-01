@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-01T08:41:26.277Z",
+  "lastCheckedAt": "2026-12-01T08:51:15.750Z",
   "seenPostIds": {
-    "392b14d83903cb61e69053cb2b64bdc7a30aa9f8cb8c01120070ff98a9b1bc6e": {
-      "seenAt": "2026-11-28T21:51:18.499Z",
-      "title": "Trump says SEC’s Atkins will make the use of the term ‘SI’ mandatory - The Hill",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "c3ba36635743ab4445728fac0a2cf05b2c6ff80e5fc60830c8e0aa2b11273ca8": {
-      "seenAt": "2026-11-28T22:11:18.567Z",
-      "title": "조국혁신당 서왕진 의원, 김병내 전남광주 남구청장 만나 지방재정 위기 대응 논의 - 브레이크뉴스",
-      "targetName": "조국"
-    },
-    "f0dc7b33357d0b5e230dad926d8f29a9be2248efc2bd46bf211d50a5120a4ca5": {
-      "seenAt": "2026-11-28T22:21:22.124Z",
-      "title": "`김승원 자료` 한동훈에 불법유출 의혹 법무부·공소청 압수수색..경찰 출처 밝히나 - 국민뉴스",
-      "targetName": "한동훈"
-    },
     "9d02ee2113bfba12685ac5e9469ba988ba5578b26a7c8d49eba935b736208789": {
       "seenAt": "2026-11-28T22:31:14.998Z",
       "title": "한동훈, '공익제보자 색출' 반발…경찰, 법무부 등 압수수색 - 국제뉴스",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-01T08:41:29.721Z",
       "title": "이재명 대통령, ‘2026 기부·나눔단체 초청행사’ 기부·봉사단체 관계자들 격려 - 정경시사 FOCUS",
       "targetName": "이재명"
+    },
+    "9f93dc964d29a2101f760d3611b7d328272389c842d9d619396096083eeba6aa": {
+      "seenAt": "2026-12-01T08:51:17.032Z",
+      "title": "‘대권’ 오세훈 18.2% 한동훈 14.8% 장동혁 13.2%…‘尹 내란 아님’에선 吳 30%대 선두 - www.dt.co.kr",
+      "targetName": "한동훈"
+    },
+    "ef752900ac949d0c8dabe08e5855981fbf074f22372287ff24746ee2a5cb13a5": {
+      "seenAt": "2026-12-01T08:51:17.865Z",
+      "title": "'징계 파동' 속 국민의힘 의총...한동훈 가처분 신청 파장은? [이슈톺] - YTN",
+      "targetName": "한동훈"
+    },
+    "f43637e835792b31deea0295bd221dee1e99b326f517a5190e40119355aea9c0": {
+      "seenAt": "2026-12-01T08:51:18.593Z",
+      "title": "정청래 \"최민희 징계 부당\" 카메라 앞 공개 엄호 #shorts - 오마이TV - OhmyNews",
+      "targetName": "정청래"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "9f93dc964d29a2101f760d3611b7d328272389c842d9d619396096083eeba6aa",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "‘대권’ 오세훈 18.2% 한동훈 14.8% 장동혁 13.2%…‘尹 내란 아님’에선 吳 30%대 선두 - www.dt.co.kr",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE9lRlJpWWFSa3RRS0dtOGsybG53ci10V09ORjdIX3NqZkhPa0ExQmVfUzBnYTNqbEJJb3psN3J2WGRKYl9KcWNvalZCNWJiUQ?oc=5\" target=\"_blank\">‘대권’ 오세훈 18.2% 한동훈 14.8% 장동혁 13.2%…‘尹 내란 아님’에선 吳 30%대 선두</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.dt.co.kr</font>",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9lRlJpWWFSa3RRS0dtOGsybG53ci10V09ORjdIX3NqZkhPa0ExQmVfUzBnYTNqbEJJb3psN3J2WGRKYl9KcWNvalZCNWJiUQ?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 04:35:59 GMT",
-        "source": "www.dt.co.kr",
-        "ageHours": 4.1
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "ef752900ac949d0c8dabe08e5855981fbf074f22372287ff24746ee2a5cb13a5",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "'징계 파동' 속 국민의힘 의총...한동훈 가처분 신청 파장은? [이슈톺] - YTN",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NR2k1MVI3amhVUnltNjdoN3daaTNDdG9XMkRpdk1acWRpajFzbEFpZ1pzYmVwX3ZYdjNWdTlnTjlpZEVFbUxCaWt2NlFjQnAtMEhyWkFHSGU1XzdQc0E?oc=5\" target=\"_blank\">'징계 파동' 속 국민의힘 의총...한동훈 가처분 신청 파장은? [이슈톺]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">YTN</font>",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NR2k1MVI3amhVUnltNjdoN3daaTNDdG9XMkRpdk1acWRpajFzbEFpZ1pzYmVwX3ZYdjNWdTlnTjlpZEVFbUxCaWt2NlFjQnAtMEhyWkFHSGU1XzdQc0E?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 04:14:00 GMT",
-        "source": "YTN",
-        "ageHours": 4.5
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "f43637e835792b31deea0295bd221dee1e99b326f517a5190e40119355aea9c0",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "정청래 \"최민희 징계 부당\" 카메라 앞 공개 엄호 #shorts - 오마이TV - OhmyNews",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9wb0dXVGNvdU1OWkx2Z0JsVkNGSXdjcGc4UUZuWG9HLWdXbVBJc2FNRHlsbXJyTW1nLXh4cVozRDFwRGp4TzJDbU5QUzRUVGh2OWtJa1JlQkQ0Ui1ITDdraUZBT3ZKenB3MHNrTHBqVTR5c1pEWXFwX29DZVY0TEE?oc=5\" target=\"_blank\">정청래 \"최민희 징계 부당\" 카메라 앞 공개 엄호 #shorts - 오마이TV</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OhmyNews</font>",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wb0dXVGNvdU1OWkx2Z0JsVkNGSXdjcGc4UUZuWG9HLWdXbVBJc2FNRHlsbXJyTW1nLXh4cVozRDFwRGp4TzJDbU5QUzRUVGh2OWtJa1JlQkQ0Ui1ITDdraUZBT3ZKenB3MHNrTHBqVTR5c1pEWXFwX29DZVY0TEE?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 07:35:36 GMT",
-        "source": "OhmyNews",
-        "ageHours": 1.1
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "4265c89a1b6fb717430e78f0a04ed3b627a2e99bde951e20297ff5e29ddcda04",
@@ -2581,13 +2533,45 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "7902e82cf870064333bb4156a5b22e642f5e93d15fa2b1b050f22779ad118520",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "김민석, '국민배당' 거듭 제기‥\"반도체 초과세수에 국민 기여\" - MBC 뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE5YcmlKMlQtQnpYZGtUaUNnY0FpUFl1dEUwY25aaHNvV3lBYkM0TGdvQ085NGlTUDRZMmJfa19UblJ1b2FYaE1EWklyWkZnWHdEUkc5NnhOZHN5R3pKTkwxTUJmZ2dabFdZazN4UnVDZnVDcGd0U2o1LdIBeEFVX3lxTE5YcmlKMlQtQnpYZGtUaUNnY0FpUFl1dEUwY25aaHNvV3lBYkM0TGdvQ085NGlTUDRZMmJfa19UblJ1b2FYaE1EWklyWkZnWHdEUkc5NnhOZHN5R3pKTkwxTUJmZ2dabFdZazN4UnVDZnVDcGd0U2o1LQ?oc=5\" target=\"_blank\">김민석, '국민배당' 거듭 제기‥\"반도체 초과세수에 국민 기여\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MBC 뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5YcmlKMlQtQnpYZGtUaUNnY0FpUFl1dEUwY25aaHNvV3lBYkM0TGdvQ085NGlTUDRZMmJfa19UblJ1b2FYaE1EWklyWkZnWHdEUkc5NnhOZHN5R3pKTkwxTUJmZ2dabFdZazN4UnVDZnVDcGd0U2o1LdIBeEFVX3lxTE5YcmlKMlQtQnpYZGtUaUNnY0FpUFl1dEUwY25aaHNvV3lBYkM0TGdvQ085NGlTUDRZMmJfa19UblJ1b2FYaE1EWklyWkZnWHdEUkc5NnhOZHN5R3pKTkwxTUJmZ2dabFdZazN4UnVDZnVDcGd0U2o1LQ?oc=5",
+        "pubDate": "Mon, 30 Nov 2026 23:40:32 GMT",
+        "source": "MBC 뉴스",
+        "ageHours": 9.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "111cf74281e59ac298839b7f78b573abf6e5125597b2681e58cc3e0a8b203102",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "정청래 \"최민희 중징계 부당하고 과도…당대표 문제도 공정하게 처리돼야\" - 뉴시스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE43V1UzNDdHa053Q3FmdS1WSmhJdVllWTRTMUkzZmtmNVR1VlFEUGFoTWFiSm5HYmlranYxTEhCeDVhNTBabzhIVVdtcXlGQTZ3QXZycWFESWlNeWgyVllVUXhvRmFzWEY5Vm5iZGptOWdrTWhOS1hILdIBeEFVX3lxTE43V1UzNDdHa053Q3FmdS1WSmhJdVllWTRTMUkzZmtmNVR1VlFEUGFoTWFiSm5HYmlranYxTEhCeDVhNTBabzhIVVdtcXlGQTZ3QXZycWFESWlNeWgyVllVUXhvRmFzWEY5Vm5iZGptOWdrTWhOS1hILQ?oc=5\" target=\"_blank\">정청래 \"최민희 중징계 부당하고 과도…당대표 문제도 공정하게 처리돼야\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴시스</font>",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE43V1UzNDdHa053Q3FmdS1WSmhJdVllWTRTMUkzZmtmNVR1VlFEUGFoTWFiSm5HYmlranYxTEhCeDVhNTBabzhIVVdtcXlGQTZ3QXZycWFESWlNeWgyVllVUXhvRmFzWEY5Vm5iZGptOWdrTWhOS1hILdIBeEFVX3lxTE43V1UzNDdHa053Q3FmdS1WSmhJdVllWTRTMUkzZmtmNVR1VlFEUGFoTWFiSm5HYmlranYxTEhCeDVhNTBabzhIVVdtcXlGQTZ3QXZycWFESWlNeWgyVllVUXhvRmFzWEY5Vm5iZGptOWdrTWhOS1hILQ?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 07:06:53 GMT",
+        "source": "뉴시스",
+        "ageHours": 1.7
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "25c6bc2f023d4c25846f503edda1f11700efc9832f9f197e26d76006ca8ded25",
-    "title": "이재명 대통령, ‘2026 기부·나눔단체 초청행사’ 기부·봉사단체 관계자들 격려 - 정경시사 FOCUS",
+    "postId": "f43637e835792b31deea0295bd221dee1e99b326f517a5190e40119355aea9c0",
+    "title": "정청래 \"최민희 징계 부당\" 카메라 앞 공개 엄호 #shorts - 오마이TV - OhmyNews",
     "bot": "jongsuk_pol_bot",
-    "runId": "46609174048",
-    "sentAt": "2026-12-01T08:41:29.311Z"
+    "runId": "46610733139",
+    "sentAt": "2026-12-01T08:51:18.236Z"
   }
 }

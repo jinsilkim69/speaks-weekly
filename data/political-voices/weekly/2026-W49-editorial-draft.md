@@ -4304,3 +4304,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** ‘대권’ 오세훈 18.2% 한동훈 14.8% 장동혁 13.2%…‘尹 내란 아님’에선 吳 30%대 선두 - www.dt.co.kr
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] ‘대권’ 오세훈 18.2% 한동훈 14.8% 장동혁 13.2%…‘尹 내란 아님’에선 吳 30%대 선두
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9lRlJpWWFSa3RRS0dtOGsybG53ci10V09ORjdIX3NqZkhPa0ExQmVfUzBnYTNqbEJJb3psN3J2WGRKYl9KcWNvalZCNWJiUQ?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** '징계 파동' 속 국민의힘 의총...한동훈 가처분 신청 파장은? [이슈톺] - YTN
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '징계 파동' 속 국민의힘 의총...한동훈 가처분 신청 파장은?
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NR2k1MVI3amhVUnltNjdoN3daaTNDdG9XMkRpdk1acWRpajFzbEFpZ1pzYmVwX3ZYdjNWdTlnTjlpZEVFbUxCaWt2NlFjQnAtMEhyWkFHSGU1XzdQc0E?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 "최민희 징계 부당" 카메라 앞 공개 엄호 #shorts - 오마이TV - OhmyNews
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 "최민희 징계 부당" 카메라 앞 공개 엄호 #shorts
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMif0FVX3lxTE9wb0dXVGNvdU1OWkx2Z0JsVkNGSXdjcGc4UUZuWG9HLWdXbVBJc2FNRHlsbXJyTW1nLXh4cVozRDFwRGp4TzJDbU5QUzRUVGh2OWtJa1JlQkQ0Ui1ITDdraUZBT3ZKenB3MHNrTHBqVTR5c1pEWXFwX29DZVY0TEE?oc=5)
+
+---
+
