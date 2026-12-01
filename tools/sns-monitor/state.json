@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-01T04:51:18.033Z",
+  "lastCheckedAt": "2026-12-01T05:01:14.399Z",
   "seenPostIds": {
-    "fb7f3ed3e10b39b2138773e8562df788da5a0a84ebd36910e057c667d15e4b6e": {
-      "seenAt": "2026-11-28T08:21:13.949Z",
-      "title": "민주당, 한동훈에 \"수사기밀 유출 의혹 물타기 중단하고 수사받아야\" - 대전일보",
-      "targetName": "한동훈"
-    },
-    "c4ba0732fc47bed6a0ec2dcadbdcd8fcee7dfd15dbd3e03d20ab628b093e5af4": {
-      "seenAt": "2026-11-28T08:21:14.563Z",
-      "title": "이성윤, 최민희 ‘당원권 2년’에 반발…“김민석 징계는 왜 이제야 심사하나 - https://www.newscenterkorea.com/",
-      "targetName": "김민석"
-    },
-    "f030138fdb3745d9ba9d5a47a29eb802934d5a26b2bbf9883b4c97fee6149920": {
-      "seenAt": "2026-11-28T09:21:16.550Z",
-      "title": "민주당, 한동훈에 \"수사기밀 유출 의혹 물타기 중단하고 수사받아야\" | - 대전일보",
-      "targetName": "한동훈"
-    },
     "8991f968d49ceb45b9ceb8f59da841aad2f27e8798614f73734309620c523265": {
       "seenAt": "2026-11-28T09:31:20.036Z",
       "title": "이재명 대통령, 강원 동해 AI데이터센터 착공식 참석…\"아시아 최대 인프라\" - 서울파이낸스",
@@ -2515,14 +2500,19 @@
       "seenAt": "2026-12-01T04:51:20.759Z",
       "title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC - CoinDesk",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "64049293579dc2d4f60175234038b29c684eb43248c67a68bb451cb42a0de59a": {
+      "seenAt": "2026-12-01T05:01:15.712Z",
+      "title": "'조국 지지' 이호철 전 민정수석 \"나도 중징계하라\"…혁신당 \"보복 정치 멈춰야\" - 폴리뉴스 Polinews",
+      "targetName": "조국"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "ffb9822c9bfb5ea0638dd6b2fde2378424b61c77b31f5d7b6443778466ed788e",
-    "title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC - CoinDesk",
+    "postId": "64049293579dc2d4f60175234038b29c684eb43248c67a68bb451cb42a0de59a",
+    "title": "'조국 지지' 이호철 전 민정수석 \"나도 중징계하라\"…혁신당 \"보복 정치 멈춰야\" - 폴리뉴스 Polinews",
     "bot": "jongsuk_pol_bot",
-    "runId": "46578694861",
-    "sentAt": "2026-12-01T04:51:20.413Z"
+    "runId": "46579889124",
+    "sentAt": "2026-12-01T05:01:15.126Z"
   }
 }
