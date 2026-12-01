@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-01T15:21:25.824Z",
+  "lastCheckedAt": "2026-12-01T15:31:17.019Z",
   "seenPostIds": {
-    "46f1aebb3fb530b6e840e4c0744f281b7238321faca6d7d32359dbbfc49c0049": {
-      "seenAt": "2026-11-29T06:11:17.501Z",
-      "title": "양양군, 접경지역 신규 지정 총력…이재명 대통령에게 건의 - 연합뉴스",
-      "targetName": "이재명"
-    },
-    "32428b4bfbdbe8d3e692d12bdec7815a9626f7016fee1afba53eedd5b80e10f8": {
-      "seenAt": "2026-11-29T06:21:14.478Z",
-      "title": "Trump Media & Technology Group | Truth Social, DJT, History, & TAE - Britannica",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "3d000947270da1bb8e16b9684abd0db1074d1acc9d0b436fb82b0cfec1f20027": {
       "seenAt": "2026-11-29T06:21:15.156Z",
       "title": "[속보] 한동훈 \"조작 제명 바로잡겠다‥법원에 가처분 신청\" - MBC 뉴스",
@@ -2510,14 +2500,19 @@
       "seenAt": "2026-12-01T15:21:28.037Z",
       "title": "Trump Media Rises 9% After Retiring $883.5 Million in Notes Ahead of TAE Merger Vote; Rumble Gains 4%, Meta Holds Steady - 24/7 Wall St.",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "62bc58e48b4e6d9b2ed3d4167bca0833bddd97e098ec7ace84665f0b21dae228": {
+      "seenAt": "2026-12-01T15:31:18.270Z",
+      "title": "[고정애의 시시각각] 한동훈, 지고도 이기는 길 아나 - 중앙일보",
+      "targetName": "한동훈"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "0bb0ed9826d1aba2076d37e096d0a8da187b75748c9cc15283c515f5118eaf18",
-    "title": "Trump Media Rises 9% After Retiring $883.5 Million in Notes Ahead of TAE Merger Vote; Rumble Gains 4%, Meta Holds Steady - 24/7 Wall St.",
+    "postId": "62bc58e48b4e6d9b2ed3d4167bca0833bddd97e098ec7ace84665f0b21dae228",
+    "title": "[고정애의 시시각각] 한동훈, 지고도 이기는 길 아나 - 중앙일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "46678005753",
-    "sentAt": "2026-12-01T15:21:27.695Z"
+    "runId": "46680005380",
+    "sentAt": "2026-12-01T15:31:17.687Z"
   }
 }
