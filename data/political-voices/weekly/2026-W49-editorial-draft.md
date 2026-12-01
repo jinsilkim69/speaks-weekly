@@ -3771,3 +3771,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 최민희 "재심 신청했다, 너무 가혹"..."김민석은 더 큰 징계 받아야" - JTBC
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 최민희 "재심 신청했다, 너무 가혹"..."김민석은 더 큰 징계 받아야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fNTJrSzV5Y0V0NGV1NUpVNWE4Z2w5eWVDWFZGa0xqTkJ4ejFVNGxNNFkxakhyY21KZm1ONWxuRVVsYk5DZnFsOTJHU1hZcDNra3BhZw?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 의원총회 참석하는 정청래 의원 - 뉴스핌
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 의원총회 참석하는 정청래 의원
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GSWc5cFpEMHo0d0ZiOTNPYUZXOGJOSmlMRUJVVDNLak9CM21UUXh2WEcyN05KcWZlZzRsWkxmdEplUl9DNzRBcTktcHB2dGdFcktlQTJUa1F6dVhq?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 민주당, 참여정부 민정수석 이호철 윤리심판원 회부...조국혁신당 반발 - 굿모닝충청
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 민주당, 참여정부 민정수석 이호철 윤리심판원 회부...조국혁신당 반발
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMickFVX3lxTFBJbGQxalFveFYwV1dlU0xYRngwUHl2OEJIZGJFV0l2VFpyX1ZqR291dmN6enlocjMwbWU4RlFpSFlRSFhJS19ldHM1NlNJZS10OGFMNUtFOWlzLXdia2FDeE1oZlZadUhkSXkwRVJyd1RoUQ?oc=5)
+
+---
+

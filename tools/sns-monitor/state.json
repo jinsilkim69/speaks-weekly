@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-01T06:21:17.596Z",
+  "lastCheckedAt": "2026-12-01T06:31:21.206Z",
   "seenPostIds": {
-    "f1a4a7fa62b9782a51fa0118eb5fe1b9f56b38c50797e301a0de1ec91c6fa055": {
-      "seenAt": "2026-11-28T11:21:13.707Z",
-      "title": "김민석, 최민희 당원권 정지 2년 중징계에 \"특별히 드릴 말씀 없어\" - 뉴시스",
-      "targetName": "김민석"
-    },
-    "bb462ca262560d099a7bf4ff7c29297f7e100531ef49d593134d7271984b9ee7": {
-      "seenAt": "2026-11-28T11:21:14.306Z",
-      "title": "최민희 중징계 후폭풍⋯김민석 \"특별히 드릴 말 없다\" - 아이뉴스24",
-      "targetName": "김민석"
-    },
-    "30ec9f0257a87b30e372d250831ab19974b81bbcc68588b054155e2c1f440bcf": {
-      "seenAt": "2026-11-28T11:31:14.314Z",
-      "title": "김민석, 최민희 중징계에 \"드릴 말 없다\"‥친청계 반발 계속 - MBC 뉴스",
-      "targetName": "김민석"
-    },
     "6ca55f0c933fa30575f0e01da3d71fc14dfe7ce588cdb2dd8b62ed38d3ebebea": {
       "seenAt": "2026-11-28T11:41:15.906Z",
       "title": "'최민희 중징계'에 친청계 극한반발...정청래 \"\"징계 앞에 당대표도 예외 아냐\" - 싱글리스트",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-01T06:21:20.455Z",
       "title": "[KBS 열린토론] 강전애 “한동훈 가처분? 인용될 가능성 적어” - KBS 뉴스",
       "targetName": "한동훈"
+    },
+    "8c775decae9f966028546397463ffddbd406437a8367b71a5fa2765066a71613": {
+      "seenAt": "2026-12-01T06:31:23.122Z",
+      "title": "최민희 \"재심 신청했다, 너무 가혹\"...\"김민석은 더 큰 징계 받아야\" - JTBC",
+      "targetName": "김민석"
+    },
+    "b501561f3dbf795d0bf490e3dbd61b8bac6d53c55ac5ec092ef9c6eb5b52ce88": {
+      "seenAt": "2026-12-01T06:31:23.935Z",
+      "title": "의원총회 참석하는 정청래 의원 - 뉴스핌",
+      "targetName": "정청래"
+    },
+    "9f85d6aaa270ea5ed74c1078755f30d5eb5b8c35122e8ec9b1ffd4c4694ac36c": {
+      "seenAt": "2026-12-01T06:31:24.792Z",
+      "title": "민주당, 참여정부 민정수석 이호철 윤리심판원 회부...조국혁신당 반발 - 굿모닝충청",
+      "targetName": "조국"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "8c775decae9f966028546397463ffddbd406437a8367b71a5fa2765066a71613",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "최민희 \"재심 신청했다, 너무 가혹\"...\"김민석은 더 큰 징계 받아야\" - JTBC",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fNTJrSzV5Y0V0NGV1NUpVNWE4Z2w5eWVDWFZGa0xqTkJ4ejFVNGxNNFkxakhyY21KZm1ONWxuRVVsYk5DZnFsOTJHU1hZcDNra3BhZw?oc=5\" target=\"_blank\">최민희 \"재심 신청했다, 너무 가혹\"...\"김민석은 더 큰 징계 받아야\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">JTBC</font>",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fNTJrSzV5Y0V0NGV1NUpVNWE4Z2w5eWVDWFZGa0xqTkJ4ejFVNGxNNFkxakhyY21KZm1ONWxuRVVsYk5DZnFsOTJHU1hZcDNra3BhZw?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 02:43:00 GMT",
-        "source": "JTBC",
-        "ageHours": 3.5
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "b501561f3dbf795d0bf490e3dbd61b8bac6d53c55ac5ec092ef9c6eb5b52ce88",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "의원총회 참석하는 정청래 의원 - 뉴스핌",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GSWc5cFpEMHo0d0ZiOTNPYUZXOGJOSmlMRUJVVDNLak9CM21UUXh2WEcyN05KcWZlZzRsWkxmdEplUl9DNzRBcTktcHB2dGdFcktlQTJUa1F6dVhq?oc=5\" target=\"_blank\">의원총회 참석하는 정청래 의원</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스핌</font>",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GSWc5cFpEMHo0d0ZiOTNPYUZXOGJOSmlMRUJVVDNLak9CM21UUXh2WEcyN05KcWZlZzRsWkxmdEplUl9DNzRBcTktcHB2dGdFcktlQTJUa1F6dVhq?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 05:47:00 GMT",
-        "source": "뉴스핌",
-        "ageHours": 0.4
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "9f85d6aaa270ea5ed74c1078755f30d5eb5b8c35122e8ec9b1ffd4c4694ac36c",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "민주당, 참여정부 민정수석 이호철 윤리심판원 회부...조국혁신당 반발 - 굿모닝충청",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBJbGQxalFveFYwV1dlU0xYRngwUHl2OEJIZGJFV0l2VFpyX1ZqR291dmN6enlocjMwbWU4RlFpSFlRSFhJS19ldHM1NlNJZS10OGFMNUtFOWlzLXdia2FDeE1oZlZadUhkSXkwRVJyd1RoUQ?oc=5\" target=\"_blank\">민주당, 참여정부 민정수석 이호철 윤리심판원 회부...조국혁신당 반발</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">굿모닝충청</font>",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJbGQxalFveFYwV1dlU0xYRngwUHl2OEJIZGJFV0l2VFpyX1ZqR291dmN6enlocjMwbWU4RlFpSFlRSFhJS19ldHM1NlNJZS10OGFMNUtFOWlzLXdia2FDeE1oZlZadUhkSXkwRVJyd1RoUQ?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 05:54:43 GMT",
-        "source": "굿모닝충청",
-        "ageHours": 0.3
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "1051b1d6b7c06fdfa4b67c40b64b2118d3ff63b0a5b2ed5850ffd816ac5d6319",
@@ -2597,13 +2549,77 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "7e36b0e5d4f6bba690357c986a3819e319f74502bf91d4d1e46fd0208f5faa64",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈이 돌아온다? 당내 ‘반감의 벽’ 해결이 숙제 - 국민일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE83WU1XM256VDZyUEhGZVBfNEhWUE9UdnRpZC1xLVdGRS1ZRzdsMm1iRThFUThWRVJCb2JLSWkzZ2p5WEdzQ3pPZmoxM3U5dnFWM01Da1lDXzI?oc=5\" target=\"_blank\">한동훈이 돌아온다? 당내 ‘반감의 벽’ 해결이 숙제</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">국민일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83WU1XM256VDZyUEhGZVBfNEhWUE9UdnRpZC1xLVdGRS1ZRzdsMm1iRThFUThWRVJCb2JLSWkzZ2p5WEdzQ3pPZmoxM3U5dnFWM01Da1lDXzI?oc=5",
+        "pubDate": "Mon, 30 Nov 2026 14:10:00 GMT",
+        "source": "국민일보",
+        "ageHours": 16.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "1658e32769e5da651a31abc5b77ea38906694031dac0e427f6167556758b6856",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "김민석 더불어민주당 당대표, 올해 반도체 호황의 초과 부가가치 576조 원... 이제 과제는 순환 - 의정일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBJWmk3MGZCS0tXYjRZZ01RVnVQYXZYc0ZOZVRRT09DelQyMkQxdkFDUjJLZTB1X2hrb0dsR0NWWm1ldGdGM09oMS1PbzQ4ajBybDI3cW9BOXFvcjM3UHc5Q1luMTI4d0VOcWc?oc=5\" target=\"_blank\">김민석 더불어민주당 당대표, 올해 반도체 호황의 초과 부가가치 576조 원... 이제 과제는 순환</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">의정일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJWmk3MGZCS0tXYjRZZ01RVnVQYXZYc0ZOZVRRT09DelQyMkQxdkFDUjJLZTB1X2hrb0dsR0NWWm1ldGdGM09oMS1PbzQ4ajBybDI3cW9BOXFvcjM3UHc5Q1luMTI4d0VOcWc?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 05:40:00 GMT",
+        "source": "의정일보",
+        "ageHours": 0.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "e15a17d333c97826a172b73a2fd86ed97778066101100dc890b05adfab250886",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "경찰, '김병기 공천헌금 묵인 의혹' 정청래·김현지 불송치 - 뉴스핌",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MUGs3ZXRiVlRxOGROeEtTcEh6a0U2b0pIbDZuRmdEbVlJZ2pvbDNBVGw0T2tLOEtsLTNfNXBSNlpxLUExdFBPTGtQSWdSSlJRQ1UxT1ZOOEM2T3Iy?oc=5\" target=\"_blank\">경찰, '김병기 공천헌금 묵인 의혹' 정청래·김현지 불송치</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스핌</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MUGs3ZXRiVlRxOGROeEtTcEh6a0U2b0pIbDZuRmdEbVlJZ2pvbDNBVGw0T2tLOEtsLTNfNXBSNlpxLUExdFBPTGtQSWdSSlJRQ1UxT1ZOOEM2T3Iy?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 06:25:00 GMT",
+        "source": "뉴스핌",
+        "ageHours": 0.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "8adb943a788ff71de057d00dcbe683c314ff7d5550888990dbc56ed59d0bfe66",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "경찰, '김병기 공천헌금 묵인 의혹' 김현지·정청래 불송치 - 노컷뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XTHA3ZkpEalpFZklGMVZQVXNDZHphckx5VG42RDcwWk5iNUFOWXBycUoxV0hkekRCZTNpN2lEcmlkMTNFNHRGam1GUUFIdVVKN1E?oc=5\" target=\"_blank\">경찰, '김병기 공천헌금 묵인 의혹' 김현지·정청래 불송치</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">노컷뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XTHA3ZkpEalpFZklGMVZQVXNDZHphckx5VG42RDcwWk5iNUFOWXBycUoxV0hkekRCZTNpN2lEcmlkMTNFNHRGam1GUUFIdVVKN1E?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 05:51:51 GMT",
+        "source": "노컷뉴스",
+        "ageHours": 0.7
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "52e545ca1b93b2dfb9901134bc498cf58ef717838f75b48a76a58d5e8f4afe76",
-    "title": "[KBS 열린토론] 강전애 “한동훈 가처분? 인용될 가능성 적어” - KBS 뉴스",
+    "postId": "9f85d6aaa270ea5ed74c1078755f30d5eb5b8c35122e8ec9b1ffd4c4694ac36c",
+    "title": "민주당, 참여정부 민정수석 이호철 윤리심판원 회부...조국혁신당 반발 - 굿모닝충청",
     "bot": "jongsuk_pol_bot",
-    "runId": "46589735561",
-    "sentAt": "2026-12-01T06:21:20.089Z"
+    "runId": "46591048326",
+    "sentAt": "2026-12-01T06:31:24.331Z"
   }
 }
