@@ -4187,3 +4187,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 김용태 “장동혁·한동훈·오세훈, 3명 지분 인정할 수 있는 상징성 있는 인물” [정치시그널] - 채널A
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김용태 “장동혁·한동훈·오세훈, 3명 지분 인정할 수 있는 상징성 있는 인물”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDVWxibGZlRHpfZVU5cHhIUU1jSDBwdmE2S1hRUEV1elR0MGFNWjdxUGxJNENRSnVEV19BMUFnRWFyal9faC1aOFF2bld0Vy1XdGhqR0VCLUM0WHFta0HSAWNBVV95cUxQOVF4eFlwaERlNUFPV0dtci13YUVTWXJuQlVRbmNoemVsY1JLcXpFX09DWndXWnpoV1pzY2VhUTd1Z2ZZUGoyZFZoUzh4dkpJaXVlNmZYeVUyVlM4bmF1Y2I2Skk?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 “반도체 초과세수에 국민 기여 있다”…K-보너스 비판에 반박 - 한겨레
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 “반도체 초과세수에 국민 기여 있다”…K-보너스 비판에 반박
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidEFVX3lxTFAxT004c3BISjZXNWVMTkhBa3ZKVGR4Ym5HLTQ4MHhqcU9Rdk0zdUlqVDJJMTNQOFNUbk1IanhnTF8xbTIwbHdic3ZjbW45OU1GLUMtaE5UZ19yei1MUU03WDBDeXUxSHNiZ1VOLXh6bUhkR1pN?oc=5)
+
+---
+
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 이준석 “정치서 입 닫는 AI, 중국으로 충분…눈치 볼 이유 없다” - 헤럴드경제
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이준석 “정치서 입 닫는 AI, 중국으로 충분…눈치 볼 이유 없다”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE0td0hvVFZmblVoT2dxQ3Bad21IcTlic0lyTmtHb3g5aThwN000Q3FaSk5ncWpOMkdvQXpiVmRjX3dzZHVGUm1WZEpsUDFPT0ZpempCMUpR?oc=5)
+
+---
+
