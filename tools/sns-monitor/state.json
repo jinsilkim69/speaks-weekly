@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-01T02:31:14.664Z",
+  "lastCheckedAt": "2026-12-01T02:41:13.642Z",
   "seenPostIds": {
     "8027898462234e1ff38013c6eab102395f9e8d6ccf6451782035b3728be9c7fe": {
       "seenAt": "2026-11-28T05:51:14.572Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-01T02:11:27.703Z",
       "title": "신장식 \"법관회의 입장문, 법복 귀족들의 위헌적 정치 행위\" - 노컷뉴스",
       "targetName": "신장식"
+    },
+    "14d1af72de1b4dff00559965dfb1867a82a50535b8d9fcce491e9b7c46739a15": {
+      "seenAt": "2026-12-01T02:41:14.886Z",
+      "title": "이재명 대통령 ‘마약과의 전쟁’ 선포 - 공공뉴스",
+      "targetName": "이재명"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "6bb75081ad2222da484227b99bb164c359c43cda162c879e3eaed9d80d57c626",
-    "title": "신장식 \"법관회의 입장문, 법복 귀족들의 위헌적 정치 행위\" - 노컷뉴스",
+    "postId": "14d1af72de1b4dff00559965dfb1867a82a50535b8d9fcce491e9b7c46739a15",
+    "title": "이재명 대통령 ‘마약과의 전쟁’ 선포 - 공공뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "46559109656",
-    "sentAt": "2026-12-01T02:11:27.004Z"
+    "runId": "46562921186",
+    "sentAt": "2026-12-01T02:41:14.288Z"
   }
 }
