@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-01T01:41:13.858Z",
+  "lastCheckedAt": "2026-12-01T01:51:13.895Z",
   "seenPostIds": {
     "b3b6d79da14b84592dbd01d71cb9be18e2f8945c1a8ed66e25d3eb6f76010983": {
       "seenAt": "2026-11-28T05:41:12.653Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-01T01:31:21.790Z",
       "title": "이준석 \"美에 '봐달라' 아닌 '믿어도 된다' 해야\" | - 엔지오프레스",
       "targetName": "이준석"
+    },
+    "e237746ad0bea55946f3716b2d0a4a95546fc9a7671ec1207a28b8f7298fa157": {
+      "seenAt": "2026-12-01T01:51:14.960Z",
+      "title": "조국 지지한 이호철 전 민정수석 \"나를 중징계하라\" - OhmyNews",
+      "targetName": "조국"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "c7603cdcdb25664cf3875dbea55add96a9d9d615a692db9c6fe3c22e4092ded2",
-    "title": "이준석 \"美에 '봐달라' 아닌 '믿어도 된다' 해야\" | - 엔지오프레스",
+    "postId": "e237746ad0bea55946f3716b2d0a4a95546fc9a7671ec1207a28b8f7298fa157",
+    "title": "조국 지지한 이호철 전 민정수석 \"나를 중징계하라\" - OhmyNews",
     "bot": "jongsuk_pol_bot",
-    "runId": "46553952314",
-    "sentAt": "2026-12-01T01:31:21.035Z"
+    "runId": "46556563422",
+    "sentAt": "2026-12-01T01:51:14.444Z"
   }
 }
