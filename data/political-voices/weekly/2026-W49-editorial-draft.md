@@ -5448,3 +5448,42 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국영 도예가, 부산서 양산 찻사발 선보여 - 양산신문
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국영 도예가, 부산서 양산 찻사발 선보여
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE9nYndINHpTLUNsZ3oyQlo5ODUtUW1IaTZzc2tYdUk4VnZyelJOS1VLNFgwSWVSQW9HODVmRzJiOUtsZlM0SHRyVmt4cFVpWWQzZEdORWJORG9YRTlRazU2LVVmZUV6cC1Gd3JXaUF3cw?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 김재욱 "김민석은 사마의, 한동훈은 손책…조국, 장동혁은?"[한판승부] - 노컷뉴스
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김재욱 "김민석은 사마의, 한동훈은 손책…조국, 장동혁은?"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aNGpXQnhRMDVoc0RRVEZiTDUzZVNDVEIta1hjSW9seTdHT29ZalJVTkpTemZWX2ZXdHRabHZnRlhfdllReV9ubnpDaHIxeGg5eEE?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** WSJ asking Trump to reimburse outlet for legal fees after lawsuit thrown out - The Hill
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] WSJ asking Trump to reimburse outlet for legal fees after lawsuit thrown out
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMif0FVX3lxTE5nUnpxeWliRWRrNUdRVjQ5c0M3UlZuQlVtQWd4Rk51QjdURXFsaWhoRXJCS0dHX1NQeThIdkMzSDQ2aERMUFpmMWpfSWFXTkRpQU56SEtPUXNWa3dkQUR5MFhoaWE2WDQ2YzRwYkxpNXFGMVBvQV9JektTNkpidkHSAX9BVV95cUxOZ1J6cXlpYkVkazVHUVY0OXNDN1JWbkJVbUFneEZOdUI3VEVxbGloaEVyQktHR19TUHk4SHZDM0g0NmhETFBaZjFqX0lhV05EaUFOekhLT1FzVmt3ZEFEeTBYaGlhNlg0NmM0cGJMaTVxRjFQb0FfSXpLUzZKYnZB?oc=5)
+
+---
+
