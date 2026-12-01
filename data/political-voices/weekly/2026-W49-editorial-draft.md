@@ -5487,3 +5487,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** [정가표정]-한동훈 의원 법적 대응...당 지도부는 '무시' 분위기 - 부산경남대표방송 KNN 뉴스
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] -한동훈 의원 법적 대응...당 지도부는 '무시' 분위기
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NM1R0RjNxeGxvRkZOZG1va2dLOS1kM29nei1nU0lWRndjMEQwQ0ZjZXpYM0lEQVFxTTgyNWNNOGx0TmtNUWVjbzl6VVRCcUhacVhSSA?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** [지역현안] 송영길, 중고차 수출진흥법 연내 통과 총력 … 수출단지 이전 힘 싣는다 - 인천뉴스
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길, 중고차 수출진흥법 연내 통과 총력 … 수출단지 이전 힘 싣는다
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE1ScXFOdXMtUzJ6WDlfNDFDU1h3TS04R0Vuc1VIbElacVZGdV9iRmRaOWcwNjFub0ZjSHNxaW16eWF1T1JuMEx4Y0NwdFBreGozX3JndFJCMEVHN3ZJMElFYi10bldfTExGM0VGWlVR?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** President Trump says DC golf course flooded by ‘Act of God’ as redevelopment dispute rages - Christian Post
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] President Trump says DC golf course flooded by ‘Act of God’ as redevelopment dispute rages
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMingFBVV95cUxQNnhRLXJ5WXRLTksyU05NNTdDNTVuWjY2ejJ3OEdkZnBqOHhvUnFINE15Ti1wTW9WUS1vSUp1NjdQRlpRb2RmWFVsR3A4dnVGelBUdHVRTkJQUmJ3ZFoycG9BVWQxcUtWdGNXb0dWcE02dmNmaXFNWmM1enNrZmVzOWppcjJsNnpuamhvdEYxd3M5Yzh3N0FTRC1kNlJmZw?oc=5)
+
+---
+
