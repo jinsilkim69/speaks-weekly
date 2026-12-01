@@ -5240,3 +5240,16 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 이학재 전 의원, 한동훈 제명 무효 소송 지지…“현시점에선 법적 해결이 최선” - 경인뉴스통신
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이학재 전 의원, 한동훈 제명 무효 소송 지지…“현시점에선 법적 해결이 최선”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE11TUg4b1N5b0RSUzdaalZ2RGZ6cTZmQ2JXcWc5NjczZWRpZF9JdjVvZmlBZGt5eWJzcXlQeGsyemZZUW9wTThHa0Nfbk1KZUpCRlRfbTAxc0ZLajd5bjFxOGJiaDM1dzUtb3c?oc=5)
+
+---
+

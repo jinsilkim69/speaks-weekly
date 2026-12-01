@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-01T20:51:15.691Z",
+  "lastCheckedAt": "2026-12-01T21:01:16.621Z",
   "seenPostIds": {
-    "a3df5b0592bac1fe797a7a2c230df3996864cdf2c4e08f5891c8ec8847d44dcb": {
-      "seenAt": "2026-11-29T07:24:03.276Z",
-      "title": "文 전 대통령 \"조국혁신당, 민주당과 연대 주저하지 않아야\" - 뉴스핌",
-      "targetName": "조국"
-    },
-    "e48ae8b7d16df261879d99d9d2020c0962a7a0085cf8507aaad12dc613458074": {
-      "seenAt": "2026-11-29T07:24:03.971Z",
-      "title": "조국혁신당 창당 1000일 기념식에서 대화하는 조국-최인호 - 선데이타임즈",
-      "targetName": "조국"
-    },
     "90cdd5ec1537031ea84d84a85b652279783d6d0f9038809fd720dbe101cc5a88": {
       "seenAt": "2026-11-29T07:24:04.632Z",
       "title": "문재인, 혁신당에 '민주·혁신 통합' 주문…신장식 독자노선에 변수 - OBC 뉴스",
@@ -2510,14 +2500,19 @@
       "seenAt": "2026-12-01T20:51:17.648Z",
       "title": "Truth or Fake - AI-generated kissing photos of Donald Trump and Natalie Harp go viral again - France 24",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "6aee824a17e950a254b731a0d58971c8618d327bf2aade8b2768e50b65afe882": {
+      "seenAt": "2026-12-01T21:01:17.719Z",
+      "title": "이학재 전 의원, 한동훈 제명 무효 소송 지지…“현시점에선 법적 해결이 최선” - 경인뉴스통신",
+      "targetName": "한동훈"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "36ffacc3dcc653a160649812f31af8b654e820d9b519e507998176259788b610",
-    "title": "Truth or Fake - AI-generated kissing photos of Donald Trump and Natalie Harp go viral again - France 24",
+    "postId": "6aee824a17e950a254b731a0d58971c8618d327bf2aade8b2768e50b65afe882",
+    "title": "이학재 전 의원, 한동훈 제명 무효 소송 지지…“현시점에선 법적 해결이 최선” - 경인뉴스통신",
     "bot": "jongsuk_pol_bot",
-    "runId": "46742301343",
-    "sentAt": "2026-12-01T20:51:17.296Z"
+    "runId": "46744151912",
+    "sentAt": "2026-12-01T21:01:17.179Z"
   }
 }
