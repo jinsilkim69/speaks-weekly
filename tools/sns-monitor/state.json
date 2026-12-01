@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-01T03:41:16.417Z",
+  "lastCheckedAt": "2026-12-01T03:51:14.942Z",
   "seenPostIds": {
-    "5289e95205b30acbf2bab8f31f1f4ba44e3bc52cd0fab2bf20fddfa81966caab": {
-      "seenAt": "2026-11-28T07:21:15.665Z",
-      "title": "최민희 징계에 내홍 고조...한동훈, 내일 기자회견 - YTN",
-      "targetName": "한동훈"
-    },
-    "ee13960247f2bb9b66e003b18460924f0fe0e5f92686520fd33bc26240a83b19": {
-      "seenAt": "2026-11-28T07:31:15.377Z",
-      "title": "최민희 징계에 내홍 고조...한동훈, 내일 기자회견 - YTN",
-      "targetName": "한동훈"
-    },
     "f931f204782634f88b5e3e94ab734a9c7d84243087424d89d6a190467236bd78": {
       "seenAt": "2026-11-28T07:51:15.534Z",
       "title": "62 of the most stupid things Donald Trump has ever said - Indy100",
@@ -2510,14 +2500,19 @@
       "seenAt": "2026-12-01T03:41:18.697Z",
       "title": "박지원 “정청래도 대통령에 대한 충성심 강해, 분당 없을 것” [김은지의 뉴스IN] - 시사IN",
       "targetName": "정청래"
+    },
+    "5ea5a36a008e99dc167ddc5216e2dae888639673d1bbefe6c6045f04fc76d822": {
+      "seenAt": "2026-12-01T03:51:16.396Z",
+      "title": "조국혁신당 \"與, '조국 지지' 이호철 징계 절차 멈추라…진보 진영 갈라치기\" - 뉴시스",
+      "targetName": "조국"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "d09760affc870ba762ade04751237761ae2660b173dea81347e4118560984f82",
-    "title": "박지원 “정청래도 대통령에 대한 충성심 강해, 분당 없을 것” [김은지의 뉴스IN] - 시사IN",
+    "postId": "5ea5a36a008e99dc167ddc5216e2dae888639673d1bbefe6c6045f04fc76d822",
+    "title": "조국혁신당 \"與, '조국 지지' 이호철 징계 절차 멈추라…진보 진영 갈라치기\" - 뉴시스",
     "bot": "jongsuk_pol_bot",
-    "runId": "46570299806",
-    "sentAt": "2026-12-01T03:41:18.383Z"
+    "runId": "46571496206",
+    "sentAt": "2026-12-01T03:51:15.751Z"
   }
 }
