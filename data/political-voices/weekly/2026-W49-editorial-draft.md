@@ -4070,3 +4070,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래, 이번엔 김민석 겨냥 '육성 공세'…"모든 당원 징계 앞에 평등해야" - 데일리안
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 이번엔 김민석 겨냥 '육성 공세'…"모든 당원 징계 앞에 평등해야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMimAJBVV95cUxQMXltMUlBN182S2NDTU9CSVlqZ3VlQnduMXVUZEQ0M2Q1bVFaQXNKR0JzbWNRNWRCcmJiOGIwU2V2Q2NGTzY5c29PTUxDVTNPb09TMUJoUVc5QWNpOHFVVjREM0M2R1FOUnF4bFdIS2JpTjBXZ3ZSOGJxeHh4bC16Uy1HYXpyWWxoWEJiLWJRYklJV3BLeGE2bmtYbzgzem84Mko5RGVqNmJBTmpjVDgwQVdPLXVsdncyd1ZDRDZVRzBUY1ZTeURsNW44WHh3bjN2aHlBbzhvUVZTYzA2WnlZazBaelhzMlBTdDdJQ3MxRzNjNDZKS2owY1prcnNqSEd1TU9kQ25SUzE3LW05RzFWbU5BV2p1VExZ?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래 "최민희 징계 부당하다…김민석 징계 공정하게 하라" - 프레시안
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 "최민희 징계 부당하다…김민석 징계 공정하게 하라"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE1TdXhvT3l5d2g0b0FZYWtDc2hxc2JLcDNkbUZJdFdMQVhXeTZER3ZlaEt6bG1qMXo1dS1yUUdaTU1qYTZNMU12ekNsNXhzdmoxSHljcWFFdXpwbEpyRWE2R1FnLVRQcVRfeDQw?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 “최민희 징계 부당하고 과도”…당대표 징계도 공정 처리 촉구 - 주간시사매거진
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 “최민희 징계 부당하고 과도”…당대표 징계도 공정 처리 촉구
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE02eV9ndlFYOEx0Y3pudHppNzIwcGtZVi0xR3JGTERNVVMyZkw1cEdlWmZKTjZMSHMtUEg0MWh1a0ZDaGo2MUZiSTQ2QzdjbVdYZEk3NXEzVXNudXZKQWFuY0luSHlLcEZNRlE1YWNn?oc=5)
+
+---
+
