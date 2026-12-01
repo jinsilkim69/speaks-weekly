@@ -5357,3 +5357,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** '맨날 법이야'...한동훈의 세 가지 정치적 패착 - 뉴스버스
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '맨날 법이야'...한동훈의 세 가지 정치적 패착
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GYWRrSTRGaWxEZ3RsTTlWSFNxTHFjNTZxQ2ZfdkVUYmM3dFdSSFJuLUdjNDB2bjFrMTNwSUxpV3IyQVViTi1jWW1SVjlIUzIwSnFmbmx3bnUxS2VuWnMzRm14Wjc0WTdQaXc?oc=5)
+
+---
+
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 국민의힘에서 튕겨나간 이준석, 왜 '컴백' 기회를 못 잡을까? - 최보식의언론
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 국민의힘에서 튕겨나간 이준석, 왜 '컴백' 기회를 못 잡을까?
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mV0RpWHltOGtjN1BSM19WYmJPbEx6SEZsS3k2M3FsZWJ5Yk5HMDlRZXU4VVQxSFQ5dk84cjFEZUhqX0VFTW54ODBkd2lFZjh1UnU5aXdWeTJyZFJPZ2g4aEE2LXjSAWhBVV95cUxPaTBxWTh5T3poLVZ1ZENCRkVMejJaUUl2N0xWcjBFQS1jaWI3UmIwT0FOTUtoZjFTMmpXYm5vNWFuVHZDZ3k2dHdIRmhHdkxUWjNBRF9sZzRXcEtNRTRTejdENy11bnBjeA?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** '정청래 조국당 가라' 친명계에…신장식 "전대 좀 끝내라. 남자들 군대 얘기냐" - 프레시안
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '정청래 조국당 가라' 친명계에…신장식 "전대 좀 끝내라. 남자들 군대 얘기냐"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMie0FVX3lxTE1qS0xjRXJJa0JpSGtkSklfQzQ5NXplSDludEd0bDZ6dkVLVjVFcWIzZ3lVa2lLUGZEQ0Ytb1hMQ3JOdVk2NmtOaTVvYzl2aUh6WFR0OGpBX2Mtc2FRcWdzSjZXR1Vka0V2RVNsV1B4M1U1VkJqVWhVZklfYw?oc=5)
+
+---
+
