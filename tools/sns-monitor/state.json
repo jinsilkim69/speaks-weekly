@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-01T08:01:17.036Z",
+  "lastCheckedAt": "2026-12-01T08:11:15.084Z",
   "seenPostIds": {
-    "c2f6e6f7d221d54dca4ca3c8f889aef7da00cda4781e8703d0a9dd0612046159": {
-      "seenAt": "2026-11-28T18:31:18.409Z",
-      "title": "Trump backs Iraqi leader’s efforts to curb oil-smuggling - アラブニュース",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "be21beeda582b7a2a4f2e1177a82e35bb2819f3df138ffc4c2bf45159bea2938": {
-      "seenAt": "2026-11-28T18:41:13.671Z",
-      "title": "‘God must have been watching’: Trump uses flooded DC golf course to argue for his stalled renovations - The Independent",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "ab20fc5920c5ff9c63bdd69f04c5c904616f0a945c4622b6434cc2e705f21db0": {
-      "seenAt": "2026-11-28T19:21:16.205Z",
-      "title": "'Act of God': Trump calls East Potomac Park storm damage divine intervention amid dispute - WJAR",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "4448404bd94facef33a9231de15ec2d3828a7cdebd7501a47c39196774b13910": {
       "seenAt": "2026-11-28T19:31:15.476Z",
       "title": "김민석, 최민희 당원권 2년 정지 중징계에 “드릴 말씀 없다” - 쿠키뉴스",
@@ -2515,47 +2500,94 @@
       "seenAt": "2026-12-01T08:01:20.223Z",
       "title": "김민석 \"반도체 초과세수에 국민적 기여 존재…충분히 토론\" - 한국경제",
       "targetName": "김민석"
+    },
+    "1ffd4d52ac690d2881c8d58c5fa4c82a44c6240478037cad8a179767e882cc1a": {
+      "seenAt": "2026-12-01T08:11:16.339Z",
+      "title": "최민희 \"김민석 해당행위 중대\"…정청래 \"당대표도 공정하게\"(종합) - 연합뉴스",
+      "targetName": "정청래"
+    },
+    "6a536f25e5d2bf9fc21d892cd7d6ed0d15cfb3c94ad3cffb5479a1d31998087e": {
+      "seenAt": "2026-12-01T08:11:17.064Z",
+      "title": "Trump Media & Technology Group Corp. (DJT) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "abbd0a9c999e2785ca1b93bac7d2aa4eb44139c6b1ef286806b004cdc665bae0": {
+      "seenAt": "2026-12-01T08:11:17.790Z",
+      "title": "안철수, ‘한동훈 복권’ 의총 소집 친한계 직격…“당원과 국민 앞에 부끄럽지 않나” - 프리진뉴스",
+      "targetName": "한동훈"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "1ffd4d52ac690d2881c8d58c5fa4c82a44c6240478037cad8a179767e882cc1a",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "최민희 \"김민석 해당행위 중대\"…정청래 \"당대표도 공정하게\"(종합) - 연합뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYaU9wZWZMY0psZzAwU3ZRZnBHTkJvbUNRR2t0bmRpbzJJVkZGTTItSGVHVUhVVjNyWTY0andvdzNtR2doQVJNUHlyZ2RBNC04ZjlGYV9mMWhaRVHSAWBBVV95cUxPc2hzMXZuSkYxLVBNbnA5UjRMb3hLcDdRYVFMTkpnN0Z5bEgtYnYyMlBRUHUtNE1TQjNOcjVqbmt0VExHSW0xZWFJQkdzQk5NOFQweE9tczI1QzMyTU9EaG4?oc=5\" target=\"_blank\">최민희 \"김민석 해당행위 중대\"…정청래 \"당대표도 공정하게\"(종합)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYaU9wZWZMY0psZzAwU3ZRZnBHTkJvbUNRR2t0bmRpbzJJVkZGTTItSGVHVUhVVjNyWTY0andvdzNtR2doQVJNUHlyZ2RBNC04ZjlGYV9mMWhaRVHSAWBBVV95cUxPc2hzMXZuSkYxLVBNbnA5UjRMb3hLcDdRYVFMTkpnN0Z5bEgtYnYyMlBRUHUtNE1TQjNOcjVqbmt0VExHSW0xZWFJQkdzQk5NOFQweE9tczI1QzMyTU9EaG4?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 07:51:49 GMT",
-        "source": "연합뉴스",
-        "ageHours": 0.2
+        "id": "bdbb99117a5dde00672c3fb5a2f5c5a6de0809c39089462b034cd4923009b5ad",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "김용태 “장동혁·한동훈·오세훈, 3명 지분 인정할 수 있는 상징성 있는 인물” [정치시그널] - 채널A",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDVWxibGZlRHpfZVU5cHhIUU1jSDBwdmE2S1hRUEV1elR0MGFNWjdxUGxJNENRSnVEV19BMUFnRWFyal9faC1aOFF2bld0Vy1XdGhqR0VCLUM0WHFta0HSAWNBVV95cUxQOVF4eFlwaERlNUFPV0dtci13YUVTWXJuQlVRbmNoemVsY1JLcXpFX09DWndXWnpoV1pzY2VhUTd1Z2ZZUGoyZFZoUzh4dkpJaXVlNmZYeVUyVlM4bmF1Y2I2Skk?oc=5\" target=\"_blank\">김용태 “장동혁·한동훈·오세훈, 3명 지분 인정할 수 있는 상징성 있는 인물” [정치시그널]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">채널A</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDVWxibGZlRHpfZVU5cHhIUU1jSDBwdmE2S1hRUEV1elR0MGFNWjdxUGxJNENRSnVEV19BMUFnRWFyal9faC1aOFF2bld0Vy1XdGhqR0VCLUM0WHFta0HSAWNBVV95cUxQOVF4eFlwaERlNUFPV0dtci13YUVTWXJuQlVRbmNoemVsY1JLcXpFX09DWndXWnpoV1pzY2VhUTd1Z2ZZUGoyZFZoUzh4dkpJaXVlNmZYeVUyVlM4bmF1Y2I2Skk?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 01:12:00 GMT",
+        "source": "채널A",
+        "ageHours": 7
       },
       "delivered": [],
       "archived": false
     },
     {
       "post": {
-        "id": "6a536f25e5d2bf9fc21d892cd7d6ed0d15cfb3c94ad3cffb5479a1d31998087e",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Trump Media & Technology Group Corp. (DJT) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE1QelBrZFExLUtrMFhUa3ZRTUNHeGdISDc4bmNicFZXUVJtMlJucDI1T3VveFJpelYzTlpMVV9XbDFfdFQ2Mkc4QTJxZS1VdHZi?oc=5\" target=\"_blank\">Trump Media & Technology Group Corp. (DJT) Stock Price, News, Quote & History</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo! Finance Canada</font>",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1QelBrZFExLUtrMFhUa3ZRTUNHeGdISDc4bmNicFZXUVJtMlJucDI1T3VveFJpelYzTlpMVV9XbDFfdFQ2Mkc4QTJxZS1VdHZi?oc=5",
-        "pubDate": "Mon, 30 Nov 2026 21:26:20 GMT",
-        "source": "Yahoo! Finance Canada",
-        "ageHours": 10.6
+        "id": "25674abdf7b1bd22076180c77847217a107d8b55a712dd45eaeb92e43fa8e10b",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "김민석 “반도체 초과세수에 국민 기여 있다”…K-보너스 비판에 반박 - 한겨레",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFAxT004c3BISjZXNWVMTkhBa3ZKVGR4Ym5HLTQ4MHhqcU9Rdk0zdUlqVDJJMTNQOFNUbk1IanhnTF8xbTIwbHdic3ZjbW45OU1GLUMtaE5UZ19yei1MUU03WDBDeXUxSHNiZ1VOLXh6bUhkR1pN?oc=5\" target=\"_blank\">김민석 “반도체 초과세수에 국민 기여 있다”…K-보너스 비판에 반박</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한겨레</font>",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxT004c3BISjZXNWVMTkhBa3ZKVGR4Ym5HLTQ4MHhqcU9Rdk0zdUlqVDJJMTNQOFNUbk1IanhnTF8xbTIwbHdic3ZjbW45OU1GLUMtaE5UZ19yei1MUU03WDBDeXUxSHNiZ1VOLXh6bUhkR1pN?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 06:23:00 GMT",
+        "source": "한겨레",
+        "ageHours": 1.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "6d1ca7ce727905fc865bd047bc08a9ca6dc0bb80ba21cbaaaf3f4d1ecace643a",
+        "targetId": "lee_junseok",
+        "targetName": "이준석",
+        "targetTitle": "개혁신당 의원",
+        "title": "이준석 “정치서 입 닫는 AI, 중국으로 충분…눈치 볼 이유 없다” - 헤럴드경제",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE0td0hvVFZmblVoT2dxQ3Bad21IcTlic0lyTmtHb3g5aThwN000Q3FaSk5ncWpOMkdvQXpiVmRjX3dzZHVGUm1WZEpsUDFPT0ZpempCMUpR?oc=5\" target=\"_blank\">이준석 “정치서 입 닫는 AI, 중국으로 충분…눈치 볼 이유 없다”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">헤럴드경제</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0td0hvVFZmblVoT2dxQ3Bad21IcTlic0lyTmtHb3g5aThwN000Q3FaSk5ncWpOMkdvQXpiVmRjX3dzZHVGUm1WZEpsUDFPT0ZpempCMUpR?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 07:39:41 GMT",
+        "source": "헤럴드경제",
+        "ageHours": 0.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "8797c6814df5f16a4283ac60ed573afedb1c2449d369e8c0f19e764e19e64ee2",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "[단독] “‘조국 지지’ 이호철 전 민정수석 징계 부결” - 부산일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5qN3Y0Q0tHSDA1LXdnWTZCclpBM2Q0NmxNNnd5VTNkd0pkdEVwTy0zSTBXaS1xTVdzR0RERTBMTjl1dWNYM2dEdjFCYmp0cnVPd25saGVfSldqNE5Cc1RINFBRTTl5dlhndFVnYzhySUVmLWRk?oc=5\" target=\"_blank\">[단독] “‘조국 지지’ 이호철 전 민정수석 징계 부결”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">부산일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qN3Y0Q0tHSDA1LXdnWTZCclpBM2Q0NmxNNnd5VTNkd0pkdEVwTy0zSTBXaS1xTVdzR0RERTBMTjl1dWNYM2dEdjFCYmp0cnVPd25saGVfSldqNE5Cc1RINFBRTTl5dlhndFVnYzhySUVmLWRk?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 07:49:59 GMT",
+        "source": "부산일보",
+        "ageHours": 0.4
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "669696a43904820e7de11284851b961daf6f2440dc1a4793000787c1d4867925",
-    "title": "김민석 \"반도체 초과세수에 국민적 기여 존재…충분히 토론\" - 한국경제",
+    "postId": "abbd0a9c999e2785ca1b93bac7d2aa4eb44139c6b1ef286806b004cdc665bae0",
+    "title": "안철수, ‘한동훈 복권’ 의총 소집 친한계 직격…“당원과 국민 앞에 부끄럽지 않나” - 프리진뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "46603181475",
-    "sentAt": "2026-12-01T08:01:19.801Z"
+    "runId": "46604622835",
+    "sentAt": "2026-12-01T08:11:17.418Z"
   }
 }
