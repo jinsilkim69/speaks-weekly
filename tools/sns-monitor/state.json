@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-01T16:11:22.234Z",
+  "lastCheckedAt": "2026-12-01T16:21:19.583Z",
   "seenPostIds": {
     "ffd6a029bcd77fd98a944f6801521e6afeb2a787b3fae81ef23b1efd36128ae5": {
       "seenAt": "2026-11-29T06:31:17.108Z",
@@ -2500,33 +2500,19 @@
       "seenAt": "2026-12-01T16:01:31.466Z",
       "title": "Petition · Stop Trump From Using Storm Flooding to Close East Potomac Park - Washington, United States - Change.org",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "c4997810ca0379c19f1d9d3999aacc0110526d3af0e45c76e00d646f005be881": {
+      "seenAt": "2026-12-01T16:21:20.542Z",
+      "title": "대구 찾은 이재명 대통령…“지역 경제권 연결·교통망 혁신” - KBS 뉴스",
+      "targetName": "이재명"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "c4997810ca0379c19f1d9d3999aacc0110526d3af0e45c76e00d646f005be881",
-        "targetId": "lee_jaemyung",
-        "targetName": "이재명",
-        "targetTitle": "대통령",
-        "title": "대구 찾은 이재명 대통령…“지역 경제권 연결·교통망 혁신” - KBS 뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XN1hWWXlnODNIblY1YllyQjRxa3V0S0FnbWFpUk5CTDhYRG84MnBZREQzb19zbF9HbVQtMXVkYU9Va00zWHA2QURhQ2tjWXNhOXNWX3VLRlp1MTkwanNkdFpyQTRwdw?oc=5\" target=\"_blank\">대구 찾은 이재명 대통령…“지역 경제권 연결·교통망 혁신”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBS 뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XN1hWWXlnODNIblY1YllyQjRxa3V0S0FnbWFpUk5CTDhYRG84MnBZREQzb19zbF9HbVQtMXVkYU9Va00zWHA2QURhQ2tjWXNhOXNWX3VLRlp1MTkwanNkdFpyQTRwdw?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 10:01:00 GMT",
-        "source": "KBS 뉴스",
-        "ageHours": 6.2
-      },
-      "delivered": [
-        "8fdc3f4b1dbf2dc5122f780054dd64fe1a8a0fcaad00c76ceb9e5b758b49ecc3"
-      ],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "8e17165701d0271ab3adbf7ae1c273aa7f22e40f596c92c36ab497e98e83df0e",
-    "title": "Petition · Stop Trump From Using Storm Flooding to Close East Potomac Park - Washington, United States - Change.org",
+    "postId": "c4997810ca0379c19f1d9d3999aacc0110526d3af0e45c76e00d646f005be881",
+    "title": "대구 찾은 이재명 대통령…“지역 경제권 연결·교통망 혁신” - KBS 뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "46686056152",
-    "sentAt": "2026-12-01T16:01:30.750Z"
+    "runId": "46690079233",
+    "sentAt": "2026-12-01T16:21:20.531Z"
   }
 }

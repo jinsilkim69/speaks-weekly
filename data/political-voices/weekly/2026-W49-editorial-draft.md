@@ -5032,3 +5032,16 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 대구 찾은 이재명 대통령…“지역 경제권 연결·교통망 혁신” - KBS 뉴스
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 대구 찾은 이재명 대통령…“지역 경제권 연결·교통망 혁신”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XN1hWWXlnODNIblY1YllyQjRxa3V0S0FnbWFpUk5CTDhYRG84MnBZREQzb19zbF9HbVQtMXVkYU9Va00zWHA2QURhQ2tjWXNhOXNWX3VLRlp1MTkwanNkdFpyQTRwdw?oc=5)
+
+---
+
