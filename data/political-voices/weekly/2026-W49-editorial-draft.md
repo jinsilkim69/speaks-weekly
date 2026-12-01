@@ -5045,3 +5045,16 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 친한계 “장동혁 사퇴”, 당권파 “한동훈은 당내 평가 끝난 사람”…국민의힘 의원총회 ‘충돌’ - 경향신문
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 친한계 “장동혁 사퇴”, 당권파 “한동훈은 당내 평가 끝난 사람”…국민의힘 의원총회 ‘충돌’
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WdjJ4ODkyMEFsa0ZlWVNsN0FtNDVXdHZDU3VIc2xEMTUwT08wVGZHcWFfSldrT1JmVlRhei04RzI2eWFXZ0ZVbS1DVE84RU5mdHhabGNOMC1YMHlMcXFn0gFfQVVfeXFMTVZ2Mng4OTIwQWxrRmVZU2w3QW00NVd0dkNTdUhzbEQxNTBPTzBUZkdxYV9KV2tPUmZWVGF6LThHMjZ5YVdnRlVtLUNUTzhFTmZ0eFpsY04wLVgweUxxcWc?oc=5)
+
+---
+
