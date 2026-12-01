@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-01T07:21:16.565Z",
+  "lastCheckedAt": "2026-12-01T07:31:19.670Z",
   "seenPostIds": {
-    "d1ccc3f5d0fd36915866af6cc047bd8e3343dc059ab1dfba83ab5877321cbdbb": {
-      "seenAt": "2026-11-28T15:11:22.455Z",
-      "title": "민주당 “27일 최민희 당원권 정지 2년” 반발 ‘친정청래계 28일 국회 앞 김 대표 사퇴 요구 집회’ - 에브리뉴스 EveryNews",
-      "targetName": "정청래"
-    },
-    "2f2e64806005539716a950baf210a3fbc329ea983fb291e29feab91ceb04ff0d": {
-      "seenAt": "2026-11-28T15:11:23.257Z",
-      "title": "Trump Pauses 50% Tariffs on Canada as Trade Talks Advance – Keystone XL Back in Spotlight - EnergyNow.com",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "fb4a4b1cc4fe5c93b451e4a7bb23452228377c95ef1d98901fd0858d9972650e": {
-      "seenAt": "2026-11-28T15:21:16.427Z",
-      "title": "최민희 ‘당원권 정지 2년’ 최고위원직 박탈…정청래 강력 반발 - 미주중앙일보",
-      "targetName": "정청래"
-    },
     "07a52f1e94eff241f0e2eba6976cf9ea166cc17b0f93bb39b63ef975c432d3bc": {
       "seenAt": "2026-11-28T15:41:15.827Z",
       "title": "Trump officials to speed president’s projects with special meeting before new Congress - The Washington Post",
@@ -2515,20 +2500,35 @@
       "seenAt": "2026-12-01T07:21:20.155Z",
       "title": "초과세수 다 풀면 1인당 173만원…김민석은 왜 지금 'K-보너스' 띄웠나 - 머니투데이",
       "targetName": "김민석"
+    },
+    "55d36e864e3b76343ab222680ae31d011f8538b7fee2541de349dec7a964b36a": {
+      "seenAt": "2026-12-01T07:31:21.096Z",
+      "title": "정청래 \"최민희 중징계 부당하고 과도…당대표 문제도 공정하게 처리돼야\" - 뉴시스",
+      "targetName": "정청래"
+    },
+    "c0f3742c436e49fbce9e391afaef4cbb6bfbbd1742c3b88538508a571dd6510e": {
+      "seenAt": "2026-12-01T07:31:21.760Z",
+      "title": "정청래 \"최민희 징계 부당…당대표 징계도 공정하게 처리돼야\" - 이데일리",
+      "targetName": "정청래"
+    },
+    "2b657d1577be9fdbb796cd92b0f5b159ef16f9143d98b7a217e69e927d173c30": {
+      "seenAt": "2026-12-01T07:31:22.443Z",
+      "title": "한동훈 “여성인권 신장 약속, 지금도 그 마음 그대로 갖고 있어” - 여성신문",
+      "targetName": "한동훈"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "55d36e864e3b76343ab222680ae31d011f8538b7fee2541de349dec7a964b36a",
+        "id": "56099fd50bf8f0491209fe501121659e4667ad3dc4b35274b44fa5735e1834bd",
         "targetId": "jung_cheongrae",
         "targetName": "정청래",
         "targetTitle": "국회 법제사법위원장",
-        "title": "정청래 \"최민희 중징계 부당하고 과도…당대표 문제도 공정하게 처리돼야\" - 뉴시스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MNm5ubE9zN0VSTmtJRlBzRDFFUndsb0FTVGk5cUFKdk42TlJFcnJ5bE5OZmlSSGdSdkUwNVd3SC1BUTAxRTItcXJZQVJYRElGWUFpMjMxUTJGWXlHRzVBLQ?oc=5\" target=\"_blank\">정청래 \"최민희 중징계 부당하고 과도…당대표 문제도 공정하게 처리돼야\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴시스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MNm5ubE9zN0VSTmtJRlBzRDFFUndsb0FTVGk5cUFKdk42TlJFcnJ5bE5OZmlSSGdSdkUwNVd3SC1BUTAxRTItcXJZQVJYRElGWUFpMjMxUTJGWXlHRzVBLQ?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 07:06:53 GMT",
-        "source": "뉴시스",
+        "title": "정청래, 이번엔 김민석 겨냥 '육성 공세'…\"모든 당원 징계 앞에 평등해야\" - 데일리안",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMimAJBVV95cUxQMXltMUlBN182S2NDTU9CSVlqZ3VlQnduMXVUZEQ0M2Q1bVFaQXNKR0JzbWNRNWRCcmJiOGIwU2V2Q2NGTzY5c29PTUxDVTNPb09TMUJoUVc5QWNpOHFVVjREM0M2R1FOUnF4bFdIS2JpTjBXZ3ZSOGJxeHh4bC16Uy1HYXpyWWxoWEJiLWJRYklJV3BLeGE2bmtYbzgzem84Mko5RGVqNmJBTmpjVDgwQVdPLXVsdncyd1ZDRDZVRzBUY1ZTeURsNW44WHh3bjN2aHlBbzhvUVZTYzA2WnlZazBaelhzMlBTdDdJQ3MxRzNjNDZKS2owY1prcnNqSEd1TU9kQ25SUzE3LW05RzFWbU5BV2p1VExZ?oc=5\" target=\"_blank\">정청래, 이번엔 김민석 겨냥 '육성 공세'…\"모든 당원 징계 앞에 평등해야\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">데일리안</font>",
+        "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQMXltMUlBN182S2NDTU9CSVlqZ3VlQnduMXVUZEQ0M2Q1bVFaQXNKR0JzbWNRNWRCcmJiOGIwU2V2Q2NGTzY5c29PTUxDVTNPb09TMUJoUVc5QWNpOHFVVjREM0M2R1FOUnF4bFdIS2JpTjBXZ3ZSOGJxeHh4bC16Uy1HYXpyWWxoWEJiLWJRYklJV3BLeGE2bmtYbzgzem84Mko5RGVqNmJBTmpjVDgwQVdPLXVsdncyd1ZDRDZVRzBUY1ZTeURsNW44WHh3bjN2aHlBbzhvUVZTYzA2WnlZazBaelhzMlBTdDdJQ3MxRzNjNDZKS2owY1prcnNqSEd1TU9kQ25SUzE3LW05RzFWbU5BV2p1VExZ?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 07:18:00 GMT",
+        "source": "데일리안",
         "ageHours": 0.2
       },
       "delivered": [],
@@ -2536,26 +2536,26 @@
     },
     {
       "post": {
-        "id": "c0f3742c436e49fbce9e391afaef4cbb6bfbbd1742c3b88538508a571dd6510e",
+        "id": "15957b396f951f0a6ceba3d755f4b5f54c636b8c0198f0f9a9ef357c4db7c4f8",
         "targetId": "jung_cheongrae",
         "targetName": "정청래",
         "targetTitle": "국회 법제사법위원장",
-        "title": "정청래 \"최민희 징계 부당…당대표 징계도 공정하게 처리돼야\" - 이데일리",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxQUjlabHowLXItZjB3NWdDX1pROEtMS01qMjFWNUVwdWdCX2JZTTBVU2RpandKWXB4dDk2ZFlDU3p4Q2QwWTczUTdQTHlqSndTczRyb01VWkt4cU1rQUZid2J4ZEVTR0pIWFJ3bHNBWEVfN2E3Yk00WXR0emZRUlVoYQ?oc=5\" target=\"_blank\">정청래 \"최민희 징계 부당…당대표 징계도 공정하게 처리돼야\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">이데일리</font>",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUjlabHowLXItZjB3NWdDX1pROEtMS01qMjFWNUVwdWdCX2JZTTBVU2RpandKWXB4dDk2ZFlDU3p4Q2QwWTczUTdQTHlqSndTczRyb01VWkt4cU1rQUZid2J4ZEVTR0pIWFJ3bHNBWEVfN2E3Yk00WXR0emZRUlVoYQ?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 07:03:07 GMT",
-        "source": "이데일리",
-        "ageHours": 0.3
+        "title": "[포토] 민주당 의원총회 참석한 정청래 의원 - 뉴데일리",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE9pVkRrNkY1QmdyVlpBb1Nza0h2Z2tBNW5OR1A5NGhOQzlKYXA2eTZqUGs0b0FuQzNialh0UkxYakNaX3l5MVZ6aGl0cG9jS28tRkxrU2lnb1JMdGFqdjVYZkp1UEIySl9fX0drRHpqamRCYlZ2V1JPNlltUdIBgAFBVV95cUxPOTdJZTE5OG0tYnhvWF9XOS15eDlFb0VaaGQxT19qWDNSTmc1cW1wWllWWVhCNXhsT3dKelE3TWVQb3JiRGxlSEdnTGMzWmtTcFVjMnNSSEdBZzRBOE1sZHdpZlVaSFFJUzlzd2FOMXlKZkliTHJlVUZIM3NQa3J5Yg?oc=5\" target=\"_blank\">[포토] 민주당 의원총회 참석한 정청래 의원</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴데일리</font>",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pVkRrNkY1QmdyVlpBb1Nza0h2Z2tBNW5OR1A5NGhOQzlKYXA2eTZqUGs0b0FuQzNialh0UkxYakNaX3l5MVZ6aGl0cG9jS28tRkxrU2lnb1JMdGFqdjVYZkp1UEIySl9fX0drRHpqamRCYlZ2V1JPNlltUdIBgAFBVV95cUxPOTdJZTE5OG0tYnhvWF9XOS15eDlFb0VaaGQxT19qWDNSTmc1cW1wWllWWVhCNXhsT3dKelE3TWVQb3JiRGxlSEdnTGMzWmtTcFVjMnNSSEdBZzRBOE1sZHdpZlVaSFFJUzlzd2FOMXlKZkliTHJlVUZIM3NQa3J5Yg?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 05:33:00 GMT",
+        "source": "뉴데일리",
+        "ageHours": 2
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "aacc30ff42662f4397848f7faff4894827c998398723be9ce65c6aa55385fb36",
-    "title": "초과세수 다 풀면 1인당 173만원…김민석은 왜 지금 'K-보너스' 띄웠나 - 머니투데이",
+    "postId": "2b657d1577be9fdbb796cd92b0f5b159ef16f9143d98b7a217e69e927d173c30",
+    "title": "한동훈 “여성인권 신장 약속, 지금도 그 마음 그대로 갖고 있어” - 여성신문",
     "bot": "jongsuk_pol_bot",
-    "runId": "46597618335",
-    "sentAt": "2026-12-01T07:21:19.713Z"
+    "runId": "46598988180",
+    "sentAt": "2026-12-01T07:31:22.108Z"
   }
 }

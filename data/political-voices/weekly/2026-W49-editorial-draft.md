@@ -3992,3 +3992,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 "최민희 중징계 부당하고 과도…당대표 문제도 공정하게 처리돼야" - 뉴시스
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 "최민희 중징계 부당하고 과도…당대표 문제도 공정하게 처리돼야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MNm5ubE9zN0VSTmtJRlBzRDFFUndsb0FTVGk5cUFKdk42TlJFcnJ5bE5OZmlSSGdSdkUwNVd3SC1BUTAxRTItcXJZQVJYRElGWUFpMjMxUTJGWXlHRzVBLQ?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 "최민희 징계 부당…당대표 징계도 공정하게 처리돼야" - 이데일리
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 "최민희 징계 부당…당대표 징계도 공정하게 처리돼야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMigAFBVV95cUxQUjlabHowLXItZjB3NWdDX1pROEtMS01qMjFWNUVwdWdCX2JZTTBVU2RpandKWXB4dDk2ZFlDU3p4Q2QwWTczUTdQTHlqSndTczRyb01VWkt4cU1rQUZid2J4ZEVTR0pIWFJ3bHNBWEVfN2E3Yk00WXR0emZRUlVoYQ?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 “여성인권 신장 약속, 지금도 그 마음 그대로 갖고 있어” - 여성신문
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 “여성인권 신장 약속, 지금도 그 마음 그대로 갖고 있어”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTFBkR0l0MkV4M1h4clY0OFlZdXVHVE10MzhHUDktVXB4eEhIdEp6NXEtUWRFS0phMENDaDdIOXRSbFJtdzNaaGdFWklvRDRoUzltTXVwblE3Wlk1d1VGR0hPSVB6V3F1TDZfX0FhbnFuMNIBc0FVX3lxTE1TcVJhVUNFaUt6Nk5Kd0tzeEdaOV82Y2tpMFJpQlUtemJyTWlUZHpmdzFMY2JWeDJVN3ZGRFZ4Y04yOERpQ3Rkd3JXejE0a2tBSG9vbmpFSGoza2hHeWc4MldHY2NQdEtJSTdjUUQxVGhCOEk?oc=5)
+
+---
+
