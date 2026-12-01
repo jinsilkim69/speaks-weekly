@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-01T06:01:19.617Z",
+  "lastCheckedAt": "2026-12-01T06:11:22.068Z",
   "seenPostIds": {
-    "2d2cc34e37dff7ff678954598242790b57b3fee7bb5f046a8d5f7c006b3e5d04": {
-      "seenAt": "2026-11-28T10:11:20.968Z",
-      "title": "이재호 연수구청장, 박찬대·송영길과 연일 대립각… ‘체급 키우기’ 나섰나 [인천 정가 레이더] - 경인일보",
-      "targetName": "송영길"
-    },
-    "2b4cc4ed0e1d87c7275eae2199197437c01e519d775a3a7daf2b9b86d2ab61d7": {
-      "seenAt": "2026-11-28T10:31:13.992Z",
-      "title": "‘최민희 중징계’에, 김민석 “드릴 말씀 없다”···친청계는 대표 사퇴 집회 - 주간경향",
-      "targetName": "김민석"
-    },
-    "bdc5fdbf15523556e32710f27cfcc5777e7e267dc03d65cdc092e58c1be9a5ed": {
-      "seenAt": "2026-11-28T10:31:14.640Z",
-      "title": "“최민희가 중징계면 김민석은?”…최민희 당원자격정지에 정청래의 반응 - 문화일보",
-      "targetName": "정청래"
-    },
     "2a3c2eeed33e95fa8303f838e465fc88b776ba651c6e7277a99d9e13778f459d": {
       "seenAt": "2026-11-28T10:41:15.433Z",
       "title": "동해 찾은 이재명 대통령…2.4GW 규모 AI 데이터센터 캠퍼스 착공 - 국제뉴스",
@@ -2515,63 +2500,126 @@
       "seenAt": "2026-12-01T06:01:22.305Z",
       "title": "Trump Media Borrows Against Bitcoin to Retire 2028 Notes - The Defiant",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "86e656a6e0e6ac83e0b12dae86617503340399805c26d1e0d604ef046a657efc": {
+      "seenAt": "2026-12-01T06:11:23.930Z",
+      "title": "신동욱 \"한동훈 가처분 신청 무가치…그래서 누가 썼나?\"[한판승부] - 노컷뉴스",
+      "targetName": "한동훈"
+    },
+    "3df27fc0ae981a80b592409c5ce4c874bb10826b08b78abfe0a3c6fc4cb66a6f": {
+      "seenAt": "2026-12-01T06:11:24.605Z",
+      "title": "국힘 원외 당협위원장 81명, 장동혁 지지…“한동훈 복당 앞서 탄핵 책임 물어야” - 전자신문",
+      "targetName": "한동훈"
+    },
+    "20da086940b820d1c5c355f2df3b3493d48f05fc4b197a64f1c46eb234f8ac80": {
+      "seenAt": "2026-12-01T06:11:25.260Z",
+      "title": "이준석 \"모두의 AI, 정치·사회 질문에 '가드레일' 안돼...답변 제한 최소화해야\" - 뉴스핌",
+      "targetName": "이준석"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "86e656a6e0e6ac83e0b12dae86617503340399805c26d1e0d604ef046a657efc",
+        "id": "2660c1f337006178332c31a5531c7f9e3d312f32b5f7b2d162c00661e41f8ad9",
         "targetId": "han_donghoon",
         "targetName": "한동훈",
         "targetTitle": "국민의힘 대표",
-        "title": "신동욱 \"한동훈 가처분 신청 무가치…그래서 누가 썼나?\"[한판승부] - 노컷뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE4xMU9Gd3c2RVNjY2Z5UVY2VllqVThHLWpPT1ltdGlOZW1nOGEya2dkTUFlVVFiU1RVNU9hRWYxcWZNNWVKZi1LY29fN2lCQThsOXVlQXd4UUVNSHd3aF9XazlR?oc=5\" target=\"_blank\">신동욱 \"한동훈 가처분 신청 무가치…그래서 누가 썼나?\"[한판승부]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">노컷뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4xMU9Gd3c2RVNjY2Z5UVY2VllqVThHLWpPT1ltdGlOZW1nOGEya2dkTUFlVVFiU1RVNU9hRWYxcWZNNWVKZi1LY29fN2lCQThsOXVlQXd4UUVNSHd3aF9XazlR?oc=5",
-        "pubDate": "Mon, 30 Nov 2026 23:00:00 GMT",
-        "source": "노컷뉴스",
-        "ageHours": 7
+        "title": "제명 10개월만에 법적 대응 나선 한동훈…재징계 공언한 장동혁 - 머니투데이",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE84NkszUXprNjA3NWRvUDdZM1ZrM3p4RjN4cW1wbE02bjBJcVR6ME5iZUVEUUNieEpZR3VzLVYzMGl5NmN5dVpUa2F6Z0ZqWFlmN2RkeVlPcUxWODF0OXlibmFMMUc1VHlNUGJ0WdIBckFVX3lxTE8tYU5WN1pMNzVvZGJPcHZONUo3Y3Nmek5GSzNfU2t1Z0thRXFOYWFQWTFlWXRoMlpHVDVselhQaTJCVWdFekRQakFGeHIwLWdlSEVRSnJWUWlJYUdQbk9vaDlBZV9CcTJPYWo1blNKNGpLQQ?oc=5\" target=\"_blank\">제명 10개월만에 법적 대응 나선 한동훈…재징계 공언한 장동혁</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">머니투데이</font>",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84NkszUXprNjA3NWRvUDdZM1ZrM3p4RjN4cW1wbE02bjBJcVR6ME5iZUVEUUNieEpZR3VzLVYzMGl5NmN5dVpUa2F6Z0ZqWFlmN2RkeVlPcUxWODF0OXlibmFMMUc1VHlNUGJ0WdIBckFVX3lxTE8tYU5WN1pMNzVvZGJPcHZONUo3Y3Nmek5GSzNfU2t1Z0thRXFOYWFQWTFlWXRoMlpHVDVselhQaTJCVWdFekRQakFGeHIwLWdlSEVRSnJWUWlJYUdQbk9vaDlBZV9CcTJPYWo1blNKNGpLQQ?oc=5",
+        "pubDate": "Mon, 30 Nov 2026 21:45:23 GMT",
+        "source": "머니투데이",
+        "ageHours": 8.4
       },
       "delivered": [],
       "archived": false
     },
     {
       "post": {
-        "id": "3df27fc0ae981a80b592409c5ce4c874bb10826b08b78abfe0a3c6fc4cb66a6f",
+        "id": "eb6a393c8fd31449c142b8d57bf89cb21e2bef2522d0a3434a59dd51ce39476a",
         "targetId": "han_donghoon",
         "targetName": "한동훈",
         "targetTitle": "국민의힘 대표",
-        "title": "국힘 원외 당협위원장 81명, 장동혁 지지…“한동훈 복당 앞서 탄핵 책임 물어야” - 전자신문",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE5MVGYxakFLWHNLOUFrYTBmYUV1bEtIUDQzYnNmWDgtdFB3OFdmQnRWTkRzUUxFX19sUDBya09DUWlieHVMWW4yY1BOMkp6SlRuZDlB?oc=5\" target=\"_blank\">국힘 원외 당협위원장 81명, 장동혁 지지…“한동훈 복당 앞서 탄핵 책임 물어야”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">전자신문</font>",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5MVGYxakFLWHNLOUFrYTBmYUV1bEtIUDQzYnNmWDgtdFB3OFdmQnRWTkRzUUxFX19sUDBya09DUWlieHVMWW4yY1BOMkp6SlRuZDlB?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 04:59:25 GMT",
-        "source": "전자신문",
-        "ageHours": 1
+        "title": "한동훈, 장동혁에 선전포고...10개월 만에 막 오른 ‘당권 본게임’ - 투데이신문",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5vdGNvcnNQWk0xLXVKeGdvWWxPRmxkaTVYZkVKQ1VQV21YVE9lRDZEREdlTkZOaElFZHA3b2pSaS1LQVBfUWN2am9XS2JDbGdxWTBkb0JFRnRVZWRneS1NaGl2SUNPYXJBaWQ5bHZSNNIBb0FVX3lxTE5vdGNvcnNQWk0xLXVKeGdvWWxPRmxkaTVYZkVKQ1VQV21YVE9lRDZEREdlTkZOaElFZHA3b2pSaS1LQVBfUWN2am9XS2JDbGdxWTBkb0JFRnRVZWRneS1NaGl2SUNPYXJBaWQ5bHZSNA?oc=5\" target=\"_blank\">한동훈, 장동혁에 선전포고...10개월 만에 막 오른 ‘당권 본게임’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">투데이신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vdGNvcnNQWk0xLXVKeGdvWWxPRmxkaTVYZkVKQ1VQV21YVE9lRDZEREdlTkZOaElFZHA3b2pSaS1LQVBfUWN2am9XS2JDbGdxWTBkb0JFRnRVZWRneS1NaGl2SUNPYXJBaWQ5bHZSNNIBb0FVX3lxTE5vdGNvcnNQWk0xLXVKeGdvWWxPRmxkaTVYZkVKQ1VQV21YVE9lRDZEREdlTkZOaElFZHA3b2pSaS1LQVBfUWN2am9XS2JDbGdxWTBkb0JFRnRVZWRneS1NaGl2SUNPYXJBaWQ5bHZSNA?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 00:27:29 GMT",
+        "source": "투데이신문",
+        "ageHours": 5.7
       },
       "delivered": [],
       "archived": false
     },
     {
       "post": {
-        "id": "20da086940b820d1c5c355f2df3b3493d48f05fc4b197a64f1c46eb234f8ac80",
-        "targetId": "lee_junseok",
-        "targetName": "이준석",
-        "targetTitle": "개혁신당 의원",
-        "title": "이준석 \"모두의 AI, 정치·사회 질문에 '가드레일' 안돼...답변 제한 최소화해야\" - 뉴스핌",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MdWR4cllGWUttcnRsdmRwXzVpcXdPdGZlQ3hJb1pSYVFxWU5GaEVnM3hOVEhQZ3llNGgzSGVSOWR1WVBJRk5sMm5YZkdXTzh0UldzMm9yX0NoV3lt?oc=5\" target=\"_blank\">이준석 \"모두의 AI, 정치·사회 질문에 '가드레일' 안돼...답변 제한 최소화해야\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스핌</font>",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MdWR4cllGWUttcnRsdmRwXzVpcXdPdGZlQ3hJb1pSYVFxWU5GaEVnM3hOVEhQZ3llNGgzSGVSOWR1WVBJRk5sMm5YZkdXTzh0UldzMm9yX0NoV3lt?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 05:59:00 GMT",
+        "id": "52e545ca1b93b2dfb9901134bc498cf58ef717838f75b48a76a58d5e8f4afe76",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "[KBS 열린토론] 강전애 “한동훈 가처분? 인용될 가능성 적어” - KBS 뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6ZVUzbUQ0T0dHcC1naVZSNFpVbFRVbEpSc24zYlNCNkltVHY2cXl0ZlBBaVNBOHZBc3ZDSURQZkN3NGp4STNsYkYzaWhLYzlKOGJ5TUw1T0xDakU?oc=5\" target=\"_blank\">[KBS 열린토론] 강전애 “한동훈 가처분? 인용될 가능성 적어”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBS 뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6ZVUzbUQ0T0dHcC1naVZSNFpVbFRVbEpSc24zYlNCNkltVHY2cXl0ZlBBaVNBOHZBc3ZDSURQZkN3NGp4STNsYkYzaWhLYzlKOGJ5TUw1T0xDakU?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 05:47:00 GMT",
+        "source": "KBS 뉴스",
+        "ageHours": 0.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "8c775decae9f966028546397463ffddbd406437a8367b71a5fa2765066a71613",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "최민희 \"재심 신청했다, 너무 가혹\"...\"김민석은 더 큰 징계 받아야\" - JTBC",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fNTJrSzV5Y0V0NGV1NUpVNWE4Z2w5eWVDWFZGa0xqTkJ4ejFVNGxNNFkxakhyY21KZm1ONWxuRVVsYk5DZnFsOTJHU1hZcDNra3BhZw?oc=5\" target=\"_blank\">최민희 \"재심 신청했다, 너무 가혹\"...\"김민석은 더 큰 징계 받아야\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">JTBC</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fNTJrSzV5Y0V0NGV1NUpVNWE4Z2w5eWVDWFZGa0xqTkJ4ejFVNGxNNFkxakhyY21KZm1ONWxuRVVsYk5DZnFsOTJHU1hZcDNra3BhZw?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 02:43:00 GMT",
+        "source": "JTBC",
+        "ageHours": 3.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "b501561f3dbf795d0bf490e3dbd61b8bac6d53c55ac5ec092ef9c6eb5b52ce88",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "의원총회 참석하는 정청래 의원 - 뉴스핌",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GSWc5cFpEMHo0d0ZiOTNPYUZXOGJOSmlMRUJVVDNLak9CM21UUXh2WEcyN05KcWZlZzRsWkxmdEplUl9DNzRBcTktcHB2dGdFcktlQTJUa1F6dVhq?oc=5\" target=\"_blank\">의원총회 참석하는 정청래 의원</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스핌</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GSWc5cFpEMHo0d0ZiOTNPYUZXOGJOSmlMRUJVVDNLak9CM21UUXh2WEcyN05KcWZlZzRsWkxmdEplUl9DNzRBcTktcHB2dGdFcktlQTJUa1F6dVhq?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 05:47:00 GMT",
         "source": "뉴스핌",
-        "ageHours": 0
+        "ageHours": 0.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "9f85d6aaa270ea5ed74c1078755f30d5eb5b8c35122e8ec9b1ffd4c4694ac36c",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "민주당, 참여정부 민정수석 이호철 윤리심판원 회부...조국혁신당 반발 - 굿모닝충청",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBJbGQxalFveFYwV1dlU0xYRngwUHl2OEJIZGJFV0l2VFpyX1ZqR291dmN6enlocjMwbWU4RlFpSFlRSFhJS19ldHM1NlNJZS10OGFMNUtFOWlzLXdia2FDeE1oZlZadUhkSXkwRVJyd1RoUQ?oc=5\" target=\"_blank\">민주당, 참여정부 민정수석 이호철 윤리심판원 회부...조국혁신당 반발</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">굿모닝충청</font>",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJbGQxalFveFYwV1dlU0xYRngwUHl2OEJIZGJFV0l2VFpyX1ZqR291dmN6enlocjMwbWU4RlFpSFlRSFhJS19ldHM1NlNJZS10OGFMNUtFOWlzLXdia2FDeE1oZlZadUhkSXkwRVJyd1RoUQ?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 05:54:43 GMT",
+        "source": "굿모닝충청",
+        "ageHours": 0.3
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "b0b0296c4ef03b4625e378f2b821928f797fbbaad4d5fc14929c2a8c62416ebb",
-    "title": "Trump Media Borrows Against Bitcoin to Retire 2028 Notes - The Defiant",
+    "postId": "20da086940b820d1c5c355f2df3b3493d48f05fc4b197a64f1c46eb234f8ac80",
+    "title": "이준석 \"모두의 AI, 정치·사회 질문에 '가드레일' 안돼...답변 제한 최소화해야\" - 뉴스핌",
     "bot": "jongsuk_pol_bot",
-    "runId": "46587207845",
-    "sentAt": "2026-12-01T06:01:21.929Z"
+    "runId": "46588474503",
+    "sentAt": "2026-12-01T06:11:24.934Z"
   }
 }

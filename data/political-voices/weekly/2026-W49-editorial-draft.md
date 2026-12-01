@@ -3693,3 +3693,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 신동욱 "한동훈 가처분 신청 무가치…그래서 누가 썼나?"[한판승부] - 노컷뉴스
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 신동욱 "한동훈 가처분 신청 무가치…그래서 누가 썼나?"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYkFVX3lxTE4xMU9Gd3c2RVNjY2Z5UVY2VllqVThHLWpPT1ltdGlOZW1nOGEya2dkTUFlVVFiU1RVNU9hRWYxcWZNNWVKZi1LY29fN2lCQThsOXVlQXd4UUVNSHd3aF9XazlR?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 국힘 원외 당협위원장 81명, 장동혁 지지…“한동훈 복당 앞서 탄핵 책임 물어야” - 전자신문
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 국힘 원외 당협위원장 81명, 장동혁 지지…“한동훈 복당 앞서 탄핵 책임 물어야”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5MVGYxakFLWHNLOUFrYTBmYUV1bEtIUDQzYnNmWDgtdFB3OFdmQnRWTkRzUUxFX19sUDBya09DUWlieHVMWW4yY1BOMkp6SlRuZDlB?oc=5)
+
+---
+
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 이준석 "모두의 AI, 정치·사회 질문에 '가드레일' 안돼...답변 제한 최소화해야" - 뉴스핌
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이준석 "모두의 AI, 정치·사회 질문에 '가드레일' 안돼...답변 제한 최소화해야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MdWR4cllGWUttcnRsdmRwXzVpcXdPdGZlQ3hJb1pSYVFxWU5GaEVnM3hOVEhQZ3llNGgzSGVSOWR1WVBJRk5sMm5YZkdXTzh0UldzMm9yX0NoV3lt?oc=5)
+
+---
+
