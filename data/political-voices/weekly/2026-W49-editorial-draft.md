@@ -3212,3 +3212,16 @@
 
 ---
 
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 이준석 "美에 '봐달라' 아닌 '믿어도 된다' 해야" | - 엔지오프레스
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이준석 "美에 '봐달라' 아닌 '믿어도 된다' 해야" |
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE5hR3lOOWsxN1oyeVRRa1FRc1E4RjRzYWc2cFZUVEI4VmcxN19pWjQtQ1o0czRqOGlJYVRjSDBwZWVINjR3bXpIUmd3bDNaeVFHSDVQNThxdk00cl9EamthUjd6cUlvUE1oRmpzZA?oc=5)
+
+---
+
