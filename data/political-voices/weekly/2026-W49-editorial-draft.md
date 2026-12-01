@@ -4486,3 +4486,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 최민희 "김민석 해당행위 중대"…정청래 "당대표도 공정하게"(종합) - 연합뉴스
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 최민희 "김민석 해당행위 중대"…정청래 "당대표도 공정하게"(종합)
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYaU9wZWZMY0psZzAwU3ZRZnBHTkJvbUNRR2t0bmRpbzJJVkZGTTItSGVHVUhVVjNyWTY0andvdzNtR2doQVJNUHlyZ2RBNC04ZjlGYV9mMWhaRVHSAWBBVV95cUxPc2hzMXZuSkYxLVBNbnA5UjRMb3hLcDdRYVFMTkpnN0Z5bEgtYnYyMlBRUHUtNE1TQjNOcjVqbmt0VExHSW0xZWFJQkdzQk5NOFQweE9tczI1QzMyTU9EaG4?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래 "최민희 징계 부당하다…김민석 징계 공정하게 하라" - 프레시안
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 "최민희 징계 부당하다…김민석 징계 공정하게 하라"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMif0FVX3lxTFA4c2VDNjNHVTY4TWVId3RIR2lLZUt0YjV2dUFQSjU3X2tiOTVjMTNQVURBUzNKY24wQ0pMRE9yU0x2ejljSmJMRFVsWHZwWnlLcldNbXJOaGhlR2RqOHFFU1NvcWxqMVN6eEZiY2NheWxrVWdJOHNuWHNYa1Joejg?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** ‘반도체 초과세수 국민배당’ 하루 만에 발 뺀 김민석…“아이디어 차원” - 아시아투데이
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] ‘반도체 초과세수 국민배당’ 하루 만에 발 뺀 김민석…“아이디어 차원”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTFBUTUZQRUgzRkdnTUZ6Z05oX1p5d0piNWZMRDk0cGFhM3ZTWXNfdTJERDVhSmRSb1hrWnZzcnE0MXN2eFhuS0dyZWVjZDA2RTNGNDdQaGdVTkxhSjJCdmZFNkhIRWR6Y3otRWttRnFR?oc=5)
+
+---
+
