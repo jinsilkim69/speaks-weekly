@@ -3186,3 +3186,29 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국 지지한 이호철 전 민정수석 "나를 중징계하라" - OhmyNews
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국 지지한 이호철 전 민정수석 "나를 중징계하라"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTFAzNy14LW9mTHdPeEZqdDJNY1MwUG5YZGl0ZFJwQlE2d2ZKaDVjS1IwZ3BpWG9hb1ByaUxfNm96RlE4NWE2YUR1RnZtMEZhWmdNRHhyWjFVb0RoNlJEOFhzZl9zY3VsMHhBdVVBWElaaDd0OHdfR1g40gF0QVVfeXFMTzRUdFltX1c2Y3QtQmtaMEk0ZU5TYUE2R3ZHX1ZMNmdTMjB4MzZibDJ3Vjc2N2x6MjJSaU93WE10Wm9yeGVLRUw2UFVuMjJmcWJFVjNTUV80WFNMb201ci12MDJPZHpOQThyX21MdkJVOWRIN2c?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 노무현정부 민정수석 “조국 지지했다가 與윤리심판원 출석…나도 중징계하라” - 미주중앙일보
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 노무현정부 민정수석 “조국 지지했다가 與윤리심판원 출석…나도 중징계하라”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Sc254UmNlVUhHb2hoNnpRMXVEdTI3RWxRRTh3Q0prTjdMY0gwLUVQUnZ0ZzkyQzF0VWlzcmxFeVUwZlBBU0gxZEZDYWNsRmdaeURHZmJPdlp3S1JBWUk5ZGd3?oc=5)
+
+---
+
