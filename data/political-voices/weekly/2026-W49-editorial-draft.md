@@ -4265,3 +4265,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 "최민희 징계 부당‥당 대표 징계도 공정 처리돼야" - MBC 뉴스
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 "최민희 징계 부당‥당 대표 징계도 공정 처리돼야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTE0xaWhjazR1d2dQLVlkc09kOFd4NHZ1NlR2TjNDZ1lpMXU4M2tnTkR3bTRGRDBPOEhDdHE5T1hrTm5VX2o1eWJ0eXFPdThHdFZMYmpOM2ZRbV8ya29DRzRSX1hoN3hLc25SZkVsOFEtWHV2TUlZaFdGLdIBeEFVX3lxTE9EdmE0M0F1TlNTdmZiV0RjajNwYU9xSllGTnVabVRoSGZVbWc3ZDFOMm4yMHZMQXlFY0M3WXk0U3ctcEFaS1gxUkh6YnFTSDU5R1Q2cVB5OV90ZWUtN3Z4Z3M4RjJjN0lYSG1EM3llTXA5WmM4eE5Peg?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석, ‘초과세수 국민배당’ 비판에 “추가 정책수단 없는지 충분히 토론” - 굿모닝경제
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석, ‘초과세수 국민배당’ 비판에 “추가 정책수단 없는지 충분히 토론”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLYWFpR3pKTkFFSFN3WFowRDRfclJVaXRVSUdZakxuc3lRbl8wU2tBMllQRUozZ1dWV3gwem0yZVV5a3ZQV3QxVk9GaFJPZmQwNndPVHZMU2w3RlVCUUp3RG1tTkU3YUY5VVdkMg?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령, ‘2026 기부·나눔단체 초청행사’ 기부·봉사단체 관계자들 격려 - 정경시사 FOCUS
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령, ‘2026 기부·나눔단체 초청행사’ 기부·봉사단체 관계자들 격려
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FX042ODRpblF5ZWd0ZDVaQk8xb0xlMl95S1dyTGFOclBISWgzV3NFWC1JaElHUUpORUluRklKNGdWMG9IcFltNUZZeWd5Y1Exbm9DWHk2eDJrQkpjNS0yMFdZd0tjR1NX?oc=5)
+
+---
+
