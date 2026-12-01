@@ -4876,3 +4876,29 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 김길모 조국혁신당 세종시지역위원장 “교직원 희생 비통, 다시는 이런 비극 없어야” - 충청타임즈
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김길모 조국혁신당 세종시지역위원장 “교직원 희생 비통, 다시는 이런 비극 없어야”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qdFZZVzkzbVRfNG9qT1pHQzVxcTkxT1M3V1hqOG1nZ0ZNNEpHdjBBX3N6Q2dIeUg1cGphaHo4UVg5X3dIWWVjSFQ3Q0xMMktpVnlKVFF5akFUM083d3J4S2pkZXVqMEhl?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Analysis | Voters want action on affordability. Trump’s people are focused on his projects. - The Washington Post
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Analysis | Voters want action on affordability. Trump’s people are focused on his projects.
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaUF3Nnpld3Bzai01eTk2NmZkREMxUS1YRWNYMmh2RXJFSjFrRUd3Wm5fQW96LThOSWJiZHJ2SU8wdGI5Zlp6OXJaak1OakpXMGdXck52RzJ3c3oyUGs3ZVk2anBsU0NpRlRSZ2Q4QXJCZFNHR09JRDdXbm96d2FMcy1VMDMzTTVBZ3ItbWk2SE5kbWsycWl6SGNmUnpJTGxBNEZsY1F0dzNLVWVkcTdsTWp1RDdXdDk0RjNlSzRTOEU?oc=5)
+
+---
+
