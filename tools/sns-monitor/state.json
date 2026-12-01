@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-01T05:41:15.814Z",
+  "lastCheckedAt": "2026-12-01T05:51:14.756Z",
   "seenPostIds": {
-    "0181e52418963a672cbb6d805df7c930d2e1f838c81f43832f856bc16bfb0848": {
-      "seenAt": "2026-11-28T09:51:16.663Z",
-      "title": "김민석, 최민희 당원권 정지 2년 중징계에 \"특별히 드릴 말씀 없어\" - 뉴시스",
-      "targetName": "김민석"
-    },
-    "3aed14a17804d6703090c64399325f025be4277f7915b98a8924f202405d70d8": {
-      "seenAt": "2026-11-28T09:51:17.405Z",
-      "title": "김민석, ‘최민희 중징계’에 “드릴 말 없다”…사퇴 촉구 집회도 - 중앙일보",
-      "targetName": "김민석"
-    },
-    "fe9b40a7a0e66555b556d0c24169bff64339cb08e97fcec66bd83d4a4d71cc80": {
-      "seenAt": "2026-11-28T10:01:16.427Z",
-      "title": "일 잘하는 현역 국회의원 2위 서영교, 3위 정청래…1위는? - 중앙일보",
-      "targetName": "정청래"
-    },
     "b35ae633f599d41149f6cab65d762e794686d040a165ba7f025659df79138d2a": {
       "seenAt": "2026-11-28T10:01:17.135Z",
       "title": "이재명 대통령 “성형 후기 조작, 국민 기만 범죄 엄정 대응” - 진일보 | 전남일보",
@@ -2515,20 +2500,67 @@
       "seenAt": "2026-12-01T05:41:18.730Z",
       "title": "대화하는 정청래-정성호 - 데일리안",
       "targetName": "정청래"
+    },
+    "6e6bd778736de025b364a443ca2a30599b47e3e4f862d32f881629f4d7769448": {
+      "seenAt": "2026-12-01T05:51:15.868Z",
+      "title": "「M포토」 대화하는 송영길-박선원 - M이코노미뉴스",
+      "targetName": "송영길"
+    },
+    "eb949c20954e213e9ca2b6a5fab7effdcb133e348e93f09fe271bad1ff8a3d40": {
+      "seenAt": "2026-12-01T05:51:16.559Z",
+      "title": "진종오 \"한동훈 제명은 징계 아닌 숙청...법적 대응? 정치로 풀기 위해 참아온 것\" - YTN",
+      "targetName": "한동훈"
+    },
+    "dfe1ef91ef079760f8f3daea1826b46534f3e7a204280b7160d52ea99f11f0a1": {
+      "seenAt": "2026-12-01T05:51:17.224Z",
+      "title": "“한동훈, 전대 무조건 출마해야···안그러면 친한계 와장창 무너질 수도” - 주간경향",
+      "targetName": "한동훈"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "6e6bd778736de025b364a443ca2a30599b47e3e4f862d32f881629f4d7769448",
-        "targetId": "song_younggil",
-        "targetName": "송영길",
-        "targetTitle": "소나무당 대표",
-        "title": "「M포토」 대화하는 송영길-박선원 - M이코노미뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTTTNnaGVBQ3ZBNGdBVGhGc3BhUUNrMjhVX3h5OEZhYVo3NnVsY3c0bDIweGgwbkVoZndDaDY3d3djSDB2LWd2TkwxbEhzN2I5ZS1OcG9ZOGdoOTJIbVcybEhNSkhPX2s?oc=5\" target=\"_blank\">「M포토」 대화하는 송영길-박선원</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">M이코노미뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTTTNnaGVBQ3ZBNGdBVGhGc3BhUUNrMjhVX3h5OEZhYVo3NnVsY3c0bDIweGgwbkVoZndDaDY3d3djSDB2LWd2TkwxbEhzN2I5ZS1OcG9ZOGdoOTJIbVcybEhNSkhPX2s?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 05:30:48 GMT",
+        "id": "575ea4512c7df4ec06ca4acc4d957417db93e979b25d14fb753702d8412cd3c7",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "「M포토」 의원총회 참석한 더불어민주당 정청래 의원 - M이코노미뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xYk8zcjhRTmFLZzN3M2dha2sxQ2sxaXhSQ3FRTDNWZ3liQ0tmVmFDUVJGSTJWSlBpYjhvUmVvV0szZjVySjE5Q2o3emVXUjdhazFYWHpEdDZGSldCTERiZUxGd0QtTWM?oc=5\" target=\"_blank\">「M포토」 의원총회 참석한 더불어민주당 정청래 의원</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">M이코노미뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xYk8zcjhRTmFLZzN3M2dha2sxQ2sxaXhSQ3FRTDNWZ3liQ0tmVmFDUVJGSTJWSlBpYjhvUmVvV0szZjVySjE5Q2o3emVXUjdhazFYWHpEdDZGSldCTERiZUxGd0QtTWM?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 05:41:49 GMT",
         "source": "M이코노미뉴스",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "0201454649d0ac35876cf41748ff79610a57570d6e0603b3896634b1d630e280",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국혁신당 “미래대응기금, 양당 전유물 아냐…일방적 의사진행 중단하라” - 동아일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFBLRnJ2bHc0OWhPcjFDeTRCUUY1cHE3aU5Qc1ZCdkJfTzFNRU9Eb20wVl9FTkJZY1l4eWR5dWs2cmdPQkZOTHVIOXpxbUgwUkxDemdTQVE5NUY0SDdPc3k3c2lDUDBkOWJQY1lZTWg2djJJZERBMEdn0gFmQVVfeXFMTjQxRm00Z0gyTUZlQnJ1NkJXVXIyMXVCUVBNOURTUnQtMnlNYkF6d0N0X3dvTmtqb2dDVm80Yjd0S2FFRFVlc0NiMzd2VGhZQmJ5MWNJU3pObWZGRDgwcUpUbW5fd3dR?oc=5\" target=\"_blank\">조국혁신당 “미래대응기금, 양당 전유물 아냐…일방적 의사진행 중단하라”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">동아일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBLRnJ2bHc0OWhPcjFDeTRCUUY1cHE3aU5Qc1ZCdkJfTzFNRU9Eb20wVl9FTkJZY1l4eWR5dWs2cmdPQkZOTHVIOXpxbUgwUkxDemdTQVE5NUY0SDdPc3k3c2lDUDBkOWJQY1lZTWg2djJJZERBMEdn0gFmQVVfeXFMTjQxRm00Z0gyTUZlQnJ1NkJXVXIyMXVCUVBNOURTUnQtMnlNYkF6d0N0X3dvTmtqb2dDVm80Yjd0S2FFRFVlc0NiMzd2VGhZQmJ5MWNJU3pObWZGRDgwcUpUbW5fd3dR?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 05:40:31 GMT",
+        "source": "동아일보",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "b0b0296c4ef03b4625e378f2b821928f797fbbaad4d5fc14929c2a8c62416ebb",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump Media Borrows Against Bitcoin to Retire 2028 Notes - The Defiant",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMnpwblFXazBVUmxCZjVYLW5Ea1dFZ1FHQnhYVWFHcHNBWFBsRFFheWg5S2pjRFdmOGVvT3pCM3N4bGxnNFNNdmRQZnRLSTZGa21LS2xHbXFycm1fa216Mlp1bnl6SG4xYmpQNHpLMVVwajZEVXRmYUw0ZXhhTUtQTFhUaUNDdnhkemdtbDFMSHNnNlFUVWdUS3VkeXNCSzZsa1FxNU1NNFVkUQ?oc=5\" target=\"_blank\">Trump Media Borrows Against Bitcoin to Retire 2028 Notes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Defiant</font>",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMnpwblFXazBVUmxCZjVYLW5Ea1dFZ1FHQnhYVWFHcHNBWFBsRFFheWg5S2pjRFdmOGVvT3pCM3N4bGxnNFNNdmRQZnRLSTZGa21LS2xHbXFycm1fa216Mlp1bnl6SG4xYmpQNHpLMVVwajZEVXRmYUw0ZXhhTUtQTFhUaUNDdnhkemdtbDFMSHNnNlFUVWdUS3VkeXNCSzZsa1FxNU1NNFVkUQ?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 05:38:10 GMT",
+        "source": "The Defiant",
         "ageHours": 0.2
       },
       "delivered": [],
@@ -2536,10 +2568,10 @@
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "6b49c0112cc4407cfa3be6936872bea226c34f1bf48a66cc113917ac1abb8bbe",
-    "title": "대화하는 정청래-정성호 - 데일리안",
+    "postId": "dfe1ef91ef079760f8f3daea1826b46534f3e7a204280b7160d52ea99f11f0a1",
+    "title": "“한동훈, 전대 무조건 출마해야···안그러면 친한계 와장창 무너질 수도” - 주간경향",
     "bot": "jongsuk_pol_bot",
-    "runId": "46584738334",
-    "sentAt": "2026-12-01T05:41:18.360Z"
+    "runId": "46585973486",
+    "sentAt": "2026-12-01T05:51:16.888Z"
   }
 }

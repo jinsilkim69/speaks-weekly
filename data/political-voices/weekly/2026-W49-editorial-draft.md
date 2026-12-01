@@ -3615,3 +3615,42 @@
 
 ---
 
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 「M포토」 대화하는 송영길-박선원 - M이코노미뉴스
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 「M포토」 대화하는 송영길-박선원
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTTTNnaGVBQ3ZBNGdBVGhGc3BhUUNrMjhVX3h5OEZhYVo3NnVsY3c0bDIweGgwbkVoZndDaDY3d3djSDB2LWd2TkwxbEhzN2I5ZS1OcG9ZOGdoOTJIbVcybEhNSkhPX2s?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 진종오 "한동훈 제명은 징계 아닌 숙청...법적 대응? 정치로 풀기 위해 참아온 것" - YTN
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 진종오 "한동훈 제명은 징계 아닌 숙청...법적 대응? 정치로 풀기 위해 참아온 것"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE83a3JjN2MtV2hJTm1UVDk3RWpMSFZ0a2t3cmQweVdCSzVMN1VMbGZKT2FUcHJKRXB5UG9XSUdIWHk5bEt6cHh0Z2VjZDhrS0hEaGxjMmxvWG5DTEROQlE?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** “한동훈, 전대 무조건 출마해야···안그러면 친한계 와장창 무너질 수도” - 주간경향
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] “한동훈, 전대 무조건 출마해야···안그러면 친한계 와장창 무너질 수도”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE92aGhSa1kyUnRyWDVIWm5VRGVia2NwQ0N3dHhjTXgxbm5vcnhOME4tTERGb1QwLW9Qb04zOHR2UlNRdUZtWTI3ekZORTh0cmMzcHA1M2pyRDljN1pYVXc?oc=5)
+
+---
+
