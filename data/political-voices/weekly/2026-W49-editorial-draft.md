@@ -3394,3 +3394,29 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석, 현금살포 비판에 “반도체 초과세수, 국민적 기여 존재” - 중앙일보
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석, 현금살포 비판에 “반도체 초과세수, 국민적 기여 존재”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OQUE2WmtiUE5QOFlXdmlaSnNPZjlRZ3hJV1hCemROREdYYUZzUi0zSWhWOEcxb2JZNW41TTdHeV93eHBnckFiV1JKSnJyNDAxLTE5ZDJR?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 박지원 “정청래도 대통령에 대한 충성심 강해, 분당 없을 것” [김은지의 뉴스IN] - 시사IN
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 박지원 “정청래도 대통령에 대한 충성심 강해, 분당 없을 것”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE5yWl9vVl9oYk9HMkhub19zMkIxdl9yYWpBcGgtdHNNVWtsMXlZajl3ZlEzZGdIdEl1cS1HUlloOGl4cGNfUEkxYXcyd3NUVFhic2xsRjEtaGRwMFpuTUFab200eUt4YkVwQkE?oc=5)
+
+---
+
