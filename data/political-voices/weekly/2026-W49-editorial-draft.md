@@ -5136,3 +5136,16 @@
 
 ---
 
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 유시민, 최민희 징계 작심 비판.. 송영길과 정면충돌하며 내홍 격화 > 뉴스 - 지데일리
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 유시민, 최민희 징계 작심 비판.. 송영길과 정면충돌하며 내홍 격화 > 뉴스
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqNWZhcWwzdE9ISVFMV29wLTA1aHNVOEM4Wll6RDRPUWs5bFdwUGhMb0txcU1QU3p3aG5ZQzBMa1l5OUVId0NOTi1xR2lYcU8tSXFkT2JIX1pvek5WQnJmNHVCUUE2MGc?oc=5)
+
+---
+
