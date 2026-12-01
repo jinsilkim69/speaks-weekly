@@ -4655,3 +4655,29 @@
 
 ---
 
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길, '민주당 망조' 유시민에..."최민희 징계 불가피, 민주당 바로 서는 전환점" - YTN
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길, '민주당 망조' 유시민에..."최민희 징계 불가피, 민주당 바로 서는 전환점"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTFB3aTQ0MGFOSnVRWnZLUElfOUV6a3AwOXBxUXVNYzBrOHdZWWFzUG0yYmlJSzFsSlZSdFRQNktGYlV3XzVpYmM5R2RrQzB3Y0VqVTZkOUpDcmdSUFdkTVE?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Fox News host praised for what she did next after being called out by Trump - Indy100
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Fox News host praised for what she did next after being called out by Trump
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbGplUGhya2VvMjRqTi16VTR0dEVwVzZnLWxKYjU3NVpwZDFUaWxlODNJZFFtdXdlUmc2aG5UVFZZS2lIVnNPOHBMOExoam5XdFlINEw0SEI0VTVTUGFIZzZvXzNQVHhGbHVyX1V3aUhWX1F4aGh4bnI0a2RxQXJ3V1FUam9EU3Z0dmNz?oc=5)
+
+---
+
