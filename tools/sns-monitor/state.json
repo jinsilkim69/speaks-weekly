@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-01T12:11:15.628Z",
+  "lastCheckedAt": "2026-12-01T12:21:13.877Z",
   "seenPostIds": {
     "d1c338eeef981fe9b86650108318a01cdcbcaf3456fa64b847dc152ebd02876d": {
       "seenAt": "2026-11-29T05:11:17.030Z",
@@ -2500,33 +2500,19 @@
       "seenAt": "2026-12-01T12:01:20.404Z",
       "title": "홍준표, 한동훈 가처분에 “참 비열한 자”… 별세한 장인 거론하며 직격 - 더퍼블릭",
       "targetName": "한동훈"
+    },
+    "e6b2776e3cae814edbabaaf5d8cbdfcfce4e1a4a5d898a2a669dab8169c1bb3d": {
+      "seenAt": "2026-12-01T12:21:14.515Z",
+      "title": "이재명 대통령 부부, 2026년 기부·나눔 초청 행사 - 뉴스체인지",
+      "targetName": "이재명"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "e6b2776e3cae814edbabaaf5d8cbdfcfce4e1a4a5d898a2a669dab8169c1bb3d",
-        "targetId": "lee_jaemyung",
-        "targetName": "이재명",
-        "targetTitle": "대통령",
-        "title": "이재명 대통령 부부, 2026년 기부·나눔 초청 행사 - 뉴스체인지",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE5wM1E5X1ZQa042V1RtNmMtSkJLa1dnY1hqVHlzWTVOVWY1VFl3TVRIMXVObkNjd2gzLWc4RW5uSXVCcG5PVm5jVzNtQQ?oc=5\" target=\"_blank\">이재명 대통령 부부, 2026년 기부·나눔 초청 행사</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스체인지</font>",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5wM1E5X1ZQa042V1RtNmMtSkJLa1dnY1hqVHlzWTVOVWY1VFl3TVRIMXVObkNjd2gzLWc4RW5uSXVCcG5PVm5jVzNtQQ?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 07:26:00 GMT",
-        "source": "뉴스체인지",
-        "ageHours": 4.8
-      },
-      "delivered": [
-        "8fdc3f4b1dbf2dc5122f780054dd64fe1a8a0fcaad00c76ceb9e5b758b49ecc3"
-      ],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "69915a64df77528c82a2dd2afef0f804ffdccf768c463c4423c7fecba811646c",
-    "title": "홍준표, 한동훈 가처분에 “참 비열한 자”… 별세한 장인 거론하며 직격 - 더퍼블릭",
+    "postId": "e6b2776e3cae814edbabaaf5d8cbdfcfce4e1a4a5d898a2a669dab8169c1bb3d",
+    "title": "이재명 대통령 부부, 2026년 기부·나눔 초청 행사 - 뉴스체인지",
     "bot": "jongsuk_pol_bot",
-    "runId": "46641986118",
-    "sentAt": "2026-12-01T12:01:19.808Z"
+    "runId": "46645238085",
+    "sentAt": "2026-12-01T12:21:14.509Z"
   }
 }
