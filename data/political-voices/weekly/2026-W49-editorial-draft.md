@@ -4421,3 +4421,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** "최민희 중징계 '부당'"…정청래, 또 '김민석 직격' - 뉴스토마토
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] "최민희 중징계 '부당'"…정청래, 또 '김민석 직격'
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5saklKQXVnMzhlMmM5djlUY2E5dHp0Y0FYTlRtRl9fZ3V0c2hMY3NjSVg0WkRwdnQ4MDVVRzQ1NnZZR2RjYktYMXZHTDJjUVRKUFliOHFSVGxQQWJiTm5MXw?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 부부, 2026년 기부·나눔 초청 행사 - 한국미디어뉴스
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 부부, 2026년 기부·나눔 초청 행사
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XazFDREwxZTFRbF9NZUNhQWw0VlRkN1diYVZrelFlWjRmTS1LYnBQc05SdjRsX2E5TVNGR3Q5Q3RGWFRuVWhsdTNZMy1MRFFaVzZNa3BHcHFfRURCSFQwQUhqTnRPZw?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 "최민희 징계 부당, 당대표 징계도 공정하게 처리돼야" - OhmyNews
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 "최민희 징계 부당, 당대표 징계도 공정하게 처리돼야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTFBFNm9zRmRVU3lCWUhXZ0UyeG1qNkdLaFRYZUw1RV95cno4VndTQUtDYnlyS3pNUnZPQkNVa3FCWmh4dDZOUFBfakJDa3k1MlRRZC1wZm8tTXFPNU56WVh0S1pxd2g3ME1OVFdNVHpaUExRMEEyb0Vn0gF0QVVfeXFMUDBNSFhDX2h4d1pxVWgtUUprdkdULVk0M2ZhenJmNmZMWkhPTEgyNkhNb1haVHd3VTRZTzVmN3REZkhsd1k2ZU5GWG1QRlBnQkUzSjNGeXVZd0JhbEVEcDVZZkE1SmJQNUdXZ3B2NER5Z0JhU1M?oc=5)
+
+---
+
