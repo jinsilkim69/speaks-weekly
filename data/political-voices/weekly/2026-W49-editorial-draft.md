@@ -3810,3 +3810,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 국힘, 오늘 의총서 '조작 징계' 의혹 격론 전망…한동훈 이번 주 가처분 예고 - 뉴시스
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 국힘, 오늘 의총서 '조작 징계' 의혹 격론 전망…한동훈 이번 주 가처분 예고
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTE9CZ2JZbkVaVXRvLTNUWjEtZ2NmbWxlampoWG4zblBZbW9MMTZlX0pJMEJoNkpLLUliYnlvSFh5N1dWZVROXzNFMGhuTWJWbEhYWUFWWVpUYlhPMXJfdUpYcWZqX3FGVDVTYnY5Z25qdHpIazVpa0tEadIBeEFVX3lxTE9CZ2JZbkVaVXRvLTNUWjEtZ2NmbWxlampoWG4zblBZbW9MMTZlX0pJMEJoNkpLLUliYnlvSFh5N1dWZVROXzNFMGhuTWJWbEhYWUFWWVpUYlhPMXJfdUpYcWZqX3FGVDVTYnY5Z25qdHpIazVpa0tEaQ?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국당 “광장 염원 중 어느 것도 제대로 완수된 게 없어” [현장영상] - 채널A
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국당 “광장 염원 중 어느 것도 제대로 완수된 게 없어”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JbkJPWlV4ZXFfckd1eW96NG1pV25lS3NHVmVqNHpoaDQ3YTJoQmlwT2ZHMmFlczJMRGNoQWJxdUh0aFFyc042aENzZU1KR2hIT2M5c0FSQV9ENWk0akHSAWNBVV95cUxNSVluSUs0NWYyazBpalhlUzQwU0xFQlM3OFdVNldIWWxaVXpiLWpRSXZhVjA0T2xobUxwQ0xxSGZhVWx0akg1Qy1DY1F6MndzbjlOMXVYNUc3dEd0WG9RRlg4RlE?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈이 돌아온다? 당내 ‘반감의 벽’ 해결이 숙제 - 국민일보
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈이 돌아온다? 당내 ‘반감의 벽’ 해결이 숙제
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWEFVX3lxTE83WU1XM256VDZyUEhGZVBfNEhWUE9UdnRpZC1xLVdGRS1ZRzdsMm1iRThFUThWRVJCb2JLSWkzZ2p5WEdzQ3pPZmoxM3U5dnFWM01Da1lDXzI?oc=5)
+
+---
+
