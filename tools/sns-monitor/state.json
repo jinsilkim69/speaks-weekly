@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-01T12:31:14.732Z",
+  "lastCheckedAt": "2026-12-01T12:41:13.726Z",
   "seenPostIds": {
     "dcfdcbaf0f0a3a7a51c9ad110baad90abf1fb4d22d0d19ffff00db971c3ff42c": {
       "seenAt": "2026-11-29T05:31:15.865Z",
@@ -2500,14 +2500,24 @@
       "seenAt": "2026-12-01T12:21:14.515Z",
       "title": "이재명 대통령 부부, 2026년 기부·나눔 초청 행사 - 뉴스체인지",
       "targetName": "이재명"
+    },
+    "f7fdfefe0800a8c47fe16f844ec09be0055c48690686fa05861f63e3b1d7614e": {
+      "seenAt": "2026-12-01T12:41:15.160Z",
+      "title": "‘폭풍의 눈’ 한동훈 복당…국힘, 오늘 의총 분수령 - 서울경제",
+      "targetName": "한동훈"
+    },
+    "b6168fae5c23030a3b20f75faaf3d29b2e7cd2a06d45b699c622648ebc886070": {
+      "seenAt": "2026-12-01T12:41:15.874Z",
+      "title": "대화하는 박선원-송영길-박균택 - 국제뉴스",
+      "targetName": "송영길"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "e6b2776e3cae814edbabaaf5d8cbdfcfce4e1a4a5d898a2a669dab8169c1bb3d",
-    "title": "이재명 대통령 부부, 2026년 기부·나눔 초청 행사 - 뉴스체인지",
+    "postId": "b6168fae5c23030a3b20f75faaf3d29b2e7cd2a06d45b699c622648ebc886070",
+    "title": "대화하는 박선원-송영길-박균택 - 국제뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "46645238085",
-    "sentAt": "2026-12-01T12:21:14.509Z"
+    "runId": "46648566857",
+    "sentAt": "2026-12-01T12:41:15.501Z"
   }
 }

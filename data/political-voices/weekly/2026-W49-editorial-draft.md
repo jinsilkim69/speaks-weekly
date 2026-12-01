@@ -4785,3 +4785,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** ‘폭풍의 눈’ 한동훈 복당…국힘, 오늘 의총 분수령 - 서울경제
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] ‘폭풍의 눈’ 한동훈 복당…국힘, 오늘 의총 분수령
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tNTd1THBidktDbm0yWnZpZk9DWEw0N0NhNEVIaVZDekJjYnN0RTZkQ1hyY0wtM3VBMFRTS2xtV3VIQkgzd3RNYVl3SUZzRjBUWXc?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 대화하는 박선원-송영길-박균택 - 국제뉴스
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 대화하는 박선원-송영길-박균택
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE5OdmlubE1xelpGTVlMNThoMXlZZzZKOFRYNzVyV3RoQW9scHZ5MDA1ZzNYaHRJZ2o4MTZwSUxKX2VJdzd6RjdiWmZLczhkak5PMUdQb3Q3cUt5dFRWQTBSTl85UTdZT0hBNWRENkV3?oc=5)
+
+---
+
