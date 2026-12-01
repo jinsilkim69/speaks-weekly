@@ -5162,3 +5162,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** “한동훈이 ‘형수님’만 했다면!” 돌아온 김건희 은밀한 전화 - 중앙일보
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] “한동훈이 ‘형수님’만 했다면!” 돌아온 김건희 은밀한 전화
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kNXhaTTdOa3RlTTFtS0kxeE01anF4dDFwUWwxQWJMeFN2TU5XX29wdDcyQmVJd3A0d2x3M3hKRWVSdkJfSkoxQWxPQ29FR3Q5d29tZ1pB?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump Furious That Nobody Is Calling AI by His Dingbat New Name for It - Futurism
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump Furious That Nobody Is Calling AI by His Dingbat New Name for It
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMijgFBVV95cUxNQkpRb3lvaklOX29aTURWeWhrTDNNOVJVR2FsczlfVUhQVG1lU3hfaDlVNElGemJZSVRfQVFIR3pVN0s1X2R4bkExQ2RMeVA5bTNEYUdKcE1fLURHQVdwWm5yN21DSTFHTElxVEtwZ3NUS05nREdycWxxdEZnWGcxeEpJRE8wMnR2R2lGRkdR?oc=5)
+
+---
+
