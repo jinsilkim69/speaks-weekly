@@ -5110,3 +5110,16 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 부부, 2026년 기부·나눔 초청 행사 - 시사미래신문
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 부부, 2026년 기부·나눔 초청 행사
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1oVndack5mY0lhbEt6dkJDN0pGMmRqRmNOU0RFSTYyX3BEa2RGczhWUFM2TUNrRDE3ZXZYdjVxRFBvdkI2UnRhWlB3eFBtRlZyVWx4U1JrRWZKaUtoZkxQXzhkSQ?oc=5)
+
+---
+
