@@ -3888,3 +3888,29 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 민주당 `평택을 조국 지지` 이호철 징계, 범여 통합 뇌관 - 국제신문
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 민주당 `평택을 조국 지지` 이호철 징계, 범여 통합 뇌관
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVHcxb2hQN3JmeTRQSE1WSkgxTUdsc0paMnFOMjE5bGhIcmxrUklNaC1acndib3RPd1o2T09YYkRWZXVwNkF3WVFCWTl1YTAxd1dzbnhyZTV1cVVucGZJaDRjckduR2RvcTdnb1ZVTC01NUhKQUsxalJVbXpVeWZKa2FTdVk4SDVfS0tfWjNB?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** ‘김병기 탄원 묵인 의혹’ 김현지·정청래 무혐의 결론 - 채널A
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] ‘김병기 탄원 묵인 의혹’ 김현지·정청래 무혐의 결론
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMelc4aXZPcG5vZFhrX0NuWlZ6ZHd1SV83MWFrUm1oMXlWVjVlRllVdTBYVHBfQU9YNFQ2c3oybUFMbE5nTEV0Zkd4OWdqMmZfVHEtRy0yd2ltVmlwa1HSAWNBVV95cUxNNHJkeEZWLTN6U08xdDQyaGVYT1oxazItNnNXOVcxMGhpYUpsOVZXZ1lpWDBXSDJLaWttSlVwcEtsUUx4X2hHLVpBMG5ZaXF6c1hMcG1SX1JSWGRQbEZJM19HaEk?oc=5)
+
+---
+

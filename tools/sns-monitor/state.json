@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-01T06:51:14.050Z",
+  "lastCheckedAt": "2026-12-01T07:01:16.398Z",
   "seenPostIds": {
-    "fc60bec8edffc71ba51254126cef0da6aaa45f49ed3a24ce3a2e4548affac310": {
-      "seenAt": "2026-11-28T13:01:15.120Z",
-      "title": "국힘 ‘조작 징계’ 내홍에…박수영 \"주적은 장동혁·한동훈 아닌 이재명\" - JTBC",
-      "targetName": "한동훈"
-    },
-    "1ee55d122aa7f9a3b96eaf149e124e8325ebfd35eaa0301909925b6c2e19e970": {
-      "seenAt": "2026-11-28T13:31:19.641Z",
-      "title": "한동훈 내일 기자회견 예고…‘조작 징계 의혹’ 반격하나? - 채널A",
-      "targetName": "한동훈"
-    },
-    "6c22713ef734382fc88bb6acf511979c8f815215420378df06638c0f513c6d37": {
-      "seenAt": "2026-11-28T13:41:17.623Z",
-      "title": "[속보] 김민석, 최민희 중징계에 \"드릴 말씀 없다\"…친청계 반발 - KBC광주방송",
-      "targetName": "김민석"
-    },
     "a709a7aec320e47addb3f4db31e5b38a26e877f4bf9579ba3efd6d6ec203e686": {
       "seenAt": "2026-11-28T14:01:22.721Z",
       "title": "Trump takeover attempt outrageous - Toledo Blade",
@@ -2515,31 +2500,24 @@
       "seenAt": "2026-12-01T06:51:16.650Z",
       "title": "경찰, '김병기 공천헌금 묵인 의혹' 김현지·정청래 불송치 - 노컷뉴스",
       "targetName": "정청래"
+    },
+    "b4842469e5e683f4423890ff53fea9f917871184c90a0e43d9e9832887cf9421": {
+      "seenAt": "2026-12-01T07:01:17.711Z",
+      "title": "민주당 `평택을 조국 지지` 이호철 징계, 범여 통합 뇌관 - 국제신문",
+      "targetName": "조국"
+    },
+    "9800f604db8fa1e2abf58d891a9d646b18af0dc3c78453ae74955b4d1fd8610f": {
+      "seenAt": "2026-12-01T07:01:18.422Z",
+      "title": "‘김병기 탄원 묵인 의혹’ 김현지·정청래 무혐의 결론 - 채널A",
+      "targetName": "정청래"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "b4842469e5e683f4423890ff53fea9f917871184c90a0e43d9e9832887cf9421",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "민주당 `평택을 조국 지지` 이호철 징계, 범여 통합 뇌관 - 국제신문",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQVHcxb2hQN3JmeTRQSE1WSkgxTUdsc0paMnFOMjE5bGhIcmxrUklNaC1acndib3RPd1o2T09YYkRWZXVwNkF3WVFCWTl1YTAxd1dzbnhyZTV1cVVucGZJaDRjckduR2RvcTdnb1ZVTC01NUhKQUsxalJVbXpVeWZKa2FTdVk4SDVfS0tfWjNB?oc=5\" target=\"_blank\">민주당 `평택을 조국 지지` 이호철 징계, 범여 통합 뇌관</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">국제신문</font>",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVHcxb2hQN3JmeTRQSE1WSkgxTUdsc0paMnFOMjE5bGhIcmxrUklNaC1acndib3RPd1o2T09YYkRWZXVwNkF3WVFCWTl1YTAxd1dzbnhyZTV1cVVucGZJaDRjckduR2RvcTdnb1ZVTC01NUhKQUsxalJVbXpVeWZKa2FTdVk4SDVfS0tfWjNB?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 05:26:00 GMT",
-        "source": "국제신문",
-        "ageHours": 1.4
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "8adb943a788ff71de057d00dcbe683c314ff7d5550888990dbc56ed59d0bfe66",
-    "title": "경찰, '김병기 공천헌금 묵인 의혹' 김현지·정청래 불송치 - 노컷뉴스",
+    "postId": "9800f604db8fa1e2abf58d891a9d646b18af0dc3c78453ae74955b4d1fd8610f",
+    "title": "‘김병기 탄원 묵인 의혹’ 김현지·정청래 무혐의 결론 - 채널A",
     "bot": "jongsuk_pol_bot",
-    "runId": "46593642910",
-    "sentAt": "2026-12-01T06:51:16.315Z"
+    "runId": "46594954869",
+    "sentAt": "2026-12-01T07:01:18.070Z"
   }
 }
