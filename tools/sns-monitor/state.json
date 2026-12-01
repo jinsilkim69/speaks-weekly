@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-01T07:01:16.398Z",
+  "lastCheckedAt": "2026-12-01T07:11:27.981Z",
   "seenPostIds": {
-    "a709a7aec320e47addb3f4db31e5b38a26e877f4bf9579ba3efd6d6ec203e686": {
-      "seenAt": "2026-11-28T14:01:22.721Z",
-      "title": "Trump takeover attempt outrageous - Toledo Blade",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "d7a750338ff15c5d12806be162b7320faecba6949fed1a8168cb8b4c8dbefcdc": {
-      "seenAt": "2026-11-28T14:11:14.260Z",
-      "title": "홍준표, 김민석·장동혁 싸잡아 “대통령 하려고 후안무치한 짓들만” 직격 - 문화일보",
-      "targetName": "김민석"
-    },
     "6a536f25e5d2bf9fc21d892cd7d6ed0d15cfb3c94ad3cffb5479a1d31998087e": {
       "seenAt": "2026-11-28T14:11:14.914Z",
       "title": "Trump Media & Technology Group Corp. (DJT) Stock Price, News, Quote & History - Yahoo! Finance Canada",
@@ -2510,14 +2500,46 @@
       "seenAt": "2026-12-01T07:01:18.422Z",
       "title": "‘김병기 탄원 묵인 의혹’ 김현지·정청래 무혐의 결론 - 채널A",
       "targetName": "정청래"
+    },
+    "d3a7384549f0c8a043be96633221c832b19cf4d4e43de76cd14c53a1e10c97de": {
+      "seenAt": "2026-12-01T07:11:29.801Z",
+      "title": "장동혁, ‘한동훈 조작징계’ 의총 불참…당일 강릉행 공지 - 시사저널",
+      "targetName": "한동훈"
+    },
+    "b0b75a98ecd8faf282d37dc116c2b47242952edc58f3b9b534a26d405c239dbb": {
+      "seenAt": "2026-12-01T07:11:30.616Z",
+      "title": "최민희 \"김민석 해당행위 중대…나보다 더 큰 징계 받아야\" - 연합뉴스",
+      "targetName": "김민석"
+    },
+    "8eace4b0432743c5d13efddaf58f8da77c8fd4b7bf6255689f9d81ccfbd8f8bf": {
+      "seenAt": "2026-12-01T07:11:31.424Z",
+      "title": "정청래 \"최민희 징계 부당하다…김민석 징계 공정하게 하라\" - 프레시안",
+      "targetName": "정청래"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "90c3a2393be5de6fd5935b4b08dde551381d8526125eea4aeb00b44344f76071",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "대화하는 정청래-정성호 - 데일리안",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMGRsZmlud1VkUkRjWkRiUEtqU3JSVlk1cUh5cnRKdDU0V2wyMllwRUIyeVVMY2ZabEptOHdDSVNXbXJoVnYwWXR6bGxBOUpNNTE3MVJQa3NzcWNJQ29RRVE2akVocjhPLTR0WVNSLUI1bTlQeFZTTGdhZ2QtZThpN1YxRldkQWh5M2VkY1Q2RE9NeFpxMlJtUzIyMC1fTGt5aGFEbTl0d1lVQUxNQ185QjlXdk9WZDZUWVRqVUpUNVY5c1BZZU1Gd195VG9sVzlOYTRhdENhVjY?oc=5\" target=\"_blank\">대화하는 정청래-정성호</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">데일리안</font>",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMGRsZmlud1VkUkRjWkRiUEtqU3JSVlk1cUh5cnRKdDU0V2wyMllwRUIyeVVMY2ZabEptOHdDSVNXbXJoVnYwWXR6bGxBOUpNNTE3MVJQa3NzcWNJQ29RRVE2akVocjhPLTR0WVNSLUI1bTlQeFZTTGdhZ2QtZThpN1YxRldkQWh5M2VkY1Q2RE9NeFpxMlJtUzIyMC1fTGt5aGFEbTl0d1lVQUxNQ185QjlXdk9WZDZUWVRqVUpUNVY5c1BZZU1Gd195VG9sVzlOYTRhdENhVjY?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 05:37:00 GMT",
+        "source": "데일리안",
+        "ageHours": 1.6
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "9800f604db8fa1e2abf58d891a9d646b18af0dc3c78453ae74955b4d1fd8610f",
-    "title": "‘김병기 탄원 묵인 의혹’ 김현지·정청래 무혐의 결론 - 채널A",
+    "postId": "8eace4b0432743c5d13efddaf58f8da77c8fd4b7bf6255689f9d81ccfbd8f8bf",
+    "title": "정청래 \"최민희 징계 부당하다…김민석 징계 공정하게 하라\" - 프레시안",
     "bot": "jongsuk_pol_bot",
-    "runId": "46594954869",
-    "sentAt": "2026-12-01T07:01:18.070Z"
+    "runId": "46596286024",
+    "sentAt": "2026-12-01T07:11:31.021Z"
   }
 }

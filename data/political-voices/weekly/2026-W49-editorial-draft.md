@@ -3914,3 +3914,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 장동혁, ‘한동훈 조작징계’ 의총 불참…당일 강릉행 공지 - 시사저널
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 장동혁, ‘한동훈 조작징계’ 의총 불참…당일 강릉행 공지
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE1zVDJkejdFUmFPT0hLSzdwaGN2SUxqYTlxdG83N09Ib3I3SU9FRFVVdXRfZEhoLTdXYWRWWFlLMnRSbkpjZVphVmpraXJNYjVtOXpuLUpOUld4aTFIMUd4XzV3eEhheGNWU3FiU2hVZ9IBc0FVX3lxTFBTaW5TSFJuLTg1ekItSWRLSHNVUjZQNlVNUmF1MlBuVkZJMkZ4SG1YVS1XWE5la3BZMDJiZXNqRDhJdVVOdHlLVnA3cTMxZ3JRTENyaTI1ZUl3OXNMTHE4S0JrYjIzaFNzNGhBQk0xX3lLQzQ?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 최민희 "김민석 해당행위 중대…나보다 더 큰 징계 받아야" - 연합뉴스
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 최민희 "김민석 해당행위 중대…나보다 더 큰 징계 받아야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0WGg3WjRhMV9mbF9md2tYSFZQaGU5Q251S0tzNFZkbTRKYlZweGFfZGFJaDZ6OTZVa3A1Rm5kR2E1Vm5zakVLWVE3QzFIZzhDSlZsbjl1V3RHTjhoWk9TddIBYEFVX3lxTFA0WGg3WjRhMV9mbF9md2tYSFZQaGU5Q251S0tzNFZkbTRKYlZweGFfZGFJaDZ6OTZVa3A1Rm5kR2E1Vm5zakVLWVE3QzFIZzhDSlZsbjl1V3RHTjhoWk9TdQ?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 "최민희 징계 부당하다…김민석 징계 공정하게 하라" - 프레시안
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 "최민희 징계 부당하다…김민석 징계 공정하게 하라"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMif0FVX3lxTFA4c2VDNjNHVTY4TWVId3RIR2lLZUt0YjV2dUFQSjU3X2tiOTVjMTNQVURBUzNKY24wQ0pMRE9yU0x2ejljSmJMRFVsWHZwWnlLcldNbXJOaGhlR2RqOHFFU1NvcWxqMVN6eEZiY2NheWxrVWdJOHNuWHNYa1Joejg?oc=5)
+
+---
+
