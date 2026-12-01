@@ -3654,3 +3654,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 「M포토」 의원총회 참석한 더불어민주당 정청래 의원 - M이코노미뉴스
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 「M포토」 의원총회 참석한 더불어민주당 정청래 의원
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xYk8zcjhRTmFLZzN3M2dha2sxQ2sxaXhSQ3FRTDNWZ3liQ0tmVmFDUVJGSTJWSlBpYjhvUmVvV0szZjVySjE5Q2o3emVXUjdhazFYWHpEdDZGSldCTERiZUxGd0QtTWM?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당 “미래대응기금, 양당 전유물 아냐…일방적 의사진행 중단하라” - 동아일보
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당 “미래대응기금, 양당 전유물 아냐…일방적 의사진행 중단하라”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTFBLRnJ2bHc0OWhPcjFDeTRCUUY1cHE3aU5Qc1ZCdkJfTzFNRU9Eb20wVl9FTkJZY1l4eWR5dWs2cmdPQkZOTHVIOXpxbUgwUkxDemdTQVE5NUY0SDdPc3k3c2lDUDBkOWJQY1lZTWg2djJJZERBMEdn0gFmQVVfeXFMTjQxRm00Z0gyTUZlQnJ1NkJXVXIyMXVCUVBNOURTUnQtMnlNYkF6d0N0X3dvTmtqb2dDVm80Yjd0S2FFRFVlc0NiMzd2VGhZQmJ5MWNJU3pObWZGRDgwcUpUbW5fd3dR?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump Media Borrows Against Bitcoin to Retire 2028 Notes - The Defiant
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump Media Borrows Against Bitcoin to Retire 2028 Notes
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMnpwblFXazBVUmxCZjVYLW5Ea1dFZ1FHQnhYVWFHcHNBWFBsRFFheWg5S2pjRFdmOGVvT3pCM3N4bGxnNFNNdmRQZnRLSTZGa21LS2xHbXFycm1fa216Mlp1bnl6SG4xYmpQNHpLMVVwajZEVXRmYUw0ZXhhTUtQTFhUaUNDdnhkemdtbDFMSHNnNlFUVWdUS3VkeXNCSzZsa1FxNU1NNFVkUQ?oc=5)
+
+---
+

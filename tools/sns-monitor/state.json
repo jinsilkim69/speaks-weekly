@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-01T05:51:14.756Z",
+  "lastCheckedAt": "2026-12-01T06:01:19.617Z",
   "seenPostIds": {
-    "b35ae633f599d41149f6cab65d762e794686d040a165ba7f025659df79138d2a": {
-      "seenAt": "2026-11-28T10:01:17.135Z",
-      "title": "이재명 대통령 “성형 후기 조작, 국민 기만 범죄 엄정 대응” - 진일보 | 전남일보",
-      "targetName": "이재명"
-    },
-    "70e0fbca46976acb45b42edb2744aac5c78eea56204be7f3d86e4d64369c8a3a": {
-      "seenAt": "2026-11-28T10:01:17.857Z",
-      "title": "“많이 구매해달라” 이재명 대통령, 강릉 주문진수산시장 찾아 민생 소통 - 강원일보",
-      "targetName": "이재명"
-    },
-    "236b3cfb97d420bf3ef61288a02d6924f4ed7b529bec56bdf4427b5b835cf455": {
-      "seenAt": "2026-11-28T10:11:20.329Z",
-      "title": "[속보] 김민석, 최민희 중징계에 \"드릴 말씀 없다\"…친청계 반발 - KBC광주방송",
-      "targetName": "김민석"
-    },
     "2d2cc34e37dff7ff678954598242790b57b3fee7bb5f046a8d5f7c006b3e5d04": {
       "seenAt": "2026-11-28T10:11:20.968Z",
       "title": "이재호 연수구청장, 박찬대·송영길과 연일 대립각… ‘체급 키우기’ 나섰나 [인천 정가 레이더] - 경인일보",
@@ -2515,63 +2500,78 @@
       "seenAt": "2026-12-01T05:51:17.224Z",
       "title": "“한동훈, 전대 무조건 출마해야···안그러면 친한계 와장창 무너질 수도” - 주간경향",
       "targetName": "한동훈"
+    },
+    "575ea4512c7df4ec06ca4acc4d957417db93e979b25d14fb753702d8412cd3c7": {
+      "seenAt": "2026-12-01T06:01:20.940Z",
+      "title": "「M포토」 의원총회 참석한 더불어민주당 정청래 의원 - M이코노미뉴스",
+      "targetName": "정청래"
+    },
+    "0201454649d0ac35876cf41748ff79610a57570d6e0603b3896634b1d630e280": {
+      "seenAt": "2026-12-01T06:01:21.606Z",
+      "title": "조국혁신당 “미래대응기금, 양당 전유물 아냐…일방적 의사진행 중단하라” - 동아일보",
+      "targetName": "조국"
+    },
+    "b0b0296c4ef03b4625e378f2b821928f797fbbaad4d5fc14929c2a8c62416ebb": {
+      "seenAt": "2026-12-01T06:01:22.305Z",
+      "title": "Trump Media Borrows Against Bitcoin to Retire 2028 Notes - The Defiant",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "575ea4512c7df4ec06ca4acc4d957417db93e979b25d14fb753702d8412cd3c7",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "「M포토」 의원총회 참석한 더불어민주당 정청래 의원 - M이코노미뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xYk8zcjhRTmFLZzN3M2dha2sxQ2sxaXhSQ3FRTDNWZ3liQ0tmVmFDUVJGSTJWSlBpYjhvUmVvV0szZjVySjE5Q2o3emVXUjdhazFYWHpEdDZGSldCTERiZUxGd0QtTWM?oc=5\" target=\"_blank\">「M포토」 의원총회 참석한 더불어민주당 정청래 의원</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">M이코노미뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xYk8zcjhRTmFLZzN3M2dha2sxQ2sxaXhSQ3FRTDNWZ3liQ0tmVmFDUVJGSTJWSlBpYjhvUmVvV0szZjVySjE5Q2o3emVXUjdhazFYWHpEdDZGSldCTERiZUxGd0QtTWM?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 05:41:49 GMT",
-        "source": "M이코노미뉴스",
-        "ageHours": 0.2
+        "id": "86e656a6e0e6ac83e0b12dae86617503340399805c26d1e0d604ef046a657efc",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "신동욱 \"한동훈 가처분 신청 무가치…그래서 누가 썼나?\"[한판승부] - 노컷뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE4xMU9Gd3c2RVNjY2Z5UVY2VllqVThHLWpPT1ltdGlOZW1nOGEya2dkTUFlVVFiU1RVNU9hRWYxcWZNNWVKZi1LY29fN2lCQThsOXVlQXd4UUVNSHd3aF9XazlR?oc=5\" target=\"_blank\">신동욱 \"한동훈 가처분 신청 무가치…그래서 누가 썼나?\"[한판승부]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">노컷뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4xMU9Gd3c2RVNjY2Z5UVY2VllqVThHLWpPT1ltdGlOZW1nOGEya2dkTUFlVVFiU1RVNU9hRWYxcWZNNWVKZi1LY29fN2lCQThsOXVlQXd4UUVNSHd3aF9XazlR?oc=5",
+        "pubDate": "Mon, 30 Nov 2026 23:00:00 GMT",
+        "source": "노컷뉴스",
+        "ageHours": 7
       },
       "delivered": [],
       "archived": false
     },
     {
       "post": {
-        "id": "0201454649d0ac35876cf41748ff79610a57570d6e0603b3896634b1d630e280",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "조국혁신당 “미래대응기금, 양당 전유물 아냐…일방적 의사진행 중단하라” - 동아일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFBLRnJ2bHc0OWhPcjFDeTRCUUY1cHE3aU5Qc1ZCdkJfTzFNRU9Eb20wVl9FTkJZY1l4eWR5dWs2cmdPQkZOTHVIOXpxbUgwUkxDemdTQVE5NUY0SDdPc3k3c2lDUDBkOWJQY1lZTWg2djJJZERBMEdn0gFmQVVfeXFMTjQxRm00Z0gyTUZlQnJ1NkJXVXIyMXVCUVBNOURTUnQtMnlNYkF6d0N0X3dvTmtqb2dDVm80Yjd0S2FFRFVlc0NiMzd2VGhZQmJ5MWNJU3pObWZGRDgwcUpUbW5fd3dR?oc=5\" target=\"_blank\">조국혁신당 “미래대응기금, 양당 전유물 아냐…일방적 의사진행 중단하라”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">동아일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBLRnJ2bHc0OWhPcjFDeTRCUUY1cHE3aU5Qc1ZCdkJfTzFNRU9Eb20wVl9FTkJZY1l4eWR5dWs2cmdPQkZOTHVIOXpxbUgwUkxDemdTQVE5NUY0SDdPc3k3c2lDUDBkOWJQY1lZTWg2djJJZERBMEdn0gFmQVVfeXFMTjQxRm00Z0gyTUZlQnJ1NkJXVXIyMXVCUVBNOURTUnQtMnlNYkF6d0N0X3dvTmtqb2dDVm80Yjd0S2FFRFVlc0NiMzd2VGhZQmJ5MWNJU3pObWZGRDgwcUpUbW5fd3dR?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 05:40:31 GMT",
-        "source": "동아일보",
-        "ageHours": 0.2
+        "id": "3df27fc0ae981a80b592409c5ce4c874bb10826b08b78abfe0a3c6fc4cb66a6f",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "국힘 원외 당협위원장 81명, 장동혁 지지…“한동훈 복당 앞서 탄핵 책임 물어야” - 전자신문",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE5MVGYxakFLWHNLOUFrYTBmYUV1bEtIUDQzYnNmWDgtdFB3OFdmQnRWTkRzUUxFX19sUDBya09DUWlieHVMWW4yY1BOMkp6SlRuZDlB?oc=5\" target=\"_blank\">국힘 원외 당협위원장 81명, 장동혁 지지…“한동훈 복당 앞서 탄핵 책임 물어야”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">전자신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5MVGYxakFLWHNLOUFrYTBmYUV1bEtIUDQzYnNmWDgtdFB3OFdmQnRWTkRzUUxFX19sUDBya09DUWlieHVMWW4yY1BOMkp6SlRuZDlB?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 04:59:25 GMT",
+        "source": "전자신문",
+        "ageHours": 1
       },
       "delivered": [],
       "archived": false
     },
     {
       "post": {
-        "id": "b0b0296c4ef03b4625e378f2b821928f797fbbaad4d5fc14929c2a8c62416ebb",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Trump Media Borrows Against Bitcoin to Retire 2028 Notes - The Defiant",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMnpwblFXazBVUmxCZjVYLW5Ea1dFZ1FHQnhYVWFHcHNBWFBsRFFheWg5S2pjRFdmOGVvT3pCM3N4bGxnNFNNdmRQZnRLSTZGa21LS2xHbXFycm1fa216Mlp1bnl6SG4xYmpQNHpLMVVwajZEVXRmYUw0ZXhhTUtQTFhUaUNDdnhkemdtbDFMSHNnNlFUVWdUS3VkeXNCSzZsa1FxNU1NNFVkUQ?oc=5\" target=\"_blank\">Trump Media Borrows Against Bitcoin to Retire 2028 Notes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Defiant</font>",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMnpwblFXazBVUmxCZjVYLW5Ea1dFZ1FHQnhYVWFHcHNBWFBsRFFheWg5S2pjRFdmOGVvT3pCM3N4bGxnNFNNdmRQZnRLSTZGa21LS2xHbXFycm1fa216Mlp1bnl6SG4xYmpQNHpLMVVwajZEVXRmYUw0ZXhhTUtQTFhUaUNDdnhkemdtbDFMSHNnNlFUVWdUS3VkeXNCSzZsa1FxNU1NNFVkUQ?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 05:38:10 GMT",
-        "source": "The Defiant",
-        "ageHours": 0.2
+        "id": "20da086940b820d1c5c355f2df3b3493d48f05fc4b197a64f1c46eb234f8ac80",
+        "targetId": "lee_junseok",
+        "targetName": "이준석",
+        "targetTitle": "개혁신당 의원",
+        "title": "이준석 \"모두의 AI, 정치·사회 질문에 '가드레일' 안돼...답변 제한 최소화해야\" - 뉴스핌",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MdWR4cllGWUttcnRsdmRwXzVpcXdPdGZlQ3hJb1pSYVFxWU5GaEVnM3hOVEhQZ3llNGgzSGVSOWR1WVBJRk5sMm5YZkdXTzh0UldzMm9yX0NoV3lt?oc=5\" target=\"_blank\">이준석 \"모두의 AI, 정치·사회 질문에 '가드레일' 안돼...답변 제한 최소화해야\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스핌</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MdWR4cllGWUttcnRsdmRwXzVpcXdPdGZlQ3hJb1pSYVFxWU5GaEVnM3hOVEhQZ3llNGgzSGVSOWR1WVBJRk5sMm5YZkdXTzh0UldzMm9yX0NoV3lt?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 05:59:00 GMT",
+        "source": "뉴스핌",
+        "ageHours": 0
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "dfe1ef91ef079760f8f3daea1826b46534f3e7a204280b7160d52ea99f11f0a1",
-    "title": "“한동훈, 전대 무조건 출마해야···안그러면 친한계 와장창 무너질 수도” - 주간경향",
+    "postId": "b0b0296c4ef03b4625e378f2b821928f797fbbaad4d5fc14929c2a8c62416ebb",
+    "title": "Trump Media Borrows Against Bitcoin to Retire 2028 Notes - The Defiant",
     "bot": "jongsuk_pol_bot",
-    "runId": "46585973486",
-    "sentAt": "2026-12-01T05:51:16.888Z"
+    "runId": "46587207845",
+    "sentAt": "2026-12-01T06:01:21.929Z"
   }
 }
