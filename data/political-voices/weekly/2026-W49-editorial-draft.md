@@ -3537,3 +3537,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 경찰, ‘김병기 탄원 묵인 의혹’ 김현지·정청래 불송치 - KBS 뉴스
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 경찰, ‘김병기 탄원 묵인 의혹’ 김현지·정청래 불송치
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE52ZXdFNktyZFMtMUdSTTJGbEJ4dGlFbGYxNHZWLVpmbHNUeDFXV2NrWDR5bVdFOFNVY2FzbzdtY3FjUUhlOUVJZVBmdnhZOE93TnBWZVJ2ZzBPems?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 경찰, '김병기 공천헌금 탄원 묵인 의혹' 김현지·정청래 불송치 - SBS 뉴스
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 경찰, '김병기 공천헌금 탄원 묵인 의혹' 김현지·정청래 불송치
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE41c1hCOU56M3RFbHVORGtRUzFVVUFGMnZFaWx5OHkyRkxOZkVrYVJGUjBSV2w2d0Q2elQ5OGpfLUhOU3pka2MzZE1FR1Y3VXp4X01OOEgwZ0M0UUZCN0JydDFRaV9vTk83Z0E?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 경찰, '김병기 공천헌금 의혹 묵인' 김현지·정청래 불송치 - 아시아경제
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 경찰, '김병기 공천헌금 의혹 묵인' 김현지·정청래 불송치
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE91bFZ1ZzIzTThiNjNxXzlOMXBhcXN3QndDYXMzQWc2UEEzcnZsX2dBSTVpM0VLQ0lwX0ZBLXd0NzRpWWhUeVBKRzdpUE9qa002TV8tMHl0QUNaNkJaVWxYcA?oc=5)
+
+---
+
