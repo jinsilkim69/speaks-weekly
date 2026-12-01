@@ -3459,3 +3459,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 경찰, 정청래·김현지 '김병기 공천헌금 방조 의혹' 무혐의 결론 - 뉴시스
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 경찰, 정청래·김현지 '김병기 공천헌금 방조 의혹' 무혐의 결론
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9fVzFEU005a1VMMXh6XzBKWmNNTzFCczdsRHdoVDVpdGFQektaVnZjVVRVRnFScjYwYkU0Tk1jZEFhVl9uS2pzTzVneXNjS2JlMlVOLUtJZnE1bTBRU3l3SU5n?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당 "與, '조국 지지' 이호철 징계 절차 멈추라…진보 진영 갈라치기" - 뉴시스
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당 "與, '조국 지지' 이호철 징계 절차 멈추라…진보 진영 갈라치기"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTFB5OUJ3MVFrYXVRYlhQUU5INnJEYXVOMlNBc1ViZEVOMGFMdm9yZzNDRzlrWUE4SEZTb1k3SF9FZzFsRmtUZTAzeW9MNEZXMHktbTlUZ2FkRjBhdHZoRGVmd1FPTnNjbU42MXpOWklfQWRDNjlNRmNsbtIBeEFVX3lxTFB5OUJ3MVFrYXVRYlhQUU5INnJEYXVOMlNBc1ViZEVOMGFMdm9yZzNDRzlrWUE4SEZTb1k3SF9FZzFsRmtUZTAzeW9MNEZXMHktbTlUZ2FkRjBhdHZoRGVmd1FPTnNjbU42MXpOWklfQWRDNjlNRmNsbg?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC - CoinDesk
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiygFBVV95cUxOc0pLbE5KU3hMMS01TDFzWGx6bEduY3BvLVdBaEtfMjdTRHRudk1LUU9rcWlrNi1KMVNQaEl2cWI4dHF3bDlTTVZZNDNLMzZPUzFKbE1DWFBEeWNTS3ViWm90Wm45SnM2RjJVOGdwaU1ZMFRNMldFNkdNZmRGc2YxTG9ESWhqMXAyTl9mZEo2ZnFrWnBSUnppbzdBcTRHMG5YVkRLTDAtSjZxNDYtTy1BOWwyaGhvenFSaFg0VTBKZ2JMWmpiTUhOeGl3?oc=5)
+
+---
+
