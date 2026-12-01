@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-01T11:21:18.438Z",
+  "lastCheckedAt": "2026-12-01T11:31:17.434Z",
   "seenPostIds": {
-    "f794354615f890c66e716e95bb06f46e77344cdcec096d74fe26e02bcbe6b356": {
-      "seenAt": "2026-11-29T03:41:19.269Z",
-      "title": "Marjorie Taylor Greene Takes Jab at Trump Over AI Terminology, Invokes First Amendment: 'Need to Remind t - Benzinga",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "ed664a63510cc679587e30d4235e92e03bc0c75fb31d4d362d8b64c555084a4d": {
-      "seenAt": "2026-11-29T03:51:17.910Z",
-      "title": "윤상현 \"판사 출신 장동혁vs검사 출신 한동훈, 정치로 풀어야\" | - 대전일보",
-      "targetName": "한동훈"
-    },
     "5e0dd6e0b47159ee3f98631b90323f93a4027931d6ecbe539df05eece0441348": {
       "seenAt": "2026-11-29T04:01:14.199Z",
       "title": "조국혁신당 \"曺, 사법 정치화로 독립성 훼손…다음달 3일 소추안 의결해야\" - 매일일보",
@@ -2510,14 +2500,19 @@
       "seenAt": "2026-12-01T11:21:20.888Z",
       "title": "유시민, 최민희 징계 작심 비판.. 송영길과 정면충돌하며 내홍 격화 > 뉴스 - 지데일리",
       "targetName": "송영길"
+    },
+    "770afdb872e4e35ff9d85968c3f45d76f4a5c647714d1f5b3de1fda5619d2a0d": {
+      "seenAt": "2026-12-01T11:31:18.745Z",
+      "title": "경찰, ’김병기 탄원 묵인 의혹’ 김현지·정청래 불송치 - 연합뉴스TV",
+      "targetName": "정청래"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "324dd0401c03d26a1e5bbe27235fc97b5bfe62bae63ad42a0f32d101f39a7722",
-    "title": "유시민, 최민희 징계 작심 비판.. 송영길과 정면충돌하며 내홍 격화 > 뉴스 - 지데일리",
+    "postId": "770afdb872e4e35ff9d85968c3f45d76f4a5c647714d1f5b3de1fda5619d2a0d",
+    "title": "경찰, ’김병기 탄원 묵인 의혹’ 김현지·정청래 불송치 - 연합뉴스TV",
     "bot": "jongsuk_pol_bot",
-    "runId": "46635563542",
-    "sentAt": "2026-12-01T11:21:20.462Z"
+    "runId": "46637177538",
+    "sentAt": "2026-12-01T11:31:18.125Z"
   }
 }
