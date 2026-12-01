@@ -4928,3 +4928,16 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 "법원에 제명 무효 소송 제기, 효력 정지 가처분 신청" - 조선일보
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 "법원에 제명 무효 소송 제기, 효력 정지 가처분 신청"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMihgFBVV95cUxOdThudVp4VVljNUdQNjRPcUhMcVBKTl9MQ25MRWJlUWI4RjV2bDh2QzJLNkpGYVdWb3g0cHN5X3pWd1lPSGxwY3ZXSG9mMnBhZGx2aVRMR1hRNTZWSlRJTTlxd1gyUXpkRXdQZ3hmRUtkQ2RPNUxtLVRFMGdTR00tSXJEM1Vadw?oc=5)
+
+---
+

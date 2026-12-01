@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-01T14:31:16.444Z",
+  "lastCheckedAt": "2026-12-01T14:41:51.166Z",
   "seenPostIds": {
-    "3198c1b2bf9edee41e5fc0d84fd0ee2ac4b2f1fccb1603347d855fa87687c50b": {
-      "seenAt": "2026-11-29T06:01:18.117Z",
-      "title": "Trump Calls Storm Damage At DC Golf Course an 'Act Of God' as Judge Blocks His Renovation Plans - Benzinga",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "05800d7f959b4aeb7db0a5380bb5019e1c25c3fad0f4ee426622f57481c6123d": {
       "seenAt": "2026-11-29T06:01:18.762Z",
       "title": "[속보]한동훈 “제명 징계 무효 소송·가처분 신청하겠다” - 동아일보",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-01T14:31:17.740Z",
       "title": "국민의힘, 한동훈 의원 징계 놓고 의총서 옥신각신 - 매일경제",
       "targetName": "한동훈"
+    },
+    "3fa556fa042e3548b47225bf0f0d6b978e9ad8fd4f702e298071ab3e99f93e73": {
+      "seenAt": "2026-12-01T14:41:52.757Z",
+      "title": "한동훈 \"법원에 제명 무효 소송 제기, 효력 정지 가처분 신청\" - 조선일보",
+      "targetName": "한동훈"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "d0ed6c6a9e41193f6d31845d198becefcf89aa4e2beae361d97a667a9f72d66d",
-    "title": "국민의힘, 한동훈 의원 징계 놓고 의총서 옥신각신 - 매일경제",
+    "postId": "3fa556fa042e3548b47225bf0f0d6b978e9ad8fd4f702e298071ab3e99f93e73",
+    "title": "한동훈 \"법원에 제명 무효 소송 제기, 효력 정지 가처분 신청\" - 조선일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "46668282160",
-    "sentAt": "2026-12-01T14:31:17.134Z"
+    "runId": "46670196407",
+    "sentAt": "2026-12-01T14:41:51.879Z"
   }
 }
