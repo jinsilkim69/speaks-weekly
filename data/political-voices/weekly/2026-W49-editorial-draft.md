@@ -3732,3 +3732,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 제명 10개월만에 법적 대응 나선 한동훈…재징계 공언한 장동혁 - 머니투데이
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 제명 10개월만에 법적 대응 나선 한동훈…재징계 공언한 장동혁
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE84NkszUXprNjA3NWRvUDdZM1ZrM3p4RjN4cW1wbE02bjBJcVR6ME5iZUVEUUNieEpZR3VzLVYzMGl5NmN5dVpUa2F6Z0ZqWFlmN2RkeVlPcUxWODF0OXlibmFMMUc1VHlNUGJ0WdIBckFVX3lxTE8tYU5WN1pMNzVvZGJPcHZONUo3Y3Nmek5GSzNfU2t1Z0thRXFOYWFQWTFlWXRoMlpHVDVselhQaTJCVWdFekRQakFGeHIwLWdlSEVRSnJWUWlJYUdQbk9vaDlBZV9CcTJPYWo1blNKNGpLQQ?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈, 장동혁에 선전포고...10개월 만에 막 오른 ‘당권 본게임’ - 투데이신문
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈, 장동혁에 선전포고...10개월 만에 막 오른 ‘당권 본게임’
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE5vdGNvcnNQWk0xLXVKeGdvWWxPRmxkaTVYZkVKQ1VQV21YVE9lRDZEREdlTkZOaElFZHA3b2pSaS1LQVBfUWN2am9XS2JDbGdxWTBkb0JFRnRVZWRneS1NaGl2SUNPYXJBaWQ5bHZSNNIBb0FVX3lxTE5vdGNvcnNQWk0xLXVKeGdvWWxPRmxkaTVYZkVKQ1VQV21YVE9lRDZEREdlTkZOaElFZHA3b2pSaS1LQVBfUWN2am9XS2JDbGdxWTBkb0JFRnRVZWRneS1NaGl2SUNPYXJBaWQ5bHZSNA?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** [KBS 열린토론] 강전애 “한동훈 가처분? 인용될 가능성 적어” - KBS 뉴스
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 강전애 “한동훈 가처분? 인용될 가능성 적어”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6ZVUzbUQ0T0dHcC1naVZSNFpVbFRVbEpSc24zYlNCNkltVHY2cXl0ZlBBaVNBOHZBc3ZDSURQZkN3NGp4STNsYkYzaWhLYzlKOGJ5TUw1T0xDakU?oc=5)
+
+---
+
