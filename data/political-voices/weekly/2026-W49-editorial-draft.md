@@ -4551,3 +4551,16 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** ‘정치적 기로’ 놓인 한동훈 향후 행보 주목 - 부산일보
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] ‘정치적 기로’ 놓인 한동훈 향후 행보 주목
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidEFVX3lxTE5zVVotb1dXWDBEZ2FHU19xNTlNbTJRU1VQVDMxUVQtRTliMkdxMVNGbmhxZmpIM25ra0FjZWQxUFRORTZjc0xRNXN5RW00clZkVENkSTRaOW5SNWZGZzlOTkJlX1RlQWZ3MDFyM0tTekdaZVNH?oc=5)
+
+---
+

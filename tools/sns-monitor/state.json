@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-01T09:51:17.933Z",
+  "lastCheckedAt": "2026-12-01T10:01:16.486Z",
   "seenPostIds": {
-    "a3b0109e3d92ae93f134ae87f57114f8b7da31faf415f85905493a90dc3d60da": {
-      "seenAt": "2026-11-29T02:01:16.416Z",
-      "title": "[속보] 이러다 장동혁-한동훈 법정 다툼할 판…윤상현 \"올해 안에 매듭짓자\" - 프레시안",
-      "targetName": "한동훈"
-    },
-    "e8b167ab9bcbbb7787cf72bee04ae117f3880b5d1a047c40ab79a2926b825300": {
-      "seenAt": "2026-11-29T02:31:14.803Z",
-      "title": "윤상현 \"판사 출신 장동혁vs검사 출신 한동훈, 정치로 풀어야\" - 대전일보",
-      "targetName": "한동훈"
-    },
     "19295bccb2f40de755202a7722ae9d2a323fb792e3e87cb3904a856b0e0288a2": {
       "seenAt": "2026-11-29T02:31:15.430Z",
       "title": "'Act of God': Trump calls East Potomac Park storm damage divine intervention amid dispute - WPEC",
@@ -2510,14 +2500,19 @@
       "seenAt": "2026-12-01T09:51:20.211Z",
       "title": "정청래 \"최민희 징계 부당하고 과도…당대표 징계도 공정해야\" - JTBC",
       "targetName": "정청래"
+    },
+    "03b9a7dc46e2904d9efb490a902482c523664f6028123e8e4280ce6440a337d7": {
+      "seenAt": "2026-12-01T10:01:17.820Z",
+      "title": "‘정치적 기로’ 놓인 한동훈 향후 행보 주목 - 부산일보",
+      "targetName": "한동훈"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "a3c5113c405710555635a0fe9e2c40147246721036b53c9d00bd42f1ba59ff75",
-    "title": "정청래 \"최민희 징계 부당하고 과도…당대표 징계도 공정해야\" - JTBC",
+    "postId": "03b9a7dc46e2904d9efb490a902482c523664f6028123e8e4280ce6440a337d7",
+    "title": "‘정치적 기로’ 놓인 한동훈 향후 행보 주목 - 부산일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "46620628714",
-    "sentAt": "2026-12-01T09:51:19.855Z"
+    "runId": "46622316350",
+    "sentAt": "2026-12-01T10:01:17.204Z"
   }
 }
