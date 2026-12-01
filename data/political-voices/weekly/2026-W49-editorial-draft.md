@@ -5097,3 +5097,16 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump Media Borrows $450M Against Bitcoin to Repay Debt, Eyes BTC Sales - Yahoo Finance
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump Media Borrows $450M Against Bitcoin to Repay Debt, Eyes BTC Sales
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMingFBVV95cUxPX1ZvR09KUjVEa2xyV29jMDRMcVRoSHhiNkJEX3A3Z21FNHFzckFIVkk2SjBIZTRFSTdVcldPbThhZHV3bnh3MTJlakdBTFpTNFg4RVhhMzZDVy1DN25tVjcxUTI3VGdldUVtT3Z0Y3RXbzJWR0FMU3laVVJBRF82VXdFY29jbVdoZkVVdzB3c1lEYmJnUlRONE11MFdTdw?oc=5)
+
+---
+

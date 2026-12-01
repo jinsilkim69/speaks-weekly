@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-01T18:21:16.805Z",
+  "lastCheckedAt": "2026-12-01T18:31:14.713Z",
   "seenPostIds": {
     "e24c19533eb9a2f581d039f4c4676e125965cf1fd1104affbd9f809acbe4b6e3": {
       "seenAt": "2026-11-29T06:51:16.834Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-01T18:01:19.431Z",
       "title": "이재명 대통령, '대구경북발전 시민간담회'서 지역 발전 논의 - 대구매거진",
       "targetName": "이재명"
+    },
+    "b9a02467ec18480ee55823264111f7600c47ec8fc1ef310295a8e4cad96cf0ba": {
+      "seenAt": "2026-12-01T18:31:16.170Z",
+      "title": "Trump Media Borrows $450M Against Bitcoin to Repay Debt, Eyes BTC Sales - Yahoo Finance",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "9bf54e3a769caa68af9cc209c183f54cf99405e1e4b381e649ef4b1692544c98",
-    "title": "이재명 대통령, '대구경북발전 시민간담회'서 지역 발전 논의 - 대구매거진",
+    "postId": "b9a02467ec18480ee55823264111f7600c47ec8fc1ef310295a8e4cad96cf0ba",
+    "title": "Trump Media Borrows $450M Against Bitcoin to Repay Debt, Eyes BTC Sales - Yahoo Finance",
     "bot": "jongsuk_pol_bot",
-    "runId": "46709819680",
-    "sentAt": "2026-12-01T18:01:18.769Z"
+    "runId": "46715655425",
+    "sentAt": "2026-12-01T18:31:15.479Z"
   }
 }
