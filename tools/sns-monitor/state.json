@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-01T20:21:22.092Z",
+  "lastCheckedAt": "2026-12-01T20:31:18.660Z",
   "seenPostIds": {
-    "da23f9852d8ed4aa040e5ac28a5313226e18edf66fdc48e4eea8176a8cebeab3": {
-      "seenAt": "2026-11-29T07:11:14.747Z",
-      "title": "與의원 152명 \"하나 된 민주당으로 민생 전념\"…김민석·정청래 불참 - 대전일보",
-      "targetName": "정청래"
-    },
     "10e04910d52f2f5825ab65365c7c6992a3d45739f11297e2e64b6ed25443bb5c": {
       "seenAt": "2026-11-29T07:11:15.424Z",
       "title": "문재인, '조국혁신당 1천일' 축사‥\"민주개혁 진영 하나 돼야\" - MBC 뉴스",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-01T20:21:23.065Z",
       "title": "김민석 꺼낸 이재명식 ‘K-보너스’…野 “총선용 현금 살포” 반발 - 중앙일보",
       "targetName": "김민석"
+    },
+    "08a395ed254ecabf2ecc17c0e487bef2d6b5d196daa469748cb6bdd38099d56b": {
+      "seenAt": "2026-12-01T20:31:20.129Z",
+      "title": "송영길 \"정청래, 이 대통령 지지하며 김민석 비판…자기 모순\" - 조세일보",
+      "targetName": "송영길"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "e87024124f5fd21627716c20a80bc3fbfecc2f75f363583edee1a91fe4b8e6b6",
-    "title": "김민석 꺼낸 이재명식 ‘K-보너스’…野 “총선용 현금 살포” 반발 - 중앙일보",
+    "postId": "08a395ed254ecabf2ecc17c0e487bef2d6b5d196daa469748cb6bdd38099d56b",
+    "title": "송영길 \"정청래, 이 대통령 지지하며 김민석 비판…자기 모순\" - 조세일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "46736699288",
-    "sentAt": "2026-12-01T20:21:22.615Z"
+    "runId": "46738576823",
+    "sentAt": "2026-12-01T20:31:19.424Z"
   }
 }
