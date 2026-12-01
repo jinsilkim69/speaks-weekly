@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-01T09:21:14.375Z",
+  "lastCheckedAt": "2026-12-01T09:31:15.613Z",
   "seenPostIds": {
-    "74c62ddb84f3f808213bffe283e44c971dc52c1d8226e83a4a8ef96ced284684": {
-      "seenAt": "2026-11-29T01:01:16.978Z",
-      "title": "‘최민희 징계’에 입닫은 김민석…친청계는 ‘대표사퇴’ 집회 - 문화일보",
-      "targetName": "김민석"
-    },
-    "6abd1c5ec658961acb443f7835497b7531998528dab28aa5e309af20eba5c442": {
-      "seenAt": "2026-11-29T01:11:22.330Z",
-      "title": "'최민희 중징계' 당내 후폭풍‥\"김민석 사퇴\" 집회까지 - MBC 뉴스",
-      "targetName": "김민석"
-    },
-    "8085d94825c1be0ac967dcff5dffda0448855812bf5535b5215653f1934bb8eb": {
-      "seenAt": "2026-11-29T01:11:23.098Z",
-      "title": "박지원 \"한동훈, 조희대 탄핵 얻다 대고 뭘 걸라 말라...尹 땐 입도 뻥끗 못 하고, 시끄러\"[여의도초대석] - KBC광주방송",
-      "targetName": "한동훈"
-    },
     "0a7630d598b0fcc3f535525159ce7d863542e228325e7002c9230323f0667d20": {
       "seenAt": "2026-11-29T01:31:13.641Z",
       "title": "윤상현 \"판사 출신 장동혁, 검사 출신 한동훈 法으로 안 돼…정치로 풀자\" - 뉴스1",
@@ -2515,31 +2500,24 @@
       "seenAt": "2026-12-01T09:21:16.956Z",
       "title": "정청래 \"최민희 징계 부당, 당대표 징계도 공정하게 처리돼야\" - OhmyNews",
       "targetName": "정청래"
+    },
+    "f288acaf8e808cebf23979081bf14a489139259a6037f3905a6869dd19d06eb3": {
+      "seenAt": "2026-12-01T09:31:16.841Z",
+      "title": "정청래, 민주당의 ‘친청’ 최민희 중징계에 “부당하고 과도” 작심 비판 - 시사저널",
+      "targetName": "정청래"
+    },
+    "7d44c7e81bb0acaaa054b053d2614c2dff0307ab83a0994acd1ec9abd384b58b": {
+      "seenAt": "2026-12-01T09:31:17.622Z",
+      "title": "이재명 대통령 부부, 2026년 기부·나눔 초청 행사 - 시민행정신문",
+      "targetName": "이재명"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "f288acaf8e808cebf23979081bf14a489139259a6037f3905a6869dd19d06eb3",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "정청래, 민주당의 ‘친청’ 최민희 중징계에 “부당하고 과도” 작심 비판 - 시사저널",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE42S0pjYVNSRi00OHJQOG9LN3hieVNkSnlObUFBMXp6U29JSnUtUU1LbjNXMFNUVWUwWTVJTDlrR1BSRDNLX3BlVW50dzVsWE1mV0hMa3VVVDFpSWFtNGxOT0Q3aVVMWkZCdW5keHRHc9IBc0FVX3lxTE5GdVFNVmxqZkc1dXozNVI5X3lsZks4ZVhlQWNFYmhQcDd6SEVKWlRjb1puc1VSMFRMTFI0UW1ncjNsektaLWhORzhhT1BPTnpsOGlGWEE3RE9TMy14NEwwTnFvRVZSVVpxbDBqYWFnSXl6UmM?oc=5\" target=\"_blank\">정청래, 민주당의 ‘친청’ 최민희 중징계에 “부당하고 과도” 작심 비판</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">시사저널</font>",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE42S0pjYVNSRi00OHJQOG9LN3hieVNkSnlObUFBMXp6U29JSnUtUU1LbjNXMFNUVWUwWTVJTDlrR1BSRDNLX3BlVW50dzVsWE1mV0hMa3VVVDFpSWFtNGxOT0Q3aVVMWkZCdW5keHRHc9IBc0FVX3lxTE5GdVFNVmxqZkc1dXozNVI5X3lsZks4ZVhlQWNFYmhQcDd6SEVKWlRjb1puc1VSMFRMTFI0UW1ncjNsektaLWhORzhhT1BPTnpsOGlGWEE3RE9TMy14NEwwTnFvRVZSVVpxbDBqYWFnSXl6UmM?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 08:31:20 GMT",
-        "source": "시사저널",
-        "ageHours": 0.8
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "f30407ee65c8164bb4c3b0d853edd8aba4c6bd1cca37ac69ee57c14e9d3be581",
-    "title": "정청래 \"최민희 징계 부당, 당대표 징계도 공정하게 처리돼야\" - OhmyNews",
+    "postId": "7d44c7e81bb0acaaa054b053d2614c2dff0307ab83a0994acd1ec9abd384b58b",
+    "title": "이재명 대통령 부부, 2026년 기부·나눔 초청 행사 - 시민행정신문",
     "bot": "jongsuk_pol_bot",
-    "runId": "46615562729",
-    "sentAt": "2026-12-01T09:21:16.562Z"
+    "runId": "46617235243",
+    "sentAt": "2026-12-01T09:31:17.228Z"
   }
 }

@@ -4460,3 +4460,29 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래, 민주당의 ‘친청’ 최민희 중징계에 “부당하고 과도” 작심 비판 - 시사저널
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 민주당의 ‘친청’ 최민희 중징계에 “부당하고 과도” 작심 비판
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE42S0pjYVNSRi00OHJQOG9LN3hieVNkSnlObUFBMXp6U29JSnUtUU1LbjNXMFNUVWUwWTVJTDlrR1BSRDNLX3BlVW50dzVsWE1mV0hMa3VVVDFpSWFtNGxOT0Q3aVVMWkZCdW5keHRHc9IBc0FVX3lxTE5GdVFNVmxqZkc1dXozNVI5X3lsZks4ZVhlQWNFYmhQcDd6SEVKWlRjb1puc1VSMFRMTFI0UW1ncjNsektaLWhORzhhT1BPTnpsOGlGWEE3RE9TMy14NEwwTnFvRVZSVVpxbDBqYWFnSXl6UmM?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 부부, 2026년 기부·나눔 초청 행사 - 시민행정신문
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 부부, 2026년 기부·나눔 초청 행사
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE9IVUVqaDk2dGEzNTNlVEJUTHR4ZlBjM0xBazJyUGtTbkV3RFdvMl9oYW5UR1JRWUZtaXJPaFJiM2Y5cUp4eXVlTF9zOEpQQjFvM2tUNVFGbE9abUxKOWtzeDRaTHhIQVVmR21SZWlR?oc=5)
+
+---
+
