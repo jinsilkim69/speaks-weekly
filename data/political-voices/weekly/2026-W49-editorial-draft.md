@@ -3368,3 +3368,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** [정치] 홍준표 "참 비열한 者다"…한동훈 당원게시판 의혹 맹비난 | - 서울시정일보
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 홍준표 "참 비열한 者다"…한동훈 당원게시판 의혹 맹비난 |
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE9jTWY1eTNQVnJ3TEJSMWlrblNIZmtPUHl2ZVVRTmYtaXA4NzVrMkVOcXhwUUUtV2NlQWV2WlBjTzZVQ2t1TWVldGFiZ2hRZjZYRXNXUVYwXy1XZUpCTEt1STJXX1pxVEc3cHlISG9Oaw?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 與 조국당 도운 이유로 줄줄이 징계?..."盧 정신 훼손하는 진영 갈라치기" - 조선일보
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 與 조국당 도운 이유로 줄줄이 징계?..."盧 정신 훼손하는 진영 갈라치기"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMikAFBVV95cUxOb0w5ZHgyM2ZfaDdIVHFEbEl0OWtfQ08tOE1BYW04dDBKZTBMVnBYYnM0MWkyWnV1Nk1FcGtSUkc0YTRzakdkMTVyWXY2aUFpbmNVY1loemZpUE1Ubk5VZ0doZ1ZrQW5oMHBhTW9BMEVZUnA3Sm9zQ2xFOHhmY1ZVcXZXLXFhQlhFN1ZwWUNwUHE?oc=5)
+
+---
+
