@@ -3082,3 +3082,29 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명의 20년 된 등산화, 8년 전 출시된 제품이라고? - 주간경향
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명의 20년 된 등산화, 8년 전 출시된 제품이라고?
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTM1FJaVFVNTl3QnlJVktGamdPQ0pTYUl3bDF0MVBQdGVCaXNibGEyUXRISU14dkRtUkt1X1YzQnoxa1ladTZVUWlmOU9jN3VVVUpTMWxfTzVIbW5QNnc?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** [정경유책 폴리코노미 55] 이재명 대통령 '마약 제로 대한민국' 선포 - CEONEWS
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 '마약 제로 대한민국' 선포
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Sd2xib3lVS3E1ck5DUmZEb0xER0hUUHlMcGdUcU9tQUlhRkFNdTY4VU4tNnZZd2JjcG1SWjdRY3U2bjBCeDJGdlhqQ1FwZ05uYW5CNlhLcGtsNHRsUkxv?oc=5)
+
+---
+
