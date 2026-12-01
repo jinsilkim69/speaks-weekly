@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-01T12:01:18.844Z",
+  "lastCheckedAt": "2026-12-01T12:11:15.628Z",
   "seenPostIds": {
-    "92c084885fbbee91937f54f2ed251b6f8fec8d4f7ede31f63569dd7df84cfba5": {
-      "seenAt": "2026-11-29T05:11:16.191Z",
-      "title": "이재명 자본시장 개혁 주도권 민간에 맡겼다 : 금융위 공동위원장안 거부하고 김용범 '원톱' 체제로 - Howl.Link",
-      "targetName": "이재명"
-    },
     "d1c338eeef981fe9b86650108318a01cdcbcaf3456fa64b847dc152ebd02876d": {
       "seenAt": "2026-11-29T05:11:17.030Z",
       "title": "조국혁신당 \"진보5당 曺 탄핵추진단 구성…3일 소추안 의결하자\" - 이데일리",
@@ -2507,7 +2502,26 @@
       "targetName": "한동훈"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "e6b2776e3cae814edbabaaf5d8cbdfcfce4e1a4a5d898a2a669dab8169c1bb3d",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "이재명 대통령 부부, 2026년 기부·나눔 초청 행사 - 뉴스체인지",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE5wM1E5X1ZQa042V1RtNmMtSkJLa1dnY1hqVHlzWTVOVWY1VFl3TVRIMXVObkNjd2gzLWc4RW5uSXVCcG5PVm5jVzNtQQ?oc=5\" target=\"_blank\">이재명 대통령 부부, 2026년 기부·나눔 초청 행사</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스체인지</font>",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5wM1E5X1ZQa042V1RtNmMtSkJLa1dnY1hqVHlzWTVOVWY1VFl3TVRIMXVObkNjd2gzLWc4RW5uSXVCcG5PVm5jVzNtQQ?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 07:26:00 GMT",
+        "source": "뉴스체인지",
+        "ageHours": 4.8
+      },
+      "delivered": [
+        "8fdc3f4b1dbf2dc5122f780054dd64fe1a8a0fcaad00c76ceb9e5b758b49ecc3"
+      ],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
     "postId": "69915a64df77528c82a2dd2afef0f804ffdccf768c463c4423c7fecba811646c",
     "title": "홍준표, 한동훈 가처분에 “참 비열한 자”… 별세한 장인 거론하며 직격 - 더퍼블릭",
