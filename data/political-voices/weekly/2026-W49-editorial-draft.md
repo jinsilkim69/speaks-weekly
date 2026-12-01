@@ -3277,3 +3277,29 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 신장식 "조국혁신당, 당명 바꾼다…민주당과 합당 검토 안 해" - 조세일보
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 신장식 "조국혁신당, 당명 바꾼다…민주당과 합당 검토 안 해"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidEFVX3lxTE5nbE1JdUJ5VFZOVDBDMEJaaks0MDJtbTRXUmpNeUtOUTFRLWxEZGdlenJqU3dSaXR3Vkgwemx1cGtKbWZSdlVaY3VhZzNfdWtIMU5qV1RzV1dzVk1QZHlXS1VpTEoxQ3gwdXJQSTBkOG1MLTBk?oc=5)
+
+---
+
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** 신장식 "조국혁신당, 당명 바꾼다…민주당과 합당 검토 안 해" - 조세일보
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 신장식 "조국혁신당, 당명 바꾼다…민주당과 합당 검토 안 해"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidEFVX3lxTE5nbE1JdUJ5VFZOVDBDMEJaaks0MDJtbTRXUmpNeUtOUTFRLWxEZGdlenJqU3dSaXR3Vkgwemx1cGtKbWZSdlVaY3VhZzNfdWtIMU5qV1RzV1dzVk1QZHlXS1VpTEoxQ3gwdXJQSTBkOG1MLTBk?oc=5)
+
+---
+
