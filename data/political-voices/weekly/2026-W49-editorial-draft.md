@@ -4902,3 +4902,16 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래, 최민희 중징계에 반발…“당대표도 징계에 예외 없어야” - 주간조선
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 최민희 중징계에 반발…“당대표도 징계에 예외 없어야”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTFBuN0ZtYjdIS1JkSzdWLW1SVjQ1ZHBWeEtJT3NBMU5BX0tWXy1KRDdoVHZCXzdQdDB3MnNVZVZzemhzdWpjUDIyYm84Z1BWUXFlOEpnZmplQmRnTFhaWi1kcWFFbVJuNU14RUxB?oc=5)
+
+---
+
