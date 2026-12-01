@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-01T20:41:15.174Z",
+  "lastCheckedAt": "2026-12-01T20:51:15.691Z",
   "seenPostIds": {
     "a3df5b0592bac1fe797a7a2c230df3996864cdf2c4e08f5891c8ec8847d44dcb": {
       "seenAt": "2026-11-29T07:24:03.276Z",
@@ -2500,14 +2500,24 @@
       "seenAt": "2026-12-01T20:31:20.129Z",
       "title": "송영길 \"정청래, 이 대통령 지지하며 김민석 비판…자기 모순\" - 조세일보",
       "targetName": "송영길"
+    },
+    "64c1823df9e184db3904819b456610f7db5bfb96160353d0577063134ec15b8c": {
+      "seenAt": "2026-12-01T20:51:16.949Z",
+      "title": "Trump Casts Doubt on Iran Talks - Arms Control Association",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "36ffacc3dcc653a160649812f31af8b654e820d9b519e507998176259788b610": {
+      "seenAt": "2026-12-01T20:51:17.648Z",
+      "title": "Truth or Fake - AI-generated kissing photos of Donald Trump and Natalie Harp go viral again - France 24",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "08a395ed254ecabf2ecc17c0e487bef2d6b5d196daa469748cb6bdd38099d56b",
-    "title": "송영길 \"정청래, 이 대통령 지지하며 김민석 비판…자기 모순\" - 조세일보",
+    "postId": "36ffacc3dcc653a160649812f31af8b654e820d9b519e507998176259788b610",
+    "title": "Truth or Fake - AI-generated kissing photos of Donald Trump and Natalie Harp go viral again - France 24",
     "bot": "jongsuk_pol_bot",
-    "runId": "46738576823",
-    "sentAt": "2026-12-01T20:31:19.424Z"
+    "runId": "46742301343",
+    "sentAt": "2026-12-01T20:51:17.296Z"
   }
 }
