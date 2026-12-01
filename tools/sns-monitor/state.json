@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-01T16:01:29.568Z",
+  "lastCheckedAt": "2026-12-01T16:11:22.234Z",
   "seenPostIds": {
-    "8ec248743fb65f3e1773019e4013be2ae227e758f725d66cd974201cf54926eb": {
-      "seenAt": "2026-11-29T06:31:16.330Z",
-      "title": "민주당 의원 152명 공동성명 \"내부 갈등 안 돼\"…김민석·정청래 참여 안 해 - 뉴시스",
-      "targetName": "정청래"
-    },
     "ffd6a029bcd77fd98a944f6801521e6afeb2a787b3fae81ef23b1efd36128ae5": {
       "seenAt": "2026-11-29T06:31:17.108Z",
       "title": "조국혁신당 \"진보 5당 조희대 탄핵소추안 내달 3일 의결하자\" 제안 - 머니투데이 - 머니투데이",
@@ -2507,7 +2502,26 @@
       "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "c4997810ca0379c19f1d9d3999aacc0110526d3af0e45c76e00d646f005be881",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "대구 찾은 이재명 대통령…“지역 경제권 연결·교통망 혁신” - KBS 뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XN1hWWXlnODNIblY1YllyQjRxa3V0S0FnbWFpUk5CTDhYRG84MnBZREQzb19zbF9HbVQtMXVkYU9Va00zWHA2QURhQ2tjWXNhOXNWX3VLRlp1MTkwanNkdFpyQTRwdw?oc=5\" target=\"_blank\">대구 찾은 이재명 대통령…“지역 경제권 연결·교통망 혁신”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBS 뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XN1hWWXlnODNIblY1YllyQjRxa3V0S0FnbWFpUk5CTDhYRG84MnBZREQzb19zbF9HbVQtMXVkYU9Va00zWHA2QURhQ2tjWXNhOXNWX3VLRlp1MTkwanNkdFpyQTRwdw?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 10:01:00 GMT",
+        "source": "KBS 뉴스",
+        "ageHours": 6.2
+      },
+      "delivered": [
+        "8fdc3f4b1dbf2dc5122f780054dd64fe1a8a0fcaad00c76ceb9e5b758b49ecc3"
+      ],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
     "postId": "8e17165701d0271ab3adbf7ae1c273aa7f22e40f596c92c36ab497e98e83df0e",
     "title": "Petition · Stop Trump From Using Storm Flooding to Close East Potomac Park - Washington, United States - Change.org",
