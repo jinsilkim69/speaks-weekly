@@ -4382,3 +4382,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 토론하는 이재명 대통령 - 연합뉴스
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 토론하는 이재명 대통령
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE56TmN0ZXZmRFM4eExTQlh1RktMb1lYenZ6VDNtTjJZQm9naUZ4ZEo1dTRVd2lya3drdTlEVWlEN0NnSW1XYU9GMThLcjB2cDZrN3l0RUQtNlVpLWQ2dnlYedIBYEFVX3lxTE56TmN0ZXZmRFM4eExTQlh1RktMb1lYenZ6VDNtTjJZQm9naUZ4ZEo1dTRVd2lya3drdTlEVWlEN0NnSW1XYU9GMThLcjB2cDZrN3l0RUQtNlVpLWQ2dnlYeQ?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** “조작 제명은 원천 무효” 한동훈, ‘가처분 승부수’ 통할까…김종인, 2일 《전영기의 빅샷》 출연 - 시사저널
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] “조작 제명은 원천 무효” 한동훈, ‘가처분 승부수’ 통할까…김종인, 2일 《전영기의 빅샷》 출연
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE9PYkRCWlBRenVSSWlEaGdhYzFjbVlROTdGaFY3SXI5U2JiTXFoaF9ONVZOb1BmYzRYbDB5SHpMV0N2WUd0bDkyMndsZVctRDBTcU9aWmNiUDVublE2anR6elVGa1VaeEhpSThmY1VzTdIBc0FVX3lxTFBRdVQ0TVgxLU9pcUtGY29kc0FKZUtCVUctSmFvU2s1enlPaVlFR2JBZmlrMUo5ZU11LWxzaTl3cHhPUGNpcWx5M01wV3VPbHhibnQwaEk1QUp0ZV9TMksydkNJRmdnN1VPQ2lNU3VKVUN3Z28?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 경찰, '김병기 공천헌금 의혹 묵인' 정청래·김현지 불송치 - MBC 뉴스
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 경찰, '김병기 공천헌금 의혹 묵인' 정청래·김현지 불송치
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTE55LUtXOXhJMVR1OVYxTDZ4enZ1LTJCMld5SjhSb0NWNnZMZjFtX1hOU2gtWThWbzJjeHZnMmF2Um5YTEs5TGM3d2xzUVlKY0tmWGRoMGpQbWFfRnh1cmhfcFl2c1BEVDlvUXBhWTY0X01WUWx6RGdB0gF3QVVfeXFMUEc0TF8yaTYxY0ptclRsQUNuanZGcm9leW54bzJxRzl0UFlzUDBMdFpPclRYamozaU8zeUtuQTU0SVlRdmN5UVRJc3lLbk9NYlVpMnFkQ1VJYUZOdGpxZHRUSFBlQUxVeW5aSGxrVkpvNnEyakRrWU0?oc=5)
+
+---
+

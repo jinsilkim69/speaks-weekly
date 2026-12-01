@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-01T09:01:14.955Z",
+  "lastCheckedAt": "2026-12-01T09:11:27.762Z",
   "seenPostIds": {
-    "0e8ec272cd7925ef58f101b0c5222bce988bbbcdfd10172ab0b1a3e6f04b26e2": {
-      "seenAt": "2026-11-28T23:51:17.585Z",
-      "title": "최민희 중징계에 與 내홍 심화… 친정청래계 “金대표 퇴진” - 시사1",
-      "targetName": "정청래"
-    },
-    "d925b0e1021e19fca2c233222d651a58cb7eb1b36a96e5d39218ca3ec20a935e": {
-      "seenAt": "2026-11-29T00:11:18.378Z",
-      "title": "이재명 대통령, 강원 동해시 'GS 인공지능 데이터센터' 착공식 참석… \"AI 선도국가 내일 비출 것\" - 뉴스21 통신",
-      "targetName": "이재명"
-    },
-    "df67ea51730864cd128e33b61521af11ee1700b6b8bb8438984def8eb80beaa3": {
-      "seenAt": "2026-11-29T00:11:19.088Z",
-      "title": "최민희 당원권 정지 2년…친청계 반발·김민석 사퇴 요구 확산 - 국제뉴스",
-      "targetName": "김민석"
-    },
     "f302ca00ebff8927b5f437788f197be05780607104c7a646b2f3a652824e238c": {
       "seenAt": "2026-11-29T00:21:15.256Z",
       "title": "이재명 대통령은 역사에서 무엇으로 평가받게 될까 - 한겨레",
@@ -2515,14 +2500,46 @@
       "seenAt": "2026-12-01T09:01:17.819Z",
       "title": "정청래 \"최민희 중징계 부당하고 과도…당대표 문제도 공정하게 처리돼야\" - 뉴시스",
       "targetName": "정청래"
+    },
+    "1d1a72c0ebe896a49902b557b190cd4e287802013a611ae8014bf0d6e4c6db85": {
+      "seenAt": "2026-12-01T09:11:29.896Z",
+      "title": "토론하는 이재명 대통령 - 연합뉴스",
+      "targetName": "이재명"
+    },
+    "80152cc7aa1fdf68806ee0c3b17a3f55da6348c2facf6111f409f360528428ce": {
+      "seenAt": "2026-12-01T09:11:30.741Z",
+      "title": "“조작 제명은 원천 무효” 한동훈, ‘가처분 승부수’ 통할까…김종인, 2일 《전영기의 빅샷》 출연 - 시사저널",
+      "targetName": "한동훈"
+    },
+    "c947bf6d16f1f8b4715032495226474bfa189202ae2d49711a100acba12bde46": {
+      "seenAt": "2026-12-01T09:11:31.696Z",
+      "title": "경찰, '김병기 공천헌금 의혹 묵인' 정청래·김현지 불송치 - MBC 뉴스",
+      "targetName": "정청래"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "b9964de54de7ea5d4d72c4a6629dcec631ff39cf9084cddd1c5662de8e485fca",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "\"최민희 중징계 '부당'\"…정청래, 또 '김민석 직격' - 뉴스토마토",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5saklKQXVnMzhlMmM5djlUY2E5dHp0Y0FYTlRtRl9fZ3V0c2hMY3NjSVg0WkRwdnQ4MDVVRzQ1NnZZR2RjYktYMXZHTDJjUVRKUFliOHFSVGxQQWJiTm5MXw?oc=5\" target=\"_blank\">\"최민희 중징계 '부당'\"…정청래, 또 '김민석 직격'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스토마토</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5saklKQXVnMzhlMmM5djlUY2E5dHp0Y0FYTlRtRl9fZ3V0c2hMY3NjSVg0WkRwdnQ4MDVVRzQ1NnZZR2RjYktYMXZHTDJjUVRKUFliOHFSVGxQQWJiTm5MXw?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 09:00:47 GMT",
+        "source": "뉴스토마토",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "111cf74281e59ac298839b7f78b573abf6e5125597b2681e58cc3e0a8b203102",
-    "title": "정청래 \"최민희 중징계 부당하고 과도…당대표 문제도 공정하게 처리돼야\" - 뉴시스",
+    "postId": "c947bf6d16f1f8b4715032495226474bfa189202ae2d49711a100acba12bde46",
+    "title": "경찰, '김병기 공천헌금 의혹 묵인' 정청래·김현지 불송치 - MBC 뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "46612319128",
-    "sentAt": "2026-12-01T09:01:17.487Z"
+    "runId": "46613931489",
+    "sentAt": "2026-12-01T09:11:31.288Z"
   }
 }
