@@ -3953,3 +3953,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 대화하는 정청래-정성호 - 데일리안
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 대화하는 정청래-정성호
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMGRsZmlud1VkUkRjWkRiUEtqU3JSVlk1cUh5cnRKdDU0V2wyMllwRUIyeVVMY2ZabEptOHdDSVNXbXJoVnYwWXR6bGxBOUpNNTE3MVJQa3NzcWNJQ29RRVE2akVocjhPLTR0WVNSLUI1bTlQeFZTTGdhZ2QtZThpN1YxRldkQWh5M2VkY1Q2RE9NeFpxMlJtUzIyMC1fTGt5aGFEbTl0d1lVQUxNQ185QjlXdk9WZDZUWVRqVUpUNVY5c1BZZU1Gd195VG9sVzlOYTRhdENhVjY?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 국힘 원외 당협위원장 "한동훈 복당 반대…계파정치 멈춰야" - 매일일보
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 국힘 원외 당협위원장 "한동훈 복당 반대…계파정치 멈춰야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xQnRvcVZhdEhGZlZUakRFWEpIYVVndVBTTllaNUhkc3oxYVI0VTNIdkFNNURfcmxJZlZPRlNqWVVvczg5RUZEZkItUHN2RU5ETXdXUzhHZ21rdmxSMl90T2dhem8?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 초과세수 다 풀면 1인당 173만원…김민석은 왜 지금 'K-보너스' 띄웠나 - 머니투데이
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 초과세수 다 풀면 1인당 173만원…김민석은 왜 지금 'K-보너스' 띄웠나
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE90aTZNZVpfREhPX0wyb05iWFo1SXBQRDl1RHpjYko2VWJtNWVxVjJSVG1qT2lKOHlFX0NvUDNETHk0OVdxOXhPWGUya2VKZHdSeHVBWFR4VnFUcnJRay0weU9RQmM5QXA0Mmsw0gFwQVVfeXFMUGtnRGFHMWZVUFpqSzlZMjNEQXAzUTBNU1BKb1JTdkpPel90NndqdzJPaE4xYnV5OGZxdURXV0Y1dUM0eGtEa1V0ZDBPSEIxZ3lXWXRKRE5kcHpwcGJVWXpUUFdlSmNJMXhVZnVnNnJZLQ?oc=5)
+
+---
+
