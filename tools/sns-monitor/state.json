@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-01T06:41:14.990Z",
+  "lastCheckedAt": "2026-12-01T06:51:14.050Z",
   "seenPostIds": {
-    "67a74429ca7a964b991571b4e57ceedd9804ae8f66de5f546a5c122061e5934b": {
-      "seenAt": "2026-11-28T12:21:15.051Z",
-      "title": "경찰, '한동훈 자료 유출 의혹' 압수수색..9시간만에 종료 - 머니투데이 - 머니투데이",
-      "targetName": "한동훈"
-    },
-    "5712a8bfe64ad6157402699639b32d9728288b59a314dd21b430d0438133d7c7": {
-      "seenAt": "2026-11-28T12:41:15.581Z",
-      "title": "한동훈 “경찰, 대통령한테 잘못된 교육 받았나”…‘민주당 지팡이 자처’ 정면 비판 - 문화일보",
-      "targetName": "한동훈"
-    },
-    "6f089e5ef534810725924b0a29fb0936eec3f8ea7fea13595801cec345071a99": {
-      "seenAt": "2026-11-28T12:51:18.231Z",
-      "title": "김민석, ‘최민희 중징계’에 “특별히 할 말 없다”…친청계는 잇단 반발 - 서울경제",
-      "targetName": "김민석"
-    },
     "fc60bec8edffc71ba51254126cef0da6aaa45f49ed3a24ce3a2e4548affac310": {
       "seenAt": "2026-11-28T13:01:15.120Z",
       "title": "국힘 ‘조작 징계’ 내홍에…박수영 \"주적은 장동혁·한동훈 아닌 이재명\" - JTBC",
@@ -2515,63 +2500,46 @@
       "seenAt": "2026-12-01T06:41:18.000Z",
       "title": "한동훈이 돌아온다? 당내 ‘반감의 벽’ 해결이 숙제 - 국민일보",
       "targetName": "한동훈"
+    },
+    "1658e32769e5da651a31abc5b77ea38906694031dac0e427f6167556758b6856": {
+      "seenAt": "2026-12-01T06:51:15.267Z",
+      "title": "김민석 더불어민주당 당대표, 올해 반도체 호황의 초과 부가가치 576조 원... 이제 과제는 순환 - 의정일보",
+      "targetName": "김민석"
+    },
+    "e15a17d333c97826a172b73a2fd86ed97778066101100dc890b05adfab250886": {
+      "seenAt": "2026-12-01T06:51:15.957Z",
+      "title": "경찰, '김병기 공천헌금 묵인 의혹' 정청래·김현지 불송치 - 뉴스핌",
+      "targetName": "정청래"
+    },
+    "8adb943a788ff71de057d00dcbe683c314ff7d5550888990dbc56ed59d0bfe66": {
+      "seenAt": "2026-12-01T06:51:16.650Z",
+      "title": "경찰, '김병기 공천헌금 묵인 의혹' 김현지·정청래 불송치 - 노컷뉴스",
+      "targetName": "정청래"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "1658e32769e5da651a31abc5b77ea38906694031dac0e427f6167556758b6856",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "김민석 더불어민주당 당대표, 올해 반도체 호황의 초과 부가가치 576조 원... 이제 과제는 순환 - 의정일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBJWmk3MGZCS0tXYjRZZ01RVnVQYXZYc0ZOZVRRT09DelQyMkQxdkFDUjJLZTB1X2hrb0dsR0NWWm1ldGdGM09oMS1PbzQ4ajBybDI3cW9BOXFvcjM3UHc5Q1luMTI4d0VOcWc?oc=5\" target=\"_blank\">김민석 더불어민주당 당대표, 올해 반도체 호황의 초과 부가가치 576조 원... 이제 과제는 순환</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">의정일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJWmk3MGZCS0tXYjRZZ01RVnVQYXZYc0ZOZVRRT09DelQyMkQxdkFDUjJLZTB1X2hrb0dsR0NWWm1ldGdGM09oMS1PbzQ4ajBybDI3cW9BOXFvcjM3UHc5Q1luMTI4d0VOcWc?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 05:40:00 GMT",
-        "source": "의정일보",
-        "ageHours": 0.9
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "e15a17d333c97826a172b73a2fd86ed97778066101100dc890b05adfab250886",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "경찰, '김병기 공천헌금 묵인 의혹' 정청래·김현지 불송치 - 뉴스핌",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MUGs3ZXRiVlRxOGROeEtTcEh6a0U2b0pIbDZuRmdEbVlJZ2pvbDNBVGw0T2tLOEtsLTNfNXBSNlpxLUExdFBPTGtQSWdSSlJRQ1UxT1ZOOEM2T3Iy?oc=5\" target=\"_blank\">경찰, '김병기 공천헌금 묵인 의혹' 정청래·김현지 불송치</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스핌</font>",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MUGs3ZXRiVlRxOGROeEtTcEh6a0U2b0pIbDZuRmdEbVlJZ2pvbDNBVGw0T2tLOEtsLTNfNXBSNlpxLUExdFBPTGtQSWdSSlJRQ1UxT1ZOOEM2T3Iy?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 06:25:00 GMT",
-        "source": "뉴스핌",
-        "ageHours": 0.1
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "8adb943a788ff71de057d00dcbe683c314ff7d5550888990dbc56ed59d0bfe66",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "경찰, '김병기 공천헌금 묵인 의혹' 김현지·정청래 불송치 - 노컷뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XTHA3ZkpEalpFZklGMVZQVXNDZHphckx5VG42RDcwWk5iNUFOWXBycUoxV0hkekRCZTNpN2lEcmlkMTNFNHRGam1GUUFIdVVKN1E?oc=5\" target=\"_blank\">경찰, '김병기 공천헌금 묵인 의혹' 김현지·정청래 불송치</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">노컷뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XTHA3ZkpEalpFZklGMVZQVXNDZHphckx5VG42RDcwWk5iNUFOWXBycUoxV0hkekRCZTNpN2lEcmlkMTNFNHRGam1GUUFIdVVKN1E?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 05:51:51 GMT",
-        "source": "노컷뉴스",
-        "ageHours": 0.7
+        "id": "b4842469e5e683f4423890ff53fea9f917871184c90a0e43d9e9832887cf9421",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "민주당 `평택을 조국 지지` 이호철 징계, 범여 통합 뇌관 - 국제신문",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQVHcxb2hQN3JmeTRQSE1WSkgxTUdsc0paMnFOMjE5bGhIcmxrUklNaC1acndib3RPd1o2T09YYkRWZXVwNkF3WVFCWTl1YTAxd1dzbnhyZTV1cVVucGZJaDRjckduR2RvcTdnb1ZVTC01NUhKQUsxalJVbXpVeWZKa2FTdVk4SDVfS0tfWjNB?oc=5\" target=\"_blank\">민주당 `평택을 조국 지지` 이호철 징계, 범여 통합 뇌관</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">국제신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVHcxb2hQN3JmeTRQSE1WSkgxTUdsc0paMnFOMjE5bGhIcmxrUklNaC1acndib3RPd1o2T09YYkRWZXVwNkF3WVFCWTl1YTAxd1dzbnhyZTV1cVVucGZJaDRjckduR2RvcTdnb1ZVTC01NUhKQUsxalJVbXpVeWZKa2FTdVk4SDVfS0tfWjNB?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 05:26:00 GMT",
+        "source": "국제신문",
+        "ageHours": 1.4
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "7e36b0e5d4f6bba690357c986a3819e319f74502bf91d4d1e46fd0208f5faa64",
-    "title": "한동훈이 돌아온다? 당내 ‘반감의 벽’ 해결이 숙제 - 국민일보",
+    "postId": "8adb943a788ff71de057d00dcbe683c314ff7d5550888990dbc56ed59d0bfe66",
+    "title": "경찰, '김병기 공천헌금 묵인 의혹' 김현지·정청래 불송치 - 노컷뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "46592344510",
-    "sentAt": "2026-12-01T06:41:17.589Z"
+    "runId": "46593642910",
+    "sentAt": "2026-12-01T06:51:16.315Z"
   }
 }

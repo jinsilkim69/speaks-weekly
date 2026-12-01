@@ -3849,3 +3849,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 더불어민주당 당대표, 올해 반도체 호황의 초과 부가가치 576조 원... 이제 과제는 순환 - 의정일보
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 더불어민주당 당대표, 올해 반도체 호황의 초과 부가가치 576조 원... 이제 과제는 순환
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTFBJWmk3MGZCS0tXYjRZZ01RVnVQYXZYc0ZOZVRRT09DelQyMkQxdkFDUjJLZTB1X2hrb0dsR0NWWm1ldGdGM09oMS1PbzQ4ajBybDI3cW9BOXFvcjM3UHc5Q1luMTI4d0VOcWc?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 경찰, '김병기 공천헌금 묵인 의혹' 정청래·김현지 불송치 - 뉴스핌
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 경찰, '김병기 공천헌금 묵인 의혹' 정청래·김현지 불송치
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MUGs3ZXRiVlRxOGROeEtTcEh6a0U2b0pIbDZuRmdEbVlJZ2pvbDNBVGw0T2tLOEtsLTNfNXBSNlpxLUExdFBPTGtQSWdSSlJRQ1UxT1ZOOEM2T3Iy?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 경찰, '김병기 공천헌금 묵인 의혹' 김현지·정청래 불송치 - 노컷뉴스
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 경찰, '김병기 공천헌금 묵인 의혹' 김현지·정청래 불송치
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XTHA3ZkpEalpFZklGMVZQVXNDZHphckx5VG42RDcwWk5iNUFOWXBycUoxV0hkekRCZTNpN2lEcmlkMTNFNHRGam1GUUFIdVVKN1E?oc=5)
+
+---
+
