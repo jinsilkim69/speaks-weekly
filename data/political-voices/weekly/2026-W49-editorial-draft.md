@@ -4031,3 +4031,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래, 이번엔 김민석 겨냥 '육성 공세'…"모든 당원 징계 앞에 평등해야" - 데일리안
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 이번엔 김민석 겨냥 '육성 공세'…"모든 당원 징계 앞에 평등해야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMimAJBVV95cUxQMXltMUlBN182S2NDTU9CSVlqZ3VlQnduMXVUZEQ0M2Q1bVFaQXNKR0JzbWNRNWRCcmJiOGIwU2V2Q2NGTzY5c29PTUxDVTNPb09TMUJoUVc5QWNpOHFVVjREM0M2R1FOUnF4bFdIS2JpTjBXZ3ZSOGJxeHh4bC16Uy1HYXpyWWxoWEJiLWJRYklJV3BLeGE2bmtYbzgzem84Mko5RGVqNmJBTmpjVDgwQVdPLXVsdncyd1ZDRDZVRzBUY1ZTeURsNW44WHh3bjN2aHlBbzhvUVZTYzA2WnlZazBaelhzMlBTdDdJQ3MxRzNjNDZKS2owY1prcnNqSEd1TU9kQ25SUzE3LW05RzFWbU5BV2p1VExZ?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** [포토] 민주당 의원총회 참석한 정청래 의원 - 뉴데일리
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 민주당 의원총회 참석한 정청래 의원
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMie0FVX3lxTE9pVkRrNkY1QmdyVlpBb1Nza0h2Z2tBNW5OR1A5NGhOQzlKYXA2eTZqUGs0b0FuQzNialh0UkxYakNaX3l5MVZ6aGl0cG9jS28tRkxrU2lnb1JMdGFqdjVYZkp1UEIySl9fX0drRHpqamRCYlZ2V1JPNlltUdIBgAFBVV95cUxPOTdJZTE5OG0tYnhvWF9XOS15eDlFb0VaaGQxT19qWDNSTmc1cW1wWllWWVhCNXhsT3dKelE3TWVQb3JiRGxlSEdnTGMzWmtTcFVjMnNSSEdBZzRBOE1sZHdpZlVaSFFJUzlzd2FOMXlKZkliTHJlVUZIM3NQa3J5Yg?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 오세훈 서울시장 "이재명 대통령, 공급 절벽 만든 책임부터 돌아보라" - 뉴데일리 경기
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 오세훈 서울시장 "이재명 대통령, 공급 절벽 만든 책임부터 돌아보라"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiekFVX3lxTE9fU2M0bWN4bGxFbWFTRE5MMUd1MjRjSkhUV1E3VjFfU1NaSWRxc3lobGhaRVZHeFNkNEk1OVI2Z0dwMmlSb3NGcDZJcm14S3MtMzRfTFIyajE4TTd2bDdJS3JRTnJLaHNvTmZoRmc5OXMtdi1RWlMwYjVB0gF_QVVfeXFMTVdQSWg0SklMSmZOaXlrT3h6QTJ0RHNFSWY5QVppbk5FTlliMGJ6RFNSLW4xQTVaX0pGNmdzOS1oNk54OU9vRXZ1bkxGaTV4M3ZvQ0RDWDlXbWRrWWt1YUliQ0p3NHVoNEpoNmlhNm9XWXY3QTJ2Zmt0c2Z2c0ZEVQ?oc=5)
+
+---
+

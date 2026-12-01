@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-01T07:31:19.670Z",
+  "lastCheckedAt": "2026-12-01T07:41:19.020Z",
   "seenPostIds": {
-    "07a52f1e94eff241f0e2eba6976cf9ea166cc17b0f93bb39b63ef975c432d3bc": {
-      "seenAt": "2026-11-28T15:41:15.827Z",
-      "title": "Trump officials to speed president’s projects with special meeting before new Congress - The Washington Post",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "6a629ca59edfa2ffe05deb6e1845d0b27d772398a64502c5e66e5d60d5aedb2e": {
-      "seenAt": "2026-11-28T16:01:17.125Z",
-      "title": "\"재고\" vs \"자초\" 최민희 징계 후폭풍...한동훈, 내일 기자회견 - YTN",
-      "targetName": "한동훈"
-    },
-    "77af8d00578305d08999514af327af2c6536155f8bd346dffb8c5614847b3bf1": {
-      "seenAt": "2026-11-28T16:51:18.789Z",
-      "title": "`김승원 자료` 한동훈에 불법유출 의혹 법무부·공소청 압수수색..경찰 출처 밝히나 - 국민뉴스",
-      "targetName": "한동훈"
-    },
     "1d5e27481218025585121bb216d30b7005c55949871293fd1293e7e01c2a108e": {
       "seenAt": "2026-11-28T16:51:19.537Z",
       "title": "Why is Trump backing Iraq’s anti-smuggling campaign? - Al Jazeera",
@@ -2515,47 +2500,78 @@
       "seenAt": "2026-12-01T07:31:22.443Z",
       "title": "한동훈 “여성인권 신장 약속, 지금도 그 마음 그대로 갖고 있어” - 여성신문",
       "targetName": "한동훈"
+    },
+    "56099fd50bf8f0491209fe501121659e4667ad3dc4b35274b44fa5735e1834bd": {
+      "seenAt": "2026-12-01T07:41:20.487Z",
+      "title": "정청래, 이번엔 김민석 겨냥 '육성 공세'…\"모든 당원 징계 앞에 평등해야\" - 데일리안",
+      "targetName": "정청래"
+    },
+    "15957b396f951f0a6ceba3d755f4b5f54c636b8c0198f0f9a9ef357c4db7c4f8": {
+      "seenAt": "2026-12-01T07:41:21.281Z",
+      "title": "[포토] 민주당 의원총회 참석한 정청래 의원 - 뉴데일리",
+      "targetName": "정청래"
+    },
+    "a9e876b2e8911efa928be9d9f9c90f8175380804a43f6e8de99d3db620ed55a7": {
+      "seenAt": "2026-12-01T07:41:22.076Z",
+      "title": "오세훈 서울시장 \"이재명 대통령, 공급 절벽 만든 책임부터 돌아보라\" - 뉴데일리 경기",
+      "targetName": "이재명"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "56099fd50bf8f0491209fe501121659e4667ad3dc4b35274b44fa5735e1834bd",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
+        "id": "b5bb2a83d18ed4200992a9b6227dbfacfe499b39bf187b34aad262e52199ce1a",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
         "title": "정청래, 이번엔 김민석 겨냥 '육성 공세'…\"모든 당원 징계 앞에 평등해야\" - 데일리안",
         "desc": "<a href=\"https://news.google.com/rss/articles/CBMimAJBVV95cUxQMXltMUlBN182S2NDTU9CSVlqZ3VlQnduMXVUZEQ0M2Q1bVFaQXNKR0JzbWNRNWRCcmJiOGIwU2V2Q2NGTzY5c29PTUxDVTNPb09TMUJoUVc5QWNpOHFVVjREM0M2R1FOUnF4bFdIS2JpTjBXZ3ZSOGJxeHh4bC16Uy1HYXpyWWxoWEJiLWJRYklJV3BLeGE2bmtYbzgzem84Mko5RGVqNmJBTmpjVDgwQVdPLXVsdncyd1ZDRDZVRzBUY1ZTeURsNW44WHh3bjN2aHlBbzhvUVZTYzA2WnlZazBaelhzMlBTdDdJQ3MxRzNjNDZKS2owY1prcnNqSEd1TU9kQ25SUzE3LW05RzFWbU5BV2p1VExZ?oc=5\" target=\"_blank\">정청래, 이번엔 김민석 겨냥 '육성 공세'…\"모든 당원 징계 앞에 평등해야\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">데일리안</font>",
         "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQMXltMUlBN182S2NDTU9CSVlqZ3VlQnduMXVUZEQ0M2Q1bVFaQXNKR0JzbWNRNWRCcmJiOGIwU2V2Q2NGTzY5c29PTUxDVTNPb09TMUJoUVc5QWNpOHFVVjREM0M2R1FOUnF4bFdIS2JpTjBXZ3ZSOGJxeHh4bC16Uy1HYXpyWWxoWEJiLWJRYklJV3BLeGE2bmtYbzgzem84Mko5RGVqNmJBTmpjVDgwQVdPLXVsdncyd1ZDRDZVRzBUY1ZTeURsNW44WHh3bjN2aHlBbzhvUVZTYzA2WnlZazBaelhzMlBTdDdJQ3MxRzNjNDZKS2owY1prcnNqSEd1TU9kQ25SUzE3LW05RzFWbU5BV2p1VExZ?oc=5",
         "pubDate": "Tue, 01 Dec 2026 07:18:00 GMT",
         "source": "데일리안",
-        "ageHours": 0.2
+        "ageHours": 0.4
       },
       "delivered": [],
       "archived": false
     },
     {
       "post": {
-        "id": "15957b396f951f0a6ceba3d755f4b5f54c636b8c0198f0f9a9ef357c4db7c4f8",
+        "id": "e3a47c77984361b66a111b8c17aa39c7248b6ea969bdc4c689b46543bceac3f4",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "정청래 \"최민희 징계 부당하다…김민석 징계 공정하게 하라\" - 프레시안",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE1TdXhvT3l5d2g0b0FZYWtDc2hxc2JLcDNkbUZJdFdMQVhXeTZER3ZlaEt6bG1qMXo1dS1yUUdaTU1qYTZNMU12ekNsNXhzdmoxSHljcWFFdXpwbEpyRWE2R1FnLVRQcVRfeDQw?oc=5\" target=\"_blank\">정청래 \"최민희 징계 부당하다…김민석 징계 공정하게 하라\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">프레시안</font>",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TdXhvT3l5d2g0b0FZYWtDc2hxc2JLcDNkbUZJdFdMQVhXeTZER3ZlaEt6bG1qMXo1dS1yUUdaTU1qYTZNMU12ekNsNXhzdmoxSHljcWFFdXpwbEpyRWE2R1FnLVRQcVRfeDQw?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 06:51:26 GMT",
+        "source": "프레시안",
+        "ageHours": 0.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "5b4ec679aee5393a93543fe96e40a86be559af02f8d3f2ecc20f9e6b5e80ef75",
         "targetId": "jung_cheongrae",
         "targetName": "정청래",
         "targetTitle": "국회 법제사법위원장",
-        "title": "[포토] 민주당 의원총회 참석한 정청래 의원 - 뉴데일리",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE9pVkRrNkY1QmdyVlpBb1Nza0h2Z2tBNW5OR1A5NGhOQzlKYXA2eTZqUGs0b0FuQzNialh0UkxYakNaX3l5MVZ6aGl0cG9jS28tRkxrU2lnb1JMdGFqdjVYZkp1UEIySl9fX0drRHpqamRCYlZ2V1JPNlltUdIBgAFBVV95cUxPOTdJZTE5OG0tYnhvWF9XOS15eDlFb0VaaGQxT19qWDNSTmc1cW1wWllWWVhCNXhsT3dKelE3TWVQb3JiRGxlSEdnTGMzWmtTcFVjMnNSSEdBZzRBOE1sZHdpZlVaSFFJUzlzd2FOMXlKZkliTHJlVUZIM3NQa3J5Yg?oc=5\" target=\"_blank\">[포토] 민주당 의원총회 참석한 정청래 의원</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴데일리</font>",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pVkRrNkY1QmdyVlpBb1Nza0h2Z2tBNW5OR1A5NGhOQzlKYXA2eTZqUGs0b0FuQzNialh0UkxYakNaX3l5MVZ6aGl0cG9jS28tRkxrU2lnb1JMdGFqdjVYZkp1UEIySl9fX0drRHpqamRCYlZ2V1JPNlltUdIBgAFBVV95cUxPOTdJZTE5OG0tYnhvWF9XOS15eDlFb0VaaGQxT19qWDNSTmc1cW1wWllWWVhCNXhsT3dKelE3TWVQb3JiRGxlSEdnTGMzWmtTcFVjMnNSSEdBZzRBOE1sZHdpZlVaSFFJUzlzd2FOMXlKZkliTHJlVUZIM3NQa3J5Yg?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 05:33:00 GMT",
-        "source": "뉴데일리",
-        "ageHours": 2
+        "title": "정청래 “최민희 징계 부당하고 과도”…당대표 징계도 공정 처리 촉구 - 주간시사매거진",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE02eV9ndlFYOEx0Y3pudHppNzIwcGtZVi0xR3JGTERNVVMyZkw1cEdlWmZKTjZMSHMtUEg0MWh1a0ZDaGo2MUZiSTQ2QzdjbVdYZEk3NXEzVXNudXZKQWFuY0luSHlLcEZNRlE1YWNn?oc=5\" target=\"_blank\">정청래 “최민희 징계 부당하고 과도”…당대표 징계도 공정 처리 촉구</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">주간시사매거진</font>",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02eV9ndlFYOEx0Y3pudHppNzIwcGtZVi0xR3JGTERNVVMyZkw1cEdlWmZKTjZMSHMtUEg0MWh1a0ZDaGo2MUZiSTQ2QzdjbVdYZEk3NXEzVXNudXZKQWFuY0luSHlLcEZNRlE1YWNn?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 07:23:26 GMT",
+        "source": "주간시사매거진",
+        "ageHours": 0.3
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "2b657d1577be9fdbb796cd92b0f5b159ef16f9143d98b7a217e69e927d173c30",
-    "title": "한동훈 “여성인권 신장 약속, 지금도 그 마음 그대로 갖고 있어” - 여성신문",
+    "postId": "a9e876b2e8911efa928be9d9f9c90f8175380804a43f6e8de99d3db620ed55a7",
+    "title": "오세훈 서울시장 \"이재명 대통령, 공급 절벽 만든 책임부터 돌아보라\" - 뉴데일리 경기",
     "bot": "jongsuk_pol_bot",
-    "runId": "46598988180",
-    "sentAt": "2026-12-01T07:31:22.108Z"
+    "runId": "46600364603",
+    "sentAt": "2026-12-01T07:41:21.664Z"
   }
 }
