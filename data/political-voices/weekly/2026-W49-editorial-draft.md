@@ -3303,3 +3303,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 ‘마약과의 전쟁’ 선포 - 공공뉴스
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 ‘마약과의 전쟁’ 선포
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE5pdV9yaUxpX2FpaXRwb2toNFpILWloUzBMLXdiV0RyN1daUHE2VXE3SWpsOUhIa3gwckh5SkYwLTRGNGRBWDBja09uU2ZsRmNLYmwtUHd3dkJCS1pMdzhyQXdlZkY1bU1Ia01nSXVn0gFuQVVfeXFMTml1X3JpTGlfYWlpdHBva2g0WkgtaWhTMEwtd2JXRHI3V1pQcTZVcTdJamw5SEhreDBySHlKRjAtNEY0ZEFYMGNrT25TZmxGY0tibC1Qd3d2QkJLWkx3OHJBd2VmRjVtTUhrTWdJdWc?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 신장식 "조국혁신당, 당명 바꾼다…민주당과 합당 검토 안 해" - 조세일보
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 신장식 "조국혁신당, 당명 바꾼다…민주당과 합당 검토 안 해"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE9naDBrLXJidUZVQzUtQlFzZHhkWThWaGtxZ08wTkh6ZXEzVzZXR09RRkQyakk4WkpfOWdrTGlXVWhQQVoxbURwSk9uTDF5Q0pDSDcyeks2N19ad0Y2UXdac0J0UmlCUW9lOFZoOXMwUQ?oc=5)
+
+---
+
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** 신장식 "조국혁신당, 당명 바꾼다…민주당과 합당 검토 안 해" - 조세일보
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 신장식 "조국혁신당, 당명 바꾼다…민주당과 합당 검토 안 해"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE9naDBrLXJidUZVQzUtQlFzZHhkWThWaGtxZ08wTkh6ZXEzVzZXR09RRkQyakk4WkpfOWdrTGlXVWhQQVoxbURwSk9uTDF5Q0pDSDcyeks2N19ad0Y2UXdac0J0UmlCUW9lOFZoOXMwUQ?oc=5)
+
+---
+
