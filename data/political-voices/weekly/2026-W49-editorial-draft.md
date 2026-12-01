@@ -4941,3 +4941,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 추자해상풍력 육지 송전 '제동'…한동훈 "대정부 소통 전면 점검해야" - 국제뉴스
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 추자해상풍력 육지 송전 '제동'…한동훈 "대정부 소통 전면 점검해야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTFBlUzhGWE92YXp2UTN2RG1tR084YTZVQnNDZjNuYm1sbldUQkhYZG9veGRLdkNWcnBkOGhJR1AwRDNVR3ozUGhBMEJnYzBub2FKUGIzMHVUam8xbHczTFlSZGUtbkctZUZ3WXhmUWNn?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길, 계엄엔 자제, 탄핵엔 결집…법관들의 두 얼굴 - OBC 뉴스
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길, 계엄엔 자제, 탄핵엔 결집…법관들의 두 얼굴
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE5nQl9zM3N3c01STWpOTkpEeElxNEstZWxDSk1CTXpBZWxBLVlZWW9JZXlfN3VNbDFWc25Eb1lZMFRDM09kOXZmUDVtMzdjSnIzQ3A2cEUta2hPM1NCMF85Yko2VmtIY21rUmc?oc=5)
+
+---
+
