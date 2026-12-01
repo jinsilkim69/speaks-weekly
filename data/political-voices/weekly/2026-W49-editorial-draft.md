@@ -3108,3 +3108,29 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 민주당 대표, 예산·소부장 드라이브 속 당내 징계 파장 직면 - 브레이크뉴스
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 민주당 대표, 예산·소부장 드라이브 속 당내 징계 파장 직면
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5jZzhoekhIZDI2QW5RLVdSb292U0xpVldDb3NxVldCZEpiWmxIcEJUN1dzMkZKS3NpWjNTVEVmSmxFZw?oc=5)
+
+---
+
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** 신장식 “조희대 탄핵 역풍? 바람은 계산 아닌 극복하는 것” - 이데일리
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 신장식 “조희대 탄핵 역풍? 바람은 계산 아닌 극복하는 것”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMigAFBVV95cUxNOGR1ZHpDYmJvT0pBdzFVWHh6aHZ0ZTNGMkFhd2hsclZkZGNxbmUtZndQM1ZSZDZkRGR6VmhJbjY0N25xQ0kzenVmRzBfZVBFM19UdGVHZER1RkFMR1J6Ti1MZlVvX0UzSW9kRXFjVjgtN0R6Y1NWd0tMOERiRm04QQ?oc=5)
+
+---
+
