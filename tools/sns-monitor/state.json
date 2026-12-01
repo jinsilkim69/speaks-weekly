@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-01T03:01:19.166Z",
+  "lastCheckedAt": "2026-12-01T03:11:14.866Z",
   "seenPostIds": {
-    "f6ae4f335c71de6317be2d8b86ce1e7c047683f91325f05153108d7707caaf9f": {
-      "seenAt": "2026-11-28T06:11:16.742Z",
-      "title": "[단독] 송영길, KTX 특실 공용테이블에 ′발 올리고 취침′...공공의식 논란 - 시사타파NEWS",
-      "targetName": "송영길"
-    },
-    "761b3069f92333e3a93bda5cbddf69aa0fd7617ad763210b28da5073e9ff0047": {
-      "seenAt": "2026-11-28T06:21:23.477Z",
-      "title": "'Let Data Reign': Trump goes all in on controversial data centers - ABC News - Breaking News, Latest News and Videos",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "a1ab4810c41004ae4f82c4ec789927ec4abaad61681d1049b529a16f0c0bb3d4": {
-      "seenAt": "2026-11-28T06:31:15.314Z",
-      "title": "장동혁 \"한동훈 복당해도 다시 징계 가능\" - 조선일보",
-      "targetName": "한동훈"
-    },
     "a390e82a731844b33e3d455664162d713899d24380e63e988675d0c6d9a28e8c": {
       "seenAt": "2026-11-28T06:51:15.214Z",
       "title": "경찰, '한동훈 자료유출 의혹' 법무부·공소청 등 압수수색 - 머니투데이 - 머니투데이",
@@ -2515,14 +2500,19 @@
       "seenAt": "2026-12-01T03:01:22.322Z",
       "title": "신장식 \"조국혁신당, 당명 바꾼다…민주당과 합당 검토 안 해\" - 조세일보",
       "targetName": "신장식"
+    },
+    "da45a7660cb3260b2e8bbbf4992dd96bb3949bee7ea62d8f5ddc6bdcacf2cde3": {
+      "seenAt": "2026-12-01T03:11:16.152Z",
+      "title": "인사말하는 이재명 대통령 - 연합뉴스",
+      "targetName": "이재명"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "0d6d138db0911e918cea5cdd61b9fd16bbb865bc66f41576c35aec9c6df42203",
-    "title": "신장식 \"조국혁신당, 당명 바꾼다…민주당과 합당 검토 안 해\" - 조세일보",
+    "postId": "da45a7660cb3260b2e8bbbf4992dd96bb3949bee7ea62d8f5ddc6bdcacf2cde3",
+    "title": "인사말하는 이재명 대통령 - 연합뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "46565393669",
-    "sentAt": "2026-12-01T03:01:21.940Z"
+    "runId": "46566623632",
+    "sentAt": "2026-12-01T03:11:15.505Z"
   }
 }
