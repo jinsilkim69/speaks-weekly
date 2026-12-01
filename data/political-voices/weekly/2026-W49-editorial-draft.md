@@ -5279,3 +5279,29 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 최민희, 당 징계에 재심 청구…정청래 “당 대표 예외 없어야” - www.dt.co.kr
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 최민희, 당 징계에 재심 청구…정청래 “당 대표 예외 없어야”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiTkFVX3lxTE90Q2dQbHpIVVpmdkpubngwNmFSLThlbzJ5S08zR19PT0pFNDFOR3cxU2U1Vm1VbHNScU5qdko1TnpEdk5RLWYzejlDT3BFQQ?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 4년 전 지지율 폭락에 송영길은 '쇄신론' 꺼냈는데…김민석은 결단 없이 침묵하나 - 데일리안
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 4년 전 지지율 폭락에 송영길은 '쇄신론' 꺼냈는데…김민석은 결단 없이 침묵하나
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMijgJBVV95cUxObnlDbDlCcGxDbEJqN09ERFdfdW92bXQ5WHN3a0pKOHZ0RWtUTkg3NHNLWWQ0MV9ZLWFkQkF2LUl0NEczMDczcmR6cE1haUNJSnJaN2pINGZJYXNtdFI1ZExHbGRiMnN6Ti04bkwyVHFoN3VlcUpOS1ZGMFZraW1MMktsVjZTU1Yxc1U5dVFwQXBqMEJ5cGkzVzE5cmRjalJzeWdhZnN5aFVTZDJFdlZkN1Y3cFZ3Q3dJS1JGTzNrWFFRcHJ6TDM5cy1Ha3JCLUl0LVZhVzFPcFR3NFZ0MnpLR1oxcmVIZHo4em5mX3I0Tko3UXNhT0NfaDg2T3JqX0syN2E5ZjNYWEhlb0xCb1E?oc=5)
+
+---
+
