@@ -4525,3 +4525,29 @@
 
 ---
 
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** 신장식 “조희대 탄핵, 계속 시간 가고 있어 안타까워” - 시민일보
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 신장식 “조희대 탄핵, 계속 시간 가고 있어 안타까워”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMickFVX3lxTE5Ibi1SblE0eVpGRncxcS1VbTU2bWtLNkZMZm5oZGNGQ2IwbkVwRmY3c1FiRjNJS3pFQmtBVTl2enVBRlZmX1pYQ2hKakw4N0xibzJEZWJ2X29TSWN5SHZJRHNicm5XMDk0cy1vaEZWcEVHQdIBb0FVX3lxTFAydlFDT3NxZU9HbkpPWExLWENZV1M5Q1lzc0w5Q3pLYVA4NnRPQkVjbWE0b1BrUjdtc2lndTM3dl9PVTdOcE9mYUx5Rzg1NmwzUDFLcWd1TmoxUC1JZnlsUm5leUN2bG9JY2s4bWJMUQ?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 "최민희 징계 부당하고 과도…당대표 징계도 공정해야" - JTBC
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 "최민희 징계 부당하고 과도…당대표 징계도 공정해야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBwRjFtYklvZi1YTW1hYm1QVFFJYnVkUzNkSGRhQW05OC1hM2l3YU14VEdLQ05ka1NaLXFMQ0pZdzVqaWdhRXpVbmJNZDRVWU9reVgzMg?oc=5)
+
+---
+
