@@ -3576,3 +3576,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 김종혁 “한동훈 재징계? 윤리위 허수아비 자인한 꼴…張, 법정 나오길” - 시사저널
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김종혁 “한동훈 재징계? 윤리위 허수아비 자인한 꼴…張, 법정 나오길”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE1abE5tZUQ0TXN5V3VxdUlRaWJ2cndDS2h3QU9adUxFME9yZzFXVW0yUGFMcjVtX0xLb3JmT2VuRFZzRHpac3VhMmhuOGUzYlducmg3bWhGdDJDMkhYNms2VXY4Tld4TFR4TmdXc3l4RdIBc0FVX3lxTE5qaThicE9wNEVrVl94dVRvOFNZWXVUVUtQUWlxMFRSVUdZVEFSOGY5YVFnTnVtTFhPYWpuczR4NWxUODRUSS1mcGZLbFRIT0JZLTZxVDNYNl9DMGdHOElQdnA2RnU3SlY4SDlNNVk2aXFoeXM?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** [김종석의 왜]장동혁 vs 한동훈…누가 치명상? - 채널A
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 장동혁 vs 한동훈…누가 치명상?
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HS2I5Ujlrdno5ZHdVekQ4TnNxSkNDS2QwTEhvbGVHcWdBYWE4a0hQTXMwWmh4RnkzUmpqejRPbmp5MHd0WkczTDhwNUFKM3MwWk5VUklzQW1BZnRSWGpUT1Zqc9IBY0FVX3lxTE1HS2I5Ujlrdno5ZHdVekQ4TnNxSkNDS2QwTEhvbGVHcWdBYWE4a0hQTXMwWmh4RnkzUmpqejRPbmp5MHd0WkczTDhwNUFKM3MwWk5VUklzQW1BZnRSWGpUT1Zqcw?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 대화하는 정청래-정성호 - 데일리안
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 대화하는 정청래-정성호
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1WakRFbElUdU4xRHl5SmpEUTg0Zzc5WGwtUWhIUDRCbkxUNzBheC1fVlEyQVI4SWNJd1pIX1BzUklpVk5XX0RmNmhieVlqV1RHZGtlMEptQQ?oc=5)
+
+---
+
