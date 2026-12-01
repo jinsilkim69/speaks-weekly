@@ -4967,3 +4967,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** “한동훈, 전대 무조건 출마해야···안그러면 친한계 와장창 무너질 수도” - 주간경향
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] “한동훈, 전대 무조건 출마해야···안그러면 친한계 와장창 무너질 수도”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMirgFBVV95cUxQcjhZVjdaSXhNdFBvNzBuQ2h5aTJ0bEFvamhLTGFmWnBoaEk3SERXM2VRX2ZaOVFqZXlsMF9SanJRaWJid1U5TGtZV1l6TDc5cXJiRF9kanBlYW9Db2VLeDdxdGlLMVRfS2hNZzBWek8wREpxdnlsZmlyOElxV24taWMtblB3NE5nNkU5Y2xxMUdsSHk1T3JWYkZvMklXRThWTkxTeVJ4RzNmRExKMkE?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump Media Rises 9% After Retiring $883.5 Million in Notes Ahead of TAE Merger Vote; Rumble Gains 4%, Meta Holds Steady - 24/7 Wall St.
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump Media Rises 9% After Retiring $883.5 Million in Notes Ahead of TAE Merger Vote; Rumble Gains 4%, Meta Holds Steady
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZU9Va3MxTHp6VjZJRklEZWlzMzMyV3NIZzlic0F2M0NwVmtMUGdSUDY1SVBmUk5lQ3MxRXR6V19RMm1CS1BkakxyVHQ0ay00UHpJSXlxbklkV2cyM19LandaSU5yX3dDTmd2WFZTeDduenB0dE9haHNEWkxLazk0eFB2Vm1Wb2lNZ3lhWVRRYmRtZGhlcEs5SWNycEVVRlpVLWEwQk1oV01vQjFPaVR4bW5uckVfTFptVHNuemNzSW1sSGNJQXNUQk1KNWRCMDhSVm9SdXFjYnpfdGlFNlJZVFZfSkdQMFY0bVlWLWFFMGM?oc=5)
+
+---
+

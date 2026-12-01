@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-01T15:11:26.632Z",
+  "lastCheckedAt": "2026-12-01T15:21:25.824Z",
   "seenPostIds": {
-    "000fea6f3178732f5956356e22b8787a08356b3875c4b8e23634e94181bc3e4d": {
-      "seenAt": "2026-11-29T06:11:16.037Z",
-      "title": "조국혁신당 \"조희대 탄핵소추안 12월 2일 보고·3일 표결하자!\" - 굿모닝충청",
-      "targetName": "조국"
-    },
-    "0bccbfd004e6bdcc09c2ae5815026cd083dda251184aff20d8ebf5d702769323": {
-      "seenAt": "2026-11-29T06:11:16.769Z",
-      "title": "조국혁신당 \"사법부의 정치화로 독립성 훼손…진보 5당 조희대 탄핵추진단 구성\" - 데일리안",
-      "targetName": "조국"
-    },
     "46f1aebb3fb530b6e840e4c0744f281b7238321faca6d7d32359dbbfc49c0049": {
       "seenAt": "2026-11-29T06:11:17.501Z",
       "title": "양양군, 접경지역 신규 지정 총력…이재명 대통령에게 건의 - 연합뉴스",
@@ -2510,14 +2500,24 @@
       "seenAt": "2026-12-01T15:11:29.627Z",
       "title": "송영길, 계엄엔 자제, 탄핵엔 결집…법관들의 두 얼굴 - OBC 뉴스",
       "targetName": "송영길"
+    },
+    "3aae30038a5ad4c26e8cb934677037a3e3a10f3176bd4416a8043f396125aa20": {
+      "seenAt": "2026-12-01T15:21:27.379Z",
+      "title": "“한동훈, 전대 무조건 출마해야···안그러면 친한계 와장창 무너질 수도” - 주간경향",
+      "targetName": "한동훈"
+    },
+    "0bb0ed9826d1aba2076d37e096d0a8da187b75748c9cc15283c515f5118eaf18": {
+      "seenAt": "2026-12-01T15:21:28.037Z",
+      "title": "Trump Media Rises 9% After Retiring $883.5 Million in Notes Ahead of TAE Merger Vote; Rumble Gains 4%, Meta Holds Steady - 24/7 Wall St.",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "b9a5f60272ccd5d3b8f15ad48dc4df752d6f9fbda657855108cb3669447765b2",
-    "title": "송영길, 계엄엔 자제, 탄핵엔 결집…법관들의 두 얼굴 - OBC 뉴스",
+    "postId": "0bb0ed9826d1aba2076d37e096d0a8da187b75748c9cc15283c515f5118eaf18",
+    "title": "Trump Media Rises 9% After Retiring $883.5 Million in Notes Ahead of TAE Merger Vote; Rumble Gains 4%, Meta Holds Steady - 24/7 Wall St.",
     "bot": "jongsuk_pol_bot",
-    "runId": "46676023154",
-    "sentAt": "2026-12-01T15:11:29.229Z"
+    "runId": "46678005753",
+    "sentAt": "2026-12-01T15:21:27.695Z"
   }
 }
