@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-01T11:11:17.383Z",
+  "lastCheckedAt": "2026-12-01T11:21:18.438Z",
   "seenPostIds": {
-    "af92e3a13f39dce1df26aa47076d0b52bf52ed246aad7ddd2260f883cc1735ea": {
-      "seenAt": "2026-11-29T03:31:14.120Z",
-      "title": "한동훈 징계 개입 의혹 확산…당 지도부 책임론으로 번져 - 국제뉴스",
-      "targetName": "한동훈"
-    },
-    "f6c563f08ef74948368fbd256a458fa9400ec909912232b7fdcb3ab4fb570b11": {
-      "seenAt": "2026-11-29T03:41:18.421Z",
-      "title": "Trump says flooding at East Potomac golf course should push courts to allow renovations - NBC News",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "f794354615f890c66e716e95bb06f46e77344cdcec096d74fe26e02bcbe6b356": {
       "seenAt": "2026-11-29T03:41:19.269Z",
       "title": "Marjorie Taylor Greene Takes Jab at Trump Over AI Terminology, Invokes First Amendment: 'Need to Remind t - Benzinga",
@@ -2510,14 +2500,24 @@
       "seenAt": "2026-12-01T11:11:19.774Z",
       "title": "Fox News host praised for what she did next after being called out by Trump - Indy100",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "044e2a472b9e5e45e6350039f55640762585dba5908b0ceed61847a073ba1d1f": {
+      "seenAt": "2026-12-01T11:21:20.060Z",
+      "title": "한동훈 놓고 또 집단성명…‘연판장 정치’史 - 시사오늘",
+      "targetName": "한동훈"
+    },
+    "324dd0401c03d26a1e5bbe27235fc97b5bfe62bae63ad42a0f32d101f39a7722": {
+      "seenAt": "2026-12-01T11:21:20.888Z",
+      "title": "유시민, 최민희 징계 작심 비판.. 송영길과 정면충돌하며 내홍 격화 > 뉴스 - 지데일리",
+      "targetName": "송영길"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "fc7460e790bfdf1432e42c6ce45ecc030ebeed170b4f2cb74bcbf63287c6e804",
-    "title": "Fox News host praised for what she did next after being called out by Trump - Indy100",
+    "postId": "324dd0401c03d26a1e5bbe27235fc97b5bfe62bae63ad42a0f32d101f39a7722",
+    "title": "유시민, 최민희 징계 작심 비판.. 송영길과 정면충돌하며 내홍 격화 > 뉴스 - 지데일리",
     "bot": "jongsuk_pol_bot",
-    "runId": "46633936176",
-    "sentAt": "2026-12-01T11:11:19.384Z"
+    "runId": "46635563542",
+    "sentAt": "2026-12-01T11:21:20.462Z"
   }
 }
