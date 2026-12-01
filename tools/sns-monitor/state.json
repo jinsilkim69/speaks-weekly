@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-01T07:51:14.106Z",
+  "lastCheckedAt": "2026-12-01T08:01:17.036Z",
   "seenPostIds": {
-    "f84e1b44d80cfa469965cb933b9ebe2c9041b0791fda5c51ae8604bf4cfab326": {
-      "seenAt": "2026-11-28T17:21:17.398Z",
-      "title": "Trump Claims Storm Wiped Out D.C.'s East Potomac Golf Course, Urges Judge To Let Redevelopment Proceed - Yahoo News New Zealand",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "275632ec1d326aebdd10623a2aa00419042e66b3349a62bc6760e17991e22a22": {
-      "seenAt": "2026-11-28T17:21:18.158Z",
-      "title": "Trump blasts liberals, immigrants in combative Thanksgiving message | Daily Sabah - Daily Sabah",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "40a181ac38b54b257d7309cd11ff6c37e38a3079fe9cccb03a4f557d7f78e0bd": {
-      "seenAt": "2026-11-28T17:41:17.694Z",
-      "title": "'Act of God': Trump calls East Potomac Park storm damage divine intervention amid dispute - KATU",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "c2f6e6f7d221d54dca4ca3c8f889aef7da00cda4781e8703d0a9dd0612046159": {
       "seenAt": "2026-11-28T18:31:18.409Z",
       "title": "Trump backs Iraqi leader’s efforts to curb oil-smuggling - アラブニュース",
@@ -2515,47 +2500,62 @@
       "seenAt": "2026-12-01T07:51:16.802Z",
       "title": "정청래 “최민희 징계 부당하고 과도”…당대표 징계도 공정 처리 촉구 - 주간시사매거진",
       "targetName": "정청래"
+    },
+    "dd1b85fe4dc33a15cb9f52f15fccf6c08d0c3f12a079eabbf3b9420424dbf117": {
+      "seenAt": "2026-12-01T08:01:18.540Z",
+      "title": "정청래 \"최민희 징계, 부당하고 과도…김민석 징계 처리도 공정해야\" - 뉴스웍스",
+      "targetName": "정청래"
+    },
+    "741392c145b1253eaf29978fe161654e503ba4c9fbd68b41e1e8b52928fb2ec5": {
+      "seenAt": "2026-12-01T08:01:19.403Z",
+      "title": "선배들의 숭고한 호국정신 가슴에 품고, 조국수호다짐 - 포천매일뉴스",
+      "targetName": "조국"
+    },
+    "669696a43904820e7de11284851b961daf6f2440dc1a4793000787c1d4867925": {
+      "seenAt": "2026-12-01T08:01:20.223Z",
+      "title": "김민석 \"반도체 초과세수에 국민적 기여 존재…충분히 토론\" - 한국경제",
+      "targetName": "김민석"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "dd1b85fe4dc33a15cb9f52f15fccf6c08d0c3f12a079eabbf3b9420424dbf117",
+        "id": "1ffd4d52ac690d2881c8d58c5fa4c82a44c6240478037cad8a179767e882cc1a",
         "targetId": "jung_cheongrae",
         "targetName": "정청래",
         "targetTitle": "국회 법제사법위원장",
-        "title": "정청래 \"최민희 징계, 부당하고 과도…김민석 징계 처리도 공정해야\" - 뉴스웍스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE40SVo5c0NRMGFWOG9DWkN1anVzckNEM3I3VW1ScjBEeGFXczFFQUh1MFpXWHZhUTRKdlFFc2RKcmNpc1lGX0JPMFdwSWRkUGlNckxWOVQwb1EzaDluS0NvSFdSZmtoYXNlUWpPRHZaWdIBc0FVX3lxTE1FaFpIbTBnZHRmOGJBSngxY1pFQ0FZNnhwUWpEUUZ0UEhyMEhPUy1POHhGOFBBUUtNbVh2eUUzNlp2WC04T09QM3cxWks4dnN1dzhScllVMzhQdjdoYUNiZXJHYktObWQ0SFJLSVM2LU9ZSTA?oc=5\" target=\"_blank\">정청래 \"최민희 징계, 부당하고 과도…김민석 징계 처리도 공정해야\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스웍스</font>",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40SVo5c0NRMGFWOG9DWkN1anVzckNEM3I3VW1ScjBEeGFXczFFQUh1MFpXWHZhUTRKdlFFc2RKcmNpc1lGX0JPMFdwSWRkUGlNckxWOVQwb1EzaDluS0NvSFdSZmtoYXNlUWpPRHZaWdIBc0FVX3lxTE1FaFpIbTBnZHRmOGJBSngxY1pFQ0FZNnhwUWpEUUZ0UEhyMEhPUy1POHhGOFBBUUtNbVh2eUUzNlp2WC04T09QM3cxWks4dnN1dzhScllVMzhQdjdoYUNiZXJHYktObWQ0SFJLSVM2LU9ZSTA?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 07:21:18 GMT",
-        "source": "뉴스웍스",
-        "ageHours": 0.5
+        "title": "최민희 \"김민석 해당행위 중대\"…정청래 \"당대표도 공정하게\"(종합) - 연합뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYaU9wZWZMY0psZzAwU3ZRZnBHTkJvbUNRR2t0bmRpbzJJVkZGTTItSGVHVUhVVjNyWTY0andvdzNtR2doQVJNUHlyZ2RBNC04ZjlGYV9mMWhaRVHSAWBBVV95cUxPc2hzMXZuSkYxLVBNbnA5UjRMb3hLcDdRYVFMTkpnN0Z5bEgtYnYyMlBRUHUtNE1TQjNOcjVqbmt0VExHSW0xZWFJQkdzQk5NOFQweE9tczI1QzMyTU9EaG4?oc=5\" target=\"_blank\">최민희 \"김민석 해당행위 중대\"…정청래 \"당대표도 공정하게\"(종합)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYaU9wZWZMY0psZzAwU3ZRZnBHTkJvbUNRR2t0bmRpbzJJVkZGTTItSGVHVUhVVjNyWTY0andvdzNtR2doQVJNUHlyZ2RBNC04ZjlGYV9mMWhaRVHSAWBBVV95cUxPc2hzMXZuSkYxLVBNbnA5UjRMb3hLcDdRYVFMTkpnN0Z5bEgtYnYyMlBRUHUtNE1TQjNOcjVqbmt0VExHSW0xZWFJQkdzQk5NOFQweE9tczI1QzMyTU9EaG4?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 07:51:49 GMT",
+        "source": "연합뉴스",
+        "ageHours": 0.2
       },
       "delivered": [],
       "archived": false
     },
     {
       "post": {
-        "id": "741392c145b1253eaf29978fe161654e503ba4c9fbd68b41e1e8b52928fb2ec5",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "선배들의 숭고한 호국정신 가슴에 품고, 조국수호다짐 - 포천매일뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiPEFVX3lxTE43UlJubHV2OG01aEFMNklCLTJJVjNvb2wyLXIwRHB3RVN5eEpRWmFDZ2Voc3hFdzEwUldTZw?oc=5\" target=\"_blank\">선배들의 숭고한 호국정신 가슴에 품고, 조국수호다짐</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">포천매일뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE43UlJubHV2OG01aEFMNklCLTJJVjNvb2wyLXIwRHB3RVN5eEpRWmFDZ2Voc3hFdzEwUldTZw?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 07:35:00 GMT",
-        "source": "포천매일뉴스",
-        "ageHours": 0.3
+        "id": "6a536f25e5d2bf9fc21d892cd7d6ed0d15cfb3c94ad3cffb5479a1d31998087e",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump Media & Technology Group Corp. (DJT) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE1QelBrZFExLUtrMFhUa3ZRTUNHeGdISDc4bmNicFZXUVJtMlJucDI1T3VveFJpelYzTlpMVV9XbDFfdFQ2Mkc4QTJxZS1VdHZi?oc=5\" target=\"_blank\">Trump Media & Technology Group Corp. (DJT) Stock Price, News, Quote & History</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo! Finance Canada</font>",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1QelBrZFExLUtrMFhUa3ZRTUNHeGdISDc4bmNicFZXUVJtMlJucDI1T3VveFJpelYzTlpMVV9XbDFfdFQ2Mkc4QTJxZS1VdHZi?oc=5",
+        "pubDate": "Mon, 30 Nov 2026 21:26:20 GMT",
+        "source": "Yahoo! Finance Canada",
+        "ageHours": 10.6
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "5b4ec679aee5393a93543fe96e40a86be559af02f8d3f2ecc20f9e6b5e80ef75",
-    "title": "정청래 “최민희 징계 부당하고 과도”…당대표 징계도 공정 처리 촉구 - 주간시사매거진",
+    "postId": "669696a43904820e7de11284851b961daf6f2440dc1a4793000787c1d4867925",
+    "title": "김민석 \"반도체 초과세수에 국민적 기여 존재…충분히 토론\" - 한국경제",
     "bot": "jongsuk_pol_bot",
-    "runId": "46601762677",
-    "sentAt": "2026-12-01T07:51:16.446Z"
+    "runId": "46603181475",
+    "sentAt": "2026-12-01T08:01:19.801Z"
   }
 }

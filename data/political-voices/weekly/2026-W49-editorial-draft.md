@@ -4109,3 +4109,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 "최민희 징계, 부당하고 과도…김민석 징계 처리도 공정해야" - 뉴스웍스
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 "최민희 징계, 부당하고 과도…김민석 징계 처리도 공정해야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE40SVo5c0NRMGFWOG9DWkN1anVzckNEM3I3VW1ScjBEeGFXczFFQUh1MFpXWHZhUTRKdlFFc2RKcmNpc1lGX0JPMFdwSWRkUGlNckxWOVQwb1EzaDluS0NvSFdSZmtoYXNlUWpPRHZaWdIBc0FVX3lxTE1FaFpIbTBnZHRmOGJBSngxY1pFQ0FZNnhwUWpEUUZ0UEhyMEhPUy1POHhGOFBBUUtNbVh2eUUzNlp2WC04T09QM3cxWks4dnN1dzhScllVMzhQdjdoYUNiZXJHYktObWQ0SFJLSVM2LU9ZSTA?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 선배들의 숭고한 호국정신 가슴에 품고, 조국수호다짐 - 포천매일뉴스
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 선배들의 숭고한 호국정신 가슴에 품고, 조국수호다짐
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiPEFVX3lxTE43UlJubHV2OG01aEFMNklCLTJJVjNvb2wyLXIwRHB3RVN5eEpRWmFDZ2Voc3hFdzEwUldTZw?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 "반도체 초과세수에 국민적 기여 존재…충분히 토론" - 한국경제
+
+- **수집일**: 2026-12-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "반도체 초과세수에 국민적 기여 존재…충분히 토론"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE45UDlRWmM4ZGVfa2t4M1c0X3RRb1hNeVZYRVFHeDNRQ1liMW56dHJiUUV1X1ZsRXYtU1NfSXdIRGpOZzZCbXA4RE9MS3RLSkdoUi1GUmpVRmVUUQ?oc=5)
+
+---
+
