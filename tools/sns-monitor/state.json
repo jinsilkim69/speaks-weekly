@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-01T11:51:25.656Z",
+  "lastCheckedAt": "2026-12-01T12:01:18.844Z",
   "seenPostIds": {
-    "3511a17fce846dd3fde2b7e73753c0614e15d532f78ab7e94d16bdea02176f9f": {
-      "seenAt": "2026-11-29T04:21:15.069Z",
-      "title": "이재명 대통령, 마약범죄 전면전 선언…범정부 대응 강화 - 일간투데이",
-      "targetName": "이재명"
-    },
-    "1af335c4ef7c4c6f390e58cab022548fb2c58b09ec25bd9738034bc58ee90d3f": {
-      "seenAt": "2026-11-29T05:01:13.732Z",
-      "title": "Trump erupts at Fox host for not using ‘SI’ when talking about AI - The Independent",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "92c084885fbbee91937f54f2ed251b6f8fec8d4f7ede31f63569dd7df84cfba5": {
       "seenAt": "2026-11-29T05:11:16.191Z",
       "title": "이재명 자본시장 개혁 주도권 민간에 맡겼다 : 금융위 공동위원장안 거부하고 김용범 '원톱' 체제로 - Howl.Link",
@@ -2510,14 +2500,19 @@
       "seenAt": "2026-12-01T11:51:27.588Z",
       "title": "최민희 “윤심원 가혹, 재심 신청”…정청래 “당대표 징계도 공정하게” - 서울경제",
       "targetName": "정청래"
+    },
+    "69915a64df77528c82a2dd2afef0f804ffdccf768c463c4423c7fecba811646c": {
+      "seenAt": "2026-12-01T12:01:20.404Z",
+      "title": "홍준표, 한동훈 가처분에 “참 비열한 자”… 별세한 장인 거론하며 직격 - 더퍼블릭",
+      "targetName": "한동훈"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "7c9b83b917e754353f4c0b00df95dbeff1f8429ecaa2340a8df9555430999353",
-    "title": "최민희 “윤심원 가혹, 재심 신청”…정청래 “당대표 징계도 공정하게” - 서울경제",
+    "postId": "69915a64df77528c82a2dd2afef0f804ffdccf768c463c4423c7fecba811646c",
+    "title": "홍준표, 한동훈 가처분에 “참 비열한 자”… 별세한 장인 거론하며 직격 - 더퍼블릭",
     "bot": "jongsuk_pol_bot",
-    "runId": "46640393184",
-    "sentAt": "2026-12-01T11:51:27.238Z"
+    "runId": "46641986118",
+    "sentAt": "2026-12-01T12:01:19.808Z"
   }
 }
