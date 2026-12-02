@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-02T08:01:21.910Z",
+  "lastCheckedAt": "2026-12-02T08:11:32.705Z",
   "seenPostIds": {
-    "334a3367b57dab36707705ce98b1128fd6e651961d140307613203d8fb6b4684": {
-      "seenAt": "2026-11-29T19:41:16.816Z",
-      "title": "Fox News host refers to ‘AI’ after Trump criticized her for not saying ‘super intelligence’ - The Washington Post",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "c1c5e2dce284b035d015ccfc002d10bbdd398ab9f54c4c0eecfaa3a132627bcb": {
-      "seenAt": "2026-11-29T20:11:14.341Z",
-      "title": "與, 최민희 중징계 후 첫 최고위…김민석, 민생 행보로 논란 거리두기 - 뉴시스",
-      "targetName": "김민석"
-    },
-    "b2eb9220e135cd4c785c3827874ebb4035ce68d81366fbdff9181998e0f774b2": {
-      "seenAt": "2026-11-29T20:21:15.938Z",
-      "title": "Trump blasts MAGA influencers who have split with him over Iran - ABC News - Breaking News, Latest News and Videos",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "679094c56d13846e24267bd94b77c6c0148f027be0dcdc514e9944eee9f19834": {
       "seenAt": "2026-11-29T20:31:15.592Z",
       "title": "김민석, 천안서 반도체 소부장 기업 간담회 개최 - 연합뉴스",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-02T08:01:24.727Z",
       "title": "'차기 대통령감' 진보층 조사서 조국 25.5% vs 김민석 13.9% … 여권 지각 변동 - 뉴데일리",
       "targetName": "김민석"
+    },
+    "2b8432b809ea7d99e4b5021472eb5cc444ccaf2b4c742859e521353bc6bfa704": {
+      "seenAt": "2026-12-02T08:11:34.715Z",
+      "title": "한동훈,‘국힘 제명 징계’ 불복…가처분·무효확인소송 제기 - 중앙일보",
+      "targetName": "한동훈"
+    },
+    "2df9141462b6b37c4283a1a1e81117617f36aeabdbfa2d965ede7b91b96b903f": {
+      "seenAt": "2026-12-02T08:11:35.462Z",
+      "title": "최민희 \"신천지 의혹 책임 안 묻겠다\"…이성윤은 \"김민석 책임\"(종합) - 연합뉴스",
+      "targetName": "김민석"
+    },
+    "6af62c15afab6e04296402db0e2d18fdb496fc2917f7a8905888c8d4a34cce75": {
+      "seenAt": "2026-12-02T08:11:36.232Z",
+      "title": "최민희 \"신천지 의혹 책임 안 묻겠다\"…이성윤 \"김민석 책임 물어야\" - 스페셜타임스",
+      "targetName": "김민석"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "2b8432b809ea7d99e4b5021472eb5cc444ccaf2b4c742859e521353bc6bfa704",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "한동훈,‘국힘 제명 징계’ 불복…가처분·무효확인소송 제기 - 중앙일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hcmIzSzdFMG9MTndnYmUyU095dXZhLWJiNDBqalMtNFhwMzRYeWJNekRZdWhGSnFYVkZYVi1VS2tNeC1LbmhoeVBzWGZ2V19SYTcyQ2dB?oc=5\" target=\"_blank\">한동훈,‘국힘 제명 징계’ 불복…가처분·무효확인소송 제기</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중앙일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hcmIzSzdFMG9MTndnYmUyU095dXZhLWJiNDBqalMtNFhwMzRYeWJNekRZdWhGSnFYVkZYVi1VS2tNeC1LbmhoeVBzWGZ2V19SYTcyQ2dB?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 07:38:35 GMT",
-        "source": "중앙일보",
-        "ageHours": 0.4
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "2df9141462b6b37c4283a1a1e81117617f36aeabdbfa2d965ede7b91b96b903f",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "최민희 \"신천지 의혹 책임 안 묻겠다\"…이성윤은 \"김민석 책임\"(종합) - 연합뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE52V0FrQ19HSjZ6MkRMX01FQldMMnhSWm4yR2ZYaFV1U1QweDBhRUttVjlUSzFWTGlLckFlZXV1MHpiV2FkMWszT191UmFkMEJqdlA0T2VLNUk1Y3fSAWBBVV95cUxPWTh1MXcwdTAtRXFMbUVGeDdKRGdsd0drdjQxUU5fWVM5aFJhVFZ1OUVwbUp1NVUtRG05dWRpNmFMYUlvZnM4SUJ6QXJmY3BxSkt2RU8wNVQ4dmczejJsN2E?oc=5\" target=\"_blank\">최민희 \"신천지 의혹 책임 안 묻겠다\"…이성윤은 \"김민석 책임\"(종합)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52V0FrQ19HSjZ6MkRMX01FQldMMnhSWm4yR2ZYaFV1U1QweDBhRUttVjlUSzFWTGlLckFlZXV1MHpiV2FkMWszT191UmFkMEJqdlA0T2VLNUk1Y3fSAWBBVV95cUxPWTh1MXcwdTAtRXFMbUVGeDdKRGdsd0drdjQxUU5fWVM5aFJhVFZ1OUVwbUp1NVUtRG05dWRpNmFMYUlvZnM4SUJ6QXJmY3BxSkt2RU8wNVQ4dmczejJsN2E?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 07:50:51 GMT",
-        "source": "연합뉴스",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "6af62c15afab6e04296402db0e2d18fdb496fc2917f7a8905888c8d4a34cce75",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "최민희 \"신천지 의혹 책임 안 묻겠다\"…이성윤 \"김민석 책임 물어야\" - 스페셜타임스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE11MUVfcmNDQ0VjcDJUOHNUUW9DRk5NQ2c0OFpHM1l5STdSTk4xSWd2Q2tmTHdjU0hWSFBpU1dQeTRmUWRpR1VWNmZ6TEhMeGI2MFFjMGhzYnR1dHg0YkszbXZLQ195Zk41bTd4R3pLQkZhdw?oc=5\" target=\"_blank\">최민희 \"신천지 의혹 책임 안 묻겠다\"…이성윤 \"김민석 책임 물어야\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">스페셜타임스</font>",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE11MUVfcmNDQ0VjcDJUOHNUUW9DRk5NQ2c0OFpHM1l5STdSTk4xSWd2Q2tmTHdjU0hWSFBpU1dQeTRmUWRpR1VWNmZ6TEhMeGI2MFFjMGhzYnR1dHg0YkszbXZLQ195Zk41bTd4R3pLQkZhdw?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 07:55:00 GMT",
-        "source": "스페셜타임스",
-        "ageHours": 0.1
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "d93600d0127a8e667cc23ee54a8f8b2a14038341ea00551a0bc4e49a83b61745",
@@ -2613,13 +2565,45 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "2f093fd81b5b516ce9843c1f892a7def025f9fba94d71679337be7e8e041c4e2",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "\"절차, 내용 모두 잘못\"…한동훈, 마침내 제명무효소송·효력정지 가처분 신청 등 [12/2(수) 데일리안 퇴근길 뉴스] - 데일리안",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMimAJBVV95cUxNWmtQUkZLSDBnNUZOeFl0ZVNWT0FBUjhYcjBRd0VfTUZqVzZaZThXaEZjSGJhOThPQ01fZ3FQY0VKel9uaXZmTDdXZ2RIdUVtSG5vTFhMdUZaUFQzdmp2QV9sR19LMmMwZmZVanA2Xy14SlBjLTZPbWxPWEg0QUNaWjcxVmo2c29GckpOU1Z6dTlfbGZOMmtvdGQ0OXlNV1pZYlpfdFlkeW5FY1VINV8zNG5sM1c1ZVpxOWdwcHBDYUdCeVhHMUtFYWNqeUFSblQtZWFSM0pIUzdnbkt1b1R4NFJRbUtrTXZGOTV3c1lKTldKWnlsLWEtbWdBTUVMQnRrS01PZDIxZFNUeGJPc1Vhb3NOQzVXczZG?oc=5\" target=\"_blank\">\"절차, 내용 모두 잘못\"…한동훈, 마침내 제명무효소송·효력정지 가처분 신청 등 [12/2(수) 데일리안 퇴근길 뉴스]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">데일리안</font>",
+        "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNWmtQUkZLSDBnNUZOeFl0ZVNWT0FBUjhYcjBRd0VfTUZqVzZaZThXaEZjSGJhOThPQ01fZ3FQY0VKel9uaXZmTDdXZ2RIdUVtSG5vTFhMdUZaUFQzdmp2QV9sR19LMmMwZmZVanA2Xy14SlBjLTZPbWxPWEg0QUNaWjcxVmo2c29GckpOU1Z6dTlfbGZOMmtvdGQ0OXlNV1pZYlpfdFlkeW5FY1VINV8zNG5sM1c1ZVpxOWdwcHBDYUdCeVhHMUtFYWNqeUFSblQtZWFSM0pIUzdnbkt1b1R4NFJRbUtrTXZGOTV3c1lKTldKWnlsLWEtbWdBTUVMQnRrS01PZDIxZFNUeGJPc1Vhb3NOQzVXczZG?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 07:35:00 GMT",
+        "source": "데일리안",
+        "ageHours": 0.6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "6a25b0c4b5f148b73cd5460ea8caa01ad5ce5f48a4b3bc68a1adfceaadc93544",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "최민희 \"신천지 의혹 책임 안 묻겠다\"…이성윤 \"김민석 책임 물어야\" - 스페셜타임스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE1qX3F4R0lNYk83LWxGdmZ0VXBPUXh5ckVBNVM1QkJ5NVh5VDF1bDR4ay14TXd0Z1JvVE5Ca1ZsaEZ5WDJrY1B5S05wSlRwNm5BVDh5emJESWhxQXVfb2F0b3FWNkNZdTFJaU5tSWVwRF9QWkU?oc=5\" target=\"_blank\">최민희 \"신천지 의혹 책임 안 묻겠다\"…이성윤 \"김민석 책임 물어야\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">스페셜타임스</font>",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1qX3F4R0lNYk83LWxGdmZ0VXBPUXh5ckVBNVM1QkJ5NVh5VDF1bDR4ay14TXd0Z1JvVE5Ca1ZsaEZ5WDJrY1B5S05wSlRwNm5BVDh5emJESWhxQXVfb2F0b3FWNkNZdTFJaU5tSWVwRF9QWkU?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 07:55:00 GMT",
+        "source": "스페셜타임스",
+        "ageHours": 0.3
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "daa5012edda590f9e30809d29abe85c1c3c2825218800017a94a987ec4003857",
-    "title": "'차기 대통령감' 진보층 조사서 조국 25.5% vs 김민석 13.9% … 여권 지각 변동 - 뉴데일리",
+    "postId": "6af62c15afab6e04296402db0e2d18fdb496fc2917f7a8905888c8d4a34cce75",
+    "title": "최민희 \"신천지 의혹 책임 안 묻겠다\"…이성윤 \"김민석 책임 물어야\" - 스페셜타임스",
     "bot": "jongsuk_pol_bot",
-    "runId": "46837482996",
-    "sentAt": "2026-12-02T08:01:24.369Z"
+    "runId": "46838965364",
+    "sentAt": "2026-12-02T08:11:35.848Z"
   }
 }

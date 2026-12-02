@@ -6826,3 +6826,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈,‘국힘 제명 징계’ 불복…가처분·무효확인소송 제기 - 중앙일보
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈,‘국힘 제명 징계’ 불복…가처분·무효확인소송 제기
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hcmIzSzdFMG9MTndnYmUyU095dXZhLWJiNDBqalMtNFhwMzRYeWJNekRZdWhGSnFYVkZYVi1VS2tNeC1LbmhoeVBzWGZ2V19SYTcyQ2dB?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 최민희 "신천지 의혹 책임 안 묻겠다"…이성윤은 "김민석 책임"(종합) - 연합뉴스
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 최민희 "신천지 의혹 책임 안 묻겠다"…이성윤은 "김민석 책임"(종합)
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE52V0FrQ19HSjZ6MkRMX01FQldMMnhSWm4yR2ZYaFV1U1QweDBhRUttVjlUSzFWTGlLckFlZXV1MHpiV2FkMWszT191UmFkMEJqdlA0T2VLNUk1Y3fSAWBBVV95cUxPWTh1MXcwdTAtRXFMbUVGeDdKRGdsd0drdjQxUU5fWVM5aFJhVFZ1OUVwbUp1NVUtRG05dWRpNmFMYUlvZnM4SUJ6QXJmY3BxSkt2RU8wNVQ4dmczejJsN2E?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 최민희 "신천지 의혹 책임 안 묻겠다"…이성윤 "김민석 책임 물어야" - 스페셜타임스
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 최민희 "신천지 의혹 책임 안 묻겠다"…이성윤 "김민석 책임 물어야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMickFVX3lxTE11MUVfcmNDQ0VjcDJUOHNUUW9DRk5NQ2c0OFpHM1l5STdSTk4xSWd2Q2tmTHdjU0hWSFBpU1dQeTRmUWRpR1VWNmZ6TEhMeGI2MFFjMGhzYnR1dHg0YkszbXZLQ195Zk41bTd4R3pLQkZhdw?oc=5)
+
+---
+
