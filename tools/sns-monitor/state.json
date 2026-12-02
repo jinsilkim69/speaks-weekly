@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-02T07:01:26.278Z",
+  "lastCheckedAt": "2026-12-02T07:11:19.378Z",
   "seenPostIds": {
-    "f49fe8fb4b814d93b239d6efee07d407215a8919ad95b902305aad4bb45ad72f": {
-      "seenAt": "2026-11-29T15:31:27.628Z",
-      "title": "여당 161명 중 152명 “분열 멈춰야” 성명…김민석·정청래는 빠졌다 - 중앙일보",
-      "targetName": "김민석"
-    },
-    "aa4deddfc3b3dbf6d29fcf07799ec5edcd054b65950917d2ed3d2160ca63903d": {
-      "seenAt": "2026-11-29T15:41:15.990Z",
-      "title": "여당 161명 중 152명 “분열 멈춰야” 성명…김민석·정청래는 빠졌다 - 중앙일보",
-      "targetName": "정청래"
-    },
-    "abf1de0761cd4f488f17ee1140458a125b88c2ae0dd180c9ba7a3002c37f0055": {
-      "seenAt": "2026-11-29T16:01:16.473Z",
-      "title": "김용범, 한국거래소 이사장 제안 고사…이재명 대통령 “자본시장 대전환위에 전권” - CBC뉴스",
-      "targetName": "이재명"
-    },
     "555d10c9a53b00948f54a6fe082739fb46bf1add9ebf6fb02393d69fe1571c4b": {
       "seenAt": "2026-11-29T16:11:15.933Z",
       "title": "\"김민석 사퇴하라\"… 거리로 번진 與與갈등 - 조선일보",
@@ -2515,63 +2500,142 @@
       "seenAt": "2026-12-02T07:01:29.889Z",
       "title": "김성회 “한동훈·친한계 반란 실패”…의총 이후 창당·연대 카드도 ‘난관’ - 더퍼블릭",
       "targetName": "한동훈"
+    },
+    "419f8cdf98457b408fbb9a5298ec2fca1450499617ce44e6f5d1ffa25006c8ba": {
+      "seenAt": "2026-12-02T07:11:20.976Z",
+      "title": "정청래 \"최민희 중징계 부당...당 대표 문제도 공정하게 처리\" - YTN",
+      "targetName": "정청래"
+    },
+    "7942a718eaeeffad6a8a6cde686c949349a8d4df29fc4f359343b14ecdcae084": {
+      "seenAt": "2026-12-02T07:11:21.746Z",
+      "title": "조국혁신당 “협치마저 해당행위?…지방의원 자율성 침해” - 서울경제TV",
+      "targetName": "조국"
+    },
+    "af5c24330c78392faecce45d80f65fa051499e727a086783ba86c16f13dc7202": {
+      "seenAt": "2026-12-02T07:11:22.455Z",
+      "title": "송영길 \"정청래, 이 대통령 지지하며 김민석 비판…자기 모순\" - 조세일보",
+      "targetName": "정청래"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "419f8cdf98457b408fbb9a5298ec2fca1450499617ce44e6f5d1ffa25006c8ba",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "정청래 \"최민희 중징계 부당...당 대표 문제도 공정하게 처리\" - YTN",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfbWxZYW1HU09EM2ZYTkZzaWJEOTh2TUFqNERkVW45N1FaWmFZRjZwUXVjSURDN0tPbzN4aWp6dWNERXhLLTRJdmVTU0JneDBSY3o5cjc1Umt5Skk2dHc?oc=5\" target=\"_blank\">정청래 \"최민희 중징계 부당...당 대표 문제도 공정하게 처리\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">YTN</font>",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfbWxZYW1HU09EM2ZYTkZzaWJEOTh2TUFqNERkVW45N1FaWmFZRjZwUXVjSURDN0tPbzN4aWp6dWNERXhLLTRJdmVTU0JneDBSY3o5cjc1Umt5Skk2dHc?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 08:16:00 GMT",
-        "source": "YTN",
-        "ageHours": 22.6
+        "id": "b67e7497d58fdbceb012a7809b5e09fde73381debe18b36c13f55789e6744300",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈, 제명효력정지 가처분 신청 - 국제뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE5vVGlySy05RzNEVHptYkx5b2lHWGRFa2tuc2VTRlEtNXdDcW5mbFZLMjU0MGhKaUFiSXZKOTZzcFZJdkhHVlIzLTA3SWJMa01Dc3djTHBmV2U2cmxGcEt5Sk01ekVDZnZLMDNYNEZ3?oc=5\" target=\"_blank\">한동훈, 제명효력정지 가처분 신청</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">국제뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vVGlySy05RzNEVHptYkx5b2lHWGRFa2tuc2VTRlEtNXdDcW5mbFZLMjU0MGhKaUFiSXZKOTZzcFZJdkhHVlIzLTA3SWJMa01Dc3djTHBmV2U2cmxGcEt5Sk01ekVDZnZLMDNYNEZ3?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 06:50:25 GMT",
+        "source": "국제뉴스",
+        "ageHours": 0.3
       },
       "delivered": [],
       "archived": false
     },
     {
       "post": {
-        "id": "7942a718eaeeffad6a8a6cde686c949349a8d4df29fc4f359343b14ecdcae084",
+        "id": "534839adc6bf256ff3f3b89c67d4953d3447d428d5979c8316451869fc41a452",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈 “절차·내용 모두 무효”…제명 무효 소송·가처분 신청 - 경기일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE14eE56SngxMGdGZkRqUXRKTWM4QWhQaV82NGE4V0x5aV84aUNPMGxqR2d4VXJvOVlSNWZxSElWNXU0TTFaUXQzcXhqRzkxejQyZUFYQS12Y1VyOFE?oc=5\" target=\"_blank\">한동훈 “절차·내용 모두 무효”…제명 무효 소송·가처분 신청</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">경기일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14eE56SngxMGdGZkRqUXRKTWM4QWhQaV82NGE4V0x5aV84aUNPMGxqR2d4VXJvOVlSNWZxSElWNXU0TTFaUXQzcXhqRzkxejQyZUFYQS12Y1VyOFE?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 06:46:44 GMT",
+        "source": "경기일보",
+        "ageHours": 0.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "b02900b6c43624f49fe4479cb02955be8cb9d71ced2990ecbfba34fa6b151b37",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈, 법원에 제명 무효 소송·효력정지 가처분 신청 - 조선일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPVFFJXzNzdld6R0JfYUxweFlXT09SUWlYX0xwU1dXTXJHSGdqc3VEM0tSNTc0eWlPcGl2MVc3MUdhajE3SHhqeE9rRm1Wc3BILVZEejlCM05ZT0luNGtjUmMwMVR0WXlpNFNTQzZpN193TVVSVDhwTWxaZ0RTRXpzS3RKSW9OZw?oc=5\" target=\"_blank\">한동훈, 법원에 제명 무효 소송·효력정지 가처분 신청</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">조선일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVFFJXzNzdld6R0JfYUxweFlXT09SUWlYX0xwU1dXTXJHSGdqc3VEM0tSNTc0eWlPcGl2MVc3MUdhajE3SHhqeE9rRm1Wc3BILVZEejlCM05ZT0luNGtjUmMwMVR0WXlpNFNTQzZpN193TVVSVDhwTWxaZ0RTRXpzS3RKSW9OZw?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 06:25:00 GMT",
+        "source": "조선일보",
+        "ageHours": 0.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "a8c4b4d48edbd8db04fca3219f32e880b8e38dd7428fd39319db23d7b02731c0",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈, ‘제명’ 소송·효력정지 가처분 신청…“내용·절차 모두 잘못” - 동아일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE1JSjg2Y2VKVVhZWVgxd3JrczdObV9jYmFwRVpIYkhXZ19PUWU0MkJUN242ZzVkdmgyc0Q0YUNhSFhHT01LTU1KZDczUEZnU25vTC1hYVVybVRJazJTdThaZDhDeGFMYlN3LUJzd0FkVlV2MkpBaWhR0gFmQVVfeXFMTzFCSk83b3JULUtZOHVQLU83c1NEQkxQY2w2WExleVJMUEZ6VlVLQ3hCRlEyMjdtMkxnX1VSZ2c4em9EQWROdW9QdmVXX3RTM1Jfcm9SU3ZPTE9kOTdPM3Q4WF9uc2ln?oc=5\" target=\"_blank\">한동훈, ‘제명’ 소송·효력정지 가처분 신청…“내용·절차 모두 잘못”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">동아일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1JSjg2Y2VKVVhZWVgxd3JrczdObV9jYmFwRVpIYkhXZ19PUWU0MkJUN242ZzVkdmgyc0Q0YUNhSFhHT01LTU1KZDczUEZnU25vTC1hYVVybVRJazJTdThaZDhDeGFMYlN3LUJzd0FkVlV2MkpBaWhR0gFmQVVfeXFMTzFCSk83b3JULUtZOHVQLU83c1NEQkxQY2w2WExleVJMUEZ6VlVLQ3hCRlEyMjdtMkxnX1VSZ2c4em9EQWROdW9QdmVXX3RTM1Jfcm9SU3ZPTE9kOTdPM3Q4WF9uc2ln?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 06:16:30 GMT",
+        "source": "동아일보",
+        "ageHours": 0.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "e94dde6546a1532055cd8800d63d58bcc1fd3e44344b2288ef7c33c21bbb339b",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "[단독]정청래 당대표 때 추진한 속초해경 72정 인양에 힘 실렸다…내년 예산 217억 반영 - 아시아경제",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lVkhPTjRTX19pSUljVXphM3EyVmIyb0tKRExlVXRjbGlMVzJRTFNRcjJwQ2lXVVFxUFBPZjR5U0Rsc3lJV01xblhzX1ZBN1o0M3VZYlFBRFhaXzE2dEZPcQ?oc=5\" target=\"_blank\">[단독]정청래 당대표 때 추진한 속초해경 72정 인양에 힘 실렸다…내년 예산 217억 반영</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">아시아경제</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lVkhPTjRTX19pSUljVXphM3EyVmIyb0tKRExlVXRjbGlMVzJRTFNRcjJwQ2lXVVFxUFBPZjR5U0Rsc3lJV01xblhzX1ZBN1o0M3VZYlFBRFhaXzE2dEZPcQ?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 06:49:37 GMT",
+        "source": "아시아경제",
+        "ageHours": 0.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "10b23605b8181e11a1835efdecfbc79346eecb950a1a00ea5f068a9326df32d6",
         "targetId": "cho_kuk",
         "targetName": "조국",
         "targetTitle": "조국혁신당 대표",
-        "title": "조국혁신당 “협치마저 해당행위?…지방의원 자율성 침해” - 서울경제TV",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlaml6WEthLXFpdmgydHZ4RlYwNk8wLWM0bVlpTVdTU3NCQlFMTnN6WWZUSmY5UjBpUDdRYWR4Nkl6OFY0QWNZdkoxLWFQSmVPeFpsbjFUcXJRTHByNlhrQUVITEY?oc=5\" target=\"_blank\">조국혁신당 “협치마저 해당행위?…지방의원 자율성 침해”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">서울경제TV</font>",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlaml6WEthLXFpdmgydHZ4RlYwNk8wLWM0bVlpTVdTU3NCQlFMTnN6WWZUSmY5UjBpUDdRYWR4Nkl6OFY0QWNZdkoxLWFQSmVPeFpsbjFUcXJRTHByNlhrQUVITEY?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 06:23:31 GMT",
-        "source": "서울경제TV",
-        "ageHours": 0.5
+        "title": "조국혁신당 충남도당, 지역 조직 확대 나선다 - OhmyNews",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE5IR25fTjMxSGlRTWRSd0VrcnAwc2FYVkxaMWhxckhld0hxYS1vc0lCaTUwNEg3WW1DeTJTNjVxZk9GeFdPOE5taFVXblkyTV84WnpoYlRaRGwtcmNma0NfNTdtYnVndFZ5a0RTcTJadHNzTGU5WXFB0gF0QVVfeXFMTTJyVDNQUXVZRTAzaW1ONmRVZ21GdmdiM3VzdVVGWjFLeGt6cXczSHNoeWZpVFNSNmJ1VDF4Sm4yTUxMb1FpWUJ3WWRHdWljcVM5dW5keHJDQi1ZTDNuZGs4SnpDWldQTE5Yd1JxRGVhQXdEUlM?oc=5\" target=\"_blank\">조국혁신당 충남도당, 지역 조직 확대 나선다</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OhmyNews</font>",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5IR25fTjMxSGlRTWRSd0VrcnAwc2FYVkxaMWhxckhld0hxYS1vc0lCaTUwNEg3WW1DeTJTNjVxZk9GeFdPOE5taFVXblkyTV84WnpoYlRaRGwtcmNma0NfNTdtYnVndFZ5a0RTcTJadHNzTGU5WXFB0gF0QVVfeXFMTTJyVDNQUXVZRTAzaW1ONmRVZ21GdmdiM3VzdVVGWjFLeGt6cXczSHNoeWZpVFNSNmJ1VDF4Sm4yTUxMb1FpWUJ3WWRHdWljcVM5dW5keHJDQi1ZTDNuZGs4SnpDWldQTE5Yd1JxRGVhQXdEUlM?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 05:21:00 GMT",
+        "source": "OhmyNews",
+        "ageHours": 1.8
       },
       "delivered": [],
       "archived": false
     },
     {
       "post": {
-        "id": "af5c24330c78392faecce45d80f65fa051499e727a086783ba86c16f13dc7202",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "송영길 \"정청래, 이 대통령 지지하며 김민석 비판…자기 모순\" - 조세일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFBGVTk0Ukw1cU1TTkh6NExGTC1GSW81OHEydlNvTV9QQ1hTYlMwbGI2UDUxZmlKYmdLb3hPNjJqbFRoemM3VUM4RFR5R0duN25ZQVJHdm9lMUR4N3hVWThILS1zQlpKRjhTbkFSbkFKWQ?oc=5\" target=\"_blank\">송영길 \"정청래, 이 대통령 지지하며 김민석 비판…자기 모순\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">조세일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGVTk0Ukw1cU1TTkh6NExGTC1GSW81OHEydlNvTV9QQ1hTYlMwbGI2UDUxZmlKYmdLb3hPNjJqbFRoemM3VUM4RFR5R0duN25ZQVJHdm9lMUR4N3hVWThILS1zQlpKRjhTbkFSbkFKWQ?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 20:20:00 GMT",
-        "source": "조세일보",
-        "ageHours": 10.7
+        "id": "f76093815ed39e0421a49be9b686d8f3ab651776565cd4b549fac162ba16a393",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Congress passes sweeping energy and jobs bill; measure heads to President Trump - Tippah News",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPR3FjRTNCY0FEbThUYVJHa240Z1B3QVhWQ0ZQaURVcURHRzQtVldNWnB1cDZ0WGE1czcwUTA3cEg4cmR5WWJOSnF6dF9HZVRDVWRZelJ6djNwaTNjN2hrYkV5WThjRmZOZG84d1FZeVJIdVFHWjN3Q1VKaWV2MnNiclBHSkJEcXYxa1NQWEVUUVpNNjU3X1ZhOEVfaGFDQXhSSFd4eUlTc3drUnB2UVkybEpzRlJ4N1k?oc=5\" target=\"_blank\">Congress passes sweeping energy and jobs bill; measure heads to President Trump</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tippah News</font>",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPR3FjRTNCY0FEbThUYVJHa240Z1B3QVhWQ0ZQaURVcURHRzQtVldNWnB1cDZ0WGE1czcwUTA3cEg4cmR5WWJOSnF6dF9HZVRDVWRZelJ6djNwaTNjN2hrYkV5WThjRmZOZG84d1FZeVJIdVFHWjN3Q1VKaWV2MnNiclBHSkJEcXYxa1NQWEVUUVpNNjU3X1ZhOEVfaGFDQXhSSFd4eUlTc3drUnB2UVkybEpzRlJ4N1k?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 06:57:49 GMT",
+        "source": "Tippah News",
+        "ageHours": 0.2
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "266daf4ab88558bfab426a34cb6fd824d022c48b82dafe4b6396cad2bdc3f773",
-    "title": "김성회 “한동훈·친한계 반란 실패”…의총 이후 창당·연대 카드도 ‘난관’ - 더퍼블릭",
+    "postId": "af5c24330c78392faecce45d80f65fa051499e727a086783ba86c16f13dc7202",
+    "title": "송영길 \"정청래, 이 대통령 지지하며 김민석 비판…자기 모순\" - 조세일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "46829204177",
-    "sentAt": "2026-12-02T07:01:29.494Z"
+    "runId": "46830563173",
+    "sentAt": "2026-12-02T07:11:22.093Z"
   }
 }
