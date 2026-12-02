@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-02T13:51:19.493Z",
+  "lastCheckedAt": "2026-12-02T14:01:17.402Z",
   "seenPostIds": {
-    "d3d9537ee12e9109e1d722a11a3ba8184f5cdc712604fa4e15e3971e4bc0a25d": {
-      "seenAt": "2026-11-30T02:21:17.767Z",
-      "title": "안철수 \"한동훈, 국힘이 아니라 당게 가족 명의 도용자를 고소하라\" - 뉴데일리",
-      "targetName": "한동훈"
-    },
-    "a7528593b944f4548ada3befaa27ee5343f85ee675981aa7e7b259c351d8bca6": {
-      "seenAt": "2026-11-30T02:21:18.362Z",
-      "title": "이준석 \"반도체 미래, 정치적 승부수 삼지 말라\" | - 연합투데이",
-      "targetName": "이준석"
-    },
     "be11b69984ad2acf06c16fca3b9f8dbd2e1c83e252cfcb93cdb7f3f3faaaff05": {
       "seenAt": "2026-11-30T02:31:21.354Z",
       "title": "[포토] 함께 최고위 참석하는 김민석 대표와 최민희 최고위원 - 뉴데일리",
@@ -2510,14 +2500,24 @@
       "seenAt": "2026-12-02T13:51:21.692Z",
       "title": "Trump’s Businesses Are Tanking Just As Hard as His Presidency - The Nation",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "662b23f34ec6bdfe1c4e65af3ae0f05ec18ebf3b089d98dd46e6644735d7857b": {
+      "seenAt": "2026-12-02T14:01:18.758Z",
+      "title": "홍준표, 한동훈 향해 “미꾸라지 두 마리 보수진영 망쳐” - 주간경향",
+      "targetName": "한동훈"
+    },
+    "960c14d73996376cbfb1ef2821cbf5f36a000494b5720a6a186799134d6a3b27": {
+      "seenAt": "2026-12-02T14:01:19.468Z",
+      "title": "Democrats Face Tariffs Dilemma As Trump Launches Passionate Defense - Newsweek",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "efd816bd385f76d37273b6ff48d3499ec5758ff5eeaff20f7de4b7d9852a3646",
-    "title": "Trump’s Businesses Are Tanking Just As Hard as His Presidency - The Nation",
+    "postId": "960c14d73996376cbfb1ef2821cbf5f36a000494b5720a6a186799134d6a3b27",
+    "title": "Democrats Face Tariffs Dilemma As Trump Launches Passionate Defense - Newsweek",
     "bot": "jongsuk_pol_bot",
-    "runId": "46895921162",
-    "sentAt": "2026-12-02T13:51:21.346Z"
+    "runId": "46897772571",
+    "sentAt": "2026-12-02T14:01:19.104Z"
   }
 }
