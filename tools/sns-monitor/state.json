@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-02T02:01:24.899Z",
+  "lastCheckedAt": "2026-12-02T02:11:16.375Z",
   "seenPostIds": {
-    "0eac4ca09040e48061023c8d4d46d7df3d54c3710dc59352b4e4735b4a34af82": {
-      "seenAt": "2026-11-29T10:01:15.415Z",
-      "title": "민주 '계파 충돌'·국힘 '한동훈 징계'...여야 내홍 계속 - YTN",
-      "targetName": "한동훈"
-    },
     "b6e254be001c06786acd028d9f887be5842449adbe161a2e65f866686fcf364b": {
       "seenAt": "2026-11-29T10:01:16.064Z",
       "title": "민주당 의원 152명 '당 단합·민생 전념' 공동성명…김민석·정청래 '불참' - 데일리안",
@@ -2505,14 +2500,24 @@
       "seenAt": "2026-12-02T02:01:26.776Z",
       "title": "김민석이 띄운 '국민배당' 지급 어떻게?… 미래기금 이어 논쟁 수순 - 한국일보",
       "targetName": "김민석"
+    },
+    "85d8224c0b9c6ad4216830d7476daf9aed7adaaf76b283313203a4585b8ab117": {
+      "seenAt": "2026-12-02T02:11:17.728Z",
+      "title": "안상훈 \"한동훈, 복당후 전대 출마의사…가처분인용 200% 확신\" - 연합뉴스",
+      "targetName": "한동훈"
+    },
+    "46a10bf3685d341e9191f5c0ee4b16d1a8010097d705b492bcef8e5649ec2077": {
+      "seenAt": "2026-12-02T02:11:18.474Z",
+      "title": "US House approves bipartisan energy permitting bill, sending it to Trump - Modesto Bee",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "92f12d382eeed3025a81bfe437ec61c5c2f158ada9088bb4897642e0f1c98d3a",
-    "title": "김민석이 띄운 '국민배당' 지급 어떻게?… 미래기금 이어 논쟁 수순 - 한국일보",
+    "postId": "46a10bf3685d341e9191f5c0ee4b16d1a8010097d705b492bcef8e5649ec2077",
+    "title": "US House approves bipartisan energy permitting bill, sending it to Trump - Modesto Bee",
     "bot": "jongsuk_pol_bot",
-    "runId": "46791792879",
-    "sentAt": "2026-12-02T02:01:26.071Z"
+    "runId": "46793088393",
+    "sentAt": "2026-12-02T02:11:18.125Z"
   }
 }

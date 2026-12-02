@@ -5851,3 +5851,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 안상훈 "한동훈, 복당후 전대 출마의사…가처분인용 200% 확신" - 연합뉴스
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 안상훈 "한동훈, 복당후 전대 출마의사…가처분인용 200% 확신"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nUWU2S1JmaG5xUEl0QnJ2MWJuSkRjNDJqdlVTa0RNeXEtUGdTQUVXZ2ZyRGcxUjJoci1ORlhpZEEzaXZvUHNBQldqZ0dBamlDZ3BBYW9peDFPZzDSAWBBVV95cUxPYVhDZ2w1eEdpN0FnYVdyYWVBT3ZHTzNQU1NUbXZXX19QNFpaeVQxMldvaWVEanpQSzdHcXo5S3BMTTRWcmNPN2ZmcWdSVVdXcG5MbVpLTVdGNHZPX2V2bUQ?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** US House approves bipartisan energy permitting bill, sending it to Trump - Modesto Bee
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] US House approves bipartisan energy permitting bill, sending it to Trump
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE5RWi1ZcHdaSXlOb0QtSEZySWVReEcxNDV6UjFpaFJvTTBjckktNHlOV2JzbnZGeDlOUGJGOHFPSk9VdXp5cnRWc0thbUhEWTdxSF9ZaXBDd1BVNXA3UzNNVDMtcjBqWEpHN0E?oc=5)
+
+---
+
