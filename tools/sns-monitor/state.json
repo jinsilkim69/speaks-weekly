@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-02T21:01:16.089Z",
+  "lastCheckedAt": "2026-12-02T21:11:17.449Z",
   "seenPostIds": {
-    "2caebc479238617464ea9210d752581da267ed2a5b71db10cb50ee9caf3a14d7": {
-      "seenAt": "2026-11-30T04:41:15.853Z",
-      "title": "국민의힘 \"한동훈 가처분 신청, 친한계 내부 단속용\" - 더팩트",
-      "targetName": "한동훈"
-    },
-    "595bff42a9730bc47228cb04117c26f340d93a414c43dae2842e235afebf0972": {
-      "seenAt": "2026-11-30T04:41:16.629Z",
-      "title": "안철수, “한동훈, 명의 도용자부터 고소하라…왜 당과 싸우나” - 경기일보",
-      "targetName": "한동훈"
-    },
     "bd7be68dc0b4103a54662c6dece81afa5ff8ab7abdddfa8687d1d78df6439f09": {
       "seenAt": "2026-11-30T04:41:17.395Z",
       "title": "개혁신당 \"양당이 버린 경기남부로, 총선 목표는 총 10석…천하람 질문은 이제 그만\" - JTBC",
@@ -2510,14 +2500,24 @@
       "seenAt": "2026-12-02T21:01:17.974Z",
       "title": "Donald Trump Warns Orange County After Vote To Strip John Wayne’s Name From Airport: “The Federal Government Is 100% Against This Move” - IMDb",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "604cdbded8e50b6bf2943f5aed9a6a9f50a2529ace11f4733793535434919287": {
+      "seenAt": "2026-12-02T21:11:18.493Z",
+      "title": "[천지일보 여론조사] 범여권 차기 대선후보 적합도, 김민석 15.8%·정청래 9.3%… 오차범위 밖 - 천지일보",
+      "targetName": "정청래"
+    },
+    "1b2d583d63080643861d38a126c3f69fd348fc9a26e99ba7e9d0e35d21eb9cb7": {
+      "seenAt": "2026-12-02T21:11:19.089Z",
+      "title": "Trump criticizes vote to rename John Wayne Airport in Orange County - KTLA",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "8299c52e08dda6996e1830fe093852ad67c53c425d4ad5a6d5c829dfafa00ca0",
-    "title": "Donald Trump Warns Orange County After Vote To Strip John Wayne’s Name From Airport: “The Federal Government Is 100% Against This Move” - IMDb",
+    "postId": "1b2d583d63080643861d38a126c3f69fd348fc9a26e99ba7e9d0e35d21eb9cb7",
+    "title": "Trump criticizes vote to rename John Wayne Airport in Orange County - KTLA",
     "bot": "jongsuk_pol_bot",
-    "runId": "46969698880",
-    "sentAt": "2026-12-02T21:01:17.628Z"
+    "runId": "46971529374",
+    "sentAt": "2026-12-02T21:11:18.781Z"
   }
 }
