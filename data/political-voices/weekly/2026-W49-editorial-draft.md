@@ -6410,3 +6410,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 유시민 "이재명, 점점 더 윤석열 닮아가" 독설 - YTN
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 유시민 "이재명, 점점 더 윤석열 닮아가" 독설
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uZW45eEdVZEIzZENnQm9pRHp1dURVcXVmbFdqWVFmMGd5Y0ZlczRGQUdId0ZOZFhQeXIwRmxsVHFVXzJlanBMS0N5U1R6V2ZMVHZUX1VjR0c4LU5lQXc?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** '차기 주자' 김민석 추월, 조국 또 광주행…"총선 민주당과 경쟁" - 뉴스1
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '차기 주자' 김민석 추월, 조국 또 광주행…"총선 민주당과 경쟁"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lTVVSVmVxMl9XeEllbTN5R2FZZjVSb2pDV0ZkN0dKYkZoZ0pRaVFCWXZWSlJGZmRXVFpfX1pORXNXOHEtSjlUWXZBS1RiVVpTLVd3QzlWNWF5ZDUyMGk4?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당, 전국법관대표회의 의장 '정치적 중립 의무' 위반으로 고발 - 굿모닝충청
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당, 전국법관대표회의 의장 '정치적 중립 의무' 위반으로 고발
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMickFVX3lxTFB2MzBCeW9SOEExa2xidVFTUm9qSkVwR013VnN0ZHhpZ0ZEZ2FfMnItNldhcUlPSWpaSTJiZFhvbXBXdjVIQ01JVTJTN3g2cVdpLW04OFZRT2xEcktQM3J0c1ZnQzVCaF9SNE03UVpZNFZ5dw?oc=5)
+
+---
+
