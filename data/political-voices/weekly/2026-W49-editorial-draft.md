@@ -7684,3 +7684,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석, 예산안 통과에 “당정 원팀 돼 민생 입법에 박차” - 중앙일보
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석, 예산안 통과에 “당정 원팀 돼 민생 입법에 박차”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmcVFGZEk4dnVCZXc0SW9SRTRFalplUDV2REdwWGJBMGJZczBQUlpJYXZnWDBSQVZWRTc4UUU5RFBPeXBsSHN5bXpibFh3TW0xUmVkZ1RR?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석, 예산안 통과에 "성장·민생·재정 건정성 잡기 위한 의지 반영" - 뉴시스
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석, 예산안 통과에 "성장·민생·재정 건정성 잡기 위한 의지 반영"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzRnpNejZqTmNXdDRSc2tmc19tWFhKOFdoOXd0MVVoSVNVQVMtMDRDYlNCU09mSTVldTNYV1RXdXUzOWFudk85d2NKczVKc1RRamFlLUFZRHoxYl9lQUc2ZA?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당, 내년도 예산안 기권…“10조원 증액 밀실서 결정” - 중앙일보
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당, 내년도 예산안 기권…“10조원 증액 밀실서 결정”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnZ24zLWp0bFUwM1drb01fdHpweTJGV3MxbDFrcVpId3VNc2pxTFBCUXgyS1FLaEhVWDcwVVVnRzJrMzNNbVFtcHp2NFlsUHU2dldEUFVB?oc=5)
+
+---
+
