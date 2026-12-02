@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-02T07:31:14.735Z",
+  "lastCheckedAt": "2026-12-02T07:41:14.589Z",
   "seenPostIds": {
-    "c6066e5b53473fdebf266539717241414149a2ceea37edc0b48674da329e9523": {
-      "seenAt": "2026-11-29T17:21:15.581Z",
-      "title": "Golfers return to DC's East Potomac despite Trump claims that course was \"completely destroyed\" by storm - CBS News",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "18d97000e1ed03ce27e03f2f044bbbe7180f6335bd2e382637aa7eb856ce7450": {
-      "seenAt": "2026-11-29T17:41:14.885Z",
-      "title": "與 최민희 중징계 파장…친청계 “김민석 영구 제명” 반발 - 국제신문",
-      "targetName": "김민석"
-    },
-    "1c47dd241d0ba063114e17472ed486bfb6a9799307e6c765d63738b3015897b1": {
-      "seenAt": "2026-11-29T18:11:14.022Z",
-      "title": "한동훈 \"조작징계, 법적 대응\"...특검 자동임명 가능성? - YTN",
-      "targetName": "한동훈"
-    },
     "c52f1b79774902577a9d6fb7c2df9accbc230ed9add76305dfe72e8edd782cca": {
       "seenAt": "2026-11-29T18:11:14.644Z",
       "title": "Donald Trump Slams Fox News’ Shannon Bream’s Artificial Intelligence Mentions - TV Insider",
@@ -2515,63 +2500,78 @@
       "seenAt": "2026-12-02T07:31:17.297Z",
       "title": "조국혁신당 충남도당, 지역 조직 확대 나선다 - OhmyNews",
       "targetName": "조국"
+    },
+    "f76093815ed39e0421a49be9b686d8f3ab651776565cd4b549fac162ba16a393": {
+      "seenAt": "2026-12-02T07:41:15.818Z",
+      "title": "Congress passes sweeping energy and jobs bill; measure heads to President Trump - Tippah News",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "b30200ae9f250772f0ee363c0c76871f68be45bdf3da09e032d5fda12572e13d": {
+      "seenAt": "2026-12-02T07:41:16.487Z",
+      "title": "유시민의 직격 \"이재명은 윤석열 닮아가고 민주당은 망해가는 중\" : 송영길 박범계 박지원 '발끈' - 허프포스트코리아",
+      "targetName": "송영길"
+    },
+    "33014ce9b8243fc91b757f29a93b7a6b986538aa1e07fedf61f395641b56c5a6": {
+      "seenAt": "2026-12-02T07:41:17.207Z",
+      "title": "이 대통령, 유시민 저격?...장동혁 \"거울 봤나\"·\"이준석 \"자기 소개\" [앵커리포트] - YTN",
+      "targetName": "이준석"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "f76093815ed39e0421a49be9b686d8f3ab651776565cd4b549fac162ba16a393",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Congress passes sweeping energy and jobs bill; measure heads to President Trump - Tippah News",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPR3FjRTNCY0FEbThUYVJHa240Z1B3QVhWQ0ZQaURVcURHRzQtVldNWnB1cDZ0WGE1czcwUTA3cEg4cmR5WWJOSnF6dF9HZVRDVWRZelJ6djNwaTNjN2hrYkV5WThjRmZOZG84d1FZeVJIdVFHWjN3Q1VKaWV2MnNiclBHSkJEcXYxa1NQWEVUUVpNNjU3X1ZhOEVfaGFDQXhSSFd4eUlTc3drUnB2UVkybEpzRlJ4N1k?oc=5\" target=\"_blank\">Congress passes sweeping energy and jobs bill; measure heads to President Trump</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tippah News</font>",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPR3FjRTNCY0FEbThUYVJHa240Z1B3QVhWQ0ZQaURVcURHRzQtVldNWnB1cDZ0WGE1czcwUTA3cEg4cmR5WWJOSnF6dF9HZVRDVWRZelJ6djNwaTNjN2hrYkV5WThjRmZOZG84d1FZeVJIdVFHWjN3Q1VKaWV2MnNiclBHSkJEcXYxa1NQWEVUUVpNNjU3X1ZhOEVfaGFDQXhSSFd4eUlTc3drUnB2UVkybEpzRlJ4N1k?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 06:57:49 GMT",
-        "source": "Tippah News",
-        "ageHours": 0.2
+        "id": "c1f0b4ad51ae246884d301ada56b10195f8858a660a3a5dfdbdffef833021bf6",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "[이재명과 부동산] '아파트가격 띄우기' 적발해 제재 대폭 강화? [전문} - 데일리브리프",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFBPRnJQV0dWcTJLRlpUajg2NHh1T2piRmU4Smx4SkpiS1daVEZ2VnhtOTE0Y2dLUkEwTE5BMTgyQjBSX2FsaHFlR0JkTF9LVzdPT3A5RlBJOGN0V0MtTUlCQzNqbUpJc0U5M1JndTNR?oc=5\" target=\"_blank\">[이재명과 부동산] '아파트가격 띄우기' 적발해 제재 대폭 강화? [전문}</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">데일리브리프</font>",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPRnJQV0dWcTJLRlpUajg2NHh1T2piRmU4Smx4SkpiS1daVEZ2VnhtOTE0Y2dLUkEwTE5BMTgyQjBSX2FsaHFlR0JkTF9LVzdPT3A5RlBJOGN0V0MtTUlCQzNqbUpJc0U5M1JndTNR?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 07:02:55 GMT",
+        "source": "데일리브리프",
+        "ageHours": 0.6
       },
       "delivered": [],
       "archived": false
     },
     {
       "post": {
-        "id": "b30200ae9f250772f0ee363c0c76871f68be45bdf3da09e032d5fda12572e13d",
-        "targetId": "song_younggil",
-        "targetName": "송영길",
-        "targetTitle": "소나무당 대표",
-        "title": "유시민의 직격 \"이재명은 윤석열 닮아가고 민주당은 망해가는 중\" : 송영길 박범계 박지원 '발끈' - 허프포스트코리아",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTFBMRklUY1dFTDBuRldfTXZ6M2ZsNHpROXRqUGx3N29rT0JrcTVPMHh2NkI0UWhfcmMxSTZ2SFBsV1JoQXYxazZqNDFFaFlFOE1IR2dQTzZ5dw?oc=5\" target=\"_blank\">유시민의 직격 \"이재명은 윤석열 닮아가고 민주당은 망해가는 중\" : 송영길 박범계 박지원 '발끈'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">허프포스트코리아</font>",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBMRklUY1dFTDBuRldfTXZ6M2ZsNHpROXRqUGx3N29rT0JrcTVPMHh2NkI0UWhfcmMxSTZ2SFBsV1JoQXYxazZqNDFFaFlFOE1IR2dQTzZ5dw?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 04:51:23 GMT",
-        "source": "허프포스트코리아",
-        "ageHours": 2.7
+        "id": "cbb4003d8c6903235c9bd656d1f1989b094f1a0720315c7f6aee9e23df221850",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈, '국힘 제명' 징계 불복…무효 소송·효력정지 가처분 신청 - 뉴시스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE5NYmFrNmhNeVktazBHRkJhM3FrQVVGdmV4aXlwUnZsemhpMHd0YkI2Q0lxQUZITEU4Q1gzYW5IUGhYbWhGWVNfc01fMlhya0VsM1p1LWZqUTJCbDhoT0JMQktPald3UnBaWHFTUnhZZzU4bGpKLXQ1bNIBeEFVX3lxTE5NYmFrNmhNeVktazBHRkJhM3FrQVVGdmV4aXlwUnZsemhpMHd0YkI2Q0lxQUZITEU4Q1gzYW5IUGhYbWhGWVNfc01fMlhya0VsM1p1LWZqUTJCbDhoT0JMQktPald3UnBaWHFTUnhZZzU4bGpKLXQ1bA?oc=5\" target=\"_blank\">한동훈, '국힘 제명' 징계 불복…무효 소송·효력정지 가처분 신청</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴시스</font>",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5NYmFrNmhNeVktazBHRkJhM3FrQVVGdmV4aXlwUnZsemhpMHd0YkI2Q0lxQUZITEU4Q1gzYW5IUGhYbWhGWVNfc01fMlhya0VsM1p1LWZqUTJCbDhoT0JMQktPald3UnBaWHFTUnhZZzU4bGpKLXQ1bNIBeEFVX3lxTE5NYmFrNmhNeVktazBHRkJhM3FrQVVGdmV4aXlwUnZsemhpMHd0YkI2Q0lxQUZITEU4Q1gzYW5IUGhYbWhGWVNfc01fMlhya0VsM1p1LWZqUTJCbDhoT0JMQktPald3UnBaWHFTUnhZZzU4bGpKLXQ1bA?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 06:20:54 GMT",
+        "source": "뉴시스",
+        "ageHours": 1.3
       },
       "delivered": [],
       "archived": false
     },
     {
       "post": {
-        "id": "33014ce9b8243fc91b757f29a93b7a6b986538aa1e07fedf61f395641b56c5a6",
-        "targetId": "lee_junseok",
-        "targetName": "이준석",
-        "targetTitle": "개혁신당 의원",
-        "title": "이 대통령, 유시민 저격?...장동혁 \"거울 봤나\"·\"이준석 \"자기 소개\" [앵커리포트] - YTN",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE0ycjdtOFVvZWFKckdTQXpieTBFbEo0b0dmMDNZOTVlM3dCeDEtS0lSSVdqTFlqeTBFWkFtRG1VNGhZLTYtRU0wcm1UYnYyZGNvNUZmVDhKUDJBU1hmSlE?oc=5\" target=\"_blank\">이 대통령, 유시민 저격?...장동혁 \"거울 봤나\"·\"이준석 \"자기 소개\" [앵커리포트]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">YTN</font>",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0ycjdtOFVvZWFKckdTQXpieTBFbEo0b0dmMDNZOTVlM3dCeDEtS0lSSVdqTFlqeTBFWkFtRG1VNGhZLTYtRU0wcm1UYnYyZGNvNUZmVDhKUDJBU1hmSlE?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 07:16:00 GMT",
-        "source": "YTN",
-        "ageHours": 0.3
+        "id": "daa5012edda590f9e30809d29abe85c1c3c2825218800017a94a987ec4003857",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "'차기 대통령감' 진보층 조사서 조국 25.5% vs 김민석 13.9% … 여권 지각 변동 - 뉴데일리",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE00R1oxY2kxR3VfWlpaVG0zN0hJRVBIWlBuTTRrUTJPNUxjOThLTlJQZDREdVhNdERFT3hnNjExdXEzVkNUVXl4ZWhrcXgtMzM1T0RRc1BFby1NQ1lWa2tIRTB1VmxNSXdnZjdSbldTX0NsLW9DWm80cXFTZ9IBgAFBVV95cUxPUkFzYklBRUo1NENZUk1CdkhKZ19DaGRmNEJjZEFiMmVWa3o2NVdhY3V5MzVQejVhMVZEZm1KNXJ1VTJuaHlJVzU1dThFTFNHMHFsTHZrX191dFo0VzBhb1ZDb3RSZDFVMnFVM1IwSHZmeXR5MVpaUlVpMmpLQnFwYw?oc=5\" target=\"_blank\">'차기 대통령감' 진보층 조사서 조국 25.5% vs 김민석 13.9% … 여권 지각 변동</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴데일리</font>",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE00R1oxY2kxR3VfWlpaVG0zN0hJRVBIWlBuTTRrUTJPNUxjOThLTlJQZDREdVhNdERFT3hnNjExdXEzVkNUVXl4ZWhrcXgtMzM1T0RRc1BFby1NQ1lWa2tIRTB1VmxNSXdnZjdSbldTX0NsLW9DWm80cXFTZ9IBgAFBVV95cUxPUkFzYklBRUo1NENZUk1CdkhKZ19DaGRmNEJjZEFiMmVWa3o2NVdhY3V5MzVQejVhMVZEZm1KNXJ1VTJuaHlJVzU1dThFTFNHMHFsTHZrX191dFo0VzBhb1ZDb3RSZDFVMnFVM1IwSHZmeXR5MVpaUlVpMmpLQnFwYw?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 05:30:00 GMT",
+        "source": "뉴데일리",
+        "ageHours": 2.2
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "10b23605b8181e11a1835efdecfbc79346eecb950a1a00ea5f068a9326df32d6",
-    "title": "조국혁신당 충남도당, 지역 조직 확대 나선다 - OhmyNews",
+    "postId": "33014ce9b8243fc91b757f29a93b7a6b986538aa1e07fedf61f395641b56c5a6",
+    "title": "이 대통령, 유시민 저격?...장동혁 \"거울 봤나\"·\"이준석 \"자기 소개\" [앵커리포트] - YTN",
     "bot": "jongsuk_pol_bot",
-    "runId": "46833286934",
-    "sentAt": "2026-12-02T07:31:16.964Z"
+    "runId": "46834660145",
+    "sentAt": "2026-12-02T07:41:16.834Z"
   }
 }

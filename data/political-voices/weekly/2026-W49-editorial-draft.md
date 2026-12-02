@@ -6748,3 +6748,42 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Congress passes sweeping energy and jobs bill; measure heads to President Trump - Tippah News
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Congress passes sweeping energy and jobs bill; measure heads to President Trump
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMitwFBVV95cUxPR3FjRTNCY0FEbThUYVJHa240Z1B3QVhWQ0ZQaURVcURHRzQtVldNWnB1cDZ0WGE1czcwUTA3cEg4cmR5WWJOSnF6dF9HZVRDVWRZelJ6djNwaTNjN2hrYkV5WThjRmZOZG84d1FZeVJIdVFHWjN3Q1VKaWV2MnNiclBHSkJEcXYxa1NQWEVUUVpNNjU3X1ZhOEVfaGFDQXhSSFd4eUlTc3drUnB2UVkybEpzRlJ4N1k?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 유시민의 직격 "이재명은 윤석열 닮아가고 민주당은 망해가는 중" : 송영길 박범계 박지원 '발끈' - 허프포스트코리아
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 유시민의 직격 "이재명은 윤석열 닮아가고 민주당은 망해가는 중" : 송영길 박범계 박지원 '발끈'
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBMRklUY1dFTDBuRldfTXZ6M2ZsNHpROXRqUGx3N29rT0JrcTVPMHh2NkI0UWhfcmMxSTZ2SFBsV1JoQXYxazZqNDFFaFlFOE1IR2dQTzZ5dw?oc=5)
+
+---
+
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 이 대통령, 유시민 저격?...장동혁 "거울 봤나"·"이준석 "자기 소개" [앵커리포트] - YTN
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이 대통령, 유시민 저격?...장동혁 "거울 봤나"·"이준석 "자기 소개"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0ycjdtOFVvZWFKckdTQXpieTBFbEo0b0dmMDNZOTVlM3dCeDEtS0lSSVdqTFlqeTBFWkFtRG1VNGhZLTYtRU0wcm1UYnYyZGNvNUZmVDhKUDJBU1hmSlE?oc=5)
+
+---
+
