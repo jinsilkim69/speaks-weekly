@@ -7099,3 +7099,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈, 결국 제명효력정지 가처분... "절차, 내용 모두 잘못" - OhmyNews
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈, 결국 제명효력정지 가처분... "절차, 내용 모두 잘못"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTE5BelJOZmx0SkNXMGR1NkRhTlkwZXlRRXd0dGZZWDhaWXJrejB6UHBDa3k4Zi0taHFpXzlmblprOGlJV3lwUmpOM0JZUjVmZlRZbm0ta3MyM2JxNVp5RlZDTjB4UXRZa0F6a3pBdGlHRmpQWjBNNzd30gF0QVVfeXFMTUJ1QmhuY1R4cFQ3RWxOUU8tNGNzcW1oamFJU1BtTnE4dnFDVzJSR3lNbGhvZmExZU80Y3BJeGRBYVIxaElhbldJbXFCNUQ4eDlZZnpKNzdvS1F1Y2k0SFRKLVR3V0lQUFZXQjMzNEtkZ2JRbWI?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 최민희 "신천지 의혹 책임 안 묻겠다"…이성윤은 "김민석 책임"(종합) - 연합뉴스
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 최민희 "신천지 의혹 책임 안 묻겠다"…이성윤은 "김민석 책임"(종합)
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZOHUxdzB1MC1FcUxtRUZ4N0pEZ2x3R2t2NDFRTl9ZUzloUmFUVnU5RXBtSnU1VS1EbTl1ZGk2YUxhSW9mczhJQnpBcmZjcHFKS3ZFTzA1VDh2ZzN6Mmw3YdIBYEFVX3lxTE9ZOHUxdzB1MC1FcUxtRUZ4N0pEZ2x3R2t2NDFRTl9ZUzloUmFUVnU5RXBtSnU1VS1EbTl1ZGk2YUxhSW9mczhJQnpBcmZjcHFKS3ZFTzA1VDh2ZzN6Mmw3YQ?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 최민희 한발 물러섰지만, 김민석 책임론 또 꺼낸 이성윤… 친청 미묘한 균열 - 아시아투데이
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 최민희 한발 물러섰지만, 김민석 책임론 또 꺼낸 이성윤… 친청 미묘한 균열
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTFBETVlHV1NxY3dsZmdmSERRX1pNVldudHQzc2tZSVZoOEpTc2l6SGtTdGNwTlRhZ0V6eEl3WDBJN21tOFZQT3VkNFZEYU9pN2FMaDBVNXBxR1NFdVJibzVTQ1UxQUFMaTZFdGJtTzZB?oc=5)
+
+---
+
