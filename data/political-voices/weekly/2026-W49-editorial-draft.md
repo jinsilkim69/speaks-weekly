@@ -5695,3 +5695,29 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** US House approves bipartisan energy permitting bill, sending it to Trump - Tri-City Herald
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] US House approves bipartisan energy permitting bill, sending it to Trump
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidEFVX3lxTE12Um14NWdpY3dzZG44MDYtcW5xYW9vckhjai1qcGt5WC1CNzJhajJobG1pOWtTeHU0eWZneC1KVzhSZ28yeG5WY0l3Q1EyRW5qd1VPdGdyTDNnRlJPbjd6YVB4c18tc1N6UzRuVXRKWTRiMFcw?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** US House approves bipartisan energy permitting bill, sending it to Trump - Columbus Ledger-Enquirer
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] US House approves bipartisan energy permitting bill, sending it to Trump
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidkFVX3lxTE1nOEdZbm5tZ1JIOXhnWXdCckEtRUFMLU9wT25NeVowNFBOVUVVVVBLdnBHTUppR3hzUngxbmJjZkUtX3dhWXRaZXU0OFVaa3RabE5xLWZXUXBYXzRlRzJsTE1tc3Q2WGxYZW1VQUJ1Rmd4bm1CVVE?oc=5)
+
+---
+

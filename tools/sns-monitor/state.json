@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-02T00:41:15.205Z",
+  "lastCheckedAt": "2026-12-02T00:51:21.713Z",
   "seenPostIds": {
-    "1f146ce6b0d6876ba68105408a03977370e585cbfc1900ae0e4026d5dd68bc7d": {
-      "seenAt": "2026-11-29T09:11:24.903Z",
-      "title": "문 전 대통령 “조국혁신당, 민주당과 연대 주저하지 않아야” - 채널A",
-      "targetName": "조국"
-    },
-    "612fb953025096a3fcf011c9440535b3fa78dc2df6b14f8a9c633c38f071b048": {
-      "seenAt": "2026-11-29T09:11:25.512Z",
-      "title": "창당 1000일 조국혁신당…문재인은 ‘연대와 통합’, 신장식은 ‘민주당과 경쟁’ - 주간경향",
-      "targetName": "조국"
-    },
-    "bffb0cb988bffa3632149805880456c04b268a49761eff766dbd1b971b6c8691": {
-      "seenAt": "2026-11-29T09:21:15.945Z",
-      "title": "창당 1000일 혁신당, 조국 \"우리는 동아리 아니다\" - OhmyNews",
-      "targetName": "조국"
-    },
     "fb252b1c090eef1183d4f40dc86d932ce3053971c43fc2a799da1221b36500a3": {
       "seenAt": "2026-11-29T09:21:16.694Z",
       "title": "창당 1000일 조국혁신당…문재인은 ‘연대와 통합’, 신장식은 ‘민주당과 경쟁’ - 주간경향",
@@ -2515,31 +2500,24 @@
       "seenAt": "2026-12-02T00:41:17.783Z",
       "title": "\"떠난 것은 몸이었을 뿐\"…광주 고려인마을에 울려 퍼진 조국의 시 - 남도일보",
       "targetName": "조국"
+    },
+    "31d359e82daf34576bd233276956c7b87986560aa109063ca3d0fb626e89bbae": {
+      "seenAt": "2026-12-02T00:51:23.909Z",
+      "title": "US House approves bipartisan energy permitting bill, sending it to Trump - Tri-City Herald",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "8553fe32ef010e52abda73a7360c3d25f4cbcd560e7c17ae491198021f85684e": {
+      "seenAt": "2026-12-02T00:51:24.632Z",
+      "title": "US House approves bipartisan energy permitting bill, sending it to Trump - Columbus Ledger-Enquirer",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "31d359e82daf34576bd233276956c7b87986560aa109063ca3d0fb626e89bbae",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "US House approves bipartisan energy permitting bill, sending it to Trump - Tri-City Herald",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE12Um14NWdpY3dzZG44MDYtcW5xYW9vckhjai1qcGt5WC1CNzJhajJobG1pOWtTeHU0eWZneC1KVzhSZ28yeG5WY0l3Q1EyRW5qd1VPdGdyTDNnRlJPbjd6YVB4c18tc1N6UzRuVXRKWTRiMFcw?oc=5\" target=\"_blank\">US House approves bipartisan energy permitting bill, sending it to Trump</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tri-City Herald</font>",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE12Um14NWdpY3dzZG44MDYtcW5xYW9vckhjai1qcGt5WC1CNzJhajJobG1pOWtTeHU0eWZneC1KVzhSZ28yeG5WY0l3Q1EyRW5qd1VPdGdyTDNnRlJPbjd6YVB4c18tc1N6UzRuVXRKWTRiMFcw?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 17:07:00 GMT",
-        "source": "Tri-City Herald",
-        "ageHours": 7.6
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "4d463f252a1d02e267b9e32d92820b4356f6b1df3e8abd635eac82003d045867",
-    "title": "\"떠난 것은 몸이었을 뿐\"…광주 고려인마을에 울려 퍼진 조국의 시 - 남도일보",
+    "postId": "8553fe32ef010e52abda73a7360c3d25f4cbcd560e7c17ae491198021f85684e",
+    "title": "US House approves bipartisan energy permitting bill, sending it to Trump - Columbus Ledger-Enquirer",
     "bot": "jongsuk_pol_bot",
-    "runId": "46780951483",
-    "sentAt": "2026-12-02T00:41:17.459Z"
+    "runId": "46782358615",
+    "sentAt": "2026-12-02T00:51:24.262Z"
   }
 }
