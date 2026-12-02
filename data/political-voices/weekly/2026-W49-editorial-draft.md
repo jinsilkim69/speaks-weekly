@@ -6553,3 +6553,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 김성회 “한동훈·친한계 반란 실패”…의총 이후 창당·연대 카드도 ‘난관’ - 더퍼블릭
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김성회 “한동훈·친한계 반란 실패”…의총 이후 창당·연대 카드도 ‘난관’
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE5nYmZlLWUxVnZOdktMenR6R191RjA5b1J1Vl9tdWRqYk85Z0R6U1hKNlRNQVdBRE15ejJlcEdHNmJNdXd4QXdKWnNtcWZtbVR6NHhMRTBjWXRrRFdyWW9yemsydks0THhwUzBF0gFvQVVfeXFMTWNWNW1wTE5aa216NDBEZk1HbjQ3eXp3eTZaUlBqUS1admVDQlI0NzhKUGN1QWxsOUpuU2I2VGJLQ0hUS041akEzR1g3N0libmtqU29iblhEMFdoUkFEYWRacndNbDMwdlZhV0xtUHZF?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** "절차, 내용 모두 잘못"…한동훈, 마침내 제명무효소송·효력정지 가처분 신청 - 데일리안
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] "절차, 내용 모두 잘못"…한동훈, 마침내 제명무효소송·효력정지 가처분 신청
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMimAJBVV95cUxQQ3hDWUh3ZWtsTmxCVlh3bUt2eU9DSWlHUWJjakFZOUp0dEFPNkRJekYxaVBySUhLWUg3S0VSSVVnNzFHQzIzS05rc3pNVGpQY3BZRXl4TEctNG1NcUpOT2g5SnQtRlpnZlNveU1WNkEwVTlNdUV3R2p2UUMxckxQYWRVZl9pMzlEemc5dmlyN0ZwYWI2TU5zcWlfRzdDMFNZcldtOFNsQXliQTFXOUlVcEhTcW9meUdLWTcta0VWM1RQd3FMczFDVEhHWGNzOVh4QXplbGUxMGxKdGp2MklkWXlPX3cydHRHbjlkbThjaDFiZFN6Qko0MkhQY2J0bnQ0X0ZMaTJESENuUklZemNUYjIza1pLY25s?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈, '제명 무효' 소송·가처분 신청…"절차·내용 모두 잘못" - 뉴스1
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈, '제명 무효' 소송·가처분 신청…"절차·내용 모두 잘못"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CQzBBVW0wQWJGMUFSenAxcVdORFJMeU9UbXh2UloxY28tdlI2WjNMbFFlUlFNUEdBdlhfeG1mejJaZEh6b3ZUclVxYTNtcjVYSnNReGhEdHplZw?oc=5)
+
+---
+
