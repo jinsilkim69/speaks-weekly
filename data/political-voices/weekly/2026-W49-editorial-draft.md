@@ -7970,3 +7970,16 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당, 밀실 예산 규탄…"10조 원 증액 합의문에 없다" 비판 - 한국사회복지저널
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당, 밀실 예산 규탄…"10조 원 증액 합의문에 없다" 비판
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTFBMZU12bEpqVzBzU3hPQnlheG5fcWdkQkQ2c1pKa25RNlhQSUt3RDVFTUExSUZldVY4VDBsbWNIYy11VEZhWnpwTURvWmpGR0hzbUpDMGo4ZHB3TDZJNk9kbFhxbUFtMndlcVJ3?oc=5)
+
+---
+
