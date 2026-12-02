@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-02T00:21:14.783Z",
+  "lastCheckedAt": "2026-12-02T00:31:18.084Z",
   "seenPostIds": {
-    "027ce8e22fd7f7e1d3e209633c1b42bf7fc30cf545b176090db6d03b74b62c57": {
-      "seenAt": "2026-11-29T09:01:20.861Z",
-      "title": "문재인 전 대통령 “조국혁신당, 민주당과 연대·통합 주저 말아야” - 세계일보",
-      "targetName": "조국"
-    },
-    "5af5e2c8b6de08d7094d1cd2cfeca2036b15ed63c4068a0e9811ee6809d5bd87": {
-      "seenAt": "2026-11-29T09:01:21.531Z",
-      "title": "What’s behind Trump’s post about Iraq? - Egypt Independent",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "72171f95eeb2766c6cb9d1f60d142eed07a3d2ae0192f643263136507a5c6895": {
       "seenAt": "2026-11-29T09:11:24.239Z",
       "title": "文 \"퇴행적 세력 여전히 강고…민주·조국혁신당 힘합쳐 정권 재창출\" - 조선일보",
@@ -2510,14 +2500,19 @@
       "seenAt": "2026-12-02T00:21:16.390Z",
       "title": "Fact Check: AI Image Shows FAKE Trump Post Saying He 'Uninvited' Knicks From White House - Yahoo",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "3dac41c4770698f915b7383c2836651fc763364c3f87f4fd570bd5b88a5df223": {
+      "seenAt": "2026-12-02T00:31:19.515Z",
+      "title": "김민석 민주당 대표, K-보너스·예산 시한 총력전 - 브레이크뉴스",
+      "targetName": "김민석"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "245e49e9696864811fd18127e916f94abdeee5acf0451236f21d48214f0b8cd5",
-    "title": "Fact Check: AI Image Shows FAKE Trump Post Saying He 'Uninvited' Knicks From White House - Yahoo",
+    "postId": "3dac41c4770698f915b7383c2836651fc763364c3f87f4fd570bd5b88a5df223",
+    "title": "김민석 민주당 대표, K-보너스·예산 시한 총력전 - 브레이크뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "46778108863",
-    "sentAt": "2026-12-02T00:21:16.085Z"
+    "runId": "46779549403",
+    "sentAt": "2026-12-02T00:31:18.956Z"
   }
 }
