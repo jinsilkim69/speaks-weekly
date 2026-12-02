@@ -7866,3 +7866,16 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump reveals plans to intervene in renaming of John Wayne Airport in OC: ‘Will act accordingly’ - New York Post
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump reveals plans to intervene in renaming of John Wayne Airport in OC: ‘Will act accordingly’
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMirAFBVV95cUxPLVliNjZ3NWdsMjNILTlXTV8yVWJxeW1JdjFmMHlURHpvLS1QU19DTU4tVXNsS0hPNkxBd0NkRlZabGlGMXd4bUFLZ2kzVkhwQm5VWDdyVHVGdHZjcXlVV2hfR1FJanFaaVdYaFU4QWFjRG1RRzlLVG1jX2trM01qTkhjOHo3M3pKRGpiS2xWQ3NVSU5tQWRySnRZaUwwSXJiTnJ5X29lQ0FEOWdx?oc=5)
+
+---
+
