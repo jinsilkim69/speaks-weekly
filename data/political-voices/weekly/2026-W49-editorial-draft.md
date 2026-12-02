@@ -6202,3 +6202,42 @@
 
 ---
 
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 이준석 "이재명, 자꾸 자기소개...취약한 자존감에 상실불안감" - 펜앤마이크
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이준석 "이재명, 자꾸 자기소개...취약한 자존감에 상실불안감"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE5fQjk4eDlndFFTbEFzZVRTOUx0T2J3Qm9CNEdaRzkwZ2VCMTdGS25OOUtjVXJSMm40LVJINGYtVXR3RzVDbFRoaGp6MzNPOXpLM2x2RFZzVnpYSloyYklPTkRXZk9wRXhkd01WdjVEQdIBb0FVX3lxTE5fQjk4eDlndFFTbEFzZVRTOUx0T2J3Qm9CNEdaRzkwZ2VCMTdGS25OOUtjVXJSMm40LVJINGYtVXR3RzVDbFRoaGp6MzNPOXpLM2x2RFZzVnpYSloyYklPTkRXZk9wRXhkd01WdjVEQQ?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** US House approves bipartisan energy permitting bill, sending it to Trump - WHBL News
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] US House approves bipartisan energy permitting bill, sending it to Trump
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMioAFBVV95cUxPYWJUMUtacW5jYWkzb193NXVPUWFTOWJMUzRNSEdDSmc3WmljdDk3Mm9MTGE3RnlCdlJKcVJnT0RyaUp0UWFMeFE4bF9NQWc4WThHTmNxR2RqdVV6cktDaGJTM3VlYmV4Y2xGVy1YT2tYVlZ4M3ZDYlFFMVhrek1MYlBJSFZCWVFfb01WTVVRbWJ5V3YyN0tmeWJTcFY3WmYz?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 당정협의 발언하는 김민석 민주당 대표 - 데일리안
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 당정협의 발언하는 김민석 민주당 대표
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMilwJBVV95cUxOcHJsSUZ4SFhxUlRyWnNYT1dqUEM2clI1U0IybGpzVkswTl9vWWhhRUJZU0NvS0tSLWtUS1UtcGNfdXIwU19JcXVLMTBNMzFiajlNZzFvX3BVSUc3VWNkdlRmbkZ6Y3NjZmdnVW95ejM4WXlGZWkyVG9iWk1UUno4a3VmT21GWUltd1QtamtTcHlkbng4NC1nSDlQaTBUVUFteGFicFhPaVRNME1halVveUo3bE1jVjQ2MXl6bG1uRnBoa2NlS2xYbXJnWk9ScGhTU1RURFBocmVhS1VfYnRqNExBbFpLMHZaUzdxMVNtSDl2aE9OX0lCb0ZxRXVBTVQ1TUpPVnVWLUxadjlCbXZrMkdMS1BOczQ?oc=5)
+
+---
+

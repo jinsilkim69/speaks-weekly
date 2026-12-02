@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-02T04:01:14.887Z",
+  "lastCheckedAt": "2026-12-02T04:11:14.021Z",
   "seenPostIds": {
-    "0899b18ae6fea1f93b9691a0b5995b4414f125cf9af3bf4c9e9f9bb8b8160cfb": {
-      "seenAt": "2026-11-29T11:31:14.255Z",
-      "title": "與 의원 152명, “하나 된 민주당으로” 공동성명…김민석·정청래는 불참 - www.dt.co.kr",
-      "targetName": "정청래"
-    },
-    "91c3c5d059a6039b5484ebe5c87712d441e13dac447fef9f9dcbadaa06330422": {
-      "seenAt": "2026-11-29T11:41:15.460Z",
-      "title": "한동훈, 법적 대응 카드 꺼내며 복당 시도…장동혁과 '정면 충돌' - 뉴시스",
-      "targetName": "한동훈"
-    },
-    "fe46e231ccd5e87ac9626abb23fe5f5ea67860b6f910139e228ef8a750858827": {
-      "seenAt": "2026-11-29T11:41:16.099Z",
-      "title": "Trump says SEC will mandate use of term 'super intelligence' - TradingView",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "74a71cd0aa74af0943b4f2c8f3e8161d6316e7c3b4f84dd36090aeaf9a7913eb": {
       "seenAt": "2026-11-29T11:51:14.893Z",
       "title": "김민석·정청래 빠진 단합 선언…재심이 고비 - SBS 뉴스",
@@ -2515,47 +2500,62 @@
       "seenAt": "2026-12-02T04:01:17.184Z",
       "title": "김민석, 조희대 겨낭해 \"부당한 재판 지연도 내란 지지 행동\" - MBC 뉴스",
       "targetName": "김민석"
+    },
+    "9ccf196e9d6a82911f2c76314b75661b076086472cd9e774d0adb4ccbd7299ce": {
+      "seenAt": "2026-12-02T04:11:15.098Z",
+      "title": "이준석 \"이재명, 자꾸 자기소개...취약한 자존감에 상실불안감\" - 펜앤마이크",
+      "targetName": "이준석"
+    },
+    "8c6754f64c7b85216a8044d40cf93810ac9ea368ccc072a9466f153373202b30": {
+      "seenAt": "2026-12-02T04:11:15.708Z",
+      "title": "US House approves bipartisan energy permitting bill, sending it to Trump - WHBL News",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "2232997f9a5185f11fa07ccc719b31eb136921bbb04f3f03346c84e52f5eab2f": {
+      "seenAt": "2026-12-02T04:11:16.334Z",
+      "title": "당정협의 발언하는 김민석 민주당 대표 - 데일리안",
+      "targetName": "김민석"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "9ccf196e9d6a82911f2c76314b75661b076086472cd9e774d0adb4ccbd7299ce",
-        "targetId": "lee_junseok",
-        "targetName": "이준석",
-        "targetTitle": "개혁신당 의원",
-        "title": "이준석 \"이재명, 자꾸 자기소개...취약한 자존감에 상실불안감\" - 펜앤마이크",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5fQjk4eDlndFFTbEFzZVRTOUx0T2J3Qm9CNEdaRzkwZ2VCMTdGS25OOUtjVXJSMm40LVJINGYtVXR3RzVDbFRoaGp6MzNPOXpLM2x2RFZzVnpYSloyYklPTkRXZk9wRXhkd01WdjVEQdIBb0FVX3lxTE5fQjk4eDlndFFTbEFzZVRTOUx0T2J3Qm9CNEdaRzkwZ2VCMTdGS25OOUtjVXJSMm40LVJINGYtVXR3RzVDbFRoaGp6MzNPOXpLM2x2RFZzVnpYSloyYklPTkRXZk9wRXhkd01WdjVEQQ?oc=5\" target=\"_blank\">이준석 \"이재명, 자꾸 자기소개...취약한 자존감에 상실불안감\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">펜앤마이크</font>",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5fQjk4eDlndFFTbEFzZVRTOUx0T2J3Qm9CNEdaRzkwZ2VCMTdGS25OOUtjVXJSMm40LVJINGYtVXR3RzVDbFRoaGp6MzNPOXpLM2x2RFZzVnpYSloyYklPTkRXZk9wRXhkd01WdjVEQdIBb0FVX3lxTE5fQjk4eDlndFFTbEFzZVRTOUx0T2J3Qm9CNEdaRzkwZ2VCMTdGS25OOUtjVXJSMm40LVJINGYtVXR3RzVDbFRoaGp6MzNPOXpLM2x2RFZzVnpYSloyYklPTkRXZk9wRXhkd01WdjVEQQ?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 02:39:48 GMT",
-        "source": "펜앤마이크",
-        "ageHours": 1.4
+        "id": "3122bc31df3a384e09bd88363bf15caf096bc9d67953928b44dce0658ffe50d7",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "[속보] ‘여야 대통령감’ 조국이 김민석 첫 추월…진보층 曺 25.5% 金 13.9% 정청래 13.6% - www.dt.co.kr",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE5JNWtGMmp5MlRNdzcyMWtubXpyMUtHenU0TURjcmUwZlBOazFZLXo4VW42cDdacDAxY0xTMHViTnhmWkJzMUVCTlB0TUVwdw?oc=5\" target=\"_blank\">[속보] ‘여야 대통령감’ 조국이 김민석 첫 추월…진보층 曺 25.5% 金 13.9% 정청래 13.6%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.dt.co.kr</font>",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5JNWtGMmp5MlRNdzcyMWtubXpyMUtHenU0TURjcmUwZlBOazFZLXo4VW42cDdacDAxY0xTMHViTnhmWkJzMUVCTlB0TUVwdw?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 03:12:44 GMT",
+        "source": "www.dt.co.kr",
+        "ageHours": 1
       },
       "delivered": [],
       "archived": false
     },
     {
       "post": {
-        "id": "8c6754f64c7b85216a8044d40cf93810ac9ea368ccc072a9466f153373202b30",
+        "id": "021ef3bdf39651b51e6cf95e130e97652a3f286b2af0b84fa30b10286f6e5f75",
         "targetId": "donald_trump",
         "targetName": "도널드 트럼프 (Donald Trump)",
         "targetTitle": "미국 대통령",
-        "title": "US House approves bipartisan energy permitting bill, sending it to Trump - WHBL News",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPYWJUMUtacW5jYWkzb193NXVPUWFTOWJMUzRNSEdDSmc3WmljdDk3Mm9MTGE3RnlCdlJKcVJnT0RyaUp0UWFMeFE4bF9NQWc4WThHTmNxR2RqdVV6cktDaGJTM3VlYmV4Y2xGVy1YT2tYVlZ4M3ZDYlFFMVhrek1MYlBJSFZCWVFfb01WTVVRbWJ5V3YyN0tmeWJTcFY3WmYz?oc=5\" target=\"_blank\">US House approves bipartisan energy permitting bill, sending it to Trump</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WHBL News</font>",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYWJUMUtacW5jYWkzb193NXVPUWFTOWJMUzRNSEdDSmc3WmljdDk3Mm9MTGE3RnlCdlJKcVJnT0RyaUp0UWFMeFE4bF9NQWc4WThHTmNxR2RqdVV6cktDaGJTM3VlYmV4Y2xGVy1YT2tYVlZ4M3ZDYlFFMVhrek1MYlBJSFZCWVFfb01WTVVRbWJ5V3YyN0tmeWJTcFY3WmYz?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 21:57:38 GMT",
-        "source": "WHBL News",
-        "ageHours": 6.1
+        "title": "US House approves bipartisan energy permitting bill, sending it to Trump - WTVB",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNWjlqTXp4T2xJVk00bnRDZU0tTDJkZjl6Ym5GeUxmenpLSkVmdFJhWXNqY1JDaXlUOTNOUDZXRGdVWDNnYzU1cHZOQmVORnpoUXVEdV9WWlRzQV9pcVhmZmFHQWJTVVlERU5XS2l0WGd1LURhREZtRFBpX2s2RUQ3Y1pPRHJycHppWm5GemdCTGpMVTVTc2RKV29SVFNFRENtU05F?oc=5\" target=\"_blank\">US House approves bipartisan energy permitting bill, sending it to Trump</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WTVB</font>",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWjlqTXp4T2xJVk00bnRDZU0tTDJkZjl6Ym5GeUxmenpLSkVmdFJhWXNqY1JDaXlUOTNOUDZXRGdVWDNnYzU1cHZOQmVORnpoUXVEdV9WWlRzQV9pcVhmZmFHQWJTVVlERU5XS2l0WGd1LURhREZtRFBpX2s2RUQ3Y1pPRHJycHppWm5GemdCTGpMVTVTc2RKV29SVFNFRENtU05F?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 21:57:37 GMT",
+        "source": "WTVB",
+        "ageHours": 6.2
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "0780f25fe28c42743da75c49deef07ea32c3434cb8654c32cfce784b145cad92",
-    "title": "김민석, 조희대 겨낭해 \"부당한 재판 지연도 내란 지지 행동\" - MBC 뉴스",
+    "postId": "2232997f9a5185f11fa07ccc719b31eb136921bbb04f3f03346c84e52f5eab2f",
+    "title": "당정협의 발언하는 김민석 민주당 대표 - 데일리안",
     "bot": "jongsuk_pol_bot",
-    "runId": "46806775158",
-    "sentAt": "2026-12-02T04:01:16.873Z"
+    "runId": "46808005250",
+    "sentAt": "2026-12-02T04:11:16.021Z"
   }
 }
