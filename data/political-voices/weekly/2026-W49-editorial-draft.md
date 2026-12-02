@@ -7437,3 +7437,29 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** "Don't Let The Dummies Fool You," Trump Rips Tariff Critics After EU Lawmaker Calls New 20% Tariff "Absurd" - 24/7 Wall St.
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] "Don't Let The Dummies Fool You," Trump Rips Tariff Critics After EU Lawmaker Calls New 20% Tariff "Absurd"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPV2dONmE0T3BDOVVWRExVckhRZUFxdG4yTmtCenFWaWhRRjE1LUVaZHZpNVUzd2RsYklGVUZfVnNKdDJzTHVORHpmTmtVaEF0NkVBUjFCalMyNE1ra1dBNDBrZ0VaU0VBQ1lSUW9HMnFPVzJjdTZpWEFWWnJLc3VlTFM4Wjg0M1l0VE55ekx4ck1ObmZnUVp6UFVKaEdCVjlNa1lXa1BPS3F2VFpkUkYwZXM4OUg0VEpfcnB1VEh1TndiN3dqVWZzWVdWU3NTTnJtZkI4bm1WUkFXXzNl?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump defends tariffs, says ‘mere mention’ helped settle five wars - Free Press Kashmir
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump defends tariffs, says ‘mere mention’ helped settle five wars
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMirgFBVV95cUxNaHltQkhVNU9FaENvUmh4aGlDMFJWVGJLcXVSdnNldVlTZktEQW9NdlFEdWVJemhycEJ3MWlsR3NNWGc2SXdkelRHS3JfdlJsUjdLX2x5dnlvdVJaOUJOTGFIbnVqZXZvdjFkMS1VbVpiS1BJTHlLcTZyTURKejNHWEZxRzA5YUltNEVDNF8zUlM0N0xPbkU4d29Bd2hXVERHcTdqRFZtVHJqU1RWalHSAa4BQVVfeXFMTWh5bUJIVTVPRWhDb1JoeGhpQzBSVlRiS3F1UnZzZXVZU2ZLREFvTXZRRHVlSXpocnBCdzFpbEdzTVhnNkl3ZHpUR0tyX3ZSbFI3S19seXZ5b3VSWjlCTkxhSG51amV2b3YxZDEtVW1aYktQSUx5S3E2ck1ESnozR1hGcUcwOWFJbTRFQzRfM1JTNDdMT25FOHdvQXdoV1RER3E3akRWbVRyalNUVmpR?oc=5)
+
+---
+
