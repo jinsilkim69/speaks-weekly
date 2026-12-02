@@ -6085,3 +6085,29 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 “권력 얻거나 잃을 때 극단 행태 보이는 사람들 안타깝다” - 스페셜타임스
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 “권력 얻거나 잃을 때 극단 행태 보이는 사람들 안타깝다”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMic0FVX3lxTE11TUdoREJnLWhpaGRFQkNBeVphRUdjYTlPZ09haWh2NjFLZzVPRVhTWGRqZHB0OVJrajZLLUhuQVBNNl8tc3dwdG91QnFQaFFHUmdpM1FONDFpdUlueU5JRWlXUUpQV0JENHNuOWlrVXpzTlE?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** “한동훈, 전대 출마 뜻 있어···복당하면 관망파 60~70명 동참할 것” - 주간경향
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] “한동훈, 전대 출마 뜻 있어···복당하면 관망파 60~70명 동참할 것”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YOE1YSE5Ra0ZvYk9oV2wwV2FvdXluRE44cDR1ZzRMT19sX2lWQVIxX0VpNENPeFdJdVZxYXEyOFJvVGQ1R3poWDBmNERqRl9oVlBIWWQzVWhhX05RSEE?oc=5)
+
+---
+
