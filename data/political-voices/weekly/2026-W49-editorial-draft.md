@@ -7177,3 +7177,29 @@
 
 ---
 
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** [지역현안] 송영길, 중고차 수출진흥법 연내 통과 총력 … 수출단지 이전 힘 싣는다 - 인천뉴스
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길, 중고차 수출진흥법 연내 통과 총력 … 수출단지 이전 힘 싣는다
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE5ETUU0ZEZPM2w5YVA0czBCN2hSX254NkdyZkE5OU5qLTA5U19hVklzT09OYVVPNGV0aXVxTXJiX2dPWWhQeVEtT2N4aDU5N3R5ZFpnbGRNSXRVRWRTVkxtRnBxei1iYlhpMkFSYmRrSQ?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Manic Trump, 80, Explodes at ‘Dummies’ in Bonkers Late-Night Truth Social Tariff Tirade - The Daily Beast
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Manic Trump, 80, Explodes at ‘Dummies’ in Bonkers Late-Night Truth Social Tariff Tirade
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiswFBVV95cUxQY1BrMGo5WkNOcTBKSDdTbDFLd05RMlRqMkFYbjg1dlhCNzJZYXVFcVBzaUZvZkFnRTFEOERiNDBrdVNNTVkwd3lNd2h5a2dWd1k1aVcwTndRclpTVmh3eF9sRnFKUmd3cTFvemY4ODFIek54VXhjVVpmZUJteVRjRllRYTR5RHFIRllxMTZTQ09ncFlzRi1pX0NUOUh6eE55N1E4bVJrZXUwMnhMT3RuRjg5SQ?oc=5)
+
+---
+

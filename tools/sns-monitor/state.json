@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-02T09:31:16.036Z",
+  "lastCheckedAt": "2026-12-02T09:41:23.620Z",
   "seenPostIds": {
-    "b5a4025640ee0a53421aad645a6a3035ee5cc2e2a108156fc969cec167cfa957": {
-      "seenAt": "2026-11-30T00:01:16.979Z",
-      "title": "안철수, 한동훈에 “왜 당원게시판 피해자인 당과 싸우며 대여투쟁 발목 잡나” - 경향신문",
-      "targetName": "한동훈"
-    },
-    "ca23e9c7239e16c670141c81e7089a83115f06b575a480a3820ef1c625f7b671": {
-      "seenAt": "2026-11-30T00:01:17.732Z",
-      "title": "안철수 “한동훈, ‘당게 명의 도용자’ 먼저 고소하라” - 헤럴드경제",
-      "targetName": "한동훈"
-    },
-    "d7a3dbffa983d0c98dcd5dafd8c542552d7b729b3370c0792736f91474229892": {
-      "seenAt": "2026-11-30T00:11:17.959Z",
-      "title": "이재명 대통령 국정 지지율 36.3%…3주 만에 하락 - 세계뉴스통신",
-      "targetName": "이재명"
-    },
     "dfcef83553bebf932f2d885fe4865660936f88eb7caa3c05d8059b1433facfed": {
       "seenAt": "2026-11-30T00:11:18.554Z",
       "title": "김민석 사퇴요구 집회… 경향 “이 지경까지 온 데는 김 대표 책임 가장 커” - 미디어오늘",
@@ -2515,14 +2500,24 @@
       "seenAt": "2026-12-02T09:31:18.564Z",
       "title": "[속보] 이준석, 李 `권력에 광인 행태` 언급에 `왜 자꾸 자기소개를?` - 매일신문",
       "targetName": "이준석"
+    },
+    "623009668c7acf3660e33692aeab7cc26ca1da14cdfb6920ee8ec3b5fcd18381": {
+      "seenAt": "2026-12-02T09:41:25.063Z",
+      "title": "[지역현안] 송영길, 중고차 수출진흥법 연내 통과 총력 … 수출단지 이전 힘 싣는다 - 인천뉴스",
+      "targetName": "송영길"
+    },
+    "bdcb581e440fbda860de34ba902401a5b34a44777cf866ba35ba3c9767a33b24": {
+      "seenAt": "2026-12-02T09:41:25.664Z",
+      "title": "Manic Trump, 80, Explodes at ‘Dummies’ in Bonkers Late-Night Truth Social Tariff Tirade - The Daily Beast",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "101a576fbbe69d3daf48abb72911155f60a5da23ececaabdb5c40bb9f1be3117",
-    "title": "[속보] 이준석, 李 `권력에 광인 행태` 언급에 `왜 자꾸 자기소개를?` - 매일신문",
+    "postId": "bdcb581e440fbda860de34ba902401a5b34a44777cf866ba35ba3c9767a33b24",
+    "title": "Manic Trump, 80, Explodes at ‘Dummies’ in Bonkers Late-Night Truth Social Tariff Tirade - The Daily Beast",
     "bot": "jongsuk_pol_bot",
-    "runId": "46851775942",
-    "sentAt": "2026-12-02T09:31:18.228Z"
+    "runId": "46853451136",
+    "sentAt": "2026-12-02T09:41:25.345Z"
   }
 }
