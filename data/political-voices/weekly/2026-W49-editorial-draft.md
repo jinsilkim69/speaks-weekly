@@ -7307,3 +7307,29 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** [전격시사] 신장식 조국혁신당 대표 - “국힘 ‘윤 어게인’ 주류화 심각, 제도권 극우 세력 막을 것…‘탄핵 반대’ 법관대표들, 고발할 것” 조국혁신당 “자강 필요”, 왜? - KBS 뉴스
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 신장식 조국혁신당 대표
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE90Z3pIVHBJQ2FHNWFxQm16dXVNS2FCbTc4bzVhLWd1cVFhWlVIa3ZURU41cDFna0JIRFE4R1hCR0ZFSm5hd0FDNmFDdV9DWDBKemZYaDJteHNZeTQ?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** 'Absolute chaos': Gunman charges White House correspondents' dinner checkpoint with Trump inside - ABC News - Breaking News, Latest News and Videos
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 'Absolute chaos': Gunman charges White House correspondents' dinner checkpoint with Trump inside
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMipAFBVV95cUxOUks2eExJOEQyVGlUR2s2cVJZa0dxUDFLOWk4dVRCUjBvejNmczhKelRCRDNEbmswTDR3ZkZjV096clhDclRyNmQtU2t2SFd5Njctb1R2QVlJa3hJTk52TVR6bjFyVS12aWdicGRaYkVubk9OOUVQUzZtQ0lDb0JmRm9qeWJINktSNjRxdmZZalZzWWd2VWtEUzU0dDNJdzBBM25mYQ?oc=5)
+
+---
+
