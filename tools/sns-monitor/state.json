@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-02T08:31:15.355Z",
+  "lastCheckedAt": "2026-12-02T08:41:15.486Z",
   "seenPostIds": {
-    "d862947e8e4c6f50a3eeb017d0f48db9e7c7b77b55ba8b46d105c9c0a0723776": {
-      "seenAt": "2026-11-29T22:01:15.601Z",
-      "title": "이준석 “삼전닉스 흔들리는데 李대통령, 자국의 핵심산업을 저주” - 문화일보",
-      "targetName": "이준석"
-    },
-    "05b93c1a2723747807cf4d0d2565ba91766bc2ced772dcda170928a759bb3b78": {
-      "seenAt": "2026-11-29T22:11:15.513Z",
-      "title": "장동혁, 연일 '거친 입'…\"이재명은 주인 무는 종, 탄핵해야\" - 프레시안",
-      "targetName": "이재명"
-    },
-    "27bde76b47474588af94bb3488e3f128c0276fba93d486a640c02646914092a1": {
-      "seenAt": "2026-11-29T22:11:16.166Z",
-      "title": "판사 장동혁 vs 검사 한동훈 ‘법정 충돌’ 초읽기…윤상현 “정치로 풀어야” - 채널A",
-      "targetName": "한동훈"
-    },
     "38ee1c1b7045377871eb62d8f2d15e72668144746433f5c2f309ef25374312da": {
       "seenAt": "2026-11-29T22:31:14.369Z",
       "title": "김민석·정청래 빠진 단합 선언…재심이 고비 - SBS 뉴스",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-02T08:31:18.309Z",
       "title": "송영길 \"정청래, 정체성 불분명…조국혁신당 좋으면 가시라\" - 아이뉴스24",
       "targetName": "정청래"
+    },
+    "cf7e90d63696257448b9d3156f2a970b8f92837a3f33a81264ace2e9503a3ea6": {
+      "seenAt": "2026-12-02T08:41:16.674Z",
+      "title": "송영길 \"광주 군공항 이전 합의, 호남 반도체 시대 첫걸음…후속 약속 이행\" - 뉴스핌",
+      "targetName": "송영길"
+    },
+    "ca024f94b7983dd25ffaea1014f730a0529e0e6b0fe5ad65afcdd39f98c82613": {
+      "seenAt": "2026-12-02T08:41:17.346Z",
+      "title": "천하람 \"반도체 샴페인에 취한 825조 '주취 예산'…청구서는 미래세대에\" - 뉴스핌",
+      "targetName": "천하람"
+    },
+    "7d561bc37d6f9584c62f9667c4b9355729d83d2d6a96cc2b4ede4dd054f069db": {
+      "seenAt": "2026-12-02T08:41:18.004Z",
+      "title": "Trump Media is in serious trouble: bizarre business strategies have led to losses. - ForumDaily",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "cf7e90d63696257448b9d3156f2a970b8f92837a3f33a81264ace2e9503a3ea6",
-        "targetId": "song_younggil",
-        "targetName": "송영길",
-        "targetTitle": "소나무당 대표",
-        "title": "송영길 \"광주 군공항 이전 합의, 호남 반도체 시대 첫걸음…후속 약속 이행\" - 뉴스핌",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wandvQUlUZ2EyMkw0NWVzVklsNHNWNmVZdW5OMXdYQWdVd2hFcXEzdG5aUU80TnRkQkk0NUZFNU9lbmN6bkJ1SWR0NTR4UURYYmFEekV0YnAyeF9G?oc=5\" target=\"_blank\">송영길 \"광주 군공항 이전 합의, 호남 반도체 시대 첫걸음…후속 약속 이행\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스핌</font>",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wandvQUlUZ2EyMkw0NWVzVklsNHNWNmVZdW5OMXdYQWdVd2hFcXEzdG5aUU80TnRkQkk0NUZFNU9lbmN6bkJ1SWR0NTR4UURYYmFEekV0YnAyeF9G?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 08:18:00 GMT",
-        "source": "뉴스핌",
-        "ageHours": 0.1
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "ca024f94b7983dd25ffaea1014f730a0529e0e6b0fe5ad65afcdd39f98c82613",
-        "targetId": "cheon_haram",
-        "targetName": "천하람",
-        "targetTitle": "개혁신당 원내대표",
-        "title": "천하람 \"반도체 샴페인에 취한 825조 '주취 예산'…청구서는 미래세대에\" - 뉴스핌",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oWENtcTJmYjlpYmM3b3NTSlpKZG1ScFdKUFRWTzFPdjU0OUlpUVJ5MmtwSlF0c1VrT0pTdVhBbkl6b3M4MFpYWlZrZkotbmNLcHpBT0c2SEpiT2xH?oc=5\" target=\"_blank\">천하람 \"반도체 샴페인에 취한 825조 '주취 예산'…청구서는 미래세대에\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스핌</font>",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oWENtcTJmYjlpYmM3b3NTSlpKZG1ScFdKUFRWTzFPdjU0OUlpUVJ5MmtwSlF0c1VrT0pTdVhBbkl6b3M4MFpYWlZrZkotbmNLcHpBT0c2SEpiT2xH?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 08:12:00 GMT",
-        "source": "뉴스핌",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "7d561bc37d6f9584c62f9667c4b9355729d83d2d6a96cc2b4ede4dd054f069db",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Trump Media is in serious trouble: bizarre business strategies have led to losses. - ForumDaily",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5XVElTX0NoZXZNM1RadElCV0pLbUQ5WTdfZmRIcDY0WllsREhjZDZCTFNhTUZ3amZSNDhLdVV0XzFmU2VOd29fLW9ORDZkRzR6UVRQTFh6UjQwbnR2NXNTeUNLVUNaUS0yMnVSdnFGZjVXcGxNS3c?oc=5\" target=\"_blank\">Trump Media is in serious trouble: bizarre business strategies have led to losses.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ForumDaily</font>",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XVElTX0NoZXZNM1RadElCV0pLbUQ5WTdfZmRIcDY0WllsREhjZDZCTFNhTUZ3amZSNDhLdVV0XzFmU2VOd29fLW9ORDZkRzR6UVRQTFh6UjQwbnR2NXNTeUNLVUNaUS0yMnVSdnFGZjVXcGxNS3c?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 22:17:26 GMT",
-        "source": "ForumDaily",
-        "ageHours": 10.1
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "0b5afa157040b228d76ab5a89b5cd7cf0eaeb11eb3368dac25519b678da68dd0",
@@ -2613,13 +2565,45 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "2c9c579ef4d1338b71c1631e5c66f7fca7e357c4edd9bdcde0e60b0c66b08cf4",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "이재명 대통령, “집값 띄우기 대한 과태료 3000만 원은 너무 적어” - 국제신문",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbGJZVlhqYVFzUkg0cHUxd2czbDhZOEJLbmNwZXNoN0RmNnZteVFqOVRCOHY4WVhJVXFqbXV6TDJsUF85Mk1FZTNpUENBUU1Td041TDVjeUVFeThVLXB4dW5VUm9NM0FJMVY4VUpDYjVmRHA1aHQ5ZGdYRkRfZ3d4WE5iS2wzWTFUeXBN?oc=5\" target=\"_blank\">이재명 대통령, “집값 띄우기 대한 과태료 3000만 원은 너무 적어”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">국제신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbGJZVlhqYVFzUkg0cHUxd2czbDhZOEJLbmNwZXNoN0RmNnZteVFqOVRCOHY4WVhJVXFqbXV6TDJsUF85Mk1FZTNpUENBUU1Td041TDVjeUVFeThVLXB4dW5VUm9NM0FJMVY4VUpDYjVmRHA1aHQ5ZGdYRkRfZ3d4WE5iS2wzWTFUeXBN?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 07:43:00 GMT",
+        "source": "국제신문",
+        "ageHours": 1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "0f8bbda1d2f6336b65493973a13dce900532041c0aa9fb0d647694d179bd0975",
+        "targetId": "lee_junseok",
+        "targetName": "이준석",
+        "targetTitle": "개혁신당 의원",
+        "title": "李 대통령 “권력 앞 극단적 행태” 지적에…이준석 “자기소개하나” - www.dt.co.kr",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ra2w5Q2hsSllBY01CZ05WdGtQSGtaaHVhRUxlQndBSzNLMUpDSFluM2VHaG1TS1FiX0llTHk1ZnFCZE9Ja1JvbWJfT3Z3dw?oc=5\" target=\"_blank\">李 대통령 “권력 앞 극단적 행태” 지적에…이준석 “자기소개하나”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.dt.co.kr</font>",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ra2w5Q2hsSllBY01CZ05WdGtQSGtaaHVhRUxlQndBSzNLMUpDSFluM2VHaG1TS1FiX0llTHk1ZnFCZE9Ja1JvbWJfT3Z3dw?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 05:47:53 GMT",
+        "source": "www.dt.co.kr",
+        "ageHours": 2.9
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "231522f09530a1145fc74dbe3c5cf149970582d18c9117529e639d8a613b0168",
-    "title": "송영길 \"정청래, 정체성 불분명…조국혁신당 좋으면 가시라\" - 아이뉴스24",
+    "postId": "7d561bc37d6f9584c62f9667c4b9355729d83d2d6a96cc2b4ede4dd054f069db",
+    "title": "Trump Media is in serious trouble: bizarre business strategies have led to losses. - ForumDaily",
     "bot": "jongsuk_pol_bot",
-    "runId": "46841994357",
-    "sentAt": "2026-12-02T08:31:17.911Z"
+    "runId": "46843553582",
+    "sentAt": "2026-12-02T08:41:17.667Z"
   }
 }

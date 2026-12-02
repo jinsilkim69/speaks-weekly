@@ -6943,3 +6943,42 @@
 
 ---
 
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길 "광주 군공항 이전 합의, 호남 반도체 시대 첫걸음…후속 약속 이행" - 뉴스핌
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 "광주 군공항 이전 합의, 호남 반도체 시대 첫걸음…후속 약속 이행"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wandvQUlUZ2EyMkw0NWVzVklsNHNWNmVZdW5OMXdYQWdVd2hFcXEzdG5aUU80TnRkQkk0NUZFNU9lbmN6bkJ1SWR0NTR4UURYYmFEekV0YnAyeF9G?oc=5)
+
+---
+
+## [검색 후보] 천하람 (직함 확인 필요)
+**기사 제목:** 천하람 "반도체 샴페인에 취한 825조 '주취 예산'…청구서는 미래세대에" - 뉴스핌
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 천하람 "반도체 샴페인에 취한 825조 '주취 예산'…청구서는 미래세대에"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oWENtcTJmYjlpYmM3b3NTSlpKZG1ScFdKUFRWTzFPdjU0OUlpUVJ5MmtwSlF0c1VrT0pTdVhBbkl6b3M4MFpYWlZrZkotbmNLcHpBT0c2SEpiT2xH?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump Media is in serious trouble: bizarre business strategies have led to losses. - ForumDaily
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump Media is in serious trouble: bizarre business strategies have led to losses.
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidkFVX3lxTE5XVElTX0NoZXZNM1RadElCV0pLbUQ5WTdfZmRIcDY0WllsREhjZDZCTFNhTUZ3amZSNDhLdVV0XzFmU2VOd29fLW9ORDZkRzR6UVRQTFh6UjQwbnR2NXNTeUNLVUNaUS0yMnVSdnFGZjVXcGxNS3c?oc=5)
+
+---
+
