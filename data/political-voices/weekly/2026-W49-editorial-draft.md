@@ -7242,3 +7242,29 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령, 유시민 ‘권력 중독’ 비판에 맞불 - 시사위크
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령, 유시민 ‘권력 중독’ 비판에 맞불
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE9JM3Y3cHQ0d0tsRnBYRHo0OUVZajlnZ2RRRzhPS0JXM1hEVUoybERtUWdsTE1FN0RWOGNHb21pbzgzSmZGTWt6dDFSSTI1Ry1UYTVRdG51TkxfblA5MGlRSDdkRTBwQkp5OVFB0gFvQVVfeXFMTjVUV3dCeUFwNXhJT2EydEtaZ0dRYUE4aXZxUXFvYmpweTRjZXNCZFViMzF5bW9nMHFoNWFxeUx6dmZNRGpTSjBaLUplZklrdDVyZk5KV3o5UFZhbVAzZV96SkNYQXlXT0RxLVVoY1Q0?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** [심층분석]한동훈 가처분은 명백한 ‘자충수’...인용돼도 당게논란 ‘급부상 불가피’ - 더퍼블릭
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 가처분은 명백한 ‘자충수’...인용돼도 당게논란 ‘급부상 불가피’
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE9fQ0ZQSE9jVWFtUnpqMVRqX2Y0dzBMMVNrSFdEU0p1a0VVYXNxTFF1R3Ftczd4aHloMUhYLWVYQUNWZXVXY1E3cXcxZ25UTjFOUVBlNWxxam9mZjRURUVOSmwtOTZXYnlDSURUNEhBZ9IBb0FVX3lxTE9fQ0ZQSE9jVWFtUnpqMVRqX2Y0dzBMMVNrSFdEU0p1a0VVYXNxTFF1R3Ftczd4aHloMUhYLWVYQUNWZXVXY1E3cXcxZ25UTjFOUVBlNWxxam9mZjRURUVOSmwtOTZXYnlDSURUNEhBZw?oc=5)
+
+---
+
