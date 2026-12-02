@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-02T06:31:17.960Z",
+  "lastCheckedAt": "2026-12-02T06:41:15.407Z",
   "seenPostIds": {
-    "62087005b590dbedfdec539075c1d4a1ec51417f59b81824925a6dce1874abed": {
-      "seenAt": "2026-11-29T15:01:14.994Z",
-      "title": "친청계 당원들도 “김민석 사퇴” 집회…친명과 전면전 치닫나 - 경향신문",
-      "targetName": "김민석"
-    },
     "0bf593607669fe99ff53609cfc4737a694638cf66b1e65ba967d90417953faba": {
       "seenAt": "2026-11-29T15:01:15.770Z",
       "title": "Trump condemned over ‘gutter racism’ in shocking Truth Social post - Indy100",
@@ -2505,14 +2500,110 @@
       "seenAt": "2026-12-02T06:31:19.542Z",
       "title": "여전히 출구 안 보이는 ‘명청대전’…김민석 민주당 대표 험난한 12월 - 일요신문",
       "targetName": "김민석"
+    },
+    "a347ca13ca3c9d5f6f8403782779bf3740bb0a47056a5e6f4849dde316a58744": {
+      "seenAt": "2026-12-02T06:41:16.743Z",
+      "title": "한동훈, '국힘 제명' 징계 불복…무효 소송·효력정지 가처분 신청 - 뉴시스",
+      "targetName": "한동훈"
+    },
+    "2e7771cb9e2f8b08700c936f04e4bffd77fc1843214babaa414e73565e16d1d7": {
+      "seenAt": "2026-12-02T06:41:17.482Z",
+      "title": "한동훈, 서울남부지법에 제명무효확인 소송·효력정지 가처분 신청 - 매일신문",
+      "targetName": "한동훈"
+    },
+    "9fc01500ee8392f8d02394184c2dc8a820a5690bb995bfa914b9ff99cb45a169": {
+      "seenAt": "2026-12-02T06:41:18.227Z",
+      "title": "한동훈, 국민의힘 제명 무효 소송…효력정지 가처분도 신청 - 전자신문",
+      "targetName": "한동훈"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "39e811031a02ef1ee532b441d1feca211c1dddd1edfcbe1ef23abec46cf08bd5",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "김성회 “한동훈·친한계 반란 실패”…의총 이후 창당·연대 카드도 ‘난관’ - 더퍼블릭",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE5nYmZlLWUxVnZOdktMenR6R191RjA5b1J1Vl9tdWRqYk85Z0R6U1hKNlRNQVdBRE15ejJlcEdHNmJNdXd4QXdKWnNtcWZtbVR6NHhMRTBjWXRrRFdyWW9yemsydks0THhwUzBF0gFvQVVfeXFMTWNWNW1wTE5aa216NDBEZk1HbjQ3eXp3eTZaUlBqUS1admVDQlI0NzhKUGN1QWxsOUpuU2I2VGJLQ0hUS041akEzR1g3N0libmtqU29iblhEMFdoUkFEYWRacndNbDMwdlZhV0xtUHZF?oc=5\" target=\"_blank\">김성회 “한동훈·친한계 반란 실패”…의총 이후 창당·연대 카드도 ‘난관’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">더퍼블릭</font>",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nYmZlLWUxVnZOdktMenR6R191RjA5b1J1Vl9tdWRqYk85Z0R6U1hKNlRNQVdBRE15ejJlcEdHNmJNdXd4QXdKWnNtcWZtbVR6NHhMRTBjWXRrRFdyWW9yemsydks0THhwUzBF0gFvQVVfeXFMTWNWNW1wTE5aa216NDBEZk1HbjQ3eXp3eTZaUlBqUS1admVDQlI0NzhKUGN1QWxsOUpuU2I2VGJLQ0hUS041akEzR1g3N0libmtqU29iblhEMFdoUkFEYWRacndNbDMwdlZhV0xtUHZF?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 06:18:01 GMT",
+        "source": "더퍼블릭",
+        "ageHours": 0.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "809d373dfbdd477646b553ca19aa1d0bce548e24151ffff50427df9afe74535b",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "\"절차, 내용 모두 잘못\"…한동훈, 마침내 제명무효소송·효력정지 가처분 신청 - 데일리안",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMimAJBVV95cUxQQ3hDWUh3ZWtsTmxCVlh3bUt2eU9DSWlHUWJjakFZOUp0dEFPNkRJekYxaVBySUhLWUg3S0VSSVVnNzFHQzIzS05rc3pNVGpQY3BZRXl4TEctNG1NcUpOT2g5SnQtRlpnZlNveU1WNkEwVTlNdUV3R2p2UUMxckxQYWRVZl9pMzlEemc5dmlyN0ZwYWI2TU5zcWlfRzdDMFNZcldtOFNsQXliQTFXOUlVcEhTcW9meUdLWTcta0VWM1RQd3FMczFDVEhHWGNzOVh4QXplbGUxMGxKdGp2MklkWXlPX3cydHRHbjlkbThjaDFiZFN6Qko0MkhQY2J0bnQ0X0ZMaTJESENuUklZemNUYjIza1pLY25s?oc=5\" target=\"_blank\">\"절차, 내용 모두 잘못\"…한동훈, 마침내 제명무효소송·효력정지 가처분 신청</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">데일리안</font>",
+        "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQQ3hDWUh3ZWtsTmxCVlh3bUt2eU9DSWlHUWJjakFZOUp0dEFPNkRJekYxaVBySUhLWUg3S0VSSVVnNzFHQzIzS05rc3pNVGpQY3BZRXl4TEctNG1NcUpOT2g5SnQtRlpnZlNveU1WNkEwVTlNdUV3R2p2UUMxckxQYWRVZl9pMzlEemc5dmlyN0ZwYWI2TU5zcWlfRzdDMFNZcldtOFNsQXliQTFXOUlVcEhTcW9meUdLWTcta0VWM1RQd3FMczFDVEhHWGNzOVh4QXplbGUxMGxKdGp2MklkWXlPX3cydHRHbjlkbThjaDFiZFN6Qko0MkhQY2J0bnQ0X0ZMaTJESENuUklZemNUYjIza1pLY25s?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 06:23:00 GMT",
+        "source": "데일리안",
+        "ageHours": 0.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "666f9c0220ace64ca736f51ba1cfc4183ee57823bade75eecdda17790d3ba42b",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈, '제명 무효' 소송·가처분 신청…\"절차·내용 모두 잘못\" - 뉴스1",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CQzBBVW0wQWJGMUFSenAxcVdORFJMeU9UbXh2UloxY28tdlI2WjNMbFFlUlFNUEdBdlhfeG1mejJaZEh6b3ZUclVxYTNtcjVYSnNReGhEdHplZw?oc=5\" target=\"_blank\">한동훈, '제명 무효' 소송·가처분 신청…\"절차·내용 모두 잘못\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스1</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CQzBBVW0wQWJGMUFSenAxcVdORFJMeU9UbXh2UloxY28tdlI2WjNMbFFlUlFNUEdBdlhfeG1mejJaZEh6b3ZUclVxYTNtcjVYSnNReGhEdHplZw?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 06:22:36 GMT",
+        "source": "뉴스1",
+        "ageHours": 0.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "675b1885ca9ddef26cc371fd2b06c37002fd69d249f02b19df8c638645a2b847",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "[속보] 한동훈, 제명 무효 소송·효력정지 가처분 신청 - 뉴데일리",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFBBTjhWMDUxcWczRmFzUnAtcy0yaEZVRmxsam1ubzF2THRLYkt6Sk4zeEViOUhkdWVRYk5mOEdJTlVfYUtHQU10d0hvWVpIWFNHMUhZQWlMSjE4VFQyc1pRVWdlOW5MZzViVFRYRkhHajAwV2EwV3R6cktpSdIBgAFBVV95cUxPZldYdDZsUHFmU2x5bWtRUFJ2d2Nod3pTWHFzTm9LeWxMR2pHdDZ6WXkzTW04TmhqUFllekNwaWQzWVN1UmJUZGNKNDhQRV8wNl96TlhIQjZMTEtpRlZERERaOXhFMUpramp1NFM2QjhLeEZ2ZXhEMW5SM2tPQ0VfRg?oc=5\" target=\"_blank\">[속보] 한동훈, 제명 무효 소송·효력정지 가처분 신청</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴데일리</font>",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBTjhWMDUxcWczRmFzUnAtcy0yaEZVRmxsam1ubzF2THRLYkt6Sk4zeEViOUhkdWVRYk5mOEdJTlVfYUtHQU10d0hvWVpIWFNHMUhZQWlMSjE4VFQyc1pRVWdlOW5MZzViVFRYRkhHajAwV2EwV3R6cktpSdIBgAFBVV95cUxPZldYdDZsUHFmU2x5bWtRUFJ2d2Nod3pTWHFzTm9LeWxMR2pHdDZ6WXkzTW04TmhqUFllekNwaWQzWVN1UmJUZGNKNDhQRV8wNl96TlhIQjZMTEtpRlZERERaOXhFMUpramp1NFM2QjhLeEZ2ZXhEMW5SM2tPQ0VfRg?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 05:45:00 GMT",
+        "source": "뉴데일리",
+        "ageHours": 0.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "2165680cd5c97b2bd581b5ca705d23e35151cfc3b141f89ff0183084320b6aff",
+        "targetId": "song_younggil",
+        "targetName": "송영길",
+        "targetTitle": "소나무당 대표",
+        "title": "송영길 \"정청래, 정체성 불분명…조국혁신당 좋으면 가시라\" - 아이뉴스24",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTFBXM2tyb21NeUg2ckNWZkZxNFNORUZwZElRYk5tWHh0eHFINHVSVFp2QVZjYldyT0tBaDItV2x0MVZGVXc4T3hSaXJYMA?oc=5\" target=\"_blank\">송영길 \"정청래, 정체성 불분명…조국혁신당 좋으면 가시라\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">아이뉴스24</font>",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBXM2tyb21NeUg2ckNWZkZxNFNORUZwZElRYk5tWHh0eHFINHVSVFp2QVZjYldyT0tBaDItV2x0MVZGVXc4T3hSaXJYMA?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 06:01:41 GMT",
+        "source": "아이뉴스24",
+        "ageHours": 0.7
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "a4c269dd90a3874d02807527b3b702e49f78d188ab36bb54161feb8bee269711",
-    "title": "여전히 출구 안 보이는 ‘명청대전’…김민석 민주당 대표 험난한 12월 - 일요신문",
+    "postId": "9fc01500ee8392f8d02394184c2dc8a820a5690bb995bfa914b9ff99cb45a169",
+    "title": "한동훈, 국민의힘 제명 무효 소송…효력정지 가처분도 신청 - 전자신문",
     "bot": "jongsuk_pol_bot",
-    "runId": "46825246388",
-    "sentAt": "2026-12-02T06:31:18.873Z"
+    "runId": "46826558004",
+    "sentAt": "2026-12-02T06:41:17.844Z"
   }
 }
