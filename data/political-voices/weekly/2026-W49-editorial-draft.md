@@ -7957,3 +7957,16 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래, 계엄 당시 국회 담장 넘는 영상 공개 - 뉴스프리존
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 계엄 당시 국회 담장 넘는 영상 공개
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMic0FVX3lxTE8wRngzcVBoTUtDV2x1SVV6Z1lZcDFJdWhPRC05cW1Qd2VwalhUYlhFTjdvbl9WcmMtWXRDN0UzY2c4V3U4ZGRUNWw1Y0VLNjZYOFdCOUMzU0swQVprWXVoSXY1bTRVN0txVnFKX3JSX3JrNUXSAXdBVV95cUxQdDRiSnJNSGY4VFZNZjUyUFl4TDNYUEdhTGhOYVpfaUQzRVRHUUlGR093WHBmbnBYRmJRUzV3WmlTb2tQV0M0Y1p2ZTk2czgxcTIyck9IbVUybzN5R1JtVElBRjJfajBnNzhqN1Mydm1nSXlXVEdLOA?oc=5)
+
+---
+

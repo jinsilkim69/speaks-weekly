@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-02T23:01:15.087Z",
+  "lastCheckedAt": "2026-12-02T23:11:18.519Z",
   "seenPostIds": {
-    "8491f3bbd2d41c5156b6ff810b5cc65106e31aa2ef572b74d08baa27d8beff59": {
-      "seenAt": "2026-11-30T04:51:24.099Z",
-      "title": "Trump says he is working on legislation to bring film, TV production back to US - Lexington Herald Leader",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "f5dccc8fa0d07b9d67ad2bd356f06c6355d53462111fb545ff0d14d7dcb82ebb": {
-      "seenAt": "2026-11-30T04:51:24.886Z",
-      "title": "김민석 \"초과세수로 국민배당·K-보너스 활용 등 검토해야\" - 연합뉴스",
-      "targetName": "김민석"
-    },
     "82f9da43d53761fd0997df41d203a7f0e36bd2f8eded382bf270d0a5d6bd25f3": {
       "seenAt": "2026-11-30T05:01:26.089Z",
       "title": "\"정청래 지지 후회 안해\" \"김민석 해당행위는 어떤 중징계냐\"…金 면전 들이받은 친청계 - 데일리안",
@@ -2510,14 +2500,19 @@
       "seenAt": "2026-12-02T23:01:17.085Z",
       "title": "Donald Trump Slams Decision to Rename John Wayne Airport - Variety",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "4fb947c8bb267340735137e84c533d7b438dd3f4ccd99055372d5e447db570c0": {
+      "seenAt": "2026-12-02T23:11:20.009Z",
+      "title": "정청래, 계엄 당시 국회 담장 넘는 영상 공개 - 뉴스프리존",
+      "targetName": "정청래"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "389e19d65203be0e3f61c7c79f450a58866ab5fc581da015293d993e3113c285",
-    "title": "Donald Trump Slams Decision to Rename John Wayne Airport - Variety",
+    "postId": "4fb947c8bb267340735137e84c533d7b438dd3f4ccd99055372d5e447db570c0",
+    "title": "정청래, 계엄 당시 국회 담장 넘는 영상 공개 - 뉴스프리존",
     "bot": "jongsuk_pol_bot",
-    "runId": "46990620154",
-    "sentAt": "2026-12-02T23:01:16.776Z"
+    "runId": "46992201156",
+    "sentAt": "2026-12-02T23:11:19.292Z"
   }
 }
