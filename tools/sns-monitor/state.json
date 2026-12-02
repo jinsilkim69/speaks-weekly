@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-02T01:01:15.855Z",
+  "lastCheckedAt": "2026-12-02T01:11:21.560Z",
   "seenPostIds": {
-    "452529519bae8692845856b4279860866ff18a4a265cfd03dbbda3c10f7476ec": {
-      "seenAt": "2026-11-29T09:31:16.135Z",
-      "title": "'조작제명 의혹' 법적대응 나서는 한동훈…당권파와 '전면전' 예고 - 연합뉴스",
-      "targetName": "한동훈"
-    },
     "ebb55d18fe027a169fadce6fc904b6ec0de8d8aeb7081ad3316cb560d2ac5936": {
       "seenAt": "2026-11-29T09:31:16.798Z",
       "title": "한동훈 \"제명 효력정지 가처분 신청…조작 숙청 바로잡겠다\" - 데일리메이커",
@@ -2505,14 +2500,24 @@
       "seenAt": "2026-12-02T01:01:17.258Z",
       "title": "신장식 \"조국혁신당, 당명 바꾼다…민주당과 합당 검토 안 해\" - 조세일보",
       "targetName": "신장식"
+    },
+    "2f2e64806005539716a950baf210a3fbc329ea983fb291e29feab91ceb04ff0d": {
+      "seenAt": "2026-12-02T01:11:23.960Z",
+      "title": "Trump Pauses 50% Tariffs on Canada as Trade Talks Advance – Keystone XL Back in Spotlight - EnergyNow.com",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "a0c186bd25a8a3a2ab42e874b31c18884545ab7211b864455b4ce52a73829a66": {
+      "seenAt": "2026-12-02T01:11:24.653Z",
+      "title": "Trump’s Obsession With Renaming AI - The Atlantic",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "7719e6eb781acea4854a76cd12d639510907dfe4ba92a8639f841aff142a4712",
-    "title": "신장식 \"조국혁신당, 당명 바꾼다…민주당과 합당 검토 안 해\" - 조세일보",
+    "postId": "a0c186bd25a8a3a2ab42e874b31c18884545ab7211b864455b4ce52a73829a66",
+    "title": "Trump’s Obsession With Renaming AI - The Atlantic",
     "bot": "jongsuk_pol_bot",
-    "runId": "46783751778",
-    "sentAt": "2026-12-02T01:01:16.733Z"
+    "runId": "46785135329",
+    "sentAt": "2026-12-02T01:11:24.306Z"
   }
 }
