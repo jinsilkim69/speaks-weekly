@@ -6449,3 +6449,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 안상훈 "한동훈, 복당 후 전대 출마할 것‥가처분 인용 200% 확신" - MBC 뉴스
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 안상훈 "한동훈, 복당 후 전대 출마할 것‥가처분 인용 200% 확신"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTE5hcXMzanlwMHo5bUVOb2JxclY2blhrRTNwZ0JBYXoza0Nta3RWNGRDMm90U0pQaktvZlE0SG9UdWJlZUZDSkhabWl0cndzcmRTQm04N3BXaEg5ODBJb1I4QmpiLXh0SkVXRnlHTUI3azE2ZVpSem92N9IBeEFVX3lxTE15bkdfNEo5LXdtNmNBUHFRYnlZQ1hJYnpRSGNJc0xETXVPQ3VUMVVQM3pfdnFzTHE2QXR6TXY5eDZwMUpWOUVFc3picWtPYVBzV25SNDlOdk1GMzBKc2x2VW9aMFZqa3ExU1o0bGJKOEdWc0pPY3loaA?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길 "정청래, 정체성 불분명…조국혁신당 좋으면 가시라" - 아이뉴스24
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 "정청래, 정체성 불분명…조국혁신당 좋으면 가시라"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1VR2hOZDdaS1UzOE5Oa1dVMnI0alRjVDhEdm9UeHBQR09MdGs1NHRLS2h5Z3BNX0pPUmN6b1J6MTJnaXB2S0gtNmVkUk8?oc=5)
+
+---
+
