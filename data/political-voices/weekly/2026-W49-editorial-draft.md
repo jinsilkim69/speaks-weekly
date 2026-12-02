@@ -7879,3 +7879,29 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석, 예산안 통과에 "성장·민생·재정 건정성 잡기 위한 의지 반영" - 뉴시스
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석, 예산안 통과에 "성장·민생·재정 건정성 잡기 위한 의지 반영"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzRnpNejZqTmNXdDRSc2tmc19tWFhKOFdoOXd0MVVoSVNVQVMtMDRDYlNCU09mSTVldTNYV1RXdXUzOWFudk85d2NKczVKc1RRamFlLUFZRHoxYl9lQUc2ZNIBeEFVX3lxTFBFQTlxWm84ZjJNY0llX1FWeG5yRVZaUXZxWldxaUFjWDNXeXNlZ1Q1M3VSUDQ5bTJueXFvVXc5a2hGb1R0SWRxbGJkV0dvdEI1ZmRKeUhpM1Z5NEMySDBXcHRYZU1rTTlmQk1BRGpiT083XzdoMEI0bA?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Donald Trump Warns Orange County After Vote To Strip John Wayne’s Name From Airport: “The Federal Government Is 100% Against This Move” - IMDb
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Donald Trump Warns Orange County After Vote To Strip John Wayne’s Name From Airport: “The Federal Government Is 100% Against This Move”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BTUgyMGMzZEFhOWRYeTVyazFBelk0a2tyeGlkemJjaGlEM1VERE1EeHhkcU44enNhY2FPb2g4NTlEMmtJbHdKWnM0TVl3TXBBdnplNUdzMU1qTFo1cWpxcmRRNzQwYWs?oc=5)
+
+---
+
