@@ -6137,3 +6137,29 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** "조국혁신당 뽑혔다고 자기 당 의원들 징계하는 민주당, 국힘같아" - 뉴스1
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] "조국혁신당 뽑혔다고 자기 당 의원들 징계하는 민주당, 국힘같아"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZb1hMVndTclR6QVR3c0dMRExtMTdEb1psZ1dqcUhMSmN3WlF5eVowekJWOE5VOEQ4T1lLenEzRHZSRHkwVUxlS3A2aUUxWkE4UnlYNEFTSXdZWHlfa0sw?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당 "협치가 해당행위냐"…민주당 남구의원 9명 징계 철회 촉구 - 노컷뉴스
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당 "협치가 해당행위냐"…민주당 남구의원 9명 징계 철회 촉구
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoSUFiUVRNRFRocUstbzRLNHhDVERwSURaWHlnaVdUV0ZRU1V1NG9tMmhGMG5PU250OVBKV3B5QUxSMmlaY1lpTWdUbzRQUi1Mc3c?oc=5)
+
+---
+
