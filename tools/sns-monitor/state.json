@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-02T22:51:21.088Z",
+  "lastCheckedAt": "2026-12-02T23:01:15.087Z",
   "seenPostIds": {
     "8491f3bbd2d41c5156b6ff810b5cc65106e31aa2ef572b74d08baa27d8beff59": {
       "seenAt": "2026-11-30T04:51:24.099Z",
@@ -2500,14 +2500,24 @@
       "seenAt": "2026-12-02T21:11:19.089Z",
       "title": "Trump criticizes vote to rename John Wayne Airport in Orange County - KTLA",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "1d154a88ef4c646b860af4952754191823e32e463a9b87a8141a8103cbf876d7": {
+      "seenAt": "2026-12-02T23:01:16.451Z",
+      "title": "한동훈, '제명 징계' 법정으로…인용여부 따라 복당 갈림길(종합) - 연합뉴스",
+      "targetName": "한동훈"
+    },
+    "389e19d65203be0e3f61c7c79f450a58866ab5fc581da015293d993e3113c285": {
+      "seenAt": "2026-12-02T23:01:17.085Z",
+      "title": "Donald Trump Slams Decision to Rename John Wayne Airport - Variety",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "1b2d583d63080643861d38a126c3f69fd348fc9a26e99ba7e9d0e35d21eb9cb7",
-    "title": "Trump criticizes vote to rename John Wayne Airport in Orange County - KTLA",
+    "postId": "389e19d65203be0e3f61c7c79f450a58866ab5fc581da015293d993e3113c285",
+    "title": "Donald Trump Slams Decision to Rename John Wayne Airport - Variety",
     "bot": "jongsuk_pol_bot",
-    "runId": "46971529374",
-    "sentAt": "2026-12-02T21:11:18.781Z"
+    "runId": "46990620154",
+    "sentAt": "2026-12-02T23:01:16.776Z"
   }
 }
