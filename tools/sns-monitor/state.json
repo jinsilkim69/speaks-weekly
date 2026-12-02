@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-02T04:11:14.021Z",
+  "lastCheckedAt": "2026-12-02T04:21:15.342Z",
   "seenPostIds": {
-    "74a71cd0aa74af0943b4f2c8f3e8161d6316e7c3b4f84dd36090aeaf9a7913eb": {
-      "seenAt": "2026-11-29T11:51:14.893Z",
-      "title": "김민석·정청래 빠진 단합 선언…재심이 고비 - SBS 뉴스",
-      "targetName": "정청래"
-    },
-    "393dc63a09362a453d9a35b73c094c839e6ee46f991809923201ac9dedb008f6": {
-      "seenAt": "2026-11-29T12:01:21.557Z",
-      "title": "與의원 152명 \"하나 된 민주당으로 민생 전념\"…김민석·정청래는 불참 - 매일일보",
-      "targetName": "김민석"
-    },
-    "ea070aff240a06185b72da78ee87d9e3dbe085e613b22d3035f8bf39a1bf1bf0": {
-      "seenAt": "2026-11-29T12:01:22.190Z",
-      "title": "한라중 김민석, 전국종별신인복싱선수권대회 '우승' - 제주일보",
-      "targetName": "김민석"
-    },
     "62be14fb51e784204da96a276f34caa990b4830e847d3a414ad19dc4163c89c1": {
       "seenAt": "2026-11-29T12:01:22.885Z",
       "title": "與 152명 \"갈등 안돼\"…김민석·정청래는 불참 - 연합뉴스TV",
@@ -2515,47 +2500,46 @@
       "seenAt": "2026-12-02T04:11:16.334Z",
       "title": "당정협의 발언하는 김민석 민주당 대표 - 데일리안",
       "targetName": "김민석"
+    },
+    "3122bc31df3a384e09bd88363bf15caf096bc9d67953928b44dce0658ffe50d7": {
+      "seenAt": "2026-12-02T04:21:16.642Z",
+      "title": "[속보] ‘여야 대통령감’ 조국이 김민석 첫 추월…진보층 曺 25.5% 金 13.9% 정청래 13.6% - www.dt.co.kr",
+      "targetName": "조국"
+    },
+    "021ef3bdf39651b51e6cf95e130e97652a3f286b2af0b84fa30b10286f6e5f75": {
+      "seenAt": "2026-12-02T04:21:17.292Z",
+      "title": "US House approves bipartisan energy permitting bill, sending it to Trump - WTVB",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "a6afd13989fceaffd732858f2c2fd49ac6daac13eb3fb2ae38b88d6b1ac3b8cc": {
+      "seenAt": "2026-12-02T04:21:17.944Z",
+      "title": "[전격시사] 유시민 저격에 움찔 ‘민주’ 한동훈 공격에 흔들 ‘국힘’? (이용우) “유시민 뇌피셜 문제” vs (박충권) “한동훈에 공감대 없어” - KBS 뉴스",
+      "targetName": "한동훈"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "3122bc31df3a384e09bd88363bf15caf096bc9d67953928b44dce0658ffe50d7",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "[속보] ‘여야 대통령감’ 조국이 김민석 첫 추월…진보층 曺 25.5% 金 13.9% 정청래 13.6% - www.dt.co.kr",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE5JNWtGMmp5MlRNdzcyMWtubXpyMUtHenU0TURjcmUwZlBOazFZLXo4VW42cDdacDAxY0xTMHViTnhmWkJzMUVCTlB0TUVwdw?oc=5\" target=\"_blank\">[속보] ‘여야 대통령감’ 조국이 김민석 첫 추월…진보층 曺 25.5% 金 13.9% 정청래 13.6%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.dt.co.kr</font>",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5JNWtGMmp5MlRNdzcyMWtubXpyMUtHenU0TURjcmUwZlBOazFZLXo4VW42cDdacDAxY0xTMHViTnhmWkJzMUVCTlB0TUVwdw?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 03:12:44 GMT",
-        "source": "www.dt.co.kr",
-        "ageHours": 1
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "021ef3bdf39651b51e6cf95e130e97652a3f286b2af0b84fa30b10286f6e5f75",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "US House approves bipartisan energy permitting bill, sending it to Trump - WTVB",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNWjlqTXp4T2xJVk00bnRDZU0tTDJkZjl6Ym5GeUxmenpLSkVmdFJhWXNqY1JDaXlUOTNOUDZXRGdVWDNnYzU1cHZOQmVORnpoUXVEdV9WWlRzQV9pcVhmZmFHQWJTVVlERU5XS2l0WGd1LURhREZtRFBpX2s2RUQ3Y1pPRHJycHppWm5GemdCTGpMVTVTc2RKV29SVFNFRENtU05F?oc=5\" target=\"_blank\">US House approves bipartisan energy permitting bill, sending it to Trump</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WTVB</font>",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWjlqTXp4T2xJVk00bnRDZU0tTDJkZjl6Ym5GeUxmenpLSkVmdFJhWXNqY1JDaXlUOTNOUDZXRGdVWDNnYzU1cHZOQmVORnpoUXVEdV9WWlRzQV9pcVhmZmFHQWJTVVlERU5XS2l0WGd1LURhREZtRFBpX2s2RUQ3Y1pPRHJycHppWm5GemdCTGpMVTVTc2RKV29SVFNFRENtU05F?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 21:57:37 GMT",
-        "source": "WTVB",
-        "ageHours": 6.2
+        "id": "0e9003bb1061d63b91cf94a74a1a7dd5ca6f5080720e090c45ed635f86e8f60c",
+        "targetId": "lee_junseok",
+        "targetName": "이준석",
+        "targetTitle": "개혁신당 의원",
+        "title": "李 \"권력에 '광인' 행태 보이는 사람 있어\"…이준석 \"자기소개하는 이유가 뭔가\" - 데일리안",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1MG1XS1FQWEYwZDZlcmVsV0VJOVlEZ1kxVU8zajU5UC00MGZkTEZydFpiN1Z6U29Rc1dzZmNVdnIydy05dEdaem9NbUllNGlxNzU1TA?oc=5\" target=\"_blank\">李 \"권력에 '광인' 행태 보이는 사람 있어\"…이준석 \"자기소개하는 이유가 뭔가\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">데일리안</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1MG1XS1FQWEYwZDZlcmVsV0VJOVlEZ1kxVU8zajU5UC00MGZkTEZydFpiN1Z6U29Rc1dzZmNVdnIydy05dEdaem9NbUllNGlxNzU1TA?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 02:10:00 GMT",
+        "source": "데일리안",
+        "ageHours": 2.2
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "2232997f9a5185f11fa07ccc719b31eb136921bbb04f3f03346c84e52f5eab2f",
-    "title": "당정협의 발언하는 김민석 민주당 대표 - 데일리안",
+    "postId": "a6afd13989fceaffd732858f2c2fd49ac6daac13eb3fb2ae38b88d6b1ac3b8cc",
+    "title": "[전격시사] 유시민 저격에 움찔 ‘민주’ 한동훈 공격에 흔들 ‘국힘’? (이용우) “유시민 뇌피셜 문제” vs (박충권) “한동훈에 공감대 없어” - KBS 뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "46808005250",
-    "sentAt": "2026-12-02T04:11:16.021Z"
+    "runId": "46809210567",
+    "sentAt": "2026-12-02T04:21:17.618Z"
   }
 }

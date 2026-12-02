@@ -6241,3 +6241,42 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** [속보] ‘여야 대통령감’ 조국이 김민석 첫 추월…진보층 曺 25.5% 金 13.9% 정청래 13.6% - www.dt.co.kr
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] ‘여야 대통령감’ 조국이 김민석 첫 추월…진보층 曺 25.5% 金 13.9% 정청래 13.6%
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5JNWtGMmp5MlRNdzcyMWtubXpyMUtHenU0TURjcmUwZlBOazFZLXo4VW42cDdacDAxY0xTMHViTnhmWkJzMUVCTlB0TUVwdw?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** US House approves bipartisan energy permitting bill, sending it to Trump - WTVB
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] US House approves bipartisan energy permitting bill, sending it to Trump
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiowFBVV95cUxNWjlqTXp4T2xJVk00bnRDZU0tTDJkZjl6Ym5GeUxmenpLSkVmdFJhWXNqY1JDaXlUOTNOUDZXRGdVWDNnYzU1cHZOQmVORnpoUXVEdV9WWlRzQV9pcVhmZmFHQWJTVVlERU5XS2l0WGd1LURhREZtRFBpX2s2RUQ3Y1pPRHJycHppWm5GemdCTGpMVTVTc2RKV29SVFNFRENtU05F?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** [전격시사] 유시민 저격에 움찔 ‘민주’ 한동훈 공격에 흔들 ‘국힘’? (이용우) “유시민 뇌피셜 문제” vs (박충권) “한동훈에 공감대 없어” - KBS 뉴스
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 유시민 저격에 움찔 ‘민주’ 한동훈 공격에 흔들 ‘국힘’? (이용우) “유시민 뇌피셜 문제” vs (박충권) “한동훈에 공감대 없어”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WXzhSTi15YWxlLV9sdTFoeHl4TzhsR3ZyVW9EbGVCSF9pRDNYTVZIOW9iUE9mTDBHSUpVM2sxUmhFUktCNWdyNkZ2LUNQTE9iOTdFZTdxTkVRWHc?oc=5)
+
+---
+
