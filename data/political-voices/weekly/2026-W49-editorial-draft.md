@@ -6332,3 +6332,16 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 “반도체 추가세수에 국민 기여 존재”…연일 ‘국민배당’ 구상 언급 - 경향신문
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 “반도체 추가세수에 국민 기여 존재”…연일 ‘국민배당’ 구상 언급
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yWkEwcTFZLUlDYWZRTUczMUQ3ZlJqeTFrM2tPSF9oWTJWUjF4d2lZNXhKdjFzOVkyR09vZDhXWHhhdFYwRDJBa3hIZ2F0YnljQUNVUlpCenRSOElydTYw0gFfQVVfeXFMT3JaQTBxMVktSUNhZlFNRzMxRDdmUmp5MWsza09IX2hZMlZSMXh3aVk1eEp2MXM5WTJHT29kOFdYeGF0VjBEMkFreEhnYXRieWNBQ1VSWkJ6dFI4SXJ1NjA?oc=5)
+
+---
+

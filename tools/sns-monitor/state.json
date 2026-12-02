@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-02T04:51:14.244Z",
+  "lastCheckedAt": "2026-12-02T05:01:19.020Z",
   "seenPostIds": {
-    "4efbc0bb68371dfc68bdd7640d48f8bc6263bfa6e446a96c24756efc10bd3d8b": {
-      "seenAt": "2026-11-29T12:21:15.262Z",
-      "title": "한동훈 \"제명 효력정지 가처분 신청…조작 숙청 바로잡겠다\" - 데일리메이커",
-      "targetName": "한동훈"
-    },
     "b315ffaf2b47a4f43b6a5fe0eb8e80e406241f215289b7a0461b477e7ac0ae36": {
       "seenAt": "2026-11-29T12:21:15.870Z",
       "title": "與 최민희 중징계 파장…친청계 “김민석 영구 제명” 반발 - 국제신문",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-02T04:51:15.330Z",
       "title": "Trump supports Iraqi PM’s disarmament - Middle East Eye",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "e4779f70122d7f6865cc78329cc3fda39f4a3cced6e776a87d933fd8832b9569": {
+      "seenAt": "2026-12-02T05:01:20.672Z",
+      "title": "김민석 “반도체 추가세수에 국민 기여 존재”…연일 ‘국민배당’ 구상 언급 - 경향신문",
+      "targetName": "김민석"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "c7c68cdd4696710c2c29de703c01cd314850baf4e14c1e30c797338584705c12",
-    "title": "Trump supports Iraqi PM’s disarmament - Middle East Eye",
+    "postId": "e4779f70122d7f6865cc78329cc3fda39f4a3cced6e776a87d933fd8832b9569",
+    "title": "김민석 “반도체 추가세수에 국민 기여 존재”…연일 ‘국민배당’ 구상 언급 - 경향신문",
     "bot": "jongsuk_pol_bot",
-    "runId": "46812799867",
-    "sentAt": "2026-12-02T04:51:14.830Z"
+    "runId": "46814003805",
+    "sentAt": "2026-12-02T05:01:20.118Z"
   }
 }
