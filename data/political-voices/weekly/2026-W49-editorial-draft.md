@@ -5552,3 +5552,29 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국 오르고 김민석 내렸다…대선 적합도 오세훈 18.6% - 한국경제
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국 오르고 김민석 내렸다…대선 적합도 오세훈 18.6%
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE13V3oySnpfaG1VLTVURXN2YzJrXzYzSmMzbXBqOXN1T0p1d2J3WXBHU0Y4S1lpSG1nUm82RGZRdVRtTlA2UDctQXQ4M05aOUxXdU5qVElpaTFjZw?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** US President Trump hails bipartisan American Affordability and Jobs Act 2026 on Truth Social - Newsquawk
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] US President Trump hails bipartisan American Affordability and Jobs Act 2026 on Truth Social
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMixwFBVV95cUxQX0E1RV95blZJZUpTRi1iZk80VTBXazFXV1JEcGxHR3dhMDY0TlY1aFg1cGRtOWZHcDBrQXV0d0xCUFhRQ0ttalhQMkR0UWlQbGY1bFAtT2gybmFtaXhpYm9mZ0RXNXlzeG1RSldWdl8zSlhmUW42NC1DZlJ3dGt2UGQ0U2tiRWYySU5melJUbm5vRW9HdHdHR2FYWndJbmdmQkctdDF3dlFndWpKSElUZjNWVzNmUklFaFE2aWpYU0JMZHZkUmU0?oc=5)
+
+---
+

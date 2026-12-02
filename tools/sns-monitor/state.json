@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-01T23:51:16.005Z",
+  "lastCheckedAt": "2026-12-02T00:01:14.042Z",
   "seenPostIds": {
-    "a54d180f9e7c9bd008994228d95c28d2270fb2681e96a1e77b477ac8b395e26e": {
-      "seenAt": "2026-11-29T08:41:25.225Z",
-      "title": "與 의원 152명 \"계파 갈등 멈추고, 민생 전념해야\"… 김민석·정청래는 불참 - 조선일보",
-      "targetName": "정청래"
-    },
     "e93ca4aa81f1e4624dc7a1e7b67fd030c076b845e7ccd2cb91d3136d8a7d9e9a": {
       "seenAt": "2026-11-29T08:41:26.005Z",
       "title": "文, 조국혁신당에 \"민주당과 통합 주저말고 단결 이끌어달라\" - 머니투데이 - 머니투데이",
@@ -2505,14 +2500,24 @@
       "seenAt": "2026-12-01T23:51:17.093Z",
       "title": "김민석은 'K-보너스', 이재명은 '데이터 배당' : 당정, 이틀 연속 국민 보상 구상 꺼내 들었다 - 허프포스트코리아",
       "targetName": "김민석"
+    },
+    "aeda017733c5225e4c341f8bda71abfa3550625520a0f8f9c697521f4a243d39": {
+      "seenAt": "2026-12-02T00:01:15.185Z",
+      "title": "조국 오르고 김민석 내렸다…대선 적합도 오세훈 18.6% - 한국경제",
+      "targetName": "조국"
+    },
+    "747e50d9925ad66fa80ca48ac69e090102610a7d5103017414ed7bc7119f052b": {
+      "seenAt": "2026-12-02T00:01:15.940Z",
+      "title": "US President Trump hails bipartisan American Affordability and Jobs Act 2026 on Truth Social - Newsquawk",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "3bdef5b576a21cb2724681e6295aa5ef98536b0bfadc2d1ce2fb1aedb8d311ce",
-    "title": "김민석은 'K-보너스', 이재명은 '데이터 배당' : 당정, 이틀 연속 국민 보상 구상 꺼내 들었다 - 허프포스트코리아",
+    "postId": "747e50d9925ad66fa80ca48ac69e090102610a7d5103017414ed7bc7119f052b",
+    "title": "US President Trump hails bipartisan American Affordability and Jobs Act 2026 on Truth Social - Newsquawk",
     "bot": "jongsuk_pol_bot",
-    "runId": "46773596250",
-    "sentAt": "2026-12-01T23:51:16.593Z"
+    "runId": "46775108942",
+    "sentAt": "2026-12-02T00:01:15.618Z"
   }
 }
