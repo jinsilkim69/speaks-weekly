@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-02T03:51:14.610Z",
+  "lastCheckedAt": "2026-12-02T04:01:14.887Z",
   "seenPostIds": {
-    "41b874c7c9711ec4d41452974056c9cb818ac1d4f2c549492e1eb3f000d409da": {
-      "seenAt": "2026-11-29T11:21:16.531Z",
-      "title": "'창당 1천일' 조국혁신당 \"민주당과 경쟁‥국민의힘은 심판\" - MBC 뉴스",
-      "targetName": "조국"
-    },
-    "7140d971bb9b9b9b92e494140d2d20a2ba7b35882f2210d84df8833b362e3b1c": {
-      "seenAt": "2026-11-29T11:21:17.391Z",
-      "title": "문재인, 조국혁신당 창당 1000일 축사…\"민주개혁 진영 단결해야\" - 국제뉴스",
-      "targetName": "조국"
-    },
     "0899b18ae6fea1f93b9691a0b5995b4414f125cf9af3bf4c9e9f9bb8b8160cfb": {
       "seenAt": "2026-11-29T11:31:14.255Z",
       "title": "與 의원 152명, “하나 된 민주당으로” 공동성명…김민석·정청래는 불참 - www.dt.co.kr",
@@ -2510,14 +2500,62 @@
       "seenAt": "2026-12-02T03:51:16.638Z",
       "title": "조국혁신당 \"협치가 해당행위냐\"…민주당 남구의원 9명 징계 철회 촉구 - 노컷뉴스",
       "targetName": "조국"
+    },
+    "075b5418d24fa0165df4f2e253f098d41cbee54c8563948c6545731e4fad1b36": {
+      "seenAt": "2026-12-02T04:01:15.914Z",
+      "title": "유시민 \"이재명, 윤석열 닮아가\"…李도 SNS로 응수? - 폴리스TV",
+      "targetName": "이재명"
+    },
+    "7946c241ed3969a255bed3ead24a323584744acb5506cd7824f7b42aacd08bd1": {
+      "seenAt": "2026-12-02T04:01:16.581Z",
+      "title": "[포토] 축사하는 한동훈 무소속 의원 - 뉴데일리",
+      "targetName": "한동훈"
+    },
+    "0780f25fe28c42743da75c49deef07ea32c3434cb8654c32cfce784b145cad92": {
+      "seenAt": "2026-12-02T04:01:17.184Z",
+      "title": "김민석, 조희대 겨낭해 \"부당한 재판 지연도 내란 지지 행동\" - MBC 뉴스",
+      "targetName": "김민석"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "9ccf196e9d6a82911f2c76314b75661b076086472cd9e774d0adb4ccbd7299ce",
+        "targetId": "lee_junseok",
+        "targetName": "이준석",
+        "targetTitle": "개혁신당 의원",
+        "title": "이준석 \"이재명, 자꾸 자기소개...취약한 자존감에 상실불안감\" - 펜앤마이크",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5fQjk4eDlndFFTbEFzZVRTOUx0T2J3Qm9CNEdaRzkwZ2VCMTdGS25OOUtjVXJSMm40LVJINGYtVXR3RzVDbFRoaGp6MzNPOXpLM2x2RFZzVnpYSloyYklPTkRXZk9wRXhkd01WdjVEQdIBb0FVX3lxTE5fQjk4eDlndFFTbEFzZVRTOUx0T2J3Qm9CNEdaRzkwZ2VCMTdGS25OOUtjVXJSMm40LVJINGYtVXR3RzVDbFRoaGp6MzNPOXpLM2x2RFZzVnpYSloyYklPTkRXZk9wRXhkd01WdjVEQQ?oc=5\" target=\"_blank\">이준석 \"이재명, 자꾸 자기소개...취약한 자존감에 상실불안감\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">펜앤마이크</font>",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5fQjk4eDlndFFTbEFzZVRTOUx0T2J3Qm9CNEdaRzkwZ2VCMTdGS25OOUtjVXJSMm40LVJINGYtVXR3RzVDbFRoaGp6MzNPOXpLM2x2RFZzVnpYSloyYklPTkRXZk9wRXhkd01WdjVEQdIBb0FVX3lxTE5fQjk4eDlndFFTbEFzZVRTOUx0T2J3Qm9CNEdaRzkwZ2VCMTdGS25OOUtjVXJSMm40LVJINGYtVXR3RzVDbFRoaGp6MzNPOXpLM2x2RFZzVnpYSloyYklPTkRXZk9wRXhkd01WdjVEQQ?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 02:39:48 GMT",
+        "source": "펜앤마이크",
+        "ageHours": 1.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "8c6754f64c7b85216a8044d40cf93810ac9ea368ccc072a9466f153373202b30",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "US House approves bipartisan energy permitting bill, sending it to Trump - WHBL News",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPYWJUMUtacW5jYWkzb193NXVPUWFTOWJMUzRNSEdDSmc3WmljdDk3Mm9MTGE3RnlCdlJKcVJnT0RyaUp0UWFMeFE4bF9NQWc4WThHTmNxR2RqdVV6cktDaGJTM3VlYmV4Y2xGVy1YT2tYVlZ4M3ZDYlFFMVhrek1MYlBJSFZCWVFfb01WTVVRbWJ5V3YyN0tmeWJTcFY3WmYz?oc=5\" target=\"_blank\">US House approves bipartisan energy permitting bill, sending it to Trump</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WHBL News</font>",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYWJUMUtacW5jYWkzb193NXVPUWFTOWJMUzRNSEdDSmc3WmljdDk3Mm9MTGE3RnlCdlJKcVJnT0RyaUp0UWFMeFE4bF9NQWc4WThHTmNxR2RqdVV6cktDaGJTM3VlYmV4Y2xGVy1YT2tYVlZ4M3ZDYlFFMVhrek1MYlBJSFZCWVFfb01WTVVRbWJ5V3YyN0tmeWJTcFY3WmYz?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 21:57:38 GMT",
+        "source": "WHBL News",
+        "ageHours": 6.1
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "e1d294476631ef80ffa20b30a23cf03bda7f0d50d83eb8a72e28d16cec6c7927",
-    "title": "조국혁신당 \"협치가 해당행위냐\"…민주당 남구의원 9명 징계 철회 촉구 - 노컷뉴스",
+    "postId": "0780f25fe28c42743da75c49deef07ea32c3434cb8654c32cfce784b145cad92",
+    "title": "김민석, 조희대 겨낭해 \"부당한 재판 지연도 내란 지지 행동\" - MBC 뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "46805571444",
-    "sentAt": "2026-12-02T03:51:16.322Z"
+    "runId": "46806775158",
+    "sentAt": "2026-12-02T04:01:16.873Z"
   }
 }

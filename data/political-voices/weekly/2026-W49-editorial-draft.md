@@ -6163,3 +6163,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 유시민 "이재명, 윤석열 닮아가"…李도 SNS로 응수? - 폴리스TV
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 유시민 "이재명, 윤석열 닮아가"…李도 SNS로 응수?
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE5yeHREYkxGRHRId0ctNnJudnlwdHBDcE92TFJNTEhvVHJRSWZzbTM0SThNdDl4YTBFSXlYYXdKZk1BWVpEVmplX0NKWDhmOVFlTmZsWG0wWTlhaVBoeEI0SVZZeEx4X1liQmZN?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** [포토] 축사하는 한동훈 무소속 의원 - 뉴데일리
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 축사하는 한동훈 무소속 의원
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMie0FVX3lxTFB6LXRGT3UzcWZ0cWRFd0N6U0F2YncwODMwMElNTXVWeWVNd2dZdzVyejNkeVliM25fdWJSTW9YN2poYkhORzlkUktSSzBOaDBTY2RpaTF5M0Y5eHdaUWdGOGVkT29nZHRfaFBNUWk2WUJadlRzY055eVNiUQ?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석, 조희대 겨낭해 "부당한 재판 지연도 내란 지지 행동" - MBC 뉴스
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석, 조희대 겨낭해 "부당한 재판 지연도 내란 지지 행동"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTE9uc3NkWTd0UndCMFhTeWxTamRId0RCcGhDNkdyTGE1WWlUR3pVUjVRZkRNZkx6dzVSLUJnV0xtcHhmcWtRcnNIeXU0aXNUdktEMlRZajlHYlJ4bmpsQkQwTy1wUUtHYWo1RUdCdmR3cXpXeFZQVmM4VtIBeEFVX3lxTFB3Q0pWSVJ0YjZoLU1PNGRDelhWUmRpZ2JIQTZwOThrejh1bXJhUVV0RlpRMzZXNlhNWHVhR290RXlyT2JWcVNJSlE0YTFxZmw1cWc0eGdfbDhPR2lyaVktOFBXM1RKWVV1QXJDZmNpVmsyaHlTeEVXcA?oc=5)
+
+---
+
