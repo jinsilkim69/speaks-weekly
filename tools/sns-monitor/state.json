@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-02T10:11:16.050Z",
+  "lastCheckedAt": "2026-12-02T10:21:15.287Z",
   "seenPostIds": {
-    "dac3af457fd5d9cace08f85154689094a1fcbf681afdf18a72542d5b6b31eb3d": {
-      "seenAt": "2026-11-30T00:51:14.898Z",
-      "title": "장동혁 “‘이재명 탈옥팀’완성 직전…조희대 탄핵, 나라망신 X망신” - 중앙일보",
-      "targetName": "이재명"
-    },
-    "2fc62b1e1ff403e8262c5647ded00e1aa99f11dd7e90076d6798ee8211ce9d4e": {
-      "seenAt": "2026-11-30T00:51:15.509Z",
-      "title": "한동훈 가처분 예고에…윤상현 \"지금은 서로를 이길 때 아냐\" - 데일리안",
-      "targetName": "한동훈"
-    },
     "af90db4167415ae20c50b080449b868edcc387067cf80041dfe826b36b6820d9": {
       "seenAt": "2026-11-30T01:01:18.122Z",
       "title": "이준석 \"삼전닉스 주가 흔들리는데…대통령이 자국 핵심산업 저주하나\" - 뉴시스",
@@ -2510,14 +2500,19 @@
       "seenAt": "2026-12-02T10:11:17.841Z",
       "title": "[심층분석]한동훈 가처분은 명백한 ‘자충수’...인용돼도 당게논란 ‘급부상 불가피’ - 더퍼블릭",
       "targetName": "한동훈"
+    },
+    "457996eec1c059f620a6e757d9446b72f9aeadc91cd95809b9c9c05c3ddaa4a7": {
+      "seenAt": "2026-12-02T10:21:17.255Z",
+      "title": "Trump claims his tariffs have bought trillions of dollars into the country in late night rant on economy - The Independent",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "63a36e9b3a93ecd6d55c7de0db99a5133c8d74622864fc045913dcac3c34a210",
-    "title": "[심층분석]한동훈 가처분은 명백한 ‘자충수’...인용돼도 당게논란 ‘급부상 불가피’ - 더퍼블릭",
+    "postId": "457996eec1c059f620a6e757d9446b72f9aeadc91cd95809b9c9c05c3ddaa4a7",
+    "title": "Trump claims his tariffs have bought trillions of dollars into the country in late night rant on economy - The Independent",
     "bot": "jongsuk_pol_bot",
-    "runId": "46858539879",
-    "sentAt": "2026-12-02T10:11:17.508Z"
+    "runId": "46860242973",
+    "sentAt": "2026-12-02T10:21:15.983Z"
   }
 }

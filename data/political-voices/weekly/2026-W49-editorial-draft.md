@@ -7268,3 +7268,16 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump claims his tariffs have bought trillions of dollars into the country in late night rant on economy - The Independent
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump claims his tariffs have bought trillions of dollars into the country in late night rant on economy
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMisgFBVV95cUxONW9LVVVydEh1NGUteXB1RjIzOWdseVZ6NjlHT0dXaGJmQ0VTc0F6LTNIUkdMLWgzakdQd1Rhb3UtUEk4SmY5VWU0TmhsSUtkM1pLNmtEczFaZDlLaUtaemttT3I3SjlVTU9zVlNKVlRMczJEWjlhMDJPOTZWLUh3MUdtT0VOVkQ0bnQwajlxRFdCRWkxWVRuNGVNV3F0b19CZFdueEZYb3cyN0NNN0VGS0xn?oc=5)
+
+---
+
