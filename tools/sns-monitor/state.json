@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-02T01:41:15.135Z",
+  "lastCheckedAt": "2026-12-02T01:51:18.592Z",
   "seenPostIds": {
-    "391112f935610ab40ab1271f036076c457360db1ff8a510996146afab538b214": {
-      "seenAt": "2026-11-29T09:41:16.269Z",
-      "title": "\"이재명 날 버린다? 그럼 나도\"끈 떨어진 김민석 결심 굳혀...?! [주말 몰아보기] - 펜앤마이크",
-      "targetName": "김민석"
-    },
-    "372a611acae63bbf786923b5b75c3d84ecd71907d705068f16988172596c2c66": {
-      "seenAt": "2026-11-29T09:41:17.044Z",
-      "title": "혁신당 신장식 “차기 총선서 민주당과 경쟁…‘반개혁 지역구’에 후보 낼 것” - KBS 뉴스",
-      "targetName": "신장식"
-    },
-    "ec552e9adb90bb8bf4898df1a2673bc5064861a5edfea045ee751ca5c31e7109": {
-      "seenAt": "2026-11-29T09:51:16.236Z",
-      "title": "Trump calls flooding of Washington golf course act of God, urges judge to allow disputed renovation - A News",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "8fe159a3593b13771cb5e529f651df626934dcc113a9be74709628eb416a9000": {
       "seenAt": "2026-11-29T09:51:17.005Z",
       "title": "이재명 대통령 \"증안펀드 효과 의문\"…증액 힘실려 - 한국경제",
@@ -2515,14 +2500,24 @@
       "seenAt": "2026-12-02T01:41:17.434Z",
       "title": "조국 \"내부도 정리 안 된 민주당과 통합 논의?…독자노선 갈 것\" - 프레시안",
       "targetName": "조국"
+    },
+    "07e3ac04c28df52a07543324f4b108fee5d7c0279508e212fa928a8a1a1bdabd": {
+      "seenAt": "2026-12-02T01:51:19.911Z",
+      "title": "이준석, 李대통령 '무거운 왕관' 발언에 \"취약한 자존감에 대한 상실불안감\" - 뉴스핌",
+      "targetName": "이준석"
+    },
+    "7695c06f365ef44c406d58b65e0d6d4e3ad6ced36eed189e07aa5bd48f53535f": {
+      "seenAt": "2026-12-02T01:51:20.662Z",
+      "title": "US House approves bipartisan energy permitting bill, sending it to Trump - Sun Herald",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "c28254aad22ee61eb4be51b3efc9abeeeaf74939d86f449ded233956fff9affa",
-    "title": "조국 \"내부도 정리 안 된 민주당과 통합 논의?…독자노선 갈 것\" - 프레시안",
+    "postId": "7695c06f365ef44c406d58b65e0d6d4e3ad6ced36eed189e07aa5bd48f53535f",
+    "title": "US House approves bipartisan energy permitting bill, sending it to Trump - Sun Herald",
     "bot": "jongsuk_pol_bot",
-    "runId": "46789161184",
-    "sentAt": "2026-12-02T01:41:17.123Z"
+    "runId": "46790467491",
+    "sentAt": "2026-12-02T01:51:20.349Z"
   }
 }
