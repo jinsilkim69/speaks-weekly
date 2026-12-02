@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-02T01:51:18.592Z",
+  "lastCheckedAt": "2026-12-02T02:01:24.899Z",
   "seenPostIds": {
-    "8fe159a3593b13771cb5e529f651df626934dcc113a9be74709628eb416a9000": {
-      "seenAt": "2026-11-29T09:51:17.005Z",
-      "title": "이재명 대통령 \"증안펀드 효과 의문\"…증액 힘실려 - 한국경제",
-      "targetName": "이재명"
-    },
-    "b1c5c5795b099bbe6cf66c1e84aafbfb8d32918226e62e6f556b02464edb8751": {
-      "seenAt": "2026-11-29T09:51:18.062Z",
-      "title": "“문 따고 들어가야” 가처분 나선 한동훈 …장동혁 “당게 사건 드러날 것” - 중앙일보",
-      "targetName": "한동훈"
-    },
     "0eac4ca09040e48061023c8d4d46d7df3d54c3710dc59352b4e4735b4a34af82": {
       "seenAt": "2026-11-29T10:01:15.415Z",
       "title": "민주 '계파 충돌'·국힘 '한동훈 징계'...여야 내홍 계속 - YTN",
@@ -2510,14 +2500,19 @@
       "seenAt": "2026-12-02T01:51:20.662Z",
       "title": "US House approves bipartisan energy permitting bill, sending it to Trump - Sun Herald",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "92f12d382eeed3025a81bfe437ec61c5c2f158ada9088bb4897642e0f1c98d3a": {
+      "seenAt": "2026-12-02T02:01:26.776Z",
+      "title": "김민석이 띄운 '국민배당' 지급 어떻게?… 미래기금 이어 논쟁 수순 - 한국일보",
+      "targetName": "김민석"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "7695c06f365ef44c406d58b65e0d6d4e3ad6ced36eed189e07aa5bd48f53535f",
-    "title": "US House approves bipartisan energy permitting bill, sending it to Trump - Sun Herald",
+    "postId": "92f12d382eeed3025a81bfe437ec61c5c2f158ada9088bb4897642e0f1c98d3a",
+    "title": "김민석이 띄운 '국민배당' 지급 어떻게?… 미래기금 이어 논쟁 수순 - 한국일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "46790467491",
-    "sentAt": "2026-12-02T01:51:20.349Z"
+    "runId": "46791792879",
+    "sentAt": "2026-12-02T02:01:26.071Z"
   }
 }

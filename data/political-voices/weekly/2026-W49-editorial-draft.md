@@ -5838,3 +5838,16 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석이 띄운 '국민배당' 지급 어떻게?… 미래기금 이어 논쟁 수순 - 한국일보
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석이 띄운 '국민배당' 지급 어떻게?… 미래기금 이어 논쟁 수순
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTFBoZDVlZTVmTEFnblRfTGlZV3ZzME1ROHBBNTFjVWZCdGlGcm5ucmNwc0VBSWtJbDhSRU5ybm92NGhMdXE0dUNKWUpIMldpZFZrb04zeDdQWWVTQVA0MFphNUt5WWxzM01hQ0sxSmFR0gFzQVVfeXFMT3J5bXJINHczRE9zNWtkZW5vdVVWY1hzal9RN0FsWE4yWHR6MW1WNHVuRUlQVHFLc1BoSUI3YVVfaVZXS3pkRGI1WE5JT1B5Yl9HQ2xHLUhfdXNDN09kOFE2R3YzSlRsRmpGLTBqaGtlLUgzTQ?oc=5)
+
+---
+
