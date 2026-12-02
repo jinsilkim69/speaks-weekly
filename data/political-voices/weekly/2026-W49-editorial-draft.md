@@ -7203,3 +7203,29 @@
 
 ---
 
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 이준석, 이재명의 '권력의 광인 행태' 글에 "왜 자꾸 자기소개 하나?" - 사이렌스
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이준석, 이재명의 '권력의 광인 행태' 글에 "왜 자꾸 자기소개 하나?"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBUTFBvOHpfd0tMenViNkl2M09xdXRXUkZNdWtCenRGMmZtLXVOMUYtZTBqNF9kRTRTT1lUT003ME5obm5uSS11NnUzX19CY3c?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 오세훈·조국, 차기 대선후보 적합도 1위·4위 - 부산일보
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 오세훈·조국, 차기 대선후보 적합도 1위·4위
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidEFVX3lxTFBuTmNXVEtzc3VDUjZ3R0w2c3ltZkZ2LUEyZnNVYW1kLVZLTDI2MXdKM1lHdHZ3ekkwN24tbERRUmF6dHE4MVgwRThXQ1NRYmNqcV9jSXk2VlgwMWZZYXU2bU9nYWtkbjBpNTgtME1xYkh4dS01?oc=5)
+
+---
+

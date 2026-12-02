@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-02T09:41:23.620Z",
+  "lastCheckedAt": "2026-12-02T09:51:17.725Z",
   "seenPostIds": {
-    "dfcef83553bebf932f2d885fe4865660936f88eb7caa3c05d8059b1433facfed": {
-      "seenAt": "2026-11-30T00:11:18.554Z",
-      "title": "김민석 사퇴요구 집회… 경향 “이 지경까지 온 데는 김 대표 책임 가장 커” - 미디어오늘",
-      "targetName": "김민석"
-    },
-    "8ca555f53a116780f31365529fe1783388cc6228e7acc6a4bffb9ab6dceea713": {
-      "seenAt": "2026-11-30T00:11:19.142Z",
-      "title": "김민석 대표, 천안서 반도체 소부장 기업 간담회 개최 - TV서울",
-      "targetName": "김민석"
-    },
     "3e2015ee6914bee4398f8db077972f89101ed1726fb5a9b704457924baa312de": {
       "seenAt": "2026-11-30T00:21:17.569Z",
       "title": "안철수 \"한동훈, 당게 명의 도용자부터 고소하라…왜 당과 먼저 싸우나\" - 뉴시스",
@@ -2510,14 +2500,24 @@
       "seenAt": "2026-12-02T09:41:25.664Z",
       "title": "Manic Trump, 80, Explodes at ‘Dummies’ in Bonkers Late-Night Truth Social Tariff Tirade - The Daily Beast",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "30764f7c566e3432a63cbf21aab9f3f56bc6fd3039f0a433ec0c644d7c758c17": {
+      "seenAt": "2026-12-02T09:51:19.171Z",
+      "title": "이준석, 이재명의 '권력의 광인 행태' 글에 \"왜 자꾸 자기소개 하나?\" - 사이렌스",
+      "targetName": "이준석"
+    },
+    "c014897f21e979f90dd832cae87ce98af9e095cb01983726a8461fe5a599e412": {
+      "seenAt": "2026-12-02T09:51:19.884Z",
+      "title": "오세훈·조국, 차기 대선후보 적합도 1위·4위 - 부산일보",
+      "targetName": "조국"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "bdcb581e440fbda860de34ba902401a5b34a44777cf866ba35ba3c9767a33b24",
-    "title": "Manic Trump, 80, Explodes at ‘Dummies’ in Bonkers Late-Night Truth Social Tariff Tirade - The Daily Beast",
+    "postId": "c014897f21e979f90dd832cae87ce98af9e095cb01983726a8461fe5a599e412",
+    "title": "오세훈·조국, 차기 대선후보 적합도 1위·4위 - 부산일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "46853451136",
-    "sentAt": "2026-12-02T09:41:25.345Z"
+    "runId": "46855144458",
+    "sentAt": "2026-12-02T09:51:19.540Z"
   }
 }
