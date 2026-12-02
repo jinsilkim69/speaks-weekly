@@ -7736,3 +7736,29 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 강경숙 국회의원(조국혁신당), 시험 부정행위 방지를 위한 「전파법」 개정안 대표발의 - 의정일보
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 강경숙 국회의원(조국혁신당), 시험 부정행위 방지를 위한 「전파법」 개정안 대표발의
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE5Ba0g1YTJ6UnNtdkx5LXVqdVBFVllTTTRKbEVzcGJmaTlaYURGWFVpT0QxTXBYN2F5X2ZXbk0zNUZaeUozeng0STcwclNuTkV2QmFXZF9GN3dpcjltR21Dak9BeFNDSmZjM0E?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** '100% against': Trump slams removal of John Wayne's name from airport - USA Today
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '100% against': Trump slams removal of John Wayne's name from airport
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU3VPN0lqWkZ2emx3dVFEU0FPTXM3OXNsbkNEMjBPdThyYkJGV2tXM3dlQ3JBdkZOeVhrSDV0LUhWMkhRMEhUZUFsU2FWNFh2b3JSbHp2d0JNOUJ5R1JmX0hiSFlLZERDNjFNdkRxVWV0LU1HSDZVeVZvYlJkaUNJd2ViNXNhMlVnVTZGR3NrQUFVRzRaV2UwM3JaU1NNekxqcnZlMWlkblljeWN2OXpOMHV3OUo0S2RH?oc=5)
+
+---
+
