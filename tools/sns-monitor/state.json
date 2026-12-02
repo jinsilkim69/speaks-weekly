@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-02T13:31:24.727Z",
+  "lastCheckedAt": "2026-12-02T13:41:15.323Z",
   "seenPostIds": {
     "19f43ac51650f8c026cbd4d2689769b0b7207303508d8790d00c73f1a60b563e": {
       "seenAt": "2026-11-30T02:21:17.136Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-02T13:21:22.191Z",
       "title": "조국혁신당, 여야 ‘밀실 예산 합의’ 규탄…2027년도 예산안 기권 - 매일일보",
       "targetName": "조국"
+    },
+    "a3c2cd52923ed5286e8db04675308de70307fed8f366874b6c142a3f96fee002": {
+      "seenAt": "2026-12-02T13:41:16.440Z",
+      "title": "Trump praises permitting reform passage: ‘Investment will pour in’ - The Hill",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "abafa371d573e507cca45fbb5a98f13644a5747b6447a317afb7d7ad22ce17e0",
-    "title": "조국혁신당, 여야 ‘밀실 예산 합의’ 규탄…2027년도 예산안 기권 - 매일일보",
+    "postId": "a3c2cd52923ed5286e8db04675308de70307fed8f366874b6c142a3f96fee002",
+    "title": "Trump praises permitting reform passage: ‘Investment will pour in’ - The Hill",
     "bot": "jongsuk_pol_bot",
-    "runId": "46890522548",
-    "sentAt": "2026-12-02T13:21:21.843Z"
+    "runId": "46894106148",
+    "sentAt": "2026-12-02T13:41:15.895Z"
   }
 }

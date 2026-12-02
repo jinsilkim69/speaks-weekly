@@ -7502,3 +7502,16 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump praises permitting reform passage: ‘Investment will pour in’ - The Hill
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump praises permitting reform passage: ‘Investment will pour in’
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSk1OTzd2MGExTlVOanJ2ZXh6ZXEyNy1sM05vSDJ5QjRQMGpuVVE2N25jdXlPQXNxWFdNNWpVOGF5OGNkamlLOFNKNmR4eTVvYWJPS2NYeU43U2lhOWFsSGJxMS1fTGxrUUtiOGZORnlxNGlNNmNWdzFXNllZMUhZTkhqRXAxVTQ2QnJPY0xsdlBNZkFEOXhaOE84V0FwMW9QUzg0aHU1S19OS0XSAbABQVVfeXFMTmt0WG5Ndi1tb1pFRi1oSC1TZE9MQWFLNFJ1T2p0bEdDOWkxTnp1MTlHWlQyYm55VGY3VlBicmFzR2IwLWlvT0U1d19WdDFKYUYwT3lnWFgwbXRxczVDUEdSTi1wVXJycmY4Qy1HYnFqZnloTVlEN3JFNFg5Q3hPZlpXTkl0N1RHOFhZN2o3WnpNakpob3BJY2RadzJUS0M0N0dNaENQYmRzUUg4d3B4Y2M?oc=5)
+
+---
+
