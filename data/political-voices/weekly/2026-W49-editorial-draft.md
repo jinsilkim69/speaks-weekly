@@ -7463,3 +7463,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 "역대급 세수, 국민 기여 분명 있다…K-보너스 고민해볼만 해" - 머니투데이
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "역대급 세수, 국민 기여 분명 있다…K-보너스 고민해볼만 해"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTFBiRnFjNURqNVdGdjE4MGRsYmpJQ3ZkSTMxemsxckRXU21hZmhVQmt3SFlHSmRRZzQ1cUhIbjBOdjlDY20tdlZkUDJPYjcxNnFVWmlFb3d0QXdBY0x3bWdhQ2RFRGV1YVE0aVZLcNIBckFVX3lxTE5FeU5MQWNkQVdhWFJYc0szR0Z5MHFQbHFwQTZwdWtPS05mVERHbFlCMm1jRFZqRkszcnhfOVZWVk1UdFFHSTZjeHgtMG1pQ2R3TTZlQUtuM0FhV3d0TmdUQmdaclpBT0hfQ0h4V1gyb296QQ?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 “내란의 밤 동지들 똘똘 뭉쳐야···어떻게 잡은 정권인데 멈출 수 없어” - 주간경향
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 “내란의 밤 동지들 똘똘 뭉쳐야···어떻게 잡은 정권인데 멈출 수 없어”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE14RGRVSGJfbjU4Y083a21tamlxTFNSNHJyd0V5dHROWmlpa3Z6RExkVTg5eVE2bl9GQVhjVjlnVGFYa2VNaGhGVXpzM0tpUnNXQ09IcDJZRmE3dHdCRGc?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당, 여야 ‘밀실 예산 합의’ 규탄…2027년도 예산안 기권 - 매일일보
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당, 여야 ‘밀실 예산 합의’ 규탄…2027년도 예산안 기권
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5oVjB2MElUVGRsZ2ZMOTVKdUQ1ckU1ajFKUzcyVktLNFpQeWJvdVQzeF80dmRKOXhmYVBFMXJ0YjBNN0U4X3JlTkYwU05OMTNqTU5jcFlIcWY0SHdldUtvSVJxOE0?oc=5)
+
+---
+
