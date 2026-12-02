@@ -6280,3 +6280,42 @@
 
 ---
 
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 李 "권력에 '광인' 행태 보이는 사람 있어"…이준석 "자기소개하는 이유가 뭔가" - 데일리안
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 李 "권력에 '광인' 행태 보이는 사람 있어"…이준석 "자기소개하는 이유가 뭔가"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1MG1XS1FQWEYwZDZlcmVsV0VJOVlEZ1kxVU8zajU5UC00MGZkTEZydFpiN1Z6U29Rc1dzZmNVdnIydy05dEdaem9NbUllNGlxNzU1TA?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이준석 "이재명, 자꾸 자기소개...취약한 자존감에 상실불안감" - 펜앤마이크
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이준석 "이재명, 자꾸 자기소개...취약한 자존감에 상실불안감"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE5fQjk4eDlndFFTbEFzZVRTOUx0T2J3Qm9CNEdaRzkwZ2VCMTdGS25OOUtjVXJSMm40LVJINGYtVXR3RzVDbFRoaGp6MzNPOXpLM2x2RFZzVnpYSloyYklPTkRXZk9wRXhkd01WdjVEQdIBb0FVX3lxTE5fQjk4eDlndFFTbEFzZVRTOUx0T2J3Qm9CNEdaRzkwZ2VCMTdGS25OOUtjVXJSMm40LVJINGYtVXR3RzVDbFRoaGp6MzNPOXpLM2x2RFZzVnpYSloyYklPTkRXZk9wRXhkd01WdjVEQQ?oc=5)
+
+---
+
+## [검색 후보] 천하람 (직함 확인 필요)
+**기사 제목:** [남도초대석] 천하람은 왜 다시 순천인가 - 남도방송
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 천하람은 왜 다시 순천인가
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE85RmNoSGtTOVZzSTRpZ0dvQjY3U2FudzNLaTlpdGZmdDMtRFFjb3ZsNk9xVG1oN1lIZWNoRHR0N0NjN0pxSzZqa3laOXNmR0plMzZialozY1ZMdUg1dkxUVS1NaWE0Z1NJUVJJ0gFvQVVfeXFMUFFSX2RCUDJrWU40VTZZSTdrSzI3U05uN3duRG5ibWlKNDJ2REdZWGxQRnFCWlpMTTVLTmJOTnhhRlpkZGpTVDBiOEFLeUloMElGTkMwQ0U0a25JcUJ1cERhLVlpUUNLNWZ3SGNJVmIw?oc=5)
+
+---
+

@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-02T04:21:15.342Z",
+  "lastCheckedAt": "2026-12-02T04:31:22.804Z",
   "seenPostIds": {
-    "62be14fb51e784204da96a276f34caa990b4830e847d3a414ad19dc4163c89c1": {
-      "seenAt": "2026-11-29T12:01:22.885Z",
-      "title": "與 152명 \"갈등 안돼\"…김민석·정청래는 불참 - 연합뉴스TV",
-      "targetName": "김민석"
-    },
-    "1eda26720fdc4c4306fe111edd7f15d2c62479ec00409baa025b7b89d418037b": {
-      "seenAt": "2026-11-29T12:11:13.827Z",
-      "title": "與 152명 \"갈등 안돼\"…김민석·정청래는 불참 - 연합뉴스TV",
-      "targetName": "정청래"
-    },
-    "c862bdc79a48f7260e5243c01cab6f2fae890513aa054d29919a08053b6460db": {
-      "seenAt": "2026-11-29T12:14:32.800Z",
-      "title": "윤상현 \"판사 출신 장동혁, 검사 출신 한동훈 법정 다툼 안돼…정치로 풀어야\" - 뉴시스",
-      "targetName": "한동훈"
-    },
     "028078ce3a72af530aadaaba4c34782c5d7b53ae2223e8c65a35b850e98de8a9": {
       "seenAt": "2026-11-29T12:14:33.826Z",
       "title": "한동훈, 제명 10개월만에 법적 대응 “당게에 가입한 적도 글을 쓴 적도 없다” - 경향신문",
@@ -2515,31 +2500,29 @@
       "seenAt": "2026-12-02T04:21:17.944Z",
       "title": "[전격시사] 유시민 저격에 움찔 ‘민주’ 한동훈 공격에 흔들 ‘국힘’? (이용우) “유시민 뇌피셜 문제” vs (박충권) “한동훈에 공감대 없어” - KBS 뉴스",
       "targetName": "한동훈"
+    },
+    "0e9003bb1061d63b91cf94a74a1a7dd5ca6f5080720e090c45ed635f86e8f60c": {
+      "seenAt": "2026-12-02T04:31:24.314Z",
+      "title": "李 \"권력에 '광인' 행태 보이는 사람 있어\"…이준석 \"자기소개하는 이유가 뭔가\" - 데일리안",
+      "targetName": "이준석"
+    },
+    "9e6da7a0647091902bf23598abe4a0067aebed55a591d7ea87ef56dd7bc32786": {
+      "seenAt": "2026-12-02T04:31:24.903Z",
+      "title": "이준석 \"이재명, 자꾸 자기소개...취약한 자존감에 상실불안감\" - 펜앤마이크",
+      "targetName": "이재명"
+    },
+    "cf7d0da41893f632d6e3f4e092a17e8cab90c95f41fe645115a34cc24b253c64": {
+      "seenAt": "2026-12-02T04:31:25.505Z",
+      "title": "[남도초대석] 천하람은 왜 다시 순천인가 - 남도방송",
+      "targetName": "천하람"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "0e9003bb1061d63b91cf94a74a1a7dd5ca6f5080720e090c45ed635f86e8f60c",
-        "targetId": "lee_junseok",
-        "targetName": "이준석",
-        "targetTitle": "개혁신당 의원",
-        "title": "李 \"권력에 '광인' 행태 보이는 사람 있어\"…이준석 \"자기소개하는 이유가 뭔가\" - 데일리안",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1MG1XS1FQWEYwZDZlcmVsV0VJOVlEZ1kxVU8zajU5UC00MGZkTEZydFpiN1Z6U29Rc1dzZmNVdnIydy05dEdaem9NbUllNGlxNzU1TA?oc=5\" target=\"_blank\">李 \"권력에 '광인' 행태 보이는 사람 있어\"…이준석 \"자기소개하는 이유가 뭔가\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">데일리안</font>",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1MG1XS1FQWEYwZDZlcmVsV0VJOVlEZ1kxVU8zajU5UC00MGZkTEZydFpiN1Z6U29Rc1dzZmNVdnIydy05dEdaem9NbUllNGlxNzU1TA?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 02:10:00 GMT",
-        "source": "데일리안",
-        "ageHours": 2.2
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "a6afd13989fceaffd732858f2c2fd49ac6daac13eb3fb2ae38b88d6b1ac3b8cc",
-    "title": "[전격시사] 유시민 저격에 움찔 ‘민주’ 한동훈 공격에 흔들 ‘국힘’? (이용우) “유시민 뇌피셜 문제” vs (박충권) “한동훈에 공감대 없어” - KBS 뉴스",
+    "postId": "cf7d0da41893f632d6e3f4e092a17e8cab90c95f41fe645115a34cc24b253c64",
+    "title": "[남도초대석] 천하람은 왜 다시 순천인가 - 남도방송",
     "bot": "jongsuk_pol_bot",
-    "runId": "46809210567",
-    "sentAt": "2026-12-02T04:21:17.618Z"
+    "runId": "46810413255",
+    "sentAt": "2026-12-02T04:31:25.208Z"
   }
 }
