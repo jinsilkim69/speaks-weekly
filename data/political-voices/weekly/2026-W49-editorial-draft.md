@@ -6904,3 +6904,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** "절차, 내용 모두 잘못"…한동훈, 마침내 제명무효소송·효력정지 가처분 신청 등 [12/2(수) 데일리안 퇴근길 뉴스] - 데일리안
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] "절차, 내용 모두 잘못"…한동훈, 마침내 제명무효소송·효력정지 가처분 신청 등
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMimAJBVV95cUxNWmtQUkZLSDBnNUZOeFl0ZVNWT0FBUjhYcjBRd0VfTUZqVzZaZThXaEZjSGJhOThPQ01fZ3FQY0VKel9uaXZmTDdXZ2RIdUVtSG5vTFhMdUZaUFQzdmp2QV9sR19LMmMwZmZVanA2Xy14SlBjLTZPbWxPWEg0QUNaWjcxVmo2c29GckpOU1Z6dTlfbGZOMmtvdGQ0OXlNV1pZYlpfdFlkeW5FY1VINV8zNG5sM1c1ZVpxOWdwcHBDYUdCeVhHMUtFYWNqeUFSblQtZWFSM0pIUzdnbkt1b1R4NFJRbUtrTXZGOTV3c1lKTldKWnlsLWEtbWdBTUVMQnRrS01PZDIxZFNUeGJPc1Vhb3NOQzVXczZG?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 최민희 "신천지 의혹 책임 안 묻겠다"…이성윤 "김민석 책임 물어야" - 스페셜타임스
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 최민희 "신천지 의혹 책임 안 묻겠다"…이성윤 "김민석 책임 물어야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMic0FVX3lxTE1qX3F4R0lNYk83LWxGdmZ0VXBPUXh5ckVBNVM1QkJ5NVh5VDF1bDR4ay14TXd0Z1JvVE5Ca1ZsaEZ5WDJrY1B5S05wSlRwNm5BVDh5emJESWhxQXVfb2F0b3FWNkNZdTFJaU5tSWVwRF9QWkU?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 송영길 "정청래, 정체성 불분명…조국혁신당 좋으면 가시라" - 아이뉴스24
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 "정청래, 정체성 불분명…조국혁신당 좋으면 가시라"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1VR2hOZDdaS1UzOE5Oa1dVMnI0alRjVDhEdm9UeHBQR09MdGs1NHRLS2h5Z3BNX0pPUmN6b1J6MTJnaXB2S0gtNmVkUk8?oc=5)
+
+---
+

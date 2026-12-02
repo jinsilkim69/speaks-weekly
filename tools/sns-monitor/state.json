@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-02T08:21:15.940Z",
+  "lastCheckedAt": "2026-12-02T08:31:15.355Z",
   "seenPostIds": {
-    "9b540bddfc3f7e7f8a59a2b47b632c0fcb81b76aba97c83224475800a87e5e42": {
-      "seenAt": "2026-11-29T21:11:22.219Z",
-      "title": "62 of the most stupid things Donald Trump has ever said - Indy100",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "0a202595383a4c297f6b8c81fe3901be864a685c6817e4348177d1e1a84a5ba0": {
-      "seenAt": "2026-11-29T21:31:18.286Z",
-      "title": "Fox News’ Brit Hume Rips Trump’s AI Renaming Demand: ‘This Is America’ - Newsweek",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "992c194fed08e967c5daef13a13e7aa9c4b3bb0394f0109344a86c400d0039b7": {
-      "seenAt": "2026-11-29T21:51:13.930Z",
-      "title": "이재명 대통령 “임기 아직 3년 6개월 남았다... 사필귀정 믿는다” - 위키트리",
-      "targetName": "이재명"
-    },
     "d862947e8e4c6f50a3eeb017d0f48db9e7c7b77b55ba8b46d105c9c0a0723776": {
       "seenAt": "2026-11-29T22:01:15.601Z",
       "title": "이준석 “삼전닉스 흔들리는데 李대통령, 자국의 핵심산업을 저주” - 문화일보",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-02T08:21:18.574Z",
       "title": "이 대통령, 유시민 저격?...장동혁 \"거울 봤나\"·\"이준석 \"자기 소개\" [앵커리포트] - YTN",
       "targetName": "이준석"
+    },
+    "2f093fd81b5b516ce9843c1f892a7def025f9fba94d71679337be7e8e041c4e2": {
+      "seenAt": "2026-12-02T08:31:16.812Z",
+      "title": "\"절차, 내용 모두 잘못\"…한동훈, 마침내 제명무효소송·효력정지 가처분 신청 등 [12/2(수) 데일리안 퇴근길 뉴스] - 데일리안",
+      "targetName": "한동훈"
+    },
+    "6a25b0c4b5f148b73cd5460ea8caa01ad5ce5f48a4b3bc68a1adfceaadc93544": {
+      "seenAt": "2026-12-02T08:31:17.553Z",
+      "title": "최민희 \"신천지 의혹 책임 안 묻겠다\"…이성윤 \"김민석 책임 물어야\" - 스페셜타임스",
+      "targetName": "김민석"
+    },
+    "231522f09530a1145fc74dbe3c5cf149970582d18c9117529e639d8a613b0168": {
+      "seenAt": "2026-12-02T08:31:18.309Z",
+      "title": "송영길 \"정청래, 정체성 불분명…조국혁신당 좋으면 가시라\" - 아이뉴스24",
+      "targetName": "정청래"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "2f093fd81b5b516ce9843c1f892a7def025f9fba94d71679337be7e8e041c4e2",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "\"절차, 내용 모두 잘못\"…한동훈, 마침내 제명무효소송·효력정지 가처분 신청 등 [12/2(수) 데일리안 퇴근길 뉴스] - 데일리안",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMimAJBVV95cUxNWmtQUkZLSDBnNUZOeFl0ZVNWT0FBUjhYcjBRd0VfTUZqVzZaZThXaEZjSGJhOThPQ01fZ3FQY0VKel9uaXZmTDdXZ2RIdUVtSG5vTFhMdUZaUFQzdmp2QV9sR19LMmMwZmZVanA2Xy14SlBjLTZPbWxPWEg0QUNaWjcxVmo2c29GckpOU1Z6dTlfbGZOMmtvdGQ0OXlNV1pZYlpfdFlkeW5FY1VINV8zNG5sM1c1ZVpxOWdwcHBDYUdCeVhHMUtFYWNqeUFSblQtZWFSM0pIUzdnbkt1b1R4NFJRbUtrTXZGOTV3c1lKTldKWnlsLWEtbWdBTUVMQnRrS01PZDIxZFNUeGJPc1Vhb3NOQzVXczZG?oc=5\" target=\"_blank\">\"절차, 내용 모두 잘못\"…한동훈, 마침내 제명무효소송·효력정지 가처분 신청 등 [12/2(수) 데일리안 퇴근길 뉴스]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">데일리안</font>",
-        "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNWmtQUkZLSDBnNUZOeFl0ZVNWT0FBUjhYcjBRd0VfTUZqVzZaZThXaEZjSGJhOThPQ01fZ3FQY0VKel9uaXZmTDdXZ2RIdUVtSG5vTFhMdUZaUFQzdmp2QV9sR19LMmMwZmZVanA2Xy14SlBjLTZPbWxPWEg0QUNaWjcxVmo2c29GckpOU1Z6dTlfbGZOMmtvdGQ0OXlNV1pZYlpfdFlkeW5FY1VINV8zNG5sM1c1ZVpxOWdwcHBDYUdCeVhHMUtFYWNqeUFSblQtZWFSM0pIUzdnbkt1b1R4NFJRbUtrTXZGOTV3c1lKTldKWnlsLWEtbWdBTUVMQnRrS01PZDIxZFNUeGJPc1Vhb3NOQzVXczZG?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 07:35:00 GMT",
-        "source": "데일리안",
-        "ageHours": 0.6
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "6a25b0c4b5f148b73cd5460ea8caa01ad5ce5f48a4b3bc68a1adfceaadc93544",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "최민희 \"신천지 의혹 책임 안 묻겠다\"…이성윤 \"김민석 책임 물어야\" - 스페셜타임스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE1qX3F4R0lNYk83LWxGdmZ0VXBPUXh5ckVBNVM1QkJ5NVh5VDF1bDR4ay14TXd0Z1JvVE5Ca1ZsaEZ5WDJrY1B5S05wSlRwNm5BVDh5emJESWhxQXVfb2F0b3FWNkNZdTFJaU5tSWVwRF9QWkU?oc=5\" target=\"_blank\">최민희 \"신천지 의혹 책임 안 묻겠다\"…이성윤 \"김민석 책임 물어야\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">스페셜타임스</font>",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1qX3F4R0lNYk83LWxGdmZ0VXBPUXh5ckVBNVM1QkJ5NVh5VDF1bDR4ay14TXd0Z1JvVE5Ca1ZsaEZ5WDJrY1B5S05wSlRwNm5BVDh5emJESWhxQXVfb2F0b3FWNkNZdTFJaU5tSWVwRF9QWkU?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 07:55:00 GMT",
-        "source": "스페셜타임스",
-        "ageHours": 0.3
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "231522f09530a1145fc74dbe3c5cf149970582d18c9117529e639d8a613b0168",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "송영길 \"정청래, 정체성 불분명…조국혁신당 좋으면 가시라\" - 아이뉴스24",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE1VR2hOZDdaS1UzOE5Oa1dVMnI0alRjVDhEdm9UeHBQR09MdGs1NHRLS2h5Z3BNX0pPUmN6b1J6MTJnaXB2S0gtNmVkUk8?oc=5\" target=\"_blank\">송영길 \"정청래, 정체성 불분명…조국혁신당 좋으면 가시라\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">아이뉴스24</font>",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1VR2hOZDdaS1UzOE5Oa1dVMnI0alRjVDhEdm9UeHBQR09MdGs1NHRLS2h5Z3BNX0pPUmN6b1J6MTJnaXB2S0gtNmVkUk8?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 06:01:41 GMT",
-        "source": "아이뉴스24",
-        "ageHours": 2.3
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "cf7e90d63696257448b9d3156f2a970b8f92837a3f33a81264ace2e9503a3ea6",
@@ -2613,13 +2565,61 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "0b5afa157040b228d76ab5a89b5cd7cf0eaeb11eb3368dac25519b678da68dd0",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "“조작 제명 무효”…한동훈, 10개월 만에 법원에 무효 소송·효력정지 가처분 신청 - 주간경향",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xNHgyd2lfOGVzREhMblQtQjlNdmtfTzUxQ0FqU281RERzM05vYjFJWjI2cEJMdkMwWDdnVWZDbzVlQUI1ME13SGJrNVJYZnNNN1h5Q3VERFE4c0hjTUE?oc=5\" target=\"_blank\">“조작 제명 무효”…한동훈, 10개월 만에 법원에 무효 소송·효력정지 가처분 신청</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">주간경향</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xNHgyd2lfOGVzREhMblQtQjlNdmtfTzUxQ0FqU281RERzM05vYjFJWjI2cEJMdkMwWDdnVWZDbzVlQUI1ME13SGJrNVJYZnNNN1h5Q3VERFE4c0hjTUE?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 07:48:00 GMT",
+        "source": "주간경향",
+        "ageHours": 0.7
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "5b71aec245997e9b8622fcc7ff35cb9692fdab6f644812bf9b7b0d7e2b47dc85",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "결국 법원으로 간 한동훈…관망파 누구 손 들어줄까 [불편한 여의도] - 중앙일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNZTBrU0NneXRjT2ZWcjZvUW5VUlhZYklJR1NRWVZ6WjRGOUwyUnFmMnB5YWZmWWRfVXg3R2dubHJFcDgxazZFTjU0ZGFqcExzcEpuanNR?oc=5\" target=\"_blank\">결국 법원으로 간 한동훈…관망파 누구 손 들어줄까 [불편한 여의도]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중앙일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNZTBrU0NneXRjT2ZWcjZvUW5VUlhZYklJR1NRWVZ6WjRGOUwyUnFmMnB5YWZmWWRfVXg3R2dubHJFcDgxazZFTjU0ZGFqcExzcEpuanNR?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 07:57:13 GMT",
+        "source": "중앙일보",
+        "ageHours": 0.6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "4fa321616e4485377bc5fa6b60dbc05c774daa6d46e7bcb4cc2f2e2845e9a4ea",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "김재욱 \"김민석은 사마의, 한동훈은 손책…조국, 장동혁은?\"[한판승부] - 노컷뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aNGpXQnhRMDVoc0RRVEZiTDUzZVNDVEIta1hjSW9seTdHT29ZalJVTkpTemZWX2ZXdHRabHZnRlhfdllReV9ubnpDaHIxeGg5eEE?oc=5\" target=\"_blank\">김재욱 \"김민석은 사마의, 한동훈은 손책…조국, 장동혁은?\"[한판승부]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">노컷뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aNGpXQnhRMDVoc0RRVEZiTDUzZVNDVEIta1hjSW9seTdHT29ZalJVTkpTemZWX2ZXdHRabHZnRlhfdllReV9ubnpDaHIxeGg5eEE?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 23:00:00 GMT",
+        "source": "노컷뉴스",
+        "ageHours": 9.5
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "1784ec9bf96cac7c0411872a8f6e55bd990ee7b05557d74678cae12cd100b11b",
-    "title": "이 대통령, 유시민 저격?...장동혁 \"거울 봤나\"·\"이준석 \"자기 소개\" [앵커리포트] - YTN",
+    "postId": "231522f09530a1145fc74dbe3c5cf149970582d18c9117529e639d8a613b0168",
+    "title": "송영길 \"정청래, 정체성 불분명…조국혁신당 좋으면 가시라\" - 아이뉴스24",
     "bot": "jongsuk_pol_bot",
-    "runId": "46840457797",
-    "sentAt": "2026-12-02T08:21:18.229Z"
+    "runId": "46841994357",
+    "sentAt": "2026-12-02T08:31:17.911Z"
   }
 }
