@@ -7138,3 +7138,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 "속초해경 72정 인양 예산 반영…유가족 한 풀기를" - 뉴스1
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 "속초해경 72정 인양 예산 반영…유가족 한 풀기를"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE40NHk0Y2ZNMkhQb3JqRnVYRzEwNVFHbmRzRGRzZDdMVVRaSG9nVFdHS0pURWVrLW94N2xraHJHbXdkbnhLMnBEYldjQVlIS2JtUmVvbW5QeU1Wdw?oc=5)
+
+---
+
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 로버트 잉거솔 인용한 李대통령에 이준석 “자기 소개 박력있다” - 문화일보
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 로버트 잉거솔 인용한 李대통령에 이준석 “자기 소개 박력있다”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUEFVX3lxTE05c0NQdjZxNXhKckZsMVpVRE50WXdiU2IwaEFjZEtkWUZRclNJbFUtVmVPT0RwSFlDUEVndUtKVTdCdTlWcll1RXU2cEFidlM2?oc=5)
+
+---
+
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** [속보] 이준석, 李 `권력에 광인 행태` 언급에 `왜 자꾸 자기소개를?` - 매일신문
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이준석, 李 `권력에 광인 행태` 언급에 `왜 자꾸 자기소개를?`
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Gb3VBdFJMQk5uWUVWODFRWVJxQXVka2RHTnZrM2VtNEVCbk81Ui1FLV9sOUxMaFVkYk8zbmp0WHVCd1RfYUVNblU2UXhDalJJM21HdzZHM2NHbDl1QkxZcDZR?oc=5)
+
+---
+

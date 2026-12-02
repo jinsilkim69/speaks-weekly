@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-02T09:21:20.021Z",
+  "lastCheckedAt": "2026-12-02T09:31:16.036Z",
   "seenPostIds": {
-    "dc0bd8afb0bf8e2801224b7fe60031914f0e480dca8476aa072a86622e9bf034": {
-      "seenAt": "2026-11-29T23:41:27.118Z",
-      "title": "\"이재명 대통령과 따뜻한 대화\" 복권 1등 당첨자가 밝힌 길몽 - 머니투데이 - 머니투데이",
-      "targetName": "이재명"
-    },
-    "7043b65c744a197e380873deac7621b0e25ff46fd7f419fa6db8cea4b5226e5f": {
-      "seenAt": "2026-11-29T23:41:27.854Z",
-      "title": "“한동훈, 1000개 이상 저질 게시물을 양산한 명의 도용자 에 법적 조치하라” - 주간경향",
-      "targetName": "한동훈"
-    },
-    "a77e7907ff240b405c2a293a6e2de9a6e05005de5426a4e32c9967e01d5577f7": {
-      "seenAt": "2026-11-29T23:41:28.587Z",
-      "title": "'당대표 리스크'에 빠진 여야…'김민석~장동혁' 누가 먼저 퇴장할까 - 데일리안",
-      "targetName": "김민석"
-    },
     "b5a4025640ee0a53421aad645a6a3035ee5cc2e2a108156fc969cec167cfa957": {
       "seenAt": "2026-11-30T00:01:16.979Z",
       "title": "안철수, 한동훈에 “왜 당원게시판 피해자인 당과 싸우며 대여투쟁 발목 잡나” - 경향신문",
@@ -2515,63 +2500,29 @@
       "seenAt": "2026-12-02T09:21:23.491Z",
       "title": "최민희 한발 물러섰지만, 김민석 책임론 또 꺼낸 이성윤… 친청 미묘한 균열 - 아시아투데이",
       "targetName": "김민석"
+    },
+    "b213c12d42a6ea38af2de9012db8d9c78b86df7941aa60924c87df8ddeb0f6d5": {
+      "seenAt": "2026-12-02T09:31:17.178Z",
+      "title": "정청래 \"속초해경 72정 인양 예산 반영…유가족 한 풀기를\" - 뉴스1",
+      "targetName": "정청래"
+    },
+    "8182add004661ca19cf1e94cb3b345bb8b6eef0afb192e76ff7a8c0d97b3f58f": {
+      "seenAt": "2026-12-02T09:31:17.878Z",
+      "title": "로버트 잉거솔 인용한 李대통령에 이준석 “자기 소개 박력있다” - 문화일보",
+      "targetName": "이준석"
+    },
+    "101a576fbbe69d3daf48abb72911155f60a5da23ececaabdb5c40bb9f1be3117": {
+      "seenAt": "2026-12-02T09:31:18.564Z",
+      "title": "[속보] 이준석, 李 `권력에 광인 행태` 언급에 `왜 자꾸 자기소개를?` - 매일신문",
+      "targetName": "이준석"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "b213c12d42a6ea38af2de9012db8d9c78b86df7941aa60924c87df8ddeb0f6d5",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "정청래 \"속초해경 72정 인양 예산 반영…유가족 한 풀기를\" - 뉴스1",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE40NHk0Y2ZNMkhQb3JqRnVYRzEwNVFHbmRzRGRzZDdMVVRaSG9nVFdHS0pURWVrLW94N2xraHJHbXdkbnhLMnBEYldjQVlIS2JtUmVvbW5QeU1Wdw?oc=5\" target=\"_blank\">정청래 \"속초해경 72정 인양 예산 반영…유가족 한 풀기를\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스1</font>",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40NHk0Y2ZNMkhQb3JqRnVYRzEwNVFHbmRzRGRzZDdMVVRaSG9nVFdHS0pURWVrLW94N2xraHJHbXdkbnhLMnBEYldjQVlIS2JtUmVvbW5QeU1Wdw?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 08:43:43 GMT",
-        "source": "뉴스1",
-        "ageHours": 0.5
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "8182add004661ca19cf1e94cb3b345bb8b6eef0afb192e76ff7a8c0d97b3f58f",
-        "targetId": "lee_junseok",
-        "targetName": "이준석",
-        "targetTitle": "개혁신당 의원",
-        "title": "로버트 잉거솔 인용한 李대통령에 이준석 “자기 소개 박력있다” - 문화일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE05c0NQdjZxNXhKckZsMVpVRE50WXdiU2IwaEFjZEtkWUZRclNJbFUtVmVPT0RwSFlDUEVndUtKVTdCdTlWcll1RXU2cEFidlM2?oc=5\" target=\"_blank\">로버트 잉거솔 인용한 李대통령에 이준석 “자기 소개 박력있다”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">문화일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05c0NQdjZxNXhKckZsMVpVRE50WXdiU2IwaEFjZEtkWUZRclNJbFUtVmVPT0RwSFlDUEVndUtKVTdCdTlWcll1RXU2cEFidlM2?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 09:07:17 GMT",
-        "source": "문화일보",
-        "ageHours": 0.1
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "101a576fbbe69d3daf48abb72911155f60a5da23ececaabdb5c40bb9f1be3117",
-        "targetId": "lee_junseok",
-        "targetName": "이준석",
-        "targetTitle": "개혁신당 의원",
-        "title": "[속보] 이준석, 李 `권력에 광인 행태` 언급에 `왜 자꾸 자기소개를?` - 매일신문",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Gb3VBdFJMQk5uWUVWODFRWVJxQXVka2RHTnZrM2VtNEVCbk81Ui1FLV9sOUxMaFVkYk8zbmp0WHVCd1RfYUVNblU2UXhDalJJM21HdzZHM2NHbDl1QkxZcDZR?oc=5\" target=\"_blank\">[속보] 이준석, 李 `권력에 광인 행태` 언급에 `왜 자꾸 자기소개를?`</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일신문</font>",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Gb3VBdFJMQk5uWUVWODFRWVJxQXVka2RHTnZrM2VtNEVCbk81Ui1FLV9sOUxMaFVkYk8zbmp0WHVCd1RfYUVNblU2UXhDalJJM21HdzZHM2NHbDl1QkxZcDZR?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 09:13:59 GMT",
-        "source": "매일신문",
-        "ageHours": 0.1
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "56bf94eeff4ae1b97ea956599203d1dec2747b5277375721ab9672b787109394",
-    "title": "최민희 한발 물러섰지만, 김민석 책임론 또 꺼낸 이성윤… 친청 미묘한 균열 - 아시아투데이",
+    "postId": "101a576fbbe69d3daf48abb72911155f60a5da23ececaabdb5c40bb9f1be3117",
+    "title": "[속보] 이준석, 李 `권력에 광인 행태` 언급에 `왜 자꾸 자기소개를?` - 매일신문",
     "bot": "jongsuk_pol_bot",
-    "runId": "46850092080",
-    "sentAt": "2026-12-02T09:21:23.082Z"
+    "runId": "46851775942",
+    "sentAt": "2026-12-02T09:31:18.228Z"
   }
 }
