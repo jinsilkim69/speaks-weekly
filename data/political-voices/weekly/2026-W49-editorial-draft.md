@@ -5877,3 +5877,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** [포토] 축사하는 한동훈 무소속 의원 - 뉴데일리
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 축사하는 한동훈 무소속 의원
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMie0FVX3lxTFB6LXRGT3UzcWZ0cWRFd0N6U0F2YncwODMwMElNTXVWeWVNd2dZdzVyejNkeVliM25fdWJSTW9YN2poYkhORzlkUktSSzBOaDBTY2RpaTF5M0Y5eHdaUWdGOGVkT29nZHRfaFBNUWk2WUJadlRzY055eVNiUdIBgAFBVV95cUxPSTN1WVR1a3ZhZU9wbWdPdkh6NlA5ZC1nU25wWU4zbTZmZ0VRRkFUNGZXd0laMFBQaTJWSkRDM0I3V1RSNzB3Rk5fQTFXYjl1Q05aUWhHUWUtWmNrRy1BWGxyU2lOUWZ1X1BmcGdUVlVhbDAyYVpoZnlkS29GVUNIMA?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 신인규 "김민석 징계 청원은 보험사기"…물타기 직격 - 평화나무
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 신인규 "김민석 징계 청원은 보험사기"…물타기 직격
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTFBPMDY3QVVHRDBqc1pUanlUdEJXbzN6TF9NQ3VmRjRwY0cxY0N2VUVrQldOb3VqOVFRZVJGWHZaTDFTRl80c291eWcybGU4YW5rWkt2N3pNQjZEREo4WXc2RnY3RnZlQ24wNnc?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 민주당 대표, K-보너스·예산 '법정시한 내 처리' - 브레이크뉴스
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 민주당 대표, K-보너스·예산 '법정시한 내 처리'
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1MUk9Yb0hUNmRVakpHUkk1MU9ELWZEaEJPdGwydHBUWWxLb2lPRzljUG9qczl2V21hX19fM0FGRDB5Y3kwTzluZg?oc=5)
+
+---
+

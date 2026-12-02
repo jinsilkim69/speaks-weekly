@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-02T02:11:16.375Z",
+  "lastCheckedAt": "2026-12-02T02:21:16.446Z",
   "seenPostIds": {
-    "b6e254be001c06786acd028d9f887be5842449adbe161a2e65f866686fcf364b": {
-      "seenAt": "2026-11-29T10:01:16.064Z",
-      "title": "민주당 의원 152명 '당 단합·민생 전념' 공동성명…김민석·정청래 '불참' - 데일리안",
-      "targetName": "정청래"
-    },
-    "286cb86dd9f9e46d69d187340efeaa56a4be8fe4c4b0a5a16958c534f2b7cc55": {
-      "seenAt": "2026-11-29T10:01:16.703Z",
-      "title": "이재명 대통령, 북악산서 출입기자단과 즉석 간담회 - www.kyongbuk.co.kr",
-      "targetName": "이재명"
-    },
     "8f7b70d2019af7dae6ea206c5b5f6cfe9a15254354dbb96d93190869cd4e2ec9": {
       "seenAt": "2026-11-29T10:11:13.792Z",
       "title": "與 152명 “계파 갈등 멈춰야”…‘당사자’ 김민석·정청래는 빠졌다 - 중앙일보",
@@ -2510,14 +2500,78 @@
       "seenAt": "2026-12-02T02:11:18.474Z",
       "title": "US House approves bipartisan energy permitting bill, sending it to Trump - Modesto Bee",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "f9fc0b85b8dd57df1d4748ccd02cad6caf7d25e6bc1ee8c179dba70ed388e32b": {
+      "seenAt": "2026-12-02T02:21:17.547Z",
+      "title": "[포토] 축사하는 한동훈 무소속 의원 - 뉴데일리",
+      "targetName": "한동훈"
+    },
+    "10e6078afbca60111ff1f112fb7f8f611706a8b7e02db47c39cb44206ddc53e1": {
+      "seenAt": "2026-12-02T02:21:18.282Z",
+      "title": "신인규 \"김민석 징계 청원은 보험사기\"…물타기 직격 - 평화나무",
+      "targetName": "김민석"
+    },
+    "54edee1654613987bdf7a4e340380599d34bb992b722cf7378afe8957645f90c": {
+      "seenAt": "2026-12-02T02:21:18.910Z",
+      "title": "김민석 민주당 대표, K-보너스·예산 '법정시한 내 처리' - 브레이크뉴스",
+      "targetName": "김민석"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "ca109802657e33c140a124a22e04c3727b7d995b01d8c50cb70f2f5c1d482eb2",
+        "targetId": "lee_junseok",
+        "targetName": "이준석",
+        "targetTitle": "개혁신당 의원",
+        "title": "李 \"권력에 '광인' 행태 보이는 사람 있어\"…이준석 \"자기소개하는 이유가 뭔가\" - 데일리안",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMijgJBVV95cUxOQnRkbHhxQlFnd2Z3UXpkeUNEcU1xQ2tqNEpRUmhIUHQ1UGFJYlFkeVllblJrX1BsLV9Kd2EzUGtyMVdoWk9ONk9VcUZ1dVZITUhJSlJTTUJFS1FsUlNxWnBCYTJCN3JiVnhqNW1rVWtTSi1ZMVJFd2pNd1Z4OHFRUHh5LTFXeFNpLWN0MlBXTkQ1b0NaZklVRWVDYTVBZ0psbGdvdGRXdnRwYXc3bWJSWmpmUm96WWxqOGQxYlVxUzB6VXZFY3M5Rl9NT29fRkNBdGxrZ3dGWXlLS2RRTU5lV0dwTmpodERLaThPRkRXaTBCZ21hSDZzLVc5UlVhN2lPME8xcjdXc1JDNE5iSnc?oc=5\" target=\"_blank\">李 \"권력에 '광인' 행태 보이는 사람 있어\"…이준석 \"자기소개하는 이유가 뭔가\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">데일리안</font>",
+        "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOQnRkbHhxQlFnd2Z3UXpkeUNEcU1xQ2tqNEpRUmhIUHQ1UGFJYlFkeVllblJrX1BsLV9Kd2EzUGtyMVdoWk9ONk9VcUZ1dVZITUhJSlJTTUJFS1FsUlNxWnBCYTJCN3JiVnhqNW1rVWtTSi1ZMVJFd2pNd1Z4OHFRUHh5LTFXeFNpLWN0MlBXTkQ1b0NaZklVRWVDYTVBZ0psbGdvdGRXdnRwYXc3bWJSWmpmUm96WWxqOGQxYlVxUzB6VXZFY3M5Rl9NT29fRkNBdGxrZ3dGWXlLS2RRTU5lV0dwTmpodERLaThPRkRXaTBCZ21hSDZzLVc5UlVhN2lPME8xcjdXc1JDNE5iSnc?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 02:10:00 GMT",
+        "source": "데일리안",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "96ccab05e6f445ddb34f0c6bce57fc6367087963b98922deda72b1c8ed1577d3",
+        "targetId": "cheon_haram",
+        "targetName": "천하람",
+        "targetTitle": "개혁신당 원내대표",
+        "title": "[정국진단] 천하람 \"최대한 경기남부서 성과 내야…'동탄 모델' 작동하면 희망적\" - 뉴스핌",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uOHJSaHRabVprMzkxVUtkNFA3bG1lYlN0eEhlS052aWRicThiSFZDbzRaT0ZOLUZydUVuQW9oX2s2bV9QTURCV0dOV3V2QjNjRXZadzNFVUZnWkd2?oc=5\" target=\"_blank\">[정국진단] 천하람 \"최대한 경기남부서 성과 내야…'동탄 모델' 작동하면 희망적\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스핌</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uOHJSaHRabVprMzkxVUtkNFA3bG1lYlN0eEhlS052aWRicThiSFZDbzRaT0ZOLUZydUVuQW9oX2s2bV9QTURCV0dOV3V2QjNjRXZadzNFVUZnWkd2?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 02:16:08 GMT",
+        "source": "뉴스핌",
+        "ageHours": 0.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "2010ec6c6f1f7055953d17c8defa48930aab0676102cc13563a6eb542be6db54",
+        "targetId": "shin_jangsik",
+        "targetName": "신장식",
+        "targetTitle": "조국혁신당 원내대변인",
+        "title": "[전격시사] 신장식 조국혁신당 대표 - “국힘 ‘윤 어게인’ 주류화 심각, 제도권 극우 세력 막을 것…‘탄핵 반대’ 법관대표들, 고발할 것” 조국혁신당 “자강 필요”, 왜? - KBS 뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE90Z3pIVHBJQ2FHNWFxQm16dXVNS2FCbTc4bzVhLWd1cVFhWlVIa3ZURU41cDFna0JIRFE4R1hCR0ZFSm5hd0FDNmFDdV9DWDBKemZYaDJteHNZeTQ?oc=5\" target=\"_blank\">[전격시사] 신장식 조국혁신당 대표 - “국힘 ‘윤 어게인’ 주류화 심각, 제도권 극우 세력 막을 것…‘탄핵 반대’ 법관대표들, 고발할 것” 조국혁신당 “자강 필요”, 왜?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBS 뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90Z3pIVHBJQ2FHNWFxQm16dXVNS2FCbTc4bzVhLWd1cVFhWlVIa3ZURU41cDFna0JIRFE4R1hCR0ZFSm5hd0FDNmFDdV9DWDBKemZYaDJteHNZeTQ?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 02:16:00 GMT",
+        "source": "KBS 뉴스",
+        "ageHours": 0.1
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "46a10bf3685d341e9191f5c0ee4b16d1a8010097d705b492bcef8e5649ec2077",
-    "title": "US House approves bipartisan energy permitting bill, sending it to Trump - Modesto Bee",
+    "postId": "54edee1654613987bdf7a4e340380599d34bb992b722cf7378afe8957645f90c",
+    "title": "김민석 민주당 대표, K-보너스·예산 '법정시한 내 처리' - 브레이크뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "46793088393",
-    "sentAt": "2026-12-02T02:11:18.125Z"
+    "runId": "46794349266",
+    "sentAt": "2026-12-02T02:21:18.580Z"
   }
 }
