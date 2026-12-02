@@ -6709,3 +6709,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈, ‘제명’ 소송·효력정지 가처분 신청…“내용·절차 모두 잘못” - 동아일보
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈, ‘제명’ 소송·효력정지 가처분 신청…“내용·절차 모두 잘못”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTE1JSjg2Y2VKVVhZWVgxd3JrczdObV9jYmFwRVpIYkhXZ19PUWU0MkJUN242ZzVkdmgyc0Q0YUNhSFhHT01LTU1KZDczUEZnU25vTC1hYVVybVRJazJTdThaZDhDeGFMYlN3LUJzd0FkVlV2MkpBaWhR0gFmQVVfeXFMTzFCSk83b3JULUtZOHVQLU83c1NEQkxQY2w2WExleVJMUEZ6VlVLQ3hCRlEyMjdtMkxnX1VSZ2c4em9EQWROdW9QdmVXX3RTM1Jfcm9SU3ZPTE9kOTdPM3Q4WF9uc2ln?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** [단독]정청래 당대표 때 추진한 속초해경 72정 인양에 힘 실렸다…내년 예산 217억 반영 - 아시아경제
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 당대표 때 추진한 속초해경 72정 인양에 힘 실렸다…내년 예산 217억 반영
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lVkhPTjRTX19pSUljVXphM3EyVmIyb0tKRExlVXRjbGlMVzJRTFNRcjJwQ2lXVVFxUFBPZjR5U0Rsc3lJV01xblhzX1ZBN1o0M3VZYlFBRFhaXzE2dEZPcQ?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당 충남도당, 지역 조직 확대 나선다 - OhmyNews
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당 충남도당, 지역 조직 확대 나선다
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTE5IR25fTjMxSGlRTWRSd0VrcnAwc2FYVkxaMWhxckhld0hxYS1vc0lCaTUwNEg3WW1DeTJTNjVxZk9GeFdPOE5taFVXblkyTV84WnpoYlRaRGwtcmNma0NfNTdtYnVndFZ5a0RTcTJadHNzTGU5WXFB0gF0QVVfeXFMTTJyVDNQUXVZRTAzaW1ONmRVZ21GdmdiM3VzdVVGWjFLeGt6cXczSHNoeWZpVFNSNmJ1VDF4Sm4yTUxMb1FpWUJ3WWRHdWljcVM5dW5keHJDQi1ZTDNuZGs4SnpDWldQTE5Yd1JxRGVhQXdEUlM?oc=5)
+
+---
+
