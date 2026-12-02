@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-02T20:11:18.700Z",
+  "lastCheckedAt": "2026-12-02T20:21:19.490Z",
   "seenPostIds": {
     "b26c3ef13cc0f2823fa178816075827f70b12f5cf2286dbdbf7e5e5ae1713327": {
       "seenAt": "2026-11-30T04:21:16.342Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-02T19:51:24.499Z",
       "title": "법관회의 '대법원장 탄핵 규탄' 입장에…조국혁신당 \"법관회의 의장 고발\" - 프레시안",
       "targetName": "조국"
+    },
+    "00a10cc4ff2f5994981bf1d5ddacfabbd4ae00cac0f8e435b5a7d92ce1516d98": {
+      "seenAt": "2026-12-02T20:21:21.244Z",
+      "title": "Canada taking Trump's threat of new tariffs seriously, negotiator says - Bradenton Herald",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "9f3cc48d8e734b1570253a66f7cc8c3d64049e8dab22825613416f7225c4a535",
-    "title": "법관회의 '대법원장 탄핵 규탄' 입장에…조국혁신당 \"법관회의 의장 고발\" - 프레시안",
+    "postId": "00a10cc4ff2f5994981bf1d5ddacfabbd4ae00cac0f8e435b5a7d92ce1516d98",
+    "title": "Canada taking Trump's threat of new tariffs seriously, negotiator says - Bradenton Herald",
     "bot": "jongsuk_pol_bot",
-    "runId": "46956647118",
-    "sentAt": "2026-12-02T19:51:23.953Z"
+    "runId": "46962307814",
+    "sentAt": "2026-12-02T20:21:20.502Z"
   }
 }
