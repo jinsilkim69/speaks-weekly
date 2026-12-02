@@ -7229,3 +7229,16 @@
 
 ---
 
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** "대통령께서 자꾸 자기소개를…" 李 '권력' 글 겨냥한 이준석의 말 - 이데일리
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] "대통령께서 자꾸 자기소개를…" 李 '권력' 글 겨냥한 이준석의 말
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMigAFBVV95cUxQVk1qdkZZS0RmbjR1RVlvaXNOdzR6bm03eGhpYUJUeEw4QXJJYVp1b01pMF8ybEFPSjVoOHppTURJQkNhcEdmSnZnRDQ5MGVIenotUkNPUms2QU5wRTRXTmxycEpDam9qN3VXWlZnZFd1VmtXcGk2SHYzcHkzWWtoSg?oc=5)
+
+---
+

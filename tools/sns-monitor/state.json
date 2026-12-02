@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-02T09:51:17.725Z",
+  "lastCheckedAt": "2026-12-02T10:01:16.083Z",
   "seenPostIds": {
-    "3e2015ee6914bee4398f8db077972f89101ed1726fb5a9b704457924baa312de": {
-      "seenAt": "2026-11-30T00:21:17.569Z",
-      "title": "안철수 \"한동훈, 당게 명의 도용자부터 고소하라…왜 당과 먼저 싸우나\" - 뉴시스",
-      "targetName": "한동훈"
-    },
-    "139f2e9960abda211375ba9f96094a5a18673cc725d77f27ee3e676c29f31e02": {
-      "seenAt": "2026-11-30T00:21:18.255Z",
-      "title": "Donald Trump Reams Out Fox News’ Shannon Bream for Saying ‘Artificial Intelligence’ - IMDb",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "a01f1ecdccb76887f8f5a791c8aef843a4eb0659c7896f577db0d430c8525bd4": {
       "seenAt": "2026-11-30T00:31:25.390Z",
       "title": "이준석 \"삼전닉스 주가 흔들리는데…대통령이 자국 핵심산업 저주하나\" - 뉴시스",
@@ -2510,14 +2500,19 @@
       "seenAt": "2026-12-02T09:51:19.884Z",
       "title": "오세훈·조국, 차기 대선후보 적합도 1위·4위 - 부산일보",
       "targetName": "조국"
+    },
+    "df98c366244697d662170a650999ec413e1870e0cc364bcf2be77a4f24e1e2d8": {
+      "seenAt": "2026-12-02T10:01:17.490Z",
+      "title": "\"대통령께서 자꾸 자기소개를…\" 李 '권력' 글 겨냥한 이준석의 말 - 이데일리",
+      "targetName": "이준석"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "c014897f21e979f90dd832cae87ce98af9e095cb01983726a8461fe5a599e412",
-    "title": "오세훈·조국, 차기 대선후보 적합도 1위·4위 - 부산일보",
+    "postId": "df98c366244697d662170a650999ec413e1870e0cc364bcf2be77a4f24e1e2d8",
+    "title": "\"대통령께서 자꾸 자기소개를…\" 李 '권력' 글 겨냥한 이준석의 말 - 이데일리",
     "bot": "jongsuk_pol_bot",
-    "runId": "46855144458",
-    "sentAt": "2026-12-02T09:51:19.540Z"
+    "runId": "46856836855",
+    "sentAt": "2026-12-02T10:01:16.788Z"
   }
 }
