@@ -426,5 +426,30 @@
       ],
       "impact": "추가 출처 및 맥락 확인 필요"
     }
+  },
+  {
+    "id": "dd90a0faf3b9650531fe95e0ac2454d7e8151ca3b56199f51262078e402ff83a",
+    "targetId": "donald_trump",
+    "targetName": "도널드 트럼프 (Donald Trump)",
+    "targetTitle": "미국 대통령",
+    "title": "Trump condemns decision to strip John Wayne's name from California airport - BBC",
+    "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKRmFlbjNsMDk0T0pGMnpKZl9EMFFhY2owNFEzcVNKb01iM2hjTllaOXl3QTRnMFlHQnNpZ0pkM2FadzhGYTZ0TGdBZGNMRUVrNVVvTFpsQVFqTHM?oc=5\" target=\"_blank\">Trump condemns decision to strip John Wayne's name from California airport</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKRmFlbjNsMDk0T0pGMnpKZl9EMFFhY2owNFEzcVNKb01iM2hjTllaOXl3QTRnMFlHQnNpZ0pkM2FadzhGYTZ0TGdBZGNMRUVrNVVvTFpsQVFqTHM?oc=5",
+    "pubDate": "Wed, 02 Dec 2026 17:59:24 GMT",
+    "source": "BBC",
+    "ageHours": 1.2,
+    "analysis": {
+      "summaryPoints": [
+        "📰 [검색 후보] Trump condemns decision to strip John Wayne's name from California airport",
+        "🔎 발언 원문·작성일과 당시 직함 확인 필요",
+        "⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음"
+      ],
+      "keywords": [
+        "도널드 트럼프 (Donald Trump)",
+        "정치속보",
+        "SNS발언"
+      ],
+      "impact": "추가 출처 및 맥락 확인 필요"
+    }
   }
 ]
