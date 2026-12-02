@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-02T12:41:16.556Z",
+  "lastCheckedAt": "2026-12-02T12:51:19.138Z",
   "seenPostIds": {
-    "fe24f935ea3e6eedb0fc3fdc740232e11360fcb638476e8909132cdf967b7918": {
-      "seenAt": "2026-11-30T02:01:16.072Z",
-      "title": "[정부家] 이재명 대통령 ㊷ㅣ 사법개혁·부동산 현안 대응…AI·바이오 산업 육성 박차 - CBC뉴스",
-      "targetName": "이재명"
-    },
     "4a76f0d4a27a5e7e0ed6b84cbe97a9c1f87fb4d3f5252b447fb42a35565e783e": {
       "seenAt": "2026-11-30T02:11:14.966Z",
       "title": "이재명 대통령 집값 하락 발언 반박…장동혁 “종부세는 왜 올렸나” - CBC뉴스",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-02T12:41:17.740Z",
       "title": "이재명 대통령 광인 행태 언급…유시민 비판 뒤 공방 - شبكة تواصل الإخبارية",
       "targetName": "이재명"
+    },
+    "ba77d0c97d7e31442b08c438cb888080715e39b046fbbfa1bea9e10f3484d621": {
+      "seenAt": "2026-12-02T12:51:20.352Z",
+      "title": "Trump Takes Victory Lap After USAID Files Released: ‘Unbelievably Bad’ - Newsweek",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "f626e5fcd336354dd77e103dde34a49f8b7c54270a3e08253161c3170773f387",
-    "title": "이재명 대통령 광인 행태 언급…유시민 비판 뒤 공방 - شبكة تواصل الإخبارية",
+    "postId": "ba77d0c97d7e31442b08c438cb888080715e39b046fbbfa1bea9e10f3484d621",
+    "title": "Trump Takes Victory Lap After USAID Files Released: ‘Unbelievably Bad’ - Newsweek",
     "bot": "jongsuk_pol_bot",
-    "runId": "46883556404",
-    "sentAt": "2026-12-02T12:41:17.214Z"
+    "runId": "46885255713",
+    "sentAt": "2026-12-02T12:51:19.767Z"
   }
 }
