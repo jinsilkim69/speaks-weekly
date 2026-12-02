@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-02T10:21:15.287Z",
+  "lastCheckedAt": "2026-12-02T10:31:18.904Z",
   "seenPostIds": {
-    "af90db4167415ae20c50b080449b868edcc387067cf80041dfe826b36b6820d9": {
-      "seenAt": "2026-11-30T01:01:18.122Z",
-      "title": "이준석 \"삼전닉스 주가 흔들리는데…대통령이 자국 핵심산업 저주하나\" - 뉴시스",
-      "targetName": "이준석"
-    },
     "3a75a87da109658a34b2fca107f325c7f65c5980f5ffac837dc4fdc148d7cfd6": {
       "seenAt": "2026-11-30T01:01:18.710Z",
       "title": "Donald Trump Reacts to ‘Good Friend’ Mike Love’s Death - Yahoo",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-02T10:21:17.255Z",
       "title": "Trump claims his tariffs have bought trillions of dollars into the country in late night rant on economy - The Independent",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "3c8122cce31100b7474eefd623e8b699a4fe58e643634bd8dbd280e558e57f9f": {
+      "seenAt": "2026-12-02T10:31:20.288Z",
+      "title": "李대통령 ‘권력에 광인 행태’ 말하자…이준석 “자기소개인가?” - 경기일보",
+      "targetName": "이준석"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "457996eec1c059f620a6e757d9446b72f9aeadc91cd95809b9c9c05c3ddaa4a7",
-    "title": "Trump claims his tariffs have bought trillions of dollars into the country in late night rant on economy - The Independent",
+    "postId": "3c8122cce31100b7474eefd623e8b699a4fe58e643634bd8dbd280e558e57f9f",
+    "title": "李대통령 ‘권력에 광인 행태’ 말하자…이준석 “자기소개인가?” - 경기일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "46860242973",
-    "sentAt": "2026-12-02T10:21:15.983Z"
+    "runId": "46861957704",
+    "sentAt": "2026-12-02T10:31:19.704Z"
   }
 }
