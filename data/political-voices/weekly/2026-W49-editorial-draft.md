@@ -7060,3 +7060,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 최민희 “‘신천지 의혹’ 책임 안 묻겠다. 재발 방지만”…이성윤 “김민석 책임” - KBS 뉴스
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 최민희 “‘신천지 의혹’ 책임 안 묻겠다. 재발 방지만”…이성윤 “김민석 책임”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKeUZ1dmNnYVNBS0c5Q0N3OXJ1TzFBU0F6cUw4WGtWMEc3UTdSTF93S1I2bkdmbnduVGhPSnJMQUhMeW9MbVRhS21oZmtWOTNGRkFXeFo3WFZJTGM?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** ‘분노의 포도’는 김민석의 ‘국민배당’을 지지한다 - 뉴스투데이
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] ‘분노의 포도’는 김민석의 ‘국민배당’을 지지한다
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tc1BwUnB0S0c0Z0IydFdRQXVYS1FuM0ZMX0tacGloeUtxVXQ5RDlxblczNVNSb2E2cHY4dDVuSHJJTG5uYVJJTXRub1g2THJFSGFNZ1YyeTZkVm1IcFE?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** "민주당 국민의힘처럼 변했다"...유시민, 이재명 정부 향해 쏟아낸 비판 [자막뉴스] - YTN
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] "민주당 국민의힘처럼 변했다"...유시민, 이재명 정부 향해 쏟아낸 비판
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jXzdUbnlqT3UyYnQyOHE5d2ZvNjhPTmJSWHFiOG9xSTl0czRWV3RINVdSTy1KNEk2Q2dvYnpWcmNqVVRWajc2X2lvRElTSEhrWnRKdjRLV2pvY3RUMlE?oc=5)
+
+---
+

@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-02T09:01:17.644Z",
+  "lastCheckedAt": "2026-12-02T09:11:18.750Z",
   "seenPostIds": {
-    "c95e19e9a3b83b0476887d28d362bd21a7a360b66db1d9d7432c42945952530a": {
-      "seenAt": "2026-11-29T23:21:26.078Z",
-      "title": "與 의원 152명 \"갈등 끝내고 민생에 전념\"…정청래는 '불참' - 프레시안",
-      "targetName": "정청래"
-    },
-    "e3a0e06a3862f56099ddd8ed25bac6a8253c360097316037161d24c636a03745": {
-      "seenAt": "2026-11-29T23:21:26.832Z",
-      "title": "이준석 \"반도체 미래, 정치적 승부수 삼지 말라\" - 데일리메이커",
-      "targetName": "이준석"
-    },
-    "8cae77a16a1d057746f0957f4de4643b275e54bbbaece77919ca2cc7962a0ab5": {
-      "seenAt": "2026-11-29T23:21:27.553Z",
-      "title": "이준석 \"李대통령, 반도체 미래를 개인의 정치적 승부수로 삼지 말아야\" - 뉴스1",
-      "targetName": "이준석"
-    },
     "f79ec72e7e724a01d6d4f3a26ec5b7801c994d16cfef1200107715fab465e80b": {
       "seenAt": "2026-11-29T23:31:15.230Z",
       "title": "권순활 전 동아일보 논설위원 \"한동훈 복당 불가능…함께할 인사들은 신당 차려야\" - 프리진뉴스",
@@ -2515,20 +2500,35 @@
       "seenAt": "2026-12-02T09:01:20.328Z",
       "title": "범여권, '曺탄핵 반대' 사법부 정조준…김민석 \"한덕수 판결때문 아냐\" - 머니투데이",
       "targetName": "김민석"
+    },
+    "03883934caf14f1a593e99c8b880ca7facc509ebf11d0597f630b4896c2f5778": {
+      "seenAt": "2026-12-02T09:11:20.316Z",
+      "title": "최민희 “‘신천지 의혹’ 책임 안 묻겠다. 재발 방지만”…이성윤 “김민석 책임” - KBS 뉴스",
+      "targetName": "김민석"
+    },
+    "e8f492d291c4b512761cc0b65491497c18556b17635331d185be98f5d3d6ed94": {
+      "seenAt": "2026-12-02T09:11:21.011Z",
+      "title": "‘분노의 포도’는 김민석의 ‘국민배당’을 지지한다 - 뉴스투데이",
+      "targetName": "김민석"
+    },
+    "1612945147938f83fe4dc11416081289a3b2133896e55968bcd6113ade4d6c1d": {
+      "seenAt": "2026-12-02T09:11:21.705Z",
+      "title": "\"민주당 국민의힘처럼 변했다\"...유시민, 이재명 정부 향해 쏟아낸 비판 [자막뉴스] - YTN",
+      "targetName": "이재명"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "03883934caf14f1a593e99c8b880ca7facc509ebf11d0597f630b4896c2f5778",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "최민희 “‘신천지 의혹’ 책임 안 묻겠다. 재발 방지만”…이성윤 “김민석 책임” - KBS 뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKeUZ1dmNnYVNBS0c5Q0N3OXJ1TzFBU0F6cUw4WGtWMEc3UTdSTF93S1I2bkdmbnduVGhPSnJMQUhMeW9MbVRhS21oZmtWOTNGRkFXeFo3WFZJTGM?oc=5\" target=\"_blank\">최민희 “‘신천지 의혹’ 책임 안 묻겠다. 재발 방지만”…이성윤 “김민석 책임”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBS 뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKeUZ1dmNnYVNBS0c5Q0N3OXJ1TzFBU0F6cUw4WGtWMEc3UTdSTF93S1I2bkdmbnduVGhPSnJMQUhMeW9MbVRhS21oZmtWOTNGRkFXeFo3WFZJTGM?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 08:41:00 GMT",
-        "source": "KBS 뉴스",
+        "id": "d47758e6dba3e42b844ca54f0801037b322da73148354793aa453a56a4c0fb33",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈, 결국 제명효력정지 가처분... \"절차, 내용 모두 잘못\" - OhmyNews",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE5BelJOZmx0SkNXMGR1NkRhTlkwZXlRRXd0dGZZWDhaWXJrejB6UHBDa3k4Zi0taHFpXzlmblprOGlJV3lwUmpOM0JZUjVmZlRZbm0ta3MyM2JxNVp5RlZDTjB4UXRZa0F6a3pBdGlHRmpQWjBNNzd30gF0QVVfeXFMTUJ1QmhuY1R4cFQ3RWxOUU8tNGNzcW1oamFJU1BtTnE4dnFDVzJSR3lNbGhvZmExZU80Y3BJeGRBYVIxaElhbldJbXFCNUQ4eDlZZnpKNzdvS1F1Y2k0SFRKLVR3V0lQUFZXQjMzNEtkZ2JRbWI?oc=5\" target=\"_blank\">한동훈, 결국 제명효력정지 가처분... \"절차, 내용 모두 잘못\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OhmyNews</font>",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5BelJOZmx0SkNXMGR1NkRhTlkwZXlRRXd0dGZZWDhaWXJrejB6UHBDa3k4Zi0taHFpXzlmblprOGlJV3lwUmpOM0JZUjVmZlRZbm0ta3MyM2JxNVp5RlZDTjB4UXRZa0F6a3pBdGlHRmpQWjBNNzd30gF0QVVfeXFMTUJ1QmhuY1R4cFQ3RWxOUU8tNGNzcW1oamFJU1BtTnE4dnFDVzJSR3lNbGhvZmExZU80Y3BJeGRBYVIxaElhbldJbXFCNUQ4eDlZZnpKNzdvS1F1Y2k0SFRKLVR3V0lQUFZXQjMzNEtkZ2JRbWI?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 08:56:00 GMT",
+        "source": "OhmyNews",
         "ageHours": 0.3
       },
       "delivered": [],
@@ -2536,26 +2536,74 @@
     },
     {
       "post": {
-        "id": "e8f492d291c4b512761cc0b65491497c18556b17635331d185be98f5d3d6ed94",
+        "id": "01e451874385f2675dd6865128ce31ed5d6c728ed7dc9ab1f5a943130ecb2d72",
         "targetId": "kim_minseok",
         "targetName": "김민석",
         "targetTitle": "더불어민주당 최고위원",
-        "title": "‘분노의 포도’는 김민석의 ‘국민배당’을 지지한다 - 뉴스투데이",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tc1BwUnB0S0c0Z0IydFdRQXVYS1FuM0ZMX0tacGloeUtxVXQ5RDlxblczNVNSb2E2cHY4dDVuSHJJTG5uYVJJTXRub1g2THJFSGFNZ1YyeTZkVm1IcFE?oc=5\" target=\"_blank\">‘분노의 포도’는 김민석의 ‘국민배당’을 지지한다</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스투데이</font>",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tc1BwUnB0S0c0Z0IydFdRQXVYS1FuM0ZMX0tacGloeUtxVXQ5RDlxblczNVNSb2E2cHY4dDVuSHJJTG5uYVJJTXRub1g2THJFSGFNZ1YyeTZkVm1IcFE?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 07:25:00 GMT",
-        "source": "뉴스투데이",
-        "ageHours": 1.6
+        "title": "최민희 \"신천지 의혹 책임 안 묻겠다\"…이성윤은 \"김민석 책임\"(종합) - 연합뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZOHUxdzB1MC1FcUxtRUZ4N0pEZ2x3R2t2NDFRTl9ZUzloUmFUVnU5RXBtSnU1VS1EbTl1ZGk2YUxhSW9mczhJQnpBcmZjcHFKS3ZFTzA1VDh2ZzN6Mmw3YdIBYEFVX3lxTE9ZOHUxdzB1MC1FcUxtRUZ4N0pEZ2x3R2t2NDFRTl9ZUzloUmFUVnU5RXBtSnU1VS1EbTl1ZGk2YUxhSW9mczhJQnpBcmZjcHFKS3ZFTzA1VDh2ZzN6Mmw3YQ?oc=5\" target=\"_blank\">최민희 \"신천지 의혹 책임 안 묻겠다\"…이성윤은 \"김민석 책임\"(종합)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZOHUxdzB1MC1FcUxtRUZ4N0pEZ2x3R2t2NDFRTl9ZUzloUmFUVnU5RXBtSnU1VS1EbTl1ZGk2YUxhSW9mczhJQnpBcmZjcHFKS3ZFTzA1VDh2ZzN6Mmw3YdIBYEFVX3lxTE9ZOHUxdzB1MC1FcUxtRUZ4N0pEZ2x3R2t2NDFRTl9ZUzloUmFUVnU5RXBtSnU1VS1EbTl1ZGk2YUxhSW9mczhJQnpBcmZjcHFKS3ZFTzA1VDh2ZzN6Mmw3YQ?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 07:50:51 GMT",
+        "source": "연합뉴스",
+        "ageHours": 1.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "56bf94eeff4ae1b97ea956599203d1dec2747b5277375721ab9672b787109394",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "최민희 한발 물러섰지만, 김민석 책임론 또 꺼낸 이성윤… 친청 미묘한 균열 - 아시아투데이",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFBETVlHV1NxY3dsZmdmSERRX1pNVldudHQzc2tZSVZoOEpTc2l6SGtTdGNwTlRhZ0V6eEl3WDBJN21tOFZQT3VkNFZEYU9pN2FMaDBVNXBxR1NFdVJibzVTQ1UxQUFMaTZFdGJtTzZB?oc=5\" target=\"_blank\">최민희 한발 물러섰지만, 김민석 책임론 또 꺼낸 이성윤… 친청 미묘한 균열</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">아시아투데이</font>",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBETVlHV1NxY3dsZmdmSERRX1pNVldudHQzc2tZSVZoOEpTc2l6SGtTdGNwTlRhZ0V6eEl3WDBJN21tOFZQT3VkNFZEYU9pN2FMaDBVNXBxR1NFdVJibzVTQ1UxQUFMaTZFdGJtTzZB?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 08:55:22 GMT",
+        "source": "아시아투데이",
+        "ageHours": 0.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "b213c12d42a6ea38af2de9012db8d9c78b86df7941aa60924c87df8ddeb0f6d5",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "정청래 \"속초해경 72정 인양 예산 반영…유가족 한 풀기를\" - 뉴스1",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE40NHk0Y2ZNMkhQb3JqRnVYRzEwNVFHbmRzRGRzZDdMVVRaSG9nVFdHS0pURWVrLW94N2xraHJHbXdkbnhLMnBEYldjQVlIS2JtUmVvbW5QeU1Wdw?oc=5\" target=\"_blank\">정청래 \"속초해경 72정 인양 예산 반영…유가족 한 풀기를\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스1</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40NHk0Y2ZNMkhQb3JqRnVYRzEwNVFHbmRzRGRzZDdMVVRaSG9nVFdHS0pURWVrLW94N2xraHJHbXdkbnhLMnBEYldjQVlIS2JtUmVvbW5QeU1Wdw?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 08:43:43 GMT",
+        "source": "뉴스1",
+        "ageHours": 0.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "8182add004661ca19cf1e94cb3b345bb8b6eef0afb192e76ff7a8c0d97b3f58f",
+        "targetId": "lee_junseok",
+        "targetName": "이준석",
+        "targetTitle": "개혁신당 의원",
+        "title": "로버트 잉거솔 인용한 李대통령에 이준석 “자기 소개 박력있다” - 문화일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE05c0NQdjZxNXhKckZsMVpVRE50WXdiU2IwaEFjZEtkWUZRclNJbFUtVmVPT0RwSFlDUEVndUtKVTdCdTlWcll1RXU2cEFidlM2?oc=5\" target=\"_blank\">로버트 잉거솔 인용한 李대통령에 이준석 “자기 소개 박력있다”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">문화일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05c0NQdjZxNXhKckZsMVpVRE50WXdiU2IwaEFjZEtkWUZRclNJbFUtVmVPT0RwSFlDUEVndUtKVTdCdTlWcll1RXU2cEFidlM2?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 09:07:17 GMT",
+        "source": "문화일보",
+        "ageHours": 0.1
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "f8ea204c2880f7e9ed4f2ec1e50d52b7489f4be1e5ddc9952f0af37feb2317b4",
-    "title": "범여권, '曺탄핵 반대' 사법부 정조준…김민석 \"한덕수 판결때문 아냐\" - 머니투데이",
+    "postId": "1612945147938f83fe4dc11416081289a3b2133896e55968bcd6113ade4d6c1d",
+    "title": "\"민주당 국민의힘처럼 변했다\"...유시민, 이재명 정부 향해 쏟아낸 비판 [자막뉴스] - YTN",
     "bot": "jongsuk_pol_bot",
-    "runId": "46846764953",
-    "sentAt": "2026-12-02T09:01:19.941Z"
+    "runId": "46848420803",
+    "sentAt": "2026-12-02T09:11:21.333Z"
   }
 }
