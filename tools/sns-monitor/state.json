@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-02T00:51:21.713Z",
+  "lastCheckedAt": "2026-12-02T01:01:15.855Z",
   "seenPostIds": {
-    "fb252b1c090eef1183d4f40dc86d932ce3053971c43fc2a799da1221b36500a3": {
-      "seenAt": "2026-11-29T09:21:16.694Z",
-      "title": "창당 1000일 조국혁신당…문재인은 ‘연대와 통합’, 신장식은 ‘민주당과 경쟁’ - 주간경향",
-      "targetName": "신장식"
-    },
-    "dcd7957ae436dd332edfb8c7d7f3e17aa1bb69ce6cf324c194e859af7fec047a": {
-      "seenAt": "2026-11-29T09:21:17.451Z",
-      "title": "[속보]이재명 대통령 “집값 폭락 땐 공공 매입 검토” - 한경매거진",
-      "targetName": "이재명"
-    },
     "452529519bae8692845856b4279860866ff18a4a265cfd03dbbda3c10f7476ec": {
       "seenAt": "2026-11-29T09:31:16.135Z",
       "title": "'조작제명 의혹' 법적대응 나서는 한동훈…당권파와 '전면전' 예고 - 연합뉴스",
@@ -2510,14 +2500,19 @@
       "seenAt": "2026-12-02T00:51:24.632Z",
       "title": "US House approves bipartisan energy permitting bill, sending it to Trump - Columbus Ledger-Enquirer",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "7719e6eb781acea4854a76cd12d639510907dfe4ba92a8639f841aff142a4712": {
+      "seenAt": "2026-12-02T01:01:17.258Z",
+      "title": "신장식 \"조국혁신당, 당명 바꾼다…민주당과 합당 검토 안 해\" - 조세일보",
+      "targetName": "신장식"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "8553fe32ef010e52abda73a7360c3d25f4cbcd560e7c17ae491198021f85684e",
-    "title": "US House approves bipartisan energy permitting bill, sending it to Trump - Columbus Ledger-Enquirer",
+    "postId": "7719e6eb781acea4854a76cd12d639510907dfe4ba92a8639f841aff142a4712",
+    "title": "신장식 \"조국혁신당, 당명 바꾼다…민주당과 합당 검토 안 해\" - 조세일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "46782358615",
-    "sentAt": "2026-12-02T00:51:24.262Z"
+    "runId": "46783751778",
+    "sentAt": "2026-12-02T01:01:16.733Z"
   }
 }
