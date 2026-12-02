@@ -6033,3 +6033,42 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 오세훈 18.6% 차기 1위…조국 11.1% vs 김민석 9.1% [여론 뒤집기] - 이데일리
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 오세훈 18.6% 차기 1위…조국 11.1% vs 김민석 9.1%
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMigAFBVV95cUxPcjFjc2VVQ255eksxZEVVZ2JXYjYwa1VzVjRtM0ktN2wxdkM4VzRudXZoREJXWHBldzRXUVJ3Nlp4VVBJemFxSHJoM2hmaTJjRUloU1BncFVVZFhyOGhUdzkyaUVvaUJfVjVyekRhN1ZnczUwSzhvYXFod0VrcUctWQ?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** [강준만의 화이부동]한동훈, 왜 자꾸 국민의힘 주변을 맴도는가 - 경향신문
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈, 왜 자꾸 국민의힘 주변을 맴도는가
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GcmQ1WS0tM2E1eE1VOHd0LWJqaHY1X3RRU1NlUUp1NjdyT0FYOUJyZFlhejRPQkhma21zdkRMenQ5VTVfb1lnemJFTVNHN1dEbHZLQ3dwZE04UdIBX0FVX3lxTFBVakMtbTVDS0Q1M1U1WHVIQ0tKWFpSQkZWRGNuQ1BqOUpOMkl2S0swQlRfb05MQXItT0VRb2hpSWx2dENLb3lzbzBKM0JiQTVmV29Nc1FJS2J2RlMxb18w?oc=5)
+
+---
+
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 李 "권력에 '광인' 행태 보이는 사람 있어"…이준석 "자기소개하는 이유가 뭔가" - 데일리안
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 李 "권력에 '광인' 행태 보이는 사람 있어"…이준석 "자기소개하는 이유가 뭔가"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zSDVuVmpYNXZ4LVI1b3I0M0hmbmNsTHJJOHVzSmVFVEJYaWIxMXMwSTBTTW16X0JSckVzbnhuZzZFYUJYOFVHcGswdFhTb181NVFF?oc=5)
+
+---
+
