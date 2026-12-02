@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-02T18:21:22.385Z",
+  "lastCheckedAt": "2026-12-02T18:31:19.376Z",
   "seenPostIds": {
     "5bddf1d67d532c10b68b013babb835d89d6e7201ae714c8e8c843ca9f24a4986": {
       "seenAt": "2026-11-30T04:11:17.918Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-02T17:41:19.275Z",
       "title": "Trump Warns Orange County After It Votes To Rename John Wayne Airport - Deadline",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "69fac6df36b744b4757a7b5b9430ee3d13ba4ae93deac36eb00dcc163d2d53c3": {
+      "seenAt": "2026-12-02T18:31:20.578Z",
+      "title": "한동훈, 국민의힘 ‘제명’에 법적 대응…가처분·무효 소송 제기 - KBS 뉴스",
+      "targetName": "한동훈"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "4866dff318f1d2f9c29ac5db50ec6e27bb71ab370499482d05cfce8d1e48d1fa",
-    "title": "Trump Warns Orange County After It Votes To Rename John Wayne Airport - Deadline",
+    "postId": "69fac6df36b744b4757a7b5b9430ee3d13ba4ae93deac36eb00dcc163d2d53c3",
+    "title": "한동훈, 국민의힘 ‘제명’에 법적 대응…가처분·무효 소송 제기 - KBS 뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "46934202556",
-    "sentAt": "2026-12-02T17:41:18.895Z"
+    "runId": "46941098479",
+    "sentAt": "2026-12-02T18:31:19.996Z"
   }
 }
