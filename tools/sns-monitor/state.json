@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-02T00:31:18.084Z",
+  "lastCheckedAt": "2026-12-02T00:41:15.205Z",
   "seenPostIds": {
-    "72171f95eeb2766c6cb9d1f60d142eed07a3d2ae0192f643263136507a5c6895": {
-      "seenAt": "2026-11-29T09:11:24.239Z",
-      "title": "文 \"퇴행적 세력 여전히 강고…민주·조국혁신당 힘합쳐 정권 재창출\" - 조선일보",
-      "targetName": "조국"
-    },
     "1f146ce6b0d6876ba68105408a03977370e585cbfc1900ae0e4026d5dd68bc7d": {
       "seenAt": "2026-11-29T09:11:24.903Z",
       "title": "문 전 대통령 “조국혁신당, 민주당과 연대 주저하지 않아야” - 채널A",
@@ -2505,14 +2500,46 @@
       "seenAt": "2026-12-02T00:31:19.515Z",
       "title": "김민석 민주당 대표, K-보너스·예산 시한 총력전 - 브레이크뉴스",
       "targetName": "김민석"
+    },
+    "d33d829b6ea344f14ef9ae2fe71e1b95e18f56a9ed8dcef72482b47ad51a7f8a": {
+      "seenAt": "2026-12-02T00:41:16.556Z",
+      "title": "[뉴스브리핑] 송영길 폭로 \"신천지, 민주당 들어와 제2노사모 만들려 해\" 2026년 12월 2일 - 평화나무",
+      "targetName": "송영길"
+    },
+    "23a44c782045e568a70c31fc2e700d45370f323729c1e2d487521ae9ba461953": {
+      "seenAt": "2026-12-02T00:41:17.159Z",
+      "title": "'정청래 조국당 가라' 친명계에…신장식 \"전대 좀 끝내라. 남자들 군대 얘기냐\" - 프레시안",
+      "targetName": "조국"
+    },
+    "4d463f252a1d02e267b9e32d92820b4356f6b1df3e8abd635eac82003d045867": {
+      "seenAt": "2026-12-02T00:41:17.783Z",
+      "title": "\"떠난 것은 몸이었을 뿐\"…광주 고려인마을에 울려 퍼진 조국의 시 - 남도일보",
+      "targetName": "조국"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "31d359e82daf34576bd233276956c7b87986560aa109063ca3d0fb626e89bbae",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "US House approves bipartisan energy permitting bill, sending it to Trump - Tri-City Herald",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE12Um14NWdpY3dzZG44MDYtcW5xYW9vckhjai1qcGt5WC1CNzJhajJobG1pOWtTeHU0eWZneC1KVzhSZ28yeG5WY0l3Q1EyRW5qd1VPdGdyTDNnRlJPbjd6YVB4c18tc1N6UzRuVXRKWTRiMFcw?oc=5\" target=\"_blank\">US House approves bipartisan energy permitting bill, sending it to Trump</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tri-City Herald</font>",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE12Um14NWdpY3dzZG44MDYtcW5xYW9vckhjai1qcGt5WC1CNzJhajJobG1pOWtTeHU0eWZneC1KVzhSZ28yeG5WY0l3Q1EyRW5qd1VPdGdyTDNnRlJPbjd6YVB4c18tc1N6UzRuVXRKWTRiMFcw?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 17:07:00 GMT",
+        "source": "Tri-City Herald",
+        "ageHours": 7.6
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "3dac41c4770698f915b7383c2836651fc763364c3f87f4fd570bd5b88a5df223",
-    "title": "김민석 민주당 대표, K-보너스·예산 시한 총력전 - 브레이크뉴스",
+    "postId": "4d463f252a1d02e267b9e32d92820b4356f6b1df3e8abd635eac82003d045867",
+    "title": "\"떠난 것은 몸이었을 뿐\"…광주 고려인마을에 울려 퍼진 조국의 시 - 남도일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "46779549403",
-    "sentAt": "2026-12-02T00:31:18.956Z"
+    "runId": "46780951483",
+    "sentAt": "2026-12-02T00:41:17.459Z"
   }
 }

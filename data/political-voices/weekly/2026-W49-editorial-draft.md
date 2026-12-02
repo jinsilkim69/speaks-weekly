@@ -5656,3 +5656,42 @@
 
 ---
 
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** [뉴스브리핑] 송영길 폭로 "신천지, 민주당 들어와 제2노사모 만들려 해" 2026년 12월 2일 - 평화나무
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 폭로 "신천지, 민주당 들어와 제2노사모 만들려 해" 2026년 12월 2일
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE1UT2ZoRHlHZFd0QzkxeENHU1FtRHl1aC1KeEh0TEFsVTdmY19YT1dWYnVSZi1OdEQzOHRyOUtCUnIwUFlGc2hrT1U4WGFuSTczRUh4V3l1V2k2V3Vpc2V0SUZ4R285aFZ1bVE?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** '정청래 조국당 가라' 친명계에…신장식 "전대 좀 끝내라. 남자들 군대 얘기냐" - 프레시안
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '정청래 조국당 가라' 친명계에…신장식 "전대 좀 끝내라. 남자들 군대 얘기냐"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTFBzdHQtTGQ0U2UzVWdMcHlGOE4yNlQzU2VqWXRtQXNhQTZzZVZ0YjRxQ1k4VFZCWFRTYnZoYW1mUzdhYUVuZndCNWRGSjRkTDRGNWhYNHdCMDVzTUZHd0xaNGJzcHlNbXdDbnQw?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** "떠난 것은 몸이었을 뿐"…광주 고려인마을에 울려 퍼진 조국의 시 - 남도일보
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] "떠난 것은 몸이었을 뿐"…광주 고려인마을에 울려 퍼진 조국의 시
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE8yM1QxM2FoNi1idVJaRWpWMldJLWVsNDhRcjR1UUhjT2tjdkxNdGFRcWliQVcxVG1MU0Z6N0MzcS1FdDYtTWtxQXZvNmhjRklTRHNDOURBMjZZOU5fdjdlWjlSUDBRSHU2SGRYWtIBcEFVX3lxTFBteDJndzUtdHVTZFJlR2pvV1NUbmpOdjIxNl9DTGFmWTkzNXp5QWR3eldVVFZnalRteXdyUlBOdnpFNmgwRXdwQ0ljR1E2RnBYTE5iRGVHU1M5WWhJR09QaXlOQXRNc0RaUDcwUzBOQVg?oc=5)
+
+---
+
