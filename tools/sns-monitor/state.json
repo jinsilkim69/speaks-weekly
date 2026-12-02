@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-02T03:21:16.285Z",
+  "lastCheckedAt": "2026-12-02T03:31:13.880Z",
   "seenPostIds": {
-    "92a145ac8beffaec0742edb4950eac7800964f92cf9326b89c02e2c609cb2b0b": {
-      "seenAt": "2026-11-29T11:01:16.583Z",
-      "title": "이재명 대통령, 2차 공공기관 지방 이전에 집중 배치 강조 - 경북일보",
-      "targetName": "이재명"
-    },
-    "b4facb2ad777f3a0c0ceec7e2737cf47aec338a3b8aedb1a2e5dd2e0131ff8d6": {
-      "seenAt": "2026-11-29T11:01:17.262Z",
-      "title": "與 최민희 중징계 파장…친청계 “김민석 영구 제명” 반발 - 국제신문",
-      "targetName": "김민석"
-    },
     "5b66a95bd840e249cee2621d0619b9162aac693e1cff9f7871fbf8a8147132e0": {
       "seenAt": "2026-11-29T11:11:19.743Z",
       "title": "與의원 152명 \"내분 멈춰야\"... 김민석·정청래는 불참 - 조선일보",
@@ -2510,14 +2500,19 @@
       "seenAt": "2026-12-02T03:21:18.059Z",
       "title": "“한동훈, 전대 출마 뜻 있어···복당하면 관망파 60~70명 동참할 것” - 주간경향",
       "targetName": "한동훈"
+    },
+    "f735dc7c0d7eb4f0554dddd65402ae39ba2e06c5ae39b0de82b73e3b34e677ca": {
+      "seenAt": "2026-12-02T03:31:15.300Z",
+      "title": "“국정농단·조국·대장동수사했지만… 공소취소 특검 웃겨” - 문화일보",
+      "targetName": "조국"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "790f40495818c1ec44b4fe4acd04493001c4a8db1f74269be5ab3317f4ee9dd9",
-    "title": "“한동훈, 전대 출마 뜻 있어···복당하면 관망파 60~70명 동참할 것” - 주간경향",
+    "postId": "f735dc7c0d7eb4f0554dddd65402ae39ba2e06c5ae39b0de82b73e3b34e677ca",
+    "title": "“국정농단·조국·대장동수사했지만… 공소취소 특검 웃겨” - 문화일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "46801904415",
-    "sentAt": "2026-12-02T03:21:17.717Z"
+    "runId": "46803122930",
+    "sentAt": "2026-12-02T03:31:14.727Z"
   }
 }
