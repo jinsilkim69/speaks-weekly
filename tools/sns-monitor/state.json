@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-02T00:11:16.017Z",
+  "lastCheckedAt": "2026-12-02T00:21:14.783Z",
   "seenPostIds": {
-    "1ed0581f1710c13d4d388428ed3fd7d0ff4795efe8bebd30d07612a96ac76b5c": {
-      "seenAt": "2026-11-29T08:51:22.260Z",
-      "title": "김민석 퇴진 집회, 대통령 공격 논란에 역풍…강성 친청계 향한 비판 확산 - 신문고뉴스",
-      "targetName": "김민석"
-    },
-    "661ec84199cff9539f0077334dfd5474e572c06c79e650011b47025060261c6b": {
-      "seenAt": "2026-11-29T08:51:23.035Z",
-      "title": "문재인 전 대통령, 조국혁신당 창당 1천일 축사서 \"민주개혁 진영 결집·이재명 정부 성공 힘 모아달라\" - 스페셜타임스",
-      "targetName": "조국"
-    },
-    "1b389fdd121b33471d018dfcfe13a8186d6a507f8b4ba6d9a6517a4a5c3f25a0": {
-      "seenAt": "2026-11-29T09:01:20.208Z",
-      "title": "'창당 1000일' 조국혁신당 \"민주당과 경쟁·국힘 심판…내란격퇴연합 복원\" - news.sbs.co.kr",
-      "targetName": "조국"
-    },
     "027ce8e22fd7f7e1d3e209633c1b42bf7fc30cf545b176090db6d03b74b62c57": {
       "seenAt": "2026-11-29T09:01:20.861Z",
       "title": "문재인 전 대통령 “조국혁신당, 민주당과 연대·통합 주저 말아야” - 세계일보",
@@ -2515,31 +2500,24 @@
       "seenAt": "2026-12-02T00:11:18.290Z",
       "title": "최민희 \"가혹한 결정…김민석, 나보다 더 큰 징계 받아야\" - 연합뉴스TV",
       "targetName": "김민석"
+    },
+    "32a443ce4577a1cfbb1e793cc9d2094d77ca121043a144a8834c35e6269da55b": {
+      "seenAt": "2026-12-02T00:21:15.790Z",
+      "title": "'정청래 조국당 가라' 친명계에…신장식 \"전대 좀 끝내라. 남자들 군대 얘기냐\" - 프레시안",
+      "targetName": "신장식"
+    },
+    "245e49e9696864811fd18127e916f94abdeee5acf0451236f21d48214f0b8cd5": {
+      "seenAt": "2026-12-02T00:21:16.390Z",
+      "title": "Fact Check: AI Image Shows FAKE Trump Post Saying He 'Uninvited' Knicks From White House - Yahoo",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "32a443ce4577a1cfbb1e793cc9d2094d77ca121043a144a8834c35e6269da55b",
-        "targetId": "shin_jangsik",
-        "targetName": "신장식",
-        "targetTitle": "조국혁신당 원내대변인",
-        "title": "'정청래 조국당 가라' 친명계에…신장식 \"전대 좀 끝내라. 남자들 군대 얘기냐\" - 프레시안",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFBzdHQtTGQ0U2UzVWdMcHlGOE4yNlQzU2VqWXRtQXNhQTZzZVZ0YjRxQ1k4VFZCWFRTYnZoYW1mUzdhYUVuZndCNWRGSjRkTDRGNWhYNHdCMDVzTUZHd0xaNGJzcHlNbXdDbnQw?oc=5\" target=\"_blank\">'정청래 조국당 가라' 친명계에…신장식 \"전대 좀 끝내라. 남자들 군대 얘기냐\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">프레시안</font>",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzdHQtTGQ0U2UzVWdMcHlGOE4yNlQzU2VqWXRtQXNhQTZzZVZ0YjRxQ1k4VFZCWFRTYnZoYW1mUzdhYUVuZndCNWRGSjRkTDRGNWhYNHdCMDVzTUZHd0xaNGJzcHlNbXdDbnQw?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 22:23:31 GMT",
-        "source": "프레시안",
-        "ageHours": 1.8
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "b5089fc554907848a523a586d7bd81d528f49338ff2e9cebe4f7d7825fc82527",
-    "title": "최민희 \"가혹한 결정…김민석, 나보다 더 큰 징계 받아야\" - 연합뉴스TV",
+    "postId": "245e49e9696864811fd18127e916f94abdeee5acf0451236f21d48214f0b8cd5",
+    "title": "Fact Check: AI Image Shows FAKE Trump Post Saying He 'Uninvited' Knicks From White House - Yahoo",
     "bot": "jongsuk_pol_bot",
-    "runId": "46776617048",
-    "sentAt": "2026-12-02T00:11:17.988Z"
+    "runId": "46778108863",
+    "sentAt": "2026-12-02T00:21:16.085Z"
   }
 }
