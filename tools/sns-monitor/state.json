@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-02T08:51:14.311Z",
+  "lastCheckedAt": "2026-12-02T09:01:17.644Z",
   "seenPostIds": {
-    "9e36e9d4e8d563d20bc8fed6d337b7bfd99b669225d7962d7c47b5dcc90b8b89": {
-      "seenAt": "2026-11-29T23:01:15.184Z",
-      "title": "안철수 “한동훈, ‘당게 명의 도용자’ 먼저 고소하라” - 헤럴드경제",
-      "targetName": "한동훈"
-    },
-    "cfb727a54d5943ea4d93e0c017d51f30f5e98dfb90d5891798e44a55f12f6012": {
-      "seenAt": "2026-11-29T23:11:14.088Z",
-      "title": "이재명 대통령 '밑창' 떨어진 등산화...20년 된 애착템 - 이데일리",
-      "targetName": "이재명"
-    },
-    "485fc2b55ecb3b95f0192a34a038072018ecde3d86d03ae00c034469f3d6f1fb": {
-      "seenAt": "2026-11-29T23:11:14.696Z",
-      "title": "Donald Trump Pays Tribute to Beach Boys’ Mike Love: He Was a ‘Good Friend of Mine’ and a ‘Spectacular Person’ - Variety",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "c95e19e9a3b83b0476887d28d362bd21a7a360b66db1d9d7432c42945952530a": {
       "seenAt": "2026-11-29T23:21:26.078Z",
       "title": "與 의원 152명 \"갈등 끝내고 민생에 전념\"…정청래는 '불참' - 프레시안",
@@ -2515,63 +2500,62 @@
       "seenAt": "2026-12-02T08:51:16.609Z",
       "title": "김재욱 \"김민석은 사마의, 한동훈은 손책…조국, 장동혁은?\"[한판승부] - 노컷뉴스",
       "targetName": "김민석"
+    },
+    "2c9c579ef4d1338b71c1631e5c66f7fca7e357c4edd9bdcde0e60b0c66b08cf4": {
+      "seenAt": "2026-12-02T09:01:18.885Z",
+      "title": "이재명 대통령, “집값 띄우기 대한 과태료 3000만 원은 너무 적어” - 국제신문",
+      "targetName": "이재명"
+    },
+    "0f8bbda1d2f6336b65493973a13dce900532041c0aa9fb0d647694d179bd0975": {
+      "seenAt": "2026-12-02T09:01:19.617Z",
+      "title": "李 대통령 “권력 앞 극단적 행태” 지적에…이준석 “자기소개하나” - www.dt.co.kr",
+      "targetName": "이준석"
+    },
+    "f8ea204c2880f7e9ed4f2ec1e50d52b7489f4be1e5ddc9952f0af37feb2317b4": {
+      "seenAt": "2026-12-02T09:01:20.328Z",
+      "title": "범여권, '曺탄핵 반대' 사법부 정조준…김민석 \"한덕수 판결때문 아냐\" - 머니투데이",
+      "targetName": "김민석"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "2c9c579ef4d1338b71c1631e5c66f7fca7e357c4edd9bdcde0e60b0c66b08cf4",
-        "targetId": "lee_jaemyung",
-        "targetName": "이재명",
-        "targetTitle": "대통령",
-        "title": "이재명 대통령, “집값 띄우기 대한 과태료 3000만 원은 너무 적어” - 국제신문",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbGJZVlhqYVFzUkg0cHUxd2czbDhZOEJLbmNwZXNoN0RmNnZteVFqOVRCOHY4WVhJVXFqbXV6TDJsUF85Mk1FZTNpUENBUU1Td041TDVjeUVFeThVLXB4dW5VUm9NM0FJMVY4VUpDYjVmRHA1aHQ5ZGdYRkRfZ3d4WE5iS2wzWTFUeXBN?oc=5\" target=\"_blank\">이재명 대통령, “집값 띄우기 대한 과태료 3000만 원은 너무 적어”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">국제신문</font>",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbGJZVlhqYVFzUkg0cHUxd2czbDhZOEJLbmNwZXNoN0RmNnZteVFqOVRCOHY4WVhJVXFqbXV6TDJsUF85Mk1FZTNpUENBUU1Td041TDVjeUVFeThVLXB4dW5VUm9NM0FJMVY4VUpDYjVmRHA1aHQ5ZGdYRkRfZ3d4WE5iS2wzWTFUeXBN?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 07:43:00 GMT",
-        "source": "국제신문",
-        "ageHours": 1
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "0f8bbda1d2f6336b65493973a13dce900532041c0aa9fb0d647694d179bd0975",
-        "targetId": "lee_junseok",
-        "targetName": "이준석",
-        "targetTitle": "개혁신당 의원",
-        "title": "李 대통령 “권력 앞 극단적 행태” 지적에…이준석 “자기소개하나” - www.dt.co.kr",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ra2w5Q2hsSllBY01CZ05WdGtQSGtaaHVhRUxlQndBSzNLMUpDSFluM2VHaG1TS1FiX0llTHk1ZnFCZE9Ja1JvbWJfT3Z3dw?oc=5\" target=\"_blank\">李 대통령 “권력 앞 극단적 행태” 지적에…이준석 “자기소개하나”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.dt.co.kr</font>",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ra2w5Q2hsSllBY01CZ05WdGtQSGtaaHVhRUxlQndBSzNLMUpDSFluM2VHaG1TS1FiX0llTHk1ZnFCZE9Ja1JvbWJfT3Z3dw?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 05:47:53 GMT",
-        "source": "www.dt.co.kr",
-        "ageHours": 2.9
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "f8ea204c2880f7e9ed4f2ec1e50d52b7489f4be1e5ddc9952f0af37feb2317b4",
+        "id": "03883934caf14f1a593e99c8b880ca7facc509ebf11d0597f630b4896c2f5778",
         "targetId": "kim_minseok",
         "targetName": "김민석",
         "targetTitle": "더불어민주당 최고위원",
-        "title": "범여권, '曺탄핵 반대' 사법부 정조준…김민석 \"한덕수 판결때문 아냐\" - 머니투데이",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE10ZTM5R1dkZWlPRTE1Y0daT2F1OTNXZl9VTGNldnBXaVNjQV9HTXNlMWJ2dWtUYjg4VERXNTlWeGIwT2tkTzlQaTROUWc1V3F2eV8yRlMwQkdVUzZfbmVXaWQ0cktCbWJHcEFQTNIBckFVX3lxTE40RGl2U0Zxa0dscnRsQnBfZG5SLXg0dWxxS2ZVZHg0S2xuMV9OVHVCNWhYTmZZSWltY1o2WU5QelN0RHZlNkxxQ3ZySHlmdXFhMG9NRVlONko5SVNsMHVLNXJ3R3M0eWVvTl9XNGdfaVUzUQ?oc=5\" target=\"_blank\">범여권, '曺탄핵 반대' 사법부 정조준…김민석 \"한덕수 판결때문 아냐\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">머니투데이</font>",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10ZTM5R1dkZWlPRTE1Y0daT2F1OTNXZl9VTGNldnBXaVNjQV9HTXNlMWJ2dWtUYjg4VERXNTlWeGIwT2tkTzlQaTROUWc1V3F2eV8yRlMwQkdVUzZfbmVXaWQ0cktCbWJHcEFQTNIBckFVX3lxTE40RGl2U0Zxa0dscnRsQnBfZG5SLXg0dWxxS2ZVZHg0S2xuMV9OVHVCNWhYTmZZSWltY1o2WU5QelN0RHZlNkxxQ3ZySHlmdXFhMG9NRVlONko5SVNsMHVLNXJ3R3M0eWVvTl9XNGdfaVUzUQ?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 02:24:53 GMT",
-        "source": "머니투데이",
-        "ageHours": 6.4
+        "title": "최민희 “‘신천지 의혹’ 책임 안 묻겠다. 재발 방지만”…이성윤 “김민석 책임” - KBS 뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKeUZ1dmNnYVNBS0c5Q0N3OXJ1TzFBU0F6cUw4WGtWMEc3UTdSTF93S1I2bkdmbnduVGhPSnJMQUhMeW9MbVRhS21oZmtWOTNGRkFXeFo3WFZJTGM?oc=5\" target=\"_blank\">최민희 “‘신천지 의혹’ 책임 안 묻겠다. 재발 방지만”…이성윤 “김민석 책임”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBS 뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKeUZ1dmNnYVNBS0c5Q0N3OXJ1TzFBU0F6cUw4WGtWMEc3UTdSTF93S1I2bkdmbnduVGhPSnJMQUhMeW9MbVRhS21oZmtWOTNGRkFXeFo3WFZJTGM?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 08:41:00 GMT",
+        "source": "KBS 뉴스",
+        "ageHours": 0.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "e8f492d291c4b512761cc0b65491497c18556b17635331d185be98f5d3d6ed94",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "‘분노의 포도’는 김민석의 ‘국민배당’을 지지한다 - 뉴스투데이",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tc1BwUnB0S0c0Z0IydFdRQXVYS1FuM0ZMX0tacGloeUtxVXQ5RDlxblczNVNSb2E2cHY4dDVuSHJJTG5uYVJJTXRub1g2THJFSGFNZ1YyeTZkVm1IcFE?oc=5\" target=\"_blank\">‘분노의 포도’는 김민석의 ‘국민배당’을 지지한다</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스투데이</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tc1BwUnB0S0c0Z0IydFdRQXVYS1FuM0ZMX0tacGloeUtxVXQ5RDlxblczNVNSb2E2cHY4dDVuSHJJTG5uYVJJTXRub1g2THJFSGFNZ1YyeTZkVm1IcFE?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 07:25:00 GMT",
+        "source": "뉴스투데이",
+        "ageHours": 1.6
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "4fa321616e4485377bc5fa6b60dbc05c774daa6d46e7bcb4cc2f2e2845e9a4ea",
-    "title": "김재욱 \"김민석은 사마의, 한동훈은 손책…조국, 장동혁은?\"[한판승부] - 노컷뉴스",
+    "postId": "f8ea204c2880f7e9ed4f2ec1e50d52b7489f4be1e5ddc9952f0af37feb2317b4",
+    "title": "범여권, '曺탄핵 반대' 사법부 정조준…김민석 \"한덕수 판결때문 아냐\" - 머니투데이",
     "bot": "jongsuk_pol_bot",
-    "runId": "46845146170",
-    "sentAt": "2026-12-02T08:51:16.297Z"
+    "runId": "46846764953",
+    "sentAt": "2026-12-02T09:01:19.941Z"
   }
 }

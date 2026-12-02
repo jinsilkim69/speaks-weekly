@@ -7021,3 +7021,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령, “집값 띄우기 대한 과태료 3000만 원은 너무 적어” - 국제신문
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령, “집값 띄우기 대한 과태료 3000만 원은 너무 적어”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbGJZVlhqYVFzUkg0cHUxd2czbDhZOEJLbmNwZXNoN0RmNnZteVFqOVRCOHY4WVhJVXFqbXV6TDJsUF85Mk1FZTNpUENBUU1Td041TDVjeUVFeThVLXB4dW5VUm9NM0FJMVY4VUpDYjVmRHA1aHQ5ZGdYRkRfZ3d4WE5iS2wzWTFUeXBN?oc=5)
+
+---
+
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 李 대통령 “권력 앞 극단적 행태” 지적에…이준석 “자기소개하나” - www.dt.co.kr
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 李 대통령 “권력 앞 극단적 행태” 지적에…이준석 “자기소개하나”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ra2w5Q2hsSllBY01CZ05WdGtQSGtaaHVhRUxlQndBSzNLMUpDSFluM2VHaG1TS1FiX0llTHk1ZnFCZE9Ja1JvbWJfT3Z3dw?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 범여권, '曺탄핵 반대' 사법부 정조준…김민석 "한덕수 판결때문 아냐" - 머니투데이
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 범여권, '曺탄핵 반대' 사법부 정조준…김민석 "한덕수 판결때문 아냐"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE10ZTM5R1dkZWlPRTE1Y0daT2F1OTNXZl9VTGNldnBXaVNjQV9HTXNlMWJ2dWtUYjg4VERXNTlWeGIwT2tkTzlQaTROUWc1V3F2eV8yRlMwQkdVUzZfbmVXaWQ0cktCbWJHcEFQTNIBckFVX3lxTE40RGl2U0Zxa0dscnRsQnBfZG5SLXg0dWxxS2ZVZHg0S2xuMV9OVHVCNWhYTmZZSWltY1o2WU5QelN0RHZlNkxxQ3ZySHlmdXFhMG9NRVlONko5SVNsMHVLNXJ3R3M0eWVvTl9XNGdfaVUzUQ?oc=5)
+
+---
+
