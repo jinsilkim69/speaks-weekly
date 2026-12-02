@@ -5955,3 +5955,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 성과 못낸 '조작징계' 의총…'한동훈 복당' 공감 못 이끌어냈다 - 머니투데이
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 성과 못낸 '조작징계' 의총…'한동훈 복당' 공감 못 이끌어냈다
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE16M0xORHpoWkpJdloya2ROb2k4STlibzVXS2tka2Q1ZHoxUHVxWGZzNXNpUWhGQlhzWm1hdV9qS2Z5MW5aemNLY3oyM19Hdl9TdzN2VlE1ajRDT2VEUl9vWFN4UTNBZHlJLWZfedIBckFVX3lxTE5MQkFib25kRWkzQ1JmWkFnclNaVC1oZEUxenBUdFZOYWM1SFhWZ2FNWkYzcVExZUE4TnFrcFVyMGdCRXQ1R0NVMHlyQ3ZwLUVmSTZfaDhRSEROVlFxZ0loUjR1aHotQVRlSXlKX0JycnlmQQ?oc=5)
+
+---
+
+## [검색 후보] 천하람 (직함 확인 필요)
+**기사 제목:** [정국진단] 천하람 "최대한 경기남부서 성과 내야…'동탄 모델' 작동하면 희망적" - 뉴스핌
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 천하람 "최대한 경기남부서 성과 내야…'동탄 모델' 작동하면 희망적"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHNV9wMF9xNDRVVnE4TWJxNDkwaVduMVI2RTFVb2tzUnRVUFpNcF92MWhQdmhWb19VanFSaFR2UUY2RVhhSHdjelZFcUpkNHZXVlZzMExmUmg2UzBq?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당 "162조 밀실 협상하려는 국회 규탄" - OhmyNews
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당 "162조 밀실 협상하려는 국회 규탄"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTE5EQURJQXU0cjN5TmFVTXkyUERSdnJFVlo5YmFodTAzZnFQbFNvMmZKV2p2Tm5WUW9VMG9TTDAwcmhtZ0dneDhjYW1tMUd3MGY1UDFYWXRueVZqQXJVb1RPRnB2TlVFTmpZb05NVzU4TDU2Mjc0MEEw0gF0QVVfeXFMUGZ5Zm15NTFkTDJrSjY1OF9JSGtGR2FENS1aVHp3cnJEdDU2Y1BMYjJ0UGVJZHpXQmtFaElVeHVmYndXbm1HTnFBanpRVEprUHJNTDVzWWNWRmVZdGF3V0hTd0FyX01MVEdoX25NUVZZWi15ZTk?oc=5)
+
+---
+

@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-02T02:31:15.715Z",
+  "lastCheckedAt": "2026-12-02T02:41:15.051Z",
   "seenPostIds": {
-    "1491e5255165e348384bd9ee6e5530060ce1b701b113018ff089609e5f1259b7": {
-      "seenAt": "2026-11-29T10:21:14.173Z",
-      "title": "'창당 1000일' 조국혁신당 \"민주당과 경쟁·국힘 심판…내란격퇴연합 복원\" - news.sbs.co.kr",
-      "targetName": "조국"
-    },
-    "57a6ffa9a6b03f50bff4f3adda20c5f317a07531ec611c9515d005932039adc4": {
-      "seenAt": "2026-11-29T10:21:14.922Z",
-      "title": "Truth Social has stripped Trump of his humor - UnHerd",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "80f6283cc28b14f8564a4d9c2275fd59adf3e646c679b889f6e53d1e79f221ae": {
-      "seenAt": "2026-11-29T10:21:15.618Z",
-      "title": "김민석·정청래 뺀 민주당 152명 “단합” - 채널A",
-      "targetName": "정청래"
-    },
     "e84722c2525fa1a260afea91b951d975a2079a356783378796804891e345d307": {
       "seenAt": "2026-11-29T10:31:18.624Z",
       "title": "조국혁신당, 창당 1000일 맞아…신장식 “민주당과 경쟁하겠다” - 매일경제",
@@ -2515,63 +2500,46 @@
       "seenAt": "2026-12-02T02:31:18.472Z",
       "title": "[전격시사] 신장식 조국혁신당 대표 - “국힘 ‘윤 어게인’ 주류화 심각, 제도권 극우 세력 막을 것…‘탄핵 반대’ 법관대표들, 고발할 것” 조국혁신당 “자강 필요”, 왜? - KBS 뉴스",
       "targetName": "신장식"
+    },
+    "2b57f79ea3d315bc850104039063a218649215c7e0447f9e6f1930ba2b7b3f03": {
+      "seenAt": "2026-12-02T02:41:16.285Z",
+      "title": "성과 못낸 '조작징계' 의총…'한동훈 복당' 공감 못 이끌어냈다 - 머니투데이",
+      "targetName": "한동훈"
+    },
+    "7745197f23c9ab3a2747c40f98aa4fe429c75a15179c34ee9a50a8ccf37ea888": {
+      "seenAt": "2026-12-02T02:41:17.149Z",
+      "title": "[정국진단] 천하람 \"최대한 경기남부서 성과 내야…'동탄 모델' 작동하면 희망적\" - 뉴스핌",
+      "targetName": "천하람"
+    },
+    "06cb27f5d833dbf756f8adeb43059b4119e4072276bb45919d322f13f2bb8a45": {
+      "seenAt": "2026-12-02T02:41:17.824Z",
+      "title": "조국혁신당 \"162조 밀실 협상하려는 국회 규탄\" - OhmyNews",
+      "targetName": "조국"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "2b57f79ea3d315bc850104039063a218649215c7e0447f9e6f1930ba2b7b3f03",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "성과 못낸 '조작징계' 의총…'한동훈 복당' 공감 못 이끌어냈다 - 머니투데이",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE16M0xORHpoWkpJdloya2ROb2k4STlibzVXS2tka2Q1ZHoxUHVxWGZzNXNpUWhGQlhzWm1hdV9qS2Z5MW5aemNLY3oyM19Hdl9TdzN2VlE1ajRDT2VEUl9vWFN4UTNBZHlJLWZfedIBckFVX3lxTE5MQkFib25kRWkzQ1JmWkFnclNaVC1oZEUxenBUdFZOYWM1SFhWZ2FNWkYzcVExZUE4TnFrcFVyMGdCRXQ1R0NVMHlyQ3ZwLUVmSTZfaDhRSEROVlFxZ0loUjR1aHotQVRlSXlKX0JycnlmQQ?oc=5\" target=\"_blank\">성과 못낸 '조작징계' 의총…'한동훈 복당' 공감 못 이끌어냈다</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">머니투데이</font>",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16M0xORHpoWkpJdloya2ROb2k4STlibzVXS2tka2Q1ZHoxUHVxWGZzNXNpUWhGQlhzWm1hdV9qS2Z5MW5aemNLY3oyM19Hdl9TdzN2VlE1ajRDT2VEUl9vWFN4UTNBZHlJLWZfedIBckFVX3lxTE5MQkFib25kRWkzQ1JmWkFnclNaVC1oZEUxenBUdFZOYWM1SFhWZ2FNWkYzcVExZUE4TnFrcFVyMGdCRXQ1R0NVMHlyQ3ZwLUVmSTZfaDhRSEROVlFxZ0loUjR1aHotQVRlSXlKX0JycnlmQQ?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 02:25:46 GMT",
-        "source": "머니투데이",
-        "ageHours": 0.1
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "7745197f23c9ab3a2747c40f98aa4fe429c75a15179c34ee9a50a8ccf37ea888",
-        "targetId": "cheon_haram",
-        "targetName": "천하람",
-        "targetTitle": "개혁신당 원내대표",
-        "title": "[정국진단] 천하람 \"최대한 경기남부서 성과 내야…'동탄 모델' 작동하면 희망적\" - 뉴스핌",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHNV9wMF9xNDRVVnE4TWJxNDkwaVduMVI2RTFVb2tzUnRVUFpNcF92MWhQdmhWb19VanFSaFR2UUY2RVhhSHdjelZFcUpkNHZXVlZzMExmUmg2UzBq?oc=5\" target=\"_blank\">[정국진단] 천하람 \"최대한 경기남부서 성과 내야…'동탄 모델' 작동하면 희망적\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스핌</font>",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHNV9wMF9xNDRVVnE4TWJxNDkwaVduMVI2RTFVb2tzUnRVUFpNcF92MWhQdmhWb19VanFSaFR2UUY2RVhhSHdjelZFcUpkNHZXVlZzMExmUmg2UzBq?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 02:10:00 GMT",
-        "source": "뉴스핌",
-        "ageHours": 0.4
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "06cb27f5d833dbf756f8adeb43059b4119e4072276bb45919d322f13f2bb8a45",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "조국혁신당 \"162조 밀실 협상하려는 국회 규탄\" - OhmyNews",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE5EQURJQXU0cjN5TmFVTXkyUERSdnJFVlo5YmFodTAzZnFQbFNvMmZKV2p2Tm5WUW9VMG9TTDAwcmhtZ0dneDhjYW1tMUd3MGY1UDFYWXRueVZqQXJVb1RPRnB2TlVFTmpZb05NVzU4TDU2Mjc0MEEw0gF0QVVfeXFMUGZ5Zm15NTFkTDJrSjY1OF9JSGtGR2FENS1aVHp3cnJEdDU2Y1BMYjJ0UGVJZHpXQmtFaElVeHVmYndXbm1HTnFBanpRVEprUHJNTDVzWWNWRmVZdGF3V0hTd0FyX01MVEdoX25NUVZZWi15ZTk?oc=5\" target=\"_blank\">조국혁신당 \"162조 밀실 협상하려는 국회 규탄\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OhmyNews</font>",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5EQURJQXU0cjN5TmFVTXkyUERSdnJFVlo5YmFodTAzZnFQbFNvMmZKV2p2Tm5WUW9VMG9TTDAwcmhtZ0dneDhjYW1tMUd3MGY1UDFYWXRueVZqQXJVb1RPRnB2TlVFTmpZb05NVzU4TDU2Mjc0MEEw0gF0QVVfeXFMUGZ5Zm15NTFkTDJrSjY1OF9JSGtGR2FENS1aVHp3cnJEdDU2Y1BMYjJ0UGVJZHpXQmtFaElVeHVmYndXbm1HTnFBanpRVEprUHJNTDVzWWNWRmVZdGF3V0hTd0FyX01MVEdoX25NUVZZWi15ZTk?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 07:47:00 GMT",
-        "source": "OhmyNews",
-        "ageHours": 18.7
+        "id": "75a27d5854ef87f215a7180d2718df2e3fcac9841246a66bf802ecd6f34038af",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "최민희 “김민석 대표가 더 큰 징계 받아야” 반발 - 기호일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE54bDN6am1DamhETmNFb0FqUjdVSXpwWE9kNUJGLVIzbGwycUJQYlZweGhlWlZPRFJKWGtsUUZzeVhhNW8tY2pKX0U4c3hIUng0NG9MdTBucU9Ba0lqZWlPR241ZUNkbkVNblRBcG10aw?oc=5\" target=\"_blank\">최민희 “김민석 대표가 더 큰 징계 받아야” 반발</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">기호일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54bDN6am1DamhETmNFb0FqUjdVSXpwWE9kNUJGLVIzbGwycUJQYlZweGhlWlZPRFJKWGtsUUZzeVhhNW8tY2pKX0U4c3hIUng0NG9MdTBucU9Ba0lqZWlPR241ZUNkbkVNblRBcG10aw?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 04:55:36 GMT",
+        "source": "기호일보",
+        "ageHours": 21.8
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "2010ec6c6f1f7055953d17c8defa48930aab0676102cc13563a6eb542be6db54",
-    "title": "[전격시사] 신장식 조국혁신당 대표 - “국힘 ‘윤 어게인’ 주류화 심각, 제도권 극우 세력 막을 것…‘탄핵 반대’ 법관대표들, 고발할 것” 조국혁신당 “자강 필요”, 왜? - KBS 뉴스",
+    "postId": "06cb27f5d833dbf756f8adeb43059b4119e4072276bb45919d322f13f2bb8a45",
+    "title": "조국혁신당 \"162조 밀실 협상하려는 국회 규탄\" - OhmyNews",
     "bot": "jongsuk_pol_bot",
-    "runId": "46795640249",
-    "sentAt": "2026-12-02T02:31:18.094Z"
+    "runId": "46796895544",
+    "sentAt": "2026-12-02T02:41:17.499Z"
   }
 }
