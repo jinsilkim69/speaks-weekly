@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-02T16:11:22.358Z",
+  "lastCheckedAt": "2026-12-02T16:21:15.776Z",
   "seenPostIds": {
     "81e2d619d60852b2874b7bed2aa542e2f5750e1acddfc50e7a4959a581f93aaf": {
       "seenAt": "2026-11-30T03:11:23.764Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-02T16:01:21.362Z",
       "title": "Trump’s Businesses Are Tanking Just As Hard as His Presidency - The Nation",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "40d78c94e8de7d208a738ee865cd58dbcb1802d2f60ea0904c358bd5777ab184": {
+      "seenAt": "2026-12-02T16:21:17.060Z",
+      "title": "대화 나누는 김민석 대표와 송영길 의원 - 뉴스핌",
+      "targetName": "송영길"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "18a8e8577a5426cab0bbb7014c197f3abf3e727e4012e09d42f672bc8f51bc09",
-    "title": "Trump’s Businesses Are Tanking Just As Hard as His Presidency - The Nation",
+    "postId": "40d78c94e8de7d208a738ee865cd58dbcb1802d2f60ea0904c358bd5777ab184",
+    "title": "대화 나누는 김민석 대표와 송영길 의원 - 뉴스핌",
     "bot": "jongsuk_pol_bot",
-    "runId": "46921633279",
-    "sentAt": "2026-12-02T16:01:20.993Z"
+    "runId": "46924696120",
+    "sentAt": "2026-12-02T16:21:16.514Z"
   }
 }
