@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-02T16:41:19.736Z",
+  "lastCheckedAt": "2026-12-02T16:51:20.341Z",
   "seenPostIds": {
-    "57645450b153fbf7832d306de7c6266e7a8c7078414c44de87c6c7e03f4e3f63": {
-      "seenAt": "2026-11-30T03:21:15.385Z",
-      "title": "김민석 \"내수 부진에 초과세수 활용한 '국민배당·K-보너스' 검토할 때\" - 뉴스핌",
-      "targetName": "김민석"
-    },
-    "3e9dcce916881625b034fb5e5e7c0298d8e18108d9f98fbfa917e986fcff803d": {
-      "seenAt": "2026-11-30T03:21:15.985Z",
-      "title": "'중징계' 최민희, 김어준 방송서 \"정치적 사망 선고\" … 김민석 면전서 \"정청래 지지 후회 안 해\" - 뉴데일리",
-      "targetName": "정청래"
-    },
-    "15f4b79787cdbefc872cdb106a9fc7afa8f4cb567223fff70e765bc2c1e0b8aa": {
-      "seenAt": "2026-11-30T03:21:16.602Z",
-      "title": "Donald Trump pays tribute to Mike Love after the death of The Beach Boys co-founder at age 85 in a Truth Social post - KarloBag.eu",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "2aba29b0c635928480024135b9678028214be151054b8046a0b6b988589f4a96": {
       "seenAt": "2026-11-30T03:31:15.749Z",
       "title": "여당 최고위서 친청계 반발… 최민희 “모든 것 다하겠다”, 이성윤 “김민석 징계 시급” - 중앙일보",
@@ -2515,14 +2500,19 @@
       "seenAt": "2026-12-02T16:41:22.511Z",
       "title": "조국혁신당, 내년도 예산안 기권…“10조원 증액 밀실서 결정” - 중앙일보",
       "targetName": "조국"
+    },
+    "30dc0ebda268675ba26c22a954f5f97087d122cb4fb977c6c362d9dfbfbd1caa": {
+      "seenAt": "2026-12-02T16:51:22.140Z",
+      "title": "US govt '100% against' renaming John Wayne Airport in California: Trump - France 24",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "c70e9e7efd8f92ef210bd70b93100193a6205919636de27bb2f22d9739677bd3",
-    "title": "조국혁신당, 내년도 예산안 기권…“10조원 증액 밀실서 결정” - 중앙일보",
+    "postId": "30dc0ebda268675ba26c22a954f5f97087d122cb4fb977c6c362d9dfbfbd1caa",
+    "title": "US govt '100% against' renaming John Wayne Airport in California: Trump - France 24",
     "bot": "jongsuk_pol_bot",
-    "runId": "46927810238",
-    "sentAt": "2026-12-02T16:41:22.162Z"
+    "runId": "46929191746",
+    "sentAt": "2026-12-02T16:51:21.352Z"
   }
 }
