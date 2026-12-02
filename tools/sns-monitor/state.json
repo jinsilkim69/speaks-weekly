@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-02T07:41:14.589Z",
+  "lastCheckedAt": "2026-12-02T08:01:21.910Z",
   "seenPostIds": {
-    "c52f1b79774902577a9d6fb7c2df9accbc230ed9add76305dfe72e8edd782cca": {
-      "seenAt": "2026-11-29T18:11:14.644Z",
-      "title": "Donald Trump Slams Fox News’ Shannon Bream’s Artificial Intelligence Mentions - TV Insider",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "bec5ee6e0c95d5060831ecc0c6a7633cd8afcedae0470c3db90c11e53f0f4d0c": {
-      "seenAt": "2026-11-29T19:01:21.300Z",
-      "title": "Trump takes down image from his social media platform that depicted him as a Jesus-like figure - ABC News - Breaking News, Latest News and Videos",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "bffa39cff0eacb164f4e34c77bf6a84c5b9cfb41116f08837e3e987ced5ed23e": {
-      "seenAt": "2026-11-29T19:41:16.146Z",
-      "title": "[포토] 인사말하는 김준형 조국혁신당 원내대표 - 뉴데일리",
-      "targetName": "조국"
-    },
     "334a3367b57dab36707705ce98b1128fd6e651961d140307613203d8fb6b4684": {
       "seenAt": "2026-11-29T19:41:16.816Z",
       "title": "Fox News host refers to ‘AI’ after Trump criticized her for not saying ‘super intelligence’ - The Washington Post",
@@ -2515,63 +2500,126 @@
       "seenAt": "2026-12-02T07:41:17.207Z",
       "title": "이 대통령, 유시민 저격?...장동혁 \"거울 봤나\"·\"이준석 \"자기 소개\" [앵커리포트] - YTN",
       "targetName": "이준석"
+    },
+    "c1f0b4ad51ae246884d301ada56b10195f8858a660a3a5dfdbdffef833021bf6": {
+      "seenAt": "2026-12-02T08:01:23.383Z",
+      "title": "[이재명과 부동산] '아파트가격 띄우기' 적발해 제재 대폭 강화? [전문} - 데일리브리프",
+      "targetName": "이재명"
+    },
+    "cbb4003d8c6903235c9bd656d1f1989b094f1a0720315c7f6aee9e23df221850": {
+      "seenAt": "2026-12-02T08:01:24.046Z",
+      "title": "한동훈, '국힘 제명' 징계 불복…무효 소송·효력정지 가처분 신청 - 뉴시스",
+      "targetName": "한동훈"
+    },
+    "daa5012edda590f9e30809d29abe85c1c3c2825218800017a94a987ec4003857": {
+      "seenAt": "2026-12-02T08:01:24.727Z",
+      "title": "'차기 대통령감' 진보층 조사서 조국 25.5% vs 김민석 13.9% … 여권 지각 변동 - 뉴데일리",
+      "targetName": "김민석"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "c1f0b4ad51ae246884d301ada56b10195f8858a660a3a5dfdbdffef833021bf6",
-        "targetId": "lee_jaemyung",
-        "targetName": "이재명",
-        "targetTitle": "대통령",
-        "title": "[이재명과 부동산] '아파트가격 띄우기' 적발해 제재 대폭 강화? [전문} - 데일리브리프",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFBPRnJQV0dWcTJLRlpUajg2NHh1T2piRmU4Smx4SkpiS1daVEZ2VnhtOTE0Y2dLUkEwTE5BMTgyQjBSX2FsaHFlR0JkTF9LVzdPT3A5RlBJOGN0V0MtTUlCQzNqbUpJc0U5M1JndTNR?oc=5\" target=\"_blank\">[이재명과 부동산] '아파트가격 띄우기' 적발해 제재 대폭 강화? [전문}</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">데일리브리프</font>",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPRnJQV0dWcTJLRlpUajg2NHh1T2piRmU4Smx4SkpiS1daVEZ2VnhtOTE0Y2dLUkEwTE5BMTgyQjBSX2FsaHFlR0JkTF9LVzdPT3A5RlBJOGN0V0MtTUlCQzNqbUpJc0U5M1JndTNR?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 07:02:55 GMT",
-        "source": "데일리브리프",
-        "ageHours": 0.6
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "cbb4003d8c6903235c9bd656d1f1989b094f1a0720315c7f6aee9e23df221850",
+        "id": "2b8432b809ea7d99e4b5021472eb5cc444ccaf2b4c742859e521353bc6bfa704",
         "targetId": "han_donghoon",
         "targetName": "한동훈",
         "targetTitle": "국민의힘 대표",
-        "title": "한동훈, '국힘 제명' 징계 불복…무효 소송·효력정지 가처분 신청 - 뉴시스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE5NYmFrNmhNeVktazBHRkJhM3FrQVVGdmV4aXlwUnZsemhpMHd0YkI2Q0lxQUZITEU4Q1gzYW5IUGhYbWhGWVNfc01fMlhya0VsM1p1LWZqUTJCbDhoT0JMQktPald3UnBaWHFTUnhZZzU4bGpKLXQ1bNIBeEFVX3lxTE5NYmFrNmhNeVktazBHRkJhM3FrQVVGdmV4aXlwUnZsemhpMHd0YkI2Q0lxQUZITEU4Q1gzYW5IUGhYbWhGWVNfc01fMlhya0VsM1p1LWZqUTJCbDhoT0JMQktPald3UnBaWHFTUnhZZzU4bGpKLXQ1bA?oc=5\" target=\"_blank\">한동훈, '국힘 제명' 징계 불복…무효 소송·효력정지 가처분 신청</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴시스</font>",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5NYmFrNmhNeVktazBHRkJhM3FrQVVGdmV4aXlwUnZsemhpMHd0YkI2Q0lxQUZITEU4Q1gzYW5IUGhYbWhGWVNfc01fMlhya0VsM1p1LWZqUTJCbDhoT0JMQktPald3UnBaWHFTUnhZZzU4bGpKLXQ1bNIBeEFVX3lxTE5NYmFrNmhNeVktazBHRkJhM3FrQVVGdmV4aXlwUnZsemhpMHd0YkI2Q0lxQUZITEU4Q1gzYW5IUGhYbWhGWVNfc01fMlhya0VsM1p1LWZqUTJCbDhoT0JMQktPald3UnBaWHFTUnhZZzU4bGpKLXQ1bA?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 06:20:54 GMT",
-        "source": "뉴시스",
-        "ageHours": 1.3
+        "title": "한동훈,‘국힘 제명 징계’ 불복…가처분·무효확인소송 제기 - 중앙일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hcmIzSzdFMG9MTndnYmUyU095dXZhLWJiNDBqalMtNFhwMzRYeWJNekRZdWhGSnFYVkZYVi1VS2tNeC1LbmhoeVBzWGZ2V19SYTcyQ2dB?oc=5\" target=\"_blank\">한동훈,‘국힘 제명 징계’ 불복…가처분·무효확인소송 제기</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중앙일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hcmIzSzdFMG9MTndnYmUyU095dXZhLWJiNDBqalMtNFhwMzRYeWJNekRZdWhGSnFYVkZYVi1VS2tNeC1LbmhoeVBzWGZ2V19SYTcyQ2dB?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 07:38:35 GMT",
+        "source": "중앙일보",
+        "ageHours": 0.4
       },
       "delivered": [],
       "archived": false
     },
     {
       "post": {
-        "id": "daa5012edda590f9e30809d29abe85c1c3c2825218800017a94a987ec4003857",
+        "id": "2df9141462b6b37c4283a1a1e81117617f36aeabdbfa2d965ede7b91b96b903f",
         "targetId": "kim_minseok",
         "targetName": "김민석",
         "targetTitle": "더불어민주당 최고위원",
-        "title": "'차기 대통령감' 진보층 조사서 조국 25.5% vs 김민석 13.9% … 여권 지각 변동 - 뉴데일리",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE00R1oxY2kxR3VfWlpaVG0zN0hJRVBIWlBuTTRrUTJPNUxjOThLTlJQZDREdVhNdERFT3hnNjExdXEzVkNUVXl4ZWhrcXgtMzM1T0RRc1BFby1NQ1lWa2tIRTB1VmxNSXdnZjdSbldTX0NsLW9DWm80cXFTZ9IBgAFBVV95cUxPUkFzYklBRUo1NENZUk1CdkhKZ19DaGRmNEJjZEFiMmVWa3o2NVdhY3V5MzVQejVhMVZEZm1KNXJ1VTJuaHlJVzU1dThFTFNHMHFsTHZrX191dFo0VzBhb1ZDb3RSZDFVMnFVM1IwSHZmeXR5MVpaUlVpMmpLQnFwYw?oc=5\" target=\"_blank\">'차기 대통령감' 진보층 조사서 조국 25.5% vs 김민석 13.9% … 여권 지각 변동</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴데일리</font>",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE00R1oxY2kxR3VfWlpaVG0zN0hJRVBIWlBuTTRrUTJPNUxjOThLTlJQZDREdVhNdERFT3hnNjExdXEzVkNUVXl4ZWhrcXgtMzM1T0RRc1BFby1NQ1lWa2tIRTB1VmxNSXdnZjdSbldTX0NsLW9DWm80cXFTZ9IBgAFBVV95cUxPUkFzYklBRUo1NENZUk1CdkhKZ19DaGRmNEJjZEFiMmVWa3o2NVdhY3V5MzVQejVhMVZEZm1KNXJ1VTJuaHlJVzU1dThFTFNHMHFsTHZrX191dFo0VzBhb1ZDb3RSZDFVMnFVM1IwSHZmeXR5MVpaUlVpMmpLQnFwYw?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 05:30:00 GMT",
-        "source": "뉴데일리",
-        "ageHours": 2.2
+        "title": "최민희 \"신천지 의혹 책임 안 묻겠다\"…이성윤은 \"김민석 책임\"(종합) - 연합뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE52V0FrQ19HSjZ6MkRMX01FQldMMnhSWm4yR2ZYaFV1U1QweDBhRUttVjlUSzFWTGlLckFlZXV1MHpiV2FkMWszT191UmFkMEJqdlA0T2VLNUk1Y3fSAWBBVV95cUxPWTh1MXcwdTAtRXFMbUVGeDdKRGdsd0drdjQxUU5fWVM5aFJhVFZ1OUVwbUp1NVUtRG05dWRpNmFMYUlvZnM4SUJ6QXJmY3BxSkt2RU8wNVQ4dmczejJsN2E?oc=5\" target=\"_blank\">최민희 \"신천지 의혹 책임 안 묻겠다\"…이성윤은 \"김민석 책임\"(종합)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52V0FrQ19HSjZ6MkRMX01FQldMMnhSWm4yR2ZYaFV1U1QweDBhRUttVjlUSzFWTGlLckFlZXV1MHpiV2FkMWszT191UmFkMEJqdlA0T2VLNUk1Y3fSAWBBVV95cUxPWTh1MXcwdTAtRXFMbUVGeDdKRGdsd0drdjQxUU5fWVM5aFJhVFZ1OUVwbUp1NVUtRG05dWRpNmFMYUlvZnM4SUJ6QXJmY3BxSkt2RU8wNVQ4dmczejJsN2E?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 07:50:51 GMT",
+        "source": "연합뉴스",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "6af62c15afab6e04296402db0e2d18fdb496fc2917f7a8905888c8d4a34cce75",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "최민희 \"신천지 의혹 책임 안 묻겠다\"…이성윤 \"김민석 책임 물어야\" - 스페셜타임스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE11MUVfcmNDQ0VjcDJUOHNUUW9DRk5NQ2c0OFpHM1l5STdSTk4xSWd2Q2tmTHdjU0hWSFBpU1dQeTRmUWRpR1VWNmZ6TEhMeGI2MFFjMGhzYnR1dHg0YkszbXZLQ195Zk41bTd4R3pLQkZhdw?oc=5\" target=\"_blank\">최민희 \"신천지 의혹 책임 안 묻겠다\"…이성윤 \"김민석 책임 물어야\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">스페셜타임스</font>",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE11MUVfcmNDQ0VjcDJUOHNUUW9DRk5NQ2c0OFpHM1l5STdSTk4xSWd2Q2tmTHdjU0hWSFBpU1dQeTRmUWRpR1VWNmZ6TEhMeGI2MFFjMGhzYnR1dHg0YkszbXZLQ195Zk41bTd4R3pLQkZhdw?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 07:55:00 GMT",
+        "source": "스페셜타임스",
+        "ageHours": 0.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "d93600d0127a8e667cc23ee54a8f8b2a14038341ea00551a0bc4e49a83b61745",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "송영길 \"정청래, 정체성 불분명…조국혁신당 좋으면 가시라\" - 아이뉴스24",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTFBXM2tyb21NeUg2ckNWZkZxNFNORUZwZElRYk5tWHh0eHFINHVSVFp2QVZjYldyT0tBaDItV2x0MVZGVXc4T3hSaXJYMA?oc=5\" target=\"_blank\">송영길 \"정청래, 정체성 불분명…조국혁신당 좋으면 가시라\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">아이뉴스24</font>",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBXM2tyb21NeUg2ckNWZkZxNFNORUZwZElRYk5tWHh0eHFINHVSVFp2QVZjYldyT0tBaDItV2x0MVZGVXc4T3hSaXJYMA?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 06:01:41 GMT",
+        "source": "아이뉴스24",
+        "ageHours": 2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "d5c59c1196fbefd06b864f56e2f16a38c1d2748c17330343717e7c124ddf0893",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "'정청래 조국당 가라' 친명계에…신장식 \"전대 좀 끝내라. 남자들 군대 얘기냐\" - 프레시안",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE1qS0xjRXJJa0JpSGtkSklfQzQ5NXplSDludEd0bDZ6dkVLVjVFcWIzZ3lVa2lLUGZEQ0Ytb1hMQ3JOdVk2NmtOaTVvYzl2aUh6WFR0OGpBX2Mtc2FRcWdzSjZXR1Vka0V2RVNsV1B4M1U1VkJqVWhVZklfYw?oc=5\" target=\"_blank\">'정청래 조국당 가라' 친명계에…신장식 \"전대 좀 끝내라. 남자들 군대 얘기냐\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">프레시안</font>",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1qS0xjRXJJa0JpSGtkSklfQzQ5NXplSDludEd0bDZ6dkVLVjVFcWIzZ3lVa2lLUGZEQ0Ytb1hMQ3JOdVk2NmtOaTVvYzl2aUh6WFR0OGpBX2Mtc2FRcWdzSjZXR1Vka0V2RVNsV1B4M1U1VkJqVWhVZklfYw?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 22:23:31 GMT",
+        "source": "프레시안",
+        "ageHours": 9.6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "1784ec9bf96cac7c0411872a8f6e55bd990ee7b05557d74678cae12cd100b11b",
+        "targetId": "lee_junseok",
+        "targetName": "이준석",
+        "targetTitle": "개혁신당 의원",
+        "title": "이 대통령, 유시민 저격?...장동혁 \"거울 봤나\"·\"이준석 \"자기 소개\" [앵커리포트] - YTN",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5qRzRwMHFLdkdERkhWbFdGZ1E3XzI4dHpKdlRKMGQtSTdwRXVYbnJCNGdKcW51OVEzWHI2R3NRaXBKR0piUEFYOFljUlVUMlJpcW0wRGNoWVJhWmNuV0R3V3hGSlpfWXdWaFFHeUZ4VQ?oc=5\" target=\"_blank\">이 대통령, 유시민 저격?...장동혁 \"거울 봤나\"·\"이준석 \"자기 소개\" [앵커리포트]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">YTN</font>",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qRzRwMHFLdkdERkhWbFdGZ1E3XzI4dHpKdlRKMGQtSTdwRXVYbnJCNGdKcW51OVEzWHI2R3NRaXBKR0piUEFYOFljUlVUMlJpcW0wRGNoWVJhWmNuV0R3V3hGSlpfWXdWaFFHeUZ4VQ?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 07:16:00 GMT",
+        "source": "YTN",
+        "ageHours": 0.8
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "33014ce9b8243fc91b757f29a93b7a6b986538aa1e07fedf61f395641b56c5a6",
-    "title": "이 대통령, 유시민 저격?...장동혁 \"거울 봤나\"·\"이준석 \"자기 소개\" [앵커리포트] - YTN",
+    "postId": "daa5012edda590f9e30809d29abe85c1c3c2825218800017a94a987ec4003857",
+    "title": "'차기 대통령감' 진보층 조사서 조국 25.5% vs 김민석 13.9% … 여권 지각 변동 - 뉴데일리",
     "bot": "jongsuk_pol_bot",
-    "runId": "46834660145",
-    "sentAt": "2026-12-02T07:41:16.834Z"
+    "runId": "46837482996",
+    "sentAt": "2026-12-02T08:01:24.369Z"
   }
 }

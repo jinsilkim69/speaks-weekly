@@ -6787,3 +6787,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** [이재명과 부동산] '아파트가격 띄우기' 적발해 제재 대폭 강화? [전문} - 데일리브리프
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '아파트가격 띄우기' 적발해 제재 대폭 강화? [전문}
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTFBPRnJQV0dWcTJLRlpUajg2NHh1T2piRmU4Smx4SkpiS1daVEZ2VnhtOTE0Y2dLUkEwTE5BMTgyQjBSX2FsaHFlR0JkTF9LVzdPT3A5RlBJOGN0V0MtTUlCQzNqbUpJc0U5M1JndTNR?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈, '국힘 제명' 징계 불복…무효 소송·효력정지 가처분 신청 - 뉴시스
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈, '국힘 제명' 징계 불복…무효 소송·효력정지 가처분 신청
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTE5NYmFrNmhNeVktazBHRkJhM3FrQVVGdmV4aXlwUnZsemhpMHd0YkI2Q0lxQUZITEU4Q1gzYW5IUGhYbWhGWVNfc01fMlhya0VsM1p1LWZqUTJCbDhoT0JMQktPald3UnBaWHFTUnhZZzU4bGpKLXQ1bNIBeEFVX3lxTE5NYmFrNmhNeVktazBHRkJhM3FrQVVGdmV4aXlwUnZsemhpMHd0YkI2Q0lxQUZITEU4Q1gzYW5IUGhYbWhGWVNfc01fMlhya0VsM1p1LWZqUTJCbDhoT0JMQktPald3UnBaWHFTUnhZZzU4bGpKLXQ1bA?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** '차기 대통령감' 진보층 조사서 조국 25.5% vs 김민석 13.9% … 여권 지각 변동 - 뉴데일리
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '차기 대통령감' 진보층 조사서 조국 25.5% vs 김민석 13.9% … 여권 지각 변동
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMie0FVX3lxTE00R1oxY2kxR3VfWlpaVG0zN0hJRVBIWlBuTTRrUTJPNUxjOThLTlJQZDREdVhNdERFT3hnNjExdXEzVkNUVXl4ZWhrcXgtMzM1T0RRc1BFby1NQ1lWa2tIRTB1VmxNSXdnZjdSbldTX0NsLW9DWm80cXFTZ9IBgAFBVV95cUxPUkFzYklBRUo1NENZUk1CdkhKZ19DaGRmNEJjZEFiMmVWa3o2NVdhY3V5MzVQejVhMVZEZm1KNXJ1VTJuaHlJVzU1dThFTFNHMHFsTHZrX191dFo0VzBhb1ZDb3RSZDFVMnFVM1IwSHZmeXR5MVpaUlVpMmpLQnFwYw?oc=5)
+
+---
+
