@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-02T05:11:15.100Z",
+  "lastCheckedAt": "2026-12-02T05:21:17.574Z",
   "seenPostIds": {
-    "0da0212aa1000494dcaffb04be5532f66e36faac0d3eb190e186112f0361c4e5": {
-      "seenAt": "2026-11-29T12:31:19.282Z",
-      "title": "Trump defends controversial Ramaswamy ad as top Republicans call for taking it down - ABC News - Breaking News, Latest News and Videos",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "91a7b5fc328db867861296b76c6095044ca080f010bcf0c9754b0b35a9c100fa": {
-      "seenAt": "2026-11-29T12:41:19.309Z",
-      "title": "김민석·정청래 뺀 민주당 152명 “단합” - 채널A",
-      "targetName": "김민석"
-    },
     "0c4f9b4dd0a41f0ef2abb29afc5154ea3ca6c7d7bcf46afabd85f0e5ad5e69c8": {
       "seenAt": "2026-11-29T12:41:20.078Z",
       "title": "Trump says ‘act of God’ flooded DC golf course, continues to pressure federal judge to authorize his renovation - The Hill",
@@ -2510,14 +2500,19 @@
       "seenAt": "2026-12-02T05:11:17.098Z",
       "title": "Trump claims he ‘saved the stock market’ by getting Jensen Huang back at Nvidia - The Independent",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "d3825a59c8570a571999f6ed88ce1cf6a5c569048e97ad0699c3ee58f587ae09": {
+      "seenAt": "2026-12-02T05:21:18.939Z",
+      "title": "[그래픽 뉴스] 차기 대선 적합도 오세훈 18.6%, 장동혁 14.3%, 한동훈 13.4% - 스트레이트뉴스",
+      "targetName": "한동훈"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "e62302e62741522d0d07b3d647ce4ab5f9b51495a724b7e8b1b6135e549ea118",
-    "title": "Trump claims he ‘saved the stock market’ by getting Jensen Huang back at Nvidia - The Independent",
+    "postId": "d3825a59c8570a571999f6ed88ce1cf6a5c569048e97ad0699c3ee58f587ae09",
+    "title": "[그래픽 뉴스] 차기 대선 적합도 오세훈 18.6%, 장동혁 14.3%, 한동훈 13.4% - 스트레이트뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "46815214798",
-    "sentAt": "2026-12-02T05:11:16.752Z"
+    "runId": "46816456267",
+    "sentAt": "2026-12-02T05:21:18.403Z"
   }
 }

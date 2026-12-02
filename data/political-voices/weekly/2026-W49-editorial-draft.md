@@ -6371,3 +6371,16 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** [그래픽 뉴스] 차기 대선 적합도 오세훈 18.6%, 장동혁 14.3%, 한동훈 13.4% - 스트레이트뉴스
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 차기 대선 적합도 오세훈 18.6%, 장동혁 14.3%, 한동훈 13.4%
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMic0FVX3lxTE53N2U0S3VQQk5jU2xhbGJlWWxTWGNNVGRfTEhwUUFIVEVBMTNGWTg0NjhIUEZOMjhYQ1lnNmlETzhYUXZmRTJtMTJabXFuS0FRaHQ0M3VoN1B6YnR3MHhuY1VqVlBXR21YRU1uWmFOODFKNkHSAXdBVV95cUxOV2tlSDVGck1oZ010N2hYODRwTlFSa29TR2FCdGhVQmI1Mk5fekVCXzVvbHhjb1hpaF9EQnlRVFh3aFBJRGNSOHlFbHR2d3BCdGdfLWxOM0xZV2txQ096Q1lJSDNHaVVZV0I2bDFhNVVTOGkwcWFrZw?oc=5)
+
+---
+
