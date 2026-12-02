@@ -7346,3 +7346,16 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** "민주당 국민의힘처럼 변했다"...유시민, 이재명 정부 향해 쏟아낸 비판 [자막뉴스] - YTN
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] "민주당 국민의힘처럼 변했다"...유시민, 이재명 정부 향해 쏟아낸 비판
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidkFVX3lxTE1SVUk2WktGYXhvOGY0dU5HaVduQ3pnazRtMUVMNkJXRVFSZ3lIdEFkTTdSYnhJTjdYY2FVZGtEM21QMnRuUkxBdXkzaDMtTTJrdjlEX1QxNjl0alJtWU9nUlRCcUJuZ3BxTkZNNVZrZFR1UW55N0E?oc=5)
+
+---
+
