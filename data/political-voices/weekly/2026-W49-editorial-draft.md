@@ -5773,3 +5773,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 장동혁 “이재명 대통령은 北 김정은의 ‘최후방어용’ 무기” - 중앙일보
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 장동혁 “이재명 대통령은 北 김정은의 ‘최후방어용’ 무기”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE02dFZJMzluWGM1cGd6UWgtYWVkVl9IRF9TeVE0MnlfOHRabEoxaFk1MFdqcGtJZ19hTm5ESENCYk5xdVQ4QlVwVjJqLWotQU9JUjNqU0x3?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 ‘절대반지, 완장’ 유시민 ‘동물농장’…하루 간격 권력 비판 발언 주목 - CBC뉴스
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 ‘절대반지, 완장’ 유시민 ‘동물농장’…하루 간격 권력 비판 발언 주목
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QZlBnX2wzZ0JYbzNaREcyRGozUHJ0WDZpUld5OWRtb2UzYzdKa09ab0NtUmlXaXpYYlJfX21TdDluU2tXa3hiNUEya1lqUVMyUjQwUXk4MkpmbkdLamF2NVJBUUduU01I?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국 "내부도 정리 안 된 민주당과 통합 논의?…독자노선 갈 것" - 프레시안
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국 "내부도 정리 안 된 민주당과 통합 논의?…독자노선 갈 것"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE04a1RhbjR5RkJYRnh4S0RDaTdQYnM1ZktVT0RETHY0aFZFVzQzWUdtMGxBcWEtV3YxTHFDNVlNcWg1STdUTlA1VzV6M1hBejk2MjdiQ1IyZWc5WDdhMFVBa3lOcTBaNlNjaFFr?oc=5)
+
+---
+
