@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-02T07:11:19.378Z",
+  "lastCheckedAt": "2026-12-02T07:21:14.885Z",
   "seenPostIds": {
-    "555d10c9a53b00948f54a6fe082739fb46bf1add9ebf6fb02393d69fe1571c4b": {
-      "seenAt": "2026-11-29T16:11:15.933Z",
-      "title": "\"김민석 사퇴하라\"… 거리로 번진 與與갈등 - 조선일보",
-      "targetName": "김민석"
-    },
-    "66a47376273066c4e28acd39fbc4c7fa46dc12d67aaeca32e2edd4a7d721ad22": {
-      "seenAt": "2026-11-29T16:21:14.956Z",
-      "title": "김용범, 한국거래소 이사장 제안 고사…이재명 대통령 “자본시장 대전환위에 전권” - CBC뉴스",
-      "targetName": "이재명"
-    },
-    "1590a899cb287ef47250fcddb7f6589ef30d86782aec86fb9533646578ec6fec": {
-      "seenAt": "2026-11-29T16:21:15.670Z",
-      "title": "조국혁신당, 창당 1000일 맞아 재도약 시동…당명 변경·진영 재편 추진 - 투데이신문",
-      "targetName": "조국"
-    },
     "ec7d864f338065f2d3e17c06d6b99dd0359ebe3c29418800bd250b3ac8cb9348": {
       "seenAt": "2026-11-29T16:21:16.461Z",
       "title": "신장식, 조국혁신당 ‘제2창당’ 선언…“분열된 진영 다시 하나로, 민주당과 경쟁” - 엔디엔뉴스",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-02T07:11:22.455Z",
       "title": "송영길 \"정청래, 이 대통령 지지하며 김민석 비판…자기 모순\" - 조세일보",
       "targetName": "정청래"
+    },
+    "b67e7497d58fdbceb012a7809b5e09fde73381debe18b36c13f55789e6744300": {
+      "seenAt": "2026-12-02T07:21:16.245Z",
+      "title": "한동훈, 제명효력정지 가처분 신청 - 국제뉴스",
+      "targetName": "한동훈"
+    },
+    "534839adc6bf256ff3f3b89c67d4953d3447d428d5979c8316451869fc41a452": {
+      "seenAt": "2026-12-02T07:21:16.938Z",
+      "title": "한동훈 “절차·내용 모두 무효”…제명 무효 소송·가처분 신청 - 경기일보",
+      "targetName": "한동훈"
+    },
+    "b02900b6c43624f49fe4479cb02955be8cb9d71ced2990ecbfba34fa6b151b37": {
+      "seenAt": "2026-12-02T07:21:17.602Z",
+      "title": "한동훈, 법원에 제명 무효 소송·효력정지 가처분 신청 - 조선일보",
+      "targetName": "한동훈"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "b67e7497d58fdbceb012a7809b5e09fde73381debe18b36c13f55789e6744300",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "한동훈, 제명효력정지 가처분 신청 - 국제뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE5vVGlySy05RzNEVHptYkx5b2lHWGRFa2tuc2VTRlEtNXdDcW5mbFZLMjU0MGhKaUFiSXZKOTZzcFZJdkhHVlIzLTA3SWJMa01Dc3djTHBmV2U2cmxGcEt5Sk01ekVDZnZLMDNYNEZ3?oc=5\" target=\"_blank\">한동훈, 제명효력정지 가처분 신청</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">국제뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vVGlySy05RzNEVHptYkx5b2lHWGRFa2tuc2VTRlEtNXdDcW5mbFZLMjU0MGhKaUFiSXZKOTZzcFZJdkhHVlIzLTA3SWJMa01Dc3djTHBmV2U2cmxGcEt5Sk01ekVDZnZLMDNYNEZ3?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 06:50:25 GMT",
-        "source": "국제뉴스",
-        "ageHours": 0.3
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "534839adc6bf256ff3f3b89c67d4953d3447d428d5979c8316451869fc41a452",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "한동훈 “절차·내용 모두 무효”…제명 무효 소송·가처분 신청 - 경기일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE14eE56SngxMGdGZkRqUXRKTWM4QWhQaV82NGE4V0x5aV84aUNPMGxqR2d4VXJvOVlSNWZxSElWNXU0TTFaUXQzcXhqRzkxejQyZUFYQS12Y1VyOFE?oc=5\" target=\"_blank\">한동훈 “절차·내용 모두 무효”…제명 무효 소송·가처분 신청</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">경기일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14eE56SngxMGdGZkRqUXRKTWM4QWhQaV82NGE4V0x5aV84aUNPMGxqR2d4VXJvOVlSNWZxSElWNXU0TTFaUXQzcXhqRzkxejQyZUFYQS12Y1VyOFE?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 06:46:44 GMT",
-        "source": "경기일보",
-        "ageHours": 0.4
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "b02900b6c43624f49fe4479cb02955be8cb9d71ced2990ecbfba34fa6b151b37",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "한동훈, 법원에 제명 무효 소송·효력정지 가처분 신청 - 조선일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPVFFJXzNzdld6R0JfYUxweFlXT09SUWlYX0xwU1dXTXJHSGdqc3VEM0tSNTc0eWlPcGl2MVc3MUdhajE3SHhqeE9rRm1Wc3BILVZEejlCM05ZT0luNGtjUmMwMVR0WXlpNFNTQzZpN193TVVSVDhwTWxaZ0RTRXpzS3RKSW9OZw?oc=5\" target=\"_blank\">한동훈, 법원에 제명 무효 소송·효력정지 가처분 신청</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">조선일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVFFJXzNzdld6R0JfYUxweFlXT09SUWlYX0xwU1dXTXJHSGdqc3VEM0tSNTc0eWlPcGl2MVc3MUdhajE3SHhqeE9rRm1Wc3BILVZEejlCM05ZT0luNGtjUmMwMVR0WXlpNFNTQzZpN193TVVSVDhwTWxaZ0RTRXpzS3RKSW9OZw?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 06:25:00 GMT",
-        "source": "조선일보",
-        "ageHours": 0.8
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "a8c4b4d48edbd8db04fca3219f32e880b8e38dd7428fd39319db23d7b02731c0",
@@ -2632,10 +2584,10 @@
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "af5c24330c78392faecce45d80f65fa051499e727a086783ba86c16f13dc7202",
-    "title": "송영길 \"정청래, 이 대통령 지지하며 김민석 비판…자기 모순\" - 조세일보",
+    "postId": "b02900b6c43624f49fe4479cb02955be8cb9d71ced2990ecbfba34fa6b151b37",
+    "title": "한동훈, 법원에 제명 무효 소송·효력정지 가처분 신청 - 조선일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "46830563173",
-    "sentAt": "2026-12-02T07:11:22.093Z"
+    "runId": "46831916686",
+    "sentAt": "2026-12-02T07:21:17.267Z"
   }
 }

@@ -6670,3 +6670,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈, 제명효력정지 가처분 신청 - 국제뉴스
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈, 제명효력정지 가처분 신청
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE5vVGlySy05RzNEVHptYkx5b2lHWGRFa2tuc2VTRlEtNXdDcW5mbFZLMjU0MGhKaUFiSXZKOTZzcFZJdkhHVlIzLTA3SWJMa01Dc3djTHBmV2U2cmxGcEt5Sk01ekVDZnZLMDNYNEZ3?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 “절차·내용 모두 무효”…제명 무효 소송·가처분 신청 - 경기일보
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 “절차·내용 모두 무효”…제명 무효 소송·가처분 신청
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE14eE56SngxMGdGZkRqUXRKTWM4QWhQaV82NGE4V0x5aV84aUNPMGxqR2d4VXJvOVlSNWZxSElWNXU0TTFaUXQzcXhqRzkxejQyZUFYQS12Y1VyOFE?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈, 법원에 제명 무효 소송·효력정지 가처분 신청 - 조선일보
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈, 법원에 제명 무효 소송·효력정지 가처분 신청
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMihgFBVV95cUxPVFFJXzNzdld6R0JfYUxweFlXT09SUWlYX0xwU1dXTXJHSGdqc3VEM0tSNTc0eWlPcGl2MVc3MUdhajE3SHhqeE9rRm1Wc3BILVZEejlCM05ZT0luNGtjUmMwMVR0WXlpNFNTQzZpN193TVVSVDhwTWxaZ0RTRXpzS3RKSW9OZw?oc=5)
+
+---
+
