@@ -7333,3 +7333,16 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump doubles down on Reflecting Pool vandalism claims without providing evidence - ABC News - Breaking News, Latest News and Videos
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump doubles down on Reflecting Pool vandalism claims without providing evidence
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaHZDVWd0b3FLWW9EQ0RLTnJmNzd2RDBFMVIydjVsZ3U2eWxVT09NT3FMdGRpOGRtNHlReUpJR2prYjZPUFpERG1YNldWODhETGZaZGZ0TTU5MDRyeWRyOVY4dUQ3MV9pVjdPTVlUT3J1czdWQm4ya2hVOVkyNjVNT09fTmJLT2hkZXNZWkp4STR1Q2FIQ3Z5WFB0YlFCUGVTZkUxUXRnSk1aSlNsaktueGtRMNIBuAFBVV95cUxQNFZMX3g0Y2l4c3QwQ1o2dGw1VlIxTGZ5SG5yOEJqTDFfZFdiZGxSQlc5MlBDRzFWV0laLUxjOG1lR25Db1VQX0g0RktUTkR4TTRMeXhzRVkxVy0xV1FLQmo4aURGaFFTX3ZSVFI4MXlVMkNpQzdnMWxRaG1WLUs1WlpIWHVTeFhJUU1JTHFQbFBOcHRwYWdlMkJjUE52NXJlVmdpQzRWblFVM2xzdjA1TW9XWDVaWGt5?oc=5)
+
+---
+
