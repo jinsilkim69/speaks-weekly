@@ -7775,3 +7775,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** [속보] ‘여야 대통령감’ 조국이 김민석 첫 추월…진보층 曺 25.5% 金 13.9% 정청래 13.6% - www.dt.co.kr
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] ‘여야 대통령감’ 조국이 김민석 첫 추월…진보층 曺 25.5% 金 13.9% 정청래 13.6%
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5JNWtGMmp5MlRNdzcyMWtubXpyMUtHenU0TURjcmUwZlBOazFZLXo4VW42cDdacDAxY0xTMHViTnhmWkJzMUVCTlB0TUVwdw?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump: US ‘respected again’ because of tariffs - The Hill
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump: US ‘respected again’ because of tariffs
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidkFVX3lxTE1qQ1V5bmVMY1RtNGZ2WXB6U1ktNnJtaGhlWGdqNmFhS3pySmRGbE15ZFJCWDEyQ3ZjdUdPdENJdmdxdWNtUUQ2LUp4V0J1dW1VbXVxN2o1SVVscmtLRThUamZveEpFdm5PYVNTZFc2bjMzSm1rMmfSAXtBVV95cUxOdmNnM0k0LVhQZTBtb3JOQXc2YzZmd21BanVqT2ZYYjB1ZEZreFFtV0k3LVd5LVl0dFRtUkQ4dFpQY1YzSDRYcEVqSlhfWklzOE5BeXVldVQ1eTE3dHJxX1ZTLTdkT1ZwMHNaQlJkek9SYUtLZTNjZ0Rtb0U?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump Warns Orange County After It Votes To Rename John Wayne Airport - Deadline
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump Warns Orange County After It Votes To Rename John Wayne Airport
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMihgFBVV95cUxPaDFHeXpfSG5KeV9BVFBUX1A1b0x3Q2FyalJ0NnJyS1pFQ09YUVFsQlA5WVI2THEwWERGTUZBbFk4WkV2eXBXcDJlakZ3eW9LTkVFcEtRT3Z2TnMxSHFWWG9obS00LUZETXBhLWlhV2JmdVgxcXcyOF91djFBc1JSV0pnOEZFUQ?oc=5)
+
+---
+
