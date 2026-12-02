@@ -7385,3 +7385,16 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국 "매일 싸우는 민주당…李 정부 대한 염증으로 이어질까 걱정" - 조세일보
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국 "매일 싸우는 민주당…李 정부 대한 염증으로 이어질까 걱정"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE5hYnlxTDdtR2tjZFBjYUg1Tzlrd1p1TEZOaXd4RllKbGpEdzJ1ZHRfVkpZWFRtcXNSUVJYMlBqMFFjN3VhQ1RsNUNOdVRuVVdLRHcxLUllSVByY21sRzNsNlFvc2lzcTR2aG0yekh3OA?oc=5)
+
+---
+
