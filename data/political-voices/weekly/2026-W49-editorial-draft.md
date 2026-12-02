@@ -5994,3 +5994,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 최민희 “김민석 대표가 더 큰 징계 받아야” 반발 - 기호일보
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 최민희 “김민석 대표가 더 큰 징계 받아야” 반발
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE54bDN6am1DamhETmNFb0FqUjdVSXpwWE9kNUJGLVIzbGwycUJQYlZweGhlWlZPRFJKWGtsUUZzeVhhNW8tY2pKX0U4c3hIUng0NG9MdTBucU9Ba0lqZWlPR241ZUNkbkVNblRBcG10aw?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이준석 "이재명, 자꾸 자기소개...취약한 자존감에 상실불안감" - 펜앤마이크
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이준석 "이재명, 자꾸 자기소개...취약한 자존감에 상실불안감"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE1OWnZIUzdHMW5PMzhKVU5LdFVGR2hCd2lCa3ctT0pMRG93QWxDTVB6bUM0QXRjUzBuWHBadXRIU1BQVXF0V1NrMktQcFljRGxoWmlOTklpVlVHNEJ0em9DbU01MDM5QU5zOHk00gFvQVVfeXFMTl9COTh4OWd0UVNsQXNlVFM5THRPYndCb0I0R1pHOTBnZUIxN0ZLbk45S2NVclIybjQtUkg0Zi1VdHdHNUNsVGhoanozM085ekszbHZEVnNWelhKWjJiSU9ORFdmT3BFeGR3TVZ2NURB?oc=5)
+
+---
+
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 이준석 "이재명, 자꾸 자기소개...취약한 자존감에 상실불안감" - 펜앤마이크
+
+- **수집일**: 2026-12-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이준석 "이재명, 자꾸 자기소개...취약한 자존감에 상실불안감"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE1OWnZIUzdHMW5PMzhKVU5LdFVGR2hCd2lCa3ctT0pMRG93QWxDTVB6bUM0QXRjUzBuWHBadXRIU1BQVXF0V1NrMktQcFljRGxoWmlOTklpVlVHNEJ0em9DbU01MDM5QU5zOHk00gFvQVVfeXFMTl9COTh4OWd0UVNsQXNlVFM5THRPYndCb0I0R1pHOTBnZUIxN0ZLbk45S2NVclIybjQtUkg0Zi1VdHdHNUNsVGhoanozM085ekszbHZEVnNWelhKWjJiSU9ORFdmT3BFeGR3TVZ2NURB?oc=5)
+
+---
+
