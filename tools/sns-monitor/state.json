@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-02T01:11:21.560Z",
+  "lastCheckedAt": "2026-12-02T01:21:17.114Z",
   "seenPostIds": {
-    "ebb55d18fe027a169fadce6fc904b6ec0de8d8aeb7081ad3316cb560d2ac5936": {
-      "seenAt": "2026-11-29T09:31:16.798Z",
-      "title": "한동훈 \"제명 효력정지 가처분 신청…조작 숙청 바로잡겠다\" - 데일리메이커",
-      "targetName": "한동훈"
-    },
-    "5c5d1dbb2235ddc76303436cc6f3448a3715a71ee914362fb9862a925e6a0779": {
-      "seenAt": "2026-11-29T09:31:17.502Z",
-      "title": "“노무현 정신으로 쓸어내자” 민주당내 김민석 사퇴 집회…장성민 “반명의 정권교체론” - www.dt.co.kr",
-      "targetName": "김민석"
-    },
     "9d53e111e90ace3041fb19e928fe5b715abae1eebab043c1cc13eda6bcde163c": {
       "seenAt": "2026-11-29T09:41:15.563Z",
       "title": "여당 의원 152명 '당내 갈등 중단' 성명‥김민석·정청래는 불참 - MBC 뉴스",
@@ -2510,14 +2500,19 @@
       "seenAt": "2026-12-02T01:11:24.653Z",
       "title": "Trump’s Obsession With Renaming AI - The Atlantic",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "f684a9df40bb9d1c8068dfeda80f44f259b2d9ef2eb2b5d33db8fe7f01f5214e": {
+      "seenAt": "2026-12-02T01:21:18.393Z",
+      "title": "이재명 대통령, 대구 월배시장·월배신시장 방문 - 경기포커스",
+      "targetName": "이재명"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "a0c186bd25a8a3a2ab42e874b31c18884545ab7211b864455b4ce52a73829a66",
-    "title": "Trump’s Obsession With Renaming AI - The Atlantic",
+    "postId": "f684a9df40bb9d1c8068dfeda80f44f259b2d9ef2eb2b5d33db8fe7f01f5214e",
+    "title": "이재명 대통령, 대구 월배시장·월배신시장 방문 - 경기포커스",
     "bot": "jongsuk_pol_bot",
-    "runId": "46785135329",
-    "sentAt": "2026-12-02T01:11:24.306Z"
+    "runId": "46786488493",
+    "sentAt": "2026-12-02T01:21:17.868Z"
   }
 }
