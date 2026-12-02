@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-02T00:01:14.042Z",
+  "lastCheckedAt": "2026-12-02T00:11:16.017Z",
   "seenPostIds": {
-    "e93ca4aa81f1e4624dc7a1e7b67fd030c076b845e7ccd2cb91d3136d8a7d9e9a": {
-      "seenAt": "2026-11-29T08:41:26.005Z",
-      "title": "文, 조국혁신당에 \"민주당과 통합 주저말고 단결 이끌어달라\" - 머니투데이 - 머니투데이",
-      "targetName": "조국"
-    },
-    "ac8e9f3a41a3685a76757e6bc080d2d3c5076772643047fa3379436e4f1fc042": {
-      "seenAt": "2026-11-29T08:51:21.447Z",
-      "title": "이호선 국민의힘 당무감사위원장 \"68년생 한동훈은 없다\" 못박아 - 파이낸스투데이",
-      "targetName": "한동훈"
-    },
     "1ed0581f1710c13d4d388428ed3fd7d0ff4795efe8bebd30d07612a96ac76b5c": {
       "seenAt": "2026-11-29T08:51:22.260Z",
       "title": "김민석 퇴진 집회, 대통령 공격 논란에 역풍…강성 친청계 향한 비판 확산 - 신문고뉴스",
@@ -2510,14 +2500,46 @@
       "seenAt": "2026-12-02T00:01:15.940Z",
       "title": "US President Trump hails bipartisan American Affordability and Jobs Act 2026 on Truth Social - Newsquawk",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "0a949a7bd456740f88459c2fe6b57b0a8739b2f4da896ed6ea717116a3195115": {
+      "seenAt": "2026-12-02T00:11:17.054Z",
+      "title": "“한동훈이 ‘형수님’만 했다면!” 돌아온 김건희 은밀한 전화 - 중앙일보",
+      "targetName": "한동훈"
+    },
+    "ecd1c89756ce728558591b596d085a9f61c73c16ccca205a8eefd26d8b9f0666": {
+      "seenAt": "2026-12-02T00:11:17.648Z",
+      "title": "삼성전자·SK하이닉스 웃을 때 국민도 웃나.. 김민석 국민배당 제안 파장 > 뉴스 - 지데일리",
+      "targetName": "김민석"
+    },
+    "b5089fc554907848a523a586d7bd81d528f49338ff2e9cebe4f7d7825fc82527": {
+      "seenAt": "2026-12-02T00:11:18.290Z",
+      "title": "최민희 \"가혹한 결정…김민석, 나보다 더 큰 징계 받아야\" - 연합뉴스TV",
+      "targetName": "김민석"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "32a443ce4577a1cfbb1e793cc9d2094d77ca121043a144a8834c35e6269da55b",
+        "targetId": "shin_jangsik",
+        "targetName": "신장식",
+        "targetTitle": "조국혁신당 원내대변인",
+        "title": "'정청래 조국당 가라' 친명계에…신장식 \"전대 좀 끝내라. 남자들 군대 얘기냐\" - 프레시안",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFBzdHQtTGQ0U2UzVWdMcHlGOE4yNlQzU2VqWXRtQXNhQTZzZVZ0YjRxQ1k4VFZCWFRTYnZoYW1mUzdhYUVuZndCNWRGSjRkTDRGNWhYNHdCMDVzTUZHd0xaNGJzcHlNbXdDbnQw?oc=5\" target=\"_blank\">'정청래 조국당 가라' 친명계에…신장식 \"전대 좀 끝내라. 남자들 군대 얘기냐\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">프레시안</font>",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzdHQtTGQ0U2UzVWdMcHlGOE4yNlQzU2VqWXRtQXNhQTZzZVZ0YjRxQ1k4VFZCWFRTYnZoYW1mUzdhYUVuZndCNWRGSjRkTDRGNWhYNHdCMDVzTUZHd0xaNGJzcHlNbXdDbnQw?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 22:23:31 GMT",
+        "source": "프레시안",
+        "ageHours": 1.8
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "747e50d9925ad66fa80ca48ac69e090102610a7d5103017414ed7bc7119f052b",
-    "title": "US President Trump hails bipartisan American Affordability and Jobs Act 2026 on Truth Social - Newsquawk",
+    "postId": "b5089fc554907848a523a586d7bd81d528f49338ff2e9cebe4f7d7825fc82527",
+    "title": "최민희 \"가혹한 결정…김민석, 나보다 더 큰 징계 받아야\" - 연합뉴스TV",
     "bot": "jongsuk_pol_bot",
-    "runId": "46775108942",
-    "sentAt": "2026-12-02T00:01:15.618Z"
+    "runId": "46776617048",
+    "sentAt": "2026-12-02T00:11:17.988Z"
   }
 }
