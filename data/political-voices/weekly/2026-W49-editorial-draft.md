@@ -7606,3 +7606,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈, 제명 무효 소송…복당 여부 법정으로 - 글로벌이코노믹
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈, 제명 무효 소송…복당 여부 법정으로
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcGJfTlRLbnBhbVpLZWl6UjJlak1JdGo4dm9odWNFR25vbHdXaVRGRW96OHNKOUZaWWZfTXdXWGt3LWRTdU0xTVdHRWFKdF9mX1owWVlUVG9Yc05QdVUzR21Rc0hxLWtqMjQxQ3VCRkI5XzhWRVFIRkl0cU94MVJZbk52Qm5acDUwM0c4?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길 의원, 중고차 수출산업 지원법 연내 처리 촉구…송도 수출단지 이전 돌파구 모색 - 자치의정브리핑
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 의원, 중고차 수출산업 지원법 연내 처리 촉구…송도 수출단지 이전 돌파구 모색
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNME5QcEUxbGpvNzdjSWQ0Unp6aTUtNXlQeTFBNkRZa09JRlRSQm8xMUpzUWtuNHhIWFVXVG1tcEVXbEpiN0N3TExOR1hYR0xpMWZwZ3pDR0tMWWVsT1gw?oc=5)
+
+---
+
