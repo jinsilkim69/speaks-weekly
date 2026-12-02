@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-02T04:41:16.065Z",
+  "lastCheckedAt": "2026-12-02T04:51:14.244Z",
   "seenPostIds": {
     "4efbc0bb68371dfc68bdd7640d48f8bc6263bfa6e446a96c24756efc10bd3d8b": {
       "seenAt": "2026-11-29T12:21:15.262Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-02T04:31:25.505Z",
       "title": "[남도초대석] 천하람은 왜 다시 순천인가 - 남도방송",
       "targetName": "천하람"
+    },
+    "c7c68cdd4696710c2c29de703c01cd314850baf4e14c1e30c797338584705c12": {
+      "seenAt": "2026-12-02T04:51:15.330Z",
+      "title": "Trump supports Iraqi PM’s disarmament - Middle East Eye",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "cf7d0da41893f632d6e3f4e092a17e8cab90c95f41fe645115a34cc24b253c64",
-    "title": "[남도초대석] 천하람은 왜 다시 순천인가 - 남도방송",
+    "postId": "c7c68cdd4696710c2c29de703c01cd314850baf4e14c1e30c797338584705c12",
+    "title": "Trump supports Iraqi PM’s disarmament - Middle East Eye",
     "bot": "jongsuk_pol_bot",
-    "runId": "46810413255",
-    "sentAt": "2026-12-02T04:31:25.208Z"
+    "runId": "46812799867",
+    "sentAt": "2026-12-02T04:51:14.830Z"
   }
 }
