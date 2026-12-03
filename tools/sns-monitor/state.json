@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T15:11:16.395Z",
+  "lastCheckedAt": "2026-12-03T15:21:16.393Z",
   "seenPostIds": {
-    "fc7460e790bfdf1432e42c6ce45ecc030ebeed170b4f2cb74bcbf63287c6e804": {
-      "seenAt": "2026-12-01T11:11:19.774Z",
-      "title": "Fox News host praised for what she did next after being called out by Trump - Indy100",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "044e2a472b9e5e45e6350039f55640762585dba5908b0ceed61847a073ba1d1f": {
-      "seenAt": "2026-12-01T11:21:20.060Z",
-      "title": "한동훈 놓고 또 집단성명…‘연판장 정치’史 - 시사오늘",
-      "targetName": "한동훈"
-    },
-    "324dd0401c03d26a1e5bbe27235fc97b5bfe62bae63ad42a0f32d101f39a7722": {
-      "seenAt": "2026-12-01T11:21:20.888Z",
-      "title": "유시민, 최민희 징계 작심 비판.. 송영길과 정면충돌하며 내홍 격화 > 뉴스 - 지데일리",
-      "targetName": "송영길"
-    },
     "770afdb872e4e35ff9d85968c3f45d76f4a5c647714d1f5b3de1fda5619d2a0d": {
       "seenAt": "2026-12-01T11:31:18.745Z",
       "title": "경찰, ’김병기 탄원 묵인 의혹’ 김현지·정청래 불송치 - 연합뉴스TV",
@@ -2515,31 +2500,29 @@
       "seenAt": "2026-12-03T15:11:19.395Z",
       "title": "Trump stands by Hegseth as scrutiny of the Pentagon chief grows - Politico",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "d9bd844c8f40398b7a92520f3d3ba5c63ac433552332dabed9234b45b81ae08b": {
+      "seenAt": "2026-12-03T15:21:17.533Z",
+      "title": "Trump again stands behind Hegseth, slams 'false' report he's looking to replace him - WTOV",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "bc683bebc769c12b378d77efd4a2a23d551656fb4cecf698244ed5613f667a6c": {
+      "seenAt": "2026-12-03T15:21:18.205Z",
+      "title": "Trump again stands behind Hegseth, slams 'false' report he's looking to replace him - KBAK",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "a67cd6fb0f5ce4bdfc730c1790a79e975ed0a172a4fa0196db7006e516c613ca": {
+      "seenAt": "2026-12-03T15:21:18.875Z",
+      "title": "Trump again stands behind Hegseth, slams 'false' report he's looking to replace him - KFOX",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "d9bd844c8f40398b7a92520f3d3ba5c63ac433552332dabed9234b45b81ae08b",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Trump again stands behind Hegseth, slams 'false' report he's looking to replace him - WTOV",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxPOF9DdWxJUjJILWstSlgwYVR6UUJhclkyTFVub0UzU3NZaU5LSURxWmRrby16VEF6c0VnZE5hSmVwQlNoaUI3WUpqazU4Z2tFSGhsczhLYXBjWng5dEE1eXluVGtwN0tuT3diZkl2R282M2k3dGtZRWhsUFpkSHVPTVZOMHc1RlhOQ2lzdzRwZF9uaEtEYkl5QTBmMnZJbldCTlJpT1lKaXNfQ2NZaU5aY2hoTFIyZ3hTTThaSmtmcWxaNlROd3BWN0duZ3lwd250RFEwNnBuWjFKSUl6WWJsazU4WngtZ20zVlNXRDV5ZWNOUUx6eUE?oc=5\" target=\"_blank\">Trump again stands behind Hegseth, slams 'false' report he's looking to replace him</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WTOV</font>",
-        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPOF9DdWxJUjJILWstSlgwYVR6UUJhclkyTFVub0UzU3NZaU5LSURxWmRrby16VEF6c0VnZE5hSmVwQlNoaUI3WUpqazU4Z2tFSGhsczhLYXBjWng5dEE1eXluVGtwN0tuT3diZkl2R282M2k3dGtZRWhsUFpkSHVPTVZOMHc1RlhOQ2lzdzRwZF9uaEtEYkl5QTBmMnZJbldCTlJpT1lKaXNfQ2NZaU5aY2hoTFIyZ3hTTThaSmtmcWxaNlROd3BWN0duZ3lwd250RFEwNnBuWjFKSUl6WWJsazU4WngtZ20zVlNXRDV5ZWNOUUx6eUE?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 14:06:35 GMT",
-        "source": "WTOV",
-        "ageHours": 1.1
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "446b5fadd8776a8687bcebac19f8d5cd938f0263cfc60d6749a055bcf6f47453",
-    "title": "Trump stands by Hegseth as scrutiny of the Pentagon chief grows - Politico",
+    "postId": "a67cd6fb0f5ce4bdfc730c1790a79e975ed0a172a4fa0196db7006e516c613ca",
+    "title": "Trump again stands behind Hegseth, slams 'false' report he's looking to replace him - KFOX",
     "bot": "jongsuk_pol_bot",
-    "runId": "47135443763",
-    "sentAt": "2026-12-03T15:11:19.016Z"
+    "runId": "47137474645",
+    "sentAt": "2026-12-03T15:21:18.523Z"
   }
 }

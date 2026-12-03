@@ -11207,3 +11207,42 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump again stands behind Hegseth, slams 'false' report he's looking to replace him - WTOV
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump again stands behind Hegseth, slams 'false' report he's looking to replace him
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPOF9DdWxJUjJILWstSlgwYVR6UUJhclkyTFVub0UzU3NZaU5LSURxWmRrby16VEF6c0VnZE5hSmVwQlNoaUI3WUpqazU4Z2tFSGhsczhLYXBjWng5dEE1eXluVGtwN0tuT3diZkl2R282M2k3dGtZRWhsUFpkSHVPTVZOMHc1RlhOQ2lzdzRwZF9uaEtEYkl5QTBmMnZJbldCTlJpT1lKaXNfQ2NZaU5aY2hoTFIyZ3hTTThaSmtmcWxaNlROd3BWN0duZ3lwd250RFEwNnBuWjFKSUl6WWJsazU4WngtZ20zVlNXRDV5ZWNOUUx6eUE?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump again stands behind Hegseth, slams 'false' report he's looking to replace him - KBAK
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump again stands behind Hegseth, slams 'false' report he's looking to replace him
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiggJBVV95cUxOLXc2b0tTNEpBaWk4VkhoVmpCZWR5WjJlWlg4MkFXc0g3Q1IyVWZCNWlYOE10NWFWN3Q5cHRyZzFrRWU4TzdhUkIzV1hYc29jWUZ3VXhpb2dUNVZSb2xVRjZwYzZmOXlEVDBKdkYwQ0JNdGoxOTlBWjBHVkhYYkpiZWZPUjZDZEducmR3ckFzVGlXbzBITTFUcGhNb095RE1jbHVqS1NaU1NGbzBuVGFrdVI2ejJxbW5GV2REVi1fVE5aNUxrUE5jWkJ3LW42Nzltd0VuNGlaOWU0ZURIaW9tSzNzMzFoXzlQZXRLQVFpVFlpTVZCSlBNZlc4aGxRWGpmMHc?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump again stands behind Hegseth, slams 'false' report he's looking to replace him - KFOX
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump again stands behind Hegseth, slams 'false' report he's looking to replace him
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNeDFFVlNIMXQwWFNZZGdiVUFUMzFlemQ2R1NpcnoxVE1yN25EcEEwb09IVVNVdlZqQUxsY3o1cDdpMzBhc2xHSE9mZTZNX09WYnd4a1d2bHFHNWxVTHZoaXF2bEQxN3cwaXZ2TXphRTlFVjRQbXI2QTMxTGtOUzBoVXJLQy1xYW55TjNEcFV1endGMDNLb3VBMDhkWEQ0dUxZQWc3Z1pCWld6VWc4ZTd3MDZXN3VmVjR4dGNiR0RXVUIyWDV5U0NlcG1oeWM2V0pCMzhlOE50clc4UzA0dWNVTnZ6VVRSWVhXR1lTaTMxOVBUakx4Xzhj?oc=5)
+
+---
+
