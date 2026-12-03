@@ -8529,3 +8529,42 @@
 
 ---
 
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** 발언하는 신장식 조국혁신당 대표 - 서울뉴스통신
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 발언하는 신장식 조국혁신당 대표
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE1JSzJuNDNZcHNuWk9hS05wcFJLQVZyMTlVdEdNczVqcGpWS1I4VTZhY3FWbHk4SHBQd1lSUEZsZ2kzcG5Cckd5dVB4WjRpcHpxSzZnenNTY1FycFJQa0NjczRhM2xyRHlHUVhn?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 이재명 대통령, 7일 김민석·정청래 등 민주당 4선 중진 청와대 만찬 - 굿모닝충청
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령, 7일 김민석·정청래 등 민주당 4선 중진 청와대 만찬
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMickFVX3lxTE9IY2dwWXgyS2JLYnhRY2U4S200dm85czR5cS1xVkFTdTdvbTBjVkw4OWxHUGNLYl9OOGtQM1ctWk9UYWMzVmlCS0Z6TmtCTXlmUVhITl9xeWd4YnFFUGNFeWNkRUY1RDRSME0tSnhjTjRTdw?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** [천지일보 여론조사] 범여권 차기 대선후보 적합도, 김민석 15.8%·정청래 9.3%… 오차범위 밖 - 천지일보
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 범여권 차기 대선후보 적합도, 김민석 15.8%·정청래 9.3%… 오차범위 밖
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE1mMkZKeXdNS1JqZXc1Yk5NdkV2NDVEakdFYXN2UGtPeUJiallhdDc0RWN1T1BRbnJDVHZDMEl1MWZaaWZ5OVFZM2VjeklvajRGcXBWQmphQjZNSjdJamN4WjlDY3ROSG1FbVE?oc=5)
+
+---
+

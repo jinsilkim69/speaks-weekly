@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T02:41:19.359Z",
+  "lastCheckedAt": "2026-12-03T02:51:17.607Z",
   "seenPostIds": {
-    "1cb84a0b964a1fabe5b30c336b2d56aad0995375aaae26c50887a3a175813ebe": {
-      "seenAt": "2026-11-30T07:51:15.384Z",
-      "title": "조국혁신당 \"진보 5당 연대, 12월3일 조희대 탄핵안 의결로 이어져야\" - 뉴시스",
-      "targetName": "조국"
-    },
-    "beb496e762524e4206ab73bea0add84949a1876bf9d55b7e91cbf74bc8536750": {
-      "seenAt": "2026-11-30T08:01:14.703Z",
-      "title": "'중징계’ 최민희 \"정치적 사형선고...정청래 지지 후회 없다\" - 조세일보",
-      "targetName": "정청래"
-    },
-    "f5a1ce58b9cbdb8048972c678438589d80aef563fbcdfd2cefb114bb1291c1e0": {
-      "seenAt": "2026-11-30T08:01:15.328Z",
-      "title": "조국혁신당, '지방선거 1호 인재' 안광호 영입...\"9급 신화 쓴 행정 불도저\" - KBC광주방송",
-      "targetName": "조국"
-    },
     "fa79cf2696b0bb2357421ace242a00e15dd24356e1e2cae384207aca22830b12": {
       "seenAt": "2026-11-30T08:11:14.210Z",
       "title": "이준석 전략 현실로?…‘경기남부 정당’ 선포한 개혁신당 - 중앙일보",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-03T02:41:22.384Z",
       "title": "개혁신당 천하람 \"비상계엄처럼 대법원장 탄핵도 헌법 파괴…민주당 정신차려야\" - OBS경인TV",
       "targetName": "천하람"
+    },
+    "a2f061b688de090874846bbf74cc74503ac7c30939d4b1ee77a0a899775a7250": {
+      "seenAt": "2026-12-03T02:51:18.829Z",
+      "title": "발언하는 신장식 조국혁신당 대표 - 서울뉴스통신",
+      "targetName": "신장식"
+    },
+    "0a34206d3de45a92cd1e6a250f25971901608f2fe448685d0d7ae14c965f4d31": {
+      "seenAt": "2026-12-03T02:51:19.487Z",
+      "title": "이재명 대통령, 7일 김민석·정청래 등 민주당 4선 중진 청와대 만찬 - 굿모닝충청",
+      "targetName": "김민석"
+    },
+    "7dc7b37ba2bf5ba321163c2f37ada0509c35f3b2f04e9965bef7f902c076407b": {
+      "seenAt": "2026-12-03T02:51:20.156Z",
+      "title": "[천지일보 여론조사] 범여권 차기 대선후보 적합도, 김민석 15.8%·정청래 9.3%… 오차범위 밖 - 천지일보",
+      "targetName": "김민석"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "a2f061b688de090874846bbf74cc74503ac7c30939d4b1ee77a0a899775a7250",
-        "targetId": "shin_jangsik",
-        "targetName": "신장식",
-        "targetTitle": "조국혁신당 원내대변인",
-        "title": "발언하는 신장식 조국혁신당 대표 - 서울뉴스통신",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE1JSzJuNDNZcHNuWk9hS05wcFJLQVZyMTlVdEdNczVqcGpWS1I4VTZhY3FWbHk4SHBQd1lSUEZsZ2kzcG5Cckd5dVB4WjRpcHpxSzZnenNTY1FycFJQa0NjczRhM2xyRHlHUVhn?oc=5\" target=\"_blank\">발언하는 신장식 조국혁신당 대표</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">서울뉴스통신</font>",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JSzJuNDNZcHNuWk9hS05wcFJLQVZyMTlVdEdNczVqcGpWS1I4VTZhY3FWbHk4SHBQd1lSUEZsZ2kzcG5Cckd5dVB4WjRpcHpxSzZnenNTY1FycFJQa0NjczRhM2xyRHlHUVhn?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 01:50:47 GMT",
-        "source": "서울뉴스통신",
-        "ageHours": 0.3
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "0a34206d3de45a92cd1e6a250f25971901608f2fe448685d0d7ae14c965f4d31",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "이재명 대통령, 7일 김민석·정청래 등 민주당 4선 중진 청와대 만찬 - 굿모닝충청",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE9IY2dwWXgyS2JLYnhRY2U4S200dm85czR5cS1xVkFTdTdvbTBjVkw4OWxHUGNLYl9OOGtQM1ctWk9UYWMzVmlCS0Z6TmtCTXlmUVhITl9xeWd4YnFFUGNFeWNkRUY1RDRSME0tSnhjTjRTdw?oc=5\" target=\"_blank\">이재명 대통령, 7일 김민석·정청래 등 민주당 4선 중진 청와대 만찬</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">굿모닝충청</font>",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IY2dwWXgyS2JLYnhRY2U4S200dm85czR5cS1xVkFTdTdvbTBjVkw4OWxHUGNLYl9OOGtQM1ctWk9UYWMzVmlCS0Z6TmtCTXlmUVhITl9xeWd4YnFFUGNFeWNkRUY1RDRSME0tSnhjTjRTdw?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 02:10:45 GMT",
-        "source": "굿모닝충청",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "7dc7b37ba2bf5ba321163c2f37ada0509c35f3b2f04e9965bef7f902c076407b",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "[천지일보 여론조사] 범여권 차기 대선후보 적합도, 김민석 15.8%·정청래 9.3%… 오차범위 밖 - 천지일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1mMkZKeXdNS1JqZXc1Yk5NdkV2NDVEakdFYXN2UGtPeUJiallhdDc0RWN1T1BRbnJDVHZDMEl1MWZaaWZ5OVFZM2VjeklvajRGcXBWQmphQjZNSjdJamN4WjlDY3ROSG1FbVE?oc=5\" target=\"_blank\">[천지일보 여론조사] 범여권 차기 대선후보 적합도, 김민석 15.8%·정청래 9.3%… 오차범위 밖</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">천지일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mMkZKeXdNS1JqZXc1Yk5NdkV2NDVEakdFYXN2UGtPeUJiallhdDc0RWN1T1BRbnJDVHZDMEl1MWZaaWZ5OVFZM2VjeklvajRGcXBWQmphQjZNSjdJamN4WjlDY3ROSG1FbVE?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 21:00:00 GMT",
-        "source": "천지일보",
-        "ageHours": 5.4
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "91e475b0179b10aa8a221d4d51689d6e69d741b2b2e3044c8a5750d97ff5e905",
@@ -2789,13 +2741,77 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "f743c43f93b182025833624f0afa235deeb2db52ddcb7a90e313941cba76c164",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "이재명 대통령 “국민과 함께 친위쿠데타 저지…더 위대한 대한민국 만들 것” - 일간투데이",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE9iSWp1aUZpVV9wOXhpQ2VvSWdfdEV4ZEs5d2NmN3l2bGg5X1pYNGJ1UHBET1E5VUZEeWZ1SDZkdk1hcFREcEl6aEg0YlpKd0xtdlFGZl9HV3JiQnU4XzFxRUVnS0dEMXJSVkpj?oc=5\" target=\"_blank\">이재명 대통령 “국민과 함께 친위쿠데타 저지…더 위대한 대한민국 만들 것”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">일간투데이</font>",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9iSWp1aUZpVV9wOXhpQ2VvSWdfdEV4ZEs5d2NmN3l2bGg5X1pYNGJ1UHBET1E5VUZEeWZ1SDZkdk1hcFREcEl6aEg0YlpKd0xtdlFGZl9HV3JiQnU4XzFxRUVnS0dEMXJSVkpj?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 01:58:08 GMT",
+        "source": "일간투데이",
+        "ageHours": 0.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "983cdaf14b7207b55ba54ea6e6e679f81dc17981ebae0051809bcb41c1b02c69",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "이 대통령, 7일 김민석·정청래 등 與 4선들과 靑 만찬 - 대전일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5xaC13Tzl0UzZiVzdRY19LU0F4ZE94OFJmdVVhYjdDMkFIaWN2bkZoZ3g0TXpfaXJUZ1Z6bHQ3RjBVaHBWOTJqNGFuOHl5aUlaTVZTQ3ViR0ZyaThGdWVycVl2aWZYU3ZqeWNJOXNxTdIBc0FVX3lxTE9KbVJ4b3gyM2xCU2hpTm5ESE1XNUtBMVJpVHozVzNuUFRBQnVWX0JsVXdLQ0k1eURSM1NMUW44azBULXpHTmxFLW9QR1ZlU2trY1otY0pPNWtnUE5Ma0lTTFhDUlRJbGp3c1FUU1dES3JZRTg?oc=5\" target=\"_blank\">이 대통령, 7일 김민석·정청래 등 與 4선들과 靑 만찬</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">대전일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xaC13Tzl0UzZiVzdRY19LU0F4ZE94OFJmdVVhYjdDMkFIaWN2bkZoZ3g0TXpfaXJUZ1Z6bHQ3RjBVaHBWOTJqNGFuOHl5aUlaTVZTQ3ViR0ZyaThGdWVycVl2aWZYU3ZqeWNJOXNxTdIBc0FVX3lxTE9KbVJ4b3gyM2xCU2hpTm5ESE1XNUtBMVJpVHozVzNuUFRBQnVWX0JsVXdLQ0k1eURSM1NMUW44azBULXpHTmxFLW9QR1ZlU2trY1otY0pPNWtnUE5Ma0lTTFhDUlRJbGp3c1FUU1dES3JZRTg?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 02:25:00 GMT",
+        "source": "대전일보",
+        "ageHours": 0.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "847f25d3e46dbcb30b1d7139a9b9258bbab9a5c043cfeb33ac6d5cfb6bec9736",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국 “집권당 허약해 내란 세력이 李에 폭언하고 국민 기만” - 세계일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iMGhaMmQtR0tTdmlPcXI2dHdxRE9XLXBQQUZ0UjFfblBqaVFVQ1psSVpqcXFBUFN6d1BBUnE1MEdWNDV0em5GanFZQndueDd0bzk3eFFHM1PSAVRBVV95cUxNUnB2Z1E2T2h1MzBkWTJnQUNDc2t2TFN1dTNBR2Q4VlhOM2pVeVo2cnVUSjBqZEFoVFRIbTZpTXpCQXZNUi1zSDdRczFmZmxEUlh2M0M?oc=5\" target=\"_blank\">조국 “집권당 허약해 내란 세력이 李에 폭언하고 국민 기만”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">세계일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iMGhaMmQtR0tTdmlPcXI2dHdxRE9XLXBQQUZ0UjFfblBqaVFVQ1psSVpqcXFBUFN6d1BBUnE1MEdWNDV0em5GanFZQndueDd0bzk3eFFHM1PSAVRBVV95cUxNUnB2Z1E2T2h1MzBkWTJnQUNDc2t2TFN1dTNBR2Q4VlhOM2pVeVo2cnVUSjBqZEFoVFRIbTZpTXpCQXZNUi1zSDdRczFmZmxEUlh2M0M?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 02:18:11 GMT",
+        "source": "세계일보",
+        "ageHours": 0.6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "452000a0afa3b041d35e3210d0905d4bf1d6898b8ebb9cd55db410714d8ebfe1",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump threatens unspecified federal action over John Wayne Airport renaming - The Washington Post",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNGRrS0lneXdfYmdCLVNUZ29feHVLSEJvT3pCcS1RRmRHdjY3LWJSUHZfcUlVbVRLRExkZDkxZ0Fka0NOSnBmOHBUZl9WZVQyYTJ2T2d0bGJRcG12WFRSZmh0Z2E2MGZSZjZtLXJ2NWxaRl9IVmpSNTFEVXlmYVhWQm5MRW9mVktXR0FCZWJ3RldSazB5NktfeXRGVGszS29NbXhqUmtHd2RvU1pfWHRTaG5DdXZpNkdXaC1rclMxdkxvaFU?oc=5\" target=\"_blank\">Trump threatens unspecified federal action over John Wayne Airport renaming</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Washington Post</font>",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNGRrS0lneXdfYmdCLVNUZ29feHVLSEJvT3pCcS1RRmRHdjY3LWJSUHZfcUlVbVRLRExkZDkxZ0Fka0NOSnBmOHBUZl9WZVQyYTJ2T2d0bGJRcG12WFRSZmh0Z2E2MGZSZjZtLXJ2NWxaRl9IVmpSNTFEVXlmYVhWQm5MRW9mVktXR0FCZWJ3RldSazB5NktfeXRGVGszS29NbXhqUmtHd2RvU1pfWHRTaG5DdXZpNkdXaC1rclMxdkxvaFU?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 02:40:40 GMT",
+        "source": "The Washington Post",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "e3acbc3a734e83d849ade6619ce97a6b0f5467b2fa8020da8996f98217909a08",
-    "title": "개혁신당 천하람 \"비상계엄처럼 대법원장 탄핵도 헌법 파괴…민주당 정신차려야\" - OBS경인TV",
+    "postId": "7dc7b37ba2bf5ba321163c2f37ada0509c35f3b2f04e9965bef7f902c076407b",
+    "title": "[천지일보 여론조사] 범여권 차기 대선후보 적합도, 김민석 15.8%·정청래 9.3%… 오차범위 밖 - 천지일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47021668350",
-    "sentAt": "2026-12-03T02:41:21.850Z"
+    "runId": "47022996821",
+    "sentAt": "2026-12-03T02:51:19.823Z"
   }
 }
