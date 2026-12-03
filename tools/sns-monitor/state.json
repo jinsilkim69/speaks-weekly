@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T03:11:17.623Z",
+  "lastCheckedAt": "2026-12-03T03:21:15.065Z",
   "seenPostIds": {
-    "07fa947a27a99f070685156c0d3361544b71ff00b44a4f2f4ccafdb131a1cf72": {
-      "seenAt": "2026-11-30T08:51:16.880Z",
-      "title": "조희대 탄핵 위해 손맞은 더불어민주당·조국혁신당·진보당·기본소득당·사회민주당 - OhmyNews",
-      "targetName": "조국"
-    },
-    "e185a50833298ee4fde7eb8b2bffd7a3e120110fbc50d4ceaa79221a45df7d7c": {
-      "seenAt": "2026-11-30T08:51:17.546Z",
-      "title": "[기자수첩] 자영업자는 폐업 걱정하는데…이재명은 등산화 밑창 떨어진 사진 게재 - 펜앤마이크",
-      "targetName": "이재명"
-    },
-    "60826970d3954ead7c0ca6c3deb7139b257fba8a8dee77db8453c4716d70199e": {
-      "seenAt": "2026-11-30T08:51:18.203Z",
-      "title": "“차기 당권 불씨”“감정은 그대로”…소송 칼 빼든 한동훈 득실은 - 중앙일보",
-      "targetName": "한동훈"
-    },
     "087225e7fdc80bba6dae703f18a5497d303f06ea847a3b59cda2c7d235faae54": {
       "seenAt": "2026-11-30T09:01:14.379Z",
       "title": "국힘, 김민석 '국민배당' 제안에 \"지지율 바닥에 돈 뿌리기\" - 연합뉴스",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-03T03:11:20.770Z",
       "title": "조국 “집권당 허약해 내란 세력이 李에 폭언하고 국민 기만” - 세계일보",
       "targetName": "조국"
+    },
+    "028e5657d6bc2e648273d2e948b4e538aeb42ed8bbcda3c69d09f916c370a00d": {
+      "seenAt": "2026-12-03T03:21:16.075Z",
+      "title": "이재명 대통령 ‘친위쿠데타 국민이 좌절시켜’…비상계엄 2주년 메시지 - شبكة تواصل الإخبارية",
+      "targetName": "이재명"
+    },
+    "17333d55bac10a98a4b3f3afb6a052886984fba7dac900e79ff5a5fa51de4bab": {
+      "seenAt": "2026-12-03T03:21:16.657Z",
+      "title": "李, 김민석·정청래 등 4선 의원 7일 만찬…당 내분 수습 나서나 - 중앙일보",
+      "targetName": "김민석"
+    },
+    "cf55ba98ce54d6c8a19ad02dc71d4c1dbd8600f9a8adef9fb8ef9fa077cf5502": {
+      "seenAt": "2026-12-03T03:21:17.251Z",
+      "title": "李대통령, 7일 김민석·정청래 등 與4선들과 靑만찬…갈등봉합? - 중앙일보",
+      "targetName": "김민석"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "028e5657d6bc2e648273d2e948b4e538aeb42ed8bbcda3c69d09f916c370a00d",
-        "targetId": "lee_jaemyung",
-        "targetName": "이재명",
-        "targetTitle": "대통령",
-        "title": "이재명 대통령 ‘친위쿠데타 국민이 좌절시켜’…비상계엄 2주년 메시지 - شبكة تواصل الإخبارية",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE94cklnRUJkWUtMdzFMRXl3YmRMYVAzdmVhY2pKRGRQbGdxMmVvZldRaERRRnU4ai1JaTVQdW1FYU5zMzhMY2Q1VldnRGJpc2I0eTEw?oc=5\" target=\"_blank\">이재명 대통령 ‘친위쿠데타 국민이 좌절시켜’…비상계엄 2주년 메시지</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">شبكة تواصل الإخبارية</font>",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94cklnRUJkWUtMdzFMRXl3YmRMYVAzdmVhY2pKRGRQbGdxMmVvZldRaERRRnU4ai1JaTVQdW1FYU5zMzhMY2Q1VldnRGJpc2I0eTEw?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 02:22:01 GMT",
-        "source": "شبكة تواصل الإخبارية",
-        "ageHours": 0.3
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "17333d55bac10a98a4b3f3afb6a052886984fba7dac900e79ff5a5fa51de4bab",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "李, 김민석·정청래 등 4선 의원 7일 만찬…당 내분 수습 나서나 - 중앙일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fZjNlWGYzV1dobVNGN1dMWHNDeUFhUS1XMnpNMU1BdlZvRXFNSkR1UTdJbVc0YVQzUVRmVFYyLW9fX3RfRnU1emxpOFkzNXJBcUZyUGNB?oc=5\" target=\"_blank\">李, 김민석·정청래 등 4선 의원 7일 만찬…당 내분 수습 나서나</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중앙일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fZjNlWGYzV1dobVNGN1dMWHNDeUFhUS1XMnpNMU1BdlZvRXFNSkR1UTdJbVc0YVQzUVRmVFYyLW9fX3RfRnU1emxpOFkzNXJBcUZyUGNB?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 02:25:57 GMT",
-        "source": "중앙일보",
-        "ageHours": 0.3
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "cf55ba98ce54d6c8a19ad02dc71d4c1dbd8600f9a8adef9fb8ef9fa077cf5502",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "李대통령, 7일 김민석·정청래 등 與4선들과 靑만찬…갈등봉합? - 중앙일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE03TWdqRkg5cnZKRVVReEZkaXJoeGtRbjVZbXdRY0d4aW9rSTNTNDlDQU5IajFKQ1pYQ25uQ1htLV9mVk5rVkNQaEtIV2xlMHNTdUZxNGFB?oc=5\" target=\"_blank\">李대통령, 7일 김민석·정청래 등 與4선들과 靑만찬…갈등봉합?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중앙일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03TWdqRkg5cnZKRVVReEZkaXJoeGtRbjVZbXdRY0d4aW9rSTNTNDlDQU5IajFKQ1pYQ25uQ1htLV9mVk5rVkNQaEtIV2xlMHNTdUZxNGFB?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 02:30:20 GMT",
-        "source": "중앙일보",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "7be8e83273328eaf5b5026dd1f97cdfcecadfc97194d04d09004d0beab23776c",
@@ -2805,13 +2757,45 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "b21066eba769792767fc412c7838578f553271e89df019e0556bf7d1dc2b1f4c",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "이재명 대통령 “권력 얻거나 잃을때 광인행태”…유시민 겨냥했나 - Radio Seoul",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwOVVtTks5b21DUDRWb3pEWl9aUkNRTm5nUUJtQzFTaHVKUVA0ZTdaQXlXUDBWRXlENnRnUVpzSTJZVm8wd1NRRk11aW1pZGRhYW5FNU9IWkZQQQ?oc=5\" target=\"_blank\">이재명 대통령 “권력 얻거나 잃을때 광인행태”…유시민 겨냥했나</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Radio Seoul</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwOVVtTks5b21DUDRWb3pEWl9aUkNRTm5nUUJtQzFTaHVKUVA0ZTdaQXlXUDBWRXlENnRnUVpzSTJZVm8wd1NRRk11aW1pZGRhYW5FNU9IWkZQQQ?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 20:57:36 GMT",
+        "source": "Radio Seoul",
+        "ageHours": 6.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "288c6ac879febee3e0b507629bee36227164f64923bbf71b3abb8c994a811576",
+        "targetId": "cheon_haram",
+        "targetName": "천하람",
+        "targetTitle": "개혁신당 원내대표",
+        "title": "[포토] 개혁신당 현장 비대위, 발언하는 천하람 원내대표 - 뉴데일리",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE1scnpDTGZqZ2dzZmZ1UGZrTmU4WHBQcEE5eFVhUjRGY0FESVN1NTFHOE9rRk10VFdsbzA3OHpjcERXV2hFTy03TmdIaVNvX2FLZ1RPT0hPNG40Qk1yNzZ0VkRpNFZiRjNYNUROb05SamhnSjVwbFFQRWpld9IBgAFBVV95cUxQZ054T2NvRUQ5TFNKdTFLb1NVUEFiT29pSlFEUGd0WnR1dFZNSHJIX1hoLVJRZ294Zi16OWp5SWw5RldheERXU2xQWXE5VTF4WENOd2ZNRU1MSk5ZaDNPam9aTDhuaWNlTmtSajNYNHllOGV6MXRBN3dnSUdvaDcxSQ?oc=5\" target=\"_blank\">[포토] 개혁신당 현장 비대위, 발언하는 천하람 원내대표</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴데일리</font>",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1scnpDTGZqZ2dzZmZ1UGZrTmU4WHBQcEE5eFVhUjRGY0FESVN1NTFHOE9rRk10VFdsbzA3OHpjcERXV2hFTy03TmdIaVNvX2FLZ1RPT0hPNG40Qk1yNzZ0VkRpNFZiRjNYNUROb05SamhnSjVwbFFQRWpld9IBgAFBVV95cUxQZ054T2NvRUQ5TFNKdTFLb1NVUEFiT29pSlFEUGd0WnR1dFZNSHJIX1hoLVJRZ294Zi16OWp5SWw5RldheERXU2xQWXE5VTF4WENOd2ZNRU1MSk5ZaDNPam9aTDhuaWNlTmtSajNYNHllOGV6MXRBN3dnSUdvaDcxSQ?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 02:16:00 GMT",
+        "source": "뉴데일리",
+        "ageHours": 1.1
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "5651ebdbcd9f0a5562a5e0d0b5222118ae6f4f7dab4590ca7452728d9b604420",
-    "title": "조국 “집권당 허약해 내란 세력이 李에 폭언하고 국민 기만” - 세계일보",
+    "postId": "cf55ba98ce54d6c8a19ad02dc71d4c1dbd8600f9a8adef9fb8ef9fa077cf5502",
+    "title": "李대통령, 7일 김민석·정청래 등 與4선들과 靑만찬…갈등봉합? - 중앙일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47025655258",
-    "sentAt": "2026-12-03T03:11:20.405Z"
+    "runId": "47026954637",
+    "sentAt": "2026-12-03T03:21:16.950Z"
   }
 }
