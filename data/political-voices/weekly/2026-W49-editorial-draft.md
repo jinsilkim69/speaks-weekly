@@ -9218,3 +9218,42 @@
 
 ---
 
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길 "유시민 눈빛 이상해져…거의 70세인데 보기 무섭다" - 한국경제
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 "유시민 눈빛 이상해져…거의 70세인데 보기 무섭다"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5N2ZRZS1PVFI2Mm8wRWk0RjhtaDQ5QmpzUmdCMGxvT1FuXzFfYURRVmZkOG9KcGZIcllNUEw2X0Ytdmc3em5YUVBndTRXMXlzRmpBMGVkd3ktZw?oc=5)
+
+---
+
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** 신장식, 빛의 혁명 2주년 기념 최고위원회 및 국회의원 연석회의 발언 - 국제뉴스
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 신장식, 빛의 혁명 2주년 기념 최고위원회 및 국회의원 연석회의 발언
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE1TWWt3WEtuanZBYXVwRnJMQ0NsQ2poRG1XS2pPa3YwbWxyVnJnNWU1SngzSlBranQzeWRibjFoSVNWdndMcnhrN1BQUWhyazRMRDJWOHdPNjZyYU1iRkhvbnM1S3RxOV80SkhzTWhR?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 기자간담회 참석하는 무소속 한동훈 의원 - 데일리안
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 기자간담회 참석하는 무소속 한동훈 의원
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiowJBVV95cUxQUC0yT0FrU3JwRXNraFdfYUQ5WnoxbEZhZDUzT2NMX04xbVhiRTNRWXo0VDJZTVRQbmE2UlFORXd4aDhDN3V3SXVKbnlKSHEtMXJXbHNqem5jWW91RnBSd3lZR1JEbFNwNVFCMDUwRG1WcmJXV09OR2EzbzFINURIdGxPTkV6LW1Qd01GTFRjZWxGWHZtZkYyS3gyZnptZ2V5eHdJQ3owTjJtUUp5NDZJX21NTjNpcjR0RTlzd21YR3M1YkJVeGFTTEVBWkNUZmNHVzE0WTJyT3BMSDBiUkRLdTVDdnoyZzB1ejdMSVdDcXlPN3AycmZBMVhEWlk1RFk5b1RmeUZIYjRfZDN1V0ROTGQ2VXAxcGpYQS1JTV9UdU1EVlE?oc=5)
+
+---
+

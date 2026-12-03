@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T05:41:22.915Z",
+  "lastCheckedAt": "2026-12-03T05:51:19.245Z",
   "seenPostIds": {
-    "5755d4f27ff32c437044d1e912bf5297cd27f00fee2c017a148e796df79398ae": {
-      "seenAt": "2026-11-30T12:31:17.839Z",
-      "title": "최민희 “민주당 정치인으로서 사망 선고…정청래 지지 후회 안 해” - 경향신문",
-      "targetName": "정청래"
-    },
-    "3360ff541698931a281c6974c05b01bf460e08ebe300ceb80b5e7c422dd10d88": {
-      "seenAt": "2026-11-30T12:31:19.207Z",
-      "title": "Transcript: Angry Trump’s Delusions about GOP Losses Rattle Even Fox - The New Republic",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "5bcb0c4898d0f9267a255b11b0bacb43173ba425ab18fc0f1929d6720e6258d5": {
-      "seenAt": "2026-11-30T12:41:18.747Z",
-      "title": "Trump Posts That He’s “Working On Legislation To Bring Back Film & TV To United States” - Deadline",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "5431dd91b7681539005d086643c7b27ac7dc545c5ba3144160b57ee7d76be07f": {
       "seenAt": "2026-11-30T12:41:19.858Z",
       "title": "Opinion | What’s in a name? Trump wants everyone to stop calling AI artificial intelligence - Poynter",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-03T05:41:25.943Z",
       "title": "송영길 \"최민희의 강 같이 건너야\"…정청래 \"무자격자 나서\"(종합) - 연합뉴스",
       "targetName": "송영길"
+    },
+    "c5be590e4d99147df14e0c147822aff0ef65e0db63d74fda2828ef03b881182d": {
+      "seenAt": "2026-12-03T05:51:20.776Z",
+      "title": "송영길 \"유시민 눈빛 이상해져…거의 70세인데 보기 무섭다\" - 한국경제",
+      "targetName": "송영길"
+    },
+    "1e156be7fe496e7703d03f81b74ad468ab181a1048bde64d79b0b431ff60fc51": {
+      "seenAt": "2026-12-03T05:51:22.041Z",
+      "title": "신장식, 빛의 혁명 2주년 기념 최고위원회 및 국회의원 연석회의 발언 - 국제뉴스",
+      "targetName": "신장식"
+    },
+    "4d44e806b99e98034dcf86786dfcb1efd70a1d384fef1fe7afd59a4467f118d4": {
+      "seenAt": "2026-12-03T05:51:22.741Z",
+      "title": "기자간담회 참석하는 무소속 한동훈 의원 - 데일리안",
+      "targetName": "한동훈"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "c5be590e4d99147df14e0c147822aff0ef65e0db63d74fda2828ef03b881182d",
-        "targetId": "song_younggil",
-        "targetName": "송영길",
-        "targetTitle": "소나무당 대표",
-        "title": "송영길 \"유시민 눈빛 이상해져…거의 70세인데 보기 무섭다\" - 한국경제",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5N2ZRZS1PVFI2Mm8wRWk0RjhtaDQ5QmpzUmdCMGxvT1FuXzFfYURRVmZkOG9KcGZIcllNUEw2X0Ytdmc3em5YUVBndTRXMXlzRmpBMGVkd3ktZw?oc=5\" target=\"_blank\">송영길 \"유시민 눈빛 이상해져…거의 70세인데 보기 무섭다\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한국경제</font>",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5N2ZRZS1PVFI2Mm8wRWk0RjhtaDQ5QmpzUmdCMGxvT1FuXzFfYURRVmZkOG9KcGZIcllNUEw2X0Ytdmc3em5YUVBndTRXMXlzRmpBMGVkd3ktZw?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 05:24:31 GMT",
-        "source": "한국경제",
-        "ageHours": 0.1
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "1e156be7fe496e7703d03f81b74ad468ab181a1048bde64d79b0b431ff60fc51",
-        "targetId": "shin_jangsik",
-        "targetName": "신장식",
-        "targetTitle": "조국혁신당 원내대변인",
-        "title": "신장식, 빛의 혁명 2주년 기념 최고위원회 및 국회의원 연석회의 발언 - 국제뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE1TWWt3WEtuanZBYXVwRnJMQ0NsQ2poRG1XS2pPa3YwbWxyVnJnNWU1SngzSlBranQzeWRibjFoSVNWdndMcnhrN1BQUWhyazRMRDJWOHdPNjZyYU1iRkhvbnM1S3RxOV80SkhzTWhR?oc=5\" target=\"_blank\">신장식, 빛의 혁명 2주년 기념 최고위원회 및 국회의원 연석회의 발언</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">국제뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TWWt3WEtuanZBYXVwRnJMQ0NsQ2poRG1XS2pPa3YwbWxyVnJnNWU1SngzSlBranQzeWRibjFoSVNWdndMcnhrN1BQUWhyazRMRDJWOHdPNjZyYU1iRkhvbnM1S3RxOV80SkhzTWhR?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 05:18:30 GMT",
-        "source": "국제뉴스",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "4d44e806b99e98034dcf86786dfcb1efd70a1d384fef1fe7afd59a4467f118d4",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "기자간담회 참석하는 무소속 한동훈 의원 - 데일리안",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiowJBVV95cUxQUC0yT0FrU3JwRXNraFdfYUQ5WnoxbEZhZDUzT2NMX04xbVhiRTNRWXo0VDJZTVRQbmE2UlFORXd4aDhDN3V3SXVKbnlKSHEtMXJXbHNqem5jWW91RnBSd3lZR1JEbFNwNVFCMDUwRG1WcmJXV09OR2EzbzFINURIdGxPTkV6LW1Qd01GTFRjZWxGWHZtZkYyS3gyZnptZ2V5eHdJQ3owTjJtUUp5NDZJX21NTjNpcjR0RTlzd21YR3M1YkJVeGFTTEVBWkNUZmNHVzE0WTJyT3BMSDBiUkRLdTVDdnoyZzB1ejdMSVdDcXlPN3AycmZBMVhEWlk1RFk5b1RmeUZIYjRfZDN1V0ROTGQ2VXAxcGpYQS1JTV9UdU1EVlE?oc=5\" target=\"_blank\">기자간담회 참석하는 무소속 한동훈 의원</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">데일리안</font>",
-        "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQUC0yT0FrU3JwRXNraFdfYUQ5WnoxbEZhZDUzT2NMX04xbVhiRTNRWXo0VDJZTVRQbmE2UlFORXd4aDhDN3V3SXVKbnlKSHEtMXJXbHNqem5jWW91RnBSd3lZR1JEbFNwNVFCMDUwRG1WcmJXV09OR2EzbzFINURIdGxPTkV6LW1Qd01GTFRjZWxGWHZtZkYyS3gyZnptZ2V5eHdJQ3owTjJtUUp5NDZJX21NTjNpcjR0RTlzd21YR3M1YkJVeGFTTEVBWkNUZmNHVzE0WTJyT3BMSDBiUkRLdTVDdnoyZzB1ejdMSVdDcXlPN3AycmZBMVhEWlk1RFk5b1RmeUZIYjRfZDN1V0ROTGQ2VXAxcGpYQS1JTV9UdU1EVlE?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 05:20:00 GMT",
-        "source": "데일리안",
-        "ageHours": 0.4
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "88e382c7b8fc79f13d84283b6518ad987a74a5e3df70b4575a0db4f84653abe6",
@@ -2661,13 +2613,77 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "8db8dc1b56801fa005a2f97eaa6f442dffbb864054f7220674f940124e572cc8",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "김민석, 정청래와 ‘서울의 밤’ 관람…“동지로서 그 겨울 다 이겨냈다” - 중앙일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtQWh3YUg3SlVaWlJXMldyNlV0cGpLLUlaWWdRMlFzUERtOXlHNTBmR2xoYVdIaGRMVS1BaDlXRWR1N0x4dnhHZFJEV0tiY1BVaVN2SENn?oc=5\" target=\"_blank\">김민석, 정청래와 ‘서울의 밤’ 관람…“동지로서 그 겨울 다 이겨냈다”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중앙일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtQWh3YUg3SlVaWlJXMldyNlV0cGpLLUlaWWdRMlFzUERtOXlHNTBmR2xoYVdIaGRMVS1BaDlXRWR1N0x4dnhHZFJEV0tiY1BVaVN2SENn?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 05:36:57 GMT",
+        "source": "중앙일보",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "25dfde4341596935f3c318a1fd8c176026832e81af347d0223ba3faf2594c9fa",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "정청래, 송영길 두고 “거 참 말 많으시네. 입도 싸고…다언이 병” [자막뉴스] - 채널A",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2UTNzMkVGSHFQdHJQd3RKWXdrXzZaWVZhZ2EtMFNRUUU4WmtCRF9wVFFvajByV05vVjV2TDZZY25GTHR3aklpVzBvb0dVX1FWWkYwNDFEMDdaTEFnMUHSAWNBVV95cUxNWUt4cktXRU8zTHFOMG9RU3NhclcyR2V6aV83ckhoQTRCdVFFTXhrN0hiVjBKNTl4UWFnNmc0M00yRms3Ul9vaWJyQXFBTDZUaU0xWDVpZnRfWDJfVXo4Sk4tUkk?oc=5\" target=\"_blank\">정청래, 송영길 두고 “거 참 말 많으시네. 입도 싸고…다언이 병” [자막뉴스]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">채널A</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2UTNzMkVGSHFQdHJQd3RKWXdrXzZaWVZhZ2EtMFNRUUU4WmtCRF9wVFFvajByV05vVjV2TDZZY25GTHR3aklpVzBvb0dVX1FWWkYwNDFEMDdaTEFnMUHSAWNBVV95cUxNWUt4cktXRU8zTHFOMG9RU3NhclcyR2V6aV83ckhoQTRCdVFFTXhrN0hiVjBKNTl4UWFnNmc0M00yRms3Ul9vaWJyQXFBTDZUaU0xWDVpZnRfWDJfVXo4Sk4tUkk?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 05:36:00 GMT",
+        "source": "채널A",
+        "ageHours": 0.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "2c2446659868ed2d798b6610c6022a5a53f8429580b6facd22bfeb2a507504f8",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "송영길, 최민희 징계 갈등에 \"같이 건너야\"…정청래는 반박 - 스페셜타임스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE1ZdU5rRjlwZlV4ckIybVJ2OWJxUXcySWhla0tkTHdlXzF1ZW5PbHBJc2pFYzFfSDFydFZyZy1rQWtNdjJmNUtGSEF5UXNrTzN3S0cyd1JqVXBYUVBYekk4U1lvdHpRNzhfN1dVQkNiYTEzQUk?oc=5\" target=\"_blank\">송영길, 최민희 징계 갈등에 \"같이 건너야\"…정청래는 반박</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">스페셜타임스</font>",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ZdU5rRjlwZlV4ckIybVJ2OWJxUXcySWhla0tkTHdlXzF1ZW5PbHBJc2pFYzFfSDFydFZyZy1rQWtNdjJmNUtGSEF5UXNrTzN3S0cyd1JqVXBYUVBYekk4U1lvdHpRNzhfN1dVQkNiYTEzQUk?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 05:23:50 GMT",
+        "source": "스페셜타임스",
+        "ageHours": 0.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "b00c28296baae88d9d580bdc15243f3d3211930608bf9b9b49a55eb80233cacd",
+        "targetId": "song_younggil",
+        "targetName": "송영길",
+        "targetTitle": "소나무당 대표",
+        "title": "정청래, 송영길 두고 “거 참 말 많으시네. 입도 싸고…다언이 병” [자막뉴스] - 채널A",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2UTNzMkVGSHFQdHJQd3RKWXdrXzZaWVZhZ2EtMFNRUUU4WmtCRF9wVFFvajByV05vVjV2TDZZY25GTHR3aklpVzBvb0dVX1FWWkYwNDFEMDdaTEFnMUHSAWNBVV95cUxNWUt4cktXRU8zTHFOMG9RU3NhclcyR2V6aV83ckhoQTRCdVFFTXhrN0hiVjBKNTl4UWFnNmc0M00yRms3Ul9vaWJyQXFBTDZUaU0xWDVpZnRfWDJfVXo4Sk4tUkk?oc=5\" target=\"_blank\">정청래, 송영길 두고 “거 참 말 많으시네. 입도 싸고…다언이 병” [자막뉴스]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">채널A</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2UTNzMkVGSHFQdHJQd3RKWXdrXzZaWVZhZ2EtMFNRUUU4WmtCRF9wVFFvajByV05vVjV2TDZZY25GTHR3aklpVzBvb0dVX1FWWkYwNDFEMDdaTEFnMUHSAWNBVV95cUxNWUt4cktXRU8zTHFOMG9RU3NhclcyR2V6aV83ckhoQTRCdVFFTXhrN0hiVjBKNTl4UWFnNmc0M00yRms3Ul9vaWJyQXFBTDZUaU0xWDVpZnRfWDJfVXo4Sk4tUkk?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 05:36:00 GMT",
+        "source": "채널A",
+        "ageHours": 0.3
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "6bd460da45f93e0fdd3f855074d4009859236755754c1090d74144ac199f46b5",
-    "title": "송영길 \"최민희의 강 같이 건너야\"…정청래 \"무자격자 나서\"(종합) - 연합뉴스",
+    "postId": "4d44e806b99e98034dcf86786dfcb1efd70a1d384fef1fe7afd59a4467f118d4",
+    "title": "기자간담회 참석하는 무소속 한동훈 의원 - 데일리안",
     "bot": "jongsuk_pol_bot",
-    "runId": "47044355525",
-    "sentAt": "2026-12-03T05:41:25.445Z"
+    "runId": "47045584705",
+    "sentAt": "2026-12-03T05:51:22.386Z"
   }
 }
