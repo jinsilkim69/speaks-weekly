@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T01:21:14.534Z",
+  "lastCheckedAt": "2026-12-03T01:31:15.624Z",
   "seenPostIds": {
-    "8fb4ff38c1f7ef5615f678fb1df4a0a4f3c8398ee28229af0b4c31eed69723c2": {
-      "seenAt": "2026-11-30T06:21:16.881Z",
-      "title": "국힘 경인 중진 안철수·윤상현, ‘한동훈 법적 대응 관련’ 설전 - 경기신문",
-      "targetName": "한동훈"
-    },
-    "95087a131bb05e0db206a7a3ccb2d050994b392f43ae604ab5e21d47c4acb5b2": {
-      "seenAt": "2026-11-30T06:21:17.718Z",
-      "title": "최민희 \"정치적 사망선고 '홀가분'…정청래 지지 후회 안 해\" - 아이뉴스24",
-      "targetName": "정청래"
-    },
-    "8911a36bb6c76c708c457e8553d5f0b9dbcd73f52778ae856dc5a8a9db7fcc87": {
-      "seenAt": "2026-11-30T06:21:18.492Z",
-      "title": "조국혁신당·개혁신당 자강 승부수 - 공공뉴스",
-      "targetName": "조국"
-    },
     "5721216662637e6d8e9f6527b94a5789f022e6ebe5c46bea67d1170fbf1972e9": {
       "seenAt": "2026-11-30T06:31:26.034Z",
       "title": "김민석 “초과세수, 국민배당·K-보너스 형식 활용 검토” - 경향신문",
@@ -2515,63 +2500,110 @@
       "seenAt": "2026-12-03T01:21:16.755Z",
       "title": "조국 \"與 중심으론 연합 한계…혁신당이 민주진영 중심정당 될 것\" - 뉴스1",
       "targetName": "조국"
+    },
+    "ffafe5675a51f701b771c4fa318160ee61e82c559f34bc746d930ff0c5d21bd0": {
+      "seenAt": "2026-12-03T01:31:16.703Z",
+      "title": "조국 “민주당 중심으론 강력한 연합 구축 못 해…혁신당이 중심 정당 될 것” - 매일경제",
+      "targetName": "조국"
+    },
+    "6d28f36fa0dc94e41578061235573cd5bec0b8f9d8219e17a333b394d8fc8521": {
+      "seenAt": "2026-12-03T01:31:17.314Z",
+      "title": "「M포토」 ‘빛의 혁명 2주년 기념’ 회의서 발언하는 신장식 대표 - M이코노미뉴스",
+      "targetName": "신장식"
+    },
+    "42dcc89d5f5bb5047c90152168fb8707b1efb4137b1195c75326c161e3bdf599": {
+      "seenAt": "2026-12-03T01:31:17.901Z",
+      "title": "To Pay Off Debt, Trump Media Turns to Staunch Ally: Crypto Companies - The New York Times",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "ffafe5675a51f701b771c4fa318160ee61e82c559f34bc746d930ff0c5d21bd0",
+        "id": "f93187a446da9ffcc588643122ed6e69450cd415ef845b53066e0ab2fccc7631",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "이재명 \"국민이 성공확률 90% 친위쿠데타 좌절…더 위대한 대한민국 만들겠다\" - 미디어인뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE5WZ0hRV0VqamJManFQRU80QjF1WGQwZldtQXBzcE9EUnNLb2gxSVd3d0s2cE8xY0pLUXhhVmQyY0o5MmhlQWViek9oNHBLc0U1OTg2MmxzUjhXUE9tZWhIdmphcXlKbUlfRzQ0WU9n?oc=5\" target=\"_blank\">이재명 \"국민이 성공확률 90% 친위쿠데타 좌절…더 위대한 대한민국 만들겠다\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">미디어인뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5WZ0hRV0VqamJManFQRU80QjF1WGQwZldtQXBzcE9EUnNLb2gxSVd3d0s2cE8xY0pLUXhhVmQyY0o5MmhlQWViek9oNHBLc0U1OTg2MmxzUjhXUE9tZWhIdmphcXlKbUlfRzQ0WU9n?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 01:28:19 GMT",
+        "source": "미디어인뉴스",
+        "ageHours": 0
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "d4d910b81c55c465f6e1bc71ad7447af9b255bc31cc15389f865c1c49738775e",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "김민석, 조희대 겨냥 \"사법부, 계엄 때 발언했어야…침묵 부끄러워\" - 연합인포맥스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFA5dWNCWFhzcEJscjBlZlozWVkwb2Y4WEZuTHB3TWdJbnNPTl9oYlVfcXlIeWF4OHhZX1JfajNERGx3LXk3c2FWRmc5YTJ0cHB3dzlpbWJKV2tBRmFjRWs4VDlVRTVFd0JvUTQzcHgxUkM?oc=5\" target=\"_blank\">김민석, 조희대 겨냥 \"사법부, 계엄 때 발언했어야…침묵 부끄러워\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합인포맥스</font>",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5dWNCWFhzcEJscjBlZlozWVkwb2Y4WEZuTHB3TWdJbnNPTl9oYlVfcXlIeWF4OHhZX1JfajNERGx3LXk3c2FWRmc5YTJ0cHB3dzlpbWJKV2tBRmFjRWs4VDlVRTVFd0JvUTQzcHgxUkM?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 01:18:15 GMT",
+        "source": "연합인포맥스",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "5deeab1e1628a4cdc3261354e150a217a7a959294b75b89d9c483885ad9a311b",
+        "targetId": "song_younggil",
+        "targetName": "송영길",
+        "targetTitle": "소나무당 대표",
+        "title": "허종식·송영길·정일영, 총리에 재외동포청 인천 존치 요청 - 일간경기",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yRmtWdlJfT2YtNl9HVFRMTGpJU2xEOWNjUDY5THlaYXBYQlVQaUxIQmtZTEJnb3dlUVlsZXBXUndGTkY3ZFpCRnE3SnNBcHFpaDhadVdlb1JwS0VRaGQxZW83MVlRZThF?oc=5\" target=\"_blank\">허종식·송영길·정일영, 총리에 재외동포청 인천 존치 요청</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">일간경기</font>",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yRmtWdlJfT2YtNl9HVFRMTGpJU2xEOWNjUDY5THlaYXBYQlVQaUxIQmtZTEJnb3dlUVlsZXBXUndGTkY3ZFpCRnE3SnNBcHFpaDhadVdlb1JwS0VRaGQxZW83MVlRZThF?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 01:21:08 GMT",
+        "source": "일간경기",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "c3b6c34ce4948ac2af688b4046f174b427560ab0e99d5f0d0ad53a5f333daf0d",
+        "targetId": "song_younggil",
+        "targetName": "송영길",
+        "targetTitle": "소나무당 대표",
+        "title": "송영길, 정청래 향해 '승복' 촉구…\"최민희의 강 건너야\" - 데일리안",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GajhtU2Qyc1Vid0NZbVlFSjZyWXkzczFSaG9MT3lNUndLdVNEbmhPeTkzbDlKdE1OZVNZc0pYZklBTkhRRkpzc2V4bnpDekRNb3lZ?oc=5\" target=\"_blank\">송영길, 정청래 향해 '승복' 촉구…\"최민희의 강 건너야\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">데일리안</font>",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GajhtU2Qyc1Vid0NZbVlFSjZyWXkzczFSaG9MT3lNUndLdVNEbmhPeTkzbDlKdE1OZVNZc0pYZklBTkhRRkpzc2V4bnpDekRNb3lZ?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 01:28:00 GMT",
+        "source": "데일리안",
+        "ageHours": 0.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "760743e564b6615aa950937e6a48ec35a7f1aa27f7a0165ba6c39d7d429c32ef",
         "targetId": "cho_kuk",
         "targetName": "조국",
         "targetTitle": "조국혁신당 대표",
-        "title": "조국 “민주당 중심으론 강력한 연합 구축 못 해…혁신당이 중심 정당 될 것” - 매일경제",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oQzEyT01CN2JZRjZDRjg2aHlpdGIzcFZKUV9PSHNPWXNhbmF0ejNVellzRktBMVlpSzlfRTJiQzdmX1FFbkg2QzZ3cV9TY1lrV3EzVUJB?oc=5\" target=\"_blank\">조국 “민주당 중심으론 강력한 연합 구축 못 해…혁신당이 중심 정당 될 것”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일경제</font>",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oQzEyT01CN2JZRjZDRjg2aHlpdGIzcFZKUV9PSHNPWXNhbmF0ejNVellzRktBMVlpSzlfRTJiQzdmX1FFbkg2QzZ3cV9TY1lrV3EzVUJB?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 01:18:03 GMT",
-        "source": "매일경제",
-        "ageHours": 0.1
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "6d28f36fa0dc94e41578061235573cd5bec0b8f9d8219e17a333b394d8fc8521",
-        "targetId": "shin_jangsik",
-        "targetName": "신장식",
-        "targetTitle": "조국혁신당 원내대변인",
-        "title": "「M포토」 ‘빛의 혁명 2주년 기념’ 회의서 발언하는 신장식 대표 - M이코노미뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UUnp5aWpmRFF3blRYQjFsSWtmRTMtdHdXbnNjeDJfRS1SRG40MkpYWFhVWFkzQUZObTNRSUNZT2tiZjNzbDd5OFhqdlBmQTJGelZvbU1fLTl2Y3N4TG1wUmVjbmh6M1U?oc=5\" target=\"_blank\">「M포토」 ‘빛의 혁명 2주년 기념’ 회의서 발언하는 신장식 대표</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">M이코노미뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UUnp5aWpmRFF3blRYQjFsSWtmRTMtdHdXbnNjeDJfRS1SRG40MkpYWFhVWFkzQUZObTNRSUNZT2tiZjNzbDd5OFhqdlBmQTJGelZvbU1fLTl2Y3N4TG1wUmVjbmh6M1U?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 01:14:49 GMT",
+        "title": "「M포토」 조국혁신당 ‘빛의 혁명 2주년’ 기념 - M이코노미뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iZE5pMXhuMTZ4cUY1ZVc5bXFmUTVMTVN0TGYtbm9WVzlJaXVxVkhmRHhVdE9EbkFfV04wNm9ha2wySExhcEtpVEdRdEtvUTd5c0g0RF9KUkItdjdCNTBaYWNndVBJcXM?oc=5\" target=\"_blank\">「M포토」 조국혁신당 ‘빛의 혁명 2주년’ 기념</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">M이코노미뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iZE5pMXhuMTZ4cUY1ZVc5bXFmUTVMTVN0TGYtbm9WVzlJaXVxVkhmRHhVdE9EbkFfV04wNm9ha2wySExhcEtpVEdRdEtvUTd5c0g0RF9KUkItdjdCNTBaYWNndVBJcXM?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 01:09:10 GMT",
         "source": "M이코노미뉴스",
-        "ageHours": 0.1
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "42dcc89d5f5bb5047c90152168fb8707b1efb4137b1195c75326c161e3bdf599",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "To Pay Off Debt, Trump Media Turns to Staunch Ally: Crypto Companies - The New York Times",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPV1h3alFpemdLeDlZWWVZSUNwWUpXZ2ZpS3VYa21oejBBTU5ia295NU1tblptR2tCakpnY2pVeEVnNU9FUko0ZTl5NE5GZlA0WDBzWDZCdjZIaEczWFB3cHpMUEhIOWJFVDJzWU81MnZ6RkJGMV9CR2cwcFVCU2swNXJHbEVpUm9MSmNXY2hKd0E?oc=5\" target=\"_blank\">To Pay Off Debt, Trump Media Turns to Staunch Ally: Crypto Companies</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPV1h3alFpemdLeDlZWWVZSUNwWUpXZ2ZpS3VYa21oejBBTU5ia295NU1tblptR2tCakpnY2pVeEVnNU9FUko0ZTl5NE5GZlA0WDBzWDZCdjZIaEczWFB3cHpMUEhIOWJFVDJzWU81MnZ6RkJGMV9CR2cwcFVCU2swNXJHbEVpUm9MSmNXY2hKd0E?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 00:32:08 GMT",
-        "source": "The New York Times",
-        "ageHours": 0.8
+        "ageHours": 0.4
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "68497452ddf2025989f5137158cf985993189d3ad0237024343b76de093faa74",
-    "title": "조국 \"與 중심으론 연합 한계…혁신당이 민주진영 중심정당 될 것\" - 뉴스1",
+    "postId": "42dcc89d5f5bb5047c90152168fb8707b1efb4137b1195c75326c161e3bdf599",
+    "title": "To Pay Off Debt, Trump Media Turns to Staunch Ally: Crypto Companies - The New York Times",
     "bot": "jongsuk_pol_bot",
-    "runId": "47010807921",
-    "sentAt": "2026-12-03T01:21:16.443Z"
+    "runId": "47012196865",
+    "sentAt": "2026-12-03T01:31:17.600Z"
   }
 }
