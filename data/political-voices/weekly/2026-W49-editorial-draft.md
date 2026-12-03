@@ -9530,3 +9530,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** (정기여론조사)④국민 47.6% "한동훈 복당 반대"…국힘 지지층 찬반 '팽팽' - 뉴스토마토
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] (정기여론조사)④국민 47.6% "한동훈 복당 반대"…국힘 지지층 찬반 '팽팽'
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQOENMd2M5OU50aHhmR0tQWS15OE1rd2ZJWGpXY1Z3OHVDZkx4RVZJc3MyUF9Fc3o5RXFQZlN3WmVoZFVUOHotdzFNS2xmNHQyLUdRTnV2aWZwVzZQSG1aTQ?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈, 제명무효확인 소송 및 효력정지 가처분 신청…인용 여부 따라 복당 갈림길 - 강원일보
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈, 제명무효확인 소송 및 효력정지 가처분 신청…인용 여부 따라 복당 갈림길
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5UlRxZUVJSTg1emdxdDFBLVBlVE8zS3E0aUZPX0ttSzdDVWVWeEdiODFpanpwSzZ5SDVDTTF0OEh6ZDJDSHpDTTlNUElTc0kzYXk3a2pjSkp5ZHM?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석, 12·3 계엄다큐 관람 후 “다시 손잡고 헤쳐나가자” - 동아일보
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석, 12·3 계엄다큐 관람 후 “다시 손잡고 헤쳐나가자”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTFB2Y0dEbGI2QkdxVWFOVnhDbjhyOVFVOGoyVTlCeDVadFVJMWRyYUJYb2RybkJXUDFERjdTdFJrVTE5YnBtaUxmak1CSHlWLTVqUmlEZ1VNVE1YYWpzSEpQcWktV1ZGZXdjQ3c2a1hGdzE5VmM0NHBn0gFmQVVfeXFMUFRVNGM4U1cxeWRXb2lqLWdEeVN6bV9vcmxYbHVlQ2FOMVlDNHhEMHY1T2I2MDJQc2cxaFpoc0tXZ1NxM3M3NmIydmxheURvOTY0QThhZGIwTDNzUFU4MGN3UjYtc3Vn?oc=5)
+
+---
+

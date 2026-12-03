@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T07:01:26.931Z",
+  "lastCheckedAt": "2026-12-03T07:11:30.113Z",
   "seenPostIds": {
-    "287d08bda7a2fe80bb6c701124b5e03e570d0ea09aee5622432cec7f9a14c4d7": {
-      "seenAt": "2026-11-30T20:41:20.412Z",
-      "title": "신장식 의원, '계절 이주노동자 노동인권보호 및 제도개선 과제 국회 토론회' 개최:중수청일보 - 중수청일보",
-      "targetName": "신장식"
-    },
-    "46119d2274f1296a023eadcc76b3ad0095e61d300ec1760199aadc687d31f454": {
-      "seenAt": "2026-11-30T21:21:25.389Z",
-      "title": "'이준석의 동탄' 넘어 '개혁신당의 경기남부'로…총선 플랜 본격 가동 - 이데일리",
-      "targetName": "이준석"
-    },
-    "1dc148cbed17721c7d92d2d7b75da68fae8835c6601839d1cc0c064f139f4e26": {
-      "seenAt": "2026-11-30T21:31:18.466Z",
-      "title": "Collapsing Trump Media living up to name - A.V. Club",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "effc31457ee115f9c48d14ecb91230262706e441d73feacdf3aeb8350f18ecde": {
       "seenAt": "2026-11-30T23:01:15.672Z",
       "title": "이재명 대통령 \"AI강국, SW산업이 성장 이끌도록 뒷받침…해외진출 지원\" - 아시아경제",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-03T07:01:30.663Z",
       "title": "오세훈 “반성의 완성은 화합”…한동훈 “다시 돌아가도 尹 탄핵” - 중앙일보",
       "targetName": "한동훈"
+    },
+    "ad804f9776902e3f3c3021aa083e013521f0467bcaa67fe338b09c2cee594408": {
+      "seenAt": "2026-12-03T07:11:32.051Z",
+      "title": "(정기여론조사)④국민 47.6% \"한동훈 복당 반대\"…국힘 지지층 찬반 '팽팽' - 뉴스토마토",
+      "targetName": "한동훈"
+    },
+    "127e9ad7e084b63f2090cebc7f1f69a7b7801a961f2da361f9d7fb75244ee4e6": {
+      "seenAt": "2026-12-03T07:11:32.949Z",
+      "title": "한동훈, 제명무효확인 소송 및 효력정지 가처분 신청…인용 여부 따라 복당 갈림길 - 강원일보",
+      "targetName": "한동훈"
+    },
+    "02abaaf81fa2c855c5cae7babe2addb6ce66fa5aa71555beb8aa80a546cbe558": {
+      "seenAt": "2026-12-03T07:11:33.760Z",
+      "title": "김민석, 12·3 계엄다큐 관람 후 “다시 손잡고 헤쳐나가자” - 동아일보",
+      "targetName": "김민석"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "ad804f9776902e3f3c3021aa083e013521f0467bcaa67fe338b09c2cee594408",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "(정기여론조사)④국민 47.6% \"한동훈 복당 반대\"…국힘 지지층 찬반 '팽팽' - 뉴스토마토",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQOENMd2M5OU50aHhmR0tQWS15OE1rd2ZJWGpXY1Z3OHVDZkx4RVZJc3MyUF9Fc3o5RXFQZlN3WmVoZFVUOHotdzFNS2xmNHQyLUdRTnV2aWZwVzZQSG1aTQ?oc=5\" target=\"_blank\">(정기여론조사)④국민 47.6% \"한동훈 복당 반대\"…국힘 지지층 찬반 '팽팽'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스토마토</font>",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQOENMd2M5OU50aHhmR0tQWS15OE1rd2ZJWGpXY1Z3OHVDZkx4RVZJc3MyUF9Fc3o5RXFQZlN3WmVoZFVUOHotdzFNS2xmNHQyLUdRTnV2aWZwVzZQSG1aTQ?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 21:00:00 GMT",
-        "source": "뉴스토마토",
-        "ageHours": 9.5
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "127e9ad7e084b63f2090cebc7f1f69a7b7801a961f2da361f9d7fb75244ee4e6",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "한동훈, 제명무효확인 소송 및 효력정지 가처분 신청…인용 여부 따라 복당 갈림길 - 강원일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5UlRxZUVJSTg1emdxdDFBLVBlVE8zS3E0aUZPX0ttSzdDVWVWeEdiODFpanpwSzZ5SDVDTTF0OEh6ZDJDSHpDTTlNUElTc0kzYXk3a2pjSkp5ZHM?oc=5\" target=\"_blank\">한동훈, 제명무효확인 소송 및 효력정지 가처분 신청…인용 여부 따라 복당 갈림길</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">강원일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5UlRxZUVJSTg1emdxdDFBLVBlVE8zS3E0aUZPX0ttSzdDVWVWeEdiODFpanpwSzZ5SDVDTTF0OEh6ZDJDSHpDTTlNUElTc0kzYXk3a2pjSkp5ZHM?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 05:00:40 GMT",
-        "source": "강원일보",
-        "ageHours": 1.5
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "02abaaf81fa2c855c5cae7babe2addb6ce66fa5aa71555beb8aa80a546cbe558",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "김민석, 12·3 계엄다큐 관람 후 “다시 손잡고 헤쳐나가자” - 동아일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFB2Y0dEbGI2QkdxVWFOVnhDbjhyOVFVOGoyVTlCeDVadFVJMWRyYUJYb2RybkJXUDFERjdTdFJrVTE5YnBtaUxmak1CSHlWLTVqUmlEZ1VNVE1YYWpzSEpQcWktV1ZGZXdjQ3c2a1hGdzE5VmM0NHBn0gFmQVVfeXFMUFRVNGM4U1cxeWRXb2lqLWdEeVN6bV9vcmxYbHVlQ2FOMVlDNHhEMHY1T2I2MDJQc2cxaFpoc0tXZ1NxM3M3NmIydmxheURvOTY0QThhZGIwTDNzUFU4MGN3UjYtc3Vn?oc=5\" target=\"_blank\">김민석, 12·3 계엄다큐 관람 후 “다시 손잡고 헤쳐나가자”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">동아일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2Y0dEbGI2QkdxVWFOVnhDbjhyOVFVOGoyVTlCeDVadFVJMWRyYUJYb2RybkJXUDFERjdTdFJrVTE5YnBtaUxmak1CSHlWLTVqUmlEZ1VNVE1YYWpzSEpQcWktV1ZGZXdjQ3c2a1hGdzE5VmM0NHBn0gFmQVVfeXFMUFRVNGM4U1cxeWRXb2lqLWdEeVN6bV9vcmxYbHVlQ2FOMVlDNHhEMHY1T2I2MDJQc2cxaFpoc0tXZ1NxM3M3NmIydmxheURvOTY0QThhZGIwTDNzUFU4MGN3UjYtc3Vn?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 05:00:00 GMT",
-        "source": "동아일보",
-        "ageHours": 1.5
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "1b8d7a05729be84e3825151de061a594e97767a5b13e733f0eb108ee14240c04",
@@ -2693,13 +2645,61 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "0c23861ad90e4d5a91b21b3b7a8642154667c009673f6e0bd0cf682e705c1c16",
+        "targetId": "song_younggil",
+        "targetName": "송영길",
+        "targetTitle": "소나무당 대표",
+        "title": "송영길 “‘최민희의 강’ 건너야”…정청래 “무자격자가 나서” - KBS 뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE90SG5kMDdEdldrREMzV1FCT1NORExKRDZlTE5vcnd4bld0RzQyUmh5Qk5veDJjcGFtcGpqTkxtUmNFWEZsZWhQUWNNcjA2Z1VmMzdZWjVqSVFOV00?oc=5\" target=\"_blank\">송영길 “‘최민희의 강’ 건너야”…정청래 “무자격자가 나서”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBS 뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90SG5kMDdEdldrREMzV1FCT1NORExKRDZlTE5vcnd4bld0RzQyUmh5Qk5veDJjcGFtcGpqTkxtUmNFWEZsZWhQUWNNcjA2Z1VmMzdZWjVqSVFOV00?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 06:22:00 GMT",
+        "source": "KBS 뉴스",
+        "ageHours": 0.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "e68b587db14c60392d925212be1e24ffe96bc0207675385c70973caf2e97c242",
+        "targetId": "song_younggil",
+        "targetName": "송영길",
+        "targetTitle": "소나무당 대표",
+        "title": "정청래, '최민희의 강 건너라'는 송영길에 \"입도 싸고 다언이 병\" - 뉴시스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE56NGlSNDJfZW1fUHZscTdTZko5SjloSUtCZTN1SzJBYmRiWVlGdUcyNExYeDNhYzhGcmFkQTA0RnFiLVJLeE90bGRVYTBYM3lmUlRfdndjaHd1bDEyUmdsU9IBeEFVX3lxTE1NRzhLM1JrWXlDV1dBMkNNTmRoTXA0a05USkpRRjZpaVJLSnNRXzRsMEhLQVp5MWhYLXRLcHJ3cVVJenl2OGxJQ0prU1ByLWhiQ2JiTm40S3hRTk1PYUtaeGtIU2NWem5FWTJaRXAwR0dkbkNzMVFWSQ?oc=5\" target=\"_blank\">정청래, '최민희의 강 건너라'는 송영길에 \"입도 싸고 다언이 병\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴시스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56NGlSNDJfZW1fUHZscTdTZko5SjloSUtCZTN1SzJBYmRiWVlGdUcyNExYeDNhYzhGcmFkQTA0RnFiLVJLeE90bGRVYTBYM3lmUlRfdndjaHd1bDEyUmdsU9IBeEFVX3lxTE1NRzhLM1JrWXlDV1dBMkNNTmRoTXA0a05USkpRRjZpaVJLSnNRXzRsMEhLQVp5MWhYLXRLcHJ3cVVJenl2OGxJQ0prU1ByLWhiQ2JiTm40S3hRTk1PYUtaeGtIU2NWem5FWTJaRXAwR0dkbkNzMVFWSQ?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 05:24:43 GMT",
+        "source": "뉴시스",
+        "ageHours": 1.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "f55864b098d041670fc95a2f281ef5e40f5e5cd46c79224492ea306ca42f1796",
+        "targetId": "song_younggil",
+        "targetName": "송영길",
+        "targetTitle": "소나무당 대표",
+        "title": "정청래, 송영길 두고 “거 참 말 많으시네. 입도 싸고…다언이 병” [자막뉴스] - 채널A",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZS3hyS1dFTzNMcU4wb1FTc2FyVzJHZXppXzdySGhBNEJ1UUVNeGs3SGJWMEo1OXhRYWc2ZzQzTTJGazdSX29pYnJBcUFMNlRpTTFYNWlmdF9YMl9VejhKTi1SSdIBY0FVX3lxTE1ZS3hyS1dFTzNMcU4wb1FTc2FyVzJHZXppXzdySGhBNEJ1UUVNeGs3SGJWMEo1OXhRYWc2ZzQzTTJGazdSX29pYnJBcUFMNlRpTTFYNWlmdF9YMl9VejhKTi1SSQ?oc=5\" target=\"_blank\">정청래, 송영길 두고 “거 참 말 많으시네. 입도 싸고…다언이 병” [자막뉴스]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">채널A</font>",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZS3hyS1dFTzNMcU4wb1FTc2FyVzJHZXppXzdySGhBNEJ1UUVNeGs3SGJWMEo1OXhRYWc2ZzQzTTJGazdSX29pYnJBcUFMNlRpTTFYNWlmdF9YMl9VejhKTi1SSdIBY0FVX3lxTE1ZS3hyS1dFTzNMcU4wb1FTc2FyVzJHZXppXzdySGhBNEJ1UUVNeGs3SGJWMEo1OXhRYWc2ZzQzTTJGazdSX29pYnJBcUFMNlRpTTFYNWlmdF9YMl9VejhKTi1SSQ?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 05:36:00 GMT",
+        "source": "채널A",
+        "ageHours": 1.6
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "d94fb1521d09ce73c73dabff9f020ca55ff37ef1e559eae2dead950456039103",
-    "title": "오세훈 “반성의 완성은 화합”…한동훈 “다시 돌아가도 尹 탄핵” - 중앙일보",
+    "postId": "02abaaf81fa2c855c5cae7babe2addb6ce66fa5aa71555beb8aa80a546cbe558",
+    "title": "김민석, 12·3 계엄다큐 관람 후 “다시 손잡고 헤쳐나가자” - 동아일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47054504314",
-    "sentAt": "2026-12-03T07:01:30.257Z"
+    "runId": "47055842388",
+    "sentAt": "2026-12-03T07:11:33.343Z"
   }
 }
