@@ -10830,3 +10830,29 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump blasts decision to remove John Wayne's name from Orange County airport - ABC7 Los Angeles
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump blasts decision to remove John Wayne's name from Orange County airport
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUGxGVHM4WWZ3V3h5TEJwYjhfRFowZUZqNjE3TFY2NG93Q0ZRSVF6RmVTWlJIYjhlUE5PY2ljY0tWN293V3NlM0dBTUNzRDlfX0V4ZVNQc0NMN21XaWtNSWI0RUQzZklFbzZjZU8yVGp2Vl9PNUt3NlBvY1BqcUJiMGZSbnhGeF9yd0x4SHhFeVNGZ2wxRERTM3FJcnplb0NoVGc?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** President Trump Pardons Boxing Legend Joe Louis - WIOD
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] President Trump Pardons Boxing Legend Joe Louis
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMirgFBVV95cUxOWjJKZnRIdnNydExxZXJ6UkZwWDdzSDNrNVVnLU9DQ3A3M2tTVGRoTWtlSkdqc181dGcyenkyanFRTzJzUnhQMGJXTGhmQXhfTG0zNHhXOFBMWXhPT04tRm9zOXJVcjUzYUZCTnEzeDRxN1NzOHZTRjJVUE9YZURpbE5sSDI5eVFWeGcteWYzTF9hSnBCVGtPMF8tZWRtMUZHTk0ydUp2TXFSWDFOcUE?oc=5)
+
+---
+
