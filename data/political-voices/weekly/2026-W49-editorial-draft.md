@@ -11363,3 +11363,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 李 만찬 중재 나서는데…정청래 “김민석 20년 징계” - 서울경제
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 李 만찬 중재 나서는데…정청래 “김민석 20년 징계”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0S1Q5UXlHcGxWV2VZREpSejNRMHh3R213UVJQNzhvQ0Z1azhJY05pWVZHQk5UWm1SU1ZibmJhYklXaHlQdV9GbGt3bi1LODZLNXfSAVNBVV95cUxPbnJEUDRsWldUTEJ4LXlrNEM3dFpuV001aE9Cbm9MY0VGSUd3NF80QVZRcFBRcFU4NDV2UW9udzB6SUhmMWhkSEtkUDJJay1WQVZ4OA?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump fires off lengthy post amid heated Huang hearing - The Hill
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump fires off lengthy post amid heated Huang hearing
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMilgFBVV95cUxOS2V2QTV6SWdGQWwtLVVzS3l2RVdqbGdQSkQ1ajRuTm5UeUluU19fQ0RsT1JfUmY2NjdoZld2azZFb1N5NklFTkJhSXZBOFhYZTVEX19wdzlaZS0tNDY1X1J1MUZEZFM1WFFTaDZXNGd4bGFZVmdyRTBYcDdWQUpHemt5eFpkbkVDeVJyMjkzb0RCY3J4ZmfSAZsBQVVfeXFMT1BTOU1aSDVXRlNRb2dWTjJJY3RuNlhSWmxSTVJUZ0szRjRCc29WWkFyelVHNHJCWVhTVEtxQzFlYzdieEd3SW4yQzlNZ2NSNnJNcmd3enZRd2NGLVh0N0FSaG5XaUNZZ0VwYVNWXzhZckpsRENFajRObGVRUUo2UWt0Vm50cTJ1UUs1ZHJGbGttNjdQa3hhYUtoaWs?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump backs Hegseth amid reports of a potential Pentagon shakeup - USA Today
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump backs Hegseth amid reports of a potential Pentagon shakeup
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiogFBVV95cUxPZXE1cC1RYUVEMlEyX0ZJVjFfM0ktc3M3c2pVRHM3cjZDOEJTXzF1MlhLblAwX1NINjZRQi1KOVlCbG1odlBqaVFnc2hrelVFWDhKd3E4RGt2OTJCSFk2T3JLdGw1ajRHUXZVUFI5cmRjUHhoeUF5bVJabFZVaVpBN0ROcXFCWDVkWDFjR2JIY0tKYmFUWmtyMmQ2bTNiejdpVXc?oc=5)
+
+---
+

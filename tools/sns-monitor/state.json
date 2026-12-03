@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-03T18:11:19.529Z",
+  "lastCheckedAt": "2026-12-03T18:21:15.988Z",
   "seenPostIds": {
     "cd7c596965b095100a12f18da92e2a6e7b9b71b3259455022bf46608e582a668": {
       "seenAt": "2026-12-01T13:41:16.940Z",
@@ -2500,14 +2500,46 @@
       "seenAt": "2026-12-03T17:31:23.135Z",
       "title": "Trump Denies Seeking Potential Replacements for Defense Secretary Pete Hegseth - Time Magazine",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "d84f40b865f924c3c526b2aa21abdef76a7c6e4f10f9cb560789b0bc17bdfe4e": {
+      "seenAt": "2026-12-03T18:21:17.510Z",
+      "title": "李 만찬 중재 나서는데…정청래 “김민석 20년 징계” - 서울경제",
+      "targetName": "정청래"
+    },
+    "281977e4d141d5aa7f3445ac5100de8d61e8c3db09891146bd2432580a890b92": {
+      "seenAt": "2026-12-03T18:21:18.310Z",
+      "title": "Trump fires off lengthy post amid heated Huang hearing - The Hill",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "4b694aa49807e1c78ff9d5c36cf0f702bd031c423317a2c5a807de4abd341892": {
+      "seenAt": "2026-12-03T18:21:19.106Z",
+      "title": "Trump backs Hegseth amid reports of a potential Pentagon shakeup - USA Today",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "d6231a008086b6b9e634cfd713c86951570b86af231bcca9b6684b9f4b4f46c1",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Raging Trump unleashes on ‘Pocahontas’ Warren for ‘grilling’ Jensen Huang in Senate hearing - The Independent",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOc1JnUnhFZWVOVmhSQjY0UEVlSGhfMWVucV9PY2JJNEdnQ3hIZ2NtRzJ1bWpXOWlrVWs1RDVoYllQa3Q4MmJvMmgxWHUxbjVHaE9PQzJiMHlDZjd3dVJwNmdsSW9Wb3ZtZGhpOEZzQTAwSUtQUldNQkpsa3o1b2d2eTBhTzJPZ2ZObWhYMzJpYkF1ZERtbm1Yc0s5cUtkWFVvcFB0TUJZYjNuak0zWlR4Xy1rQmNoY0dZUzlBYXR3?oc=5\" target=\"_blank\">Raging Trump unleashes on ‘Pocahontas’ Warren for ‘grilling’ Jensen Huang in Senate hearing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Independent</font>",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc1JnUnhFZWVOVmhSQjY0UEVlSGhfMWVucV9PY2JJNEdnQ3hIZ2NtRzJ1bWpXOWlrVWs1RDVoYllQa3Q4MmJvMmgxWHUxbjVHaE9PQzJiMHlDZjd3dVJwNmdsSW9Wb3ZtZGhpOEZzQTAwSUtQUldNQkpsa3o1b2d2eTBhTzJPZ2ZObWhYMzJpYkF1ZERtbm1Yc0s5cUtkWFVvcFB0TUJZYjNuak0zWlR4Xy1rQmNoY0dZUzlBYXR3?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 17:11:00 GMT",
+        "source": "The Independent",
+        "ageHours": 1.2
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "3c3738bc8d73386b46cd336d439dc598d101a2f76ee961e48aa2819701a66e1e",
-    "title": "Trump Denies Seeking Potential Replacements for Defense Secretary Pete Hegseth - Time Magazine",
+    "postId": "4b694aa49807e1c78ff9d5c36cf0f702bd031c423317a2c5a807de4abd341892",
+    "title": "Trump backs Hegseth amid reports of a potential Pentagon shakeup - USA Today",
     "bot": "jongsuk_pol_bot",
-    "runId": "47163273113",
-    "sentAt": "2026-12-03T17:31:22.439Z"
+    "runId": "47172773378",
+    "sentAt": "2026-12-03T18:21:18.685Z"
   }
 }
