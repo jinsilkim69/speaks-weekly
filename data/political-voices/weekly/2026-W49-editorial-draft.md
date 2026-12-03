@@ -9101,3 +9101,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 이 대통령, 김민석·정청래 불렀다···여 4선 의원 7일 청와대 만찬 - 주간경향
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이 대통령, 김민석·정청래 불렀다···여 4선 의원 7일 청와대 만찬
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE02dnR4VUxwaE96anhENHlLbXNZaFQySWJiWXBTWTk3YmNRSTVyNGZ0RzJ6ZTE5Ui1uNzgzVWZ2aGptbzl5NmdLejF0TURoR3JHejdBVGFiUUwzVWxaM0E?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 허종식·송영길·정일영 의원, 재외동포청 세종 이전 반대 총리에 건의 - 글로벌이코노믹
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 허종식·송영길·정일영 의원, 재외동포청 세종 이전 반대 총리에 건의
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTHlXaFM2UkN4LUozdFppRkx0RWRCYUpib0Y1bFNOU1lrYl9YTnZXZzM2d3hJY2wxYmJ2TWF5ZThjTEZFeFBuVlhwOWZReUJmWFlqVFFkLVVlbmwtMkE0RWxjSVloOFV6ODJlNVlOR3l4WTRfVG9iRWlFeUxVQXYtQmxGaWhrZTZwNERv?oc=5)
+
+---
+
+## [검색 후보] 천하람 (직함 확인 필요)
+**기사 제목:** 천하람 개혁신당 원내대표 발언 - www.gukjenews.com
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 천하람 개혁신당 원내대표 발언
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTFA4NmROV082akF4U1AxeTFYWGhRc21sZFBaWVVpWFQxSl8wUDMyYzJId0twbjZITzNwVTd6YjBPYzc1Ykt4LWdHb0RpM3pycUsyR0JfejhYN2R3WkthMGpjYnk2cy1tUC1BQjh0ZWV3?oc=5)
+
+---
+

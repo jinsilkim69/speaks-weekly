@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T05:11:18.061Z",
+  "lastCheckedAt": "2026-12-03T05:21:16.943Z",
   "seenPostIds": {
-    "0ed1484281e9432eebe2d58be49bbf6feee15d7d5da7efbf438a438458c6d320": {
-      "seenAt": "2026-11-30T11:31:18.252Z",
-      "title": "'조국 지지' 이호철 전 수석, 與윤리심판원 출석…\"나도 중징계하라\" - 뉴스1",
-      "targetName": "조국"
-    },
-    "1429363bfd7d925c8f7103720f390367e54e473c8948f66d0acbf25ffb0d01a3": {
-      "seenAt": "2026-11-30T11:41:15.345Z",
-      "title": "‘이재명 탄핵 4일차, 15만명 집회’인데 언론들이 침묵? - 주간경향",
-      "targetName": "이재명"
-    },
     "92ad1f7ab52f3fe3f6f077aec5e7dd9f85647810540ababee57bcfbfa584f0c6": {
       "seenAt": "2026-11-30T11:41:15.947Z",
       "title": "이재명 대통령, 마약과의 전면전 선포...“국민 병들게 하고 사회 전체 좀먹는 중대한 민생범죄” - 시사뉴스",
@@ -2510,14 +2500,94 @@
       "seenAt": "2026-12-03T05:11:20.310Z",
       "title": "李, 김민석·정청래 불렀다... 민주당 4선 의원 7일 청와대 만찬 - 조선일보",
       "targetName": "김민석"
+    },
+    "e55c554199c6a2ccaeb16ea58364a700f56dc139ad4e2a76c7372e9f3d833610": {
+      "seenAt": "2026-12-03T05:21:18.280Z",
+      "title": "이 대통령, 김민석·정청래 불렀다···여 4선 의원 7일 청와대 만찬 - 주간경향",
+      "targetName": "김민석"
+    },
+    "6ebe01bd1cb746b617edd034221d6c85eb125d8963f9ac20e448b2db75ca0586": {
+      "seenAt": "2026-12-03T05:21:18.963Z",
+      "title": "허종식·송영길·정일영 의원, 재외동포청 세종 이전 반대 총리에 건의 - 글로벌이코노믹",
+      "targetName": "송영길"
+    },
+    "787542d460c3c142e7997813d981ff1370a4e4aadcb3a9cf8c94036a2dce0a76": {
+      "seenAt": "2026-12-03T05:21:19.635Z",
+      "title": "천하람 개혁신당 원내대표 발언 - www.gukjenews.com",
+      "targetName": "천하람"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "5e86e1cfa83b9a6e5148de2c189fcbb24d4d1bec48fc04925968c09f58bfac7f",
+        "targetId": "cheon_haram",
+        "targetName": "천하람",
+        "targetTitle": "개혁신당 원내대표",
+        "title": "천하람 “비상계엄도 대법원장 탄핵도 헌법 파괴...끝까지 맞설 것” - M이코노미뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBITEVXV2l0bXV2RjV1Wi1Sc2JkcFlwajZOcllxWVVsZzdld2FtUXRld2tMcldVd3Jial8zcUZwVnM2REpTS1R6RC1kT3VMczktSzI0ZURaQzhxYW9QYzNfR2RidGdZdDQ?oc=5\" target=\"_blank\">천하람 “비상계엄도 대법원장 탄핵도 헌법 파괴...끝까지 맞설 것”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">M이코노미뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBITEVXV2l0bXV2RjV1Wi1Sc2JkcFlwajZOcllxWVVsZzdld2FtUXRld2tMcldVd3Jial8zcUZwVnM2REpTS1R6RC1kT3VMczktSzI0ZURaQzhxYW9QYzNfR2RidGdZdDQ?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 05:11:14 GMT",
+        "source": "M이코노미뉴스",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "5d13ee9cf0c622b8ec4a8097691befa3c9410cb442d39c0b39928112ca470dae",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국혁신당 “조희대 대법원장 탄핵 서둘러야”…민주당 압박 - 일간투데이",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE03M050Tl9OMGpsWmVLLUlWc181VVNIZUpLT0puMkF1NmRVeEg4cWZDUTVsOHRER0RBaTVXR2RfNzJKUEhTSEVMRWpGT1UtMnVYdWlPVnVHX29neTY3X3dwWWMyaVgtVGQzX0s4?oc=5\" target=\"_blank\">조국혁신당 “조희대 대법원장 탄핵 서둘러야”…민주당 압박</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">일간투데이</font>",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03M050Tl9OMGpsWmVLLUlWc181VVNIZUpLT0puMkF1NmRVeEg4cWZDUTVsOHRER0RBaTVXR2RfNzJKUEhTSEVMRWpGT1UtMnVYdWlPVnVHX29neTY3X3dwWWMyaVgtVGQzX0s4?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 05:11:23 GMT",
+        "source": "일간투데이",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "02f8e8fd938189c56e06f172c2b1d9038c198ca74a1b5d5bfa563a828d6c6f74",
+        "targetId": "shin_jangsik",
+        "targetName": "신장식",
+        "targetTitle": "조국혁신당 원내대변인",
+        "title": "발언하는 신장식 조국혁신당 대표 - www.gukjenews.com",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZN2tlTGtQSEMzZ25KV2txd1lId0lfTDJYYzlHLURvSl9oU1hEQ3ZNd1FINjFfd1UtN0J5UXUzZFJVV09fa1FnVTdjeUVCSHZrd051Q2R4X0hhR3I3THF5US1oWDJjLWg4R1hUWkdn?oc=5\" target=\"_blank\">발언하는 신장식 조국혁신당 대표</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.gukjenews.com</font>",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZN2tlTGtQSEMzZ25KV2txd1lId0lfTDJYYzlHLURvSl9oU1hEQ3ZNd1FINjFfd1UtN0J5UXUzZFJVV09fa1FnVTdjeUVCSHZrd051Q2R4X0hhR3I3THF5US1oWDJjLWg4R1hUWkdn?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 05:16:35 GMT",
+        "source": "www.gukjenews.com",
+        "ageHours": 0.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "618e9ebc90f86148e1a68d08396ed20c9110d95a2aee0f8926f1e1092f77a8ae",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump pardons boxing legend Joe Louis over unpaid taxes - WCNC",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxNcWR2WkZwNjdoR2Z1TWVxODZMVmVsUk4wTlQxOWQ5SDgyY2h4TFJ2VVNmOEZpRFA0ejV6WFlkN3o0d1J5ckowNWE5VlNHMW14ekJBNnBEUTdycGJmZGd0XzJkbzFLR0h0a2owVmZkSXNoNGwtUHZDV1RSYVdGMjJwSEhqR0FPRHpUbFdacUh2R0hjSWZTWnVXWTlaOVFDWm8yUjhUaFg1dlI3LTVSeHdjVFhkamhVMDR4SlFldkVTX1RVcmJhM2JsVjZOMA?oc=5\" target=\"_blank\">Trump pardons boxing legend Joe Louis over unpaid taxes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WCNC</font>",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcWR2WkZwNjdoR2Z1TWVxODZMVmVsUk4wTlQxOWQ5SDgyY2h4TFJ2VVNmOEZpRFA0ejV6WFlkN3o0d1J5ckowNWE5VlNHMW14ekJBNnBEUTdycGJmZGd0XzJkbzFLR0h0a2owVmZkSXNoNGwtUHZDV1RSYVdGMjJwSEhqR0FPRHpUbFdacUh2R0hjSWZTWnVXWTlaOVFDWm8yUjhUaFg1dlI3LTVSeHdjVFhkamhVMDR4SlFldkVTX1RVcmJhM2JsVjZOMA?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 02:27:00 GMT",
+        "source": "WCNC",
+        "ageHours": 2.9
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "ddc728e6e9c01b17ae2e24749d26b8d88ebca6b57e981c13d89a6a0530c5a074",
-    "title": "李, 김민석·정청래 불렀다... 민주당 4선 의원 7일 청와대 만찬 - 조선일보",
+    "postId": "787542d460c3c142e7997813d981ff1370a4e4aadcb3a9cf8c94036a2dce0a76",
+    "title": "천하람 개혁신당 원내대표 발언 - www.gukjenews.com",
     "bot": "jongsuk_pol_bot",
-    "runId": "47040691483",
-    "sentAt": "2026-12-03T05:11:19.954Z"
+    "runId": "47041926487",
+    "sentAt": "2026-12-03T05:21:19.292Z"
   }
 }
