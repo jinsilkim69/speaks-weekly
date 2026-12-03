@@ -9686,3 +9686,42 @@
 
 ---
 
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 정청래, '최민희의 강 건너라'는 송영길에 "입도 싸고 다언이 병" - 뉴시스
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, '최민희의 강 건너라'는 송영길에 "입도 싸고 다언이 병"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE56NGlSNDJfZW1fUHZscTdTZko5SjloSUtCZTN1SzJBYmRiWVlGdUcyNExYeDNhYzhGcmFkQTA0RnFiLVJLeE90bGRVYTBYM3lmUlRfdndjaHd1bDEyUmdsU9IBeEFVX3lxTE1NRzhLM1JrWXlDV1dBMkNNTmRoTXA0a05USkpRRjZpaVJLSnNRXzRsMEhLQVp5MWhYLXRLcHJ3cVVJenl2OGxJQ0prU1ByLWhiQ2JiTm40S3hRTk1PYUtaeGtIU2NWem5FWTJaRXAwR0dkbkNzMVFWSQ?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 정청래, 송영길 두고 “거 참 말 많으시네. 입도 싸고…다언이 병” [자막뉴스] - 채널A
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 송영길 두고 “거 참 말 많으시네. 입도 싸고…다언이 병”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZS3hyS1dFTzNMcU4wb1FTc2FyVzJHZXppXzdySGhBNEJ1UUVNeGs3SGJWMEo1OXhRYWc2ZzQzTTJGazdSX29pYnJBcUFMNlRpTTFYNWlmdF9YMl9VejhKTi1SSdIBY0FVX3lxTE1ZS3hyS1dFTzNMcU4wb1FTc2FyVzJHZXppXzdySGhBNEJ1UUVNeGs3SGJWMEo1OXhRYWc2ZzQzTTJGazdSX29pYnJBcUFMNlRpTTFYNWlmdF9YMl9VejhKTi1SSQ?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈, ‘국힘 제명' 불복…무효 소송·가처분 - 동방일보
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈, ‘국힘 제명' 불복…무효 소송·가처분
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMic0FVX3lxTE52TFlDWS1rZTJVdC03X2pqZDBYYVFZbnJORkFoVzA5cHFzTU5aSVo2VGxmekpKNHBEMmNXbXVkVGxUYzktclhReTJ4NUxJQ2loZTlMQTRNWU9TTXdKOTFXT2JCU2drR0dkeFNjdkwta01lRVU?oc=5)
+
+---
+
