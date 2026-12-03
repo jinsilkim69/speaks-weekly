@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-03T19:11:17.803Z",
+  "lastCheckedAt": "2026-12-03T19:21:16.517Z",
   "seenPostIds": {
     "3fa556fa042e3548b47225bf0f0d6b978e9ad8fd4f702e298071ab3e99f93e73": {
       "seenAt": "2026-12-01T14:41:52.757Z",
@@ -2500,14 +2500,24 @@
       "seenAt": "2026-12-03T18:41:22.861Z",
       "title": "박지원 \"한동훈, 남의 자식은 파헤치고 자기 자식은 이모 찬스\" - JTBC",
       "targetName": "한동훈"
+    },
+    "861584ad24ddd10f126e9749f4f1fbc05a8c53e72ee4d6f848963a27e5f8ac7b": {
+      "seenAt": "2026-12-03T19:21:17.583Z",
+      "title": "김민석 \"이리오세요\"·정청래 \"뒤가 잘 보여\"‥영화 관람도 냉랭 - MBC 뉴스",
+      "targetName": "정청래"
+    },
+    "e00178e51b4d6decbafac59323ee787758c6bcfe202a24c668c9f9f09cad0d9e": {
+      "seenAt": "2026-12-03T19:21:18.204Z",
+      "title": "[영상] 천하람 “반도체 샴페인에 취한 주취예산”…825조 예산안 반대토론 : 정치 - 재경일보",
+      "targetName": "천하람"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "5003f19fd64642fc4ab98b76fc774a76863368ebb6710a42e757ae5a345cf6a5",
-    "title": "박지원 \"한동훈, 남의 자식은 파헤치고 자기 자식은 이모 찬스\" - JTBC",
+    "postId": "e00178e51b4d6decbafac59323ee787758c6bcfe202a24c668c9f9f09cad0d9e",
+    "title": "[영상] 천하람 “반도체 샴페인에 취한 주취예산”…825조 예산안 반대토론 : 정치 - 재경일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47176550110",
-    "sentAt": "2026-12-03T18:41:22.418Z"
+    "runId": "47184006055",
+    "sentAt": "2026-12-03T19:21:17.899Z"
   }
 }
