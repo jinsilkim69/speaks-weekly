@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T10:41:15.584Z",
+  "lastCheckedAt": "2026-12-03T10:51:14.608Z",
   "seenPostIds": {
-    "7e36b0e5d4f6bba690357c986a3819e319f74502bf91d4d1e46fd0208f5faa64": {
-      "seenAt": "2026-12-01T06:41:18.000Z",
-      "title": "한동훈이 돌아온다? 당내 ‘반감의 벽’ 해결이 숙제 - 국민일보",
-      "targetName": "한동훈"
-    },
-    "1658e32769e5da651a31abc5b77ea38906694031dac0e427f6167556758b6856": {
-      "seenAt": "2026-12-01T06:51:15.267Z",
-      "title": "김민석 더불어민주당 당대표, 올해 반도체 호황의 초과 부가가치 576조 원... 이제 과제는 순환 - 의정일보",
-      "targetName": "김민석"
-    },
-    "e15a17d333c97826a172b73a2fd86ed97778066101100dc890b05adfab250886": {
-      "seenAt": "2026-12-01T06:51:15.957Z",
-      "title": "경찰, '김병기 공천헌금 묵인 의혹' 정청래·김현지 불송치 - 뉴스핌",
-      "targetName": "정청래"
-    },
     "8adb943a788ff71de057d00dcbe683c314ff7d5550888990dbc56ed59d0bfe66": {
       "seenAt": "2026-12-01T06:51:16.650Z",
       "title": "경찰, '김병기 공천헌금 묵인 의혹' 김현지·정청래 불송치 - 노컷뉴스",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-03T10:41:18.493Z",
       "title": "Trump takes down image from his social media platform that depicted him as a Jesus-like figure - ABC News - Breaking News, Latest News and Videos",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "2c6e0eb246b0192ee37eb40308de2c1e813ed051f869ee808ed3cb411235ef51": {
+      "seenAt": "2026-12-03T10:51:15.963Z",
+      "title": "계엄 2년에도 尹 반성 없고, 장동혁 사과 안해…오세훈·한동훈 \"다시 사과\" - 뉴스1",
+      "targetName": "한동훈"
+    },
+    "e620a8849f420e0d889aa93c88b0a3d221fd191a7e1b811f7b79c98fe013ffa0": {
+      "seenAt": "2026-12-03T10:51:16.685Z",
+      "title": "이재명 대통령, 2027년 예산안 여야 합의에…\"국회에 감사\" - 머니투데이",
+      "targetName": "이재명"
+    },
+    "702e5ab60cc6be691f2fdc45bbac78e438c7e579a4cec46053f46e8382472a18": {
+      "seenAt": "2026-12-03T10:51:17.417Z",
+      "title": "與정청래, 송영길 '최민희 강을 건너야' 발언에…\"입도 싸고 다언이 병\" - 머니투데이",
+      "targetName": "송영길"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "2c6e0eb246b0192ee37eb40308de2c1e813ed051f869ee808ed3cb411235ef51",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "계엄 2년에도 尹 반성 없고, 장동혁 사과 안해…오세훈·한동훈 \"다시 사과\" - 뉴스1",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE92M01fYWdxUTJFYUtPMnFVS1lXLXd5WVhjVXI4RzludGNDY2g2dnd6bFpaQmpweW90OEZJelJmblQ4cE43ODlRLTRNLXl6RTZ4TUlxU2tOcS1Hdw?oc=5\" target=\"_blank\">계엄 2년에도 尹 반성 없고, 장동혁 사과 안해…오세훈·한동훈 \"다시 사과\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스1</font>",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92M01fYWdxUTJFYUtPMnFVS1lXLXd5WVhjVXI4RzludGNDY2g2dnd6bFpaQmpweW90OEZJelJmblQ4cE43ODlRLTRNLXl6RTZ4TUlxU2tOcS1Hdw?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 09:13:41 GMT",
-        "source": "뉴스1",
-        "ageHours": 0.5
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "e620a8849f420e0d889aa93c88b0a3d221fd191a7e1b811f7b79c98fe013ffa0",
-        "targetId": "lee_jaemyung",
-        "targetName": "이재명",
-        "targetTitle": "대통령",
-        "title": "이재명 대통령, 2027년 예산안 여야 합의에…\"국회에 감사\" - 머니투데이",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5VRXFqVl9xYU82RFJWck4wa2pvY0JyMEl0eElWNlJjaTdaZDFDY2VheTJRUkxwelpjUnZyaWx3eVFkNE1xNS1kUlpyYjhSZmVLeU1kdHh4NDhrVDhGNnZZVzNjdEk2OUZZQVNiY9IBckFVX3lxTE1yeFZJSERaNzd4bjVmNWRxejdCaGtrQWhhSHh4anJJbjRQWmw0eUhQNUQwTlJiLUVVMDI4bVZxcno5SjY3cExOZUhRcXRuVGY5ckd1Z3RhU3hxdnVMUF83UUNLckJaSzlBWFFMemJaZnl3UQ?oc=5\" target=\"_blank\">이재명 대통령, 2027년 예산안 여야 합의에…\"국회에 감사\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">머니투데이</font>",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VRXFqVl9xYU82RFJWck4wa2pvY0JyMEl0eElWNlJjaTdaZDFDY2VheTJRUkxwelpjUnZyaWx3eVFkNE1xNS1kUlpyYjhSZmVLeU1kdHh4NDhrVDhGNnZZVzNjdEk2OUZZQVNiY9IBckFVX3lxTE1yeFZJSERaNzd4bjVmNWRxejdCaGtrQWhhSHh4anJJbjRQWmw0eUhQNUQwTlJiLUVVMDI4bVZxcno5SjY3cExOZUhRcXRuVGY5ckd1Z3RhU3hxdnVMUF83UUNLckJaSzlBWFFMemJaZnl3UQ?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 08:26:03 GMT",
-        "source": "머니투데이",
-        "ageHours": 1.4
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "702e5ab60cc6be691f2fdc45bbac78e438c7e579a4cec46053f46e8382472a18",
-        "targetId": "song_younggil",
-        "targetName": "송영길",
-        "targetTitle": "소나무당 대표",
-        "title": "與정청래, 송영길 '최민희 강을 건너야' 발언에…\"입도 싸고 다언이 병\" - 머니투데이",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE1Od1NNNDZLZnVweXA1QnFyY3I3a3d0cEgyZ1JKUnZ1cW5pQ0gyeVJxeGRFWndCUFNVRk4td0lMVXBjTUdZVVFCNlJoelY4N2NzUHRiWWFrdW1OcE1pQWRQN1lXQXp4UzNNQnZOTy1wV0tVQdIBckFVX3lxTE1Od1NNNDZLZnVweXA1QnFyY3I3a3d0cEgyZ1JKUnZ1cW5pQ0gyeVJxeGRFWndCUFNVRk4td0lMVXBjTUdZVVFCNlJoelY4N2NzUHRiWWFrdW1OcE1pQWRQN1lXQXp4UzNNQnZOTy1wV0tVQQ?oc=5\" target=\"_blank\">與정청래, 송영길 '최민희 강을 건너야' 발언에…\"입도 싸고 다언이 병\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">머니투데이</font>",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Od1NNNDZLZnVweXA1QnFyY3I3a3d0cEgyZ1JKUnZ1cW5pQ0gyeVJxeGRFWndCUFNVRk4td0lMVXBjTUdZVVFCNlJoelY4N2NzUHRiWWFrdW1OcE1pQWRQN1lXQXp4UzNNQnZOTy1wV0tVQdIBckFVX3lxTE1Od1NNNDZLZnVweXA1QnFyY3I3a3d0cEgyZ1JKUnZ1cW5pQ0gyeVJxeGRFWndCUFNVRk4td0lMVXBjTUdZVVFCNlJoelY4N2NzUHRiWWFrdW1OcE1pQWRQN1lXQXp4UzNNQnZOTy1wV0tVQQ?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 06:03:50 GMT",
-        "source": "머니투데이",
-        "ageHours": 3.8
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "1822f84e48314b79a87f1a47e3179711781d0960a3b7e31323303416109484a5",
@@ -2645,13 +2597,45 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "7c10f0b6b85c0c3b9fca5bc4a05fddd65d0668109a7cbc14841e99e1da740194",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "12·3 비상계엄 2주년, 이재명 대통령이 남긴 말 🗓️ - 뉴닉",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ZUWxDblVfdVlLMkVNUGROWVJWdDJFYWsyVko3ZDcxa2VULXNRekFTMHRoS0Rubi1YbFE1WENVTnhtSkNuQ2ZpVWN2Nk5zYUdWVmFn?oc=5\" target=\"_blank\">12·3 비상계엄 2주년, 이재명 대통령이 남긴 말 🗓️</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴닉</font>",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ZUWxDblVfdVlLMkVNUGROWVJWdDJFYWsyVko3ZDcxa2VULXNRekFTMHRoS0Rubi1YbFE1WENVTnhtSkNuQ2ZpVWN2Nk5zYUdWVmFn?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 05:00:38 GMT",
+        "source": "뉴닉",
+        "ageHours": 5.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "87de44ce98483721aa96f0fab74bc6cfad21c654045ac5c19d3339e45531cecf",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "김민석 \"이리오세요\"·정청래 \"뒤가 잘 보여\"‥영화 관람도 냉랭 - MBC 뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE1GUDlZdS1uQjFWUzdMSl9ZdFA5TkdEVWxyNjBnWHk4M0F0MFdvTktycl9YNkVvamU5dlU2RWtWNWgxdm0tR2lOUWRDbjRhTHlSUFREcER2c1dDeHVUOGpKaEplRUFrY1lCaGZLTXJraVVpcmV4SUxGR9IBeEFVX3lxTE1GUDlZdS1uQjFWUzdMSl9ZdFA5TkdEVWxyNjBnWHk4M0F0MFdvTktycl9YNkVvamU5dlU2RWtWNWgxdm0tR2lOUWRDbjRhTHlSUFREcER2c1dDeHVUOGpKaEplRUFrY1lCaGZLTXJraVVpcmV4SUxGRw?oc=5\" target=\"_blank\">김민석 \"이리오세요\"·정청래 \"뒤가 잘 보여\"‥영화 관람도 냉랭</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MBC 뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GUDlZdS1uQjFWUzdMSl9ZdFA5TkdEVWxyNjBnWHk4M0F0MFdvTktycl9YNkVvamU5dlU2RWtWNWgxdm0tR2lOUWRDbjRhTHlSUFREcER2c1dDeHVUOGpKaEplRUFrY1lCaGZLTXJraVVpcmV4SUxGR9IBeEFVX3lxTE1GUDlZdS1uQjFWUzdMSl9ZdFA5TkdEVWxyNjBnWHk4M0F0MFdvTktycl9YNkVvamU5dlU2RWtWNWgxdm0tR2lOUWRDbjRhTHlSUFREcER2c1dDeHVUOGpKaEplRUFrY1lCaGZLTXJraVVpcmV4SUxGRw?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 06:33:37 GMT",
+        "source": "MBC 뉴스",
+        "ageHours": 4.3
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "bec5ee6e0c95d5060831ecc0c6a7633cd8afcedae0470c3db90c11e53f0f4d0c",
-    "title": "Trump takes down image from his social media platform that depicted him as a Jesus-like figure - ABC News - Breaking News, Latest News and Videos",
+    "postId": "702e5ab60cc6be691f2fdc45bbac78e438c7e579a4cec46053f46e8382472a18",
+    "title": "與정청래, 송영길 '최민희 강을 건너야' 발언에…\"입도 싸고 다언이 병\" - 머니투데이",
     "bot": "jongsuk_pol_bot",
-    "runId": "47088481069",
-    "sentAt": "2026-12-03T10:41:18.122Z"
+    "runId": "47090134571",
+    "sentAt": "2026-12-03T10:51:17.064Z"
   }
 }

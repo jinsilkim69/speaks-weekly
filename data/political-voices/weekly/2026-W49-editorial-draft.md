@@ -10375,3 +10375,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 계엄 2년에도 尹 반성 없고, 장동혁 사과 안해…오세훈·한동훈 "다시 사과" - 뉴스1
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 계엄 2년에도 尹 반성 없고, 장동혁 사과 안해…오세훈·한동훈 "다시 사과"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE92M01fYWdxUTJFYUtPMnFVS1lXLXd5WVhjVXI4RzludGNDY2g2dnd6bFpaQmpweW90OEZJelJmblQ4cE43ODlRLTRNLXl6RTZ4TUlxU2tOcS1Hdw?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령, 2027년 예산안 여야 합의에…"국회에 감사" - 머니투데이
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령, 2027년 예산안 여야 합의에…"국회에 감사"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE5VRXFqVl9xYU82RFJWck4wa2pvY0JyMEl0eElWNlJjaTdaZDFDY2VheTJRUkxwelpjUnZyaWx3eVFkNE1xNS1kUlpyYjhSZmVLeU1kdHh4NDhrVDhGNnZZVzNjdEk2OUZZQVNiY9IBckFVX3lxTE1yeFZJSERaNzd4bjVmNWRxejdCaGtrQWhhSHh4anJJbjRQWmw0eUhQNUQwTlJiLUVVMDI4bVZxcno5SjY3cExOZUhRcXRuVGY5ckd1Z3RhU3hxdnVMUF83UUNLckJaSzlBWFFMemJaZnl3UQ?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 與정청래, 송영길 '최민희 강을 건너야' 발언에…"입도 싸고 다언이 병" - 머니투데이
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 與정청래, 송영길 '최민희 강을 건너야' 발언에…"입도 싸고 다언이 병"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMickFVX3lxTE1Od1NNNDZLZnVweXA1QnFyY3I3a3d0cEgyZ1JKUnZ1cW5pQ0gyeVJxeGRFWndCUFNVRk4td0lMVXBjTUdZVVFCNlJoelY4N2NzUHRiWWFrdW1OcE1pQWRQN1lXQXp4UzNNQnZOTy1wV0tVQdIBckFVX3lxTE1Od1NNNDZLZnVweXA1QnFyY3I3a3d0cEgyZ1JKUnZ1cW5pQ0gyeVJxeGRFWndCUFNVRk4td0lMVXBjTUdZVVFCNlJoelY4N2NzUHRiWWFrdW1OcE1pQWRQN1lXQXp4UzNNQnZOTy1wV0tVQQ?oc=5)
+
+---
+
