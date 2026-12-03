@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T00:01:20.432Z",
+  "lastCheckedAt": "2026-12-03T00:11:15.344Z",
   "seenPostIds": {
-    "845fc65f5c1e9401427f0be39de7f2d2ab6a08df1cbf07031d9f34ee06741cc5": {
-      "seenAt": "2026-11-30T05:01:27.638Z",
-      "title": "최민희 “민주당 정치인으로서 사망선고…정청래 지지 후회안해” - 동아일보",
-      "targetName": "정청래"
-    },
-    "384cd39d74d7593e43273b3c1812c9a07dbc2876accfc3a764263a11b9108bff": {
-      "seenAt": "2026-11-30T05:11:17.682Z",
-      "title": "Trump says he is working on legislation to bring film, TV production back to US - Reuters",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "9cfe069d40acba5fb712d15faddaf9ba40e55b7b800d9055b16c786b6effcf18": {
       "seenAt": "2026-11-30T05:11:18.345Z",
       "title": "Fox News Host Flouts Trump Demand After Truth Social Meltdown - The Daily Beast",
@@ -2510,14 +2500,19 @@
       "seenAt": "2026-12-03T00:01:22.513Z",
       "title": "정청래, 계엄 당시 국회 담장 넘는 영상 공개 - 뉴스프리존",
       "targetName": "정청래"
+    },
+    "a81a1ae9c0119e0a10b4b3c525329b534bd38579e812eee344e1bc3b93a9b896": {
+      "seenAt": "2026-12-03T00:11:16.645Z",
+      "title": "한동훈, '제명 징계' 법정으로…인용여부 따라 복당 갈림길(종합) - 연합뉴스",
+      "targetName": "한동훈"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "2cfc3ac2c5dbb90bdf79acf763fac174c3515dcbb718037c0e2be1c9a358042b",
-    "title": "정청래, 계엄 당시 국회 담장 넘는 영상 공개 - 뉴스프리존",
+    "postId": "a81a1ae9c0119e0a10b4b3c525329b534bd38579e812eee344e1bc3b93a9b896",
+    "title": "한동훈, '제명 징계' 법정으로…인용여부 따라 복당 갈림길(종합) - 연합뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "46999708050",
-    "sentAt": "2026-12-03T00:01:22.177Z"
+    "runId": "47001124957",
+    "sentAt": "2026-12-03T00:11:16.012Z"
   }
 }
