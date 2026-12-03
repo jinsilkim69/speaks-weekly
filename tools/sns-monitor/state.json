@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T10:21:16.431Z",
+  "lastCheckedAt": "2026-12-03T10:31:17.877Z",
   "seenPostIds": {
-    "52e545ca1b93b2dfb9901134bc498cf58ef717838f75b48a76a58d5e8f4afe76": {
-      "seenAt": "2026-12-01T06:21:20.455Z",
-      "title": "[KBS 열린토론] 강전애 “한동훈 가처분? 인용될 가능성 적어” - KBS 뉴스",
-      "targetName": "한동훈"
-    },
-    "8c775decae9f966028546397463ffddbd406437a8367b71a5fa2765066a71613": {
-      "seenAt": "2026-12-01T06:31:23.122Z",
-      "title": "최민희 \"재심 신청했다, 너무 가혹\"...\"김민석은 더 큰 징계 받아야\" - JTBC",
-      "targetName": "김민석"
-    },
-    "b501561f3dbf795d0bf490e3dbd61b8bac6d53c55ac5ec092ef9c6eb5b52ce88": {
-      "seenAt": "2026-12-01T06:31:23.935Z",
-      "title": "의원총회 참석하는 정청래 의원 - 뉴스핌",
-      "targetName": "정청래"
-    },
     "9f85d6aaa270ea5ed74c1078755f30d5eb5b8c35122e8ec9b1ffd4c4694ac36c": {
       "seenAt": "2026-12-01T06:31:24.792Z",
       "title": "민주당, 참여정부 민정수석 이호철 윤리심판원 회부...조국혁신당 반발 - 굿모닝충청",
@@ -2515,59 +2500,24 @@
       "seenAt": "2026-12-03T10:21:19.468Z",
       "title": "송영길 “최민희의 강 건너야”…정청래 “입 싸고 말 많다, 쯧쯧” - 시사저널",
       "targetName": "정청래"
+    },
+    "9f3494835d8191d70994d00117b346df99a8742462af84ec558ca1d685f1aa80": {
+      "seenAt": "2026-12-03T10:31:18.747Z",
+      "title": "송영길 \"유시민, 긁힌 것 있나?\"...정청래·김민석 합석 불발? [앵커리포트] - YTN",
+      "targetName": "송영길"
+    },
+    "5043be3fd013d672bdc8bbd27f1b791f086e8c2caa94e471890c8ea9bfbb15c9": {
+      "seenAt": "2026-12-03T10:31:19.612Z",
+      "title": "한동훈 의원, '비상계엄 2년' 기자간담회 - 연합뉴스",
+      "targetName": "한동훈"
+    },
+    "9a7e3979f089073cc6012602a478fbe6ce6399267efe7a7c8ea855ab0ecd9f4e": {
+      "seenAt": "2026-12-03T10:31:20.294Z",
+      "title": "송영길 \"유시민, 긁힌 것 있나?\"...정청래·김민석 합석 불발? [앵커리포트] - YTN",
+      "targetName": "김민석"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "9f3494835d8191d70994d00117b346df99a8742462af84ec558ca1d685f1aa80",
-        "targetId": "song_younggil",
-        "targetName": "송영길",
-        "targetTitle": "소나무당 대표",
-        "title": "송영길 \"유시민, 긁힌 것 있나?\"...정청래·김민석 합석 불발? [앵커리포트] - YTN",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE5idDBCTjRiQVRpaUZ3cGFZNXdESHotRHYzQUtVaHVmSHpfUk5CR0pUQVhhOEN6LWduVmxyYWo4QVZ2Z2lOdUQtazByaFlwcFdiOG9WSWZLbldEaWJnaHc?oc=5\" target=\"_blank\">송영길 \"유시민, 긁힌 것 있나?\"...정청래·김민석 합석 불발? [앵커리포트]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">YTN</font>",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5idDBCTjRiQVRpaUZ3cGFZNXdESHotRHYzQUtVaHVmSHpfUk5CR0pUQVhhOEN6LWduVmxyYWo4QVZ2Z2lOdUQtazByaFlwcFdiOG9WSWZLbldEaWJnaHc?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 07:21:00 GMT",
-        "source": "YTN",
-        "ageHours": 0.8
-      },
-      "delivered": [
-        "8fdc3f4b1dbf2dc5122f780054dd64fe1a8a0fcaad00c76ceb9e5b758b49ecc3"
-      ],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "5043be3fd013d672bdc8bbd27f1b791f086e8c2caa94e471890c8ea9bfbb15c9",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "한동훈 의원, '비상계엄 2년' 기자간담회 - 연합뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kdllBUHAtLXc3RHRZaExTc3ZaTHB6NHFHc3dSdEY0VWFycjd1dHNNSnlkM0JmLWx2OWE5OWpHb1hVTTFIS0VyZVFRVTBGWG9kN2JMYXhCa05kMUxuTnVoN9IBYEFVX3lxTE9kdllBUHAtLXc3RHRZaExTc3ZaTHB6NHFHc3dSdEY0VWFycjd1dHNNSnlkM0JmLWx2OWE5OWpHb1hVTTFIS0VyZVFRVTBGWG9kN2JMYXhCa05kMUxuTnVoNw?oc=5\" target=\"_blank\">한동훈 의원, '비상계엄 2년' 기자간담회</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kdllBUHAtLXc3RHRZaExTc3ZaTHB6NHFHc3dSdEY0VWFycjd1dHNNSnlkM0JmLWx2OWE5OWpHb1hVTTFIS0VyZVFRVTBGWG9kN2JMYXhCa05kMUxuTnVoN9IBYEFVX3lxTE9kdllBUHAtLXc3RHRZaExTc3ZaTHB6NHFHc3dSdEY0VWFycjd1dHNNSnlkM0JmLWx2OWE5OWpHb1hVTTFIS0VyZVFRVTBGWG9kN2JMYXhCa05kMUxuTnVoNw?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 05:42:33 GMT",
-        "source": "연합뉴스",
-        "ageHours": 3.6
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "9a7e3979f089073cc6012602a478fbe6ce6399267efe7a7c8ea855ab0ecd9f4e",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "송영길 \"유시민, 긁힌 것 있나?\"...정청래·김민석 합석 불발? [앵커리포트] - YTN",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nSTMzeXNvdjZzdWFDckN3YVNiRTlYWVYwVENFVjUzdkxpV1NLb21qSk5kN2VyWl9zMWc5Y1RFSV9sYjNTcUM2aWRGOGNCM0p2Q0JMRXFtTVRWUjFrelFj?oc=5\" target=\"_blank\">송영길 \"유시민, 긁힌 것 있나?\"...정청래·김민석 합석 불발? [앵커리포트]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">YTN</font>",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nSTMzeXNvdjZzdWFDckN3YVNiRTlYWVYwVENFVjUzdkxpV1NLb21qSk5kN2VyWl9zMWc5Y1RFSV9sYjNTcUM2aWRGOGNCM0p2Q0JMRXFtTVRWUjFrelFj?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 07:21:00 GMT",
-        "source": "YTN",
-        "ageHours": 2
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "7b21070cec70581f25120a22ad98d96b4a65430870b6d01eb714149b53d5f8ee",
@@ -2746,10 +2696,10 @@
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "063f4fd40c0ed65ba4379867e7a95299577d8f4f14435cbe28fdece0b375e38b",
-    "title": "송영길 “최민희의 강 건너야”…정청래 “입 싸고 말 많다, 쯧쯧” - 시사저널",
+    "postId": "9a7e3979f089073cc6012602a478fbe6ce6399267efe7a7c8ea855ab0ecd9f4e",
+    "title": "송영길 \"유시민, 긁힌 것 있나?\"...정청래·김민석 합석 불발? [앵커리포트] - YTN",
     "bot": "jongsuk_pol_bot",
-    "runId": "47085146529",
-    "sentAt": "2026-12-03T10:21:19.018Z"
+    "runId": "47086813625",
+    "sentAt": "2026-12-03T10:31:19.942Z"
   }
 }
