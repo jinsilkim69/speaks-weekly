@@ -11103,3 +11103,42 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump again stands behind Hegseth, slams 'false' report he's looking to replace him - KMTR
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump again stands behind Hegseth, slams 'false' report he's looking to replace him
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNRl83T3JWcnVEY3NIODRTM0daVmtjUXV4MGMyVzAxYlN4Skh0WVZXWFB6RG9aRWZydEt4RnBxMmVDV0o3eE9MWXUtV25nZU5EMEVLcGlNTGdfclZwQ2YzZ1Fzak9JdC0tOFlWc1Z6NkRGRUdrSzFMMkFsSHF2OFpCWFBwdzBJdzZVUzJ2STR2TC04M1lSY2d2TjZuc0JSMktKWmFNWnF5ZzgxRzFWbXpYSjRwS1RGU3pJa0I4akt0NHpFTGlnUnlZUENYVUpPYUt4SERnVi1wS01ldDBtNzdDREwzejBuTFdXdXNJQ3NrVzJxZzItWHc?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump denied seeking a replacement for Pentagon chief Hegseth - Українські Національні Новини (УНН)
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump denied seeking a replacement for Pentagon chief Hegseth
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMijAFBVV95cUxQc2t4cnc1c1UxTDMyU1dsX2w3QlNfMjNRQ2VZbkNBUEVUaUR0a3JCQVQ4WkxsMUEyVnZYeU1xRnhLZnlLZFRTb2tvNjExU2JkazlUSTVQUzdTcU01NzV0eUhoNDFlX2NzLW9KcmN3cVRnY1R1V0ZSSk1SM3MwYTVPRGJkdEI0RkNEZGZDTtIBiwFBVV95cUxOVTFUU2owc0NGVXVUalpuVEFYelgtZ2VSLVFodkRsN2R2ZHBQZE9qS25aZklPLS04RW1XQ211UGtSX1FuM21kR1EtbHp1S1ZHN2NZTkF2WkV6QlBDZUxncVh4M0F4WXF2cE1Zak82eHNPNEExTWlZbklORVpkVWVTTlZlN2RhY19KemFj?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길·정청래 정면충돌…민주당 계파 갈등 확산 - 인디포커스
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길·정청래 정면충돌…민주당 계파 갈등 확산
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFAyN3MyRy1PWVJCY1RPOHBpMXpOOEdKVHo5Z2xwZHQxc2Z2LWtMT3IxV2JyanAxaTMxcDYyY252YXpUdk0?oc=5)
+
+---
+
