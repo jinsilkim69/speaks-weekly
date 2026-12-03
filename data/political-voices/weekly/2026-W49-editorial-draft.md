@@ -11597,3 +11597,16 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 홍준표, 윤 전 대통령·한동훈 비판…"한국사회 3년 농단" - 뉴시스
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 홍준표, 윤 전 대통령·한동훈 비판…"한국사회 3년 농단"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTE1RLWhPaWpiZkgtOGJpcjBWUXFaaHpGOGc1d0M4Z3A5TXNSb1hCUEZtZlp0Z3VKMUxXZ0pjWm9yV3ZUUkpVQUtuTG5YeHBfWHB2ZnJ3dmppTjhsMUhYMFFldGtzcG9FSFRTTl95eXpDcnlkVW5oX0wwX9IBeEFVX3lxTE1RLWhPaWpiZkgtOGJpcjBWUXFaaHpGOGc1d0M4Z3A5TXNSb1hCUEZtZlp0Z3VKMUxXZ0pjWm9yV3ZUUkpVQUtuTG5YeHBfWHB2ZnJ3dmppTjhsMUhYMFFldGtzcG9FSFRTTl95eXpDcnlkVW5oX0wwXw?oc=5)
+
+---
+
