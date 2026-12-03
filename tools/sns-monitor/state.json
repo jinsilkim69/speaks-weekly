@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T16:21:16.533Z",
+  "lastCheckedAt": "2026-12-03T16:31:16.544Z",
   "seenPostIds": {
-    "3c22a774146fca76d852dba6c4126688eb5cc568d9b0101bf8375e4d6c84c2f5": {
-      "seenAt": "2026-12-01T12:51:20.110Z",
-      "title": "이재명 대통령, 국무회의 발언 - 연합뉴스",
-      "targetName": "이재명"
-    },
     "5a4d55c797c0666d117c82dfb7c1d007207e072f72b1a046018602b6e7e82a64": {
       "seenAt": "2026-12-01T12:51:20.885Z",
       "title": "최민희 “김민석, 더 큰 징계 받아야” 정청래 “대표 징계도 공정하게” - 국민일보",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-03T16:21:17.937Z",
       "title": "Trump denies ‘false’ report he wants to replace Hegseth as US defense secretary - The Guardian",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "9a68e0bcb0fa7c26cf2887359007449af4840f0ee549c9c2fd3c37db7853d627": {
+      "seenAt": "2026-12-03T16:31:18.005Z",
+      "title": "문호철 전 MBC 보도국장 \"한동훈식 '내란' 규정은 정치적 계산…조선일보, 이를 지렛대로 장동혁 흔들어\" - 프리진뉴스",
+      "targetName": "한동훈"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "001909740fbe38b4a84a2af62dc65d4c6e669fd8fc44912b51090ad9c7b4e65c",
-    "title": "Trump denies ‘false’ report he wants to replace Hegseth as US defense secretary - The Guardian",
+    "postId": "9a68e0bcb0fa7c26cf2887359007449af4840f0ee549c9c2fd3c37db7853d627",
+    "title": "문호철 전 MBC 보도국장 \"한동훈식 '내란' 규정은 정치적 계산…조선일보, 이를 지렛대로 장동혁 흔들어\" - 프리진뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "47149501113",
-    "sentAt": "2026-12-03T16:21:17.291Z"
+    "runId": "47151496839",
+    "sentAt": "2026-12-03T16:31:17.303Z"
   }
 }

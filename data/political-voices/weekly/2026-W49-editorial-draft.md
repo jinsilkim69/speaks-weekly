@@ -11324,3 +11324,16 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 문호철 전 MBC 보도국장 "한동훈식 '내란' 규정은 정치적 계산…조선일보, 이를 지렛대로 장동혁 흔들어" - 프리진뉴스
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 문호철 전 MBC 보도국장 "한동훈식 '내란' 규정은 정치적 계산…조선일보, 이를 지렛대로 장동혁 흔들어"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTFB6RzgyNHp3djl3N1lqTHNETU1iMTJMbE41R1V2dGswT1pqaWhJaVphNUZOZjA2MUdaSTNTUzBmRXo3cm50Y01Fb3UzN2pkWF9mYWJRcHJaSnpCWDdudHFobklId3Y0SEd4MVZHRXRUWQ?oc=5)
+
+---
+
