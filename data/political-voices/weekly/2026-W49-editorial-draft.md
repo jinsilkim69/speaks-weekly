@@ -8256,3 +8256,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 "국민이 성공확률 90% 친위쿠데타 좌절…더 위대한 대한민국 만들겠다" - 미디어인뉴스
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 "국민이 성공확률 90% 친위쿠데타 좌절…더 위대한 대한민국 만들겠다"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE5WZ0hRV0VqamJManFQRU80QjF1WGQwZldtQXBzcE9EUnNLb2gxSVd3d0s2cE8xY0pLUXhhVmQyY0o5MmhlQWViek9oNHBLc0U1OTg2MmxzUjhXUE9tZWhIdmphcXlKbUlfRzQ0WU9n?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석, 조희대 겨냥 "사법부, 계엄 때 발언했어야…침묵 부끄러워" - 연합인포맥스
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석, 조희대 겨냥 "사법부, 계엄 때 발언했어야…침묵 부끄러워"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMicEFVX3lxTFA5dWNCWFhzcEJscjBlZlozWVkwb2Y4WEZuTHB3TWdJbnNPTl9oYlVfcXlIeWF4OHhZX1JfajNERGx3LXk3c2FWRmc5YTJ0cHB3dzlpbWJKV2tBRmFjRWs4VDlVRTVFd0JvUTQzcHgxUkM?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 허종식·송영길·정일영, 총리에 재외동포청 인천 존치 요청 - 일간경기
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 허종식·송영길·정일영, 총리에 재외동포청 인천 존치 요청
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yRmtWdlJfT2YtNl9HVFRMTGpJU2xEOWNjUDY5THlaYXBYQlVQaUxIQmtZTEJnb3dlUVlsZXBXUndGTkY3ZFpCRnE3SnNBcHFpaDhadVdlb1JwS0VRaGQxZW83MVlRZThF?oc=5)
+
+---
+
