@@ -8997,3 +8997,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** “국민 뜻 따라 분골쇄신”…이재명 대통령, 비상계엄 사태 2주년 메시지 - 디지털데일리
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] “국민 뜻 따라 분골쇄신”…이재명 대통령, 비상계엄 사태 2주년 메시지
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iUS1oMlZfa1RNVVBSWFM3M3hqQ0psYjBwZXVZMnJMc08wV3RwalBRcmlCbDJPbVUxUFJva0hLeTU3YWU0NlVDeGdBa2RENmhyaEVUWFppTVBGcjgySE54YmtnN2E?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 李대통령, 7일 김민석·정청래 등 與4선들과 靑만찬…통합 - 연합뉴스
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 李대통령, 7일 김민석·정청래 등 與4선들과 靑만찬…통합
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVSGxuejRWclV4MEV3VDFZNWpsQVh3alduUF8zWFZqNC15d0dfUk8wLW1JVEhBY0pHb0IxTWw4VHdrYVlHYkpFcHdvWEJKeEVGaEIyYWpHb1lZUVA4VDM1NtIBYEFVX3lxTFBVSGxuejRWclV4MEV3VDFZNWpsQVh3alduUF8zWFZqNC15d0dfUk8wLW1JVEhBY0pHb0IxTWw4VHdrYVlHYkpFcHdvWEJKeEVGaEIyYWpHb1lZUVA4VDM1Ng?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길 "유시민, '적개심·분노' 눈빛 무서워...뭐 긁힌 것 있나" - 조세일보
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 "유시민, '적개심·분노' 눈빛 무서워...뭐 긁힌 것 있나"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTFBfbUZqWUdYc3EyNVl4MzR3WDNhelM4YzVHdkdFNFV5WGp1aWNFSkp4ejhSbllFQ3VURFN2ZVBXb203WnVEV3pBTzFNZUVSMHNuc2Nwb0cwTDZ1OVVQZHVxVEJ6cmJjelIybUpHSTRXYw?oc=5)
+
+---
+
