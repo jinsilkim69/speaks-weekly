@@ -9140,3 +9140,42 @@
 
 ---
 
+## [검색 후보] 천하람 (직함 확인 필요)
+**기사 제목:** 천하람 “비상계엄도 대법원장 탄핵도 헌법 파괴...끝까지 맞설 것” - M이코노미뉴스
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 천하람 “비상계엄도 대법원장 탄핵도 헌법 파괴...끝까지 맞설 것”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBITEVXV2l0bXV2RjV1Wi1Sc2JkcFlwajZOcllxWVVsZzdld2FtUXRld2tMcldVd3Jial8zcUZwVnM2REpTS1R6RC1kT3VMczktSzI0ZURaQzhxYW9QYzNfR2RidGdZdDQ?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당 “조희대 대법원장 탄핵 서둘러야”…민주당 압박 - 일간투데이
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당 “조희대 대법원장 탄핵 서둘러야”…민주당 압박
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE03M050Tl9OMGpsWmVLLUlWc181VVNIZUpLT0puMkF1NmRVeEg4cWZDUTVsOHRER0RBaTVXR2RfNzJKUEhTSEVMRWpGT1UtMnVYdWlPVnVHX29neTY3X3dwWWMyaVgtVGQzX0s4?oc=5)
+
+---
+
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** 발언하는 신장식 조국혁신당 대표 - www.gukjenews.com
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 발언하는 신장식 조국혁신당 대표
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZN2tlTGtQSEMzZ25KV2txd1lId0lfTDJYYzlHLURvSl9oU1hEQ3ZNd1FINjFfd1UtN0J5UXUzZFJVV09fa1FnVTdjeUVCSHZrd051Q2R4X0hhR3I3THF5US1oWDJjLWg4R1hUWkdn?oc=5)
+
+---
+

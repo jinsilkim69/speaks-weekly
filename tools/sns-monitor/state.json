@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T05:21:16.943Z",
+  "lastCheckedAt": "2026-12-03T05:31:32.607Z",
   "seenPostIds": {
-    "92ad1f7ab52f3fe3f6f077aec5e7dd9f85647810540ababee57bcfbfa584f0c6": {
-      "seenAt": "2026-11-30T11:41:15.947Z",
-      "title": "이재명 대통령, 마약과의 전면전 선포...“국민 병들게 하고 사회 전체 좀먹는 중대한 민생범죄” - 시사뉴스",
-      "targetName": "이재명"
-    },
-    "160e7bfc180fd8b9cf625a73f96923c4f26d18a0f93832ce5d4728b88409a807": {
-      "seenAt": "2026-11-30T11:41:16.542Z",
-      "title": "조국혁신당 \"진보 5당 조희대 탄핵소추안 내달 3일 의결하자\" 제안 - 머니투데이",
-      "targetName": "조국"
-    },
-    "34f9d0734c1d15f2bc87ff200c01668ebbf1f6668e2c35da34b13c1750e79cd3": {
-      "seenAt": "2026-11-30T11:51:15.134Z",
-      "title": "국힘, 김민석 ‘국민 배당’ 제안에 반발…\"국민에 필요한 건 일자리\" - JTBC",
-      "targetName": "김민석"
-    },
     "f5214ef365249250279f4652b20dd5d2a876ea1007ed6c609eccbf51dc8757fe": {
       "seenAt": "2026-11-30T11:52:40.052Z",
       "title": "안철수, 한동훈 향해 “당원게시판 ‘명의 도용자’ 먼저 밝혀내라” - 전한길뉴스",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-03T05:21:19.635Z",
       "title": "천하람 개혁신당 원내대표 발언 - www.gukjenews.com",
       "targetName": "천하람"
+    },
+    "5e86e1cfa83b9a6e5148de2c189fcbb24d4d1bec48fc04925968c09f58bfac7f": {
+      "seenAt": "2026-12-03T05:31:33.689Z",
+      "title": "천하람 “비상계엄도 대법원장 탄핵도 헌법 파괴...끝까지 맞설 것” - M이코노미뉴스",
+      "targetName": "천하람"
+    },
+    "5d13ee9cf0c622b8ec4a8097691befa3c9410cb442d39c0b39928112ca470dae": {
+      "seenAt": "2026-12-03T05:31:34.347Z",
+      "title": "조국혁신당 “조희대 대법원장 탄핵 서둘러야”…민주당 압박 - 일간투데이",
+      "targetName": "조국"
+    },
+    "02f8e8fd938189c56e06f172c2b1d9038c198ca74a1b5d5bfa563a828d6c6f74": {
+      "seenAt": "2026-12-03T05:31:35.004Z",
+      "title": "발언하는 신장식 조국혁신당 대표 - www.gukjenews.com",
+      "targetName": "신장식"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "5e86e1cfa83b9a6e5148de2c189fcbb24d4d1bec48fc04925968c09f58bfac7f",
-        "targetId": "cheon_haram",
-        "targetName": "천하람",
-        "targetTitle": "개혁신당 원내대표",
-        "title": "천하람 “비상계엄도 대법원장 탄핵도 헌법 파괴...끝까지 맞설 것” - M이코노미뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBITEVXV2l0bXV2RjV1Wi1Sc2JkcFlwajZOcllxWVVsZzdld2FtUXRld2tMcldVd3Jial8zcUZwVnM2REpTS1R6RC1kT3VMczktSzI0ZURaQzhxYW9QYzNfR2RidGdZdDQ?oc=5\" target=\"_blank\">천하람 “비상계엄도 대법원장 탄핵도 헌법 파괴...끝까지 맞설 것”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">M이코노미뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBITEVXV2l0bXV2RjV1Wi1Sc2JkcFlwajZOcllxWVVsZzdld2FtUXRld2tMcldVd3Jial8zcUZwVnM2REpTS1R6RC1kT3VMczktSzI0ZURaQzhxYW9QYzNfR2RidGdZdDQ?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 05:11:14 GMT",
-        "source": "M이코노미뉴스",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "5d13ee9cf0c622b8ec4a8097691befa3c9410cb442d39c0b39928112ca470dae",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "조국혁신당 “조희대 대법원장 탄핵 서둘러야”…민주당 압박 - 일간투데이",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE03M050Tl9OMGpsWmVLLUlWc181VVNIZUpLT0puMkF1NmRVeEg4cWZDUTVsOHRER0RBaTVXR2RfNzJKUEhTSEVMRWpGT1UtMnVYdWlPVnVHX29neTY3X3dwWWMyaVgtVGQzX0s4?oc=5\" target=\"_blank\">조국혁신당 “조희대 대법원장 탄핵 서둘러야”…민주당 압박</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">일간투데이</font>",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03M050Tl9OMGpsWmVLLUlWc181VVNIZUpLT0puMkF1NmRVeEg4cWZDUTVsOHRER0RBaTVXR2RfNzJKUEhTSEVMRWpGT1UtMnVYdWlPVnVHX29neTY3X3dwWWMyaVgtVGQzX0s4?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 05:11:23 GMT",
-        "source": "일간투데이",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "02f8e8fd938189c56e06f172c2b1d9038c198ca74a1b5d5bfa563a828d6c6f74",
-        "targetId": "shin_jangsik",
-        "targetName": "신장식",
-        "targetTitle": "조국혁신당 원내대변인",
-        "title": "발언하는 신장식 조국혁신당 대표 - www.gukjenews.com",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZN2tlTGtQSEMzZ25KV2txd1lId0lfTDJYYzlHLURvSl9oU1hEQ3ZNd1FINjFfd1UtN0J5UXUzZFJVV09fa1FnVTdjeUVCSHZrd051Q2R4X0hhR3I3THF5US1oWDJjLWg4R1hUWkdn?oc=5\" target=\"_blank\">발언하는 신장식 조국혁신당 대표</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.gukjenews.com</font>",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZN2tlTGtQSEMzZ25KV2txd1lId0lfTDJYYzlHLURvSl9oU1hEQ3ZNd1FINjFfd1UtN0J5UXUzZFJVV09fa1FnVTdjeUVCSHZrd051Q2R4X0hhR3I3THF5US1oWDJjLWg4R1hUWkdn?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 05:16:35 GMT",
-        "source": "www.gukjenews.com",
-        "ageHours": 0.1
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "618e9ebc90f86148e1a68d08396ed20c9110d95a2aee0f8926f1e1092f77a8ae",
@@ -2581,13 +2533,77 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "71947c6c5f0f426b0b5171415752aa8316cf6355f4e73a82734b2f40e4c06440",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "송영길 \"최민희의 강 같이 건너야\"…정청래 \"무자격자 나서\"(종합) - 연합뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XblByMkNEYzVYdEp3bDBaTi1IQkk2dWJWQ2t6ckoyYm15T0VHbENVbW04SXM0ZnAxOGdmcXlHOHVieXNEc0lhN0d4VlhEYUN2cHViaG95T0VkNkXSAWBBVV95cUxOTUd3MFEwOGFwQ3BUNHJkakhaUXpqcDZHSkdmY1BFc18zbTBrMVJJc21tNnhDTmZzRjBFaUxpWC1acEFBTHI4SGRZNU9ZQTJJWEVhaUU2d1VlLVAxUUdRWEc?oc=5\" target=\"_blank\">송영길 \"최민희의 강 같이 건너야\"…정청래 \"무자격자 나서\"(종합)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XblByMkNEYzVYdEp3bDBaTi1IQkk2dWJWQ2t6ckoyYm15T0VHbENVbW04SXM0ZnAxOGdmcXlHOHVieXNEc0lhN0d4VlhEYUN2cHViaG95T0VkNkXSAWBBVV95cUxOTUd3MFEwOGFwQ3BUNHJkakhaUXpqcDZHSkdmY1BFc18zbTBrMVJJc21tNnhDTmZzRjBFaUxpWC1acEFBTHI4SGRZNU9ZQTJJWEVhaUU2d1VlLVAxUUdRWEc?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 05:17:24 GMT",
+        "source": "연합뉴스",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "6bd460da45f93e0fdd3f855074d4009859236755754c1090d74144ac199f46b5",
+        "targetId": "song_younggil",
+        "targetName": "송영길",
+        "targetTitle": "소나무당 대표",
+        "title": "송영길 \"최민희의 강 같이 건너야\"…정청래 \"무자격자 나서\"(종합) - 연합뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XblByMkNEYzVYdEp3bDBaTi1IQkk2dWJWQ2t6ckoyYm15T0VHbENVbW04SXM0ZnAxOGdmcXlHOHVieXNEc0lhN0d4VlhEYUN2cHViaG95T0VkNkXSAWBBVV95cUxOTUd3MFEwOGFwQ3BUNHJkakhaUXpqcDZHSkdmY1BFc18zbTBrMVJJc21tNnhDTmZzRjBFaUxpWC1acEFBTHI4SGRZNU9ZQTJJWEVhaUU2d1VlLVAxUUdRWEc?oc=5\" target=\"_blank\">송영길 \"최민희의 강 같이 건너야\"…정청래 \"무자격자 나서\"(종합)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XblByMkNEYzVYdEp3bDBaTi1IQkk2dWJWQ2t6ckoyYm15T0VHbENVbW04SXM0ZnAxOGdmcXlHOHVieXNEc0lhN0d4VlhEYUN2cHViaG95T0VkNkXSAWBBVV95cUxOTUd3MFEwOGFwQ3BUNHJkakhaUXpqcDZHSkdmY1BFc18zbTBrMVJJc21tNnhDTmZzRjBFaUxpWC1acEFBTHI4SGRZNU9ZQTJJWEVhaUU2d1VlLVAxUUdRWEc?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 05:17:24 GMT",
+        "source": "연합뉴스",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "c5be590e4d99147df14e0c147822aff0ef65e0db63d74fda2828ef03b881182d",
+        "targetId": "song_younggil",
+        "targetName": "송영길",
+        "targetTitle": "소나무당 대표",
+        "title": "송영길 \"유시민 눈빛 이상해져…거의 70세인데 보기 무섭다\" - 한국경제",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5N2ZRZS1PVFI2Mm8wRWk0RjhtaDQ5QmpzUmdCMGxvT1FuXzFfYURRVmZkOG9KcGZIcllNUEw2X0Ytdmc3em5YUVBndTRXMXlzRmpBMGVkd3ktZw?oc=5\" target=\"_blank\">송영길 \"유시민 눈빛 이상해져…거의 70세인데 보기 무섭다\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한국경제</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5N2ZRZS1PVFI2Mm8wRWk0RjhtaDQ5QmpzUmdCMGxvT1FuXzFfYURRVmZkOG9KcGZIcllNUEw2X0Ytdmc3em5YUVBndTRXMXlzRmpBMGVkd3ktZw?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 05:24:31 GMT",
+        "source": "한국경제",
+        "ageHours": 0.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "1e156be7fe496e7703d03f81b74ad468ab181a1048bde64d79b0b431ff60fc51",
+        "targetId": "shin_jangsik",
+        "targetName": "신장식",
+        "targetTitle": "조국혁신당 원내대변인",
+        "title": "신장식, 빛의 혁명 2주년 기념 최고위원회 및 국회의원 연석회의 발언 - 국제뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE1TWWt3WEtuanZBYXVwRnJMQ0NsQ2poRG1XS2pPa3YwbWxyVnJnNWU1SngzSlBranQzeWRibjFoSVNWdndMcnhrN1BQUWhyazRMRDJWOHdPNjZyYU1iRkhvbnM1S3RxOV80SkhzTWhR?oc=5\" target=\"_blank\">신장식, 빛의 혁명 2주년 기념 최고위원회 및 국회의원 연석회의 발언</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">국제뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TWWt3WEtuanZBYXVwRnJMQ0NsQ2poRG1XS2pPa3YwbWxyVnJnNWU1SngzSlBranQzeWRibjFoSVNWdndMcnhrN1BQUWhyazRMRDJWOHdPNjZyYU1iRkhvbnM1S3RxOV80SkhzTWhR?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 05:18:30 GMT",
+        "source": "국제뉴스",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "787542d460c3c142e7997813d981ff1370a4e4aadcb3a9cf8c94036a2dce0a76",
-    "title": "천하람 개혁신당 원내대표 발언 - www.gukjenews.com",
+    "postId": "02f8e8fd938189c56e06f172c2b1d9038c198ca74a1b5d5bfa563a828d6c6f74",
+    "title": "발언하는 신장식 조국혁신당 대표 - www.gukjenews.com",
     "bot": "jongsuk_pol_bot",
-    "runId": "47041926487",
-    "sentAt": "2026-12-03T05:21:19.292Z"
+    "runId": "47043146454",
+    "sentAt": "2026-12-03T05:31:34.671Z"
   }
 }
