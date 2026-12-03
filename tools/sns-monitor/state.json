@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T00:31:24.337Z",
+  "lastCheckedAt": "2026-12-03T00:41:21.271Z",
   "seenPostIds": {
-    "4cf9d0dd579d17890c5fe50e5e53aab560ceeb980f12a82b1af729c8d8f39d89": {
-      "seenAt": "2026-11-30T05:11:19.017Z",
-      "title": "조국혁신당 최고위원회의 - 서울뉴스통신",
-      "targetName": "조국"
-    },
-    "22ae625037fb34f95eba1d9894bf806f6014dcf3c147957e37f83b741561cdb0": {
-      "seenAt": "2026-11-30T05:21:15.459Z",
-      "title": "'Big Modi fan': Trump praises Indian prime minister for economy after calling it ‘dead’ last year - CNBC",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "a5c9cd2eee1049c2207e50a4228895cc06f1b07a613df0e8bab8d17785aedd24": {
-      "seenAt": "2026-11-30T05:31:15.216Z",
-      "title": "김민석 \"반도체 초과세수, 국민배당 활용 검토할 때\" - KB Think",
-      "targetName": "김민석"
-    },
     "090e3832de47360fc1ba3aed042325673edc5f179c4a18ae284e75208c5f5429": {
       "seenAt": "2026-11-30T05:41:19.407Z",
       "title": "안철수, 한동훈 소송 예고에 \"당게 명의 도용자부터 고소하라\" - 뉴스웍스",
@@ -2515,31 +2500,46 @@
       "seenAt": "2026-12-03T00:31:27.215Z",
       "title": "조국 \"민주진보진영, 민생·복지 대연합으로 나아가야…세 번째 승리 준비\" - 아시아경제",
       "targetName": "조국"
+    },
+    "687b0613aa381e51e0e0bbcdbc75c5456806391ac4a625f53852903cfb0a2338": {
+      "seenAt": "2026-12-03T00:41:22.987Z",
+      "title": "President Trump, Warren Buffett disagreed on taxes, tariffs - WOWT",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "40ce60ba1ebc692a7cadcf5bb65289088cb231dd00c3c6514d99122373534120": {
+      "seenAt": "2026-12-03T00:41:23.681Z",
+      "title": "송영길 “정청래, ‘최민희의 강’ 건너야…승복하고 자숙해야” - 중앙일보",
+      "targetName": "송영길"
+    },
+    "00e2832405df9234d3a6ac799bfaef38dc3b1ec0207676266de1862a317dd346": {
+      "seenAt": "2026-12-03T00:41:24.391Z",
+      "title": "송영길 “장동혁 탄핵의 강처럼, 정청래 ‘최민희의 강’ 건너야” - 조선일보",
+      "targetName": "송영길"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "687b0613aa381e51e0e0bbcdbc75c5456806391ac4a625f53852903cfb0a2338",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "President Trump, Warren Buffett disagreed on taxes, tariffs - WOWT",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNbEYyWU4zVGRJSmVvbEJYQWtMZXZqVVdVeGJhc05MQkJjVWVoZkhjMXN3QkFlZEd6ZzJPUUo1ak5kMTVvc3hRcDVrQTRTSGRhNHFKTXhLQjI2SXota3F5YTVPN2s2QUx1ODJma1pORDh4V0VtQ3VVRE5yN05GaXdJUkZzUlhZMzhOWEk4aG44eHQ?oc=5\" target=\"_blank\">President Trump, Warren Buffett disagreed on taxes, tariffs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WOWT</font>",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbEYyWU4zVGRJSmVvbEJYQWtMZXZqVVdVeGJhc05MQkJjVWVoZkhjMXN3QkFlZEd6ZzJPUUo1ak5kMTVvc3hRcDVrQTRTSGRhNHFKTXhLQjI2SXota3F5YTVPN2s2QUx1ODJma1pORDh4V0VtQ3VVRE5yN05GaXdJUkZzUlhZMzhOWEk4aG44eHQ?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 22:28:00 GMT",
-        "source": "WOWT",
-        "ageHours": 2.1
+        "id": "a3593f11d98ca13f7dcb0bfe07553d5472bbf50880edaeae490edaa89dbf7d66",
+        "targetId": "cheon_haram",
+        "targetName": "천하람",
+        "targetTitle": "개혁신당 원내대표",
+        "title": "이기인-천하람 \"조희대 탄핵 반대\" - 뉴스핌",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sQS13Z1BLc3FBYlctcnZCSkNSR0RmTml1cWNEclZ1UE1abFFhUlFELUlsaWVHYlJGUFhtaGY2c05FazhMQXQ0ZVIzaUlZcWo0MEJXdENGcjZtbGNy?oc=5\" target=\"_blank\">이기인-천하람 \"조희대 탄핵 반대\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스핌</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sQS13Z1BLc3FBYlctcnZCSkNSR0RmTml1cWNEclZ1UE1abFFhUlFELUlsaWVHYlJGUFhtaGY2c05FazhMQXQ0ZVIzaUlZcWo0MEJXdENGcjZtbGNy?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 00:26:00 GMT",
+        "source": "뉴스핌",
+        "ageHours": 0.3
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "868bcb6714ae634b6a9aa712fd623913ac4302c2d6cc62419a81153accc525a9",
-    "title": "조국 \"민주진보진영, 민생·복지 대연합으로 나아가야…세 번째 승리 준비\" - 아시아경제",
+    "postId": "00e2832405df9234d3a6ac799bfaef38dc3b1ec0207676266de1862a317dd346",
+    "title": "송영길 “장동혁 탄핵의 강처럼, 정청래 ‘최민희의 강’ 건너야” - 조선일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47003913115",
-    "sentAt": "2026-12-03T00:31:26.856Z"
+    "runId": "47005278848",
+    "sentAt": "2026-12-03T00:41:24.029Z"
   }
 }
