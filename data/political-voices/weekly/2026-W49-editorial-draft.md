@@ -11480,3 +11480,16 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 與, 청년고용 확대 당정협의회…김민석, 첫 확대간부회의 주재 - 연합뉴스
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 與, 청년고용 확대 당정협의회…김민석, 첫 확대간부회의 주재
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KUzR1bEN6VjE3dGRjdGoybXhTVzZyeW5GNi1KcjhTbm9TYl8xNjA4ZHBodXdBd2tjR194Q2phVEZvV3B6dTB3WnpTQjJLSWFxM3BzR2FfU1Y2cmlwVmZUVdIBYEFVX3lxTE1KUzR1bEN6VjE3dGRjdGoybXhTVzZyeW5GNi1KcjhTbm9TYl8xNjA4ZHBodXdBd2tjR194Q2phVEZvV3B6dTB3WnpTQjJLSWFxM3BzR2FfU1Y2cmlwVmZUVQ?oc=5)
+
+---
+
