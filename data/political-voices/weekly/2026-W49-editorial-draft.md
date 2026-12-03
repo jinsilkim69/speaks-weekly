@@ -10063,3 +10063,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 민주당, 계엄 2주년 다큐멘터리 영화 관람… 김민석·정청래 “함께 헤쳐나가자” - 산경일보
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 민주당, 계엄 2주년 다큐멘터리 영화 관람… 김민석·정청래 “함께 헤쳐나가자”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMicEFVX3lxTFBCVTlRNE9yYjVnQXZWTWE3d2dXdmZ2VVhQWW4zSzBuQlY4NUVIckZSZWFPd2dYdE9SUHZkcUthTkRWN3ZDNmdyYVhSYW9TVXJnN3hHQ25YamVDVnp0SF8tSm9idmNWd2ZlQjRNM2xEaXU?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 송영길 "최민희의 강 건너야"… 정청래 "무자격자가 나서면 될 일도 안 돼" | - 대전일보
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 "최민희의 강 건너야"… 정청래 "무자격자가 나서면 될 일도 안 돼" |
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMic0FVX3lxTE9oSGhWSDFhWG05RnhoaTZLUk9FemRlbFEwUEVvQkt1WVpva09CTlN3dlFQWTRad1BpaHhyV1JWcFpyTlRTM21uZVd5OC1HaEMxVkl6VzhtQUl2dThDUVNkWlhaTWdmekpBNUFFVy04bVJSNGs?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길 “최민희의 강 건너야”…정청래 “입 싸고 말 많다, 쯧쯧” - 시사저널
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 “최민희의 강 건너야”…정청래 “입 싸고 말 많다, 쯧쯧”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTFA4cDhDS3lmQ0RVQkJDQlVFMEhxQS1VNFRKOWVMS1hibm1JWHpCOG8xdjB0Uk5leXB0VDQtODdENGY0X3pmeElBbzdVT0RZc0tRTFBKdVZBb0M4Q2kyYVJSUy14el9NbFFvNjd3SkRoY9IBc0FVX3lxTE9HRVNmeXVqYTIzckxaUTBPR181aXplZVVTbzlCV0F0bGI0bXg0b2pMMzh2aTNBNHlacGZPVmdkQXBWdWQtWU13ZXdwQkdyS1FfUFdFN3k3VUdXcndDQzRUY01Udm9mY3lMYUszdXI2bVpuNnc?oc=5)
+
+---
+
