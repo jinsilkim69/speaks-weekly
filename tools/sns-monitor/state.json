@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T00:41:21.271Z",
+  "lastCheckedAt": "2026-12-03T00:51:16.405Z",
   "seenPostIds": {
-    "090e3832de47360fc1ba3aed042325673edc5f179c4a18ae284e75208c5f5429": {
-      "seenAt": "2026-11-30T05:41:19.407Z",
-      "title": "안철수, 한동훈 소송 예고에 \"당게 명의 도용자부터 고소하라\" - 뉴스웍스",
-      "targetName": "한동훈"
-    },
-    "2c100d7d710852637a78fcf30c88b384f698e093303fd597898c2fdbc3a5fba1": {
-      "seenAt": "2026-11-30T05:41:20.197Z",
-      "title": "홍준표, 한동훈 직격 \"제명 10개월 만에 무슨 가처분…참 비열한 자\" - 뉴시스",
-      "targetName": "한동훈"
-    },
-    "b9fedf47099b25393b669b48396d46685c8b594e8d1bf41cfe07875055a40a30": {
-      "seenAt": "2026-11-30T05:41:20.888Z",
-      "title": "김민석 “초과세수를 국민배당이나 K-보너스 같은 형식으로 활용 검토해야” - KBS 뉴스",
-      "targetName": "김민석"
-    },
     "d4e415fc329f3ca94795b3ca259e7deca3e5ae5d94bb59246a6b526ced853b7c": {
       "seenAt": "2026-11-30T05:51:16.670Z",
       "title": "조국혁신당 전북도당, \"선거법 의혹, 일부 송치로 끝낼 일 아냐\" - 부안독립신문",
@@ -2515,31 +2500,19 @@
       "seenAt": "2026-12-03T00:41:24.391Z",
       "title": "송영길 “장동혁 탄핵의 강처럼, 정청래 ‘최민희의 강’ 건너야” - 조선일보",
       "targetName": "송영길"
+    },
+    "a3593f11d98ca13f7dcb0bfe07553d5472bbf50880edaeae490edaa89dbf7d66": {
+      "seenAt": "2026-12-03T00:51:17.904Z",
+      "title": "이기인-천하람 \"조희대 탄핵 반대\" - 뉴스핌",
+      "targetName": "천하람"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "a3593f11d98ca13f7dcb0bfe07553d5472bbf50880edaeae490edaa89dbf7d66",
-        "targetId": "cheon_haram",
-        "targetName": "천하람",
-        "targetTitle": "개혁신당 원내대표",
-        "title": "이기인-천하람 \"조희대 탄핵 반대\" - 뉴스핌",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sQS13Z1BLc3FBYlctcnZCSkNSR0RmTml1cWNEclZ1UE1abFFhUlFELUlsaWVHYlJGUFhtaGY2c05FazhMQXQ0ZVIzaUlZcWo0MEJXdENGcjZtbGNy?oc=5\" target=\"_blank\">이기인-천하람 \"조희대 탄핵 반대\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스핌</font>",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sQS13Z1BLc3FBYlctcnZCSkNSR0RmTml1cWNEclZ1UE1abFFhUlFELUlsaWVHYlJGUFhtaGY2c05FazhMQXQ0ZVIzaUlZcWo0MEJXdENGcjZtbGNy?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 00:26:00 GMT",
-        "source": "뉴스핌",
-        "ageHours": 0.3
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "00e2832405df9234d3a6ac799bfaef38dc3b1ec0207676266de1862a317dd346",
-    "title": "송영길 “장동혁 탄핵의 강처럼, 정청래 ‘최민희의 강’ 건너야” - 조선일보",
+    "postId": "a3593f11d98ca13f7dcb0bfe07553d5472bbf50880edaeae490edaa89dbf7d66",
+    "title": "이기인-천하람 \"조희대 탄핵 반대\" - 뉴스핌",
     "bot": "jongsuk_pol_bot",
-    "runId": "47005278848",
-    "sentAt": "2026-12-03T00:41:24.029Z"
+    "runId": "47006650481",
+    "sentAt": "2026-12-03T00:51:17.179Z"
   }
 }
