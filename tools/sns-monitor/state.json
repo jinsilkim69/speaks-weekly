@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-03T16:11:22.966Z",
+  "lastCheckedAt": "2026-12-03T16:21:16.533Z",
   "seenPostIds": {
     "3c22a774146fca76d852dba6c4126688eb5cc568d9b0101bf8375e4d6c84c2f5": {
       "seenAt": "2026-12-01T12:51:20.110Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-03T16:01:21.635Z",
       "title": "계엄 사과한 오세훈·한동훈… 장동혁은 與 향해 \"진짜 내란 벌여\" - 조선일보",
       "targetName": "한동훈"
+    },
+    "001909740fbe38b4a84a2af62dc65d4c6e669fd8fc44912b51090ad9c7b4e65c": {
+      "seenAt": "2026-12-03T16:21:17.937Z",
+      "title": "Trump denies ‘false’ report he wants to replace Hegseth as US defense secretary - The Guardian",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "1fae6c8bfc98f4b65d15bce97e01f8686c3d79b49900116c40c348f1e83f6d0a",
-    "title": "계엄 사과한 오세훈·한동훈… 장동혁은 與 향해 \"진짜 내란 벌여\" - 조선일보",
+    "postId": "001909740fbe38b4a84a2af62dc65d4c6e669fd8fc44912b51090ad9c7b4e65c",
+    "title": "Trump denies ‘false’ report he wants to replace Hegseth as US defense secretary - The Guardian",
     "bot": "jongsuk_pol_bot",
-    "runId": "47145512934",
-    "sentAt": "2026-12-03T16:01:20.922Z"
+    "runId": "47149501113",
+    "sentAt": "2026-12-03T16:21:17.291Z"
   }
 }
