@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T06:31:15.305Z",
+  "lastCheckedAt": "2026-12-03T06:41:21.006Z",
   "seenPostIds": {
-    "843d9d48b6635562a49e72dcc71a093c1bd4f9cd5f032478f8b43a277b8a78c3": {
-      "seenAt": "2026-11-30T16:01:18.214Z",
-      "title": "10대 마약사범 10년 새 5배…이재명 대통령, 부처 공조 주문 - 경북일보",
-      "targetName": "이재명"
-    },
-    "fd74fb1011042ab6e89923fe9919761fefee47d70c7b76295bd09ea0ba5dcfc2": {
-      "seenAt": "2026-11-30T16:11:16.075Z",
-      "title": "오늘 민주당 중진들 만찬 회동...정청래 오나? 안 오나? [뉴스와이드] - MBN 홈페이지",
-      "targetName": "정청래"
-    },
-    "f5a8fe3207cfb4ccbda02da4e78973344e2a0f93237e915ca6efd75495e5ac19": {
-      "seenAt": "2026-11-30T16:11:16.904Z",
-      "title": "Trump Posts That He's \"Working On Legislation To Bring Back Film & TV To United States\" Read more below. - Facebook",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "04016326508cc519cee2110c700871cf0af0fd380115f0389d2729f4f956eb9e": {
       "seenAt": "2026-11-30T17:31:15.885Z",
       "title": "외교부, 조국 日 입국 거부에 유감·항의 전달…\"사실관계 확인 요청\" > 뉴스포커스 - SeattleN",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-03T06:31:17.967Z",
       "title": "장동혁, 이재명 대통령·민주당 향해 강한 비판 - 스페셜타임스",
       "targetName": "이재명"
+    },
+    "df25ed204e89b485a43308220783a9cb35bdd3d809edc2018d5752e4740cd9ac": {
+      "seenAt": "2026-12-03T06:41:22.797Z",
+      "title": "李대통령, 7일 김민석·정청래 등 與4선들과 靑만찬…통합 - 연합뉴스",
+      "targetName": "김민석"
+    },
+    "45533435993b8496f25d1c366bec5e0ab0891e5fbf3c949b089fb601792cdaa3": {
+      "seenAt": "2026-12-03T06:41:24.011Z",
+      "title": "'최민희의 강'에 폭발한 정청래…\"거 참 말 많다\" 비아냥 - 한국경제",
+      "targetName": "정청래"
+    },
+    "2d3807dc8db9de19130e38fa7050552480ae8afdc386503925c9321e86c50f95": {
+      "seenAt": "2026-12-03T06:41:24.763Z",
+      "title": "與정청래, 송영길 '최민희 강을 건너야' 발언에…\"입도 싸고 다언이 병\" - 머니투데이",
+      "targetName": "정청래"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "df25ed204e89b485a43308220783a9cb35bdd3d809edc2018d5752e4740cd9ac",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "李대통령, 7일 김민석·정청래 등 與4선들과 靑만찬…통합 - 연합뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE91UVJjZTRqYUZsNVZqSjNnbTQxcy1UdjAwdkQ5VTczNEFmUU14TjMyOUt5LURKcGZSbXNkcjZscENFVW5WZ0huUTJiVEZueWhtZV9LMkUxbzhfc2fSAWBBVV95cUxQVUhsbno0VnJVeDBFd1QxWTVqbEFYd2pXblBfM1hWajQteXdHX1JPMC1tSVRIQWNKR29CMU1sOFR3a2FZR2JKRXB3b1hCSnhFRmhCMmFqR29ZWVFQOFQzNTY?oc=5\" target=\"_blank\">李대통령, 7일 김민석·정청래 등 與4선들과 靑만찬…통합</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91UVJjZTRqYUZsNVZqSjNnbTQxcy1UdjAwdkQ5VTczNEFmUU14TjMyOUt5LURKcGZSbXNkcjZscENFVW5WZ0huUTJiVEZueWhtZV9LMkUxbzhfc2fSAWBBVV95cUxQVUhsbno0VnJVeDBFd1QxWTVqbEFYd2pXblBfM1hWajQteXdHX1JPMC1tSVRIQWNKR29CMU1sOFR3a2FZR2JKRXB3b1hCSnhFRmhCMmFqR29ZWVFQOFQzNTY?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 02:01:33 GMT",
-        "source": "연합뉴스",
-        "ageHours": 4.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "45533435993b8496f25d1c366bec5e0ab0891e5fbf3c949b089fb601792cdaa3",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "'최민희의 강'에 폭발한 정청래…\"거 참 말 많다\" 비아냥 - 한국경제",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zMi1PTTIycnRpUjM2MEJ2WXVERndBRnQzbm9vcEd1WXVTWW9RU3ZfeVI0d3EzUmwwSVJxRk5DM2dIOU82TW5QUFF0Slpwa1I3LXJzSVJSS3c0Zw?oc=5\" target=\"_blank\">'최민희의 강'에 폭발한 정청래…\"거 참 말 많다\" 비아냥</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한국경제</font>",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zMi1PTTIycnRpUjM2MEJ2WXVERndBRnQzbm9vcEd1WXVTWW9RU3ZfeVI0d3EzUmwwSVJxRk5DM2dIOU82TW5QUFF0Slpwa1I3LXJzSVJSS3c0Zw?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 06:00:22 GMT",
-        "source": "한국경제",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "2d3807dc8db9de19130e38fa7050552480ae8afdc386503925c9321e86c50f95",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "與정청래, 송영길 '최민희 강을 건너야' 발언에…\"입도 싸고 다언이 병\" - 머니투데이",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBzaGo2SlJ6QlczOGFfb1ZmOFN3ZEVDRXcydExEZTNpLTNyR0dwc0p1aGhIVjdUdGs5T3ltNnNVbkEyRVh3SG1rTmFIbExoNXdJSU9pcXA1OTB2RU5oNXdhbGtBb0hUN3JlMG82Z9IBckFVX3lxTE1Od1NNNDZLZnVweXA1QnFyY3I3a3d0cEgyZ1JKUnZ1cW5pQ0gyeVJxeGRFWndCUFNVRk4td0lMVXBjTUdZVVFCNlJoelY4N2NzUHRiWWFrdW1OcE1pQWRQN1lXQXp4UzNNQnZOTy1wV0tVQQ?oc=5\" target=\"_blank\">與정청래, 송영길 '최민희 강을 건너야' 발언에…\"입도 싸고 다언이 병\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">머니투데이</font>",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzaGo2SlJ6QlczOGFfb1ZmOFN3ZEVDRXcydExEZTNpLTNyR0dwc0p1aGhIVjdUdGs5T3ltNnNVbkEyRVh3SG1rTmFIbExoNXdJSU9pcXA1OTB2RU5oNXdhbGtBb0hUN3JlMG82Z9IBckFVX3lxTE1Od1NNNDZLZnVweXA1QnFyY3I3a3d0cEgyZ1JKUnZ1cW5pQ0gyeVJxeGRFWndCUFNVRk4td0lMVXBjTUdZVVFCNlJoelY4N2NzUHRiWWFrdW1OcE1pQWRQN1lXQXp4UzNNQnZOTy1wV0tVQQ?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 06:03:50 GMT",
-        "source": "머니투데이",
-        "ageHours": 0.1
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "2da31d30d4049a6d3bd9aa91b803e3b835a50829264bcbdcb3a891b48dfa07fb",
@@ -2725,13 +2677,29 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "29e9901bdaf392437853feb939dcd825eeac3dbda55420038e2335d3350cbabd",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "김민석 \"이리로 오세요\"…정청래는 뒷줄로, 화해는 '아직' - 노컷뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hM1I3cHFMOW1Td3p5bHhXbEFfb0REd2NTRm1XYmI4WEotQzFFeGhhQ3B5S2cwY0Npdjc5elNIaDA2R0lMV05yeHdlckRJSUhqRUE?oc=5\" target=\"_blank\">김민석 \"이리로 오세요\"…정청래는 뒷줄로, 화해는 '아직'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">노컷뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hM1I3cHFMOW1Td3p5bHhXbEFfb0REd2NTRm1XYmI4WEotQzFFeGhhQ3B5S2cwY0Npdjc5elNIaDA2R0lMV05yeHdlckRJSUhqRUE?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 06:26:22 GMT",
+        "source": "노컷뉴스",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "34c19e96ca6f05498934cf342d2a072e533e117a2109048cd2f5f75f783ebf8e",
-    "title": "장동혁, 이재명 대통령·민주당 향해 강한 비판 - 스페셜타임스",
+    "postId": "2d3807dc8db9de19130e38fa7050552480ae8afdc386503925c9321e86c50f95",
+    "title": "與정청래, 송영길 '최민희 강을 건너야' 발언에…\"입도 싸고 다언이 병\" - 머니투데이",
     "bot": "jongsuk_pol_bot",
-    "runId": "47050626463",
-    "sentAt": "2026-12-03T06:31:17.606Z"
+    "runId": "47051905374",
+    "sentAt": "2026-12-03T06:41:24.388Z"
   }
 }

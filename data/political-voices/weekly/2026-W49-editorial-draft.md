@@ -9413,3 +9413,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 李대통령, 7일 김민석·정청래 등 與4선들과 靑만찬…통합 - 연합뉴스
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 李대통령, 7일 김민석·정청래 등 與4선들과 靑만찬…통합
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE91UVJjZTRqYUZsNVZqSjNnbTQxcy1UdjAwdkQ5VTczNEFmUU14TjMyOUt5LURKcGZSbXNkcjZscENFVW5WZ0huUTJiVEZueWhtZV9LMkUxbzhfc2fSAWBBVV95cUxQVUhsbno0VnJVeDBFd1QxWTVqbEFYd2pXblBfM1hWajQteXdHX1JPMC1tSVRIQWNKR29CMU1sOFR3a2FZR2JKRXB3b1hCSnhFRmhCMmFqR29ZWVFQOFQzNTY?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** '최민희의 강'에 폭발한 정청래…"거 참 말 많다" 비아냥 - 한국경제
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '최민희의 강'에 폭발한 정청래…"거 참 말 많다" 비아냥
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zMi1PTTIycnRpUjM2MEJ2WXVERndBRnQzbm9vcEd1WXVTWW9RU3ZfeVI0d3EzUmwwSVJxRk5DM2dIOU82TW5QUFF0Slpwa1I3LXJzSVJSS3c0Zw?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 與정청래, 송영길 '최민희 강을 건너야' 발언에…"입도 싸고 다언이 병" - 머니투데이
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 與정청래, 송영길 '최민희 강을 건너야' 발언에…"입도 싸고 다언이 병"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTFBzaGo2SlJ6QlczOGFfb1ZmOFN3ZEVDRXcydExEZTNpLTNyR0dwc0p1aGhIVjdUdGs5T3ltNnNVbkEyRVh3SG1rTmFIbExoNXdJSU9pcXA1OTB2RU5oNXdhbGtBb0hUN3JlMG82Z9IBckFVX3lxTE1Od1NNNDZLZnVweXA1QnFyY3I3a3d0cEgyZ1JKUnZ1cW5pQ0gyeVJxeGRFWndCUFNVRk4td0lMVXBjTUdZVVFCNlJoelY4N2NzUHRiWWFrdW1OcE1pQWRQN1lXQXp4UzNNQnZOTy1wV0tVQQ?oc=5)
+
+---
+
