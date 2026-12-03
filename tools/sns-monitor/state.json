@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T01:11:13.948Z",
+  "lastCheckedAt": "2026-12-03T01:21:14.534Z",
   "seenPostIds": {
-    "b966f39012ce9f767c1e9ef5904eafb624ee9b317f189d99d18c80b5dc665771": {
-      "seenAt": "2026-11-30T06:01:15.201Z",
-      "title": "홍준표, 한동훈에 “제명 10개월 지났는데 무슨 긴급성?…尹도 참 한심” - 이데일리",
-      "targetName": "한동훈"
-    },
-    "5e2c47dd96821b3fe3f8863fd6a7bb4ee4480e069a155fdcc1298887582701dc": {
-      "seenAt": "2026-11-30T06:01:15.857Z",
-      "title": "한동훈 가처분에 최고위 충돌…국힘 끝모를 치킨게임 - 에너지경제신문",
-      "targetName": "한동훈"
-    },
-    "770889bcf8715a65769065eb981e615b37c12bc1d6c0b40ed0991c26c7435d41": {
-      "seenAt": "2026-11-30T06:01:16.525Z",
-      "title": "당도 직책도 없는 한동훈…정치 무대는 ‘페이스북’ - 쿠키뉴스",
-      "targetName": "한동훈"
-    },
     "8fb4ff38c1f7ef5615f678fb1df4a0a4f3c8398ee28229af0b4c31eed69723c2": {
       "seenAt": "2026-11-30T06:21:16.881Z",
       "title": "국힘 경인 중진 안철수·윤상현, ‘한동훈 법적 대응 관련’ 설전 - 경기신문",
@@ -2515,14 +2500,78 @@
       "seenAt": "2026-12-03T01:11:17.242Z",
       "title": "천하람 \"이유 댈 수 없는 민주당 대법원장 탄핵, 2년 전 계엄과 같은 헌법 파괴\" - 뉴스핌",
       "targetName": "천하람"
+    },
+    "341697dff3b031878917d1954ede9f85930f0f1cc1740dc4d7e852dff4f340ab": {
+      "seenAt": "2026-12-03T01:21:15.526Z",
+      "title": "송영길 \"정청래, '최민희의 강' 건너야\" … 친청계, 김민석 책임론 미묘한 '온도차' - 뉴데일리",
+      "targetName": "정청래"
+    },
+    "7091f3869ae0f6788be815ba9088520d6c7fc70a880d857dee659c491d13c236": {
+      "seenAt": "2026-12-03T01:21:16.112Z",
+      "title": "송영길 \"정청래, '최민희의 강' 건너야\" … 친청계, 김민석 책임론 미묘한 '온도차' - 뉴데일리",
+      "targetName": "송영길"
+    },
+    "68497452ddf2025989f5137158cf985993189d3ad0237024343b76de093faa74": {
+      "seenAt": "2026-12-03T01:21:16.755Z",
+      "title": "조국 \"與 중심으론 연합 한계…혁신당이 민주진영 중심정당 될 것\" - 뉴스1",
+      "targetName": "조국"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "ffafe5675a51f701b771c4fa318160ee61e82c559f34bc746d930ff0c5d21bd0",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국 “민주당 중심으론 강력한 연합 구축 못 해…혁신당이 중심 정당 될 것” - 매일경제",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oQzEyT01CN2JZRjZDRjg2aHlpdGIzcFZKUV9PSHNPWXNhbmF0ejNVellzRktBMVlpSzlfRTJiQzdmX1FFbkg2QzZ3cV9TY1lrV3EzVUJB?oc=5\" target=\"_blank\">조국 “민주당 중심으론 강력한 연합 구축 못 해…혁신당이 중심 정당 될 것”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일경제</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oQzEyT01CN2JZRjZDRjg2aHlpdGIzcFZKUV9PSHNPWXNhbmF0ejNVellzRktBMVlpSzlfRTJiQzdmX1FFbkg2QzZ3cV9TY1lrV3EzVUJB?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 01:18:03 GMT",
+        "source": "매일경제",
+        "ageHours": 0.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "6d28f36fa0dc94e41578061235573cd5bec0b8f9d8219e17a333b394d8fc8521",
+        "targetId": "shin_jangsik",
+        "targetName": "신장식",
+        "targetTitle": "조국혁신당 원내대변인",
+        "title": "「M포토」 ‘빛의 혁명 2주년 기념’ 회의서 발언하는 신장식 대표 - M이코노미뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UUnp5aWpmRFF3blRYQjFsSWtmRTMtdHdXbnNjeDJfRS1SRG40MkpYWFhVWFkzQUZObTNRSUNZT2tiZjNzbDd5OFhqdlBmQTJGelZvbU1fLTl2Y3N4TG1wUmVjbmh6M1U?oc=5\" target=\"_blank\">「M포토」 ‘빛의 혁명 2주년 기념’ 회의서 발언하는 신장식 대표</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">M이코노미뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UUnp5aWpmRFF3blRYQjFsSWtmRTMtdHdXbnNjeDJfRS1SRG40MkpYWFhVWFkzQUZObTNRSUNZT2tiZjNzbDd5OFhqdlBmQTJGelZvbU1fLTl2Y3N4TG1wUmVjbmh6M1U?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 01:14:49 GMT",
+        "source": "M이코노미뉴스",
+        "ageHours": 0.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "42dcc89d5f5bb5047c90152168fb8707b1efb4137b1195c75326c161e3bdf599",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "To Pay Off Debt, Trump Media Turns to Staunch Ally: Crypto Companies - The New York Times",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPV1h3alFpemdLeDlZWWVZSUNwWUpXZ2ZpS3VYa21oejBBTU5ia295NU1tblptR2tCakpnY2pVeEVnNU9FUko0ZTl5NE5GZlA0WDBzWDZCdjZIaEczWFB3cHpMUEhIOWJFVDJzWU81MnZ6RkJGMV9CR2cwcFVCU2swNXJHbEVpUm9MSmNXY2hKd0E?oc=5\" target=\"_blank\">To Pay Off Debt, Trump Media Turns to Staunch Ally: Crypto Companies</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPV1h3alFpemdLeDlZWWVZSUNwWUpXZ2ZpS3VYa21oejBBTU5ia295NU1tblptR2tCakpnY2pVeEVnNU9FUko0ZTl5NE5GZlA0WDBzWDZCdjZIaEczWFB3cHpMUEhIOWJFVDJzWU81MnZ6RkJGMV9CR2cwcFVCU2swNXJHbEVpUm9MSmNXY2hKd0E?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 00:32:08 GMT",
+        "source": "The New York Times",
+        "ageHours": 0.8
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "517954d49d1f41665bf69063f46f58139e1d590a665808002db28d352b39c3f2",
-    "title": "천하람 \"이유 댈 수 없는 민주당 대법원장 탄핵, 2년 전 계엄과 같은 헌법 파괴\" - 뉴스핌",
+    "postId": "68497452ddf2025989f5137158cf985993189d3ad0237024343b76de093faa74",
+    "title": "조국 \"與 중심으론 연합 한계…혁신당이 민주진영 중심정당 될 것\" - 뉴스1",
     "bot": "jongsuk_pol_bot",
-    "runId": "47009401665",
-    "sentAt": "2026-12-03T01:11:16.896Z"
+    "runId": "47010807921",
+    "sentAt": "2026-12-03T01:21:16.443Z"
   }
 }
