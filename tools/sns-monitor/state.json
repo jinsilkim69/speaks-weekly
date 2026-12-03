@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T06:11:17.897Z",
+  "lastCheckedAt": "2026-12-03T06:21:15.552Z",
   "seenPostIds": {
-    "d8588c8da1c701597b26a850f34ad808ae2a4d815becc666a5337aa4fe95eb77": {
-      "seenAt": "2026-11-30T13:51:21.008Z",
-      "title": "Trump cheers Pedro Sánchez’s loss in Spain national election - The Hill",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "08a8fa2cc4bc2f17cc461a1636d833b13d9394ae98640856a74501b9b5b8c3f6": {
-      "seenAt": "2026-11-30T14:01:23.439Z",
-      "title": "신장식, 법관대표회의에 반격…“조희대 위헌·위법은 검토했나” - OBC 뉴스",
-      "targetName": "신장식"
-    },
-    "993fcd4f67d1902d760a79b46895fb303e7ee0619ec48d75823e7451767ac3d0": {
-      "seenAt": "2026-11-30T14:11:16.873Z",
-      "title": "이준석 전략? 천하람 “순천서”…개혁신당 ‘경기남부정당’ 선포 - 중앙일보",
-      "targetName": "천하람"
-    },
     "2321fb9b0c3c966890731341e9caa59f66a8fe879d468e3a9ad66cc96199f370": {
       "seenAt": "2026-11-30T15:11:16.306Z",
       "title": "'초과세수 국민배당' 띄운 김민석...장동혁 \"현금 살포\" - YTN",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-03T06:11:20.762Z",
       "title": "조국 “민주 하루빨리 성찰해야···내홍과 갈라치기로 내란 격퇴 연합 흩어져” - 주간경향",
       "targetName": "조국"
+    },
+    "8db8dc1b56801fa005a2f97eaa6f442dffbb864054f7220674f940124e572cc8": {
+      "seenAt": "2026-12-03T06:21:16.636Z",
+      "title": "김민석, 정청래와 ‘서울의 밤’ 관람…“동지로서 그 겨울 다 이겨냈다” - 중앙일보",
+      "targetName": "김민석"
+    },
+    "25dfde4341596935f3c318a1fd8c176026832e81af347d0223ba3faf2594c9fa": {
+      "seenAt": "2026-12-03T06:21:17.360Z",
+      "title": "정청래, 송영길 두고 “거 참 말 많으시네. 입도 싸고…다언이 병” [자막뉴스] - 채널A",
+      "targetName": "정청래"
+    },
+    "2c2446659868ed2d798b6610c6022a5a53f8429580b6facd22bfeb2a507504f8": {
+      "seenAt": "2026-12-03T06:21:18.025Z",
+      "title": "송영길, 최민희 징계 갈등에 \"같이 건너야\"…정청래는 반박 - 스페셜타임스",
+      "targetName": "정청래"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "8db8dc1b56801fa005a2f97eaa6f442dffbb864054f7220674f940124e572cc8",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "김민석, 정청래와 ‘서울의 밤’ 관람…“동지로서 그 겨울 다 이겨냈다” - 중앙일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtQWh3YUg3SlVaWlJXMldyNlV0cGpLLUlaWWdRMlFzUERtOXlHNTBmR2xoYVdIaGRMVS1BaDlXRWR1N0x4dnhHZFJEV0tiY1BVaVN2SENn?oc=5\" target=\"_blank\">김민석, 정청래와 ‘서울의 밤’ 관람…“동지로서 그 겨울 다 이겨냈다”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중앙일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtQWh3YUg3SlVaWlJXMldyNlV0cGpLLUlaWWdRMlFzUERtOXlHNTBmR2xoYVdIaGRMVS1BaDlXRWR1N0x4dnhHZFJEV0tiY1BVaVN2SENn?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 05:36:57 GMT",
-        "source": "중앙일보",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "25dfde4341596935f3c318a1fd8c176026832e81af347d0223ba3faf2594c9fa",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "정청래, 송영길 두고 “거 참 말 많으시네. 입도 싸고…다언이 병” [자막뉴스] - 채널A",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2UTNzMkVGSHFQdHJQd3RKWXdrXzZaWVZhZ2EtMFNRUUU4WmtCRF9wVFFvajByV05vVjV2TDZZY25GTHR3aklpVzBvb0dVX1FWWkYwNDFEMDdaTEFnMUHSAWNBVV95cUxNWUt4cktXRU8zTHFOMG9RU3NhclcyR2V6aV83ckhoQTRCdVFFTXhrN0hiVjBKNTl4UWFnNmc0M00yRms3Ul9vaWJyQXFBTDZUaU0xWDVpZnRfWDJfVXo4Sk4tUkk?oc=5\" target=\"_blank\">정청래, 송영길 두고 “거 참 말 많으시네. 입도 싸고…다언이 병” [자막뉴스]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">채널A</font>",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2UTNzMkVGSHFQdHJQd3RKWXdrXzZaWVZhZ2EtMFNRUUU4WmtCRF9wVFFvajByV05vVjV2TDZZY25GTHR3aklpVzBvb0dVX1FWWkYwNDFEMDdaTEFnMUHSAWNBVV95cUxNWUt4cktXRU8zTHFOMG9RU3NhclcyR2V6aV83ckhoQTRCdVFFTXhrN0hiVjBKNTl4UWFnNmc0M00yRms3Ul9vaWJyQXFBTDZUaU0xWDVpZnRfWDJfVXo4Sk4tUkk?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 05:36:00 GMT",
-        "source": "채널A",
-        "ageHours": 0.3
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "2c2446659868ed2d798b6610c6022a5a53f8429580b6facd22bfeb2a507504f8",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "송영길, 최민희 징계 갈등에 \"같이 건너야\"…정청래는 반박 - 스페셜타임스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE1ZdU5rRjlwZlV4ckIybVJ2OWJxUXcySWhla0tkTHdlXzF1ZW5PbHBJc2pFYzFfSDFydFZyZy1rQWtNdjJmNUtGSEF5UXNrTzN3S0cyd1JqVXBYUVBYekk4U1lvdHpRNzhfN1dVQkNiYTEzQUk?oc=5\" target=\"_blank\">송영길, 최민희 징계 갈등에 \"같이 건너야\"…정청래는 반박</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">스페셜타임스</font>",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ZdU5rRjlwZlV4ckIybVJ2OWJxUXcySWhla0tkTHdlXzF1ZW5PbHBJc2pFYzFfSDFydFZyZy1rQWtNdjJmNUtGSEF5UXNrTzN3S0cyd1JqVXBYUVBYekk4U1lvdHpRNzhfN1dVQkNiYTEzQUk?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 05:23:50 GMT",
-        "source": "스페셜타임스",
-        "ageHours": 0.5
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "b00c28296baae88d9d580bdc15243f3d3211930608bf9b9b49a55eb80233cacd",
@@ -2693,13 +2645,45 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "1e15a81de3de543cb57e6a1b0ae906fb530eb0a38437782f9540654d3a4dd8e8",
+        "targetId": "song_younggil",
+        "targetName": "송영길",
+        "targetTitle": "소나무당 대표",
+        "title": "송영길 \"최민희의 강 같이 건너야\"…정청래 \"무자격자 나서\"(종합) - 연합뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NR3cwUTA4YXBDcFQ0cmRqSFpRempwNkdKR2ZjUEVzXzNtMGsxUklzbW02eENOZnNGMEVpTGlYLVpwQUFMcjhIZFk1T1lBMklYRWFpRTZ3VWUtUDFRR1FYR9IBYEFVX3lxTE5NR3cwUTA4YXBDcFQ0cmRqSFpRempwNkdKR2ZjUEVzXzNtMGsxUklzbW02eENOZnNGMEVpTGlYLVpwQUFMcjhIZFk1T1lBMklYRWFpRTZ3VWUtUDFRR1FYRw?oc=5\" target=\"_blank\">송영길 \"최민희의 강 같이 건너야\"…정청래 \"무자격자 나서\"(종합)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NR3cwUTA4YXBDcFQ0cmRqSFpRempwNkdKR2ZjUEVzXzNtMGsxUklzbW02eENOZnNGMEVpTGlYLVpwQUFMcjhIZFk1T1lBMklYRWFpRTZ3VWUtUDFRR1FYR9IBYEFVX3lxTE5NR3cwUTA4YXBDcFQ0cmRqSFpRempwNkdKR2ZjUEVzXzNtMGsxUklzbW02eENOZnNGMEVpTGlYLVpwQUFMcjhIZFk1T1lBMklYRWFpRTZ3VWUtUDFRR1FYRw?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 05:17:24 GMT",
+        "source": "연합뉴스",
+        "ageHours": 1.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "1e49b2342eb4f9ba8d0316d289d0ff31cfe86399016948ed0ecfccfbb6805909",
+        "targetId": "shin_jangsik",
+        "targetName": "신장식",
+        "targetTitle": "조국혁신당 원내대변인",
+        "title": "신장식 “조희대 탄핵 부당? 취재원 권위 앞세워 검증 소홀” - 미디어오늘",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1YSlZkS0YtYUVhRHB4Rm1tQzVadm5OOVRqVThLZjVsa1NQQXJ4eDh2M19DR3laa1YzeVE1ZE4xeldmWVl5eDVCZVlHRk1ROXNuMER1OGFwdDZ4UWNGc0V2bnpXTlg0SVFsenBhQ1pLczc?oc=5\" target=\"_blank\">신장식 “조희대 탄핵 부당? 취재원 권위 앞세워 검증 소홀”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">미디어오늘</font>",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YSlZkS0YtYUVhRHB4Rm1tQzVadm5OOVRqVThLZjVsa1NQQXJ4eDh2M19DR3laa1YzeVE1ZE4xeldmWVl5eDVCZVlHRk1ROXNuMER1OGFwdDZ4UWNGc0V2bnpXTlg0SVFsenBhQ1pLczc?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 06:00:30 GMT",
+        "source": "미디어오늘",
+        "ageHours": 0.3
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "4b6435621dc8c8721507030403ad9e97695bf612cbb6f7b1dcde6bde336d867e",
-    "title": "조국 “민주 하루빨리 성찰해야···내홍과 갈라치기로 내란 격퇴 연합 흩어져” - 주간경향",
+    "postId": "2c2446659868ed2d798b6610c6022a5a53f8429580b6facd22bfeb2a507504f8",
+    "title": "송영길, 최민희 징계 갈등에 \"같이 건너야\"…정청래는 반박 - 스페셜타임스",
     "bot": "jongsuk_pol_bot",
-    "runId": "47048083409",
-    "sentAt": "2026-12-03T06:11:20.422Z"
+    "runId": "47049349284",
+    "sentAt": "2026-12-03T06:21:17.685Z"
   }
 }

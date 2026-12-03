@@ -9335,3 +9335,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석, 정청래와 ‘서울의 밤’ 관람…“동지로서 그 겨울 다 이겨냈다” - 중앙일보
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석, 정청래와 ‘서울의 밤’ 관람…“동지로서 그 겨울 다 이겨냈다”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtQWh3YUg3SlVaWlJXMldyNlV0cGpLLUlaWWdRMlFzUERtOXlHNTBmR2xoYVdIaGRMVS1BaDlXRWR1N0x4dnhHZFJEV0tiY1BVaVN2SENn?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래, 송영길 두고 “거 참 말 많으시네. 입도 싸고…다언이 병” [자막뉴스] - 채널A
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 송영길 두고 “거 참 말 많으시네. 입도 싸고…다언이 병”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2UTNzMkVGSHFQdHJQd3RKWXdrXzZaWVZhZ2EtMFNRUUU4WmtCRF9wVFFvajByV05vVjV2TDZZY25GTHR3aklpVzBvb0dVX1FWWkYwNDFEMDdaTEFnMUHSAWNBVV95cUxNWUt4cktXRU8zTHFOMG9RU3NhclcyR2V6aV83ckhoQTRCdVFFTXhrN0hiVjBKNTl4UWFnNmc0M00yRms3Ul9vaWJyQXFBTDZUaU0xWDVpZnRfWDJfVXo4Sk4tUkk?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 송영길, 최민희 징계 갈등에 "같이 건너야"…정청래는 반박 - 스페셜타임스
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길, 최민희 징계 갈등에 "같이 건너야"…정청래는 반박
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMic0FVX3lxTE1ZdU5rRjlwZlV4ckIybVJ2OWJxUXcySWhla0tkTHdlXzF1ZW5PbHBJc2pFYzFfSDFydFZyZy1rQWtNdjJmNUtGSEF5UXNrTzN3S0cyd1JqVXBYUVBYekk4U1lvdHpRNzhfN1dVQkNiYTEzQUk?oc=5)
+
+---
+
