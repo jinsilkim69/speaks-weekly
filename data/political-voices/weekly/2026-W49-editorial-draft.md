@@ -8841,3 +8841,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 장동혁, 이재명 대통령에 "진짜 내란 벌이는 자는 누구인가" - 시사포커스
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 장동혁, 이재명 대통령에 "진짜 내란 벌이는 자는 누구인가"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE5oUHg5SFF2TkZNWmNEV1VjT2h1ZXU2NGdmN1hyNEFZaUJuVl9Fal93YVFaTHc4NWJLZGNONWZ4WEpGcFRCVGxTWFJqQ2I1cVAydy00alk0ZzV4dHFmY3YxTGIzTTZhWDFrZUZxTHpCaw?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길 “유시민, 거의 70인데 눈빛이 무서워…적개심과 분노가 이글” - 매일경제
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 “유시민, 거의 70인데 눈빛이 무서워…적개심과 분노가 이글”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aZTNybXQwLXFSOExmbVpVTXdTdXdVUmpKb2E5MW1NT3ZoV1ZEMzFMcEJKb2hGMTdUWFFuUnVGUlNNazk3ZGZPREluTkRBbUpBMGFfUGpR?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국 “지금 민주당 중심으론 연합 못해…혁신당이 중심될 것” - 서울경제
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국 “지금 민주당 중심으론 연합 못해…혁신당이 중심될 것”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzWHczNUtNamhuRlVBQnZta21MZWdhZkp3dW95cG82XzVEYTBweDFkUTk4d1MyQzNKc2NCWjVkWElnSnBfMzRGMVBOZHJBQ0liRmfSAVNBVV95cUxOT3FRR0hSTHNWeFlMOHlvNS1DLXp5WjBraVFQVDdwaXhFSzAzcm9lT1lNVm9kUGhVWGY3djc0SUFfTTZ2TXN3b294T01aVUZoblZiZw?oc=5)
+
+---
+
