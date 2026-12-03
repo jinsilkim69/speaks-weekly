@@ -8113,3 +8113,29 @@
 
 ---
 
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길 “정청래, 최민희의 강 건너야…징계 승복·자숙해야” - 에너지경제신문
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 “정청래, 최민희의 강 건너야…징계 승복·자숙해야”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yQW90QjQ3U2J4Y3F6YTFha0huNzJCdW80NXJPS3dVNXFiVzYxRjNHMU9BaE9wNEN6ZDBNR25PS3o0QnlibGRZLWtmdkxkR2ZzNXFtU1lZdEJ6V1U?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국, 계엄 2년 맞아 "내란 격퇴 연합 넘어 '민생·복지 대연합'으로 나아가야" - 뉴시스
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국, 계엄 2년 맞아 "내란 격퇴 연합 넘어 '민생·복지 대연합'으로 나아가야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9RRl9EakF0OGg0LV9XdFZublE4TkpYeXVhTFdDRmR5QUtmeXRnamctVVFBdTNNbFBMT1VvTHBHM0lKbm4wT3d2VWNkVHdoQzVpUmZyamtNVlRMNW8tSnpQd9IBeEFVX3lxTE5HMjdiMXdrNEtZTlZWRG1vNW0zMnhLdWdNSHRYQnJkZnBRU3ZXUVUtM21JQmZ0ZXFRdkQwRDlQWmpDNExwMndvMzZ1eTdvVTVUYl9tbk5tSTZQeFJFVmFHWWNkdG95bDRUVEpGXy1lUG1IWkUwMkhpNA?oc=5)
+
+---
+
