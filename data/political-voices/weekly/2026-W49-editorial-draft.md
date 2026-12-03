@@ -9998,3 +9998,29 @@
 
 ---
 
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길 "최민희의 강 건너야"… 정청래 "무자격자가 나서면 될 일도 안 돼" | - 대전일보
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 "최민희의 강 건너야"… 정청래 "무자격자가 나서면 될 일도 안 돼" |
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMic0FVX3lxTE9oSGhWSDFhWG05RnhoaTZLUk9FemRlbFEwUEVvQkt1WVpva09CTlN3dlFQWTRad1BpaHhyV1JWcFpyTlRTM21uZVd5OC1HaEMxVkl6VzhtQUl2dThDUVNkWlhaTWdmekpBNUFFVy04bVJSNGs?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump pardons boxing legend Joe Louis over tax issues - Al Jazeera
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump pardons boxing legend Joe Louis over tax issues
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMinwFBVV95cUxOcFF5VWlxLVNmaC1hMGNOcGVmWUJ0Q016SDNkVUdBRGNFTEk2R2ZkMkpRRG56ZlFRS2hNUGRjMFVxN0dGeW5Nd2p2R05ERDF2VU5WV1hPLWlpYkplRXl5TWVkemIxVTNOZktIUFJLNTROaWhvSnpUNHJlWXJZb1ExWFF3ODlNY2NKNFVwWFhrVTNpaTRCdnhES3VYbVdGVHfSAZ8BQVVfeXFMTnBReVVpcS1TZmgtYTBjTnBlZllCdENNekgzZFVHQURjRUxJNkdmZDJKUURuemZRUUtoTVBkYzBVcTdHRnluTXdqdkdOREQxdlVOVldYTy1paWJKZUV5eU1lZHpiMVUzTmZLSFBSSzU0Tmlob0p6VDRyZVlyWW9RMVhRdzg5TWNjSjRVcFhYa1UzaWk0QnZ4REt1WG1XRlR3?oc=5)
+
+---
+
