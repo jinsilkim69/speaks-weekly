@@ -8958,3 +8958,42 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국 “집권당 허약해 내란 세력이 李에 폭언하고 국민 기만” - 세계일보
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국 “집권당 허약해 내란 세력이 李에 폭언하고 국민 기만”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ScHZnUTZPaHUzMGRZMmdBQ0Nza3ZMU3V1M0FHZDhWWE4zalV5WjZydVRKMGpkQWhUVEhtNmlNekJBdk1SLXNIN1FzMWZmbERSWHYzQ9IBVEFVX3lxTE1ScHZnUTZPaHUzMGRZMmdBQ0Nza3ZMU3V1M0FHZDhWWE4zalV5WjZydVRKMGpkQWhUVEhtNmlNekJBdk1SLXNIN1FzMWZmbERSWHYzQw?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** '계엄은 내란' 여론 줄어드는데 … 국민의힘, '한동훈 복당파'만 또 사과 - 뉴데일리
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '계엄은 내란' 여론 줄어드는데 … 국민의힘, '한동훈 복당파'만 또 사과
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMigAFBVV95cUxQVnFfQVlsalNGam5qclF0YUo3Z2dwZWFoSFl0cFFuam8tanFQVVhIT196NllPLXo2aWp4VFppOUR0aFIzalNXSFRCZXFiSjdRYnF6czdaOFY0UXphaDdwZUJ4b0Z6a2hHTXJfYzVqdDR0bUJOTTFOZWhxRndwV29wZdIBgAFBVV95cUxQVnFfQVlsalNGam5qclF0YUo3Z2dwZWFoSFl0cFFuam8tanFQVVhIT196NllPLXo2aWp4VFppOUR0aFIzalNXSFRCZXFiSjdRYnF6czdaOFY0UXphaDdwZUJ4b0Z6a2hHTXJfYzVqdDR0bUJOTTFOZWhxRndwV29wZQ?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길 "최민희의 강 같이 건너야…승복·자숙하는 모습 보여야" - 연합뉴스
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 "최민희의 강 같이 건너야…승복·자숙하는 모습 보여야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DSVc1bEM1aW1mTTNsZzRNU1NJRnE0Tk81OXFiZDIyMmVHRzM1WEYyRWV3VEdPTU83dVFzNkpud0U3N1hCMDJTcjNkV0ZLbHV1YVdwU3dIRlZmX2FJVC1yddIBYEFVX3lxTE9DSVc1bEM1aW1mTTNsZzRNU1NJRnE0Tk81OXFiZDIyMmVHRzM1WEYyRWV3VEdPTU83dVFzNkpud0U3N1hCMDJTcjNkV0ZLbHV1YVdwU3dIRlZmX2FJVC1ydQ?oc=5)
+
+---
+
