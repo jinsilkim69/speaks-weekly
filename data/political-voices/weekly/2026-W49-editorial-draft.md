@@ -11142,3 +11142,29 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump again stands behind Hegseth, slams 'false' report he's looking to replace him - WJLA
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump again stands behind Hegseth, slams 'false' report he's looking to replace him
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMkFucGVwSE5zVjFNX1I2T2pxM041QjJXVXd5X0F3bERHb0pUS2d0dExJRzdFTGNpOE13RUgyLWFaMTRjN1hjUXhuVG5ISW5Tdm1rUlYzemF3akZPVEh2Q2FobnRoTndOYjZyOEc1WTBCQ2RiNEczS09GVEpIZ1BWamlBTlQxRThpTFRaQ2FZVlhWQmM2Y2RXWnFQdVVXSE9iYU9leU1ueEhQQXlZUGg2NjgtNGFKVHBqczJoSXpyZFRYSGwweVhxT1I5NWdkbUluX2hNeEFiUlNlNHZrNkViT0pDbnR2STZjRERz?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump again stands behind Hegseth, slams 'false' report he's looking to replace him - KABB
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump again stands behind Hegseth, slams 'false' report he's looking to replace him
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMigAJBVV95cUxOT29lRmJVNlZHYmZRdDJTcUtfVFNaZktWX291dEF2UkRBSFE0V0NSbGRXeVM4TEVSdkxYRzlEeThkaUZQZldHb0tEWDFJeDFxbE5uNF94TGVQR09uZ3FBZDd0eFdTMEtldzFuY0o4VU9seEZWUzF3LTR3MG5hbTdfNVVCc25acUEwNmhTQWdQb1Qzay1GbjJjTm1nMGlXc1o1WkI4V1JodWhvd25sWDg2RXpDejBDamtndUo1dG95SWd2X19YNVJmVHptUDN3TG5Ua2oyblFhdVltVTAtWG81SWFBR0dUQnN0NGMyRHl2eTJyU0RuWlBpamNyMTZJbmVC?oc=5)
+
+---
+
