@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T05:51:19.245Z",
+  "lastCheckedAt": "2026-12-03T06:01:14.352Z",
   "seenPostIds": {
-    "5431dd91b7681539005d086643c7b27ac7dc545c5ba3144160b57ee7d76be07f": {
-      "seenAt": "2026-11-30T12:41:19.858Z",
-      "title": "Opinion | What’s in a name? Trump wants everyone to stop calling AI artificial intelligence - Poynter",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "9e5eab3d967e9c2ee9cdc5094600a78f9479d975a58cbd83d1eefa8279afcd82": {
-      "seenAt": "2026-11-30T13:01:18.700Z",
-      "title": "최민희 \"징계 당일 정청래와 술 한잔… 김민석, 더 큰 징계 받아야\" - 조선일보",
-      "targetName": "정청래"
-    },
-    "012b3943950380e3425201b1d9c12c9aee1fd29460d60b87bbecc96b7b5c5d0f": {
-      "seenAt": "2026-11-30T13:11:22.864Z",
-      "title": "최민희 중징계에 친청계 반발…김민석 징계론 제기 - 더시사법률",
-      "targetName": "김민석"
-    },
     "92adc7c760c084c3703510d0bdf0d45b22dc3b006dc417581b7db620891c2317": {
       "seenAt": "2026-11-30T13:11:23.510Z",
       "title": "조국혁신당 전북도당, \"선거법 의혹, 일부 송치로 끝낼 일 아냐\" - 부안독립신문",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-03T05:51:22.741Z",
       "title": "기자간담회 참석하는 무소속 한동훈 의원 - 데일리안",
       "targetName": "한동훈"
+    },
+    "88e382c7b8fc79f13d84283b6518ad987a74a5e3df70b4575a0db4f84653abe6": {
+      "seenAt": "2026-12-03T06:01:15.619Z",
+      "title": "\"김민석은 되고 나는 안 되나\"…조용우, 민주당 징계에 '재심 청구' - 노컷뉴스",
+      "targetName": "김민석"
+    },
+    "8edbaee609f1c1defeed6adfece4838a31ea224014789fdcab76834108a803a4": {
+      "seenAt": "2026-12-03T06:01:16.347Z",
+      "title": "李대통령, 7일 김민석·정청래 등 與4선들과 靑만찬…통합 - 연합뉴스",
+      "targetName": "정청래"
+    },
+    "04334dd6aa9248d09b37f728c9fe26bc3ffbafd71eb164dd941c19cb665fe281": {
+      "seenAt": "2026-12-03T06:01:17.165Z",
+      "title": "송영길 \"정청래, '최민희의 강' 건너야\"…鄭 \"거 참 말 많네\"(종합) - 뉴스1",
+      "targetName": "정청래"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "88e382c7b8fc79f13d84283b6518ad987a74a5e3df70b4575a0db4f84653abe6",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "\"김민석은 되고 나는 안 되나\"…조용우, 민주당 징계에 '재심 청구' - 노컷뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVNU03RDVtMVY4Vl9VdlRNdHpydERIYjdFbFpGR3dnWjd6RDNybUlXQTBxTDJabllqM2xNMVRmSDY3OTV2cXppX0pyZXljWnMtX3c?oc=5\" target=\"_blank\">\"김민석은 되고 나는 안 되나\"…조용우, 민주당 징계에 '재심 청구'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">노컷뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVNU03RDVtMVY4Vl9VdlRNdHpydERIYjdFbFpGR3dnWjd6RDNybUlXQTBxTDJabllqM2xNMVRmSDY3OTV2cXppX0pyZXljWnMtX3c?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 05:13:45 GMT",
-        "source": "노컷뉴스",
-        "ageHours": 0.5
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "8edbaee609f1c1defeed6adfece4838a31ea224014789fdcab76834108a803a4",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "李대통령, 7일 김민석·정청래 등 與4선들과 靑만찬…통합 - 연합뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE91UVJjZTRqYUZsNVZqSjNnbTQxcy1UdjAwdkQ5VTczNEFmUU14TjMyOUt5LURKcGZSbXNkcjZscENFVW5WZ0huUTJiVEZueWhtZV9LMkUxbzhfc2fSAWBBVV95cUxQVUhsbno0VnJVeDBFd1QxWTVqbEFYd2pXblBfM1hWajQteXdHX1JPMC1tSVRIQWNKR29CMU1sOFR3a2FZR2JKRXB3b1hCSnhFRmhCMmFqR29ZWVFQOFQzNTY?oc=5\" target=\"_blank\">李대통령, 7일 김민석·정청래 등 與4선들과 靑만찬…통합</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91UVJjZTRqYUZsNVZqSjNnbTQxcy1UdjAwdkQ5VTczNEFmUU14TjMyOUt5LURKcGZSbXNkcjZscENFVW5WZ0huUTJiVEZueWhtZV9LMkUxbzhfc2fSAWBBVV95cUxQVUhsbno0VnJVeDBFd1QxWTVqbEFYd2pXblBfM1hWajQteXdHX1JPMC1tSVRIQWNKR29CMU1sOFR3a2FZR2JKRXB3b1hCSnhFRmhCMmFqR29ZWVFQOFQzNTY?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 02:01:33 GMT",
-        "source": "연합뉴스",
-        "ageHours": 3.7
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "04334dd6aa9248d09b37f728c9fe26bc3ffbafd71eb164dd941c19cb665fe281",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "송영길 \"정청래, '최민희의 강' 건너야\"…鄭 \"거 참 말 많네\"(종합) - 뉴스1",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fVTJUZ3luQ1hYdGJZSnhsdTJ1NU1PS0hzcms2ekh4aUNEeUpLbkxWa2dpcURJbmpIdlpRdG56Tzh1UGQ0VVhFVUNqb1pEanplQ1lSUlZuV2ZxZw?oc=5\" target=\"_blank\">송영길 \"정청래, '최민희의 강' 건너야\"…鄭 \"거 참 말 많네\"(종합)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스1</font>",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fVTJUZ3luQ1hYdGJZSnhsdTJ1NU1PS0hzcms2ekh4aUNEeUpLbkxWa2dpcURJbmpIdlpRdG56Tzh1UGQ0VVhFVUNqb1pEanplQ1lSUlZuV2ZxZw?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 05:26:51 GMT",
-        "source": "뉴스1",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "98f78b9a59564fbb6cd72c482c33fa1991138631864e031e22f9f95cfe481631",
@@ -2677,13 +2629,29 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "864c156aaabe1ba6c7cf569d791d9865e3ea87cfae2c69c9f1e8575df666dbad",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "장동혁, 이재명 대통령·민주당 향해 강한 비판 - 스페셜타임스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBhM20yUE9HaEpnZjdfbWcwX2pNaWpQa2dIV21DclBqS090Y2Q3QjV4SUNSOTFfemNhYWVZYUpDWUpkeTlnaWdab1BBVVFFNjRfYW92dzNsVkUwdi1VdnIxRWd1VDlpSDBKdmVpcmZzLUNNZw?oc=5\" target=\"_blank\">장동혁, 이재명 대통령·민주당 향해 강한 비판</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">스페셜타임스</font>",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhM20yUE9HaEpnZjdfbWcwX2pNaWpQa2dIV21DclBqS090Y2Q3QjV4SUNSOTFfemNhYWVZYUpDWUpkeTlnaWdab1BBVVFFNjRfYW92dzNsVkUwdi1VdnIxRWd1VDlpSDBKdmVpcmZzLUNNZw?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 05:48:50 GMT",
+        "source": "스페셜타임스",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "4d44e806b99e98034dcf86786dfcb1efd70a1d384fef1fe7afd59a4467f118d4",
-    "title": "기자간담회 참석하는 무소속 한동훈 의원 - 데일리안",
+    "postId": "04334dd6aa9248d09b37f728c9fe26bc3ffbafd71eb164dd941c19cb665fe281",
+    "title": "송영길 \"정청래, '최민희의 강' 건너야\"…鄭 \"거 참 말 많네\"(종합) - 뉴스1",
     "bot": "jongsuk_pol_bot",
-    "runId": "47045584705",
-    "sentAt": "2026-12-03T05:51:22.386Z"
+    "runId": "47046824289",
+    "sentAt": "2026-12-03T06:01:16.705Z"
   }
 }

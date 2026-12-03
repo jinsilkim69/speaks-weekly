@@ -9257,3 +9257,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** "김민석은 되고 나는 안 되나"…조용우, 민주당 징계에 '재심 청구' - 노컷뉴스
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] "김민석은 되고 나는 안 되나"…조용우, 민주당 징계에 '재심 청구'
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVNU03RDVtMVY4Vl9VdlRNdHpydERIYjdFbFpGR3dnWjd6RDNybUlXQTBxTDJabllqM2xNMVRmSDY3OTV2cXppX0pyZXljWnMtX3c?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 李대통령, 7일 김민석·정청래 등 與4선들과 靑만찬…통합 - 연합뉴스
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 李대통령, 7일 김민석·정청래 등 與4선들과 靑만찬…통합
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE91UVJjZTRqYUZsNVZqSjNnbTQxcy1UdjAwdkQ5VTczNEFmUU14TjMyOUt5LURKcGZSbXNkcjZscENFVW5WZ0huUTJiVEZueWhtZV9LMkUxbzhfc2fSAWBBVV95cUxQVUhsbno0VnJVeDBFd1QxWTVqbEFYd2pXblBfM1hWajQteXdHX1JPMC1tSVRIQWNKR29CMU1sOFR3a2FZR2JKRXB3b1hCSnhFRmhCMmFqR29ZWVFQOFQzNTY?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 송영길 "정청래, '최민희의 강' 건너야"…鄭 "거 참 말 많네"(종합) - 뉴스1
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 "정청래, '최민희의 강' 건너야"…鄭 "거 참 말 많네"(종합)
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fVTJUZ3luQ1hYdGJZSnhsdTJ1NU1PS0hzcms2ekh4aUNEeUpLbkxWa2dpcURJbmpIdlpRdG56Tzh1UGQ0VVhFVUNqb1pEanplQ1lSUlZuV2ZxZw?oc=5)
+
+---
+
