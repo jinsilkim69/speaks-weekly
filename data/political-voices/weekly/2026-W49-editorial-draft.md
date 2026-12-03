@@ -8802,3 +8802,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 송영길 "정청래, '최민희의 강' 건너야" … 친청계, 김민석 책임론 미묘한 '온도차' - 뉴데일리
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 "정청래, '최민희의 강' 건너야" … 친청계, 김민석 책임론 미묘한 '온도차'
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMie0FVX3lxTE9XdUtQbGlMWVYxWm1jUDRNQm9aNGFvaHI0NExCaDloLUR3aXYtSFZLYTdNR0lVMzBseDNEWjlNRGM4Vm5scEJ1b29xRnpKeFdSd05WSlNFVHoxV2Vzd0VPNDluc004azZmajNBQnBEZDdTRllpTDE3VUtPZ9IBgAFBVV95cUxQcnJBaGE2NW44QUJvX3IyZUZiSUNBdlh5M0ZqY0YxdzF0SlRfenV6YTVKTjlzaEJKczhqeUhENGFRU19VY25GUkRvdUpFR25sNmlNVDFYbUFGemdYb2pKLXB4TW1ERlhWVzRGeVBxQ2xOZ3lOb3dlejJuNTRSZDBtVA?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 "사법부, 비상계엄 때 발언했어야..굉장히 부끄럽다" - MBC 뉴스
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "사법부, 비상계엄 때 발언했어야..굉장히 부끄럽다"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTE1DUDN1cldvaUtBYkltMGRpa0ZhOU5HNXBuR193R0ZOVHNQWDJRWG1aWDhqVVI0V3B4cmx2MEN5M0ZocEhZMjBCMmlIZlI4NVR0Qld4T21DRmhscXpOLU1POFFTQ0V2TXhmaFZVb2M5R1JaLTZFTFRELdIBeEFVX3lxTE1naktxRGl2YmRFUlRjVGJZbFlUQzktUk41WTRGQkc1eUJNNnR4V1pWdmlrVE8wOWl4UzdYQnJIZDJfeTNQYW5LN09oUDgtcGMwZ240cHlQZVN0UUpvQnFtSzJ3T1hXckZqME5JbUVmcEhOcHF3cnZoTQ?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 이 대통령, 7일 김민석·정청래 등 민주당 4선 초청 만찬 - KBS 뉴스
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이 대통령, 7일 김민석·정청래 등 민주당 4선 초청 만찬
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZTjJfbEpwLV9HaWJnSzU2MkNJbFV2anB1V251bHpmQnNLd002aXM2Q0h3cUMyTWlOdk1GQkJybTg4SGJOX0xlWTlxMm1HR2RKTWpuTmRaM014TGc?oc=5)
+
+---
+
