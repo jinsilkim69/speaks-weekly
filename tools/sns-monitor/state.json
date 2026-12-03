@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T10:11:15.421Z",
+  "lastCheckedAt": "2026-12-03T10:21:16.431Z",
   "seenPostIds": {
-    "20da086940b820d1c5c355f2df3b3493d48f05fc4b197a64f1c46eb234f8ac80": {
-      "seenAt": "2026-12-01T06:11:25.260Z",
-      "title": "이준석 \"모두의 AI, 정치·사회 질문에 '가드레일' 안돼...답변 제한 최소화해야\" - 뉴스핌",
-      "targetName": "이준석"
-    },
-    "2660c1f337006178332c31a5531c7f9e3d312f32b5f7b2d162c00661e41f8ad9": {
-      "seenAt": "2026-12-01T06:21:19.061Z",
-      "title": "제명 10개월만에 법적 대응 나선 한동훈…재징계 공언한 장동혁 - 머니투데이",
-      "targetName": "한동훈"
-    },
-    "eb6a393c8fd31449c142b8d57bf89cb21e2bef2522d0a3434a59dd51ce39476a": {
-      "seenAt": "2026-12-01T06:21:19.751Z",
-      "title": "한동훈, 장동혁에 선전포고...10개월 만에 막 오른 ‘당권 본게임’ - 투데이신문",
-      "targetName": "한동훈"
-    },
     "52e545ca1b93b2dfb9901134bc498cf58ef717838f75b48a76a58d5e8f4afe76": {
       "seenAt": "2026-12-01T06:21:20.455Z",
       "title": "[KBS 열린토론] 강전애 “한동훈 가처분? 인용될 가능성 적어” - KBS 뉴스",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-03T10:11:18.068Z",
       "title": "김민석 \"이리로 오세요\"·정청래 \"뒤가 잘 보여\"…어색한 기류 - 연합뉴스TV",
       "targetName": "김민석"
+    },
+    "0612af7f5b8aacd74d89488ebc451a196df237315dae556d3af6e0f1db8d1441": {
+      "seenAt": "2026-12-03T10:21:17.827Z",
+      "title": "김민석 “이리 오라” 제안에도 정청래는 뒷뒷줄 앉았다 - 중앙일보",
+      "targetName": "정청래"
+    },
+    "b77c991409b925521397b7dcd85c44854edf6e3ad0dddd51f1ffdd877ef6a764": {
+      "seenAt": "2026-12-03T10:21:18.641Z",
+      "title": "정청래, ‘최민희의 강 건너라’는 송영길에 “거 참 말 많네” - 매일경제",
+      "targetName": "정청래"
+    },
+    "063f4fd40c0ed65ba4379867e7a95299577d8f4f14435cbe28fdece0b375e38b": {
+      "seenAt": "2026-12-03T10:21:19.468Z",
+      "title": "송영길 “최민희의 강 건너야”…정청래 “입 싸고 말 많다, 쯧쯧” - 시사저널",
+      "targetName": "정청래"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "0612af7f5b8aacd74d89488ebc451a196df237315dae556d3af6e0f1db8d1441",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "김민석 “이리 오라” 제안에도 정청래는 뒷뒷줄 앉았다 - 중앙일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wR0Ryc1hkcVdvTjVPUFJqOFRBLXVoakdMdGxoQVc3aFhnREliaXpXeGgwZ013aXJnSk0yRlpSMUhKcktiQjFTOXBZR3dBV3ZnajN0R2R3?oc=5\" target=\"_blank\">김민석 “이리 오라” 제안에도 정청래는 뒷뒷줄 앉았다</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중앙일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wR0Ryc1hkcVdvTjVPUFJqOFRBLXVoakdMdGxoQVc3aFhnREliaXpXeGgwZ013aXJnSk0yRlpSMUhKcktiQjFTOXBZR3dBV3ZnajN0R2R3?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 07:50:34 GMT",
-        "source": "중앙일보",
-        "ageHours": 1.3
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "b77c991409b925521397b7dcd85c44854edf6e3ad0dddd51f1ffdd877ef6a764",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "정청래, ‘최민희의 강 건너라’는 송영길에 “거 참 말 많네” - 매일경제",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiRkFVX3lxTE9UMms0cmczaGFpOHRSSThkR0NSdEd0TmI1MnpydWhxdUdRSmprWnBjbHdQN3lRQkdydlFmQnpoakE3Z0VZZEE?oc=5\" target=\"_blank\">정청래, ‘최민희의 강 건너라’는 송영길에 “거 참 말 많네”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일경제</font>",
-        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9UMms0cmczaGFpOHRSSThkR0NSdEd0TmI1MnpydWhxdUdRSmprWnBjbHdQN3lRQkdydlFmQnpoakE3Z0VZZEE?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 07:42:11 GMT",
-        "source": "매일경제",
-        "ageHours": 1.5
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "063f4fd40c0ed65ba4379867e7a95299577d8f4f14435cbe28fdece0b375e38b",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "송영길 “최민희의 강 건너야”…정청래 “입 싸고 말 많다, 쯧쯧” - 시사저널",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFA4cDhDS3lmQ0RVQkJDQlVFMEhxQS1VNFRKOWVMS1hibm1JWHpCOG8xdjB0Uk5leXB0VDQtODdENGY0X3pmeElBbzdVT0RZc0tRTFBKdVZBb0M4Q2kyYVJSUy14el9NbFFvNjd3SkRoY9IBc0FVX3lxTE9HRVNmeXVqYTIzckxaUTBPR181aXplZVVTbzlCV0F0bGI0bXg0b2pMMzh2aTNBNHlacGZPVmdkQXBWdWQtWU13ZXdwQkdyS1FfUFdFN3k3VUdXcndDQzRUY01Udm9mY3lMYUszdXI2bVpuNnc?oc=5\" target=\"_blank\">송영길 “최민희의 강 건너야”…정청래 “입 싸고 말 많다, 쯧쯧”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">시사저널</font>",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4cDhDS3lmQ0RVQkJDQlVFMEhxQS1VNFRKOWVMS1hibm1JWHpCOG8xdjB0Uk5leXB0VDQtODdENGY0X3pmeElBbzdVT0RZc0tRTFBKdVZBb0M4Q2kyYVJSUy14el9NbFFvNjd3SkRoY9IBc0FVX3lxTE9HRVNmeXVqYTIzckxaUTBPR181aXplZVVTbzlCV0F0bGI0bXg0b2pMMzh2aTNBNHlacGZPVmdkQXBWdWQtWU13ZXdwQkdyS1FfUFdFN3k3VUdXcndDQzRUY01Udm9mY3lMYUszdXI2bVpuNnc?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 08:32:12 GMT",
-        "source": "시사저널",
-        "ageHours": 0.7
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "9f3494835d8191d70994d00117b346df99a8742462af84ec558ca1d685f1aa80",
@@ -2794,10 +2746,10 @@
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "2c583968697647f380a06b78c58ff7e064f002564897951036ecacd69f5874b4",
-    "title": "김민석 \"이리로 오세요\"·정청래 \"뒤가 잘 보여\"…어색한 기류 - 연합뉴스TV",
+    "postId": "063f4fd40c0ed65ba4379867e7a95299577d8f4f14435cbe28fdece0b375e38b",
+    "title": "송영길 “최민희의 강 건너야”…정청래 “입 싸고 말 많다, 쯧쯧” - 시사저널",
     "bot": "jongsuk_pol_bot",
-    "runId": "47083475105",
-    "sentAt": "2026-12-03T10:11:17.720Z"
+    "runId": "47085146529",
+    "sentAt": "2026-12-03T10:21:19.018Z"
   }
 }

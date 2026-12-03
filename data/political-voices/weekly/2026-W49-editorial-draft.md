@@ -10258,3 +10258,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 김민석 “이리 오라” 제안에도 정청래는 뒷뒷줄 앉았다 - 중앙일보
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 “이리 오라” 제안에도 정청래는 뒷뒷줄 앉았다
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wR0Ryc1hkcVdvTjVPUFJqOFRBLXVoakdMdGxoQVc3aFhnREliaXpXeGgwZ013aXJnSk0yRlpSMUhKcktiQjFTOXBZR3dBV3ZnajN0R2R3?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래, ‘최민희의 강 건너라’는 송영길에 “거 참 말 많네” - 매일경제
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, ‘최민희의 강 건너라’는 송영길에 “거 참 말 많네”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9UMms0cmczaGFpOHRSSThkR0NSdEd0TmI1MnpydWhxdUdRSmprWnBjbHdQN3lRQkdydlFmQnpoakE3Z0VZZEE?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 송영길 “최민희의 강 건너야”…정청래 “입 싸고 말 많다, 쯧쯧” - 시사저널
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 “최민희의 강 건너야”…정청래 “입 싸고 말 많다, 쯧쯧”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTFA4cDhDS3lmQ0RVQkJDQlVFMEhxQS1VNFRKOWVMS1hibm1JWHpCOG8xdjB0Uk5leXB0VDQtODdENGY0X3pmeElBbzdVT0RZc0tRTFBKdVZBb0M4Q2kyYVJSUy14el9NbFFvNjd3SkRoY9IBc0FVX3lxTE9HRVNmeXVqYTIzckxaUTBPR181aXplZVVTbzlCV0F0bGI0bXg0b2pMMzh2aTNBNHlacGZPVmdkQXBWdWQtWU13ZXdwQkdyS1FfUFdFN3k3VUdXcndDQzRUY01Udm9mY3lMYUszdXI2bVpuNnc?oc=5)
+
+---
+
