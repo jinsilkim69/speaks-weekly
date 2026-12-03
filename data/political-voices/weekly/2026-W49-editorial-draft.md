@@ -10752,3 +10752,29 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래, 김민석 저격…"최민희 당원정지 2년이면 '반분신'은 20년" - 뉴시스
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 김민석 저격…"최민희 당원정지 2년이면 '반분신'은 20년"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KMjZPcFVRRFFwb3JfM1RPbVdJMW42WjRsVE1mbGQ3UkZVTlgwRDEzM0tEdHNkdWFwN0F1UFV3LWg1YVlnaWtFMnJhTk9yY252My0wVVM3TTdTaWhXNXB4WtIBeEFVX3lxTE9HUFpPN0xrN1RjRG1FX1N4UE5YQzVyZU5XWk1wRnhUZmpZYU5Sa3k2cjFBYllEQmtyY2VaYUh3THJ0OG9uSENkbVprSERUbjJZRzlCQWJkN1FpQWxXaGFJU2RybC1MbWg1bUYtQTk3UmVVanhpZWNYUA?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** President Trump Pardons Boxing Legend Joe Louis - WGY
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] President Trump Pardons Boxing Legend Joe Louis
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMilAFBVV95cUxOVlkzcmkxeURaNkhFOVB6RGJpNE5EQTlLV1FPSGxvbzNuRk5WdWkwb3RPQ0hjcWJETGJBVmFMYmV3RVZ6eGgySFpKTUwzSzhQMnJSZnl0VEEwWHg3MnBMb1VjdF9fYjJHb3ZPYlFQNEkxODhKLVNNU3ZPcUNBZmdiUVJPUS1hYWhUcDhrYTFFSUQzeEd3?oc=5)
+
+---
+

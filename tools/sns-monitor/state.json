@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T12:41:25.509Z",
+  "lastCheckedAt": "2026-12-03T12:51:14.907Z",
   "seenPostIds": {
-    "6d1ca7ce727905fc865bd047bc08a9ca6dc0bb80ba21cbaaaf3f4d1ecace643a": {
-      "seenAt": "2026-12-01T08:21:17.487Z",
-      "title": "이준석 “정치서 입 닫는 AI, 중국으로 충분…눈치 볼 이유 없다” - 헤럴드경제",
-      "targetName": "이준석"
-    },
-    "8797c6814df5f16a4283ac60ed573afedb1c2449d369e8c0f19e764e19e64ee2": {
-      "seenAt": "2026-12-01T08:31:24.471Z",
-      "title": "[단독] “‘조국 지지’ 이호철 전 민정수석 징계 부결” - 부산일보",
-      "targetName": "조국"
-    },
-    "95e858366b59808928378515b5af5de80bd2de92ab285ed5b258760039496931": {
-      "seenAt": "2026-12-01T08:31:25.116Z",
-      "title": "국힘 원외 당협위원장 \"한동훈 복당, 배신의 정치 되풀이\" - 노컷뉴스",
-      "targetName": "한동훈"
-    },
     "b247e7cd871462051d60e8b2fd16efd0798ed072c581b44c22659d779f3f4891": {
       "seenAt": "2026-12-01T08:31:25.764Z",
       "title": "\"화해...?\" 질문에 급 손 맞잡은 정성호-정청래 #shorts - 오마이TV - OhmyNews",
@@ -2515,14 +2500,24 @@
       "seenAt": "2026-12-03T12:41:28.789Z",
       "title": "Two Uzbek gazebos in a D.C. park have Trump opponents calling foul - The Washington Post",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "52eb574e09d5de9cb0fc9e52580afd0b62df095388658af0c857661fa63d532b": {
+      "seenAt": "2026-12-03T12:51:16.132Z",
+      "title": "정청래, 김민석 저격…\"최민희 당원정지 2년이면 '반분신'은 20년\" - 뉴시스",
+      "targetName": "김민석"
+    },
+    "4bf18c5b175ef5588f159df8c75260b2835e271219864dc0dae19e18faa90418": {
+      "seenAt": "2026-12-03T12:51:16.814Z",
+      "title": "President Trump Pardons Boxing Legend Joe Louis - WGY",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "371dbfe9180674f15b5ad39cc13e8cd7ca151e80241c1d0b349e389fdc3dd868",
-    "title": "Two Uzbek gazebos in a D.C. park have Trump opponents calling foul - The Washington Post",
+    "postId": "4bf18c5b175ef5588f159df8c75260b2835e271219864dc0dae19e18faa90418",
+    "title": "President Trump Pardons Boxing Legend Joe Louis - WGY",
     "bot": "jongsuk_pol_bot",
-    "runId": "47108023629",
-    "sentAt": "2026-12-03T12:41:28.373Z"
+    "runId": "47109663669",
+    "sentAt": "2026-12-03T12:51:16.487Z"
   }
 }
