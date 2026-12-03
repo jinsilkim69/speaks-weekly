@@ -8568,3 +8568,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 이재명 대통령, 7일 김민석·정청래 등 민주당 4선 중진 청와대 만찬 - 굿모닝충청
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령, 7일 김민석·정청래 등 민주당 4선 중진 청와대 만찬
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMickFVX3lxTE9IY2dwWXgyS2JLYnhRY2U4S200dm85czR5cS1xVkFTdTdvbTBjVkw4OWxHUGNLYl9OOGtQM1ctWk9UYWMzVmlCS0Z6TmtCTXlmUVhITl9xeWd4YnFFUGNFeWNkRUY1RDRSME0tSnhjTjRTdw?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 李, 김민석·정청래 등 4선 의원 7일 만찬…당 내분 수습 나서나 - 미주중앙일보
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 李, 김민석·정청래 등 4선 의원 7일 만찬…당 내분 수습 나서나
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYkFVX3lxTE01MmI3eU1iYTc1RHAtMHpwejJTVWNIYkhZdzNYZGxsanRJZ2d5SnRhZWNNSTFkTlgwYlF2b2VwTXVKcTJ6UEZ5ZHI3UW5YVy1iY2hEQ3NrUGF1M1ZLZ1d2OUdn?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 李, 김민석·정청래 등 4선 의원 7일 만찬…당 내분 수습 나서나 - 중앙일보
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 李, 김민석·정청래 등 4선 의원 7일 만찬…당 내분 수습 나서나
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fZjNlWGYzV1dobVNGN1dMWHNDeUFhUS1XMnpNMU1BdlZvRXFNSkR1UTdJbVc0YVQzUVRmVFYyLW9fX3RfRnU1emxpOFkzNXJBcUZyUGNB?oc=5)
+
+---
+
