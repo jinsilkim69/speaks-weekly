@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T13:51:15.796Z",
+  "lastCheckedAt": "2026-12-03T14:01:26.288Z",
   "seenPostIds": {
-    "b9964de54de7ea5d4d72c4a6629dcec631ff39cf9084cddd1c5662de8e485fca": {
-      "seenAt": "2026-12-01T09:21:15.518Z",
-      "title": "\"최민희 중징계 '부당'\"…정청래, 또 '김민석 직격' - 뉴스토마토",
-      "targetName": "정청래"
-    },
-    "217c3e485de97db0a29b836836326a537f71daa82597a68ca64b32eb990b3f6d": {
-      "seenAt": "2026-12-01T09:21:16.215Z",
-      "title": "이재명 대통령 부부, 2026년 기부·나눔 초청 행사 - 한국미디어뉴스",
-      "targetName": "이재명"
-    },
     "f30407ee65c8164bb4c3b0d853edd8aba4c6bd1cca37ac69ee57c14e9d3be581": {
       "seenAt": "2026-12-01T09:21:16.956Z",
       "title": "정청래 \"최민희 징계 부당, 당대표 징계도 공정하게 처리돼야\" - OhmyNews",
@@ -2510,14 +2500,46 @@
       "seenAt": "2026-12-03T13:51:17.932Z",
       "title": "김민석 옆자리 거절한 정청래…당내선 “미래 논할 시간에 정쟁” - 한겨레",
       "targetName": "정청래"
+    },
+    "8551c43748e670f35892baf10b382e81339405f7ce94119970b17cfa3796b78c": {
+      "seenAt": "2026-12-03T14:01:27.966Z",
+      "title": "[김종석의 왜]김민석 “이리로 오라”…정청래, 끝내 ‘거절’ - 채널A",
+      "targetName": "김민석"
+    },
+    "e4d6a3870b85b8436017e6dc30d4dba632ffc06820cc2d0dbc0e979442cf3794": {
+      "seenAt": "2026-12-03T14:01:28.631Z",
+      "title": "조국에 뼈 묻은 세계적 육종학자 ‘우장춘’…농업 자립 싹 틔우다 - 농민신문",
+      "targetName": "조국"
+    },
+    "d1636c79ecb82b3590573c7088152acf2ebaacdd0206652a54144c71ae939f7c": {
+      "seenAt": "2026-12-03T14:01:29.291Z",
+      "title": "Trump denies report he is asking allies about Hegseth replacement - The Hill",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "ac529afe46997ee735e7c3ee7166886c223e4ae226cc5bb09da14ccde60c9378",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump Denies Report On Replacing Pete Hegseth - iHeart",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNQzQzemRkbEdLUnA0cE80VGdvNGlhUmlDTUpya0tYMDZnYkN5dW5kWDJST3FhRzBSZGdUa3U3VmNEQTNBQ0FCN09TMVhiUzR1cjE0WERrd1I0YjlLdV9TNUFWU3BrVFNoM094UGNDbWNYU0xtZXJtVlFLUExuSUVlUzEzVEc1TXg5R0VHck1vSEs0QdIBmgFBVV95cUxPZGl6NEtaeGNmbldZeE55aXQwVXdqS19sRllDRTlGWWViLWlzaDdSbVVycXN1WlB3NEozYTl4V2lEMlViNHJzOHkxdjZBcFhXR1BzdkNQLWs5eGZiUTdJdnNiS3VKLWhiQnBLc0l5UUVJa1pxUzRUZkpIMkhtV0ROWk5VMURCSG0xQ3B3WkJjcHBkMVdEaUcwUWp3?oc=5\" target=\"_blank\">Trump Denies Report On Replacing Pete Hegseth</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">iHeart</font>",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQzQzemRkbEdLUnA0cE80VGdvNGlhUmlDTUpya0tYMDZnYkN5dW5kWDJST3FhRzBSZGdUa3U3VmNEQTNBQ0FCN09TMVhiUzR1cjE0WERrd1I0YjlLdV9TNUFWU3BrVFNoM094UGNDbWNYU0xtZXJtVlFLUExuSUVlUzEzVEc1TXg5R0VHck1vSEs0QdIBmgFBVV95cUxPZGl6NEtaeGNmbldZeE55aXQwVXdqS19sRllDRTlGWWViLWlzaDdSbVVycXN1WlB3NEozYTl4V2lEMlViNHJzOHkxdjZBcFhXR1BzdkNQLWs5eGZiUTdJdnNiS3VKLWhiQnBLc0l5UUVJa1pxUzRUZkpIMkhtV0ROWk5VMURCSG0xQ3B3WkJjcHBkMVdEaUcwUWp3?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 13:55:16 GMT",
+        "source": "iHeart",
+        "ageHours": 0.1
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "f11c09150088df2b0029c13f960311889ab6de37abb3b5f590e824cc6bca3979",
-    "title": "김민석 옆자리 거절한 정청래…당내선 “미래 논할 시간에 정쟁” - 한겨레",
+    "postId": "d1636c79ecb82b3590573c7088152acf2ebaacdd0206652a54144c71ae939f7c",
+    "title": "Trump denies report he is asking allies about Hegseth replacement - The Hill",
     "bot": "jongsuk_pol_bot",
-    "runId": "47120057783",
-    "sentAt": "2026-12-03T13:51:17.548Z"
+    "runId": "47121892296",
+    "sentAt": "2026-12-03T14:01:28.964Z"
   }
 }

@@ -10947,3 +10947,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** [김종석의 왜]김민석 “이리로 오라”…정청래, 끝내 ‘거절’ - 채널A
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 “이리로 오라”…정청래, 끝내 ‘거절’
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5sM2cxaDZqcmVWUGp3Q3E5S1NLeFkwSnBsdWhKSXlCWUdxazJuNTRaWFBqbldFbVZId0xMLVNnVDlJSmhlMTQ1SUV5OXFVa2cyakV4ZXRyWHlTVUVMaE1rZ2M3ONIBY0FVX3lxTE5sM2cxaDZqcmVWUGp3Q3E5S1NLeFkwSnBsdWhKSXlCWUdxazJuNTRaWFBqbldFbVZId0xMLVNnVDlJSmhlMTQ1SUV5OXFVa2cyakV4ZXRyWHlTVUVMaE1rZ2M3OA?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국에 뼈 묻은 세계적 육종학자 ‘우장춘’…농업 자립 싹 틔우다 - 농민신문
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국에 뼈 묻은 세계적 육종학자 ‘우장춘’…농업 자립 싹 틔우다
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUZFhwM2dOR3p4eS1XTVhjeV9NYlFxX2RKWEpMaWt1UlY0TGFaejk0cnhJVzVsZDdUempoc1V1SFRlVHp1NnF5VnhYMkxZay1nbnFNSWFUU3lzUQ?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump denies report he is asking allies about Hegseth replacement - The Hill
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump denies report he is asking allies about Hegseth replacement
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOa01RX0U0T0RHS0lDdXRoNktaSDNlYlVRaXo3ODBwLUFVLVExbkNPWVJyaUN6eTV2aW5FS3pzTGJvaDVuaVRydkFDam1JREprU0ZHMGwwN2dCaTZraGpxSjJPREo5bnd5NjB3QUhPMUlzaVpaMkZCUkNmNGJxb0dFT0J6dm1IYVdsbVR1OWpYdGlDeG94RmRpZlVoU2swMHI5YXhLQnljMnhkZ0pzMVlSYjdmSXpfdE0zQWREZDYwbFQwUdIBxwFBVV95cUxPMWNWMGxuSWtybFN5TnloZHBpT1BhbmdxRHNPM2VEaTJYc3l2LVh1Q1NhX1RlS3F2ZzlRWWtKaUYtRk5vZWpjOHp4V1I5S3FqblJ4cnlnemFIbUNoY2NDeHpJZGpPckY4QXA3akV5Z21hOWtzUGw4RnVQVldFMDdXeDhoWXVTa1ZmcWU5MUNQb3lXNjhhY2V3NTNpMU9lVXdLZTdUQTNSUzNmc0Z1VGdRNjJTMFEtOGl5YUUxNFMxTy1CdFR0b0x3?oc=5)
+
+---
+
