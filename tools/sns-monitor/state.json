@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T08:11:21.203Z",
+  "lastCheckedAt": "2026-12-03T08:21:14.984Z",
   "seenPostIds": {
-    "14d1af72de1b4dff00559965dfb1867a82a50535b8d9fcce491e9b7c46739a15": {
-      "seenAt": "2026-12-01T02:41:14.886Z",
-      "title": "이재명 대통령 ‘마약과의 전쟁’ 선포 - 공공뉴스",
-      "targetName": "이재명"
-    },
-    "e939bfedd80eb11affff2f32251cb698b8b085a650f93dcb721471e3bbb9e7b2": {
-      "seenAt": "2026-12-01T02:51:21.517Z",
-      "title": "신장식 \"조국혁신당, 당명 바꾼다…민주당과 합당 검토 안 해\" - 조세일보",
-      "targetName": "조국"
-    },
-    "cfb95cb218ba3aa6edd2c75e4137b166c06a7272d23e336c6f71cf7bb17b1ab6": {
-      "seenAt": "2026-12-01T02:51:22.214Z",
-      "title": "신장식 \"조국혁신당, 당명 바꾼다…민주당과 합당 검토 안 해\" - 조세일보",
-      "targetName": "신장식"
-    },
     "036adbc672f940b54446eb750a1c18eefef1186ad2f903209006254ea31f2d91": {
       "seenAt": "2026-12-01T03:01:20.718Z",
       "title": "이재명 대통령 ‘마약과의 전쟁’ 선포 - 공공뉴스",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-03T08:11:24.089Z",
       "title": "김민석 \"이리오세요\"·정청래 \"뒤가 잘 보여\"‥영화 관람도 냉랭 - MBC 뉴스",
       "targetName": "정청래"
+    },
+    "6afe204cd57b888f3291d8f85811501f8f2e0a055aa3f778948f9a884237782c": {
+      "seenAt": "2026-12-03T08:21:16.371Z",
+      "title": "12·3 계엄 2년, 장동혁 \"내란몰이\"...한동훈 \"큰 잘못 사과\" - 조세일보",
+      "targetName": "한동훈"
+    },
+    "43b05a97ef90786e37c8144b1714547d80ad0d2c12fef4b4612f319c2a617fed": {
+      "seenAt": "2026-12-03T08:21:17.230Z",
+      "title": "[바로이뉴스]'12·3 비상계엄' 2년 맞은 한동훈…카메라 똑바로 보더니 꺼낸 말 - SBS 뉴스",
+      "targetName": "한동훈"
+    },
+    "531382f1903a943790442f3bfaad2ee6e8de0441647e0e02860815ee1c2b4362": {
+      "seenAt": "2026-12-03T08:21:18.079Z",
+      "title": "한동훈 국힘 복당, ‘반대’ 47.6% VS 찬성 35.4% - 주간경향",
+      "targetName": "한동훈"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "6afe204cd57b888f3291d8f85811501f8f2e0a055aa3f778948f9a884237782c",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "12·3 계엄 2년, 장동혁 \"내란몰이\"...한동훈 \"큰 잘못 사과\" - 조세일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE9XTUVacjJoNHkyQjFzNktFWGdpeVB4dEhzdVBoTGxMeTc5dVcyQXZhQk01NkU3RnRQVnprdVBIaGZlcFF4YUZXWkhXSnBfWHMxZlUyMm9XRF9ubDd6NnphajJxSEdrWFNvbG1YZEduUQ?oc=5\" target=\"_blank\">12·3 계엄 2년, 장동혁 \"내란몰이\"...한동훈 \"큰 잘못 사과\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">조세일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9XTUVacjJoNHkyQjFzNktFWGdpeVB4dEhzdVBoTGxMeTc5dVcyQXZhQk01NkU3RnRQVnprdVBIaGZlcFF4YUZXWkhXSnBfWHMxZlUyMm9XRF9ubDd6NnphajJxSEdrWFNvbG1YZEduUQ?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 06:58:18 GMT",
-        "source": "조세일보",
-        "ageHours": 0.7
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "43b05a97ef90786e37c8144b1714547d80ad0d2c12fef4b4612f319c2a617fed",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "[바로이뉴스]'12·3 비상계엄' 2년 맞은 한동훈…카메라 똑바로 보더니 꺼낸 말 - SBS 뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNUXo5aFl3dXFJNEdZTHE0dFFSOWZteUlnQW9tNDdqbjRQeFc0dVBNb2ZCaU5URmtLc0FYZDhIOE1wRWttMk9YamtidmNXTTRKWGlEdjd0dFBzT0N2OTRrOWRKb3FMd3V6Y0tnbDBRS0Z3bXo1UFd3UDZKN3lkekNvUEt2YnFuazhPM3h3OTkzMNIBZkFVX3lxTE5aellWRmpqalhNYlJXV3o4aFFIN1d0SEJmZTRVZ01FNjNSY2JzZFhUTE9PN1BOekhzdjFxel9xZzZ3UWpLSDdBQmZkQjNVYlNPelY4MHo5bFVFaUxtVDJiQ3pGeXE1QQ?oc=5\" target=\"_blank\">[바로이뉴스]'12·3 비상계엄' 2년 맞은 한동훈…카메라 똑바로 보더니 꺼낸 말</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SBS 뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUXo5aFl3dXFJNEdZTHE0dFFSOWZteUlnQW9tNDdqbjRQeFc0dVBNb2ZCaU5URmtLc0FYZDhIOE1wRWttMk9YamtidmNXTTRKWGlEdjd0dFBzT0N2OTRrOWRKb3FMd3V6Y0tnbDBRS0Z3bXo1UFd3UDZKN3lkekNvUEt2YnFuazhPM3h3OTkzMNIBZkFVX3lxTE5aellWRmpqalhNYlJXV3o4aFFIN1d0SEJmZTRVZ01FNjNSY2JzZFhUTE9PN1BOekhzdjFxel9xZzZ3UWpLSDdBQmZkQjNVYlNPelY4MHo5bFVFaUxtVDJiQ3pGeXE1QQ?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 06:20:42 GMT",
-        "source": "SBS 뉴스",
-        "ageHours": 1.3
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "531382f1903a943790442f3bfaad2ee6e8de0441647e0e02860815ee1c2b4362",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "한동훈 국힘 복당, ‘반대’ 47.6% VS 찬성 35.4% - 주간경향",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FTmgzUEFaclpmWG4xMmpnaVFLd0RPWHRfeXJsWFJFdFBpXzJEbnp0bHpWb0h5aFYtWHBMYWg5a1RhVlN2Yjl1ZzhhMlJYeTFYbW9vSi1rTFFhdldHeGc?oc=5\" target=\"_blank\">한동훈 국힘 복당, ‘반대’ 47.6% VS 찬성 35.4%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">주간경향</font>",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FTmgzUEFaclpmWG4xMmpnaVFLd0RPWHRfeXJsWFJFdFBpXzJEbnp0bHpWb0h5aFYtWHBMYWg5a1RhVlN2Yjl1ZzhhMlJYeTFYbW9vSi1rTFFhdldHeGc?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 05:53:00 GMT",
-        "source": "주간경향",
-        "ageHours": 1.8
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "ae71f947a8a84a22e6f107e84eb3dd65160270befab9ed359c9ae385520796de",
@@ -2805,13 +2757,29 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "917cba1f1da545db63f109dda13e3bed080de7dac95c4e480f58a64bff32f646",
+        "targetId": "cheon_haram",
+        "targetName": "천하람",
+        "targetTitle": "개혁신당 원내대표",
+        "title": "천하람 \"조희대 탄핵 사유 쥐어짜서 만드나\" - 경인종합일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE1fR0w4RXpib3dHTHF5bTlUYS1jYlZUSTlKdDYxLWNaQ092Nk9KUEJFS1dwRWxMVVpmS3ZyUmQzanMxaEdmT2htMEpJU1cwTk5neVJDVmY0WkdkeTRaTTVVMUExeXFmSEEtQVZsTnFTQQ?oc=5\" target=\"_blank\">천하람 \"조희대 탄핵 사유 쥐어짜서 만드나\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">경인종합일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fR0w4RXpib3dHTHF5bTlUYS1jYlZUSTlKdDYxLWNaQ092Nk9KUEJFS1dwRWxMVVpmS3ZyUmQzanMxaEdmT2htMEpJU1cwTk5neVJDVmY0WkdkeTRaTTVVMUExeXFmSEEtQVZsTnFTQQ?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 06:21:14 GMT",
+        "source": "경인종합일보",
+        "ageHours": 2
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "4ddf2495b3d444101286709ece65723d019d158172c7a0114badea085caef955",
-    "title": "김민석 \"이리오세요\"·정청래 \"뒤가 잘 보여\"‥영화 관람도 냉랭 - MBC 뉴스",
+    "postId": "531382f1903a943790442f3bfaad2ee6e8de0441647e0e02860815ee1c2b4362",
+    "title": "한동훈 국힘 복당, ‘반대’ 47.6% VS 찬성 35.4% - 주간경향",
     "bot": "jongsuk_pol_bot",
-    "runId": "47064241923",
-    "sentAt": "2026-12-03T08:11:23.675Z"
+    "runId": "47065714855",
+    "sentAt": "2026-12-03T08:21:17.669Z"
   }
 }

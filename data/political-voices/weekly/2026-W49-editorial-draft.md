@@ -9803,3 +9803,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 12·3 계엄 2년, 장동혁 "내란몰이"...한동훈 "큰 잘못 사과" - 조세일보
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 12·3 계엄 2년, 장동혁 "내란몰이"...한동훈 "큰 잘못 사과"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE9XTUVacjJoNHkyQjFzNktFWGdpeVB4dEhzdVBoTGxMeTc5dVcyQXZhQk01NkU3RnRQVnprdVBIaGZlcFF4YUZXWkhXSnBfWHMxZlUyMm9XRF9ubDd6NnphajJxSEdrWFNvbG1YZEduUQ?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** [바로이뉴스]'12·3 비상계엄' 2년 맞은 한동훈…카메라 똑바로 보더니 꺼낸 말 - SBS 뉴스
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '12·3 비상계엄' 2년 맞은 한동훈…카메라 똑바로 보더니 꺼낸 말
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMijwFBVV95cUxNUXo5aFl3dXFJNEdZTHE0dFFSOWZteUlnQW9tNDdqbjRQeFc0dVBNb2ZCaU5URmtLc0FYZDhIOE1wRWttMk9YamtidmNXTTRKWGlEdjd0dFBzT0N2OTRrOWRKb3FMd3V6Y0tnbDBRS0Z3bXo1UFd3UDZKN3lkekNvUEt2YnFuazhPM3h3OTkzMNIBZkFVX3lxTE5aellWRmpqalhNYlJXV3o4aFFIN1d0SEJmZTRVZ01FNjNSY2JzZFhUTE9PN1BOekhzdjFxel9xZzZ3UWpLSDdBQmZkQjNVYlNPelY4MHo5bFVFaUxtVDJiQ3pGeXE1QQ?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 국힘 복당, ‘반대’ 47.6% VS 찬성 35.4% - 주간경향
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 국힘 복당, ‘반대’ 47.6% VS 찬성 35.4%
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FTmgzUEFaclpmWG4xMmpnaVFLd0RPWHRfeXJsWFJFdFBpXzJEbnp0bHpWb0h5aFYtWHBMYWg5a1RhVlN2Yjl1ZzhhMlJYeTFYbW9vSi1rTFFhdldHeGc?oc=5)
+
+---
+
