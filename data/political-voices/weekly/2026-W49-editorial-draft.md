@@ -8451,3 +8451,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 송영길 "정청래, '최민희의 강' 건너야… 승복하고 자숙할 때" - 대전일보
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 "정청래, '최민희의 강' 건너야… 승복하고 자숙할 때"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE5BSEdvTThvZnJGMHFxQzJwTzNqZktSMDdHLTNxeEFmV2tXU2tCdHpOcnZHeDhBV09ablhkWnhWcFl3bHJKYXVZT093enBFYXEtcE83QW8xczVpVUNvVFF6UUg0RDk0eDVsSUdicU5HMA?oc=5)
+
+---
+
+## [검색 후보] 천하람 (직함 확인 필요)
+**기사 제목:** 지연되는 여당발 '조희대 탄핵안'…천하람 "탄핵 사유 쥐어짜서 만드나" - 데일리안
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 지연되는 여당발 '조희대 탄핵안'…천하람 "탄핵 사유 쥐어짜서 만드나"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiogJBVV95cUxORjE2THFWd1lWSDZaRmJRT3AzeElNQ1hQRC10NFl1b1RsOEZ1eEUxNEVNeGVSbE5JOV9tSTE4el9BVkJFYngwSjJKQldELW1tR3FrcFdENFBMNTBxVWh2d3Rmb0ZKSjRLTVhCUHRFZGY4VFNIeGJUeF9GLWhyemZkX25FclBPVlNaMjNRcXktZlZkc1QzYWlHdFhOLVNBUVVvMVdjR2tleXRRZmRoOURBbEkweXZld3hmYXFyLXE3VlRVckhORkdScEUxbVc2TlZKTnFRTGJna0pFUE5YbEc2a2VyUjJqS21SZHZuaEUxMkl3bEdRWEdnN1BETzZWeUVIeXpQeWlFb053UkxVSlJMTXEweHUxeFBKUGZsb2g5UUJzUQ?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 “12·3 비상계엄 2년…더 위대한 대한민국 만들겠다” - 공감신문
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 “12·3 비상계엄 2년…더 위대한 대한민국 만들겠다”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6SjFGdFhxMzdOTzdGa1VubUVleHpoMVFOQmxYenFfbjRzcjBnSVRyWGctTFBlWTgySHBJc1hjejhWWnNhNjV0WjVfTWNlckUtSThyN2J1VXZuTFJxNnM0cnktQXBScThl?oc=5)
+
+---
+

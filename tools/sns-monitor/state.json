@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T02:21:17.826Z",
+  "lastCheckedAt": "2026-12-03T02:31:21.603Z",
   "seenPostIds": {
-    "ac9a7e9bec809e83b8a65eac75ac875b5b37dfc94507c79dfcc0290662406449": {
-      "seenAt": "2026-11-30T07:31:21.261Z",
-      "title": "Trump calls results of Spain’s snap election ‘great news’ as Israel hails right-wing victory - Anadolu Ajansı",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "28b79ee2f6e7f2bb394c182875b7a67c32d4ce3ec5d6755727124aab043f1068": {
-      "seenAt": "2026-11-30T07:31:21.974Z",
-      "title": "김민석 \"초과세수, 국민배당·K-보너스 검토\" 장동혁 \"배당이 아니라 일자리가 필요\"(종합) - 뉴시스",
-      "targetName": "김민석"
-    },
-    "441b4435ce525b0417f17cf1f2d3792b17ece64cfb9abd9bba7db24ef53f8b83": {
-      "seenAt": "2026-11-30T07:41:14.805Z",
-      "title": "조국혁신당, '조국'의 이름을 넘어 '국민의 삶'을 담는 대중정당으로 거듭나야 - 의회신문",
-      "targetName": "조국"
-    },
     "e832105f9145a27118041db3dd691b416a1c227fb306ff543d9ff61e8317aed9": {
       "seenAt": "2026-11-30T07:41:15.433Z",
       "title": "홍준표, 한동훈 '가처분'에 \"10개월 지나 무슨 긴급성? 참 비열한 者\" - 조세일보",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-03T02:21:20.310Z",
       "title": "李, 김민석·정청래 등 민주당 4선 의원 7일 청와대 만찬 - 조선일보",
       "targetName": "정청래"
+    },
+    "3b2b85a21a05e6cffbb03f2951788fa1018c7284e65e54c1d098f72588a46595": {
+      "seenAt": "2026-12-03T02:31:23.128Z",
+      "title": "송영길 \"정청래, '최민희의 강' 건너야… 승복하고 자숙할 때\" - 대전일보",
+      "targetName": "정청래"
+    },
+    "ac100e847a3bfdf751817ea0f548096803ac5920bfe729c4b6cb6116a263dc10": {
+      "seenAt": "2026-12-03T02:31:23.726Z",
+      "title": "지연되는 여당발 '조희대 탄핵안'…천하람 \"탄핵 사유 쥐어짜서 만드나\" - 데일리안",
+      "targetName": "천하람"
+    },
+    "db143445ec2f603c755707340e5cddf59de21f494201062173537a7623d0e080": {
+      "seenAt": "2026-12-03T02:31:24.319Z",
+      "title": "이재명 대통령 “12·3 비상계엄 2년…더 위대한 대한민국 만들겠다” - 공감신문",
+      "targetName": "이재명"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "3b2b85a21a05e6cffbb03f2951788fa1018c7284e65e54c1d098f72588a46595",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "송영길 \"정청래, '최민희의 강' 건너야… 승복하고 자숙할 때\" - 대전일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5BSEdvTThvZnJGMHFxQzJwTzNqZktSMDdHLTNxeEFmV2tXU2tCdHpOcnZHeDhBV09ablhkWnhWcFl3bHJKYXVZT093enBFYXEtcE83QW8xczVpVUNvVFF6UUg0RDk0eDVsSUdicU5HMA?oc=5\" target=\"_blank\">송영길 \"정청래, '최민희의 강' 건너야… 승복하고 자숙할 때\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">대전일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BSEdvTThvZnJGMHFxQzJwTzNqZktSMDdHLTNxeEFmV2tXU2tCdHpOcnZHeDhBV09ablhkWnhWcFl3bHJKYXVZT093enBFYXEtcE83QW8xczVpVUNvVFF6UUg0RDk0eDVsSUdicU5HMA?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 01:38:00 GMT",
-        "source": "대전일보",
-        "ageHours": 0.4
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "ac100e847a3bfdf751817ea0f548096803ac5920bfe729c4b6cb6116a263dc10",
-        "targetId": "cheon_haram",
-        "targetName": "천하람",
-        "targetTitle": "개혁신당 원내대표",
-        "title": "지연되는 여당발 '조희대 탄핵안'…천하람 \"탄핵 사유 쥐어짜서 만드나\" - 데일리안",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiogJBVV95cUxORjE2THFWd1lWSDZaRmJRT3AzeElNQ1hQRC10NFl1b1RsOEZ1eEUxNEVNeGVSbE5JOV9tSTE4el9BVkJFYngwSjJKQldELW1tR3FrcFdENFBMNTBxVWh2d3Rmb0ZKSjRLTVhCUHRFZGY4VFNIeGJUeF9GLWhyemZkX25FclBPVlNaMjNRcXktZlZkc1QzYWlHdFhOLVNBUVVvMVdjR2tleXRRZmRoOURBbEkweXZld3hmYXFyLXE3VlRVckhORkdScEUxbVc2TlZKTnFRTGJna0pFUE5YbEc2a2VyUjJqS21SZHZuaEUxMkl3bEdRWEdnN1BETzZWeUVIeXpQeWlFb053UkxVSlJMTXEweHUxeFBKUGZsb2g5UUJzUQ?oc=5\" target=\"_blank\">지연되는 여당발 '조희대 탄핵안'…천하람 \"탄핵 사유 쥐어짜서 만드나\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">데일리안</font>",
-        "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxORjE2THFWd1lWSDZaRmJRT3AzeElNQ1hQRC10NFl1b1RsOEZ1eEUxNEVNeGVSbE5JOV9tSTE4el9BVkJFYngwSjJKQldELW1tR3FrcFdENFBMNTBxVWh2d3Rmb0ZKSjRLTVhCUHRFZGY4VFNIeGJUeF9GLWhyemZkX25FclBPVlNaMjNRcXktZlZkc1QzYWlHdFhOLVNBUVVvMVdjR2tleXRRZmRoOURBbEkweXZld3hmYXFyLXE3VlRVckhORkdScEUxbVc2TlZKTnFRTGJna0pFUE5YbEc2a2VyUjJqS21SZHZuaEUxMkl3bEdRWEdnN1BETzZWeUVIeXpQeWlFb053UkxVSlJMTXEweHUxeFBKUGZsb2g5UUJzUQ?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 01:38:00 GMT",
-        "source": "데일리안",
-        "ageHours": 0.4
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "db143445ec2f603c755707340e5cddf59de21f494201062173537a7623d0e080",
-        "targetId": "lee_jaemyung",
-        "targetName": "이재명",
-        "targetTitle": "대통령",
-        "title": "이재명 대통령 “12·3 비상계엄 2년…더 위대한 대한민국 만들겠다” - 공감신문",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6SjFGdFhxMzdOTzdGa1VubUVleHpoMVFOQmxYenFfbjRzcjBnSVRyWGctTFBlWTgySHBJc1hjejhWWnNhNjV0WjVfTWNlckUtSThyN2J1VXZuTFJxNnM0cnktQXBScThl?oc=5\" target=\"_blank\">이재명 대통령 “12·3 비상계엄 2년…더 위대한 대한민국 만들겠다”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">공감신문</font>",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6SjFGdFhxMzdOTzdGa1VubUVleHpoMVFOQmxYenFfbjRzcjBnSVRyWGctTFBlWTgySHBJc1hjejhWWnNhNjV0WjVfTWNlckUtSThyN2J1VXZuTFJxNnM0cnktQXBScThl?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 01:43:03 GMT",
-        "source": "공감신문",
-        "ageHours": 0.5
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "cf8a44828a924570a8674a9f19249681eeca4596d501d0bf5b9c5f56eeb4568c",
@@ -2677,13 +2629,93 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "3e043ec584e7bb0262faedf892ac941740a389dbbe905eb71ceece5aee8dbbc6",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "李, 김민석·정청래 등 4선 의원 7일 만찬…당 내분 수습 나서나 - 미주중앙일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE01MmI3eU1iYTc1RHAtMHpwejJTVWNIYkhZdzNYZGxsanRJZ2d5SnRhZWNNSTFkTlgwYlF2b2VwTXVKcTJ6UEZ5ZHI3UW5YVy1iY2hEQ3NrUGF1M1ZLZ1d2OUdn?oc=5\" target=\"_blank\">李, 김민석·정청래 등 4선 의원 7일 만찬…당 내분 수습 나서나</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">미주중앙일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE01MmI3eU1iYTc1RHAtMHpwejJTVWNIYkhZdzNYZGxsanRJZ2d5SnRhZWNNSTFkTlgwYlF2b2VwTXVKcTJ6UEZ5ZHI3UW5YVy1iY2hEQ3NrUGF1M1ZLZ1d2OUdn?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 02:25:00 GMT",
+        "source": "미주중앙일보",
+        "ageHours": 0.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "d713a520f2a58b95002ffdb4495a206f0beb93bf3abc6ec43b14bfb58745d083",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "李, 김민석·정청래 등 4선 의원 7일 만찬…당 내분 수습 나서나 - 중앙일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fZjNlWGYzV1dobVNGN1dMWHNDeUFhUS1XMnpNMU1BdlZvRXFNSkR1UTdJbVc0YVQzUVRmVFYyLW9fX3RfRnU1emxpOFkzNXJBcUZyUGNB?oc=5\" target=\"_blank\">李, 김민석·정청래 등 4선 의원 7일 만찬…당 내분 수습 나서나</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중앙일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fZjNlWGYzV1dobVNGN1dMWHNDeUFhUS1XMnpNMU1BdlZvRXFNSkR1UTdJbVc0YVQzUVRmVFYyLW9fX3RfRnU1emxpOFkzNXJBcUZyUGNB?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 02:25:57 GMT",
+        "source": "중앙일보",
+        "ageHours": 0.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "7677d7336b2356134b010ccea7c67ce6ff7282c2e5c5305f22056e2637e08083",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "李대통령, 7일 김민석·정청래 등 與4선들과 靑만찬…통합 - 연합뉴스 한민족센터",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE9OSXRSRDRhSWxIREE1bmZFc000d0ZuNjk3QUVZZ2xQWE5zcWZqT1BPQzI2aXlwTUhhREZXUU5ZcmtuSHZGbG1XSjVONnRueGs1Q1llWklXU2JTamhVYlVWT0JORWRXM25EYkdSNS1lLVRsYzlU?oc=5\" target=\"_blank\">李대통령, 7일 김민석·정청래 등 與4선들과 靑만찬…통합</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스 한민족센터</font>",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OSXRSRDRhSWxIREE1bmZFc000d0ZuNjk3QUVZZ2xQWE5zcWZqT1BPQzI2aXlwTUhhREZXUU5ZcmtuSHZGbG1XSjVONnRueGs1Q1llWklXU2JTamhVYlVWT0JORWRXM25EYkdSNS1lLVRsYzlU?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 02:01:33 GMT",
+        "source": "연합뉴스 한민족센터",
+        "ageHours": 0.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "896050ce288358c25d2c933239b35f3644434a555323b314ca203e2ee04918e1",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국 “민주당 중심으론 강력한 연합 구축 못 해…혁신당이 중심 정당 될 것” - 매일경제",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiRkFVX3lxTE5KSzdPSWxNLXJhWnhSeVB3QzFlbFFLanVXZWgxbkVuaUxZeFpBdXBFRXJfUEhwazVfZUxMWWVnMkNQS1RhZnc?oc=5\" target=\"_blank\">조국 “민주당 중심으론 강력한 연합 구축 못 해…혁신당이 중심 정당 될 것”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일경제</font>",
+        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5KSzdPSWxNLXJhWnhSeVB3QzFlbFFLanVXZWgxbkVuaUxZeFpBdXBFRXJfUEhwazVfZUxMWWVnMkNQS1RhZnc?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 01:18:03 GMT",
+        "source": "매일경제",
+        "ageHours": 1.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "5651ebdbcd9f0a5562a5e0d0b5222118ae6f4f7dab4590ca7452728d9b604420",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국 “집권당 허약해 내란 세력이 李에 폭언하고 국민 기만” - 세계일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE1meHlaNnBfRGRYMkpvWFU1WWpZZVZOMmlFZ19zZE5JRkFZSXdiaGltZ056bENLSmx4RDRZT1MyMDhSczRHX3JmajY0X0VvRDN0M3VETjZNcXJ1TEpMYThwYWU5YnFMMzhjWFEw0gFUQVVfeXFMTVJwdmdRNk9odTMwZFkyZ0FDQ3NrdkxTdXUzQUdkOFZYTjNqVXlaNnJ1VEowamRBaFRUSG02aU16QkF2TVItc0g3UXMxZmZsRFJYdjND?oc=5\" target=\"_blank\">조국 “집권당 허약해 내란 세력이 李에 폭언하고 국민 기만”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">세계일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1meHlaNnBfRGRYMkpvWFU1WWpZZVZOMmlFZ19zZE5JRkFZSXdiaGltZ056bENLSmx4RDRZT1MyMDhSczRHX3JmajY0X0VvRDN0M3VETjZNcXJ1TEpMYThwYWU5YnFMMzhjWFEw0gFUQVVfeXFMTVJwdmdRNk9odTMwZFkyZ0FDQ3NrdkxTdXUzQUdkOFZYTjNqVXlaNnJ1VEowamRBaFRUSG02aU16QkF2TVItc0g3UXMxZmZsRFJYdjND?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 02:18:11 GMT",
+        "source": "세계일보",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "d26f9c36741bed7decd49c8d7f36528a565ebe6ea7e0693b40a4bed615559960",
-    "title": "李, 김민석·정청래 등 민주당 4선 의원 7일 청와대 만찬 - 조선일보",
+    "postId": "db143445ec2f603c755707340e5cddf59de21f494201062173537a7623d0e080",
+    "title": "이재명 대통령 “12·3 비상계엄 2년…더 위대한 대한민국 만들겠다” - 공감신문",
     "bot": "jongsuk_pol_bot",
-    "runId": "47018975156",
-    "sentAt": "2026-12-03T02:21:19.979Z"
+    "runId": "47020327843",
+    "sentAt": "2026-12-03T02:31:24.022Z"
   }
 }
