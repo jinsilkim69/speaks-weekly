@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T15:51:23.263Z",
+  "lastCheckedAt": "2026-12-03T16:01:20.096Z",
   "seenPostIds": {
-    "f7fdfefe0800a8c47fe16f844ec09be0055c48690686fa05861f63e3b1d7614e": {
-      "seenAt": "2026-12-01T12:41:15.160Z",
-      "title": "‘폭풍의 눈’ 한동훈 복당…국힘, 오늘 의총 분수령 - 서울경제",
-      "targetName": "한동훈"
-    },
     "b6168fae5c23030a3b20f75faaf3d29b2e7cd2a06d45b699c622648ebc886070": {
       "seenAt": "2026-12-01T12:41:15.874Z",
       "title": "대화하는 박선원-송영길-박균택 - 국제뉴스",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-03T15:51:25.165Z",
       "title": "Trump denies planning to fire ‘smart’ and ‘tough’ defence secretary Hegseth - Al Jazeera",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "1fae6c8bfc98f4b65d15bce97e01f8686c3d79b49900116c40c348f1e83f6d0a": {
+      "seenAt": "2026-12-03T16:01:21.635Z",
+      "title": "계엄 사과한 오세훈·한동훈… 장동혁은 與 향해 \"진짜 내란 벌여\" - 조선일보",
+      "targetName": "한동훈"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "1423beaca26205c2082d5fb5888afc567ad5b6ffc699e4f8ad5e2690f8f6be58",
-    "title": "Trump denies planning to fire ‘smart’ and ‘tough’ defence secretary Hegseth - Al Jazeera",
+    "postId": "1fae6c8bfc98f4b65d15bce97e01f8686c3d79b49900116c40c348f1e83f6d0a",
+    "title": "계엄 사과한 오세훈·한동훈… 장동혁은 與 향해 \"진짜 내란 벌여\" - 조선일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47143499313",
-    "sentAt": "2026-12-03T15:51:24.407Z"
+    "runId": "47145512934",
+    "sentAt": "2026-12-03T16:01:20.922Z"
   }
 }
