@@ -9491,3 +9491,42 @@
 
 ---
 
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** 신장식 “조희대 탄핵 부당? 취재원 권위 앞세워 검증 소홀” - 미디어오늘
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 신장식 “조희대 탄핵 부당? 취재원 권위 앞세워 검증 소홀”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMicEFVX3lxTE1YSlZkS0YtYUVhRHB4Rm1tQzVadm5OOVRqVThLZjVsa1NQQXJ4eDh2M19DR3laa1YzeVE1ZE4xeldmWVl5eDVCZVlHRk1ROXNuMER1OGFwdDZ4UWNGc0V2bnpXTlg0SVFsenBhQ1pLczc?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 “체포·암살 각오하고 여의도로”…12·3의 밤 회고 - 인천일보
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 “체포·암살 각오하고 여의도로”…12·3의 밤 회고
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMicEFVX3lxTE1sVS1aZ1BpQV9SaHZJQ1hoeW5lOXdkZU94X3JQdzVDbTkyeUhOYm82d3d5ckc0dkFBREpDMXpjWTFSTmxMUXBkVllfSEF5NFNkRTNuQVlVUWpaLW9UMjk1R2Jacmx3cGtmNmVDV2JMYUE?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 오세훈 “반성의 완성은 화합”…한동훈 “다시 돌아가도 尹 탄핵” - 중앙일보
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 오세훈 “반성의 완성은 화합”…한동훈 “다시 돌아가도 尹 탄핵”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mR3lHLUI0VTFhVW5MQVVUYUxPNWJWWDdEeHJiejdTZTdtemlQRXFYcUdSMmxYdjlWYUtSQTNLQy1SQ1RYd1pxa1JVcVhYb2JGenBhbnpB?oc=5)
+
+---
+
