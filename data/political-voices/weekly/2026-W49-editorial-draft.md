@@ -8412,3 +8412,42 @@
 
 ---
 
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길 "정청래, '최민희의 강' 건너야… 승복하고 자숙할 때" - 대전일보
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 "정청래, '최민희의 강' 건너야… 승복하고 자숙할 때"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE5BSEdvTThvZnJGMHFxQzJwTzNqZktSMDdHLTNxeEFmV2tXU2tCdHpOcnZHeDhBV09ablhkWnhWcFl3bHJKYXVZT093enBFYXEtcE83QW8xczVpVUNvVFF6UUg0RDk0eDVsSUdicU5HMA?oc=5)
+
+---
+
+## [검색 후보] 천하람 (직함 확인 필요)
+**기사 제목:** 지연되는 여당발 '조희대 탄핵안'…천하람 "탄핵 사유 쥐어짜서 만드나" - 데일리안
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 지연되는 여당발 '조희대 탄핵안'…천하람 "탄핵 사유 쥐어짜서 만드나"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JU1hQWmY4NTEzZ0xyNnFTOFhkVzRfNkdLQkI2YzA2MWJMaHQwTWx3X3BPNll2QkFZUFlLcWJEek1TdFFfSHYtSU1qdHJjMmlnLWs0?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 李, 김민석·정청래 등 민주당 4선 의원 7일 청와대 만찬 - 조선일보
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 李, 김민석·정청래 등 민주당 4선 의원 7일 청와대 만찬
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMikAFBVV95cUxNaF96YXFKLTI3WUpraFg5cjFyczIxRjd1RUY5b0FiTDFEVWcwTUVvdzIyV21JWmxDX1QtWFRRWVV6eEF0UXNQNHI4bWlJbXpXMFVNOTcyd0xwZmZNVEtUNkMxemVSUE5RcVlMMWFRMXg0aWhfWGhVMmpiNUloVTVXOHJBZFhRN1daeWtQTzd2SjM?oc=5)
+
+---
+

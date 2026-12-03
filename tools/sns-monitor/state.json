@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T02:11:15.397Z",
+  "lastCheckedAt": "2026-12-03T02:21:17.826Z",
   "seenPostIds": {
-    "54e00ac5da8ea23d19036ea98c7a5f839577f55b59234de7ac24f4953006e820": {
-      "seenAt": "2026-11-30T07:21:15.567Z",
-      "title": "안철수 \"저질 게시물에 당원들 상처\"…국힘 한동훈 징계로 분열 - 한국경제",
-      "targetName": "한동훈"
-    },
-    "4cb53c221c3f8515a35cda769fd4bc448fb5277080f569bd4aadb93adcadc86c": {
-      "seenAt": "2026-11-30T07:21:16.320Z",
-      "title": "김민석-장동혁, 반도체 초과세수 정면 충돌 - 국제뉴스",
-      "targetName": "김민석"
-    },
-    "05f7d0b3bdc9933aa224d5e55c8a4e76268ba6744f68e3aafbd3092c191a9b6a": {
-      "seenAt": "2026-11-30T07:31:20.529Z",
-      "title": "유승민, ‘K-보너스’ 제안 김민석에 “무슨 돈? 빚내 퍼주기” - 문화일보",
-      "targetName": "김민석"
-    },
     "ac9a7e9bec809e83b8a65eac75ac875b5b37dfc94507c79dfcc0290662406449": {
       "seenAt": "2026-11-30T07:31:21.261Z",
       "title": "Trump calls results of Spain’s snap election ‘great news’ as Israel hails right-wing victory - Anadolu Ajansı",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-03T02:11:17.982Z",
       "title": "정청래 직접 겨냥한 송영길…“징계 승복하고 ‘최민희의 강’ 건너라” - 시사저널",
       "targetName": "정청래"
+    },
+    "006ba511752d115685a6ec5266f7fd8c2ab68c2cbd5a5c11ae89e357757af4ca": {
+      "seenAt": "2026-12-03T02:21:18.969Z",
+      "title": "송영길 \"정청래, '최민희의 강' 건너야… 승복하고 자숙할 때\" - 대전일보",
+      "targetName": "송영길"
+    },
+    "09ba4ad1788e6be9f317899accae7769076b228dd2b4e78fe42ee9e5c5a01d1a": {
+      "seenAt": "2026-12-03T02:21:19.662Z",
+      "title": "지연되는 여당발 '조희대 탄핵안'…천하람 \"탄핵 사유 쥐어짜서 만드나\" - 데일리안",
+      "targetName": "천하람"
+    },
+    "d26f9c36741bed7decd49c8d7f36528a565ebe6ea7e0693b40a4bed615559960": {
+      "seenAt": "2026-12-03T02:21:20.310Z",
+      "title": "李, 김민석·정청래 등 민주당 4선 의원 7일 청와대 만찬 - 조선일보",
+      "targetName": "정청래"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "006ba511752d115685a6ec5266f7fd8c2ab68c2cbd5a5c11ae89e357757af4ca",
-        "targetId": "song_younggil",
-        "targetName": "송영길",
-        "targetTitle": "소나무당 대표",
-        "title": "송영길 \"정청래, '최민희의 강' 건너야… 승복하고 자숙할 때\" - 대전일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5BSEdvTThvZnJGMHFxQzJwTzNqZktSMDdHLTNxeEFmV2tXU2tCdHpOcnZHeDhBV09ablhkWnhWcFl3bHJKYXVZT093enBFYXEtcE83QW8xczVpVUNvVFF6UUg0RDk0eDVsSUdicU5HMA?oc=5\" target=\"_blank\">송영길 \"정청래, '최민희의 강' 건너야… 승복하고 자숙할 때\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">대전일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BSEdvTThvZnJGMHFxQzJwTzNqZktSMDdHLTNxeEFmV2tXU2tCdHpOcnZHeDhBV09ablhkWnhWcFl3bHJKYXVZT093enBFYXEtcE83QW8xczVpVUNvVFF6UUg0RDk0eDVsSUdicU5HMA?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 01:38:00 GMT",
-        "source": "대전일보",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "09ba4ad1788e6be9f317899accae7769076b228dd2b4e78fe42ee9e5c5a01d1a",
-        "targetId": "cheon_haram",
-        "targetName": "천하람",
-        "targetTitle": "개혁신당 원내대표",
-        "title": "지연되는 여당발 '조희대 탄핵안'…천하람 \"탄핵 사유 쥐어짜서 만드나\" - 데일리안",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JU1hQWmY4NTEzZ0xyNnFTOFhkVzRfNkdLQkI2YzA2MWJMaHQwTWx3X3BPNll2QkFZUFlLcWJEek1TdFFfSHYtSU1qdHJjMmlnLWs0?oc=5\" target=\"_blank\">지연되는 여당발 '조희대 탄핵안'…천하람 \"탄핵 사유 쥐어짜서 만드나\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">데일리안</font>",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JU1hQWmY4NTEzZ0xyNnFTOFhkVzRfNkdLQkI2YzA2MWJMaHQwTWx3X3BPNll2QkFZUFlLcWJEek1TdFFfSHYtSU1qdHJjMmlnLWs0?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 01:38:00 GMT",
-        "source": "데일리안",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "d26f9c36741bed7decd49c8d7f36528a565ebe6ea7e0693b40a4bed615559960",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "李, 김민석·정청래 등 민주당 4선 의원 7일 청와대 만찬 - 조선일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNaF96YXFKLTI3WUpraFg5cjFyczIxRjd1RUY5b0FiTDFEVWcwTUVvdzIyV21JWmxDX1QtWFRRWVV6eEF0UXNQNHI4bWlJbXpXMFVNOTcyd0xwZmZNVEtUNkMxemVSUE5RcVlMMWFRMXg0aWhfWGhVMmpiNUloVTVXOHJBZFhRN1daeWtQTzd2SjM?oc=5\" target=\"_blank\">李, 김민석·정청래 등 민주당 4선 의원 7일 청와대 만찬</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">조선일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaF96YXFKLTI3WUpraFg5cjFyczIxRjd1RUY5b0FiTDFEVWcwTUVvdzIyV21JWmxDX1QtWFRRWVV6eEF0UXNQNHI4bWlJbXpXMFVNOTcyd0xwZmZNVEtUNkMxemVSUE5RcVlMMWFRMXg0aWhfWGhVMmpiNUloVTVXOHJBZFhRN1daeWtQTzd2SjM?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 01:44:00 GMT",
-        "source": "조선일보",
-        "ageHours": 0.3
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "3b2b85a21a05e6cffbb03f2951788fa1018c7284e65e54c1d098f72588a46595",
@@ -2677,13 +2629,61 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "0a34206d3de45a92cd1e6a250f25971901608f2fe448685d0d7ae14c965f4d31",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "이재명 대통령, 7일 김민석·정청래 등 민주당 4선 중진 청와대 만찬 - 굿모닝충청",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE9IY2dwWXgyS2JLYnhRY2U4S200dm85czR5cS1xVkFTdTdvbTBjVkw4OWxHUGNLYl9OOGtQM1ctWk9UYWMzVmlCS0Z6TmtCTXlmUVhITl9xeWd4YnFFUGNFeWNkRUY1RDRSME0tSnhjTjRTdw?oc=5\" target=\"_blank\">이재명 대통령, 7일 김민석·정청래 등 민주당 4선 중진 청와대 만찬</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">굿모닝충청</font>",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IY2dwWXgyS2JLYnhRY2U4S200dm85czR5cS1xVkFTdTdvbTBjVkw4OWxHUGNLYl9OOGtQM1ctWk9UYWMzVmlCS0Z6TmtCTXlmUVhITl9xeWd4YnFFUGNFeWNkRUY1RDRSME0tSnhjTjRTdw?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 02:10:45 GMT",
+        "source": "굿모닝충청",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "7dc7b37ba2bf5ba321163c2f37ada0509c35f3b2f04e9965bef7f902c076407b",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "[천지일보 여론조사] 범여권 차기 대선후보 적합도, 김민석 15.8%·정청래 9.3%… 오차범위 밖 - 천지일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1mMkZKeXdNS1JqZXc1Yk5NdkV2NDVEakdFYXN2UGtPeUJiallhdDc0RWN1T1BRbnJDVHZDMEl1MWZaaWZ5OVFZM2VjeklvajRGcXBWQmphQjZNSjdJamN4WjlDY3ROSG1FbVE?oc=5\" target=\"_blank\">[천지일보 여론조사] 범여권 차기 대선후보 적합도, 김민석 15.8%·정청래 9.3%… 오차범위 밖</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">천지일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mMkZKeXdNS1JqZXc1Yk5NdkV2NDVEakdFYXN2UGtPeUJiallhdDc0RWN1T1BRbnJDVHZDMEl1MWZaaWZ5OVFZM2VjeklvajRGcXBWQmphQjZNSjdJamN4WjlDY3ROSG1FbVE?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 21:00:00 GMT",
+        "source": "천지일보",
+        "ageHours": 5.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "91e475b0179b10aa8a221d4d51689d6e69d741b2b2e3044c8a5750d97ff5e905",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "이재명 대통령, 7일 김민석·정청래 등 민주당 4선 중진 청와대 만찬 - 굿모닝충청",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE9IY2dwWXgyS2JLYnhRY2U4S200dm85czR5cS1xVkFTdTdvbTBjVkw4OWxHUGNLYl9OOGtQM1ctWk9UYWMzVmlCS0Z6TmtCTXlmUVhITl9xeWd4YnFFUGNFeWNkRUY1RDRSME0tSnhjTjRTdw?oc=5\" target=\"_blank\">이재명 대통령, 7일 김민석·정청래 등 민주당 4선 중진 청와대 만찬</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">굿모닝충청</font>",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IY2dwWXgyS2JLYnhRY2U4S200dm85czR5cS1xVkFTdTdvbTBjVkw4OWxHUGNLYl9OOGtQM1ctWk9UYWMzVmlCS0Z6TmtCTXlmUVhITl9xeWd4YnFFUGNFeWNkRUY1RDRSME0tSnhjTjRTdw?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 02:10:45 GMT",
+        "source": "굿모닝충청",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "5bf830cd3cfb998f4db6334402cf9ec8b2e2027f3bbb48047547d1030a572653",
-    "title": "정청래 직접 겨냥한 송영길…“징계 승복하고 ‘최민희의 강’ 건너라” - 시사저널",
+    "postId": "d26f9c36741bed7decd49c8d7f36528a565ebe6ea7e0693b40a4bed615559960",
+    "title": "李, 김민석·정청래 등 민주당 4선 의원 7일 청와대 만찬 - 조선일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47017642986",
-    "sentAt": "2026-12-03T02:11:17.657Z"
+    "runId": "47018975156",
+    "sentAt": "2026-12-03T02:21:19.979Z"
   }
 }
