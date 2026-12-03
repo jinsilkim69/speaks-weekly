@@ -11168,3 +11168,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래, 김민석 저격…"최민희 당원정지 2년이면 '반분신'은 20년" - 뉴시스
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 김민석 저격…"최민희 당원정지 2년이면 '반분신'은 20년"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KMjZPcFVRRFFwb3JfM1RPbVdJMW42WjRsVE1mbGQ3UkZVTlgwRDEzM0tEdHNkdWFwN0F1UFV3LWg1YVlnaWtFMnJhTk9yY252My0wVVM3TTdTaWhXNXB4WtIBeEFVX3lxTE9HUFpPN0xrN1RjRG1FX1N4UE5YQzVyZU5XWk1wRnhUZmpZYU5Sa3k2cjFBYllEQmtyY2VaYUh3THJ0OG9uSENkbVprSERUbjJZRzlCQWJkN1FpQWxXaGFJU2RybC1MbWg1bUYtQTk3UmVVanhpZWNYUA?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump has asked allies about who could replace Hegseth at the Pentagon - The Washington Post
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump has asked allies about who could replace Hegseth at the Pentagon
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN2x0cnNhM2hxUDZhUklFM3RIU18wQnpOdXFrbENjVngzdXJjbWk1aHFPc0lZYkZrQ01aWldoYTBRbzVjbU1ORDZTUGNmZU1BS1VFeEhfUkxLNzVmdnlCOW52dkM3aEg4TTNRa0VwclJHdUlDTmVsakItM25kdkdwbWlvSHBXNVJFNFk2QmpyNzN5NmY5RW1wOUw5ZS1BUDNMMk95Tm5vS1ZqWXRQUVc0NXZuZlV0WDlvVVFFYXhWUkp3Zw?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump stands by Hegseth as scrutiny of the Pentagon chief grows - Politico
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump stands by Hegseth as scrutiny of the Pentagon chief grows
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiggFBVV95cUxNTDBlM2VkcWtlcjdMeml4RGlHVlhKaG5jdVg5dy13T0txY19MRkhnMlBuVGgyclBaV2FJa2Zvd1NsNDlXbHAyT1JNRGx2cTBsYnVnVUJweHpsYWxzYmNWUlhFUldPZmJwRzF2NUZxQmg5MnRwQW56X2IybEhLMnJ4Umh3?oc=5)
+
+---
+

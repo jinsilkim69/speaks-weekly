@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-03T15:01:20.938Z",
+  "lastCheckedAt": "2026-12-03T15:11:16.395Z",
   "seenPostIds": {
     "fc7460e790bfdf1432e42c6ce45ecc030ebeed170b4f2cb74bcbf63287c6e804": {
       "seenAt": "2026-12-01T11:11:19.774Z",
@@ -2500,14 +2500,46 @@
       "seenAt": "2026-12-03T14:51:20.168Z",
       "title": "Trump again stands behind Hegseth, slams 'false' report he's looking to replace him - KABB",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "81a106bfa635f2f84870083b1ff39e8d2fb3d5015574d0ebf0b4868c1f63ae94": {
+      "seenAt": "2026-12-03T15:11:17.963Z",
+      "title": "정청래, 김민석 저격…\"최민희 당원정지 2년이면 '반분신'은 20년\" - 뉴시스",
+      "targetName": "정청래"
+    },
+    "5f3e442ee7b707259f7b06ac2af8c7b7be5a9609a05db5faad2f3ea90d6ebbbc": {
+      "seenAt": "2026-12-03T15:11:18.672Z",
+      "title": "Trump has asked allies about who could replace Hegseth at the Pentagon - The Washington Post",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "446b5fadd8776a8687bcebac19f8d5cd938f0263cfc60d6749a055bcf6f47453": {
+      "seenAt": "2026-12-03T15:11:19.395Z",
+      "title": "Trump stands by Hegseth as scrutiny of the Pentagon chief grows - Politico",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "d9bd844c8f40398b7a92520f3d3ba5c63ac433552332dabed9234b45b81ae08b",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump again stands behind Hegseth, slams 'false' report he's looking to replace him - WTOV",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxPOF9DdWxJUjJILWstSlgwYVR6UUJhclkyTFVub0UzU3NZaU5LSURxWmRrby16VEF6c0VnZE5hSmVwQlNoaUI3WUpqazU4Z2tFSGhsczhLYXBjWng5dEE1eXluVGtwN0tuT3diZkl2R282M2k3dGtZRWhsUFpkSHVPTVZOMHc1RlhOQ2lzdzRwZF9uaEtEYkl5QTBmMnZJbldCTlJpT1lKaXNfQ2NZaU5aY2hoTFIyZ3hTTThaSmtmcWxaNlROd3BWN0duZ3lwd250RFEwNnBuWjFKSUl6WWJsazU4WngtZ20zVlNXRDV5ZWNOUUx6eUE?oc=5\" target=\"_blank\">Trump again stands behind Hegseth, slams 'false' report he's looking to replace him</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WTOV</font>",
+        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPOF9DdWxJUjJILWstSlgwYVR6UUJhclkyTFVub0UzU3NZaU5LSURxWmRrby16VEF6c0VnZE5hSmVwQlNoaUI3WUpqazU4Z2tFSGhsczhLYXBjWng5dEE1eXluVGtwN0tuT3diZkl2R282M2k3dGtZRWhsUFpkSHVPTVZOMHc1RlhOQ2lzdzRwZF9uaEtEYkl5QTBmMnZJbldCTlJpT1lKaXNfQ2NZaU5aY2hoTFIyZ3hTTThaSmtmcWxaNlROd3BWN0duZ3lwd250RFEwNnBuWjFKSUl6WWJsazU4WngtZ20zVlNXRDV5ZWNOUUx6eUE?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 14:06:35 GMT",
+        "source": "WTOV",
+        "ageHours": 1.1
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "0f6ed93c73f2b3fff0494b28c099427468a9918ecc8a2f3a693230da389d9ce5",
-    "title": "Trump again stands behind Hegseth, slams 'false' report he's looking to replace him - KABB",
+    "postId": "446b5fadd8776a8687bcebac19f8d5cd938f0263cfc60d6749a055bcf6f47453",
+    "title": "Trump stands by Hegseth as scrutiny of the Pentagon chief grows - Politico",
     "bot": "jongsuk_pol_bot",
-    "runId": "47131446464",
-    "sentAt": "2026-12-03T14:51:19.673Z"
+    "runId": "47135443763",
+    "sentAt": "2026-12-03T15:11:19.016Z"
   }
 }
