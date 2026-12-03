@@ -11025,3 +11025,42 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump again stands behind Hegseth, slams 'false' report he's looking to replace him - WPDE
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump again stands behind Hegseth, slams 'false' report he's looking to replace him
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOTHkzRGlETC0yclpIenhzMVk5SjliaXotVjkxUFcyTkVIbDZidlBlR25aT040WFpTclk1aGlMS0JCUXRUaGFPWHE5SzlaN2ZOR0tOcFZzRTVjM1JfTGtiQ05iZURQMy13MjhNelBhMkNTOUwxbGgtYVNfVzk5Sk80c3NzQ1RPVVVRS2hiSEM5Nmloa3lJb01LRkM5Q2s3aUN5X3hwYzJQcWt3VDI5N2c2MmZFQmo2TVNSbUU2YWVkdnl2YWJvZ2RISjdSOEo5Ym9TdXhETUtJWVVCSDNJS29xR0RsUE9qM0ViMUZYZXhFdVdMeWo1?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump doubles down on Hegseth support, denies searching for replacement - Fox News
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump doubles down on Hegseth support, denies searching for replacement
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVHByV05oZHZzOHItbnp2STNOSm5zcE9DODhUbWhwM1Q0b3h1VFBPTE54RGNhVkNNcXdFcnN3UXVkS3lXR0U2enBKZlRRNGNxclNZN3htVHVQVWZ2Nk5jdHBVTFhIdWEyemZqT053S1M1TC00VFJCSlcwbkVFd0dydnY0c21IMjloOXZkVVk5QnRucENQVnd2RDJzSUQ?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump Denies Washington Post Report That He's Looking To Replace Hegseth - Yahoo
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump Denies Washington Post Report That He's Looking To Replace Hegseth
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiigFBVV95cUxQRlF3TUU4R3E5cGp2bVpZMUwwRzNlRnhnMmlUOENGS0hUZHdscTdMaU9vNEVhSC1rOFRIcmtiZGhDYVRkTkNGZ3F4UXpmNThGMUJPTlgzQXdjdlJhRzYzNm44MG05QWdiSFphMV9laUJjcVNkMDNMVC1NVXhnTVREMkFTclBDcTU1SHc?oc=5)
+
+---
+

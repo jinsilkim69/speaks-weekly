@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T14:11:15.900Z",
+  "lastCheckedAt": "2026-12-03T14:21:15.160Z",
   "seenPostIds": {
-    "7b9f9ef9d7095d9d7ac8198304a225bca8ea1e2524f666563bb78e50f0f8a370": {
-      "seenAt": "2026-12-01T09:41:18.522Z",
-      "title": "최민희 \"김민석 해당행위 중대\"…정청래 \"당대표도 공정하게\"(종합) - 연합뉴스",
-      "targetName": "김민석"
-    },
-    "eae93fbb84a99b62f7b27523bf04f377346966b2df5b61401c885844cfde817f": {
-      "seenAt": "2026-12-01T09:41:19.225Z",
-      "title": "정청래 \"최민희 징계 부당하다…김민석 징계 공정하게 하라\" - 프레시안",
-      "targetName": "김민석"
-    },
-    "207021c89da81c1caa874e124f3ff1037a64ea57d65b85b1a2a05458a49b91bc": {
-      "seenAt": "2026-12-01T09:41:20.055Z",
-      "title": "‘반도체 초과세수 국민배당’ 하루 만에 발 뺀 김민석…“아이디어 차원” - 아시아투데이",
-      "targetName": "김민석"
-    },
     "bceff72f42cf917cd93a4053edc6921009816e6a6eb55ae597c99dab328f4bfd": {
       "seenAt": "2026-12-01T09:51:19.511Z",
       "title": "신장식 “조희대 탄핵, 계속 시간 가고 있어 안타까워” - 시민일보",
@@ -2515,63 +2500,78 @@
       "seenAt": "2026-12-03T14:11:18.824Z",
       "title": "Trump again stands behind Hegseth, slams 'false' report he's looking to replace him - KATU",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "908df8561fa85555cf4aed72b97febd7c1e6699e7973ea6737762409a0be81d3": {
+      "seenAt": "2026-12-03T14:21:16.584Z",
+      "title": "Trump again stands behind Hegseth, slams 'false' report he's looking to replace him - WPDE",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "79689c234d455212f2469b53df4c4e58705c5426402ab90e2c211aec4ba1cb0e": {
+      "seenAt": "2026-12-03T14:21:17.361Z",
+      "title": "Trump doubles down on Hegseth support, denies searching for replacement - Fox News",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "6372c97fa2eea4e2eac50dad435b6de4bf08cc6c3b25f61457dc88fe6dbe286d": {
+      "seenAt": "2026-12-03T14:21:18.159Z",
+      "title": "Trump Denies Washington Post Report That He's Looking To Replace Hegseth - Yahoo",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "908df8561fa85555cf4aed72b97febd7c1e6699e7973ea6737762409a0be81d3",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Trump again stands behind Hegseth, slams 'false' report he's looking to replace him - WPDE",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMi9AFBVV95cUxOTHkzRGlETC0yclpIenhzMVk5SjliaXotVjkxUFcyTkVIbDZidlBlR25aT040WFpTclk1aGlMS0JCUXRUaGFPWHE5SzlaN2ZOR0tOcFZzRTVjM1JfTGtiQ05iZURQMy13MjhNelBhMkNTOUwxbGgtYVNfVzk5Sk80c3NzQ1RPVVVRS2hiSEM5Nmloa3lJb01LRkM5Q2s3aUN5X3hwYzJQcWt3VDI5N2c2MmZFQmo2TVNSbUU2YWVkdnl2YWJvZ2RISjdSOEo5Ym9TdXhETUtJWVVCSDNJS29xR0RsUE9qM0ViMUZYZXhFdVdMeWo1?oc=5\" target=\"_blank\">Trump again stands behind Hegseth, slams 'false' report he's looking to replace him</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WPDE</font>",
-        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOTHkzRGlETC0yclpIenhzMVk5SjliaXotVjkxUFcyTkVIbDZidlBlR25aT040WFpTclk1aGlMS0JCUXRUaGFPWHE5SzlaN2ZOR0tOcFZzRTVjM1JfTGtiQ05iZURQMy13MjhNelBhMkNTOUwxbGgtYVNfVzk5Sk80c3NzQ1RPVVVRS2hiSEM5Nmloa3lJb01LRkM5Q2s3aUN5X3hwYzJQcWt3VDI5N2c2MmZFQmo2TVNSbUU2YWVkdnl2YWJvZ2RISjdSOEo5Ym9TdXhETUtJWVVCSDNJS29xR0RsUE9qM0ViMUZYZXhFdVdMeWo1?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 14:06:05 GMT",
-        "source": "WPDE",
-        "ageHours": 0.1
+        "id": "34185ae73a0006945270d48252201b220cd97c69ded59b7146ff9470a4ce2881",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "[김종석의 왜]김민석 “이리로 오라”…정청래, 끝내 ‘거절’ - 채널A",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE5sM2cxaDZqcmVWUGp3Q3E5S1NLeFkwSnBsdWhKSXlCWUdxazJuNTRaWFBqbldFbVZId0xMLVNnVDlJSmhlMTQ1SUV5OXFVa2cyakV4ZXRyWHlTVUVMaE1rZ2M3ONIBY0FVX3lxTE5sM2cxaDZqcmVWUGp3Q3E5S1NLeFkwSnBsdWhKSXlCWUdxazJuNTRaWFBqbldFbVZId0xMLVNnVDlJSmhlMTQ1SUV5OXFVa2cyakV4ZXRyWHlTVUVMaE1rZ2M3OA?oc=5\" target=\"_blank\">[김종석의 왜]김민석 “이리로 오라”…정청래, 끝내 ‘거절’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">채널A</font>",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5sM2cxaDZqcmVWUGp3Q3E5S1NLeFkwSnBsdWhKSXlCWUdxazJuNTRaWFBqbldFbVZId0xMLVNnVDlJSmhlMTQ1SUV5OXFVa2cyakV4ZXRyWHlTVUVMaE1rZ2M3ONIBY0FVX3lxTE5sM2cxaDZqcmVWUGp3Q3E5S1NLeFkwSnBsdWhKSXlCWUdxazJuNTRaWFBqbldFbVZId0xMLVNnVDlJSmhlMTQ1SUV5OXFVa2cyakV4ZXRyWHlTVUVMaE1rZ2M3OA?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 12:24:00 GMT",
+        "source": "채널A",
+        "ageHours": 2
       },
       "delivered": [],
       "archived": false
     },
     {
       "post": {
-        "id": "79689c234d455212f2469b53df4c4e58705c5426402ab90e2c211aec4ba1cb0e",
+        "id": "be4e77f11d7b558e13dea812f88c09faf816a6173651d026fa3a2b124dd12e54",
         "targetId": "donald_trump",
         "targetName": "도널드 트럼프 (Donald Trump)",
         "targetTitle": "미국 대통령",
-        "title": "Trump doubles down on Hegseth support, denies searching for replacement - Fox News",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPVHByV05oZHZzOHItbnp2STNOSm5zcE9DODhUbWhwM1Q0b3h1VFBPTE54RGNhVkNNcXdFcnN3UXVkS3lXR0U2enBKZlRRNGNxclNZN3htVHVQVWZ2Nk5jdHBVTFhIdWEyemZqT053S1M1TC00VFJCSlcwbkVFd0dydnY0c21IMjloOXZkVVk5QnRucENQVnd2RDJzSUQ?oc=5\" target=\"_blank\">Trump doubles down on Hegseth support, denies searching for replacement</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fox News</font>",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVHByV05oZHZzOHItbnp2STNOSm5zcE9DODhUbWhwM1Q0b3h1VFBPTE54RGNhVkNNcXdFcnN3UXVkS3lXR0U2enBKZlRRNGNxclNZN3htVHVQVWZ2Nk5jdHBVTFhIdWEyemZqT053S1M1TC00VFJCSlcwbkVFd0dydnY0c21IMjloOXZkVVk5QnRucENQVnd2RDJzSUQ?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 13:30:12 GMT",
-        "source": "Fox News",
-        "ageHours": 0.7
+        "title": "Trump again stands behind Hegseth, slams 'false' report he's looking to replace him - WCIV",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZUt4Mk9MczFuVG43bUFYM1VkSVlHRXRKRHU2NGl1SS1UdUdZZlhHZHBhbGNOTFhXd2tDcVRQRGF6Tkh2STJuRjVzS1VTaU9OeHU3b1QyWkdxOFdLQ01fSXZ6NllBbGt5aEtBN2dxZlR3SFdaVTJsc0hkSHNQSjY5Vk84U1NOMFlZby1QNU1MRTd2aUY0eDE0cXFBVy1ZbTZNdGtzeXRnc21sMHhjNWhTcVVGSVliZk5oVE1DOTluNlJ5NUJGUEtTenhzVmVWbE56NGFEM2I4YS1scHN5aDJ3ZThtdW40WUk0REhYSm5ObWRTVTd3VjRuSWpR?oc=5\" target=\"_blank\">Trump again stands behind Hegseth, slams 'false' report he's looking to replace him</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WCIV</font>",
+        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZUt4Mk9MczFuVG43bUFYM1VkSVlHRXRKRHU2NGl1SS1UdUdZZlhHZHBhbGNOTFhXd2tDcVRQRGF6Tkh2STJuRjVzS1VTaU9OeHU3b1QyWkdxOFdLQ01fSXZ6NllBbGt5aEtBN2dxZlR3SFdaVTJsc0hkSHNQSjY5Vk84U1NOMFlZby1QNU1MRTd2aUY0eDE0cXFBVy1ZbTZNdGtzeXRnc21sMHhjNWhTcVVGSVliZk5oVE1DOTluNlJ5NUJGUEtTenhzVmVWbE56NGFEM2I4YS1scHN5aDJ3ZThtdW40WUk0REhYSm5ObWRTVTd3VjRuSWpR?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 14:08:49 GMT",
+        "source": "WCIV",
+        "ageHours": 0.2
       },
       "delivered": [],
       "archived": false
     },
     {
       "post": {
-        "id": "6372c97fa2eea4e2eac50dad435b6de4bf08cc6c3b25f61457dc88fe6dbe286d",
+        "id": "fd0390cd7ae94653df1877949e0a09c4a6895cf3010d7ad101497fbd8d153e09",
         "targetId": "donald_trump",
         "targetName": "도널드 트럼프 (Donald Trump)",
         "targetTitle": "미국 대통령",
-        "title": "Trump Denies Washington Post Report That He's Looking To Replace Hegseth - Yahoo",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQRlF3TUU4R3E5cGp2bVpZMUwwRzNlRnhnMmlUOENGS0hUZHdscTdMaU9vNEVhSC1rOFRIcmtiZGhDYVRkTkNGZ3F4UXpmNThGMUJPTlgzQXdjdlJhRzYzNm44MG05QWdiSFphMV9laUJjcVNkMDNMVC1NVXhnTVREMkFTclBDcTU1SHc?oc=5\" target=\"_blank\">Trump Denies Washington Post Report That He's Looking To Replace Hegseth</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo</font>",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRlF3TUU4R3E5cGp2bVpZMUwwRzNlRnhnMmlUOENGS0hUZHdscTdMaU9vNEVhSC1rOFRIcmtiZGhDYVRkTkNGZ3F4UXpmNThGMUJPTlgzQXdjdlJhRzYzNm44MG05QWdiSFphMV9laUJjcVNkMDNMVC1NVXhnTVREMkFTclBDcTU1SHc?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 13:47:02 GMT",
-        "source": "Yahoo",
-        "ageHours": 0.4
+        "title": "Trump says ouster of Nobel panel head proves political control over prize - Anadolu Ajansı",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPRE0xanM1YXZVczVwYzhRZFQtZnhfeG5iN3lKQXhuYU9oVlZacUpYWTZ5dktqZXB5enpEanZjMy1lNkVYbE4wbmxYNFdpVzlqa0pNWmdNaXRIMG85RnRNdWdBZkVFemhhel91d3RmQzR6S1NhNGE5eVhBU0xsMFpMLXB2WG9xek1JX3dPN2psTVE0Zzdfc3pqRzA4TGJJTmcwUWZpOUNHbnoxcGJTS1RYVUlENk1MZw?oc=5\" target=\"_blank\">Trump says ouster of Nobel panel head proves political control over prize</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anadolu Ajansı</font>",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRE0xanM1YXZVczVwYzhRZFQtZnhfeG5iN3lKQXhuYU9oVlZacUpYWTZ5dktqZXB5enpEanZjMy1lNkVYbE4wbmxYNFdpVzlqa0pNWmdNaXRIMG85RnRNdWdBZkVFemhhel91d3RmQzR6S1NhNGE5eVhBU0xsMFpMLXB2WG9xek1JX3dPN2psTVE0Zzdfc3pqRzA4TGJJTmcwUWZpOUNHbnoxcGJTS1RYVUlENk1MZw?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 14:00:49 GMT",
+        "source": "Anadolu Ajansı",
+        "ageHours": 0.3
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "cc6c3fbd1e0f66b56eb6be62323e841bab2674b8a4f6e070d9735adb40048ea8",
-    "title": "Trump again stands behind Hegseth, slams 'false' report he's looking to replace him - KATU",
+    "postId": "6372c97fa2eea4e2eac50dad435b6de4bf08cc6c3b25f61457dc88fe6dbe286d",
+    "title": "Trump Denies Washington Post Report That He's Looking To Replace Hegseth - Yahoo",
     "bot": "jongsuk_pol_bot",
-    "runId": "47123764066",
-    "sentAt": "2026-12-03T14:11:18.456Z"
+    "runId": "47125645246",
+    "sentAt": "2026-12-03T14:21:17.764Z"
   }
 }
