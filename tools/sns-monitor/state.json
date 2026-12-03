@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T08:31:15.809Z",
+  "lastCheckedAt": "2026-12-03T08:41:17.021Z",
   "seenPostIds": {
-    "da45a7660cb3260b2e8bbbf4992dd96bb3949bee7ea62d8f5ddc6bdcacf2cde3": {
-      "seenAt": "2026-12-01T03:11:16.152Z",
-      "title": "인사말하는 이재명 대통령 - 연합뉴스",
-      "targetName": "이재명"
-    },
-    "94ef1a3ad58fbd96d7140c1fa4dd6e067c171237d349a0543aca429b73e71b16": {
-      "seenAt": "2026-12-01T03:21:15.464Z",
-      "title": "홍준표, 한동훈 '가처분'에 \"10개월 지나 무슨 긴급성? 참 비열한 者\" - 조세일보",
-      "targetName": "한동훈"
-    },
-    "eaaa3e847e94b985fb0e9339170ff3bca2a7a583254bf8139b3af2a9055b4b50": {
-      "seenAt": "2026-12-01T03:31:15.858Z",
-      "title": "[정치] 홍준표 \"참 비열한 者다\"…한동훈 당원게시판 의혹 맹비난 | - 서울시정일보",
-      "targetName": "한동훈"
-    },
     "835c976006a33147e9dda069953bdd6e3d3ed7f444d1382ca12c62d2c29f9ec3": {
       "seenAt": "2026-12-01T03:31:16.521Z",
       "title": "與 조국당 도운 이유로 줄줄이 징계?...\"盧 정신 훼손하는 진영 갈라치기\" - 조선일보",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-03T08:31:18.616Z",
       "title": "한동훈이 내란몰이? \"장동혁, 어불성설 이야기\"｜이현종의 뉴스쇼 [문화일보] #shorts - 문화일보",
       "targetName": "한동훈"
+    },
+    "fb655625e7329b5babb6784d49e93dabbde5e9399fbd7195fbfd9b99590ee2c4": {
+      "seenAt": "2026-12-03T08:41:18.531Z",
+      "title": "오세훈 “반성의 완성은 화합”…한동훈 “돌아봐도 尹탄핵 필요” - 미주중앙일보",
+      "targetName": "한동훈"
+    },
+    "65e6b09f17d3f13d85a3b9c87d940cecc4120c9755658ae3c5994eb95511870a": {
+      "seenAt": "2026-12-03T08:41:19.344Z",
+      "title": "김민석, 曺겨냥 \"사법부, 계엄 때 발언했어야…행동규범 사라져\" - 연합뉴스TV",
+      "targetName": "김민석"
+    },
+    "1323e03067f6a76454cb55e898f7f13051b02548ba12b45a64c5cfdcaeaf4933": {
+      "seenAt": "2026-12-03T08:41:20.277Z",
+      "title": "정청래, ‘최민희의 강 건너라’는 송영길에 “거 참 말 많네” - 매일경제",
+      "targetName": "송영길"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "fb655625e7329b5babb6784d49e93dabbde5e9399fbd7195fbfd9b99590ee2c4",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "오세훈 “반성의 완성은 화합”…한동훈 “돌아봐도 尹탄핵 필요” - 미주중앙일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE9VSkdINHVOb093Sk1WNjlydlRoWXJhem4tcXlsTHNMVjU2eVJBVk1UX3BKeGpybUoyelRXS2JDNWRYNl9yNmZDU1EzVER1WGtWUkpXaDZnVTBhbm5JYnR4NHdB?oc=5\" target=\"_blank\">오세훈 “반성의 완성은 화합”…한동훈 “돌아봐도 尹탄핵 필요”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">미주중앙일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9VSkdINHVOb093Sk1WNjlydlRoWXJhem4tcXlsTHNMVjU2eVJBVk1UX3BKeGpybUoyelRXS2JDNWRYNl9yNmZDU1EzVER1WGtWUkpXaDZnVTBhbm5JYnR4NHdB?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 06:20:00 GMT",
-        "source": "미주중앙일보",
-        "ageHours": 1.5
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "65e6b09f17d3f13d85a3b9c87d940cecc4120c9755658ae3c5994eb95511870a",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "김민석, 曺겨냥 \"사법부, 계엄 때 발언했어야…행동규범 사라져\" - 연합뉴스TV",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11REMyN0hMNHV2YWhaRGdrdDFtRGZVQWowX2Rmem5wZXVFMmtxSFpnOUcyQW9vLWVIYmlzUmoyM2UtbFNsaDB2b0puUFYtOC04aGRKVS1sNUx2dzBoeG85OXU0TEo4Um8?oc=5\" target=\"_blank\">김민석, 曺겨냥 \"사법부, 계엄 때 발언했어야…행동규범 사라져\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스TV</font>",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11REMyN0hMNHV2YWhaRGdrdDFtRGZVQWowX2Rmem5wZXVFMmtxSFpnOUcyQW9vLWVIYmlzUmoyM2UtbFNsaDB2b0puUFYtOC04aGRKVS1sNUx2dzBoeG85OXU0TEo4Um8?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 00:43:00 GMT",
-        "source": "연합뉴스TV",
-        "ageHours": 7.1
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "1323e03067f6a76454cb55e898f7f13051b02548ba12b45a64c5cfdcaeaf4933",
-        "targetId": "song_younggil",
-        "targetName": "송영길",
-        "targetTitle": "소나무당 대표",
-        "title": "정청래, ‘최민희의 강 건너라’는 송영길에 “거 참 말 많네” - 매일경제",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0SmstMlhpbGpLNGJKVXJYV0w2YnFncmZiT2kzOEZYTGNpVEt6YzhIVjh0YkpZckJZV2FxcUpObS1RdVdXdi0yX3c3SDhDUldDcHQwcDJn?oc=5\" target=\"_blank\">정청래, ‘최민희의 강 건너라’는 송영길에 “거 참 말 많네”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일경제</font>",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0SmstMlhpbGpLNGJKVXJYV0w2YnFncmZiT2kzOEZYTGNpVEt6YzhIVjh0YkpZckJZV2FxcUpObS1RdVdXdi0yX3c3SDhDUldDcHQwcDJn?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 07:42:11 GMT",
-        "source": "매일경제",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "ca2aeb6470d5d185f6679f5dbce21bdb152aa67ccd9efa6e3e6591be4b74656c",
@@ -2741,13 +2693,93 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "d6ea0b46768e0784b556aba7671260820967fad4057c151a695d05e259fe4e6a",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "이재명 대통령, 수석ㆍ보좌관 회의에서 발언 - 연합뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzQWoxX1R4VUo1WDZaYzdoUFp6RnEyMzA2TlVMZ0FNRU5mZFBxRUd4VkNCZWpFNTBVR2FuaWVKV3NWSW9fU1haUm1lSjRKdHZETV9lMHZHTF9uNFEzZFhWb9IBYEFVX3lxTFBzQWoxX1R4VUo1WDZaYzdoUFp6RnEyMzA2TlVMZ0FNRU5mZFBxRUd4VkNCZWpFNTBVR2FuaWVKV3NWSW9fU1haUm1lSjRKdHZETV9lMHZHTF9uNFEzZFhWbw?oc=5\" target=\"_blank\">이재명 대통령, 수석ㆍ보좌관 회의에서 발언</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzQWoxX1R4VUo1WDZaYzdoUFp6RnEyMzA2TlVMZ0FNRU5mZFBxRUd4VkNCZWpFNTBVR2FuaWVKV3NWSW9fU1haUm1lSjRKdHZETV9lMHZHTF9uNFEzZFhWb9IBYEFVX3lxTFBzQWoxX1R4VUo1WDZaYzdoUFp6RnEyMzA2TlVMZ0FNRU5mZFBxRUd4VkNCZWpFNTBVR2FuaWVKV3NWSW9fU1haUm1lSjRKdHZETV9lMHZHTF9uNFEzZFhWbw?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 05:19:55 GMT",
+        "source": "연합뉴스",
+        "ageHours": 3.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "6ddd846aec981dbf2e32f8017e2b7f889bbfe9501c544d76b82c1895dae22575",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "민주당, 계엄 2주년 다큐멘터리 영화 관람… 김민석·정청래 “함께 헤쳐나가자” - 산경일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBCVTlRNE9yYjVnQXZWTWE3d2dXdmZ2VVhQWW4zSzBuQlY4NUVIckZSZWFPd2dYdE9SUHZkcUthTkRWN3ZDNmdyYVhSYW9TVXJnN3hHQ25YamVDVnp0SF8tSm9idmNWd2ZlQjRNM2xEaXU?oc=5\" target=\"_blank\">민주당, 계엄 2주년 다큐멘터리 영화 관람… 김민석·정청래 “함께 헤쳐나가자”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">산경일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCVTlRNE9yYjVnQXZWTWE3d2dXdmZ2VVhQWW4zSzBuQlY4NUVIckZSZWFPd2dYdE9SUHZkcUthTkRWN3ZDNmdyYVhSYW9TVXJnN3hHQ25YamVDVnp0SF8tSm9idmNWd2ZlQjRNM2xEaXU?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 07:14:22 GMT",
+        "source": "산경일보",
+        "ageHours": 1.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "2da5ab4295b85880df292a48781d4c975c7fdee03358d39d86d643bf2205c8cf",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "송영길 \"최민희의 강 건너야\"… 정청래 \"무자격자가 나서면 될 일도 안 돼\" | - 대전일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE9oSGhWSDFhWG05RnhoaTZLUk9FemRlbFEwUEVvQkt1WVpva09CTlN3dlFQWTRad1BpaHhyV1JWcFpyTlRTM21uZVd5OC1HaEMxVkl6VzhtQUl2dThDUVNkWlhaTWdmekpBNUFFVy04bVJSNGs?oc=5\" target=\"_blank\">송영길 \"최민희의 강 건너야\"… 정청래 \"무자격자가 나서면 될 일도 안 돼\" |</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">대전일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oSGhWSDFhWG05RnhoaTZLUk9FemRlbFEwUEVvQkt1WVpva09CTlN3dlFQWTRad1BpaHhyV1JWcFpyTlRTM21uZVd5OC1HaEMxVkl6VzhtQUl2dThDUVNkWlhaTWdmekpBNUFFVy04bVJSNGs?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 07:10:57 GMT",
+        "source": "대전일보",
+        "ageHours": 1.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "f584919904bfae08aa990925972a4e9f4b5bb46c1d4b5c00188c2593d354be3c",
+        "targetId": "song_younggil",
+        "targetName": "송영길",
+        "targetTitle": "소나무당 대표",
+        "title": "송영길 “최민희의 강 건너야”…정청래 “입 싸고 말 많다, 쯧쯧” - 시사저널",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFA4cDhDS3lmQ0RVQkJDQlVFMEhxQS1VNFRKOWVMS1hibm1JWHpCOG8xdjB0Uk5leXB0VDQtODdENGY0X3pmeElBbzdVT0RZc0tRTFBKdVZBb0M4Q2kyYVJSUy14el9NbFFvNjd3SkRoY9IBc0FVX3lxTE9HRVNmeXVqYTIzckxaUTBPR181aXplZVVTbzlCV0F0bGI0bXg0b2pMMzh2aTNBNHlacGZPVmdkQXBWdWQtWU13ZXdwQkdyS1FfUFdFN3k3VUdXcndDQzRUY01Udm9mY3lMYUszdXI2bVpuNnc?oc=5\" target=\"_blank\">송영길 “최민희의 강 건너야”…정청래 “입 싸고 말 많다, 쯧쯧”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">시사저널</font>",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4cDhDS3lmQ0RVQkJDQlVFMEhxQS1VNFRKOWVMS1hibm1JWHpCOG8xdjB0Uk5leXB0VDQtODdENGY0X3pmeElBbzdVT0RZc0tRTFBKdVZBb0M4Q2kyYVJSUy14el9NbFFvNjd3SkRoY9IBc0FVX3lxTE9HRVNmeXVqYTIzckxaUTBPR181aXplZVVTbzlCV0F0bGI0bXg0b2pMMzh2aTNBNHlacGZPVmdkQXBWdWQtWU13ZXdwQkdyS1FfUFdFN3k3VUdXcndDQzRUY01Udm9mY3lMYUszdXI2bVpuNnc?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 08:32:12 GMT",
+        "source": "시사저널",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "e1d942101a91ad37320d8f9daf20ec70ceef50bb6999abcba61dc6b36f84a511",
+        "targetId": "song_younggil",
+        "targetName": "송영길",
+        "targetTitle": "소나무당 대표",
+        "title": "송영길 \"'최민희의 강' 건너야\"... 정청래 \"거 참 말 많네\" - OhmyNews",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE1kbnR1NlJ6WFMxaUNVXzl1M05SSFdvVkFhSndNd2pxdnVyV2ljX2locGl2TW01ZmJXOWF6WFlzdFNNZXJHSlVmeHA3THl4YUJTd2RtOXdhbllyclJNTEFtUGVsWHpvbHpaM18zNUJ3MVNXLXpQV2w40gF0QVVfeXFMTmFPUzR1S01VUzFPTm1zeGhtaU54ZlRMOG54MzV4M041N2FJRldyWGwzeHVKMUF0T1VFN0g3YWpuWkluNFFHRk9MMDFpQVRHcHF4YVo0MGZDVnVYUGpvdGhCVEY5MTlad2lHdDkxcVlKR05EZjU?oc=5\" target=\"_blank\">송영길 \"'최민희의 강' 건너야\"... 정청래 \"거 참 말 많네\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OhmyNews</font>",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1kbnR1NlJ6WFMxaUNVXzl1M05SSFdvVkFhSndNd2pxdnVyV2ljX2locGl2TW01ZmJXOWF6WFlzdFNNZXJHSlVmeHA3THl4YUJTd2RtOXdhbllyclJNTEFtUGVsWHpvbHpaM18zNUJ3MVNXLXpQV2w40gF0QVVfeXFMTmFPUzR1S01VUzFPTm1zeGhtaU54ZlRMOG54MzV4M041N2FJRldyWGwzeHVKMUF0T1VFN0g3YWpuWkluNFFHRk9MMDFpQVRHcHF4YVo0MGZDVnVYUGpvdGhCVEY5MTlad2lHdDkxcVlKR05EZjU?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 08:02:00 GMT",
+        "source": "OhmyNews",
+        "ageHours": 0.7
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "13d22f923bb8b057cb13700e6a441b34f81793a61e0f621d98224ba8f5aa78cd",
-    "title": "한동훈이 내란몰이? \"장동혁, 어불성설 이야기\"｜이현종의 뉴스쇼 [문화일보] #shorts - 문화일보",
+    "postId": "1323e03067f6a76454cb55e898f7f13051b02548ba12b45a64c5cfdcaeaf4933",
+    "title": "정청래, ‘최민희의 강 건너라’는 송영길에 “거 참 말 많네” - 매일경제",
     "bot": "jongsuk_pol_bot",
-    "runId": "47067210081",
-    "sentAt": "2026-12-03T08:31:18.242Z"
+    "runId": "47068730511",
+    "sentAt": "2026-12-03T08:41:19.856Z"
   }
 }
