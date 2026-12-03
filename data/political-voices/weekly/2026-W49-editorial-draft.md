@@ -10674,3 +10674,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 與, '서울의 밤' 단체관람…김민석·정청래 떨어져 '냉랭' - 이데일리
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 與, '서울의 밤' 단체관람…김민석·정청래 떨어져 '냉랭'
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMigAFBVV95cUxOWll0OGNtRXQ2MVo1WENHQnhBRk1mREk2bnFIYzJncUJJY2V4Y1pjdG1SU3Fnc1did081R2w3LU5DU3ZxYlJ6a3BVa3ZVMVBuRVJGMlpkVXhGUTB1dl82dUNnV0ZsVG5XTlBHUFE4TGlPcnROWDRoanV2R18zc3N0VQ?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길 "'최민희의 강' 건너야"... 정청래 "거 참 말 많네" - OhmyNews
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 "'최민희의 강' 건너야"... 정청래 "거 참 말 많네"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTE1kbnR1NlJ6WFMxaUNVXzl1M05SSFdvVkFhSndNd2pxdnVyV2ljX2locGl2TW01ZmJXOWF6WFlzdFNNZXJHSlVmeHA3THl4YUJTd2RtOXdhbllyclJNTEFtUGVsWHpvbHpaM18zNUJ3MVNXLXpQV2w4?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** President Trump Pardons Boxing Legend Joe Louis - iHeart
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] President Trump Pardons Boxing Legend Joe Louis
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMilAFBVV95cUxPbVFsaHJQUWhxZFJJZGd5dV9KTzlOZDluTnk0dWFnMzh5enE3bHNOYVpzZnNuOU83TlRMLXZTWnR5Y3JkMUtXMlZGVDVCOGNwUmZFVVQxOW4xQXNxNFliLWxiNDN1a3RXQ2tJaWNwMVU3SDQ0dWJSd2MxN21PNEhKdmpvQ2I1Y0EyWkt3RF9ncTVUeV840gGcAUFVX3lxTE1jcWdna3lpUllENVFEazVyUXk1RVhINVQzVW1ORFNhNWRibU1zcU5UU0txZkd2UVgydzc3amZDXzk5NXhGdkNXcU10RUZtRms1Q1JMZHNmSl84Wk13WGpyM1pjQlZsRFh3TEI1dXZWbm45YTdXVE1ZWjEwMmtEdDFySTBhajhyemtPZ0hqS2VvVHpxZlBRbDgxaXg5Qg?oc=5)
+
+---
+

@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T12:21:15.143Z",
+  "lastCheckedAt": "2026-12-03T12:31:20.245Z",
   "seenPostIds": {
-    "1ffd4d52ac690d2881c8d58c5fa4c82a44c6240478037cad8a179767e882cc1a": {
-      "seenAt": "2026-12-01T08:11:16.339Z",
-      "title": "최민희 \"김민석 해당행위 중대\"…정청래 \"당대표도 공정하게\"(종합) - 연합뉴스",
-      "targetName": "정청래"
-    },
-    "6a536f25e5d2bf9fc21d892cd7d6ed0d15cfb3c94ad3cffb5479a1d31998087e": {
-      "seenAt": "2026-12-01T08:11:17.064Z",
-      "title": "Trump Media & Technology Group Corp. (DJT) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "abbd0a9c999e2785ca1b93bac7d2aa4eb44139c6b1ef286806b004cdc665bae0": {
       "seenAt": "2026-12-01T08:11:17.790Z",
       "title": "안철수, ‘한동훈 복권’ 의총 소집 친한계 직격…“당원과 국민 앞에 부끄럽지 않나” - 프리진뉴스",
@@ -2510,14 +2500,46 @@
       "seenAt": "2026-12-03T12:21:17.194Z",
       "title": "조국 \"2년만에 '내란 격퇴 연합' 흩어져…민주당 중심으론 안 돼\" - 프레시안",
       "targetName": "조국"
+    },
+    "facd71759437c4c6c49a18ef2fbf437f80b14a96aa580589946261d458a6d30e": {
+      "seenAt": "2026-12-03T12:31:21.885Z",
+      "title": "與, '서울의 밤' 단체관람…김민석·정청래 떨어져 '냉랭' - 이데일리",
+      "targetName": "김민석"
+    },
+    "e1b743d403f9d81f8841b04a8c2c462d05105623599a7d09e5330a6a495a6be8": {
+      "seenAt": "2026-12-03T12:31:22.746Z",
+      "title": "송영길 \"'최민희의 강' 건너야\"... 정청래 \"거 참 말 많네\" - OhmyNews",
+      "targetName": "송영길"
+    },
+    "ecdb40c1571ca58012ff50f156df58c52c634bdca1bb2cff06ee5c52de2644f0": {
+      "seenAt": "2026-12-03T12:31:23.605Z",
+      "title": "President Trump Pardons Boxing Legend Joe Louis - iHeart",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "2b36fbcfb6736f7106587f9188cdccb4ae53d79b207aeea68e0bc6d12e0442ae",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump rejects decision to rename California’s John Wayne Airport amid controversy over late actor’s comments - WYFF",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa2tFRnBkVzRfenhFR0FLRVBUVHVQVXVWU2Rab0Z5emlxYmxxV1RxeWVQOElXQU5WcEVDM0NUdDdNX2JRNjdjU19jNXg4NEdsY1JiSFQ3a0dseWFxMnU5WG9keFNmelFIUEpDRERhSVhQcWdoZmQ1QUhRS05NY1NxMGtsY2tZa2lRWFZF?oc=5\" target=\"_blank\">Trump rejects decision to rename California’s John Wayne Airport amid controversy over late actor’s comments</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WYFF</font>",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa2tFRnBkVzRfenhFR0FLRVBUVHVQVXVWU2Rab0Z5emlxYmxxV1RxeWVQOElXQU5WcEVDM0NUdDdNX2JRNjdjU19jNXg4NEdsY1JiSFQ3a0dseWFxMnU5WG9keFNmelFIUEpDRERhSVhQcWdoZmQ1QUhRS05NY1NxMGtsY2tZa2lRWFZF?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 12:28:17 GMT",
+        "source": "WYFF",
+        "ageHours": 0.1
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "e19a035b5739fdaa765f77b231278eb0d07646bc1542313f9594edc01224900f",
-    "title": "조국 \"2년만에 '내란 격퇴 연합' 흩어져…민주당 중심으론 안 돼\" - 프레시안",
+    "postId": "ecdb40c1571ca58012ff50f156df58c52c634bdca1bb2cff06ee5c52de2644f0",
+    "title": "President Trump Pardons Boxing Legend Joe Louis - iHeart",
     "bot": "jongsuk_pol_bot",
-    "runId": "47104734112",
-    "sentAt": "2026-12-03T12:21:16.719Z"
+    "runId": "47106382376",
+    "sentAt": "2026-12-03T12:31:23.169Z"
   }
 }
