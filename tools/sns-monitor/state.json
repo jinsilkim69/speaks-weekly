@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T08:41:17.021Z",
+  "lastCheckedAt": "2026-12-03T08:51:15.063Z",
   "seenPostIds": {
-    "835c976006a33147e9dda069953bdd6e3d3ed7f444d1382ca12c62d2c29f9ec3": {
-      "seenAt": "2026-12-01T03:31:16.521Z",
-      "title": "與 조국당 도운 이유로 줄줄이 징계?...\"盧 정신 훼손하는 진영 갈라치기\" - 조선일보",
-      "targetName": "조국"
-    },
-    "de3a99698a4fd79b288f9878a55c7c542c4b89a0fe94c50c15380a82e06380ce": {
-      "seenAt": "2026-12-01T03:41:18.067Z",
-      "title": "김민석, 현금살포 비판에 “반도체 초과세수, 국민적 기여 존재” - 중앙일보",
-      "targetName": "김민석"
-    },
-    "d09760affc870ba762ade04751237761ae2660b173dea81347e4118560984f82": {
-      "seenAt": "2026-12-01T03:41:18.697Z",
-      "title": "박지원 “정청래도 대통령에 대한 충성심 강해, 분당 없을 것” [김은지의 뉴스IN] - 시사IN",
-      "targetName": "정청래"
-    },
     "5ea5a36a008e99dc167ddc5216e2dae888639673d1bbefe6c6045f04fc76d822": {
       "seenAt": "2026-12-01T03:51:16.396Z",
       "title": "조국혁신당 \"與, '조국 지지' 이호철 징계 절차 멈추라…진보 진영 갈라치기\" - 뉴시스",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-03T08:41:20.277Z",
       "title": "정청래, ‘최민희의 강 건너라’는 송영길에 “거 참 말 많네” - 매일경제",
       "targetName": "송영길"
+    },
+    "ca2aeb6470d5d185f6679f5dbce21bdb152aa67ccd9efa6e3e6591be4b74656c": {
+      "seenAt": "2026-12-03T08:51:16.422Z",
+      "title": "Trump pardons boxing legend Joe Louis over tax issues - Al Jazeera",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "67fd99387e573734d1703a5c261eb94389a29f2ddf6ed7247eb29f14732ea9b6": {
+      "seenAt": "2026-12-03T08:51:17.199Z",
+      "title": "Trump shares cartoon of UFC CEO Dana White as White House press secretary on Truth Social - WXLV",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "54cbe026fdeca17874896b5ec4c5db9ac1fbcbd4cf4452e6eb9616a6a291642e": {
+      "seenAt": "2026-12-03T08:51:17.957Z",
+      "title": "송영길 \"최민희의 강 건너야\"…정청래 \"무자격자, 입도 싸고 다언이 병\" - KBC광주방송",
+      "targetName": "정청래"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "ca2aeb6470d5d185f6679f5dbce21bdb152aa67ccd9efa6e3e6591be4b74656c",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Trump pardons boxing legend Joe Louis over tax issues - Al Jazeera",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPZHRTdEZEeWNfWjV3RDhTNlF1OGs5UGhQMHE2SHJfUTRnSEo5Vk1KbDRqc1RJS0k4UXpBN2tnSFh2ZUVJS0RtVV92emRMWW5GSWhiNy1UMl85bzdJYTRCOHllRC1RWlJLQU52ZGJlMFpWUVp0SXY1ZHpNYVdmaUFvM25VMVpsZmY3bEtnN2tTR0NOUTJCZHh2VzR30gGfAUFVX3lxTE5wUXlVaXEtU2ZoLWEwY05wZWZZQnRDTXpIM2RVR0FEY0VMSTZHZmQySlFEbnpmUVFLaE1QZGMwVXE3R0Z5bk13anZHTkREMXZVTlZXWE8taWliSmVFeXlNZWR6YjFVM05mS0hQUks1NE5paG9KelQ0cmVZcllvUTFYUXc4OU1jY0o0VXBYWGtVM2lpNEJ2eERLdVhtV0ZUdw?oc=5\" target=\"_blank\">Trump pardons boxing legend Joe Louis over tax issues</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Al Jazeera</font>",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZHRTdEZEeWNfWjV3RDhTNlF1OGs5UGhQMHE2SHJfUTRnSEo5Vk1KbDRqc1RJS0k4UXpBN2tnSFh2ZUVJS0RtVV92emRMWW5GSWhiNy1UMl85bzdJYTRCOHllRC1RWlJLQU52ZGJlMFpWUVp0SXY1ZHpNYVdmaUFvM25VMVpsZmY3bEtnN2tTR0NOUTJCZHh2VzR30gGfAUFVX3lxTE5wUXlVaXEtU2ZoLWEwY05wZWZZQnRDTXpIM2RVR0FEY0VMSTZHZmQySlFEbnpmUVFLaE1QZGMwVXE3R0Z5bk13anZHTkREMXZVTlZXWE8taWliSmVFeXlNZWR6YjFVM05mS0hQUks1NE5paG9KelQ0cmVZcllvUTFYUXc4OU1jY0o0VXBYWGtVM2lpNEJ2eERLdVhtV0ZUdw?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 07:15:59 GMT",
-        "source": "Al Jazeera",
-        "ageHours": 0.6
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "67fd99387e573734d1703a5c261eb94389a29f2ddf6ed7247eb29f14732ea9b6",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Trump shares cartoon of UFC CEO Dana White as White House press secretary on Truth Social - WXLV",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMinANBVV95cUxNNmdaT3h6c2F3eGpjT0UtNnpNM0RON01SUnpkMTl2Y1d6dmRJQ2FORk9lMzk3ejJtVms1emFxY2I5bGhIRGtNZERXN3BNdE5FbGpWVkFWLTlBb052WlRRQTJxSFBoS0RCQ3RmeXpQWndUQXZsTERBdWJQeW90ZjFoV1d0UjNxVmxDQmhiLUdZbEZxbG9UNHF1Y09PN21jWFJRd1ZhZ2E5dDBTc09LY0ljeVVNNmk4c0VERjVpRnBTRUFCdGNELU40VUtUbW9qcmZLT29EazM0Nng5Q1lOeFEzYWpneDY2R25mNk5BLVdNM2FWaENoMFlubjNCSHlfZHJ6MXhEQlRxZnMwQ1gtS0RZUG1uMmRMb3JwLURzeV9GeGYySk1UNjNPaG0wS0p2NnVlMGZlLVlJeGptZHVwblk0cGNtcVR3LWJPNmVQeWJoOG9SamJhOVRELTVscEZrQWpFY2VtdzFLMmt2elFQUDhfU1hldnNzV2ZTZGpITHdlbmNEMzlqVVhpZ2ZCbFZ2TTBCc3JHQnRXZmRPWm9M?oc=5\" target=\"_blank\">Trump shares cartoon of UFC CEO Dana White as White House press secretary on Truth Social</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WXLV</font>",
-        "link": "https://news.google.com/rss/articles/CBMinANBVV95cUxNNmdaT3h6c2F3eGpjT0UtNnpNM0RON01SUnpkMTl2Y1d6dmRJQ2FORk9lMzk3ejJtVms1emFxY2I5bGhIRGtNZERXN3BNdE5FbGpWVkFWLTlBb052WlRRQTJxSFBoS0RCQ3RmeXpQWndUQXZsTERBdWJQeW90ZjFoV1d0UjNxVmxDQmhiLUdZbEZxbG9UNHF1Y09PN21jWFJRd1ZhZ2E5dDBTc09LY0ljeVVNNmk4c0VERjVpRnBTRUFCdGNELU40VUtUbW9qcmZLT29EazM0Nng5Q1lOeFEzYWpneDY2R25mNk5BLVdNM2FWaENoMFlubjNCSHlfZHJ6MXhEQlRxZnMwQ1gtS0RZUG1uMmRMb3JwLURzeV9GeGYySk1UNjNPaG0wS0p2NnVlMGZlLVlJeGptZHVwblk0cGNtcVR3LWJPNmVQeWJoOG9SamJhOVRELTVscEZrQWpFY2VtdzFLMmt2elFQUDhfU1hldnNzV2ZTZGpITHdlbmNEMzlqVVhpZ2ZCbFZ2TTBCc3JHQnRXZmRPWm9M?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 06:41:48 GMT",
-        "source": "WXLV",
-        "ageHours": 1.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "54cbe026fdeca17874896b5ec4c5db9ac1fbcbd4cf4452e6eb9616a6a291642e",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "송영길 \"최민희의 강 건너야\"…정청래 \"무자격자, 입도 싸고 다언이 병\" - KBC광주방송",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzV0dxTk1OUGhPUzAtLWxpelpPSkJTbDRBUktLb2xaOVZXNUMyTjk5M2xIZ0JGTG9Ra1h4eVY4VHFLM1VIbVJ6WVNUWDBWNU8wYkNqRVMwa3ZUcGJFZkFnZQ?oc=5\" target=\"_blank\">송영길 \"최민희의 강 건너야\"…정청래 \"무자격자, 입도 싸고 다언이 병\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBC광주방송</font>",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzV0dxTk1OUGhPUzAtLWxpelpPSkJTbDRBUktLb2xaOVZXNUMyTjk5M2xIZ0JGTG9Ra1h4eVY4VHFLM1VIbVJ6WVNUWDBWNU8wYkNqRVMwa3ZUcGJFZkFnZQ?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 07:58:29 GMT",
-        "source": "KBC광주방송",
-        "ageHours": 0
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "89bfc25c831ca7e70501bab55c3591ab8b1a7d87f094170cc0e226bdb2f2e097",
@@ -2773,13 +2725,29 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "683314eb58f99aae5e160126eb66b6ffa5ae3683c635cd40de57126c8d8eb88e",
+        "targetId": "song_younggil",
+        "targetName": "송영길",
+        "targetTitle": "소나무당 대표",
+        "title": "정청래, ‘최민희의 강 건너라’는 송영길에 “거 참 말 많네” - 매일경제",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiRkFVX3lxTE9UMms0cmczaGFpOHRSSThkR0NSdEd0TmI1MnpydWhxdUdRSmprWnBjbHdQN3lRQkdydlFmQnpoakE3Z0VZZEE?oc=5\" target=\"_blank\">정청래, ‘최민희의 강 건너라’는 송영길에 “거 참 말 많네”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일경제</font>",
+        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9UMms0cmczaGFpOHRSSThkR0NSdEd0TmI1MnpydWhxdUdRSmprWnBjbHdQN3lRQkdydlFmQnpoakE3Z0VZZEE?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 07:42:11 GMT",
+        "source": "매일경제",
+        "ageHours": 1.2
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "1323e03067f6a76454cb55e898f7f13051b02548ba12b45a64c5cfdcaeaf4933",
-    "title": "정청래, ‘최민희의 강 건너라’는 송영길에 “거 참 말 많네” - 매일경제",
+    "postId": "54cbe026fdeca17874896b5ec4c5db9ac1fbcbd4cf4452e6eb9616a6a291642e",
+    "title": "송영길 \"최민희의 강 건너야\"…정청래 \"무자격자, 입도 싸고 다언이 병\" - KBC광주방송",
     "bot": "jongsuk_pol_bot",
-    "runId": "47068730511",
-    "sentAt": "2026-12-03T08:41:19.856Z"
+    "runId": "47070285003",
+    "sentAt": "2026-12-03T08:51:17.580Z"
   }
 }

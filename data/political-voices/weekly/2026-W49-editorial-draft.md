@@ -9920,3 +9920,42 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump pardons boxing legend Joe Louis over tax issues - Al Jazeera
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump pardons boxing legend Joe Louis over tax issues
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZHRTdEZEeWNfWjV3RDhTNlF1OGs5UGhQMHE2SHJfUTRnSEo5Vk1KbDRqc1RJS0k4UXpBN2tnSFh2ZUVJS0RtVV92emRMWW5GSWhiNy1UMl85bzdJYTRCOHllRC1RWlJLQU52ZGJlMFpWUVp0SXY1ZHpNYVdmaUFvM25VMVpsZmY3bEtnN2tTR0NOUTJCZHh2VzR30gGfAUFVX3lxTE5wUXlVaXEtU2ZoLWEwY05wZWZZQnRDTXpIM2RVR0FEY0VMSTZHZmQySlFEbnpmUVFLaE1QZGMwVXE3R0Z5bk13anZHTkREMXZVTlZXWE8taWliSmVFeXlNZWR6YjFVM05mS0hQUks1NE5paG9KelQ0cmVZcllvUTFYUXc4OU1jY0o0VXBYWGtVM2lpNEJ2eERLdVhtV0ZUdw?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump shares cartoon of UFC CEO Dana White as White House press secretary on Truth Social - WXLV
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump shares cartoon of UFC CEO Dana White as White House press secretary on Truth Social
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMinANBVV95cUxNNmdaT3h6c2F3eGpjT0UtNnpNM0RON01SUnpkMTl2Y1d6dmRJQ2FORk9lMzk3ejJtVms1emFxY2I5bGhIRGtNZERXN3BNdE5FbGpWVkFWLTlBb052WlRRQTJxSFBoS0RCQ3RmeXpQWndUQXZsTERBdWJQeW90ZjFoV1d0UjNxVmxDQmhiLUdZbEZxbG9UNHF1Y09PN21jWFJRd1ZhZ2E5dDBTc09LY0ljeVVNNmk4c0VERjVpRnBTRUFCdGNELU40VUtUbW9qcmZLT29EazM0Nng5Q1lOeFEzYWpneDY2R25mNk5BLVdNM2FWaENoMFlubjNCSHlfZHJ6MXhEQlRxZnMwQ1gtS0RZUG1uMmRMb3JwLURzeV9GeGYySk1UNjNPaG0wS0p2NnVlMGZlLVlJeGptZHVwblk0cGNtcVR3LWJPNmVQeWJoOG9SamJhOVRELTVscEZrQWpFY2VtdzFLMmt2elFQUDhfU1hldnNzV2ZTZGpITHdlbmNEMzlqVVhpZ2ZCbFZ2TTBCc3JHQnRXZmRPWm9M?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 송영길 "최민희의 강 건너야"…정청래 "무자격자, 입도 싸고 다언이 병" - KBC광주방송
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 "최민희의 강 건너야"…정청래 "무자격자, 입도 싸고 다언이 병"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzV0dxTk1OUGhPUzAtLWxpelpPSkJTbDRBUktLb2xaOVZXNUMyTjk5M2xIZ0JGTG9Ra1h4eVY4VHFLM1VIbVJ6WVNUWDBWNU8wYkNqRVMwa3ZUcGJFZkFnZQ?oc=5)
+
+---
+
