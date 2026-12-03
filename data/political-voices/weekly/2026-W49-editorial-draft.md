@@ -8607,3 +8607,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 李대통령, 7일 김민석·정청래 등 與4선들과 靑만찬…통합 - 연합뉴스 한민족센터
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 李대통령, 7일 김민석·정청래 등 與4선들과 靑만찬…통합
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidEFVX3lxTE9OSXRSRDRhSWxIREE1bmZFc000d0ZuNjk3QUVZZ2xQWE5zcWZqT1BPQzI2aXlwTUhhREZXUU5ZcmtuSHZGbG1XSjVONnRueGs1Q1llWklXU2JTamhVYlVWT0JORWRXM25EYkdSNS1lLVRsYzlU?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국 “민주당 중심으론 강력한 연합 구축 못 해…혁신당이 중심 정당 될 것” - 매일경제
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국 “민주당 중심으론 강력한 연합 구축 못 해…혁신당이 중심 정당 될 것”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5KSzdPSWxNLXJhWnhSeVB3QzFlbFFLanVXZWgxbkVuaUxZeFpBdXBFRXJfUEhwazVfZUxMWWVnMkNQS1RhZnc?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국 “집권당 허약해 내란 세력이 李에 폭언하고 국민 기만” - 세계일보
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국 “집권당 허약해 내란 세력이 李에 폭언하고 국민 기만”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE1meHlaNnBfRGRYMkpvWFU1WWpZZVZOMmlFZ19zZE5JRkFZSXdiaGltZ056bENLSmx4RDRZT1MyMDhSczRHX3JmajY0X0VvRDN0M3VETjZNcXJ1TEpMYThwYWU5YnFMMzhjWFEw0gFUQVVfeXFMTVJwdmdRNk9odTMwZFkyZ0FDQ3NrdkxTdXUzQUdkOFZYTjNqVXlaNnJ1VEowamRBaFRUSG02aU16QkF2TVItc0g3UXMxZmZsRFJYdjND?oc=5)
+
+---
+

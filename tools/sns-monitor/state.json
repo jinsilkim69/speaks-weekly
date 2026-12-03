@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T03:01:14.238Z",
+  "lastCheckedAt": "2026-12-03T03:11:17.623Z",
   "seenPostIds": {
-    "ea3301d8ebbd74827fbaa7b88b324edcd27d4bbb34154930f2d1c437f8b2b7ac": {
-      "seenAt": "2026-11-30T08:41:14.918Z",
-      "title": "유승민 “김민석 ‘국민배당’은 ‘빚내서 퍼주기’” - 헤럴드경제",
-      "targetName": "김민석"
-    },
-    "472f43aead794a124690f25088d9a791ce755ef17790426582f4caca1256901b": {
-      "seenAt": "2026-11-30T08:41:15.590Z",
-      "title": "최민희 “민주당서 정치적 사망선고…정청래 지지 후회안해” - 동아일보",
-      "targetName": "정청래"
-    },
-    "a05624e7a57b0eb6808267834d22e8433e1410b2cf8a080001d9bd17b4fa7c84": {
-      "seenAt": "2026-11-30T08:41:16.266Z",
-      "title": "[쇼츠] 중징계 받은 최민희, 김민석 면전서 “정청래 지지 후회 안해” - 천지일보",
-      "targetName": "정청래"
-    },
     "07fa947a27a99f070685156c0d3361544b71ff00b44a4f2f4ccafdb131a1cf72": {
       "seenAt": "2026-11-30T08:51:16.880Z",
       "title": "조희대 탄핵 위해 손맞은 더불어민주당·조국혁신당·진보당·기본소득당·사회민주당 - OhmyNews",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-03T03:01:16.855Z",
       "title": "李, 김민석·정청래 등 4선 의원 7일 만찬…당 내분 수습 나서나 - 중앙일보",
       "targetName": "정청래"
+    },
+    "7677d7336b2356134b010ccea7c67ce6ff7282c2e5c5305f22056e2637e08083": {
+      "seenAt": "2026-12-03T03:11:19.293Z",
+      "title": "李대통령, 7일 김민석·정청래 등 與4선들과 靑만찬…통합 - 연합뉴스 한민족센터",
+      "targetName": "정청래"
+    },
+    "896050ce288358c25d2c933239b35f3644434a555323b314ca203e2ee04918e1": {
+      "seenAt": "2026-12-03T03:11:20.023Z",
+      "title": "조국 “민주당 중심으론 강력한 연합 구축 못 해…혁신당이 중심 정당 될 것” - 매일경제",
+      "targetName": "조국"
+    },
+    "5651ebdbcd9f0a5562a5e0d0b5222118ae6f4f7dab4590ca7452728d9b604420": {
+      "seenAt": "2026-12-03T03:11:20.770Z",
+      "title": "조국 “집권당 허약해 내란 세력이 李에 폭언하고 국민 기만” - 세계일보",
+      "targetName": "조국"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "7677d7336b2356134b010ccea7c67ce6ff7282c2e5c5305f22056e2637e08083",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "李대통령, 7일 김민석·정청래 등 與4선들과 靑만찬…통합 - 연합뉴스 한민족센터",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE9OSXRSRDRhSWxIREE1bmZFc000d0ZuNjk3QUVZZ2xQWE5zcWZqT1BPQzI2aXlwTUhhREZXUU5ZcmtuSHZGbG1XSjVONnRueGs1Q1llWklXU2JTamhVYlVWT0JORWRXM25EYkdSNS1lLVRsYzlU?oc=5\" target=\"_blank\">李대통령, 7일 김민석·정청래 등 與4선들과 靑만찬…통합</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스 한민족센터</font>",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OSXRSRDRhSWxIREE1bmZFc000d0ZuNjk3QUVZZ2xQWE5zcWZqT1BPQzI2aXlwTUhhREZXUU5ZcmtuSHZGbG1XSjVONnRueGs1Q1llWklXU2JTamhVYlVWT0JORWRXM25EYkdSNS1lLVRsYzlU?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 02:01:33 GMT",
-        "source": "연합뉴스 한민족센터",
-        "ageHours": 0.5
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "896050ce288358c25d2c933239b35f3644434a555323b314ca203e2ee04918e1",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "조국 “민주당 중심으론 강력한 연합 구축 못 해…혁신당이 중심 정당 될 것” - 매일경제",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiRkFVX3lxTE5KSzdPSWxNLXJhWnhSeVB3QzFlbFFLanVXZWgxbkVuaUxZeFpBdXBFRXJfUEhwazVfZUxMWWVnMkNQS1RhZnc?oc=5\" target=\"_blank\">조국 “민주당 중심으론 강력한 연합 구축 못 해…혁신당이 중심 정당 될 것”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일경제</font>",
-        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5KSzdPSWxNLXJhWnhSeVB3QzFlbFFLanVXZWgxbkVuaUxZeFpBdXBFRXJfUEhwazVfZUxMWWVnMkNQS1RhZnc?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 01:18:03 GMT",
-        "source": "매일경제",
-        "ageHours": 1.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "5651ebdbcd9f0a5562a5e0d0b5222118ae6f4f7dab4590ca7452728d9b604420",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "조국 “집권당 허약해 내란 세력이 李에 폭언하고 국민 기만” - 세계일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE1meHlaNnBfRGRYMkpvWFU1WWpZZVZOMmlFZ19zZE5JRkFZSXdiaGltZ056bENLSmx4RDRZT1MyMDhSczRHX3JmajY0X0VvRDN0M3VETjZNcXJ1TEpMYThwYWU5YnFMMzhjWFEw0gFUQVVfeXFMTVJwdmdRNk9odTMwZFkyZ0FDQ3NrdkxTdXUzQUdkOFZYTjNqVXlaNnJ1VEowamRBaFRUSG02aU16QkF2TVItc0g3UXMxZmZsRFJYdjND?oc=5\" target=\"_blank\">조국 “집권당 허약해 내란 세력이 李에 폭언하고 국민 기만”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">세계일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1meHlaNnBfRGRYMkpvWFU1WWpZZVZOMmlFZ19zZE5JRkFZSXdiaGltZ056bENLSmx4RDRZT1MyMDhSczRHX3JmajY0X0VvRDN0M3VETjZNcXJ1TEpMYThwYWU5YnFMMzhjWFEw0gFUQVVfeXFMTVJwdmdRNk9odTMwZFkyZ0FDQ3NrdkxTdXUzQUdkOFZYTjNqVXlaNnJ1VEowamRBaFRUSG02aU16QkF2TVItc0g3UXMxZmZsRFJYdjND?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 02:18:11 GMT",
-        "source": "세계일보",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "028e5657d6bc2e648273d2e948b4e538aeb42ed8bbcda3c69d09f916c370a00d",
@@ -2805,13 +2757,61 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "2ecb617b0a750093bcb0d5785c7e220c34befaeb658a371e48d2d0b880aa50e9",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "장동혁, 이재명 대통령에 \"진짜 내란 벌이는 자는 누구인가\" - 시사포커스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5oUHg5SFF2TkZNWmNEV1VjT2h1ZXU2NGdmN1hyNEFZaUJuVl9Fal93YVFaTHc4NWJLZGNONWZ4WEpGcFRCVGxTWFJqQ2I1cVAydy00alk0ZzV4dHFmY3YxTGIzTTZhWDFrZUZxTHpCaw?oc=5\" target=\"_blank\">장동혁, 이재명 대통령에 \"진짜 내란 벌이는 자는 누구인가\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">시사포커스</font>",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oUHg5SFF2TkZNWmNEV1VjT2h1ZXU2NGdmN1hyNEFZaUJuVl9Fal93YVFaTHc4NWJLZGNONWZ4WEpGcFRCVGxTWFJqQ2I1cVAydy00alk0ZzV4dHFmY3YxTGIzTTZhWDFrZUZxTHpCaw?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 02:51:18 GMT",
+        "source": "시사포커스",
+        "ageHours": 0.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "5d06577e860d3d32665dff6d0412dccfcdc3f75cc7cd909075e2f74ce5a9c0af",
+        "targetId": "song_younggil",
+        "targetName": "송영길",
+        "targetTitle": "소나무당 대표",
+        "title": "송영길 “유시민, 거의 70인데 눈빛이 무서워…적개심과 분노가 이글” - 매일경제",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aZTNybXQwLXFSOExmbVpVTXdTdXdVUmpKb2E5MW1NT3ZoV1ZEMzFMcEJKb2hGMTdUWFFuUnVGUlNNazk3ZGZPREluTkRBbUpBMGFfUGpR?oc=5\" target=\"_blank\">송영길 “유시민, 거의 70인데 눈빛이 무서워…적개심과 분노가 이글”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일경제</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aZTNybXQwLXFSOExmbVpVTXdTdXdVUmpKb2E5MW1NT3ZoV1ZEMzFMcEJKb2hGMTdUWFFuUnVGUlNNazk3ZGZPREluTkRBbUpBMGFfUGpR?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 02:02:42 GMT",
+        "source": "매일경제",
+        "ageHours": 1.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "ca4d4d73ff72dbd62002a2f09aba80f6da402c13fdcc059f4f38288945cf0a94",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국 “지금 민주당 중심으론 연합 못해…혁신당이 중심될 것” - 서울경제",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzWHczNUtNamhuRlVBQnZta21MZWdhZkp3dW95cG82XzVEYTBweDFkUTk4d1MyQzNKc2NCWjVkWElnSnBfMzRGMVBOZHJBQ0liRmfSAVNBVV95cUxOT3FRR0hSTHNWeFlMOHlvNS1DLXp5WjBraVFQVDdwaXhFSzAzcm9lT1lNVm9kUGhVWGY3djc0SUFfTTZ2TXN3b294T01aVUZoblZiZw?oc=5\" target=\"_blank\">조국 “지금 민주당 중심으론 연합 못해…혁신당이 중심될 것”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">서울경제</font>",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzWHczNUtNamhuRlVBQnZta21MZWdhZkp3dW95cG82XzVEYTBweDFkUTk4d1MyQzNKc2NCWjVkWElnSnBfMzRGMVBOZHJBQ0liRmfSAVNBVV95cUxOT3FRR0hSTHNWeFlMOHlvNS1DLXp5WjBraVFQVDdwaXhFSzAzcm9lT1lNVm9kUGhVWGY3djc0SUFfTTZ2TXN3b294T01aVUZoblZiZw?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 00:31:57 GMT",
+        "source": "서울경제",
+        "ageHours": 2.7
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "d713a520f2a58b95002ffdb4495a206f0beb93bf3abc6ec43b14bfb58745d083",
-    "title": "李, 김민석·정청래 등 4선 의원 7일 만찬…당 내분 수습 나서나 - 중앙일보",
+    "postId": "5651ebdbcd9f0a5562a5e0d0b5222118ae6f4f7dab4590ca7452728d9b604420",
+    "title": "조국 “집권당 허약해 내란 세력이 李에 폭언하고 국민 기만” - 세계일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47024330330",
-    "sentAt": "2026-12-03T03:01:16.502Z"
+    "runId": "47025655258",
+    "sentAt": "2026-12-03T03:11:20.405Z"
   }
 }
