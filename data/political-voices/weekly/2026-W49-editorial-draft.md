@@ -10986,3 +10986,42 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump Denies Report On Replacing Pete Hegseth - iHeart
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump Denies Report On Replacing Pete Hegseth
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMikgFBVV95cUxNQzQzemRkbEdLUnA0cE80VGdvNGlhUmlDTUpya0tYMDZnYkN5dW5kWDJST3FhRzBSZGdUa3U3VmNEQTNBQ0FCN09TMVhiUzR1cjE0WERrd1I0YjlLdV9TNUFWU3BrVFNoM094UGNDbWNYU0xtZXJtVlFLUExuSUVlUzEzVEc1TXg5R0VHck1vSEs0QdIBmgFBVV95cUxPZGl6NEtaeGNmbldZeE55aXQwVXdqS19sRllDRTlGWWViLWlzaDdSbVVycXN1WlB3NEozYTl4V2lEMlViNHJzOHkxdjZBcFhXR1BzdkNQLWs5eGZiUTdJdnNiS3VKLWhiQnBLc0l5UUVJa1pxUzRUZkpIMkhtV0ROWk5VMURCSG0xQ3B3WkJjcHBkMVdEaUcwUWp3?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 "5월 광주 참혹한 기억, 2024년 12월 우릴 이끌어" #Shorts - 오마이TV - OhmyNews
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 "5월 광주 참혹한 기억, 2024년 12월 우릴 이끌어" #Shorts
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMif0FVX3lxTE1vcHRsWjVGUl9YdEtZUFlEVTFtbEVDTVNkb0YwWnhvZGNkZTREUjhJUFVOWmNuVEVjNW1RX2FLeGF5d29xOHp1TlgzLURCZkdfNEdTQm1ualRMYTNUT3FXY0NBVWloT3JWUXNyQVA4a3NlU0NzTzNoNjllUTZibVU?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump again stands behind Hegseth, slams 'false' report he's looking to replace him - KATU
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump again stands behind Hegseth, slams 'false' report he's looking to replace him
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNeGVCcFJja055ZWFPSl9XM05mcUk4UDQwRFJZRzZET0dPMEJKeFJJSW9NVXoyRlMzLXY4dzhWcUZ3ZHVnYjZVUDlEN2owSUxqX2dnWUQzQVhFYTM0MV9VeExIYXJmR2VCeEc3My04b1VpeW9kZ0lqdFFlN1d2aDBrMjk4TURWbDNEZUV4ZDVlRF9EX3Y0UjJFcTJXQXZfUHNJblZyaTR5M2YtZTFkalVUZlN1aHpkZ0E0TGJ0NERFYk4zeDlQcXc2Vmo5TmxSMXpjYzBvOEt3UnRheG12QklIRXdjUnVTS3YyY1NYZ09BXzlyODZ0?oc=5)
+
+---
+
