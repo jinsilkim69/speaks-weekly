@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T13:41:19.209Z",
+  "lastCheckedAt": "2026-12-03T13:51:15.796Z",
   "seenPostIds": {
-    "1d1a72c0ebe896a49902b557b190cd4e287802013a611ae8014bf0d6e4c6db85": {
-      "seenAt": "2026-12-01T09:11:29.896Z",
-      "title": "토론하는 이재명 대통령 - 연합뉴스",
-      "targetName": "이재명"
-    },
-    "80152cc7aa1fdf68806ee0c3b17a3f55da6348c2facf6111f409f360528428ce": {
-      "seenAt": "2026-12-01T09:11:30.741Z",
-      "title": "“조작 제명은 원천 무효” 한동훈, ‘가처분 승부수’ 통할까…김종인, 2일 《전영기의 빅샷》 출연 - 시사저널",
-      "targetName": "한동훈"
-    },
-    "c947bf6d16f1f8b4715032495226474bfa189202ae2d49711a100acba12bde46": {
-      "seenAt": "2026-12-01T09:11:31.696Z",
-      "title": "경찰, '김병기 공천헌금 의혹 묵인' 정청래·김현지 불송치 - MBC 뉴스",
-      "targetName": "정청래"
-    },
     "b9964de54de7ea5d4d72c4a6629dcec631ff39cf9084cddd1c5662de8e485fca": {
       "seenAt": "2026-12-01T09:21:15.518Z",
       "title": "\"최민희 중징계 '부당'\"…정청래, 또 '김민석 직격' - 뉴스토마토",
@@ -2515,14 +2500,24 @@
       "seenAt": "2026-12-03T13:41:21.976Z",
       "title": "Ranting Trump, 80, Unravels Over His Greatest Humiliation - The Daily Beast",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "cae3965da961756d9b23ef86dc12a46cbc0ad032ffd9b46bbdf5667d4897ba8e": {
+      "seenAt": "2026-12-03T13:51:17.218Z",
+      "title": "정청래, 김민석 겨냥 “최민희가 당원정지 2년이면 ‘반분신’은 20년” - 미주중앙일보",
+      "targetName": "김민석"
+    },
+    "f11c09150088df2b0029c13f960311889ab6de37abb3b5f590e824cc6bca3979": {
+      "seenAt": "2026-12-03T13:51:17.932Z",
+      "title": "김민석 옆자리 거절한 정청래…당내선 “미래 논할 시간에 정쟁” - 한겨레",
+      "targetName": "정청래"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "36fe93240a674cd1e498b906d97e8c72065ff2bc6be8c88f6927cd1ed494cb93",
-    "title": "Ranting Trump, 80, Unravels Over His Greatest Humiliation - The Daily Beast",
+    "postId": "f11c09150088df2b0029c13f960311889ab6de37abb3b5f590e824cc6bca3979",
+    "title": "김민석 옆자리 거절한 정청래…당내선 “미래 논할 시간에 정쟁” - 한겨레",
     "bot": "jongsuk_pol_bot",
-    "runId": "47118264223",
-    "sentAt": "2026-12-03T13:41:21.619Z"
+    "runId": "47120057783",
+    "sentAt": "2026-12-03T13:51:17.548Z"
   }
 }
