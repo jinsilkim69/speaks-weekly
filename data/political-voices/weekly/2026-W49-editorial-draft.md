@@ -8685,3 +8685,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 이 대통령, 7일 김민석·정청래 등 여당 4선들과 만찬 - MBC 뉴스
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이 대통령, 7일 김민석·정청래 등 여당 4선들과 만찬
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTE9faUl5RHN4TXB4S1A2RnFjYk5LY1FBYU80dlRoVURVbHFtQmg3b29LX3NKQzlQXzR6Yi1iOGQ1Z0IxMWptWlRCT1lHX0lHOXhMc0MxV2pnc1djYmRMd3dFdXpuYi1INjlTcXdfazhVY3pRbjd3anZjQ9IBeEFVX3lxTE9SbFJuTjJseHdUQ1pSd0xIbzBjTUJuZlktVDNOZEJlTTZXcEVXUy1ybDg4NERFNWdhZGxRQ2NLQXczNWc3M1lFR3lRNW5wUTU4Yl9FZ1o5LXFGc2lVZDNMMkZZblo1dC1RQU1mQlBJcEdHN3JMOWx2MQ?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 "12·3 내란의 밤 동지들 똘똘 뭉쳐야…李 정부 성공 위해" - 조세일보
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 "12·3 내란의 밤 동지들 똘똘 뭉쳐야…李 정부 성공 위해"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidEFVX3lxTFBkdUdCbjdnLXUyY3NqWldFVkVkcmxoTnZoN1dYd0JxN05RRkFXeFRPZHNjN2h4cWFDQjZyNXlILUxuc3hZVVFJUzNhaTRPcmp2dGVfZjk4NXphZU5yaFpxbS1JMlBXbmQyajhrT3BNekZmNGJE?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 고성군, 송영길·이인영 국회의원 면담에서 지역 현안 건의 > 뉴스데스크 - MBC 강원영동
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 고성군, 송영길·이인영 국회의원 면담에서 지역 현안 건의 > 뉴스데스크
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5VMXdvMEhFUFgxdkJsUTNsZk0teGJpT0laLVZLenRuV2Mzc2hfUkRvaXVGTjlxd0pyR1dhSHZNUllzUV9MU0RURHQwYw?oc=5)
+
+---
+
