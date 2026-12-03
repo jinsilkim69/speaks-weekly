@@ -8724,3 +8724,42 @@
 
 ---
 
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** [포토] 이준석 의원, 이기인 위원장 단식농성장 찾아 대화 - 파이낸스투데이
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이준석 의원, 이기인 위원장 단식농성장 찾아 대화
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE52dE5LRTh4UU14TF85M2xjdVR5LWNIN1dqTExHVXRWQm1vX3Yxd1MybnhvckdPNWNFb2d0VWFWZnNDcGVPUF81bVhPT1VvZldpMnNKZ1pjcWpLODlWbWd5RFJ5NlZ0clB2S0I2dw?oc=5)
+
+---
+
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** 신장식 “민주당, 간 보지 말고 탄핵의 칼 빼 들었으면 빨리 써야…9일 전 처리 촉구” - YTN
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 신장식 “민주당, 간 보지 말고 탄핵의 칼 빼 들었으면 빨리 써야…9일 전 처리 촉구”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yNDNqM0lMWFNzY1p4Qjl1aXM4ekx6M2ZlTzFGQUt5c3g5bzNobU9odXdzR0hXaUJIYlBnNjRfZGRwN2hLQkNJOUxNQlNPM1V3bkxVRG4zLV93Z3lZM3c?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 “국민과 함께 친위쿠데타 저지…더 위대한 대한민국 만들 것” - 일간투데이
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 “국민과 함께 친위쿠데타 저지…더 위대한 대한민국 만들 것”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE9iSWp1aUZpVV9wOXhpQ2VvSWdfdEV4ZEs5d2NmN3l2bGg5X1pYNGJ1UHBET1E5VUZEeWZ1SDZkdk1hcFREcEl6aEg0YlpKd0xtdlFGZl9HV3JiQnU4XzFxRUVnS0dEMXJSVkpj?oc=5)
+
+---
+
