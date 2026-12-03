@@ -10596,3 +10596,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 2026년 12월 3일…장동혁, 한동훈, 오세훈의 메시지 [이런뉴스] - KBS 뉴스
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 2026년 12월 3일…장동혁, 한동훈, 오세훈의 메시지
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nc2pHQ1ZHVDgxZHc3RjF3elBZMlBNYllBdjNPQzdSaWdBSFd0bEd3ZUdjYjF5MWxkNy04eE1BeEVMdkdpSUViS1FlSUhzWmx1QU1fYnlYSno0dFE?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** ′계엄의 강′ 못 건넌 장동혁의 국힘…한동훈 복당하면 바뀔까 - KPI뉴스
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] ′계엄의 강′ 못 건넌 장동혁의 국힘…한동훈 복당하면 바뀔까
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBENnVKUVFxU3pMMk5JSFRzWjJwcy1pQjFZZmNIQ2lkX0t4c3hoTWxwVHpFel9PZDVQeEFCVk1DdUk2OTQtQUZkcEZYSmxFMmdmQVFQZC1hRdIBU0FVX3lxTE03R05lNF92MGdLbHBCam1LMUVmR2duV0d6d29ETFR0bzhrc016QkFxbDh4RklUYTdMdTM4TFZjUDlrTjN1MlRVdHhvWkx1OEw3NWFR?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 장동혁 “지금이 내란” 오세훈·한동훈 “사과”… 엇갈린 보수 - 서울신문
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 장동혁 “지금이 내란” 오세훈·한동훈 “사과”… 엇갈린 보수
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9xUExMTnNVcjZ2NTFfOVY3bDNiSzRlX09YUUFqZDRIMXFRWlFsdGgtT1UtY1hhd2xNVkNFWGtEZnNIaUxjV01Wa19HMkEyd1djcjdDSVlTWQ?oc=5)
+
+---
+
