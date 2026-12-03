@@ -11285,3 +11285,16 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump denies planning to fire ‘smart’ and ‘tough’ defence secretary Hegseth - Al Jazeera
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump denies planning to fire ‘smart’ and ‘tough’ defence secretary Hegseth
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMisgFBVV95cUxQZUp2VmJNR1YtQm1OaTRhTGUtbE9fYTdVY1dzdjBYZkFvamxxWjR6ellRaGVNOElRRXhUZlU3bHNEclNWbzJ6TVJWZk9RVFJXd1hXQWFJR2ZGblV0clE1c1c0TldzN290SVlhN2sxcjZBSVZTejBZWm01TkpXbWd4LTZFcVFQSkRua1A0Yi1RM1ZhLW1tVDZDZllRM0Etd2JienlMTS1TaVdtaWZxM0N1QkJR0gG3AUFVX3lxTE4wMmNlVEJDZGN3Q3Jpb0FGVnoxX3FDMzlscVQ2UTMtWk5XdFJRUk5CSXQtdG5lZGpXdFlUdHVWMnl5QkdqNldiaVY4YzQyVmRBY2NvNUJXVFhvSU91LTRYVXdtWlR2WktNMWpzNDFxeWRha2FzSjNUU2R1akV2bTRkdkxaMGxDSWl6bGRaUWRfb0R2eEswR0pUQ2k2YVpWbHFVQzY3Njd4LWE5b2NpelJIUVVqTTF6VQ?oc=5)
+
+---
+
