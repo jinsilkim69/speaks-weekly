@@ -9959,3 +9959,42 @@
 
 ---
 
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길 "최민희의 강 건너야"…정청래 "무자격자, 입도 싸고 다언이 병" - KBC광주방송
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 "최민희의 강 건너야"…정청래 "무자격자, 입도 싸고 다언이 병"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzV0dxTk1OUGhPUzAtLWxpelpPSkJTbDRBUktLb2xaOVZXNUMyTjk5M2xIZ0JGTG9Ra1h4eVY4VHFLM1VIbVJ6WVNUWDBWNU8wYkNqRVMwa3ZUcGJFZkFnZQ?oc=5)
+
+---
+
+## [검색 후보] 천하람 (직함 확인 필요)
+**기사 제목:** 천하람 "조희대 탄핵 사유 쥐어짜서 만드나" - 경인종합일보
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 천하람 "조희대 탄핵 사유 쥐어짜서 만드나"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE81RlpaZXRLQl92Q1J0b0RiU2VjWW9FX1RRbkg2dTBKcDczdHlqeTJlWG1yYlBMZ0YzRlhuRGl2SU1paW9KWXJOdlNNdHVEbXI0N2xLWHp2UHYwTUVkSWptMHV1Q0dFeGgybUhna3Zn?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 비판해 중징계 받은 조용우 “입틀막 정치 탄압” - 부산일보
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 비판해 중징계 받은 조용우 “입틀막 정치 탄압”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidEFVX3lxTFB2QVVIS19HbVpZOWFuX193ajJUX0ZsN0QteDY4ODI0aF9JTFVRVnlMdlUyVnVfYUlOT3BWQUI0R1hDY1J6WnpnLVNhVlFJZHhNVkRPeF9zbkpwNnRLdlFjejdobUlPRUc1XzJHam9pdTNxQmM3?oc=5)
+
+---
+
