@@ -8295,3 +8295,42 @@
 
 ---
 
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길, 정청래 향해 '승복' 촉구…"최민희의 강 건너야" - 데일리안
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길, 정청래 향해 '승복' 촉구…"최민희의 강 건너야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GajhtU2Qyc1Vid0NZbVlFSjZyWXkzczFSaG9MT3lNUndLdVNEbmhPeTkzbDlKdE1OZVNZc0pYZklBTkhRRkpzc2V4bnpDekRNb3lZ?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 「M포토」 조국혁신당 ‘빛의 혁명 2주년’ 기념 - M이코노미뉴스
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 「M포토」 조국혁신당 ‘빛의 혁명 2주년’ 기념
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iZE5pMXhuMTZ4cUY1ZVc5bXFmUTVMTVN0TGYtbm9WVzlJaXVxVkhmRHhVdE9EbkFfV04wNm9ha2wySExhcEtpVEdRdEtvUTd5c0g0RF9KUkItdjdCNTBaYWNndVBJcXM?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 “12·3 동지·전우들 똘똘 뭉쳐야”…국회담장 넘는 CCTV 공개 - 채널A
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 “12·3 동지·전우들 똘똘 뭉쳐야”…국회담장 넘는 CCTV 공개
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQdUpPa0VqZldhYWJobFczV0hWRFhMSkU4MW9wVWE2allsSG1FUUtXZE8xRFpWYWY0UF9ZWGNkaVBkOGFBeTIwaTNCanRWcWl4TnNiLWJac1hsNmpzZlctREVRUdIBY0FVX3lxTFBQdUpPa0VqZldhYWJobFczV0hWRFhMSkU4MW9wVWE2allsSG1FUUtXZE8xRFpWYWY0UF9ZWGNkaVBkOGFBeTIwaTNCanRWcWl4TnNiLWJac1hsNmpzZlctREVRUQ?oc=5)
+
+---
+
