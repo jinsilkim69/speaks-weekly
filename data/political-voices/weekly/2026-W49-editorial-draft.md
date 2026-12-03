@@ -8373,3 +8373,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석, 조희대 사법부 겨냥 "계엄 때 즉각 발언했어야" - 조선일보
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석, 조희대 사법부 겨냥 "계엄 때 즉각 발언했어야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMikAFBVV95cUxQeTBiNzRLcWpRODlQcktaX2ZidmZ4TkhuMjdxV2R0UTlQZzl4VE9wUU8zQUxlRGJMNURBbzhtRXoxcnE2eVJTZmZRbU1OSGxTaElXc3RwdEF4OUZYRFdDYUhXanVRUk9GUHdsXzMyUjBzdWxyYnZ1SHdsX1JQTEZWcG9lWUtsbVM2MVRjeTBXTEY?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 “사법부, 계엄 포고문 나온 순간 입장 냈어야” 비판 - 동아일보
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 “사법부, 계엄 포고문 나온 순간 입장 냈어야” 비판
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTFBjbzZiWXBSTU9FUlk2Tk9fX09JdUhfQm5zN0NKcjdENE9IcVdZMjctcjZWRENkNTlnZ0Y2UmE4TURiMFFCRDhMblpQalRVaDhMNTExVUdBeTA3YzZyQ2xIMzdnb20tYjRFb3pua3VFdlFiREczWXU00gFmQVVfeXFMTTQ3UExDWVFDTkN4ejJUVDhPdmVEU3FENERaRTBycXRHZEo4UVNwbkhac1p6ZXFfU0hDMDBDaGNaQ0xpWWFDRjZHZEtFVlJoZmE2Yy14MjNWS0FKenU3RmRJOUdZZEZn?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 직접 겨냥한 송영길…“징계 승복하고 ‘최민희의 강’ 건너라” - 시사저널
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 직접 겨냥한 송영길…“징계 승복하고 ‘최민희의 강’ 건너라”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE5hQWZGamkzRFQxUmtSTjJNNjUzVERyOEhodXhQRUFRLVV2STJwWFNJR2ZsalJFdDYtTHEzZUNMWXNYcHI3MFdONjB2eEFUbEVETW92ZGM4dEpneDNGcXcwSFg0eXlHQ0h6ckhEQUh5Y9IBc0FVX3lxTFBnUlRPR2Jublktam1IRk04aGlZZkhYUko2U1IzS0NNUGpTcmRQM2Zlc2NGSV92WVBpaHNmVnJmTHI0aHZ3VmZPdG1WR3EwXzM4bmRJX1ZFVjZtMHUtT1NXa3ZVYkQ3RmNIcmRQYWM5bUpIOGc?oc=5)
+
+---
+
