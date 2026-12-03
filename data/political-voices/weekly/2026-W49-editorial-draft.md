@@ -10102,3 +10102,42 @@
 
 ---
 
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길 "'최민희의 강' 건너야"... 정청래 "거 참 말 많네" - OhmyNews
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 "'최민희의 강' 건너야"... 정청래 "거 참 말 많네"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTE1kbnR1NlJ6WFMxaUNVXzl1M05SSFdvVkFhSndNd2pxdnVyV2ljX2locGl2TW01ZmJXOWF6WFlzdFNNZXJHSlVmeHA3THl4YUJTd2RtOXdhbllyclJNTEFtUGVsWHpvbHpaM18zNUJ3MVNXLXpQV2w40gF0QVVfeXFMTmFPUzR1S01VUzFPTm1zeGhtaU54ZlRMOG54MzV4M041N2FJRldyWGwzeHVKMUF0T1VFN0g3YWpuWkluNFFHRk9MMDFpQVRHcHF4YVo0MGZDVnVYUGpvdGhCVEY5MTlad2lHdDkxcVlKR05EZjU?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 정청래, ‘최민희의 강 건너라’는 송영길에 “거 참 말 많네” - 매일경제
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, ‘최민희의 강 건너라’는 송영길에 “거 참 말 많네”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9UMms0cmczaGFpOHRSSThkR0NSdEd0TmI1MnpydWhxdUdRSmprWnBjbHdQN3lRQkdydlFmQnpoakE3Z0VZZEE?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 “국민이 목숨 걸고 지킨 민주주의, 잊지 않겠다” > 뉴스 - 지데일리
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 “국민이 목숨 걸고 지킨 민주주의, 잊지 않겠다” > 뉴스
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE9wYlQ1TkpuRWxrLTZOT3gyV2hFLXYzZk9OZkM3UmlsNVF0YzBOVlF5SWM0SzZ4VDgwMXdVODktWDNVRDdNOUFYZERRTG1QQXAzV3RWNnpIREJfTDl2eGEzVklkOWtlNzVYeDNDcA?oc=5)
+
+---
+
