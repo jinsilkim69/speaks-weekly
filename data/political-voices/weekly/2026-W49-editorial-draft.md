@@ -11064,3 +11064,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** [김종석의 왜]김민석 “이리로 오라”…정청래, 끝내 ‘거절’ - 채널A
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 “이리로 오라”…정청래, 끝내 ‘거절’
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5sM2cxaDZqcmVWUGp3Q3E5S1NLeFkwSnBsdWhKSXlCWUdxazJuNTRaWFBqbldFbVZId0xMLVNnVDlJSmhlMTQ1SUV5OXFVa2cyakV4ZXRyWHlTVUVMaE1rZ2M3ONIBY0FVX3lxTE5sM2cxaDZqcmVWUGp3Q3E5S1NLeFkwSnBsdWhKSXlCWUdxazJuNTRaWFBqbldFbVZId0xMLVNnVDlJSmhlMTQ1SUV5OXFVa2cyakV4ZXRyWHlTVUVMaE1rZ2M3OA?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump again stands behind Hegseth, slams 'false' report he's looking to replace him - WCIV
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump again stands behind Hegseth, slams 'false' report he's looking to replace him
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZUt4Mk9MczFuVG43bUFYM1VkSVlHRXRKRHU2NGl1SS1UdUdZZlhHZHBhbGNOTFhXd2tDcVRQRGF6Tkh2STJuRjVzS1VTaU9OeHU3b1QyWkdxOFdLQ01fSXZ6NllBbGt5aEtBN2dxZlR3SFdaVTJsc0hkSHNQSjY5Vk84U1NOMFlZby1QNU1MRTd2aUY0eDE0cXFBVy1ZbTZNdGtzeXRnc21sMHhjNWhTcVVGSVliZk5oVE1DOTluNlJ5NUJGUEtTenhzVmVWbE56NGFEM2I4YS1scHN5aDJ3ZThtdW40WUk0REhYSm5ObWRTVTd3VjRuSWpR?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump says ouster of Nobel panel head proves political control over prize - Anadolu Ajansı
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump says ouster of Nobel panel head proves political control over prize
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMitgFBVV95cUxPRE0xanM1YXZVczVwYzhRZFQtZnhfeG5iN3lKQXhuYU9oVlZacUpYWTZ5dktqZXB5enpEanZjMy1lNkVYbE4wbmxYNFdpVzlqa0pNWmdNaXRIMG85RnRNdWdBZkVFemhhel91d3RmQzR6S1NhNGE5eVhBU0xsMFpMLXB2WG9xek1JX3dPN2psTVE0Zzdfc3pqRzA4TGJJTmcwUWZpOUNHbnoxcGJTS1RYVUlENk1MZw?oc=5)
+
+---
+
