@@ -8490,3 +8490,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석, 曺겨냥 “계엄 때 침묵한 사법부 부끄러워” - 중앙일보
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석, 曺겨냥 “계엄 때 침묵한 사법부 부끄러워”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XbnQzd0pMMFdmM3lYdTNrVkRrQ0VFQWhuX2NKa2ZiZTdvNzFKOVl6dEwzYU43Ulp1V2RDX0dJbVBrMzRHMi1hYnlBTlJqY1U5bG1kbHpn?oc=5)
+
+---
+
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 이기인 비대위원장 단식농성장 방문한 이준석 의원 - 한국아이닷컴
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이기인 비대위원장 단식농성장 방문한 이준석 의원
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTFAwczJGYkthYkhlM1gzSGlnY1FpTElOQ1F0cTBJb3RncDJDanR5WWJXS1JtYlhIYlF5d2ZUbTZuZW5tRlZCSmh6SDZEU2h4NFpNR1M2Z09XRVJhRFJDcW1vTE1oS3hzRzZJZmNj0gFvQVVfeXFMTklMYng0c2l1QXFEWjBMTkR1WlJqcV92cVpTR2ZjakZIckhvb0M4RElIZ3p6ZkhzRHVYQlZHVlBpSHFUZWlxWU00MjNQRlZwZ2NJVUFZQU94UGhqNi1BWVl6SkM3WndwSXNDV2VjVEpZ?oc=5)
+
+---
+
+## [검색 후보] 천하람 (직함 확인 필요)
+**기사 제목:** 개혁신당 천하람 "비상계엄처럼 대법원장 탄핵도 헌법 파괴…민주당 정신차려야" - OBS경인TV
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 개혁신당 천하람 "비상계엄처럼 대법원장 탄핵도 헌법 파괴…민주당 정신차려야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE5WamZZUlNOOHB0T1A4R252X0Q3VUswMERiaWYtbkVHTG1QeTUzWWNvX3plWGF2OFVsTS1BZ01oVTdRRGhoQkRaOVpYR0VpTlRLRjZ5SFNIdXZ5d2VmWXduTnlBT0pJRkNGV25STm5n?oc=5)
+
+---
+
