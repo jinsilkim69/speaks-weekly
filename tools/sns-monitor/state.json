@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T09:41:15.142Z",
+  "lastCheckedAt": "2026-12-03T09:51:26.004Z",
   "seenPostIds": {
-    "6b49c0112cc4407cfa3be6936872bea226c34f1bf48a66cc113917ac1abb8bbe": {
-      "seenAt": "2026-12-01T05:41:18.730Z",
-      "title": "대화하는 정청래-정성호 - 데일리안",
-      "targetName": "정청래"
-    },
-    "6e6bd778736de025b364a443ca2a30599b47e3e4f862d32f881629f4d7769448": {
-      "seenAt": "2026-12-01T05:51:15.868Z",
-      "title": "「M포토」 대화하는 송영길-박선원 - M이코노미뉴스",
-      "targetName": "송영길"
-    },
-    "eb949c20954e213e9ca2b6a5fab7effdcb133e348e93f09fe271bad1ff8a3d40": {
-      "seenAt": "2026-12-01T05:51:16.559Z",
-      "title": "진종오 \"한동훈 제명은 징계 아닌 숙청...법적 대응? 정치로 풀기 위해 참아온 것\" - YTN",
-      "targetName": "한동훈"
-    },
     "dfe1ef91ef079760f8f3daea1826b46534f3e7a204280b7160d52ea99f11f0a1": {
       "seenAt": "2026-12-01T05:51:17.224Z",
       "title": "“한동훈, 전대 무조건 출마해야···안그러면 친한계 와장창 무너질 수도” - 주간경향",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-03T09:41:18.811Z",
       "title": "이재명 대통령 “국민이 목숨 걸고 지킨 민주주의, 잊지 않겠다” > 뉴스 - 지데일리",
       "targetName": "이재명"
+    },
+    "2cb02431129949e5334f38039745ee4d1f9b6298021f24e8a92b7fc2d4a06c13": {
+      "seenAt": "2026-12-03T09:51:27.819Z",
+      "title": "2026년 12월 3일…장동혁, 한동훈, 오세훈의 메시지 [이런뉴스] - KBS 뉴스",
+      "targetName": "한동훈"
+    },
+    "305e9f353b7f231f00922cabfd5b6e43e0f7d6f9ef99e9db9036761d5cc6d518": {
+      "seenAt": "2026-12-03T09:51:28.624Z",
+      "title": "한동훈 의원, '비상계엄 2년' 기자간담회 - 연합뉴스",
+      "targetName": "한동훈"
+    },
+    "5e24eb89bde6d2bc2f5f668e8e4b1089066f4159b54afb906be89cfc767bb924": {
+      "seenAt": "2026-12-03T09:51:29.411Z",
+      "title": "한동훈 \"조희대 탄핵 추진이야말로 내란\" - OhmyNews",
+      "targetName": "한동훈"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "2cb02431129949e5334f38039745ee4d1f9b6298021f24e8a92b7fc2d4a06c13",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "2026년 12월 3일…장동혁, 한동훈, 오세훈의 메시지 [이런뉴스] - KBS 뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFBiUXpMUEVjTkhteHJaa2RHZnlFME1kUjVzLVlCTzhHbmt2eXk0R3ZNUF9qWlU5QXVkbFBsemRnOGtYYi1GdHJnZHNqMnJxcUh2cVc5dTBOdTY1aWFpNDViY3I4b0syZw?oc=5\" target=\"_blank\">2026년 12월 3일…장동혁, 한동훈, 오세훈의 메시지 [이런뉴스]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBS 뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBiUXpMUEVjTkhteHJaa2RHZnlFME1kUjVzLVlCTzhHbmt2eXk0R3ZNUF9qWlU5QXVkbFBsemRnOGtYYi1GdHJnZHNqMnJxcUh2cVc5dTBOdTY1aWFpNDViY3I4b0syZw?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 08:43:00 GMT",
-        "source": "KBS 뉴스",
-        "ageHours": 0.3
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "305e9f353b7f231f00922cabfd5b6e43e0f7d6f9ef99e9db9036761d5cc6d518",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "한동훈 의원, '비상계엄 2년' 기자간담회 - 연합뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE14cVFzdGR1UTAyMFJSaEN3MUo2TDlGRUpqQWFNWmZnUXhRS0dia2pLNnVMWTM4TUZCOE5NOW5LLXZ4OC1idDdZcEt2bE1jWGxkOHh3NE1Ubkl2MEZtcmI0ddIBYEFVX3lxTE14cVFzdGR1UTAyMFJSaEN3MUo2TDlGRUpqQWFNWmZnUXhRS0dia2pLNnVMWTM4TUZCOE5NOW5LLXZ4OC1idDdZcEt2bE1jWGxkOHh3NE1Ubkl2MEZtcmI0dQ?oc=5\" target=\"_blank\">한동훈 의원, '비상계엄 2년' 기자간담회</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE14cVFzdGR1UTAyMFJSaEN3MUo2TDlGRUpqQWFNWmZnUXhRS0dia2pLNnVMWTM4TUZCOE5NOW5LLXZ4OC1idDdZcEt2bE1jWGxkOHh3NE1Ubkl2MEZtcmI0ddIBYEFVX3lxTE14cVFzdGR1UTAyMFJSaEN3MUo2TDlGRUpqQWFNWmZnUXhRS0dia2pLNnVMWTM4TUZCOE5NOW5LLXZ4OC1idDdZcEt2bE1jWGxkOHh3NE1Ubkl2MEZtcmI0dQ?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 05:43:42 GMT",
-        "source": "연합뉴스",
-        "ageHours": 3.3
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "5e24eb89bde6d2bc2f5f668e8e4b1089066f4159b54afb906be89cfc767bb924",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "한동훈 \"조희대 탄핵 추진이야말로 내란\" - OhmyNews",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFBKUGU4aDFkbkVtbWxqMlJNRktKbGtiNkRTR1FOcGJlOWRhWnhqNnlVRXgwNjIwVjNvM0U2NkViNmtlZm9XSVMzQURCSlhVRlZUWGRvcGNMRjkzRGpHLXFhMm1wUkdCbFd2eTRYZjNzQ3RydGRlVmxZ0gF0QVVfeXFMT1hjODYyLXBUR2ZsNTA5TXRoNEN4cGFRbXhlaUJlamI5aDh1RG9kZ3lpdnIzVVhseUppX0laZzUzdEdrMFJ3V2JydHhNT1cxVk5JX0puWUhRS2d2bHV3aWhkcXcxMUQyb1Z5dFRPUWZSVTlobEg?oc=5\" target=\"_blank\">한동훈 \"조희대 탄핵 추진이야말로 내란\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OhmyNews</font>",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBKUGU4aDFkbkVtbWxqMlJNRktKbGtiNkRTR1FOcGJlOWRhWnhqNnlVRXgwNjIwVjNvM0U2NkViNmtlZm9XSVMzQURCSlhVRlZUWGRvcGNMRjkzRGpHLXFhMm1wUkdCbFd2eTRYZjNzQ3RydGRlVmxZ0gF0QVVfeXFMT1hjODYyLXBUR2ZsNTA5TXRoNEN4cGFRbXhlaUJlamI5aDh1RG9kZ3lpdnIzVVhseUppX0laZzUzdEdrMFJ3V2JydHhNT1cxVk5JX0puWUhRS2d2bHV3aWhkcXcxMUQyb1Z5dFRPUWZSVTlobEg?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 07:26:00 GMT",
-        "source": "OhmyNews",
-        "ageHours": 1.6
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "4d62317a7d9f41fde9c2893248182021f189d0ccfb9bbc19e81d92a128021dc6",
@@ -2823,13 +2775,61 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "e620a8849f420e0d889aa93c88b0a3d221fd191a7e1b811f7b79c98fe013ffa0",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "이재명 대통령, 2027년 예산안 여야 합의에…\"국회에 감사\" - 머니투데이",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5VRXFqVl9xYU82RFJWck4wa2pvY0JyMEl0eElWNlJjaTdaZDFDY2VheTJRUkxwelpjUnZyaWx3eVFkNE1xNS1kUlpyYjhSZmVLeU1kdHh4NDhrVDhGNnZZVzNjdEk2OUZZQVNiY9IBckFVX3lxTE1yeFZJSERaNzd4bjVmNWRxejdCaGtrQWhhSHh4anJJbjRQWmw0eUhQNUQwTlJiLUVVMDI4bVZxcno5SjY3cExOZUhRcXRuVGY5ckd1Z3RhU3hxdnVMUF83UUNLckJaSzlBWFFMemJaZnl3UQ?oc=5\" target=\"_blank\">이재명 대통령, 2027년 예산안 여야 합의에…\"국회에 감사\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">머니투데이</font>",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VRXFqVl9xYU82RFJWck4wa2pvY0JyMEl0eElWNlJjaTdaZDFDY2VheTJRUkxwelpjUnZyaWx3eVFkNE1xNS1kUlpyYjhSZmVLeU1kdHh4NDhrVDhGNnZZVzNjdEk2OUZZQVNiY9IBckFVX3lxTE1yeFZJSERaNzd4bjVmNWRxejdCaGtrQWhhSHh4anJJbjRQWmw0eUhQNUQwTlJiLUVVMDI4bVZxcno5SjY3cExOZUhRcXRuVGY5ckd1Z3RhU3hxdnVMUF83UUNLckJaSzlBWFFMemJaZnl3UQ?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 08:26:03 GMT",
+        "source": "머니투데이",
+        "ageHours": 1.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "702e5ab60cc6be691f2fdc45bbac78e438c7e579a4cec46053f46e8382472a18",
+        "targetId": "song_younggil",
+        "targetName": "송영길",
+        "targetTitle": "소나무당 대표",
+        "title": "與정청래, 송영길 '최민희 강을 건너야' 발언에…\"입도 싸고 다언이 병\" - 머니투데이",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE1Od1NNNDZLZnVweXA1QnFyY3I3a3d0cEgyZ1JKUnZ1cW5pQ0gyeVJxeGRFWndCUFNVRk4td0lMVXBjTUdZVVFCNlJoelY4N2NzUHRiWWFrdW1OcE1pQWRQN1lXQXp4UzNNQnZOTy1wV0tVQdIBckFVX3lxTE1Od1NNNDZLZnVweXA1QnFyY3I3a3d0cEgyZ1JKUnZ1cW5pQ0gyeVJxeGRFWndCUFNVRk4td0lMVXBjTUdZVVFCNlJoelY4N2NzUHRiWWFrdW1OcE1pQWRQN1lXQXp4UzNNQnZOTy1wV0tVQQ?oc=5\" target=\"_blank\">與정청래, 송영길 '최민희 강을 건너야' 발언에…\"입도 싸고 다언이 병\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">머니투데이</font>",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Od1NNNDZLZnVweXA1QnFyY3I3a3d0cEgyZ1JKUnZ1cW5pQ0gyeVJxeGRFWndCUFNVRk4td0lMVXBjTUdZVVFCNlJoelY4N2NzUHRiWWFrdW1OcE1pQWRQN1lXQXp4UzNNQnZOTy1wV0tVQdIBckFVX3lxTE1Od1NNNDZLZnVweXA1QnFyY3I3a3d0cEgyZ1JKUnZ1cW5pQ0gyeVJxeGRFWndCUFNVRk4td0lMVXBjTUdZVVFCNlJoelY4N2NzUHRiWWFrdW1OcE1pQWRQN1lXQXp4UzNNQnZOTy1wV0tVQQ?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 06:03:50 GMT",
+        "source": "머니투데이",
+        "ageHours": 3.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "1822f84e48314b79a87f1a47e3179711781d0960a3b7e31323303416109484a5",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "강원도·조국혁신당·진보당·기본소득당 정책협의체 출범 - 연합뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TbGg3NGMtRk9SRDJ1MjhuTzFuekNXMmhpdmhSOWJuUnVpY1J4ZGN0QzZ0bjlXa3B5cmRjY3BpcnQ1c01lSVlTMEMySlJMN0ptaktBN1F3eC1aR1hWWDFjetIBYEFVX3lxTE5TbGg3NGMtRk9SRDJ1MjhuTzFuekNXMmhpdmhSOWJuUnVpY1J4ZGN0QzZ0bjlXa3B5cmRjY3BpcnQ1c01lSVlTMEMySlJMN0ptaktBN1F3eC1aR1hWWDFjeg?oc=5\" target=\"_blank\">강원도·조국혁신당·진보당·기본소득당 정책협의체 출범</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TbGg3NGMtRk9SRDJ1MjhuTzFuekNXMmhpdmhSOWJuUnVpY1J4ZGN0QzZ0bjlXa3B5cmRjY3BpcnQ1c01lSVlTMEMySlJMN0ptaktBN1F3eC1aR1hWWDFjetIBYEFVX3lxTE5TbGg3NGMtRk9SRDJ1MjhuTzFuekNXMmhpdmhSOWJuUnVpY1J4ZGN0QzZ0bjlXa3B5cmRjY3BpcnQ1c01lSVlTMEMySlJMN0ptaktBN1F3eC1aR1hWWDFjeg?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 07:00:05 GMT",
+        "source": "연합뉴스",
+        "ageHours": 2.9
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "ac453db26d5bcd777382a9f9f49222ecc0754d730aea94e5bd6f3dbfeae959f4",
-    "title": "이재명 대통령 “국민이 목숨 걸고 지킨 민주주의, 잊지 않겠다” > 뉴스 - 지데일리",
+    "postId": "5e24eb89bde6d2bc2f5f668e8e4b1089066f4159b54afb906be89cfc767bb924",
+    "title": "한동훈 \"조희대 탄핵 추진이야말로 내란\" - OhmyNews",
     "bot": "jongsuk_pol_bot",
-    "runId": "47078443148",
-    "sentAt": "2026-12-03T09:41:18.426Z"
+    "runId": "47080116181",
+    "sentAt": "2026-12-03T09:51:29.007Z"
   }
 }

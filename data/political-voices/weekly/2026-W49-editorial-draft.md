@@ -10141,3 +10141,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 2026년 12월 3일…장동혁, 한동훈, 오세훈의 메시지 [이런뉴스] - KBS 뉴스
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 2026년 12월 3일…장동혁, 한동훈, 오세훈의 메시지
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBiUXpMUEVjTkhteHJaa2RHZnlFME1kUjVzLVlCTzhHbmt2eXk0R3ZNUF9qWlU5QXVkbFBsemRnOGtYYi1GdHJnZHNqMnJxcUh2cVc5dTBOdTY1aWFpNDViY3I4b0syZw?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 의원, '비상계엄 2년' 기자간담회 - 연합뉴스
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 의원, '비상계엄 2년' 기자간담회
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE14cVFzdGR1UTAyMFJSaEN3MUo2TDlGRUpqQWFNWmZnUXhRS0dia2pLNnVMWTM4TUZCOE5NOW5LLXZ4OC1idDdZcEt2bE1jWGxkOHh3NE1Ubkl2MEZtcmI0ddIBYEFVX3lxTE14cVFzdGR1UTAyMFJSaEN3MUo2TDlGRUpqQWFNWmZnUXhRS0dia2pLNnVMWTM4TUZCOE5NOW5LLXZ4OC1idDdZcEt2bE1jWGxkOHh3NE1Ubkl2MEZtcmI0dQ?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 "조희대 탄핵 추진이야말로 내란" - OhmyNews
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 "조희대 탄핵 추진이야말로 내란"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTFBKUGU4aDFkbkVtbWxqMlJNRktKbGtiNkRTR1FOcGJlOWRhWnhqNnlVRXgwNjIwVjNvM0U2NkViNmtlZm9XSVMzQURCSlhVRlZUWGRvcGNMRjkzRGpHLXFhMm1wUkdCbFd2eTRYZjNzQ3RydGRlVmxZ0gF0QVVfeXFMT1hjODYyLXBUR2ZsNTA5TXRoNEN4cGFRbXhlaUJlamI5aDh1RG9kZ3lpdnIzVVhseUppX0laZzUzdEdrMFJ3V2JydHhNT1cxVk5JX0puWUhRS2d2bHV3aWhkcXcxMUQyb1Z5dFRPUWZSVTlobEg?oc=5)
+
+---
+
