@@ -10180,3 +10180,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** [포토] '계엄 사과·현안 입장' 간담회장 입장하는 한동훈 의원 - 뉴데일리
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '계엄 사과·현안 입장' 간담회장 입장하는 한동훈 의원
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMie0FVX3lxTE95aVVZUHNKQ0RKSXJnc0dhbzNnUW5Bb3pTdHVsZTJWNy1qMmJnTmRSLUVBel9GVXZOU1hla0N4b0d4QzVKWUdUeHlkTmEzX29lRFJPdGVsN1laeUotRXdoeUZ3NmRLWGFmNS1aTEo0cS1NYkxRVDh1dXpPONIBgAFBVV95cUxPVWhHS0drcTliNXphLXlMd3I1dlc5M2hnOUpBYUVadnZRcFJCQ0RvZng3MW9SMkY2ZUI4Rk50ZTRianhHVDFhaVhveUV0OU43SHEtX0pQaDBLMlQ3TnM2aG8wR09ERUNlbzVtTFBsNWthLUwxemtMU0lhb2MwRURDVw?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 의원에게 자리 권하는 김민석 대표 - 연합뉴스
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 의원에게 자리 권하는 김민석 대표
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aQVlReXVXektFNGpwT2xPT25IMm5sSEtQR2tIcDhvNlZMZTgwbEZPMjJtV1lLVm1GNFFrYmtxOW1fbklMM2FJWHBjT2JnS3BCb1F6NU9mc3VqNEVrR2ZpWNIBYEFVX3lxTE1aQVlReXVXektFNGpwT2xPT25IMm5sSEtQR2tIcDhvNlZMZTgwbEZPMjJtV1lLVm1GNFFrYmtxOW1fbklMM2FJWHBjT2JnS3BCb1F6NU9mc3VqNEVrR2ZpWA?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈·윤상현 릴레이 사과에도…장동혁, 귀 닫은 채 '내란 옹호' - 뉴스토마토
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈·윤상현 릴레이 사과에도…장동혁, 귀 닫은 채 '내란 옹호'
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tMzJMaHBYd2RwUEtHVzhvOGJqMEd5NmlGQkFpc2Z3MzFkQzZscDJQejhmNzFfb3h1ZkdnbWpkSnI2MUdVSGFLbkVaSXlHZmlfUUpPc21FdnBpdVRfMk43Mg?oc=5)
+
+---
+
