@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T12:31:20.245Z",
+  "lastCheckedAt": "2026-12-03T12:41:25.509Z",
   "seenPostIds": {
-    "abbd0a9c999e2785ca1b93bac7d2aa4eb44139c6b1ef286806b004cdc665bae0": {
-      "seenAt": "2026-12-01T08:11:17.790Z",
-      "title": "안철수, ‘한동훈 복권’ 의총 소집 친한계 직격…“당원과 국민 앞에 부끄럽지 않나” - 프리진뉴스",
-      "targetName": "한동훈"
-    },
-    "bdbb99117a5dde00672c3fb5a2f5c5a6de0809c39089462b034cd4923009b5ad": {
-      "seenAt": "2026-12-01T08:21:16.064Z",
-      "title": "김용태 “장동혁·한동훈·오세훈, 3명 지분 인정할 수 있는 상징성 있는 인물” [정치시그널] - 채널A",
-      "targetName": "한동훈"
-    },
-    "25674abdf7b1bd22076180c77847217a107d8b55a712dd45eaeb92e43fa8e10b": {
-      "seenAt": "2026-12-01T08:21:16.759Z",
-      "title": "김민석 “반도체 초과세수에 국민 기여 있다”…K-보너스 비판에 반박 - 한겨레",
-      "targetName": "김민석"
-    },
     "6d1ca7ce727905fc865bd047bc08a9ca6dc0bb80ba21cbaaaf3f4d1ecace643a": {
       "seenAt": "2026-12-01T08:21:17.487Z",
       "title": "이준석 “정치서 입 닫는 AI, 중국으로 충분…눈치 볼 이유 없다” - 헤럴드경제",
@@ -2515,31 +2500,29 @@
       "seenAt": "2026-12-03T12:31:23.605Z",
       "title": "President Trump Pardons Boxing Legend Joe Louis - iHeart",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "2b36fbcfb6736f7106587f9188cdccb4ae53d79b207aeea68e0bc6d12e0442ae": {
+      "seenAt": "2026-12-03T12:41:27.203Z",
+      "title": "Trump rejects decision to rename California’s John Wayne Airport amid controversy over late actor’s comments - WYFF",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "e0d0ff58a6eea5f7c86abf485db611d7f689a3158d76daac7a99c115461ef1d5": {
+      "seenAt": "2026-12-03T12:41:27.993Z",
+      "title": "송영길 \"'최민희의 강' 건너야\"... 정청래 \"거 참 말 많네\" - OhmyNews",
+      "targetName": "정청래"
+    },
+    "371dbfe9180674f15b5ad39cc13e8cd7ca151e80241c1d0b349e389fdc3dd868": {
+      "seenAt": "2026-12-03T12:41:28.789Z",
+      "title": "Two Uzbek gazebos in a D.C. park have Trump opponents calling foul - The Washington Post",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "2b36fbcfb6736f7106587f9188cdccb4ae53d79b207aeea68e0bc6d12e0442ae",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Trump rejects decision to rename California’s John Wayne Airport amid controversy over late actor’s comments - WYFF",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa2tFRnBkVzRfenhFR0FLRVBUVHVQVXVWU2Rab0Z5emlxYmxxV1RxeWVQOElXQU5WcEVDM0NUdDdNX2JRNjdjU19jNXg4NEdsY1JiSFQ3a0dseWFxMnU5WG9keFNmelFIUEpDRERhSVhQcWdoZmQ1QUhRS05NY1NxMGtsY2tZa2lRWFZF?oc=5\" target=\"_blank\">Trump rejects decision to rename California’s John Wayne Airport amid controversy over late actor’s comments</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WYFF</font>",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa2tFRnBkVzRfenhFR0FLRVBUVHVQVXVWU2Rab0Z5emlxYmxxV1RxeWVQOElXQU5WcEVDM0NUdDdNX2JRNjdjU19jNXg4NEdsY1JiSFQ3a0dseWFxMnU5WG9keFNmelFIUEpDRERhSVhQcWdoZmQ1QUhRS05NY1NxMGtsY2tZa2lRWFZF?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 12:28:17 GMT",
-        "source": "WYFF",
-        "ageHours": 0.1
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "ecdb40c1571ca58012ff50f156df58c52c634bdca1bb2cff06ee5c52de2644f0",
-    "title": "President Trump Pardons Boxing Legend Joe Louis - iHeart",
+    "postId": "371dbfe9180674f15b5ad39cc13e8cd7ca151e80241c1d0b349e389fdc3dd868",
+    "title": "Two Uzbek gazebos in a D.C. park have Trump opponents calling foul - The Washington Post",
     "bot": "jongsuk_pol_bot",
-    "runId": "47106382376",
-    "sentAt": "2026-12-03T12:31:23.169Z"
+    "runId": "47108023629",
+    "sentAt": "2026-12-03T12:41:28.373Z"
   }
 }

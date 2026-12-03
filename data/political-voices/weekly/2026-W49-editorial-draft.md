@@ -10713,3 +10713,42 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump rejects decision to rename California’s John Wayne Airport amid controversy over late actor’s comments - WYFF
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump rejects decision to rename California’s John Wayne Airport amid controversy over late actor’s comments
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa2tFRnBkVzRfenhFR0FLRVBUVHVQVXVWU2Rab0Z5emlxYmxxV1RxeWVQOElXQU5WcEVDM0NUdDdNX2JRNjdjU19jNXg4NEdsY1JiSFQ3a0dseWFxMnU5WG9keFNmelFIUEpDRERhSVhQcWdoZmQ1QUhRS05NY1NxMGtsY2tZa2lRWFZF?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 송영길 "'최민희의 강' 건너야"... 정청래 "거 참 말 많네" - OhmyNews
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 "'최민희의 강' 건너야"... 정청래 "거 참 말 많네"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTE1kbnR1NlJ6WFMxaUNVXzl1M05SSFdvVkFhSndNd2pxdnVyV2ljX2locGl2TW01ZmJXOWF6WFlzdFNNZXJHSlVmeHA3THl4YUJTd2RtOXdhbllyclJNTEFtUGVsWHpvbHpaM18zNUJ3MVNXLXpQV2w4?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Two Uzbek gazebos in a D.C. park have Trump opponents calling foul - The Washington Post
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Two Uzbek gazebos in a D.C. park have Trump opponents calling foul
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMisgFBVV95cUxNcGNfRTZWc3dPMlhSS2lsNVRHcml6dnNYSjFuWFhVTHlEWkxXTFJSNzEwZ3V2eDhLcDFWUVNlQVBEWmwzcko0eVlYMVNYaGdpZk90QmgtWHo3LXBUaFVER3FXdm1SaEtNRi1leTc5TktBWkw0WklkQVRtalVCMU1BS05qSWRkWk5ZSEVBWk5POWphVEdxb3FmbUxBZ2haeGxyWVRMeDgzYUIwYjJuNjlNSlR3?oc=5)
+
+---
+
