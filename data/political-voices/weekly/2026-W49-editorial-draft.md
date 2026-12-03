@@ -9725,3 +9725,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 "이리오세요"·정청래 "뒤가 잘 보여"‥영화 관람도 냉랭 - MBC 뉴스
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "이리오세요"·정청래 "뒤가 잘 보여"‥영화 관람도 냉랭
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTE5hZTVHTU1iTGUyanBPNWg1aTE2d2UwdHJVTGJCWkhWbGhIcE8zS1ptdEt0WVVGZXQ1YkhEcWNFeEpGNTlCcC1aaTBCbFYzd2g3cko1cVlGY1hDemV5OUdRSF9MMmxNSGJmQjBRZzFheWJNOGRrOUFIQdIBeEFVX3lxTE1GUDlZdS1uQjFWUzdMSl9ZdFA5TkdEVWxyNjBnWHk4M0F0MFdvTktycl9YNkVvamU5dlU2RWtWNWgxdm0tR2lOUWRDbjRhTHlSUFREcER2c1dDeHVUOGpKaEplRUFrY1lCaGZLTXJraVVpcmV4SUxGRw?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 김민석 "이리로 오세요"·정청래 "뒤가 잘 보여"…어색한 기류 - 연합뉴스TV
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "이리로 오세요"·정청래 "뒤가 잘 보여"…어색한 기류
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ONmgyWjh1NUJtVGxwOEppLUEyakJzbl9jbERVbkZsYnREWUdKck1IeTFwb0lmS2V5ZkpubmJvakRpRXFhWFJXdFRvU294ZzNQUDJRcUlPcDN2cFNfNk40XzV2N1BWWUk?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 송영길 "최민희의 강 같이 건너야"…정청래 "무자격자 나서"(종합) - 연합뉴스
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 "최민희의 강 같이 건너야"…정청래 "무자격자 나서"(종합)
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NR3cwUTA4YXBDcFQ0cmRqSFpRempwNkdKR2ZjUEVzXzNtMGsxUklzbW02eENOZnNGMEVpTGlYLVpwQUFMcjhIZFk1T1lBMklYRWFpRTZ3VWUtUDFRR1FYR9IBYEFVX3lxTE5NR3cwUTA4YXBDcFQ0cmRqSFpRempwNkdKR2ZjUEVzXzNtMGsxUklzbW02eENOZnNGMEVpTGlYLVpwQUFMcjhIZFk1T1lBMklYRWFpRTZ3VWUtUDFRR1FYRw?oc=5)
+
+---
+
