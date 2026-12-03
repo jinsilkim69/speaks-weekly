@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T10:01:15.442Z",
+  "lastCheckedAt": "2026-12-03T10:11:15.421Z",
   "seenPostIds": {
-    "b0b0296c4ef03b4625e378f2b821928f797fbbaad4d5fc14929c2a8c62416ebb": {
-      "seenAt": "2026-12-01T06:01:22.305Z",
-      "title": "Trump Media Borrows Against Bitcoin to Retire 2028 Notes - The Defiant",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "86e656a6e0e6ac83e0b12dae86617503340399805c26d1e0d604ef046a657efc": {
-      "seenAt": "2026-12-01T06:11:23.930Z",
-      "title": "신동욱 \"한동훈 가처분 신청 무가치…그래서 누가 썼나?\"[한판승부] - 노컷뉴스",
-      "targetName": "한동훈"
-    },
-    "3df27fc0ae981a80b592409c5ce4c874bb10826b08b78abfe0a3c6fc4cb66a6f": {
-      "seenAt": "2026-12-01T06:11:24.605Z",
-      "title": "국힘 원외 당협위원장 81명, 장동혁 지지…“한동훈 복당 앞서 탄핵 책임 물어야” - 전자신문",
-      "targetName": "한동훈"
-    },
     "20da086940b820d1c5c355f2df3b3493d48f05fc4b197a64f1c46eb234f8ac80": {
       "seenAt": "2026-12-01T06:11:25.260Z",
       "title": "이준석 \"모두의 AI, 정치·사회 질문에 '가드레일' 안돼...답변 제한 최소화해야\" - 뉴스핌",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-03T10:01:17.949Z",
       "title": "한동훈·윤상현 릴레이 사과에도…장동혁, 귀 닫은 채 '내란 옹호' - 뉴스토마토",
       "targetName": "한동훈"
+    },
+    "36a80da6ed2eedd5c8d11d80b4795dced6c6c784d5ddbcfea983deebd32dab45": {
+      "seenAt": "2026-12-03T10:11:16.650Z",
+      "title": "김민석 “이리 오라” 제안에도 정청래는 뒷뒷줄 앉았다 - 중앙일보",
+      "targetName": "김민석"
+    },
+    "0441e4a5c234e9787160ecab4a9d241bf6cf745cede0c079e0a0f41c8311e066": {
+      "seenAt": "2026-12-03T10:11:17.361Z",
+      "title": "영화 '서울의 밤' 관람 온 김민석 대표 - 연합뉴스",
+      "targetName": "김민석"
+    },
+    "2c583968697647f380a06b78c58ff7e064f002564897951036ecacd69f5874b4": {
+      "seenAt": "2026-12-03T10:11:18.068Z",
+      "title": "김민석 \"이리로 오세요\"·정청래 \"뒤가 잘 보여\"…어색한 기류 - 연합뉴스TV",
+      "targetName": "김민석"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "36a80da6ed2eedd5c8d11d80b4795dced6c6c784d5ddbcfea983deebd32dab45",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "김민석 “이리 오라” 제안에도 정청래는 뒷뒷줄 앉았다 - 중앙일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wR0Ryc1hkcVdvTjVPUFJqOFRBLXVoakdMdGxoQVc3aFhnREliaXpXeGgwZ013aXJnSk0yRlpSMUhKcktiQjFTOXBZR3dBV3ZnajN0R2R3?oc=5\" target=\"_blank\">김민석 “이리 오라” 제안에도 정청래는 뒷뒷줄 앉았다</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중앙일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wR0Ryc1hkcVdvTjVPUFJqOFRBLXVoakdMdGxoQVc3aFhnREliaXpXeGgwZ013aXJnSk0yRlpSMUhKcktiQjFTOXBZR3dBV3ZnajN0R2R3?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 07:50:34 GMT",
-        "source": "중앙일보",
-        "ageHours": 1.3
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "0441e4a5c234e9787160ecab4a9d241bf6cf745cede0c079e0a0f41c8311e066",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "영화 '서울의 밤' 관람 온 김민석 대표 - 연합뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qZGdUVm5vLTBpbnBsY29RVmRVR0JJVEUzcTFGNTBKalB3R3dYLUt2WEpzTGtrQjgxVXZyZlNaV05lVkh2WXl2UldPa0tSb0ROMzdfNlJCWmtRa3NuUlhERNIBYEFVX3lxTE9qZGdUVm5vLTBpbnBsY29RVmRVR0JJVEUzcTFGNTBKalB3R3dYLUt2WEpzTGtrQjgxVXZyZlNaV05lVkh2WXl2UldPa0tSb0ROMzdfNlJCWmtRa3NuUlhERA?oc=5\" target=\"_blank\">영화 '서울의 밤' 관람 온 김민석 대표</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qZGdUVm5vLTBpbnBsY29RVmRVR0JJVEUzcTFGNTBKalB3R3dYLUt2WEpzTGtrQjgxVXZyZlNaV05lVkh2WXl2UldPa0tSb0ROMzdfNlJCWmtRa3NuUlhERNIBYEFVX3lxTE9qZGdUVm5vLTBpbnBsY29RVmRVR0JJVEUzcTFGNTBKalB3R3dYLUt2WEpzTGtrQjgxVXZyZlNaV05lVkh2WXl2UldPa0tSb0ROMzdfNlJCWmtRa3NuUlhERA?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 04:57:00 GMT",
-        "source": "연합뉴스",
-        "ageHours": 4.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "2c583968697647f380a06b78c58ff7e064f002564897951036ecacd69f5874b4",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "김민석 \"이리로 오세요\"·정청래 \"뒤가 잘 보여\"…어색한 기류 - 연합뉴스TV",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ONmgyWjh1NUJtVGxwOEppLUEyakJzbl9jbERVbkZsYnREWUdKck1IeTFwb0lmS2V5ZkpubmJvakRpRXFhWFJXdFRvU294ZzNQUDJRcUlPcDN2cFNfNk40XzV2N1BWWUk?oc=5\" target=\"_blank\">김민석 \"이리로 오세요\"·정청래 \"뒤가 잘 보여\"…어색한 기류</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스TV</font>",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ONmgyWjh1NUJtVGxwOEppLUEyakJzbl9jbERVbkZsYnREWUdKck1IeTFwb0lmS2V5ZkpubmJvakRpRXFhWFJXdFRvU294ZzNQUDJRcUlPcDN2cFNfNk40XzV2N1BWWUk?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 06:58:00 GMT",
-        "source": "연합뉴스TV",
-        "ageHours": 2.2
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "0612af7f5b8aacd74d89488ebc451a196df237315dae556d3af6e0f1db8d1441",
@@ -2775,13 +2727,77 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "c34e50020f3576f8a8144aa04950ea487539867aca047f54bfbcff605a6de5d0",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "정청래, 김민석 직격 \"최민희가 2년이면 비밀연합 해당행위는 자격정지 20년\" - 뉴스핌",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZNTFORDQyX2VVUzgwelU4MWk4OUI2ano2WGV6R0Nqc0l1aHlYZGVRdHdFdWNTNXhIUTNRS2p1X3BuUFVYRmFaZjFMTzVSbjJGZjJfbE4wT3gwalNB?oc=5\" target=\"_blank\">정청래, 김민석 직격 \"최민희가 2년이면 비밀연합 해당행위는 자격정지 20년\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스핌</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZNTFORDQyX2VVUzgwelU4MWk4OUI2ano2WGV6R0Nqc0l1aHlYZGVRdHdFdWNTNXhIUTNRS2p1X3BuUFVYRmFaZjFMTzVSbjJGZjJfbE4wT3gwalNB?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 09:57:00 GMT",
+        "source": "뉴스핌",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "b9730af7be218abf8e76068424217819378c93a657128f287ee33c6c01ff63c1",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "정청래 “입 싼 송영길은 무자격자…반성이나 하시길” - 에너지경제신문",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE9mbDFXNENMQ3pibWFCT1c0Zm42THlHTWVLbE1BZFhvVlBaWE5zRVRSd3lfQzJFaVh1M2xoWkhCa3BjU1p0dkc3bjl4TW14TDNtdnNPS3AtLXFRN0trc3NPVEdyQQ?oc=5\" target=\"_blank\">정청래 “입 싼 송영길은 무자격자…반성이나 하시길”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">에너지경제신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9mbDFXNENMQ3pibWFCT1c0Zm42THlHTWVLbE1BZFhvVlBaWE5zRVRSd3lfQzJFaVh1M2xoWkhCa3BjU1p0dkc3bjl4TW14TDNtdnNPS3AtLXFRN0trc3NPVEdyQQ?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 10:00:00 GMT",
+        "source": "에너지경제신문",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "dfbd5500b57b5462ecd68a0aa4f257fe278fc33498c1f6c0afd32c073793532d",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "與정청래, 송영길 '최민희 강을 건너야' 발언에…\"입도 싸고 다언이 병\" - 머니투데이",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE1Od1NNNDZLZnVweXA1QnFyY3I3a3d0cEgyZ1JKUnZ1cW5pQ0gyeVJxeGRFWndCUFNVRk4td0lMVXBjTUdZVVFCNlJoelY4N2NzUHRiWWFrdW1OcE1pQWRQN1lXQXp4UzNNQnZOTy1wV0tVQdIBckFVX3lxTE1Od1NNNDZLZnVweXA1QnFyY3I3a3d0cEgyZ1JKUnZ1cW5pQ0gyeVJxeGRFWndCUFNVRk4td0lMVXBjTUdZVVFCNlJoelY4N2NzUHRiWWFrdW1OcE1pQWRQN1lXQXp4UzNNQnZOTy1wV0tVQQ?oc=5\" target=\"_blank\">與정청래, 송영길 '최민희 강을 건너야' 발언에…\"입도 싸고 다언이 병\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">머니투데이</font>",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Od1NNNDZLZnVweXA1QnFyY3I3a3d0cEgyZ1JKUnZ1cW5pQ0gyeVJxeGRFWndCUFNVRk4td0lMVXBjTUdZVVFCNlJoelY4N2NzUHRiWWFrdW1OcE1pQWRQN1lXQXp4UzNNQnZOTy1wV0tVQdIBckFVX3lxTE1Od1NNNDZLZnVweXA1QnFyY3I3a3d0cEgyZ1JKUnZ1cW5pQ0gyeVJxeGRFWndCUFNVRk4td0lMVXBjTUdZVVFCNlJoelY4N2NzUHRiWWFrdW1OcE1pQWRQN1lXQXp4UzNNQnZOTy1wV0tVQQ?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 06:03:50 GMT",
+        "source": "머니투데이",
+        "ageHours": 4.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "03d35b0e9180f28a13da4443a1bec3e2f793203b761914f710282e2cf37e9789",
+        "targetId": "song_younggil",
+        "targetName": "송영길",
+        "targetTitle": "소나무당 대표",
+        "title": "정청래 “입 싼 송영길은 무자격자…반성이나 하시길” - 에너지경제신문",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE9mbDFXNENMQ3pibWFCT1c0Zm42THlHTWVLbE1BZFhvVlBaWE5zRVRSd3lfQzJFaVh1M2xoWkhCa3BjU1p0dkc3bjl4TW14TDNtdnNPS3AtLXFRN0trc3NPVEdyQQ?oc=5\" target=\"_blank\">정청래 “입 싼 송영길은 무자격자…반성이나 하시길”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">에너지경제신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9mbDFXNENMQ3pibWFCT1c0Zm42THlHTWVLbE1BZFhvVlBaWE5zRVRSd3lfQzJFaVh1M2xoWkhCa3BjU1p0dkc3bjl4TW14TDNtdnNPS3AtLXFRN0trc3NPVEdyQQ?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 10:00:00 GMT",
+        "source": "에너지경제신문",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "76b52c169f24493ea996af6c40dd06c54a46eb47319acce94231b03823008366",
-    "title": "한동훈·윤상현 릴레이 사과에도…장동혁, 귀 닫은 채 '내란 옹호' - 뉴스토마토",
+    "postId": "2c583968697647f380a06b78c58ff7e064f002564897951036ecacd69f5874b4",
+    "title": "김민석 \"이리로 오세요\"·정청래 \"뒤가 잘 보여\"…어색한 기류 - 연합뉴스TV",
     "bot": "jongsuk_pol_bot",
-    "runId": "47081799446",
-    "sentAt": "2026-12-03T10:01:17.591Z"
+    "runId": "47083475105",
+    "sentAt": "2026-12-03T10:11:17.720Z"
   }
 }

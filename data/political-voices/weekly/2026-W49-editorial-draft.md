@@ -10219,3 +10219,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 “이리 오라” 제안에도 정청래는 뒷뒷줄 앉았다 - 중앙일보
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 “이리 오라” 제안에도 정청래는 뒷뒷줄 앉았다
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wR0Ryc1hkcVdvTjVPUFJqOFRBLXVoakdMdGxoQVc3aFhnREliaXpXeGgwZ013aXJnSk0yRlpSMUhKcktiQjFTOXBZR3dBV3ZnajN0R2R3?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 영화 '서울의 밤' 관람 온 김민석 대표 - 연합뉴스
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 영화 '서울의 밤' 관람 온 김민석 대표
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qZGdUVm5vLTBpbnBsY29RVmRVR0JJVEUzcTFGNTBKalB3R3dYLUt2WEpzTGtrQjgxVXZyZlNaV05lVkh2WXl2UldPa0tSb0ROMzdfNlJCWmtRa3NuUlhERNIBYEFVX3lxTE9qZGdUVm5vLTBpbnBsY29RVmRVR0JJVEUzcTFGNTBKalB3R3dYLUt2WEpzTGtrQjgxVXZyZlNaV05lVkh2WXl2UldPa0tSb0ROMzdfNlJCWmtRa3NuUlhERA?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 "이리로 오세요"·정청래 "뒤가 잘 보여"…어색한 기류 - 연합뉴스TV
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "이리로 오세요"·정청래 "뒤가 잘 보여"…어색한 기류
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ONmgyWjh1NUJtVGxwOEppLUEyakJzbl9jbERVbkZsYnREWUdKck1IeTFwb0lmS2V5ZkpubmJvakRpRXFhWFJXdFRvU294ZzNQUDJRcUlPcDN2cFNfNk40XzV2N1BWWUk?oc=5)
+
+---
+
