@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T08:21:14.984Z",
+  "lastCheckedAt": "2026-12-03T08:31:15.809Z",
   "seenPostIds": {
-    "036adbc672f940b54446eb750a1c18eefef1186ad2f903209006254ea31f2d91": {
-      "seenAt": "2026-12-01T03:01:20.718Z",
-      "title": "이재명 대통령 ‘마약과의 전쟁’ 선포 - 공공뉴스",
-      "targetName": "이재명"
-    },
-    "2dd0f783dd931aeadfdf3f14b255123ff735f642cb9c9731950ccbc79690b250": {
-      "seenAt": "2026-12-01T03:01:21.567Z",
-      "title": "신장식 \"조국혁신당, 당명 바꾼다…민주당과 합당 검토 안 해\" - 조세일보",
-      "targetName": "조국"
-    },
-    "0d6d138db0911e918cea5cdd61b9fd16bbb865bc66f41576c35aec9c6df42203": {
-      "seenAt": "2026-12-01T03:01:22.322Z",
-      "title": "신장식 \"조국혁신당, 당명 바꾼다…민주당과 합당 검토 안 해\" - 조세일보",
-      "targetName": "신장식"
-    },
     "da45a7660cb3260b2e8bbbf4992dd96bb3949bee7ea62d8f5ddc6bdcacf2cde3": {
       "seenAt": "2026-12-01T03:11:16.152Z",
       "title": "인사말하는 이재명 대통령 - 연합뉴스",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-03T08:21:18.079Z",
       "title": "한동훈 국힘 복당, ‘반대’ 47.6% VS 찬성 35.4% - 주간경향",
       "targetName": "한동훈"
+    },
+    "ae71f947a8a84a22e6f107e84eb3dd65160270befab9ed359c9ae385520796de": {
+      "seenAt": "2026-12-03T08:31:17.137Z",
+      "title": "한동훈 \"계엄은 큰 잘못, 국민과 당원께 사과...尹, 사과했으면\" - 조선일보",
+      "targetName": "한동훈"
+    },
+    "24a370496d983ecd1a2ab18e8a9bf68c104f62a2d101107ab284a67959ac98d4": {
+      "seenAt": "2026-12-03T08:31:17.879Z",
+      "title": "[영상] 정청래 향해 \"이리 오세요\" 자리 권하는 김민석 - OhmyNews",
+      "targetName": "김민석"
+    },
+    "13d22f923bb8b057cb13700e6a441b34f81793a61e0f621d98224ba8f5aa78cd": {
+      "seenAt": "2026-12-03T08:31:18.616Z",
+      "title": "한동훈이 내란몰이? \"장동혁, 어불성설 이야기\"｜이현종의 뉴스쇼 [문화일보] #shorts - 문화일보",
+      "targetName": "한동훈"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "ae71f947a8a84a22e6f107e84eb3dd65160270befab9ed359c9ae385520796de",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "한동훈 \"계엄은 큰 잘못, 국민과 당원께 사과...尹, 사과했으면\" - 조선일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxOVzctUGktVFRNMlRwMWVhMTRKWk40SHFLMzdZRXlwbTA1d1o3QTl4TTdyWGxzNUdfVGt1em5nVTdhRjA2bXlzT1lWaC1ST3FwUlNJbF9oSmRVdXVMeHJNMkc0ZU1SdWFPTkNDTEF1V0swU2dQVUprZWgyMllNemMzdjhDYzhOUQ?oc=5\" target=\"_blank\">한동훈 \"계엄은 큰 잘못, 국민과 당원께 사과...尹, 사과했으면\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">조선일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVzctUGktVFRNMlRwMWVhMTRKWk40SHFLMzdZRXlwbTA1d1o3QTl4TTdyWGxzNUdfVGt1em5nVTdhRjA2bXlzT1lWaC1ST3FwUlNJbF9oSmRVdXVMeHJNMkc0ZU1SdWFPTkNDTEF1V0swU2dQVUprZWgyMllNemMzdjhDYzhOUQ?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 06:18:00 GMT",
-        "source": "조선일보",
-        "ageHours": 1.4
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "24a370496d983ecd1a2ab18e8a9bf68c104f62a2d101107ab284a67959ac98d4",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "[영상] 정청래 향해 \"이리 오세요\" 자리 권하는 김민석 - OhmyNews",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE1OVWdsVTNIZW8yUjNqY01EeW9sa2R2SGwybDNoX0VfQnhqSWVDLVF0MlM2ZFMzYjNvTW0tXzRZVTJGcVdiREF6RmdGNmJTME54RU5zLWVsT2pHbzRyTkF6bkgwSC1SSGNpUFdiWndVQ2dFVDdIOG9v0gF0QVVfeXFMTm9IbGYzQVlESzk5MENzaGNnSmVIZk9IeVlvYzlVcERjZEdvdzVCblFJbnZsbGxZREpCOEE2dVpTOVctUVhGVVgzbU5tMVpybkFJU2ZMSkNVUGg1eklYZVBvUjRqc1VlZUhBUDNuTTV0WlpVU0s?oc=5\" target=\"_blank\">[영상] 정청래 향해 \"이리 오세요\" 자리 권하는 김민석</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OhmyNews</font>",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OVWdsVTNIZW8yUjNqY01EeW9sa2R2SGwybDNoX0VfQnhqSWVDLVF0MlM2ZFMzYjNvTW0tXzRZVTJGcVdiREF6RmdGNmJTME54RU5zLWVsT2pHbzRyTkF6bkgwSC1SSGNpUFdiWndVQ2dFVDdIOG9v0gF0QVVfeXFMTm9IbGYzQVlESzk5MENzaGNnSmVIZk9IeVlvYzlVcERjZEdvdzVCblFJbnZsbGxZREpCOEE2dVpTOVctUVhGVVgzbU5tMVpybkFJU2ZMSkNVUGg1eklYZVBvUjRqc1VlZUhBUDNuTTV0WlpVU0s?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 06:53:46 GMT",
-        "source": "OhmyNews",
-        "ageHours": 0.8
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "13d22f923bb8b057cb13700e6a441b34f81793a61e0f621d98224ba8f5aa78cd",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "한동훈이 내란몰이? \"장동혁, 어불성설 이야기\"｜이현종의 뉴스쇼 [문화일보] #shorts - 문화일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tUi1HWHFGY3RQdVNPay1UdE82bU1FRFBsUEZFY01xOElxZ1FIYnFaVVg1ejhwTER2R1lVckJ0VnhiY3l6Y0diTTlsZDJ0eHhIWURwbEFB?oc=5\" target=\"_blank\">한동훈이 내란몰이? \"장동혁, 어불성설 이야기\"｜이현종의 뉴스쇼 [문화일보] #shorts</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">문화일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tUi1HWHFGY3RQdVNPay1UdE82bU1FRFBsUEZFY01xOElxZ1FIYnFaVVg1ejhwTER2R1lVckJ0VnhiY3l6Y0diTTlsZDJ0eHhIWURwbEFB?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 21:23:00 GMT",
-        "source": "문화일보",
-        "ageHours": 10.5
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "fb655625e7329b5babb6784d49e93dabbde5e9399fbd7195fbfd9b99590ee2c4",
@@ -2773,13 +2725,29 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "2f1f5d6de4d6ca4aa7cb057286479bfc9c80ca78a341031122977f193f30b1b2",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "김민석 \"국민 위해 새 각오\"…정청래 \"작금의 현실 가슴 아파\" - 신아일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBvVzlBN1E3TlozSDBtbzhrVHJjcjJCdGdpVllGdlUxLWxCSnVpYVdjcERYZGE4QmxFVzk0MFhsTTllWXU4dzBPTXVxeWZab2RGMmVwc0ZNbTdMakNsMjQ5cEtnTlhZSXAtQTRxLV9PbDY?oc=5\" target=\"_blank\">김민석 \"국민 위해 새 각오\"…정청래 \"작금의 현실 가슴 아파\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">신아일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvVzlBN1E3TlozSDBtbzhrVHJjcjJCdGdpVllGdlUxLWxCSnVpYVdjcERYZGE4QmxFVzk0MFhsTTllWXU4dzBPTXVxeWZab2RGMmVwc0ZNbTdMakNsMjQ5cEtnTlhZSXAtQTRxLV9PbDY?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 07:25:20 GMT",
+        "source": "신아일보",
+        "ageHours": 1.1
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "531382f1903a943790442f3bfaad2ee6e8de0441647e0e02860815ee1c2b4362",
-    "title": "한동훈 국힘 복당, ‘반대’ 47.6% VS 찬성 35.4% - 주간경향",
+    "postId": "13d22f923bb8b057cb13700e6a441b34f81793a61e0f621d98224ba8f5aa78cd",
+    "title": "한동훈이 내란몰이? \"장동혁, 어불성설 이야기\"｜이현종의 뉴스쇼 [문화일보] #shorts - 문화일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47065714855",
-    "sentAt": "2026-12-03T08:21:17.669Z"
+    "runId": "47067210081",
+    "sentAt": "2026-12-03T08:31:18.242Z"
   }
 }

@@ -9842,3 +9842,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 "계엄은 큰 잘못, 국민과 당원께 사과...尹, 사과했으면" - 조선일보
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 "계엄은 큰 잘못, 국민과 당원께 사과...尹, 사과했으면"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMihgFBVV95cUxOVzctUGktVFRNMlRwMWVhMTRKWk40SHFLMzdZRXlwbTA1d1o3QTl4TTdyWGxzNUdfVGt1em5nVTdhRjA2bXlzT1lWaC1ST3FwUlNJbF9oSmRVdXVMeHJNMkc0ZU1SdWFPTkNDTEF1V0swU2dQVUprZWgyMllNemMzdjhDYzhOUQ?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** [영상] 정청래 향해 "이리 오세요" 자리 권하는 김민석 - OhmyNews
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 향해 "이리 오세요" 자리 권하는 김민석
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTE1OVWdsVTNIZW8yUjNqY01EeW9sa2R2SGwybDNoX0VfQnhqSWVDLVF0MlM2ZFMzYjNvTW0tXzRZVTJGcVdiREF6RmdGNmJTME54RU5zLWVsT2pHbzRyTkF6bkgwSC1SSGNpUFdiWndVQ2dFVDdIOG9v0gF0QVVfeXFMTm9IbGYzQVlESzk5MENzaGNnSmVIZk9IeVlvYzlVcERjZEdvdzVCblFJbnZsbGxZREpCOEE2dVpTOVctUVhGVVgzbU5tMVpybkFJU2ZMSkNVUGg1eklYZVBvUjRqc1VlZUhBUDNuTTV0WlpVU0s?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈이 내란몰이? "장동혁, 어불성설 이야기"｜이현종의 뉴스쇼 [문화일보] #shorts - 문화일보
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈이 내란몰이? "장동혁, 어불성설 이야기"｜이현종의 뉴스쇼  #shorts
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tUi1HWHFGY3RQdVNPay1UdE82bU1FRFBsUEZFY01xOElxZ1FIYnFaVVg1ejhwTER2R1lVckJ0VnhiY3l6Y0diTTlsZDJ0eHhIWURwbEFB?oc=5)
+
+---
+
