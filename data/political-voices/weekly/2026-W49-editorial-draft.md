@@ -9179,3 +9179,42 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump pardons boxing legend Joe Louis over unpaid taxes - WCNC
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump pardons boxing legend Joe Louis over unpaid taxes
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiywFBVV95cUxNcWR2WkZwNjdoR2Z1TWVxODZMVmVsUk4wTlQxOWQ5SDgyY2h4TFJ2VVNmOEZpRFA0ejV6WFlkN3o0d1J5ckowNWE5VlNHMW14ekJBNnBEUTdycGJmZGd0XzJkbzFLR0h0a2owVmZkSXNoNGwtUHZDV1RSYVdGMjJwSEhqR0FPRHpUbFdacUh2R0hjSWZTWnVXWTlaOVFDWm8yUjhUaFg1dlI3LTVSeHdjVFhkamhVMDR4SlFldkVTX1RVcmJhM2JsVjZOMA?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 송영길 "최민희의 강 같이 건너야"…정청래 "무자격자 나서"(종합) - 연합뉴스
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 "최민희의 강 같이 건너야"…정청래 "무자격자 나서"(종합)
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XblByMkNEYzVYdEp3bDBaTi1IQkk2dWJWQ2t6ckoyYm15T0VHbENVbW04SXM0ZnAxOGdmcXlHOHVieXNEc0lhN0d4VlhEYUN2cHViaG95T0VkNkXSAWBBVV95cUxOTUd3MFEwOGFwQ3BUNHJkakhaUXpqcDZHSkdmY1BFc18zbTBrMVJJc21tNnhDTmZzRjBFaUxpWC1acEFBTHI4SGRZNU9ZQTJJWEVhaUU2d1VlLVAxUUdRWEc?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길 "최민희의 강 같이 건너야"…정청래 "무자격자 나서"(종합) - 연합뉴스
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 "최민희의 강 같이 건너야"…정청래 "무자격자 나서"(종합)
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XblByMkNEYzVYdEp3bDBaTi1IQkk2dWJWQ2t6ckoyYm15T0VHbENVbW04SXM0ZnAxOGdmcXlHOHVieXNEc0lhN0d4VlhEYUN2cHViaG95T0VkNkXSAWBBVV95cUxOTUd3MFEwOGFwQ3BUNHJkakhaUXpqcDZHSkdmY1BFc18zbTBrMVJJc21tNnhDTmZzRjBFaUxpWC1acEFBTHI4SGRZNU9ZQTJJWEVhaUU2d1VlLVAxUUdRWEc?oc=5)
+
+---
+

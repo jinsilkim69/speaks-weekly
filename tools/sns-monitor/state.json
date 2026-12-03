@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T05:31:32.607Z",
+  "lastCheckedAt": "2026-12-03T05:41:22.915Z",
   "seenPostIds": {
-    "f5214ef365249250279f4652b20dd5d2a876ea1007ed6c609eccbf51dc8757fe": {
-      "seenAt": "2026-11-30T11:52:40.052Z",
-      "title": "안철수, 한동훈 향해 “당원게시판 ‘명의 도용자’ 먼저 밝혀내라” - 전한길뉴스",
-      "targetName": "한동훈"
-    },
-    "e484805200e954d40d45d504b8edad7b0366a52165e992f5481f35a968ec97c6": {
-      "seenAt": "2026-11-30T11:52:40.787Z",
-      "title": "'초과세수 국민배당' 띄운 김민석...장동혁 \"현금 살포\" - YTN",
-      "targetName": "김민석"
-    },
-    "5dd85438316b3c935c748b194fbe035d594de83eabeecd61717c9c98e56ea90c": {
-      "seenAt": "2026-11-30T12:21:15.244Z",
-      "title": "최민희 “민주당 정치인으로서 사망 선고…정청래 지지 후회 안 해” - 경향신문",
-      "targetName": "정청래"
-    },
     "5755d4f27ff32c437044d1e912bf5297cd27f00fee2c017a148e796df79398ae": {
       "seenAt": "2026-11-30T12:31:17.839Z",
       "title": "최민희 “민주당 정치인으로서 사망 선고…정청래 지지 후회 안 해” - 경향신문",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-03T05:31:35.004Z",
       "title": "발언하는 신장식 조국혁신당 대표 - www.gukjenews.com",
       "targetName": "신장식"
+    },
+    "618e9ebc90f86148e1a68d08396ed20c9110d95a2aee0f8926f1e1092f77a8ae": {
+      "seenAt": "2026-12-03T05:41:24.295Z",
+      "title": "Trump pardons boxing legend Joe Louis over unpaid taxes - WCNC",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "71947c6c5f0f426b0b5171415752aa8316cf6355f4e73a82734b2f40e4c06440": {
+      "seenAt": "2026-12-03T05:41:25.101Z",
+      "title": "송영길 \"최민희의 강 같이 건너야\"…정청래 \"무자격자 나서\"(종합) - 연합뉴스",
+      "targetName": "정청래"
+    },
+    "6bd460da45f93e0fdd3f855074d4009859236755754c1090d74144ac199f46b5": {
+      "seenAt": "2026-12-03T05:41:25.943Z",
+      "title": "송영길 \"최민희의 강 같이 건너야\"…정청래 \"무자격자 나서\"(종합) - 연합뉴스",
+      "targetName": "송영길"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "618e9ebc90f86148e1a68d08396ed20c9110d95a2aee0f8926f1e1092f77a8ae",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Trump pardons boxing legend Joe Louis over unpaid taxes - WCNC",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxNcWR2WkZwNjdoR2Z1TWVxODZMVmVsUk4wTlQxOWQ5SDgyY2h4TFJ2VVNmOEZpRFA0ejV6WFlkN3o0d1J5ckowNWE5VlNHMW14ekJBNnBEUTdycGJmZGd0XzJkbzFLR0h0a2owVmZkSXNoNGwtUHZDV1RSYVdGMjJwSEhqR0FPRHpUbFdacUh2R0hjSWZTWnVXWTlaOVFDWm8yUjhUaFg1dlI3LTVSeHdjVFhkamhVMDR4SlFldkVTX1RVcmJhM2JsVjZOMA?oc=5\" target=\"_blank\">Trump pardons boxing legend Joe Louis over unpaid taxes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WCNC</font>",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcWR2WkZwNjdoR2Z1TWVxODZMVmVsUk4wTlQxOWQ5SDgyY2h4TFJ2VVNmOEZpRFA0ejV6WFlkN3o0d1J5ckowNWE5VlNHMW14ekJBNnBEUTdycGJmZGd0XzJkbzFLR0h0a2owVmZkSXNoNGwtUHZDV1RSYVdGMjJwSEhqR0FPRHpUbFdacUh2R0hjSWZTWnVXWTlaOVFDWm8yUjhUaFg1dlI3LTVSeHdjVFhkamhVMDR4SlFldkVTX1RVcmJhM2JsVjZOMA?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 02:27:00 GMT",
-        "source": "WCNC",
-        "ageHours": 2.9
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "71947c6c5f0f426b0b5171415752aa8316cf6355f4e73a82734b2f40e4c06440",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "송영길 \"최민희의 강 같이 건너야\"…정청래 \"무자격자 나서\"(종합) - 연합뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XblByMkNEYzVYdEp3bDBaTi1IQkk2dWJWQ2t6ckoyYm15T0VHbENVbW04SXM0ZnAxOGdmcXlHOHVieXNEc0lhN0d4VlhEYUN2cHViaG95T0VkNkXSAWBBVV95cUxOTUd3MFEwOGFwQ3BUNHJkakhaUXpqcDZHSkdmY1BFc18zbTBrMVJJc21tNnhDTmZzRjBFaUxpWC1acEFBTHI4SGRZNU9ZQTJJWEVhaUU2d1VlLVAxUUdRWEc?oc=5\" target=\"_blank\">송영길 \"최민희의 강 같이 건너야\"…정청래 \"무자격자 나서\"(종합)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XblByMkNEYzVYdEp3bDBaTi1IQkk2dWJWQ2t6ckoyYm15T0VHbENVbW04SXM0ZnAxOGdmcXlHOHVieXNEc0lhN0d4VlhEYUN2cHViaG95T0VkNkXSAWBBVV95cUxOTUd3MFEwOGFwQ3BUNHJkakhaUXpqcDZHSkdmY1BFc18zbTBrMVJJc21tNnhDTmZzRjBFaUxpWC1acEFBTHI4SGRZNU9ZQTJJWEVhaUU2d1VlLVAxUUdRWEc?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 05:17:24 GMT",
-        "source": "연합뉴스",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "6bd460da45f93e0fdd3f855074d4009859236755754c1090d74144ac199f46b5",
-        "targetId": "song_younggil",
-        "targetName": "송영길",
-        "targetTitle": "소나무당 대표",
-        "title": "송영길 \"최민희의 강 같이 건너야\"…정청래 \"무자격자 나서\"(종합) - 연합뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XblByMkNEYzVYdEp3bDBaTi1IQkk2dWJWQ2t6ckoyYm15T0VHbENVbW04SXM0ZnAxOGdmcXlHOHVieXNEc0lhN0d4VlhEYUN2cHViaG95T0VkNkXSAWBBVV95cUxOTUd3MFEwOGFwQ3BUNHJkakhaUXpqcDZHSkdmY1BFc18zbTBrMVJJc21tNnhDTmZzRjBFaUxpWC1acEFBTHI4SGRZNU9ZQTJJWEVhaUU2d1VlLVAxUUdRWEc?oc=5\" target=\"_blank\">송영길 \"최민희의 강 같이 건너야\"…정청래 \"무자격자 나서\"(종합)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XblByMkNEYzVYdEp3bDBaTi1IQkk2dWJWQ2t6ckoyYm15T0VHbENVbW04SXM0ZnAxOGdmcXlHOHVieXNEc0lhN0d4VlhEYUN2cHViaG95T0VkNkXSAWBBVV95cUxOTUd3MFEwOGFwQ3BUNHJkakhaUXpqcDZHSkdmY1BFc18zbTBrMVJJc21tNnhDTmZzRjBFaUxpWC1acEFBTHI4SGRZNU9ZQTJJWEVhaUU2d1VlLVAxUUdRWEc?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 05:17:24 GMT",
-        "source": "연합뉴스",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "c5be590e4d99147df14e0c147822aff0ef65e0db63d74fda2828ef03b881182d",
@@ -2597,13 +2549,125 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "4d44e806b99e98034dcf86786dfcb1efd70a1d384fef1fe7afd59a4467f118d4",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "기자간담회 참석하는 무소속 한동훈 의원 - 데일리안",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiowJBVV95cUxQUC0yT0FrU3JwRXNraFdfYUQ5WnoxbEZhZDUzT2NMX04xbVhiRTNRWXo0VDJZTVRQbmE2UlFORXd4aDhDN3V3SXVKbnlKSHEtMXJXbHNqem5jWW91RnBSd3lZR1JEbFNwNVFCMDUwRG1WcmJXV09OR2EzbzFINURIdGxPTkV6LW1Qd01GTFRjZWxGWHZtZkYyS3gyZnptZ2V5eHdJQ3owTjJtUUp5NDZJX21NTjNpcjR0RTlzd21YR3M1YkJVeGFTTEVBWkNUZmNHVzE0WTJyT3BMSDBiUkRLdTVDdnoyZzB1ejdMSVdDcXlPN3AycmZBMVhEWlk1RFk5b1RmeUZIYjRfZDN1V0ROTGQ2VXAxcGpYQS1JTV9UdU1EVlE?oc=5\" target=\"_blank\">기자간담회 참석하는 무소속 한동훈 의원</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">데일리안</font>",
+        "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQUC0yT0FrU3JwRXNraFdfYUQ5WnoxbEZhZDUzT2NMX04xbVhiRTNRWXo0VDJZTVRQbmE2UlFORXd4aDhDN3V3SXVKbnlKSHEtMXJXbHNqem5jWW91RnBSd3lZR1JEbFNwNVFCMDUwRG1WcmJXV09OR2EzbzFINURIdGxPTkV6LW1Qd01GTFRjZWxGWHZtZkYyS3gyZnptZ2V5eHdJQ3owTjJtUUp5NDZJX21NTjNpcjR0RTlzd21YR3M1YkJVeGFTTEVBWkNUZmNHVzE0WTJyT3BMSDBiUkRLdTVDdnoyZzB1ejdMSVdDcXlPN3AycmZBMVhEWlk1RFk5b1RmeUZIYjRfZDN1V0ROTGQ2VXAxcGpYQS1JTV9UdU1EVlE?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 05:20:00 GMT",
+        "source": "데일리안",
+        "ageHours": 0.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "88e382c7b8fc79f13d84283b6518ad987a74a5e3df70b4575a0db4f84653abe6",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "\"김민석은 되고 나는 안 되나\"…조용우, 민주당 징계에 '재심 청구' - 노컷뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVNU03RDVtMVY4Vl9VdlRNdHpydERIYjdFbFpGR3dnWjd6RDNybUlXQTBxTDJabllqM2xNMVRmSDY3OTV2cXppX0pyZXljWnMtX3c?oc=5\" target=\"_blank\">\"김민석은 되고 나는 안 되나\"…조용우, 민주당 징계에 '재심 청구'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">노컷뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVNU03RDVtMVY4Vl9VdlRNdHpydERIYjdFbFpGR3dnWjd6RDNybUlXQTBxTDJabllqM2xNMVRmSDY3OTV2cXppX0pyZXljWnMtX3c?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 05:13:45 GMT",
+        "source": "노컷뉴스",
+        "ageHours": 0.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "8edbaee609f1c1defeed6adfece4838a31ea224014789fdcab76834108a803a4",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "李대통령, 7일 김민석·정청래 등 與4선들과 靑만찬…통합 - 연합뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE91UVJjZTRqYUZsNVZqSjNnbTQxcy1UdjAwdkQ5VTczNEFmUU14TjMyOUt5LURKcGZSbXNkcjZscENFVW5WZ0huUTJiVEZueWhtZV9LMkUxbzhfc2fSAWBBVV95cUxQVUhsbno0VnJVeDBFd1QxWTVqbEFYd2pXblBfM1hWajQteXdHX1JPMC1tSVRIQWNKR29CMU1sOFR3a2FZR2JKRXB3b1hCSnhFRmhCMmFqR29ZWVFQOFQzNTY?oc=5\" target=\"_blank\">李대통령, 7일 김민석·정청래 등 與4선들과 靑만찬…통합</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91UVJjZTRqYUZsNVZqSjNnbTQxcy1UdjAwdkQ5VTczNEFmUU14TjMyOUt5LURKcGZSbXNkcjZscENFVW5WZ0huUTJiVEZueWhtZV9LMkUxbzhfc2fSAWBBVV95cUxQVUhsbno0VnJVeDBFd1QxWTVqbEFYd2pXblBfM1hWajQteXdHX1JPMC1tSVRIQWNKR29CMU1sOFR3a2FZR2JKRXB3b1hCSnhFRmhCMmFqR29ZWVFQOFQzNTY?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 02:01:33 GMT",
+        "source": "연합뉴스",
+        "ageHours": 3.7
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "04334dd6aa9248d09b37f728c9fe26bc3ffbafd71eb164dd941c19cb665fe281",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "송영길 \"정청래, '최민희의 강' 건너야\"…鄭 \"거 참 말 많네\"(종합) - 뉴스1",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fVTJUZ3luQ1hYdGJZSnhsdTJ1NU1PS0hzcms2ekh4aUNEeUpLbkxWa2dpcURJbmpIdlpRdG56Tzh1UGQ0VVhFVUNqb1pEanplQ1lSUlZuV2ZxZw?oc=5\" target=\"_blank\">송영길 \"정청래, '최민희의 강' 건너야\"…鄭 \"거 참 말 많네\"(종합)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스1</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fVTJUZ3luQ1hYdGJZSnhsdTJ1NU1PS0hzcms2ekh4aUNEeUpLbkxWa2dpcURJbmpIdlpRdG56Tzh1UGQ0VVhFVUNqb1pEanplQ1lSUlZuV2ZxZw?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 05:26:51 GMT",
+        "source": "뉴스1",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "98f78b9a59564fbb6cd72c482c33fa1991138631864e031e22f9f95cfe481631",
+        "targetId": "song_younggil",
+        "targetName": "송영길",
+        "targetTitle": "소나무당 대표",
+        "title": "송영길 \"정청래, '최민희의 강' 건너야\"…鄭 \"거 참 말 많네\"(종합) - 뉴스1",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fVTJUZ3luQ1hYdGJZSnhsdTJ1NU1PS0hzcms2ekh4aUNEeUpLbkxWa2dpcURJbmpIdlpRdG56Tzh1UGQ0VVhFVUNqb1pEanplQ1lSUlZuV2ZxZw?oc=5\" target=\"_blank\">송영길 \"정청래, '최민희의 강' 건너야\"…鄭 \"거 참 말 많네\"(종합)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스1</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fVTJUZ3luQ1hYdGJZSnhsdTJ1NU1PS0hzcms2ekh4aUNEeUpLbkxWa2dpcURJbmpIdlpRdG56Tzh1UGQ0VVhFVUNqb1pEanplQ1lSUlZuV2ZxZw?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 05:26:51 GMT",
+        "source": "뉴스1",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "405b746c167bdfe8856738ebe43902f401be834e5d029ddbf48c2ea1fbd65394",
+        "targetId": "song_younggil",
+        "targetName": "송영길",
+        "targetTitle": "소나무당 대표",
+        "title": "송영길, 최민희 징계 갈등에 \"같이 건너야\"…정청래는 반박 - 스페셜타임스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE1ZdU5rRjlwZlV4ckIybVJ2OWJxUXcySWhla0tkTHdlXzF1ZW5PbHBJc2pFYzFfSDFydFZyZy1rQWtNdjJmNUtGSEF5UXNrTzN3S0cyd1JqVXBYUVBYekk4U1lvdHpRNzhfN1dVQkNiYTEzQUk?oc=5\" target=\"_blank\">송영길, 최민희 징계 갈등에 \"같이 건너야\"…정청래는 반박</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">스페셜타임스</font>",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ZdU5rRjlwZlV4ckIybVJ2OWJxUXcySWhla0tkTHdlXzF1ZW5PbHBJc2pFYzFfSDFydFZyZy1rQWtNdjJmNUtGSEF5UXNrTzN3S0cyd1JqVXBYUVBYekk4U1lvdHpRNzhfN1dVQkNiYTEzQUk?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 05:23:50 GMT",
+        "source": "스페셜타임스",
+        "ageHours": 0.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "4b6435621dc8c8721507030403ad9e97695bf612cbb6f7b1dcde6bde336d867e",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국 “민주 하루빨리 성찰해야···내홍과 갈라치기로 내란 격퇴 연합 흩어져” - 주간경향",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yQllHa3YzTXk5RVEwNUI1TmQyYS16OXFPbzNiS3pFSEgzUFZBeUF0eTU1Mjdxa1JTRGJ4Wm1FNExIcVJyQ1BNckRpZWN2QnFlUWRGM3pGMjZuWjQ3THc?oc=5\" target=\"_blank\">조국 “민주 하루빨리 성찰해야···내홍과 갈라치기로 내란 격퇴 연합 흩어져”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">주간경향</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yQllHa3YzTXk5RVEwNUI1TmQyYS16OXFPbzNiS3pFSEgzUFZBeUF0eTU1Mjdxa1JTRGJ4Wm1FNExIcVJyQ1BNckRpZWN2QnFlUWRGM3pGMjZuWjQ3THc?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 05:30:00 GMT",
+        "source": "주간경향",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "02f8e8fd938189c56e06f172c2b1d9038c198ca74a1b5d5bfa563a828d6c6f74",
-    "title": "발언하는 신장식 조국혁신당 대표 - www.gukjenews.com",
+    "postId": "6bd460da45f93e0fdd3f855074d4009859236755754c1090d74144ac199f46b5",
+    "title": "송영길 \"최민희의 강 같이 건너야\"…정청래 \"무자격자 나서\"(종합) - 연합뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "47043146454",
-    "sentAt": "2026-12-03T05:31:34.671Z"
+    "runId": "47044355525",
+    "sentAt": "2026-12-03T05:41:25.445Z"
   }
 }
