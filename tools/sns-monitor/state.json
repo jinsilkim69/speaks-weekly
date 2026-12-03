@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T06:41:21.006Z",
+  "lastCheckedAt": "2026-12-03T06:51:16.040Z",
   "seenPostIds": {
-    "04016326508cc519cee2110c700871cf0af0fd380115f0389d2729f4f956eb9e": {
-      "seenAt": "2026-11-30T17:31:15.885Z",
-      "title": "외교부, 조국 日 입국 거부에 유감·항의 전달…\"사실관계 확인 요청\" > 뉴스포커스 - SeattleN",
-      "targetName": "조국"
-    },
-    "d86e70aec8f81de5664820cf877b145022eb28b635ab9f9dfd53f24ade53617e": {
-      "seenAt": "2026-11-30T19:51:15.841Z",
-      "title": "최민희 중징계에 친청계 반발…김민석 징계론 제기 - 더시사법률",
-      "targetName": "김민석"
-    },
-    "699578f3b794fc17e943375dcff11567f6ba7af49f0aaac2d834cc40c6d9b891": {
-      "seenAt": "2026-11-30T20:11:23.280Z",
-      "title": "한동훈 가처분에 최고위 충돌…국힘 끝모를 치킨게임 - 에너지경제신문",
-      "targetName": "한동훈"
-    },
     "e474d7e3b990e73eaf9a3f5c630aa6f48e9bcd52407983ebe1583642f2603bb1": {
       "seenAt": "2026-11-30T20:11:23.994Z",
       "title": "\"반도체 초과세수, 국민들 K보너스로\"...김민석, '직접 배분' 또 띄웠다 - 머니투데이",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-03T06:41:24.763Z",
       "title": "與정청래, 송영길 '최민희 강을 건너야' 발언에…\"입도 싸고 다언이 병\" - 머니투데이",
       "targetName": "정청래"
+    },
+    "2da31d30d4049a6d3bd9aa91b803e3b835a50829264bcbdcb3a891b48dfa07fb": {
+      "seenAt": "2026-12-03T06:51:17.324Z",
+      "title": "'서울의 밤' 관람 정청래 \"2년 전 모두 동지였는데…작금 현실 가슴 아파\" - 뉴스핌",
+      "targetName": "정청래"
+    },
+    "8ba2fb784cbcf9d36342b3e523884e9f1267af6f88f41c61b749951513a540a3": {
+      "seenAt": "2026-12-03T06:51:18.027Z",
+      "title": "與정청래, 송영길 '최민희 강을 건너야' 발언에…\"입도 싸고 다언이 병\" - 머니투데이",
+      "targetName": "송영길"
+    },
+    "1e15a81de3de543cb57e6a1b0ae906fb530eb0a38437782f9540654d3a4dd8e8": {
+      "seenAt": "2026-12-03T06:51:18.720Z",
+      "title": "송영길 \"최민희의 강 같이 건너야\"…정청래 \"무자격자 나서\"(종합) - 연합뉴스",
+      "targetName": "송영길"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "2da31d30d4049a6d3bd9aa91b803e3b835a50829264bcbdcb3a891b48dfa07fb",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "'서울의 밤' 관람 정청래 \"2년 전 모두 동지였는데…작금 현실 가슴 아파\" - 뉴스핌",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE14ck53eWtVNlp4aG5kenEtMk9NVjQ5azMxX0xUZ09rSXRSbUhsXzhWdnJvQnkxRUd5RkxZQ3RSNlc3bm9ZSnd6WldicDZOdHowVGl2VEgwQ3N6NFVu?oc=5\" target=\"_blank\">'서울의 밤' 관람 정청래 \"2년 전 모두 동지였는데…작금 현실 가슴 아파\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스핌</font>",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14ck53eWtVNlp4aG5kenEtMk9NVjQ5azMxX0xUZ09rSXRSbUhsXzhWdnJvQnkxRUd5RkxZQ3RSNlc3bm9ZSnd6WldicDZOdHowVGl2VEgwQ3N6NFVu?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 06:08:00 GMT",
-        "source": "뉴스핌",
-        "ageHours": 0.1
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "8ba2fb784cbcf9d36342b3e523884e9f1267af6f88f41c61b749951513a540a3",
-        "targetId": "song_younggil",
-        "targetName": "송영길",
-        "targetTitle": "소나무당 대표",
-        "title": "與정청래, 송영길 '최민희 강을 건너야' 발언에…\"입도 싸고 다언이 병\" - 머니투데이",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBzaGo2SlJ6QlczOGFfb1ZmOFN3ZEVDRXcydExEZTNpLTNyR0dwc0p1aGhIVjdUdGs5T3ltNnNVbkEyRVh3SG1rTmFIbExoNXdJSU9pcXA1OTB2RU5oNXdhbGtBb0hUN3JlMG82Z9IBckFVX3lxTE1Od1NNNDZLZnVweXA1QnFyY3I3a3d0cEgyZ1JKUnZ1cW5pQ0gyeVJxeGRFWndCUFNVRk4td0lMVXBjTUdZVVFCNlJoelY4N2NzUHRiWWFrdW1OcE1pQWRQN1lXQXp4UzNNQnZOTy1wV0tVQQ?oc=5\" target=\"_blank\">與정청래, 송영길 '최민희 강을 건너야' 발언에…\"입도 싸고 다언이 병\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">머니투데이</font>",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzaGo2SlJ6QlczOGFfb1ZmOFN3ZEVDRXcydExEZTNpLTNyR0dwc0p1aGhIVjdUdGs5T3ltNnNVbkEyRVh3SG1rTmFIbExoNXdJSU9pcXA1OTB2RU5oNXdhbGtBb0hUN3JlMG82Z9IBckFVX3lxTE1Od1NNNDZLZnVweXA1QnFyY3I3a3d0cEgyZ1JKUnZ1cW5pQ0gyeVJxeGRFWndCUFNVRk4td0lMVXBjTUdZVVFCNlJoelY4N2NzUHRiWWFrdW1OcE1pQWRQN1lXQXp4UzNNQnZOTy1wV0tVQQ?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 06:03:50 GMT",
-        "source": "머니투데이",
-        "ageHours": 0.1
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "1e15a81de3de543cb57e6a1b0ae906fb530eb0a38437782f9540654d3a4dd8e8",
-        "targetId": "song_younggil",
-        "targetName": "송영길",
-        "targetTitle": "소나무당 대표",
-        "title": "송영길 \"최민희의 강 같이 건너야\"…정청래 \"무자격자 나서\"(종합) - 연합뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NR3cwUTA4YXBDcFQ0cmRqSFpRempwNkdKR2ZjUEVzXzNtMGsxUklzbW02eENOZnNGMEVpTGlYLVpwQUFMcjhIZFk1T1lBMklYRWFpRTZ3VWUtUDFRR1FYR9IBYEFVX3lxTE5NR3cwUTA4YXBDcFQ0cmRqSFpRempwNkdKR2ZjUEVzXzNtMGsxUklzbW02eENOZnNGMEVpTGlYLVpwQUFMcjhIZFk1T1lBMklYRWFpRTZ3VWUtUDFRR1FYRw?oc=5\" target=\"_blank\">송영길 \"최민희의 강 같이 건너야\"…정청래 \"무자격자 나서\"(종합)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NR3cwUTA4YXBDcFQ0cmRqSFpRempwNkdKR2ZjUEVzXzNtMGsxUklzbW02eENOZnNGMEVpTGlYLVpwQUFMcjhIZFk1T1lBMklYRWFpRTZ3VWUtUDFRR1FYR9IBYEFVX3lxTE5NR3cwUTA4YXBDcFQ0cmRqSFpRempwNkdKR2ZjUEVzXzNtMGsxUklzbW02eENOZnNGMEVpTGlYLVpwQUFMcjhIZFk1T1lBMklYRWFpRTZ3VWUtUDFRR1FYRw?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 05:17:24 GMT",
-        "source": "연합뉴스",
-        "ageHours": 1.1
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "1e49b2342eb4f9ba8d0316d289d0ff31cfe86399016948ed0ecfccfbb6805909",
@@ -2693,13 +2645,77 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "da55df58dbb0dbe96129674e06b06a40e129728d8f3bfbe2cab6a8bcd6c59145",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "\"이리로 오세요\"…김민석, 영화관서 정청래에 옆자리 권유 - 한국경제",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TdTBpLVg2VUtPdHBka2ljTmI2XzdPRE1MMm45TDAzNWt4QlVSdm40Zk8yTFE3OFR3el9iYUN3UzY5REUzRk45Z3ZCSEFsU0lxTHEtY2RlY1J2UQ?oc=5\" target=\"_blank\">\"이리로 오세요\"…김민석, 영화관서 정청래에 옆자리 권유</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한국경제</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TdTBpLVg2VUtPdHBka2ljTmI2XzdPRE1MMm45TDAzNWt4QlVSdm40Zk8yTFE3OFR3el9iYUN3UzY5REUzRk45Z3ZCSEFsU0lxTHEtY2RlY1J2UQ?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 06:40:01 GMT",
+        "source": "한국경제",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "4f4eef1bcabd919627a1428e8f5d465ae364b82d37b996164c59f9d4e8a56445",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "민주당, 12·3 비상계엄 2주년 맞아 다큐 '서울의 밤' 단체 관람… 정청래 향해 \"이리 오세요\" 자리 권하는 김민석 - OhmyNews",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE9ITEFCbHd0THIwYWdJTkN2Z0R5ZDZtQ3NnX2l6UXV4VjI4NXVTMVNfeVluSFl0NzFpa0V1V1dzYUVsOHItQzZQdGdKNEp5dGt0MUJyMEFRMDVPT28tekdZN3ZlbEZTZW5ja0M3d3NmZjNXczdVanFFcg?oc=5\" target=\"_blank\">민주당, 12·3 비상계엄 2주년 맞아 다큐 '서울의 밤' 단체 관람… 정청래 향해 \"이리 오세요\" 자리 권하는 김민석</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OhmyNews</font>",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ITEFCbHd0THIwYWdJTkN2Z0R5ZDZtQ3NnX2l6UXV4VjI4NXVTMVNfeVluSFl0NzFpa0V1V1dzYUVsOHItQzZQdGdKNEp5dGt0MUJyMEFRMDVPT28tekdZN3ZlbEZTZW5ja0M3d3NmZjNXczdVanFFcg?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 05:50:34 GMT",
+        "source": "OhmyNews",
+        "ageHours": 1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "f418496e9e61da34edb3da0502ae37202aa88b897774ba94a68e724870aca6b3",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "‘서울의 밤’ 관람 김민석 “이리 오세요”…정청래는 뒷뒷줄 갔다 - 중앙일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtQWh3YUg3SlVaWlJXMldyNlV0cGpLLUlaWWdRMlFzUERtOXlHNTBmR2xoYVdIaGRMVS1BaDlXRWR1N0x4dnhHZFJEV0tiY1BVaVN2SENn?oc=5\" target=\"_blank\">‘서울의 밤’ 관람 김민석 “이리 오세요”…정청래는 뒷뒷줄 갔다</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중앙일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtQWh3YUg3SlVaWlJXMldyNlV0cGpLLUlaWWdRMlFzUERtOXlHNTBmR2xoYVdIaGRMVS1BaDlXRWR1N0x4dnhHZFJEV0tiY1BVaVN2SENn?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 05:36:57 GMT",
+        "source": "중앙일보",
+        "ageHours": 1.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "7abafff67947327cd447b6b52ca2c5b7c99a3c625d548fb5e8b08e81dcd90b8b",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "정청래, '최민희의 강 건너라'는 송영길에 \"입도 싸고 다언이 병\" - 뉴시스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE56NGlSNDJfZW1fUHZscTdTZko5SjloSUtCZTN1SzJBYmRiWVlGdUcyNExYeDNhYzhGcmFkQTA0RnFiLVJLeE90bGRVYTBYM3lmUlRfdndjaHd1bDEyUmdsU9IBeEFVX3lxTE1NRzhLM1JrWXlDV1dBMkNNTmRoTXA0a05USkpRRjZpaVJLSnNRXzRsMEhLQVp5MWhYLXRLcHJ3cVVJenl2OGxJQ0prU1ByLWhiQ2JiTm40S3hRTk1PYUtaeGtIU2NWem5FWTJaRXAwR0dkbkNzMVFWSQ?oc=5\" target=\"_blank\">정청래, '최민희의 강 건너라'는 송영길에 \"입도 싸고 다언이 병\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴시스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56NGlSNDJfZW1fUHZscTdTZko5SjloSUtCZTN1SzJBYmRiWVlGdUcyNExYeDNhYzhGcmFkQTA0RnFiLVJLeE90bGRVYTBYM3lmUlRfdndjaHd1bDEyUmdsU9IBeEFVX3lxTE1NRzhLM1JrWXlDV1dBMkNNTmRoTXA0a05USkpRRjZpaVJLSnNRXzRsMEhLQVp5MWhYLXRLcHJ3cVVJenl2OGxJQ0prU1ByLWhiQ2JiTm40S3hRTk1PYUtaeGtIU2NWem5FWTJaRXAwR0dkbkNzMVFWSQ?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 05:24:43 GMT",
+        "source": "뉴시스",
+        "ageHours": 1.4
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "2d3807dc8db9de19130e38fa7050552480ae8afdc386503925c9321e86c50f95",
-    "title": "與정청래, 송영길 '최민희 강을 건너야' 발언에…\"입도 싸고 다언이 병\" - 머니투데이",
+    "postId": "1e15a81de3de543cb57e6a1b0ae906fb530eb0a38437782f9540654d3a4dd8e8",
+    "title": "송영길 \"최민희의 강 같이 건너야\"…정청래 \"무자격자 나서\"(종합) - 연합뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "47051905374",
-    "sentAt": "2026-12-03T06:41:24.388Z"
+    "runId": "47053197020",
+    "sentAt": "2026-12-03T06:51:18.371Z"
   }
 }
