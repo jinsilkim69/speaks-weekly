@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T21:01:19.675Z",
+  "lastCheckedAt": "2026-12-03T21:11:18.809Z",
   "seenPostIds": {
-    "0bb0ed9826d1aba2076d37e096d0a8da187b75748c9cc15283c515f5118eaf18": {
-      "seenAt": "2026-12-01T15:21:28.037Z",
-      "title": "Trump Media Rises 9% After Retiring $883.5 Million in Notes Ahead of TAE Merger Vote; Rumble Gains 4%, Meta Holds Steady - 24/7 Wall St.",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "62bc58e48b4e6d9b2ed3d4167bca0833bddd97e098ec7ace84665f0b21dae228": {
       "seenAt": "2026-12-01T15:31:18.270Z",
       "title": "[고정애의 시시각각] 한동훈, 지고도 이기는 길 아나 - 중앙일보",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-03T21:01:21.056Z",
       "title": "與, 청년고용 확대 당정협의회…김민석, 첫 확대간부회의 주재 - 연합뉴스",
       "targetName": "김민석"
+    },
+    "411d37a56b39ee0899280ebcdedb07f59cb13aee59d994fb62c1b42c8783db63": {
+      "seenAt": "2026-12-03T21:11:20.009Z",
+      "title": "조국혁신당 “서울대 10개 만들기, 전북대 추가 선정돼야” - 전라매일",
+      "targetName": "조국"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "abf79711611a7677b6b28d45f60fdc443a78e1cab3b85ecf19ce4ba0d99b5be7",
-    "title": "與, 청년고용 확대 당정협의회…김민석, 첫 확대간부회의 주재 - 연합뉴스",
+    "postId": "411d37a56b39ee0899280ebcdedb07f59cb13aee59d994fb62c1b42c8783db63",
+    "title": "조국혁신당 “서울대 10개 만들기, 전북대 추가 선정돼야” - 전라매일",
     "bot": "jongsuk_pol_bot",
-    "runId": "47202098286",
-    "sentAt": "2026-12-03T21:01:20.459Z"
+    "runId": "47203882519",
+    "sentAt": "2026-12-03T21:11:19.446Z"
   }
 }

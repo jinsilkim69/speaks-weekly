@@ -11493,3 +11493,16 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당 “서울대 10개 만들기, 전북대 추가 선정돼야” - 전라매일
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당 “서울대 10개 만들기, 전북대 추가 선정돼야”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1yY3JWTXAwcDBxREJvUHlNX29HZWFiWER0N1lVZ19VVXk2X1Y1d0p6TnFtTzBoZ3gwdHplSlpBc2NqczAtbERKc0g5dk4ycXFrN1E?oc=5)
+
+---
+
