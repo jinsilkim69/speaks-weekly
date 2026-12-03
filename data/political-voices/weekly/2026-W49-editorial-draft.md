@@ -10557,3 +10557,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령, 12·3 국민주권의 날 국민 속으로 #Shorts - 오마이TV - OhmyNews
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령, 12·3 국민주권의 날 국민 속으로 #Shorts
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMif0FVX3lxTE9LZlFpWkRwNTljdmtQdVZfc013N1JiNmtTR1VJajVHWkdlWnM1WHdwLUtpQUlmZzBpNkdXTExIUEhUU0ZHcUhXUXE3cVZCRlpaNHh2T1l5dlZnMzhKcjZYbEYzU2U5SGNPZ014dFVDRTRSM1ZrTHFndHl2dTVVaEE?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 “12·3 그날밤 국민 잊은 적 없어…개혁 방해에 단호히 맞설 것” - 경기일보
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 “12·3 그날밤 국민 잊은 적 없어…개혁 방해에 단호히 맞설 것”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OU1ZkaTRIVmxGeVgwQjZ5UHkxV1RjSU1LQTdzcUt5Q3lPdGhPbjQ3akhlVkZkQWJWLXY3N3FGVkZidlg4ZUVEUV9zaUdpd2IxNWVpYnE0cEgtRlE?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길 "유시민, 긁힌 것 있나?"...정청래·김민석 합석 불발? [앵커리포트] - YTN
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 "유시민, 긁힌 것 있나?"...정청래·김민석 합석 불발?
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nSTMzeXNvdjZzdWFDckN3YVNiRTlYWVYwVENFVjUzdkxpV1NLb21qSk5kN2VyWl9zMWc5Y1RFSV9sYjNTcUM2aWRGOGNCM0p2Q0JMRXFtTVRWUjFrelFj?oc=5)
+
+---
+
