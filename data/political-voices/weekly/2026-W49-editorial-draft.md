@@ -8880,3 +8880,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 “권력 얻거나 잃을때 광인행태”…유시민 겨냥했나 - Radio Seoul
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 “권력 얻거나 잃을때 광인행태”…유시민 겨냥했나
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwOVVtTks5b21DUDRWb3pEWl9aUkNRTm5nUUJtQzFTaHVKUVA0ZTdaQXlXUDBWRXlENnRnUVpzSTJZVm8wd1NRRk11aW1pZGRhYW5FNU9IWkZQQQ?oc=5)
+
+---
+
+## [검색 후보] 천하람 (직함 확인 필요)
+**기사 제목:** [포토] 개혁신당 현장 비대위, 발언하는 천하람 원내대표 - 뉴데일리
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 개혁신당 현장 비대위, 발언하는 천하람 원내대표
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMie0FVX3lxTE1scnpDTGZqZ2dzZmZ1UGZrTmU4WHBQcEE5eFVhUjRGY0FESVN1NTFHOE9rRk10VFdsbzA3OHpjcERXV2hFTy03TmdIaVNvX2FLZ1RPT0hPNG40Qk1yNzZ0VkRpNFZiRjNYNUROb05SamhnSjVwbFFQRWpld9IBgAFBVV95cUxQZ054T2NvRUQ5TFNKdTFLb1NVUEFiT29pSlFEUGd0WnR1dFZNSHJIX1hoLVJRZ294Zi16OWp5SWw5RldheERXU2xQWXE5VTF4WENOd2ZNRU1MSk5ZaDNPam9aTDhuaWNlTmtSajNYNHllOGV6MXRBN3dnSUdvaDcxSQ?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길 "최민희의 강 같이 건너야…승복·자숙하는 모습 보여야" - 연합뉴스
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 "최민희의 강 같이 건너야…승복·자숙하는 모습 보여야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Rc21FVHNub2FZNkxNdzBhZm0tN19SRTRZV2VBbGNGSHA4dnVScTVNTEVqZXVydGJ3U2xrQ3MtUDI0alVCbE5FRkN0NlhHNmIxZW1yTTNZRHF4UzjSAWBBVV95cUxPQ0lXNWxDNWltZk0zbGc0TVNTSUZxNE5PNTlxYmQyMjJlR0czNVhGMkVld1RHT01PN3VRczZKbndFNzdYQjAyU3IzZFdGS2x1dWFXcFN3SEZWZl9hSVQtcnU?oc=5)
+
+---
+

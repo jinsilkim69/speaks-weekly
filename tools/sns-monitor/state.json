@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T04:11:17.076Z",
+  "lastCheckedAt": "2026-12-03T04:21:15.102Z",
   "seenPostIds": {
-    "0de4b9c80625c408ac2b971e97ac289d6d566ece501d5fb328f552314e0a8ceb": {
-      "seenAt": "2026-11-30T09:51:17.186Z",
-      "title": "김민석 \"초과 세수 국민 배당 검토해야\"‥장동혁 \"또 현금 구원투수\" - MBC 뉴스",
-      "targetName": "김민석"
-    },
-    "4edca2e8ef64cdf78aa63416d1ee52f466dc43e9fcfe2793bf9287bc8bea636d": {
-      "seenAt": "2026-11-30T09:51:17.787Z",
-      "title": "Fox News host praised for what she did next after being called out by Trump - Indy100",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "b823c80a48c3c852a79c42492ca2dcb38e0e52e1af7eec46e377ad698ad8ff78": {
-      "seenAt": "2026-11-30T10:01:14.616Z",
-      "title": "최민희 \"당원권 정지 2년은 사형 선고\"…정청래 \"똑같은 잣대라면 반분신은?\"(종합2보) - 뉴시스",
-      "targetName": "정청래"
-    },
     "851f04db5ff397cdb81c5a47557d37a5be940b2c4650deec8800b55f44d4394f": {
       "seenAt": "2026-11-30T10:11:14.863Z",
       "title": "국힘, 김민석 '국민배당' 제안에 \"지지율 바닥에 돈 뿌리기\" - 연합뉴스",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-03T04:11:20.073Z",
       "title": "조국 “지금 민주당 중심으론 연합 못해…혁신당이 중심될 것” - 서울경제",
       "targetName": "조국"
+    },
+    "b21066eba769792767fc412c7838578f553271e89df019e0556bf7d1dc2b1f4c": {
+      "seenAt": "2026-12-03T04:21:16.513Z",
+      "title": "이재명 대통령 “권력 얻거나 잃을때 광인행태”…유시민 겨냥했나 - Radio Seoul",
+      "targetName": "이재명"
+    },
+    "288c6ac879febee3e0b507629bee36227164f64923bbf71b3abb8c994a811576": {
+      "seenAt": "2026-12-03T04:21:17.703Z",
+      "title": "[포토] 개혁신당 현장 비대위, 발언하는 천하람 원내대표 - 뉴데일리",
+      "targetName": "천하람"
+    },
+    "9a5e96a07fb1baa1b23213667b34d856bdd8dd30c539c2e0d3f6cef5bb847503": {
+      "seenAt": "2026-12-03T04:21:18.305Z",
+      "title": "송영길 \"최민희의 강 같이 건너야…승복·자숙하는 모습 보여야\" - 연합뉴스",
+      "targetName": "송영길"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "b21066eba769792767fc412c7838578f553271e89df019e0556bf7d1dc2b1f4c",
-        "targetId": "lee_jaemyung",
-        "targetName": "이재명",
-        "targetTitle": "대통령",
-        "title": "이재명 대통령 “권력 얻거나 잃을때 광인행태”…유시민 겨냥했나 - Radio Seoul",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwOVVtTks5b21DUDRWb3pEWl9aUkNRTm5nUUJtQzFTaHVKUVA0ZTdaQXlXUDBWRXlENnRnUVpzSTJZVm8wd1NRRk11aW1pZGRhYW5FNU9IWkZQQQ?oc=5\" target=\"_blank\">이재명 대통령 “권력 얻거나 잃을때 광인행태”…유시민 겨냥했나</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Radio Seoul</font>",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwOVVtTks5b21DUDRWb3pEWl9aUkNRTm5nUUJtQzFTaHVKUVA0ZTdaQXlXUDBWRXlENnRnUVpzSTJZVm8wd1NRRk11aW1pZGRhYW5FNU9IWkZQQQ?oc=5",
-        "pubDate": "Wed, 02 Dec 2026 20:57:36 GMT",
-        "source": "Radio Seoul",
-        "ageHours": 6.4
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "288c6ac879febee3e0b507629bee36227164f64923bbf71b3abb8c994a811576",
-        "targetId": "cheon_haram",
-        "targetName": "천하람",
-        "targetTitle": "개혁신당 원내대표",
-        "title": "[포토] 개혁신당 현장 비대위, 발언하는 천하람 원내대표 - 뉴데일리",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE1scnpDTGZqZ2dzZmZ1UGZrTmU4WHBQcEE5eFVhUjRGY0FESVN1NTFHOE9rRk10VFdsbzA3OHpjcERXV2hFTy03TmdIaVNvX2FLZ1RPT0hPNG40Qk1yNzZ0VkRpNFZiRjNYNUROb05SamhnSjVwbFFQRWpld9IBgAFBVV95cUxQZ054T2NvRUQ5TFNKdTFLb1NVUEFiT29pSlFEUGd0WnR1dFZNSHJIX1hoLVJRZ294Zi16OWp5SWw5RldheERXU2xQWXE5VTF4WENOd2ZNRU1MSk5ZaDNPam9aTDhuaWNlTmtSajNYNHllOGV6MXRBN3dnSUdvaDcxSQ?oc=5\" target=\"_blank\">[포토] 개혁신당 현장 비대위, 발언하는 천하람 원내대표</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴데일리</font>",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1scnpDTGZqZ2dzZmZ1UGZrTmU4WHBQcEE5eFVhUjRGY0FESVN1NTFHOE9rRk10VFdsbzA3OHpjcERXV2hFTy03TmdIaVNvX2FLZ1RPT0hPNG40Qk1yNzZ0VkRpNFZiRjNYNUROb05SamhnSjVwbFFQRWpld9IBgAFBVV95cUxQZ054T2NvRUQ5TFNKdTFLb1NVUEFiT29pSlFEUGd0WnR1dFZNSHJIX1hoLVJRZ294Zi16OWp5SWw5RldheERXU2xQWXE5VTF4WENOd2ZNRU1MSk5ZaDNPam9aTDhuaWNlTmtSajNYNHllOGV6MXRBN3dnSUdvaDcxSQ?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 02:16:00 GMT",
-        "source": "뉴데일리",
-        "ageHours": 1.1
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "9a5e96a07fb1baa1b23213667b34d856bdd8dd30c539c2e0d3f6cef5bb847503",
-        "targetId": "song_younggil",
-        "targetName": "송영길",
-        "targetTitle": "소나무당 대표",
-        "title": "송영길 \"최민희의 강 같이 건너야…승복·자숙하는 모습 보여야\" - 연합뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Rc21FVHNub2FZNkxNdzBhZm0tN19SRTRZV2VBbGNGSHA4dnVScTVNTEVqZXVydGJ3U2xrQ3MtUDI0alVCbE5FRkN0NlhHNmIxZW1yTTNZRHF4UzjSAWBBVV95cUxPQ0lXNWxDNWltZk0zbGc0TVNTSUZxNE5PNTlxYmQyMjJlR0czNVhGMkVld1RHT01PN3VRczZKbndFNzdYQjAyU3IzZFdGS2x1dWFXcFN3SEZWZl9hSVQtcnU?oc=5\" target=\"_blank\">송영길 \"최민희의 강 같이 건너야…승복·자숙하는 모습 보여야\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Rc21FVHNub2FZNkxNdzBhZm0tN19SRTRZV2VBbGNGSHA4dnVScTVNTEVqZXVydGJ3U2xrQ3MtUDI0alVCbE5FRkN0NlhHNmIxZW1yTTNZRHF4UzjSAWBBVV95cUxPQ0lXNWxDNWltZk0zbGc0TVNTSUZxNE5PNTlxYmQyMjJlR0czNVhGMkVld1RHT01PN3VRczZKbndFNzdYQjAyU3IzZFdGS2x1dWFXcFN3SEZWZl9hSVQtcnU?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 03:12:20 GMT",
-        "source": "연합뉴스",
-        "ageHours": 0.3
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "1122db2280d4ea8c213405741a131bf30d7626e559b7c736b8427ffe98ce605e",
@@ -2629,13 +2581,45 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "0680e9d687e3f02d99d0105a08c74b71d0691226bc88c7f6810443d1bbfff76b",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "'계엄은 내란' 여론 줄어드는데 … 국민의힘, '한동훈 복당파'만 또 사과 - 뉴데일리",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxQVnFfQVlsalNGam5qclF0YUo3Z2dwZWFoSFl0cFFuam8tanFQVVhIT196NllPLXo2aWp4VFppOUR0aFIzalNXSFRCZXFiSjdRYnF6czdaOFY0UXphaDdwZUJ4b0Z6a2hHTXJfYzVqdDR0bUJOTTFOZWhxRndwV29wZdIBgAFBVV95cUxQVnFfQVlsalNGam5qclF0YUo3Z2dwZWFoSFl0cFFuam8tanFQVVhIT196NllPLXo2aWp4VFppOUR0aFIzalNXSFRCZXFiSjdRYnF6czdaOFY0UXphaDdwZUJ4b0Z6a2hHTXJfYzVqdDR0bUJOTTFOZWhxRndwV29wZQ?oc=5\" target=\"_blank\">'계엄은 내란' 여론 줄어드는데 … 국민의힘, '한동훈 복당파'만 또 사과</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴데일리</font>",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVnFfQVlsalNGam5qclF0YUo3Z2dwZWFoSFl0cFFuam8tanFQVVhIT196NllPLXo2aWp4VFppOUR0aFIzalNXSFRCZXFiSjdRYnF6czdaOFY0UXphaDdwZUJ4b0Z6a2hHTXJfYzVqdDR0bUJOTTFOZWhxRndwV29wZdIBgAFBVV95cUxQVnFfQVlsalNGam5qclF0YUo3Z2dwZWFoSFl0cFFuam8tanFQVVhIT196NllPLXo2aWp4VFppOUR0aFIzalNXSFRCZXFiSjdRYnF6czdaOFY0UXphaDdwZUJ4b0Z6a2hHTXJfYzVqdDR0bUJOTTFOZWhxRndwV29wZQ?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 01:57:00 GMT",
+        "source": "뉴데일리",
+        "ageHours": 2.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "0123f7cbe438c3c893f2507db42ddca7151ee57046888697be0f8c530749d995",
+        "targetId": "song_younggil",
+        "targetName": "송영길",
+        "targetTitle": "소나무당 대표",
+        "title": "송영길 \"최민희의 강 같이 건너야…승복·자숙하는 모습 보여야\" - 연합뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DSVc1bEM1aW1mTTNsZzRNU1NJRnE0Tk81OXFiZDIyMmVHRzM1WEYyRWV3VEdPTU83dVFzNkpud0U3N1hCMDJTcjNkV0ZLbHV1YVdwU3dIRlZmX2FJVC1yddIBYEFVX3lxTE9DSVc1bEM1aW1mTTNsZzRNU1NJRnE0Tk81OXFiZDIyMmVHRzM1WEYyRWV3VEdPTU83dVFzNkpud0U3N1hCMDJTcjNkV0ZLbHV1YVdwU3dIRlZmX2FJVC1ydQ?oc=5\" target=\"_blank\">송영길 \"최민희의 강 같이 건너야…승복·자숙하는 모습 보여야\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DSVc1bEM1aW1mTTNsZzRNU1NJRnE0Tk81OXFiZDIyMmVHRzM1WEYyRWV3VEdPTU83dVFzNkpud0U3N1hCMDJTcjNkV0ZLbHV1YVdwU3dIRlZmX2FJVC1yddIBYEFVX3lxTE9DSVc1bEM1aW1mTTNsZzRNU1NJRnE0Tk81OXFiZDIyMmVHRzM1WEYyRWV3VEdPTU83dVFzNkpud0U3N1hCMDJTcjNkV0ZLbHV1YVdwU3dIRlZmX2FJVC1ydQ?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 03:12:20 GMT",
+        "source": "연합뉴스",
+        "ageHours": 1.1
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "ca4d4d73ff72dbd62002a2f09aba80f6da402c13fdcc059f4f38288945cf0a94",
-    "title": "조국 “지금 민주당 중심으론 연합 못해…혁신당이 중심될 것” - 서울경제",
+    "postId": "9a5e96a07fb1baa1b23213667b34d856bdd8dd30c539c2e0d3f6cef5bb847503",
+    "title": "송영길 \"최민희의 강 같이 건너야…승복·자숙하는 모습 보여야\" - 연합뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "47033307451",
-    "sentAt": "2026-12-03T04:11:19.691Z"
+    "runId": "47034583743",
+    "sentAt": "2026-12-03T04:21:17.992Z"
   }
 }
