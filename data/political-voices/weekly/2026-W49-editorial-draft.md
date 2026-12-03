@@ -9374,3 +9374,42 @@
 
 ---
 
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 정청래, 송영길 두고 “거 참 말 많으시네. 입도 싸고…다언이 병” [자막뉴스] - 채널A
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 송영길 두고 “거 참 말 많으시네. 입도 싸고…다언이 병”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2UTNzMkVGSHFQdHJQd3RKWXdrXzZaWVZhZ2EtMFNRUUU4WmtCRF9wVFFvajByV05vVjV2TDZZY25GTHR3aklpVzBvb0dVX1FWWkYwNDFEMDdaTEFnMUHSAWNBVV95cUxNWUt4cktXRU8zTHFOMG9RU3NhclcyR2V6aV83ckhoQTRCdVFFTXhrN0hiVjBKNTl4UWFnNmc0M00yRms3Ul9vaWJyQXFBTDZUaU0xWDVpZnRfWDJfVXo4Sk4tUkk?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 장동혁, 이재명 대통령·민주당 향해 강한 비판 - 스페셜타임스
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 장동혁, 이재명 대통령·민주당 향해 강한 비판
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMickFVX3lxTFBhM20yUE9HaEpnZjdfbWcwX2pNaWpQa2dIV21DclBqS090Y2Q3QjV4SUNSOTFfemNhYWVZYUpDWUpkeTlnaWdab1BBVVFFNjRfYW92dzNsVkUwdi1VdnIxRWd1VDlpSDBKdmVpcmZzLUNNZw?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 장동혁, 이재명 대통령·민주당 향해 강한 비판 - 스페셜타임스
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 장동혁, 이재명 대통령·민주당 향해 강한 비판
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMic0FVX3lxTFBnZC1NY2JZVTZUTzlEYzZvUDJZb09UUFdNcW81WG5oWGJ4R054bzAzVkl2bEo5S01ITmxGLUlPYThqalFJNXZSOEE1UEJIRmp1TXRmdWF6SXhKRmV3dEtRVmNWYW5fYTNncmJUN2VtQ3RKWTA?oc=5)
+
+---
+

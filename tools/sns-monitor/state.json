@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T06:21:15.552Z",
+  "lastCheckedAt": "2026-12-03T06:31:15.305Z",
   "seenPostIds": {
-    "2321fb9b0c3c966890731341e9caa59f66a8fe879d468e3a9ad66cc96199f370": {
-      "seenAt": "2026-11-30T15:11:16.306Z",
-      "title": "'초과세수 국민배당' 띄운 김민석...장동혁 \"현금 살포\" - YTN",
-      "targetName": "김민석"
-    },
-    "56afc33f4f9c4c281da04b2ad944bacc7eea9dab414ecbe6cb5ecdb6d0bc8906": {
-      "seenAt": "2026-11-30T15:11:17.025Z",
-      "title": "정청래 “최민희가 2년 당원정지 징계면, 반분신 3자 비밀연합은?” - 미주중앙일보",
-      "targetName": "정청래"
-    },
-    "f405633e3b2b05d0210ab2eee4ae34aad5b01a343d5d3395731bc91b814408d6": {
-      "seenAt": "2026-11-30T15:21:15.086Z",
-      "title": "조국혁신당 “강원 천연물 혁신센터 국비 전액 반영하라” - 강원일보",
-      "targetName": "조국"
-    },
     "843d9d48b6635562a49e72dcc71a093c1bd4f9cd5f032478f8b43a277b8a78c3": {
       "seenAt": "2026-11-30T16:01:18.214Z",
       "title": "10대 마약사범 10년 새 5배…이재명 대통령, 부처 공조 주문 - 경북일보",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-03T06:21:18.025Z",
       "title": "송영길, 최민희 징계 갈등에 \"같이 건너야\"…정청래는 반박 - 스페셜타임스",
       "targetName": "정청래"
+    },
+    "b00c28296baae88d9d580bdc15243f3d3211930608bf9b9b49a55eb80233cacd": {
+      "seenAt": "2026-12-03T06:31:16.545Z",
+      "title": "정청래, 송영길 두고 “거 참 말 많으시네. 입도 싸고…다언이 병” [자막뉴스] - 채널A",
+      "targetName": "송영길"
+    },
+    "864c156aaabe1ba6c7cf569d791d9865e3ea87cfae2c69c9f1e8575df666dbad": {
+      "seenAt": "2026-12-03T06:31:17.244Z",
+      "title": "장동혁, 이재명 대통령·민주당 향해 강한 비판 - 스페셜타임스",
+      "targetName": "이재명"
+    },
+    "34c19e96ca6f05498934cf342d2a072e533e117a2109048cd2f5f75f783ebf8e": {
+      "seenAt": "2026-12-03T06:31:17.967Z",
+      "title": "장동혁, 이재명 대통령·민주당 향해 강한 비판 - 스페셜타임스",
+      "targetName": "이재명"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "b00c28296baae88d9d580bdc15243f3d3211930608bf9b9b49a55eb80233cacd",
-        "targetId": "song_younggil",
-        "targetName": "송영길",
-        "targetTitle": "소나무당 대표",
-        "title": "정청래, 송영길 두고 “거 참 말 많으시네. 입도 싸고…다언이 병” [자막뉴스] - 채널A",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2UTNzMkVGSHFQdHJQd3RKWXdrXzZaWVZhZ2EtMFNRUUU4WmtCRF9wVFFvajByV05vVjV2TDZZY25GTHR3aklpVzBvb0dVX1FWWkYwNDFEMDdaTEFnMUHSAWNBVV95cUxNWUt4cktXRU8zTHFOMG9RU3NhclcyR2V6aV83ckhoQTRCdVFFTXhrN0hiVjBKNTl4UWFnNmc0M00yRms3Ul9vaWJyQXFBTDZUaU0xWDVpZnRfWDJfVXo4Sk4tUkk?oc=5\" target=\"_blank\">정청래, 송영길 두고 “거 참 말 많으시네. 입도 싸고…다언이 병” [자막뉴스]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">채널A</font>",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2UTNzMkVGSHFQdHJQd3RKWXdrXzZaWVZhZ2EtMFNRUUU4WmtCRF9wVFFvajByV05vVjV2TDZZY25GTHR3aklpVzBvb0dVX1FWWkYwNDFEMDdaTEFnMUHSAWNBVV95cUxNWUt4cktXRU8zTHFOMG9RU3NhclcyR2V6aV83ckhoQTRCdVFFTXhrN0hiVjBKNTl4UWFnNmc0M00yRms3Ul9vaWJyQXFBTDZUaU0xWDVpZnRfWDJfVXo4Sk4tUkk?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 05:36:00 GMT",
-        "source": "채널A",
-        "ageHours": 0.3
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "864c156aaabe1ba6c7cf569d791d9865e3ea87cfae2c69c9f1e8575df666dbad",
-        "targetId": "lee_jaemyung",
-        "targetName": "이재명",
-        "targetTitle": "대통령",
-        "title": "장동혁, 이재명 대통령·민주당 향해 강한 비판 - 스페셜타임스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBhM20yUE9HaEpnZjdfbWcwX2pNaWpQa2dIV21DclBqS090Y2Q3QjV4SUNSOTFfemNhYWVZYUpDWUpkeTlnaWdab1BBVVFFNjRfYW92dzNsVkUwdi1VdnIxRWd1VDlpSDBKdmVpcmZzLUNNZw?oc=5\" target=\"_blank\">장동혁, 이재명 대통령·민주당 향해 강한 비판</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">스페셜타임스</font>",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhM20yUE9HaEpnZjdfbWcwX2pNaWpQa2dIV21DclBqS090Y2Q3QjV4SUNSOTFfemNhYWVZYUpDWUpkeTlnaWdab1BBVVFFNjRfYW92dzNsVkUwdi1VdnIxRWd1VDlpSDBKdmVpcmZzLUNNZw?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 05:48:50 GMT",
-        "source": "스페셜타임스",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "34c19e96ca6f05498934cf342d2a072e533e117a2109048cd2f5f75f783ebf8e",
-        "targetId": "lee_jaemyung",
-        "targetName": "이재명",
-        "targetTitle": "대통령",
-        "title": "장동혁, 이재명 대통령·민주당 향해 강한 비판 - 스페셜타임스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBnZC1NY2JZVTZUTzlEYzZvUDJZb09UUFdNcW81WG5oWGJ4R054bzAzVkl2bEo5S01ITmxGLUlPYThqalFJNXZSOEE1UEJIRmp1TXRmdWF6SXhKRmV3dEtRVmNWYW5fYTNncmJUN2VtQ3RKWTA?oc=5\" target=\"_blank\">장동혁, 이재명 대통령·민주당 향해 강한 비판</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">스페셜타임스</font>",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnZC1NY2JZVTZUTzlEYzZvUDJZb09UUFdNcW81WG5oWGJ4R054bzAzVkl2bEo5S01ITmxGLUlPYThqalFJNXZSOEE1UEJIRmp1TXRmdWF6SXhKRmV3dEtRVmNWYW5fYTNncmJUN2VtQ3RKWTA?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 05:48:50 GMT",
-        "source": "스페셜타임스",
-        "ageHours": 0.4
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "df25ed204e89b485a43308220783a9cb35bdd3d809edc2018d5752e4740cd9ac",
@@ -2677,13 +2629,109 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "bbad4dc37cd23d32fff6b72424f3b63f65f14ba985397bb294fb992a9b490dff",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "이재명 대통령 “체포·암살 각오하고 여의도로”…12·3의 밤 회고 - 인천일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1sVS1aZ1BpQV9SaHZJQ1hoeW5lOXdkZU94X3JQdzVDbTkyeUhOYm82d3d5ckc0dkFBREpDMXpjWTFSTmxMUXBkVllfSEF5NFNkRTNuQVlVUWpaLW9UMjk1R2Jacmx3cGtmNmVDV2JMYUE?oc=5\" target=\"_blank\">이재명 대통령 “체포·암살 각오하고 여의도로”…12·3의 밤 회고</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">인천일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sVS1aZ1BpQV9SaHZJQ1hoeW5lOXdkZU94X3JQdzVDbTkyeUhOYm82d3d5ckc0dkFBREpDMXpjWTFSTmxMUXBkVllfSEF5NFNkRTNuQVlVUWpaLW9UMjk1R2Jacmx3cGtmNmVDV2JMYUE?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 04:26:00 GMT",
+        "source": "인천일보",
+        "ageHours": 2.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "d94fb1521d09ce73c73dabff9f020ca55ff37ef1e559eae2dead950456039103",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "오세훈 “반성의 완성은 화합”…한동훈 “다시 돌아가도 尹 탄핵” - 중앙일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mR3lHLUI0VTFhVW5MQVVUYUxPNWJWWDdEeHJiejdTZTdtemlQRXFYcUdSMmxYdjlWYUtSQTNLQy1SQ1RYd1pxa1JVcVhYb2JGenBhbnpB?oc=5\" target=\"_blank\">오세훈 “반성의 완성은 화합”…한동훈 “다시 돌아가도 尹 탄핵”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중앙일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mR3lHLUI0VTFhVW5MQVVUYUxPNWJWWDdEeHJiejdTZTdtemlQRXFYcUdSMmxYdjlWYUtSQTNLQy1SQ1RYd1pxa1JVcVhYb2JGenBhbnpB?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 06:20:44 GMT",
+        "source": "중앙일보",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "ad804f9776902e3f3c3021aa083e013521f0467bcaa67fe338b09c2cee594408",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "(정기여론조사)④국민 47.6% \"한동훈 복당 반대\"…국힘 지지층 찬반 '팽팽' - 뉴스토마토",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQOENMd2M5OU50aHhmR0tQWS15OE1rd2ZJWGpXY1Z3OHVDZkx4RVZJc3MyUF9Fc3o5RXFQZlN3WmVoZFVUOHotdzFNS2xmNHQyLUdRTnV2aWZwVzZQSG1aTQ?oc=5\" target=\"_blank\">(정기여론조사)④국민 47.6% \"한동훈 복당 반대\"…국힘 지지층 찬반 '팽팽'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스토마토</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQOENMd2M5OU50aHhmR0tQWS15OE1rd2ZJWGpXY1Z3OHVDZkx4RVZJc3MyUF9Fc3o5RXFQZlN3WmVoZFVUOHotdzFNS2xmNHQyLUdRTnV2aWZwVzZQSG1aTQ?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 21:00:00 GMT",
+        "source": "뉴스토마토",
+        "ageHours": 9.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "127e9ad7e084b63f2090cebc7f1f69a7b7801a961f2da361f9d7fb75244ee4e6",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈, 제명무효확인 소송 및 효력정지 가처분 신청…인용 여부 따라 복당 갈림길 - 강원일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5UlRxZUVJSTg1emdxdDFBLVBlVE8zS3E0aUZPX0ttSzdDVWVWeEdiODFpanpwSzZ5SDVDTTF0OEh6ZDJDSHpDTTlNUElTc0kzYXk3a2pjSkp5ZHM?oc=5\" target=\"_blank\">한동훈, 제명무효확인 소송 및 효력정지 가처분 신청…인용 여부 따라 복당 갈림길</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">강원일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5UlRxZUVJSTg1emdxdDFBLVBlVE8zS3E0aUZPX0ttSzdDVWVWeEdiODFpanpwSzZ5SDVDTTF0OEh6ZDJDSHpDTTlNUElTc0kzYXk3a2pjSkp5ZHM?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 05:00:40 GMT",
+        "source": "강원일보",
+        "ageHours": 1.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "02abaaf81fa2c855c5cae7babe2addb6ce66fa5aa71555beb8aa80a546cbe558",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "김민석, 12·3 계엄다큐 관람 후 “다시 손잡고 헤쳐나가자” - 동아일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFB2Y0dEbGI2QkdxVWFOVnhDbjhyOVFVOGoyVTlCeDVadFVJMWRyYUJYb2RybkJXUDFERjdTdFJrVTE5YnBtaUxmak1CSHlWLTVqUmlEZ1VNVE1YYWpzSEpQcWktV1ZGZXdjQ3c2a1hGdzE5VmM0NHBn0gFmQVVfeXFMUFRVNGM4U1cxeWRXb2lqLWdEeVN6bV9vcmxYbHVlQ2FOMVlDNHhEMHY1T2I2MDJQc2cxaFpoc0tXZ1NxM3M3NmIydmxheURvOTY0QThhZGIwTDNzUFU4MGN3UjYtc3Vn?oc=5\" target=\"_blank\">김민석, 12·3 계엄다큐 관람 후 “다시 손잡고 헤쳐나가자”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">동아일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2Y0dEbGI2QkdxVWFOVnhDbjhyOVFVOGoyVTlCeDVadFVJMWRyYUJYb2RybkJXUDFERjdTdFJrVTE5YnBtaUxmak1CSHlWLTVqUmlEZ1VNVE1YYWpzSEpQcWktV1ZGZXdjQ3c2a1hGdzE5VmM0NHBn0gFmQVVfeXFMUFRVNGM4U1cxeWRXb2lqLWdEeVN6bV9vcmxYbHVlQ2FOMVlDNHhEMHY1T2I2MDJQc2cxaFpoc0tXZ1NxM3M3NmIydmxheURvOTY0QThhZGIwTDNzUFU4MGN3UjYtc3Vn?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 05:00:00 GMT",
+        "source": "동아일보",
+        "ageHours": 1.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "1b8d7a05729be84e3825151de061a594e97767a5b13e733f0eb108ee14240c04",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "송영길 “‘최민희의 강’ 건너야”…정청래 “무자격자가 나서” - KBS 뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE90SG5kMDdEdldrREMzV1FCT1NORExKRDZlTE5vcnd4bld0RzQyUmh5Qk5veDJjcGFtcGpqTkxtUmNFWEZsZWhQUWNNcjA2Z1VmMzdZWjVqSVFOV00?oc=5\" target=\"_blank\">송영길 “‘최민희의 강’ 건너야”…정청래 “무자격자가 나서”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBS 뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90SG5kMDdEdldrREMzV1FCT1NORExKRDZlTE5vcnd4bld0RzQyUmh5Qk5veDJjcGFtcGpqTkxtUmNFWEZsZWhQUWNNcjA2Z1VmMzdZWjVqSVFOV00?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 06:22:00 GMT",
+        "source": "KBS 뉴스",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "2c2446659868ed2d798b6610c6022a5a53f8429580b6facd22bfeb2a507504f8",
-    "title": "송영길, 최민희 징계 갈등에 \"같이 건너야\"…정청래는 반박 - 스페셜타임스",
+    "postId": "34c19e96ca6f05498934cf342d2a072e533e117a2109048cd2f5f75f783ebf8e",
+    "title": "장동혁, 이재명 대통령·민주당 향해 강한 비판 - 스페셜타임스",
     "bot": "jongsuk_pol_bot",
-    "runId": "47049349284",
-    "sentAt": "2026-12-03T06:21:17.685Z"
+    "runId": "47050626463",
+    "sentAt": "2026-12-03T06:31:17.606Z"
   }
 }
