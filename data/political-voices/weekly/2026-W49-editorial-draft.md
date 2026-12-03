@@ -8022,3 +8022,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 송영길 “정청래, ‘최민희의 강’ 건너야…승복하고 자숙해야” - 중앙일보
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 “정청래, ‘최민희의 강’ 건너야…승복하고 자숙해야”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zZHpBXzJjdlJ5OERSSURxUkNSSDJKMVo4S2VzMEd0TzROcGktdmJTcHJQX1pkT2dVY0lwUkZ6MFZpUUxIMTJKME96MDBZUXc0RmRzMkR3?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 송영길 “장동혁 탄핵의 강처럼, 정청래 ‘최민희의 강’ 건너야” - 조선일보
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 “장동혁 탄핵의 강처럼, 정청래 ‘최민희의 강’ 건너야”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMWVuVkVWWC1YbGNTcEpady1jY2NJb3A1X2g1cmhINC1DWFhTRkZIVnB6TkR0THhSOUFPNVdqMFVkY1NLbHR4akdXSDJ3cFRqdnZobjZ1b0k2NVBPX05McE9ZSUpNVm5seFpfd2VfNHNwbDZuZXN0eUFrRTBDVUkyRHFSYk1BS0VWZ2xheHpERUs?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국 "민주진보진영, 민생·복지 대연합으로 나아가야…세 번째 승리 준비" - 아시아경제
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국 "민주진보진영, 민생·복지 대연합으로 나아가야…세 번째 승리 준비"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2MHVCZjZuX3JzNTRQd2F0N3lFX0JkRFd3LWFRa0JzRzI1RU5XcmRmYXcxTkdHZ1d4YXhWY1UyeGduZEJFMUJiTU5TY1NTX1NFZzRWSnZ5SkRheW1jLWNjLQ?oc=5)
+
+---
+

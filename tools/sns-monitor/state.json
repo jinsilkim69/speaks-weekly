@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-03T00:21:15.198Z",
+  "lastCheckedAt": "2026-12-03T00:31:24.337Z",
   "seenPostIds": {
     "4cf9d0dd579d17890c5fe50e5e53aab560ceeb980f12a82b1af729c8d8f39d89": {
       "seenAt": "2026-11-30T05:11:19.017Z",
@@ -2500,14 +2500,46 @@
       "seenAt": "2026-12-03T00:11:16.645Z",
       "title": "한동훈, '제명 징계' 법정으로…인용여부 따라 복당 갈림길(종합) - 연합뉴스",
       "targetName": "한동훈"
+    },
+    "51364489d940b83fa3ff6b7970cc7c1196109f0ce2761701f91286e9bd67acc3": {
+      "seenAt": "2026-12-03T00:31:25.956Z",
+      "title": "송영길 “정청래, ‘최민희의 강’ 건너야…승복하고 자숙해야” - 중앙일보",
+      "targetName": "정청래"
+    },
+    "7a70ee0c888ca4ff63b4b6dcdb71a41f832c2b76c3e1c5edf01dc27f450ac2c7": {
+      "seenAt": "2026-12-03T00:31:26.553Z",
+      "title": "송영길 “장동혁 탄핵의 강처럼, 정청래 ‘최민희의 강’ 건너야” - 조선일보",
+      "targetName": "정청래"
+    },
+    "868bcb6714ae634b6a9aa712fd623913ac4302c2d6cc62419a81153accc525a9": {
+      "seenAt": "2026-12-03T00:31:27.215Z",
+      "title": "조국 \"민주진보진영, 민생·복지 대연합으로 나아가야…세 번째 승리 준비\" - 아시아경제",
+      "targetName": "조국"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "687b0613aa381e51e0e0bbcdbc75c5456806391ac4a625f53852903cfb0a2338",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "President Trump, Warren Buffett disagreed on taxes, tariffs - WOWT",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNbEYyWU4zVGRJSmVvbEJYQWtMZXZqVVdVeGJhc05MQkJjVWVoZkhjMXN3QkFlZEd6ZzJPUUo1ak5kMTVvc3hRcDVrQTRTSGRhNHFKTXhLQjI2SXota3F5YTVPN2s2QUx1ODJma1pORDh4V0VtQ3VVRE5yN05GaXdJUkZzUlhZMzhOWEk4aG44eHQ?oc=5\" target=\"_blank\">President Trump, Warren Buffett disagreed on taxes, tariffs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WOWT</font>",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbEYyWU4zVGRJSmVvbEJYQWtMZXZqVVdVeGJhc05MQkJjVWVoZkhjMXN3QkFlZEd6ZzJPUUo1ak5kMTVvc3hRcDVrQTRTSGRhNHFKTXhLQjI2SXota3F5YTVPN2s2QUx1ODJma1pORDh4V0VtQ3VVRE5yN05GaXdJUkZzUlhZMzhOWEk4aG44eHQ?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 22:28:00 GMT",
+        "source": "WOWT",
+        "ageHours": 2.1
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "a81a1ae9c0119e0a10b4b3c525329b534bd38579e812eee344e1bc3b93a9b896",
-    "title": "한동훈, '제명 징계' 법정으로…인용여부 따라 복당 갈림길(종합) - 연합뉴스",
+    "postId": "868bcb6714ae634b6a9aa712fd623913ac4302c2d6cc62419a81153accc525a9",
+    "title": "조국 \"민주진보진영, 민생·복지 대연합으로 나아가야…세 번째 승리 준비\" - 아시아경제",
     "bot": "jongsuk_pol_bot",
-    "runId": "47001124957",
-    "sentAt": "2026-12-03T00:11:16.012Z"
+    "runId": "47003913115",
+    "sentAt": "2026-12-03T00:31:26.856Z"
   }
 }
