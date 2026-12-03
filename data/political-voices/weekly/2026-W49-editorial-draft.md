@@ -9296,3 +9296,42 @@
 
 ---
 
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길 "정청래, '최민희의 강' 건너야"…鄭 "거 참 말 많네"(종합) - 뉴스1
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 "정청래, '최민희의 강' 건너야"…鄭 "거 참 말 많네"(종합)
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fVTJUZ3luQ1hYdGJZSnhsdTJ1NU1PS0hzcms2ekh4aUNEeUpLbkxWa2dpcURJbmpIdlpRdG56Tzh1UGQ0VVhFVUNqb1pEanplQ1lSUlZuV2ZxZw?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길, 최민희 징계 갈등에 "같이 건너야"…정청래는 반박 - 스페셜타임스
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길, 최민희 징계 갈등에 "같이 건너야"…정청래는 반박
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMic0FVX3lxTE1ZdU5rRjlwZlV4ckIybVJ2OWJxUXcySWhla0tkTHdlXzF1ZW5PbHBJc2pFYzFfSDFydFZyZy1rQWtNdjJmNUtGSEF5UXNrTzN3S0cyd1JqVXBYUVBYekk4U1lvdHpRNzhfN1dVQkNiYTEzQUk?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국 “민주 하루빨리 성찰해야···내홍과 갈라치기로 내란 격퇴 연합 흩어져” - 주간경향
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국 “민주 하루빨리 성찰해야···내홍과 갈라치기로 내란 격퇴 연합 흩어져”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yQllHa3YzTXk5RVEwNUI1TmQyYS16OXFPbzNiS3pFSEgzUFZBeUF0eTU1Mjdxa1JTRGJ4Wm1FNExIcVJyQ1BNckRpZWN2QnFlUWRGM3pGMjZuWjQ3THc?oc=5)
+
+---
+
