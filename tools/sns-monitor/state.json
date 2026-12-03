@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T22:01:22.003Z",
+  "lastCheckedAt": "2026-12-03T22:11:21.481Z",
   "seenPostIds": {
-    "22586ddcd0df294a69711b9d7ef4a848e543541a55f950cebc0504e16a551a30": {
-      "seenAt": "2026-12-01T15:41:17.593Z",
-      "title": "이재명 대통령 부부, 2026년 기부·나눔 초청 행사 - 경기뉴스미디어",
-      "targetName": "이재명"
-    },
     "8e17165701d0271ab3adbf7ae1c273aa7f22e40f596c92c36ab497e98e83df0e": {
       "seenAt": "2026-12-01T16:01:31.466Z",
       "title": "Petition · Stop Trump From Using Storm Flooding to Close East Potomac Park - Washington, United States - Change.org",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-03T22:01:23.453Z",
       "title": "President Trump denies looking for replacement for Defense Secretary Hegseth - Spectrum News",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "aa0cefe97f5a4c45cd0746449ab7a5a52d25f91cf64e4855b86e72eae8a18681": {
+      "seenAt": "2026-12-03T22:11:22.830Z",
+      "title": "Trump Takes Swipe at Long-Dead President in 390-Word Rant - Yahoo",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "65abe0df9315e81fa894ba476690045d2c337d0b42bc3b3cfec50371ee199483",
-    "title": "President Trump denies looking for replacement for Defense Secretary Hegseth - Spectrum News",
+    "postId": "aa0cefe97f5a4c45cd0746449ab7a5a52d25f91cf64e4855b86e72eae8a18681",
+    "title": "Trump Takes Swipe at Long-Dead President in 390-Word Rant - Yahoo",
     "bot": "jongsuk_pol_bot",
-    "runId": "47212839740",
-    "sentAt": "2026-12-03T22:01:22.710Z"
+    "runId": "47214642247",
+    "sentAt": "2026-12-03T22:11:22.199Z"
   }
 }
