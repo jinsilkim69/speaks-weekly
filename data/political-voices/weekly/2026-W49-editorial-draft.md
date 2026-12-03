@@ -10856,3 +10856,29 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 옆자리 거절한 정청래…당내선 “미래 논할 시간에 정쟁” - 한겨레
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 옆자리 거절한 정청래…당내선 “미래 논할 시간에 정쟁”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE5UZWhCZGtWM0EzZkZYRmlGcEI0eERSdmJyRjRnOHlucWxJYkkwZWFXazU5TVY4WnQ5bDduZVJnNnBBSzYzSi1XMXVjZUdLSTM0VjJGNFB0cF9IaDRWd0xHcHBpZmdZOTBldWc?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래, 김민석 저격…"최민희 당원정지 2년이면 '반분신'은 20년" - 뉴시스
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 김민석 저격…"최민희 당원정지 2년이면 '반분신'은 20년"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTE9HUFpPN0xrN1RjRG1FX1N4UE5YQzVyZU5XWk1wRnhUZmpZYU5Sa3k2cjFBYllEQmtyY2VaYUh3THJ0OG9uSENkbVprSERUbjJZRzlCQWJkN1FpQWxXaGFJU2RybC1MbWg1bUYtQTk3UmVVanhpZWNYUNIBeEFVX3lxTE9HUFpPN0xrN1RjRG1FX1N4UE5YQzVyZU5XWk1wRnhUZmpZYU5Sa3k2cjFBYllEQmtyY2VaYUh3THJ0OG9uSENkbVprSERUbjJZRzlCQWJkN1FpQWxXaGFJU2RybC1MbWg1bUYtQTk3UmVVanhpZWNYUA?oc=5)
+
+---
+
