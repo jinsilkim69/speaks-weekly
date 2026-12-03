@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-03T18:31:18.441Z",
+  "lastCheckedAt": "2026-12-03T18:41:20.531Z",
   "seenPostIds": {
     "7640e1c8aa9d907c461002c38ecd5fa047440ac14e002555989254bb27b01196": {
       "seenAt": "2026-12-01T14:21:22.611Z",
@@ -2500,33 +2500,24 @@
       "seenAt": "2026-12-03T18:21:19.106Z",
       "title": "Trump backs Hegseth amid reports of a potential Pentagon shakeup - USA Today",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "d6231a008086b6b9e634cfd713c86951570b86af231bcca9b6684b9f4b4f46c1": {
+      "seenAt": "2026-12-03T18:41:21.423Z",
+      "title": "Raging Trump unleashes on ‘Pocahontas’ Warren for ‘grilling’ Jensen Huang in Senate hearing - The Independent",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "5003f19fd64642fc4ab98b76fc774a76863368ebb6710a42e757ae5a345cf6a5": {
+      "seenAt": "2026-12-03T18:41:22.861Z",
+      "title": "박지원 \"한동훈, 남의 자식은 파헤치고 자기 자식은 이모 찬스\" - JTBC",
+      "targetName": "한동훈"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "d6231a008086b6b9e634cfd713c86951570b86af231bcca9b6684b9f4b4f46c1",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Raging Trump unleashes on ‘Pocahontas’ Warren for ‘grilling’ Jensen Huang in Senate hearing - The Independent",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOc1JnUnhFZWVOVmhSQjY0UEVlSGhfMWVucV9PY2JJNEdnQ3hIZ2NtRzJ1bWpXOWlrVWs1RDVoYllQa3Q4MmJvMmgxWHUxbjVHaE9PQzJiMHlDZjd3dVJwNmdsSW9Wb3ZtZGhpOEZzQTAwSUtQUldNQkpsa3o1b2d2eTBhTzJPZ2ZObWhYMzJpYkF1ZERtbm1Yc0s5cUtkWFVvcFB0TUJZYjNuak0zWlR4Xy1rQmNoY0dZUzlBYXR3?oc=5\" target=\"_blank\">Raging Trump unleashes on ‘Pocahontas’ Warren for ‘grilling’ Jensen Huang in Senate hearing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Independent</font>",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc1JnUnhFZWVOVmhSQjY0UEVlSGhfMWVucV9PY2JJNEdnQ3hIZ2NtRzJ1bWpXOWlrVWs1RDVoYllQa3Q4MmJvMmgxWHUxbjVHaE9PQzJiMHlDZjd3dVJwNmdsSW9Wb3ZtZGhpOEZzQTAwSUtQUldNQkpsa3o1b2d2eTBhTzJPZ2ZObWhYMzJpYkF1ZERtbm1Yc0s5cUtkWFVvcFB0TUJZYjNuak0zWlR4Xy1rQmNoY0dZUzlBYXR3?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 17:11:00 GMT",
-        "source": "The Independent",
-        "ageHours": 1.2
-      },
-      "delivered": [
-        "8fdc3f4b1dbf2dc5122f780054dd64fe1a8a0fcaad00c76ceb9e5b758b49ecc3"
-      ],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "4b694aa49807e1c78ff9d5c36cf0f702bd031c423317a2c5a807de4abd341892",
-    "title": "Trump backs Hegseth amid reports of a potential Pentagon shakeup - USA Today",
+    "postId": "5003f19fd64642fc4ab98b76fc774a76863368ebb6710a42e757ae5a345cf6a5",
+    "title": "박지원 \"한동훈, 남의 자식은 파헤치고 자기 자식은 이모 찬스\" - JTBC",
     "bot": "jongsuk_pol_bot",
-    "runId": "47172773378",
-    "sentAt": "2026-12-03T18:21:18.685Z"
+    "runId": "47176550110",
+    "sentAt": "2026-12-03T18:41:22.418Z"
   }
 }
