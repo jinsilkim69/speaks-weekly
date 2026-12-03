@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T07:21:14.561Z",
+  "lastCheckedAt": "2026-12-03T07:31:25.322Z",
   "seenPostIds": {
-    "bf4ded412d5c7cbb4bde38a9e45752bb5b223b2c46b015f1920144a0ebb8a76e": {
-      "seenAt": "2026-11-30T23:41:16.002Z",
-      "title": "Trump Media Pays Off Nearly $900 Million In Debt With Bitcoin Financing And Cash Ahead Of Merger - Forbes",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "13aa5efa41dfbc8a96307f9655e1e8ea3880852e4cf5607a11ee2c04400cc279": {
-      "seenAt": "2026-12-01T00:01:18.395Z",
-      "title": "이재명의 20년 된 등산화, 8년 전 출시된 제품이라고? - 주간경향",
-      "targetName": "이재명"
-    },
-    "3b3f645919f14d369ec71cd8cd08201727432004d47cfb47b27be12803416053": {
-      "seenAt": "2026-12-01T00:01:19.016Z",
-      "title": "[정경유책 폴리코노미 55] 이재명 대통령 '마약 제로 대한민국' 선포 - CEONEWS",
-      "targetName": "이재명"
-    },
     "2b9dd3ed3111321fb6b0f7a5302f79141481c113275fb8c3af5613771ef0ae0b": {
       "seenAt": "2026-12-01T00:11:15.951Z",
       "title": "김민석 민주당 대표, 예산·소부장 드라이브 속 당내 징계 파장 직면 - 브레이크뉴스",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-03T07:21:17.024Z",
       "title": "\"이리로 오세요\"…김민석, 영화관서 정청래에 옆자리 권유 - 한국경제",
       "targetName": "김민석"
+    },
+    "4f4eef1bcabd919627a1428e8f5d465ae364b82d37b996164c59f9d4e8a56445": {
+      "seenAt": "2026-12-03T07:31:27.329Z",
+      "title": "민주당, 12·3 비상계엄 2주년 맞아 다큐 '서울의 밤' 단체 관람… 정청래 향해 \"이리 오세요\" 자리 권하는 김민석 - OhmyNews",
+      "targetName": "김민석"
+    },
+    "f418496e9e61da34edb3da0502ae37202aa88b897774ba94a68e724870aca6b3": {
+      "seenAt": "2026-12-03T07:31:28.116Z",
+      "title": "‘서울의 밤’ 관람 김민석 “이리 오세요”…정청래는 뒷뒷줄 갔다 - 중앙일보",
+      "targetName": "정청래"
+    },
+    "7abafff67947327cd447b6b52ca2c5b7c99a3c625d548fb5e8b08e81dcd90b8b": {
+      "seenAt": "2026-12-03T07:31:28.922Z",
+      "title": "정청래, '최민희의 강 건너라'는 송영길에 \"입도 싸고 다언이 병\" - 뉴시스",
+      "targetName": "정청래"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "4f4eef1bcabd919627a1428e8f5d465ae364b82d37b996164c59f9d4e8a56445",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "민주당, 12·3 비상계엄 2주년 맞아 다큐 '서울의 밤' 단체 관람… 정청래 향해 \"이리 오세요\" 자리 권하는 김민석 - OhmyNews",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE9ITEFCbHd0THIwYWdJTkN2Z0R5ZDZtQ3NnX2l6UXV4VjI4NXVTMVNfeVluSFl0NzFpa0V1V1dzYUVsOHItQzZQdGdKNEp5dGt0MUJyMEFRMDVPT28tekdZN3ZlbEZTZW5ja0M3d3NmZjNXczdVanFFcg?oc=5\" target=\"_blank\">민주당, 12·3 비상계엄 2주년 맞아 다큐 '서울의 밤' 단체 관람… 정청래 향해 \"이리 오세요\" 자리 권하는 김민석</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OhmyNews</font>",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ITEFCbHd0THIwYWdJTkN2Z0R5ZDZtQ3NnX2l6UXV4VjI4NXVTMVNfeVluSFl0NzFpa0V1V1dzYUVsOHItQzZQdGdKNEp5dGt0MUJyMEFRMDVPT28tekdZN3ZlbEZTZW5ja0M3d3NmZjNXczdVanFFcg?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 05:50:34 GMT",
-        "source": "OhmyNews",
-        "ageHours": 1
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "f418496e9e61da34edb3da0502ae37202aa88b897774ba94a68e724870aca6b3",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "‘서울의 밤’ 관람 김민석 “이리 오세요”…정청래는 뒷뒷줄 갔다 - 중앙일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtQWh3YUg3SlVaWlJXMldyNlV0cGpLLUlaWWdRMlFzUERtOXlHNTBmR2xoYVdIaGRMVS1BaDlXRWR1N0x4dnhHZFJEV0tiY1BVaVN2SENn?oc=5\" target=\"_blank\">‘서울의 밤’ 관람 김민석 “이리 오세요”…정청래는 뒷뒷줄 갔다</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중앙일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtQWh3YUg3SlVaWlJXMldyNlV0cGpLLUlaWWdRMlFzUERtOXlHNTBmR2xoYVdIaGRMVS1BaDlXRWR1N0x4dnhHZFJEV0tiY1BVaVN2SENn?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 05:36:57 GMT",
-        "source": "중앙일보",
-        "ageHours": 1.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "7abafff67947327cd447b6b52ca2c5b7c99a3c625d548fb5e8b08e81dcd90b8b",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "정청래, '최민희의 강 건너라'는 송영길에 \"입도 싸고 다언이 병\" - 뉴시스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE56NGlSNDJfZW1fUHZscTdTZko5SjloSUtCZTN1SzJBYmRiWVlGdUcyNExYeDNhYzhGcmFkQTA0RnFiLVJLeE90bGRVYTBYM3lmUlRfdndjaHd1bDEyUmdsU9IBeEFVX3lxTE1NRzhLM1JrWXlDV1dBMkNNTmRoTXA0a05USkpRRjZpaVJLSnNRXzRsMEhLQVp5MWhYLXRLcHJ3cVVJenl2OGxJQ0prU1ByLWhiQ2JiTm40S3hRTk1PYUtaeGtIU2NWem5FWTJaRXAwR0dkbkNzMVFWSQ?oc=5\" target=\"_blank\">정청래, '최민희의 강 건너라'는 송영길에 \"입도 싸고 다언이 병\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴시스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56NGlSNDJfZW1fUHZscTdTZko5SjloSUtCZTN1SzJBYmRiWVlGdUcyNExYeDNhYzhGcmFkQTA0RnFiLVJLeE90bGRVYTBYM3lmUlRfdndjaHd1bDEyUmdsU9IBeEFVX3lxTE1NRzhLM1JrWXlDV1dBMkNNTmRoTXA0a05USkpRRjZpaVJLSnNRXzRsMEhLQVp5MWhYLXRLcHJ3cVVJenl2OGxJQ0prU1ByLWhiQ2JiTm40S3hRTk1PYUtaeGtIU2NWem5FWTJaRXAwR0dkbkNzMVFWSQ?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 05:24:43 GMT",
-        "source": "뉴시스",
-        "ageHours": 1.4
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "511bfd24f5a5ecad20904abd1a424149d0f8c8050f7b274dc2260426550b6a80",
@@ -2741,13 +2693,29 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "4ddf2495b3d444101286709ece65723d019d158172c7a0114badea085caef955",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "김민석 \"이리오세요\"·정청래 \"뒤가 잘 보여\"‥영화 관람도 냉랭 - MBC 뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE5hZTVHTU1iTGUyanBPNWg1aTE2d2UwdHJVTGJCWkhWbGhIcE8zS1ptdEt0WVVGZXQ1YkhEcWNFeEpGNTlCcC1aaTBCbFYzd2g3cko1cVlGY1hDemV5OUdRSF9MMmxNSGJmQjBRZzFheWJNOGRrOUFIQdIBeEFVX3lxTE1GUDlZdS1uQjFWUzdMSl9ZdFA5TkdEVWxyNjBnWHk4M0F0MFdvTktycl9YNkVvamU5dlU2RWtWNWgxdm0tR2lOUWRDbjRhTHlSUFREcER2c1dDeHVUOGpKaEplRUFrY1lCaGZLTXJraVVpcmV4SUxGRw?oc=5\" target=\"_blank\">김민석 \"이리오세요\"·정청래 \"뒤가 잘 보여\"‥영화 관람도 냉랭</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MBC 뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5hZTVHTU1iTGUyanBPNWg1aTE2d2UwdHJVTGJCWkhWbGhIcE8zS1ptdEt0WVVGZXQ1YkhEcWNFeEpGNTlCcC1aaTBCbFYzd2g3cko1cVlGY1hDemV5OUdRSF9MMmxNSGJmQjBRZzFheWJNOGRrOUFIQdIBeEFVX3lxTE1GUDlZdS1uQjFWUzdMSl9ZdFA5TkdEVWxyNjBnWHk4M0F0MFdvTktycl9YNkVvamU5dlU2RWtWNWgxdm0tR2lOUWRDbjRhTHlSUFREcER2c1dDeHVUOGpKaEplRUFrY1lCaGZLTXJraVVpcmV4SUxGRw?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 06:33:37 GMT",
+        "source": "MBC 뉴스",
+        "ageHours": 1
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "da55df58dbb0dbe96129674e06b06a40e129728d8f3bfbe2cab6a8bcd6c59145",
-    "title": "\"이리로 오세요\"…김민석, 영화관서 정청래에 옆자리 권유 - 한국경제",
+    "postId": "7abafff67947327cd447b6b52ca2c5b7c99a3c625d548fb5e8b08e81dcd90b8b",
+    "title": "정청래, '최민희의 강 건너라'는 송영길에 \"입도 싸고 다언이 병\" - 뉴시스",
     "bot": "jongsuk_pol_bot",
-    "runId": "47057197919",
-    "sentAt": "2026-12-03T07:21:16.649Z"
+    "runId": "47058557646",
+    "sentAt": "2026-12-03T07:31:28.521Z"
   }
 }
