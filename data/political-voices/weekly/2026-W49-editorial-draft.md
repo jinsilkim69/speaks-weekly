@@ -8334,3 +8334,42 @@
 
 ---
 
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길 "유시민, 뭔가 긁힌 게 있나…눈빛이 무서워" - 노컷뉴스
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 "유시민, 뭔가 긁힌 게 있나…눈빛이 무서워"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSb1NLVXMwd0pBVzFCVE0yX1lkVkJyRWhCVXVnNk80YlZobjUwU01aYWlaNUJuRUhrd285aFlxb2dieEdQUnlqNTBkZVRBeE9iaXc?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 정청래 직접 겨냥한 송영길…“징계 승복하고 ‘최민희의 강’ 건너라” - 시사저널
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 직접 겨냥한 송영길…“징계 승복하고 ‘최민희의 강’ 건너라”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE5hQWZGamkzRFQxUmtSTjJNNjUzVERyOEhodXhQRUFRLVV2STJwWFNJR2ZsalJFdDYtTHEzZUNMWXNYcHI3MFdONjB2eEFUbEVETW92ZGM4dEpneDNGcXcwSFg0eXlHQ0h6ckhEQUh5Y9IBc0FVX3lxTFBnUlRPR2Jublktam1IRk04aGlZZkhYUko2U1IzS0NNUGpTcmRQM2Zlc2NGSV92WVBpaHNmVnJmTHI0aHZ3VmZPdG1WR3EwXzM4bmRJX1ZFVjZtMHUtT1NXa3ZVYkQ3RmNIcmRQYWM5bUpIOGc?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 인민예술가 투롱, 공훈예술가 부탕로이, 그리고 호아민지는 "조국에 대한 맹세" 프로그램에 참여했습니다. - Vietnam.vn
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 인민예술가 투롱, 공훈예술가 부탕로이, 그리고 호아민지는 "조국에 대한 맹세" 프로그램에 참여했습니다.
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMirAFBVV95cUxPbG52dWd2cHhnQlVvY2ZqS1FILXI5SWFkNTc1cl8xYkRuZVdqTFhtbm1WMm10RnR5VjNtMFRRMENPdGJBYnlqWTlLeTJfUnZld3YyUFcweC1TcWdsSlBpeGV2ZFBWSTFIT2RSMmVPeDNKLVQ2ZWhCVHJ6VDdvenhSaU9rdFJfZHlXcjg4UmtJYkNOSmxyaGQ2WlJiaU4xOTdTSDI0QkdGNHJHbUF4?oc=5)
+
+---
+

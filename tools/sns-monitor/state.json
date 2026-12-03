@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T01:51:18.773Z",
+  "lastCheckedAt": "2026-12-03T02:01:17.530Z",
   "seenPostIds": {
-    "7f1b322e198759fe4d6552e46250b4adec2075cb0e861f050633e48026b654e9": {
-      "seenAt": "2026-11-30T07:01:16.870Z",
-      "title": "최민희, 당원권 정지 2년 보도에 재심 신청 뜻…“정청래 지지 후회 안 해” - 스페셜타임스",
-      "targetName": "정청래"
-    },
-    "15f2be351b52d65a78461505542e3e12dc9ff27aafc31f56892c2e9c34ba28b9": {
-      "seenAt": "2026-11-30T07:01:17.591Z",
-      "title": "조국혁신당, 제40차 공개 최고위원회의서 4대 혁신 프로젝트와 미래대응기금 우려 제기 - 한국사회복지저널",
-      "targetName": "조국"
-    },
-    "babe162d21fc7a35c0c285cd2f74d7416305dccb5f1391f3a4cf382ad9ef98d2": {
-      "seenAt": "2026-11-30T07:11:15.983Z",
-      "title": "文, 조국혁신당에 \"민주당과 연대·통합 주저 말라\"…창당 1000일 축사 - 조세일보",
-      "targetName": "조국"
-    },
     "9f1782a2be485376fc1f06c9ea6c75971a12ac61d10200ab9056c66c1101f99d": {
       "seenAt": "2026-11-30T07:11:16.674Z",
       "title": "김민석 \"반도체 초과세수, 국민배당·K-보너스 활용 검토할 때\" - 프라임경제",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-03T01:51:21.836Z",
       "title": "정청래 “12·3 동지·전우들 똘똘 뭉쳐야”…국회담장 넘는 CCTV 공개 - 채널A",
       "targetName": "정청래"
+    },
+    "32112e2d2d41d15576a76d5c968ae042089d479d62c7e1d5ed9de70275b261ff": {
+      "seenAt": "2026-12-03T02:01:18.814Z",
+      "title": "송영길 \"유시민, 뭔가 긁힌 게 있나…눈빛이 무서워\" - 노컷뉴스",
+      "targetName": "송영길"
+    },
+    "b14f9defb9d5a0a12fbaa6771d2dbdbc858175632dbbd2589f180cb33029b62b": {
+      "seenAt": "2026-12-03T02:01:19.504Z",
+      "title": "정청래 직접 겨냥한 송영길…“징계 승복하고 ‘최민희의 강’ 건너라” - 시사저널",
+      "targetName": "송영길"
+    },
+    "439b357108d2079462a9095aaf2a8222846621bc7480be35d09cc5afb0ea4a05": {
+      "seenAt": "2026-12-03T02:01:20.203Z",
+      "title": "인민예술가 투롱, 공훈예술가 부탕로이, 그리고 호아민지는 \"조국에 대한 맹세\" 프로그램에 참여했습니다. - Vietnam.vn",
+      "targetName": "조국"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "32112e2d2d41d15576a76d5c968ae042089d479d62c7e1d5ed9de70275b261ff",
-        "targetId": "song_younggil",
-        "targetName": "송영길",
-        "targetTitle": "소나무당 대표",
-        "title": "송영길 \"유시민, 뭔가 긁힌 게 있나…눈빛이 무서워\" - 노컷뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSb1NLVXMwd0pBVzFCVE0yX1lkVkJyRWhCVXVnNk80YlZobjUwU01aYWlaNUJuRUhrd285aFlxb2dieEdQUnlqNTBkZVRBeE9iaXc?oc=5\" target=\"_blank\">송영길 \"유시민, 뭔가 긁힌 게 있나…눈빛이 무서워\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">노컷뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSb1NLVXMwd0pBVzFCVE0yX1lkVkJyRWhCVXVnNk80YlZobjUwU01aYWlaNUJuRUhrd285aFlxb2dieEdQUnlqNTBkZVRBeE9iaXc?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 01:06:05 GMT",
-        "source": "노컷뉴스",
-        "ageHours": 0.6
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "b14f9defb9d5a0a12fbaa6771d2dbdbc858175632dbbd2589f180cb33029b62b",
-        "targetId": "song_younggil",
-        "targetName": "송영길",
-        "targetTitle": "소나무당 대표",
-        "title": "정청래 직접 겨냥한 송영길…“징계 승복하고 ‘최민희의 강’ 건너라” - 시사저널",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5hQWZGamkzRFQxUmtSTjJNNjUzVERyOEhodXhQRUFRLVV2STJwWFNJR2ZsalJFdDYtTHEzZUNMWXNYcHI3MFdONjB2eEFUbEVETW92ZGM4dEpneDNGcXcwSFg0eXlHQ0h6ckhEQUh5Y9IBc0FVX3lxTFBnUlRPR2Jublktam1IRk04aGlZZkhYUko2U1IzS0NNUGpTcmRQM2Zlc2NGSV92WVBpaHNmVnJmTHI0aHZ3VmZPdG1WR3EwXzM4bmRJX1ZFVjZtMHUtT1NXa3ZVYkQ3RmNIcmRQYWM5bUpIOGc?oc=5\" target=\"_blank\">정청래 직접 겨냥한 송영길…“징계 승복하고 ‘최민희의 강’ 건너라”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">시사저널</font>",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5hQWZGamkzRFQxUmtSTjJNNjUzVERyOEhodXhQRUFRLVV2STJwWFNJR2ZsalJFdDYtTHEzZUNMWXNYcHI3MFdONjB2eEFUbEVETW92ZGM4dEpneDNGcXcwSFg0eXlHQ0h6ckhEQUh5Y9IBc0FVX3lxTFBnUlRPR2Jublktam1IRk04aGlZZkhYUko2U1IzS0NNUGpTcmRQM2Zlc2NGSV92WVBpaHNmVnJmTHI0aHZ3VmZPdG1WR3EwXzM4bmRJX1ZFVjZtMHUtT1NXa3ZVYkQ3RmNIcmRQYWM5bUpIOGc?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 01:30:38 GMT",
-        "source": "시사저널",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "439b357108d2079462a9095aaf2a8222846621bc7480be35d09cc5afb0ea4a05",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "인민예술가 투롱, 공훈예술가 부탕로이, 그리고 호아민지는 \"조국에 대한 맹세\" 프로그램에 참여했습니다. - Vietnam.vn",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPbG52dWd2cHhnQlVvY2ZqS1FILXI5SWFkNTc1cl8xYkRuZVdqTFhtbm1WMm10RnR5VjNtMFRRMENPdGJBYnlqWTlLeTJfUnZld3YyUFcweC1TcWdsSlBpeGV2ZFBWSTFIT2RSMmVPeDNKLVQ2ZWhCVHJ6VDdvenhSaU9rdFJfZHlXcjg4UmtJYkNOSmxyaGQ2WlJiaU4xOTdTSDI0QkdGNHJHbUF4?oc=5\" target=\"_blank\">인민예술가 투롱, 공훈예술가 부탕로이, 그리고 호아민지는 \"조국에 대한 맹세\" 프로그램에 참여했습니다.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vietnam.vn</font>",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbG52dWd2cHhnQlVvY2ZqS1FILXI5SWFkNTc1cl8xYkRuZVdqTFhtbm1WMm10RnR5VjNtMFRRMENPdGJBYnlqWTlLeTJfUnZld3YyUFcweC1TcWdsSlBpeGV2ZFBWSTFIT2RSMmVPeDNKLVQ2ZWhCVHJ6VDdvenhSaU9rdFJfZHlXcjg4UmtJYkNOSmxyaGQ2WlJiaU4xOTdTSDI0QkdGNHJHbUF4?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 00:55:24 GMT",
-        "source": "Vietnam.vn",
-        "ageHours": 0.8
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "5ba89166da7d1d55b130e7d08562a4f5d621165a7f62f187fddf07234fed5cef",
@@ -2645,13 +2597,61 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "d26f9c36741bed7decd49c8d7f36528a565ebe6ea7e0693b40a4bed615559960",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "李, 김민석·정청래 등 민주당 4선 의원 7일 청와대 만찬 - 조선일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNaF96YXFKLTI3WUpraFg5cjFyczIxRjd1RUY5b0FiTDFEVWcwTUVvdzIyV21JWmxDX1QtWFRRWVV6eEF0UXNQNHI4bWlJbXpXMFVNOTcyd0xwZmZNVEtUNkMxemVSUE5RcVlMMWFRMXg0aWhfWGhVMmpiNUloVTVXOHJBZFhRN1daeWtQTzd2SjM?oc=5\" target=\"_blank\">李, 김민석·정청래 등 민주당 4선 의원 7일 청와대 만찬</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">조선일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaF96YXFKLTI3WUpraFg5cjFyczIxRjd1RUY5b0FiTDFEVWcwTUVvdzIyV21JWmxDX1QtWFRRWVV6eEF0UXNQNHI4bWlJbXpXMFVNOTcyd0xwZmZNVEtUNkMxemVSUE5RcVlMMWFRMXg0aWhfWGhVMmpiNUloVTVXOHJBZFhRN1daeWtQTzd2SjM?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 01:44:00 GMT",
+        "source": "조선일보",
+        "ageHours": 0.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "3b2b85a21a05e6cffbb03f2951788fa1018c7284e65e54c1d098f72588a46595",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "송영길 \"정청래, '최민희의 강' 건너야… 승복하고 자숙할 때\" - 대전일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5BSEdvTThvZnJGMHFxQzJwTzNqZktSMDdHLTNxeEFmV2tXU2tCdHpOcnZHeDhBV09ablhkWnhWcFl3bHJKYXVZT093enBFYXEtcE83QW8xczVpVUNvVFF6UUg0RDk0eDVsSUdicU5HMA?oc=5\" target=\"_blank\">송영길 \"정청래, '최민희의 강' 건너야… 승복하고 자숙할 때\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">대전일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BSEdvTThvZnJGMHFxQzJwTzNqZktSMDdHLTNxeEFmV2tXU2tCdHpOcnZHeDhBV09ablhkWnhWcFl3bHJKYXVZT093enBFYXEtcE83QW8xczVpVUNvVFF6UUg0RDk0eDVsSUdicU5HMA?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 01:38:00 GMT",
+        "source": "대전일보",
+        "ageHours": 0.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "ac100e847a3bfdf751817ea0f548096803ac5920bfe729c4b6cb6116a263dc10",
+        "targetId": "cheon_haram",
+        "targetName": "천하람",
+        "targetTitle": "개혁신당 원내대표",
+        "title": "지연되는 여당발 '조희대 탄핵안'…천하람 \"탄핵 사유 쥐어짜서 만드나\" - 데일리안",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiogJBVV95cUxORjE2THFWd1lWSDZaRmJRT3AzeElNQ1hQRC10NFl1b1RsOEZ1eEUxNEVNeGVSbE5JOV9tSTE4el9BVkJFYngwSjJKQldELW1tR3FrcFdENFBMNTBxVWh2d3Rmb0ZKSjRLTVhCUHRFZGY4VFNIeGJUeF9GLWhyemZkX25FclBPVlNaMjNRcXktZlZkc1QzYWlHdFhOLVNBUVVvMVdjR2tleXRRZmRoOURBbEkweXZld3hmYXFyLXE3VlRVckhORkdScEUxbVc2TlZKTnFRTGJna0pFUE5YbEc2a2VyUjJqS21SZHZuaEUxMkl3bEdRWEdnN1BETzZWeUVIeXpQeWlFb053UkxVSlJMTXEweHUxeFBKUGZsb2g5UUJzUQ?oc=5\" target=\"_blank\">지연되는 여당발 '조희대 탄핵안'…천하람 \"탄핵 사유 쥐어짜서 만드나\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">데일리안</font>",
+        "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxORjE2THFWd1lWSDZaRmJRT3AzeElNQ1hQRC10NFl1b1RsOEZ1eEUxNEVNeGVSbE5JOV9tSTE4el9BVkJFYngwSjJKQldELW1tR3FrcFdENFBMNTBxVWh2d3Rmb0ZKSjRLTVhCUHRFZGY4VFNIeGJUeF9GLWhyemZkX25FclBPVlNaMjNRcXktZlZkc1QzYWlHdFhOLVNBUVVvMVdjR2tleXRRZmRoOURBbEkweXZld3hmYXFyLXE3VlRVckhORkdScEUxbVc2TlZKTnFRTGJna0pFUE5YbEc2a2VyUjJqS21SZHZuaEUxMkl3bEdRWEdnN1BETzZWeUVIeXpQeWlFb053UkxVSlJMTXEweHUxeFBKUGZsb2g5UUJzUQ?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 01:38:00 GMT",
+        "source": "데일리안",
+        "ageHours": 0.4
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "f446133be9ed8ee2fd93046ff8cd2c85e2ad4f2848272435c6f8b1482844777c",
-    "title": "정청래 “12·3 동지·전우들 똘똘 뭉쳐야”…국회담장 넘는 CCTV 공개 - 채널A",
+    "postId": "439b357108d2079462a9095aaf2a8222846621bc7480be35d09cc5afb0ea4a05",
+    "title": "인민예술가 투롱, 공훈예술가 부탕로이, 그리고 호아민지는 \"조국에 대한 맹세\" 프로그램에 참여했습니다. - Vietnam.vn",
     "bot": "jongsuk_pol_bot",
-    "runId": "47014928116",
-    "sentAt": "2026-12-03T01:51:21.462Z"
+    "runId": "47016286440",
+    "sentAt": "2026-12-03T02:01:19.848Z"
   }
 }
