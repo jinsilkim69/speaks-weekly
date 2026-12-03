@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-03T09:11:16.490Z",
+  "lastCheckedAt": "2026-12-03T09:21:18.931Z",
   "seenPostIds": {
-    "64049293579dc2d4f60175234038b29c684eb43248c67a68bb451cb42a0de59a": {
-      "seenAt": "2026-12-01T05:01:15.712Z",
-      "title": "'조국 지지' 이호철 전 민정수석 \"나도 중징계하라\"…혁신당 \"보복 정치 멈춰야\" - 폴리뉴스 Polinews",
-      "targetName": "조국"
-    },
-    "daba42ffa64180e00a65a16aacff712617edbc85770317ff619ab8b28de73712": {
-      "seenAt": "2026-12-01T05:21:25.696Z",
-      "title": "이재명 대통령, 예산안 ‘적기 처리’ 강조 - 시사위크",
-      "targetName": "이재명"
-    },
     "b3ce09f61dd22c63948c1d9119ac24aba4d0ce1e052a6615b3cbd233b8b39824": {
       "seenAt": "2026-12-01T05:21:26.494Z",
       "title": "신장식, ‘조희대 탄핵 반대’ 법관회의에 “법복 귀족들의 위헌적 정치 행위” - 헤럴드경제 미주판",
@@ -2510,57 +2500,24 @@
       "seenAt": "2026-12-03T09:11:19.012Z",
       "title": "Trump pardons boxing legend Joe Louis over tax issues - Al Jazeera",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "917cba1f1da545db63f109dda13e3bed080de7dac95c4e480f58a64bff32f646": {
+      "seenAt": "2026-12-03T09:21:20.203Z",
+      "title": "천하람 \"조희대 탄핵 사유 쥐어짜서 만드나\" - 경인종합일보",
+      "targetName": "천하람"
+    },
+    "2f1f5d6de4d6ca4aa7cb057286479bfc9c80ca78a341031122977f193f30b1b2": {
+      "seenAt": "2026-12-03T09:21:21.027Z",
+      "title": "김민석 \"국민 위해 새 각오\"…정청래 \"작금의 현실 가슴 아파\" - 신아일보",
+      "targetName": "김민석"
+    },
+    "d6ea0b46768e0784b556aba7671260820967fad4057c151a695d05e259fe4e6a": {
+      "seenAt": "2026-12-03T09:21:21.717Z",
+      "title": "이재명 대통령, 수석ㆍ보좌관 회의에서 발언 - 연합뉴스",
+      "targetName": "이재명"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "917cba1f1da545db63f109dda13e3bed080de7dac95c4e480f58a64bff32f646",
-        "targetId": "cheon_haram",
-        "targetName": "천하람",
-        "targetTitle": "개혁신당 원내대표",
-        "title": "천하람 \"조희대 탄핵 사유 쥐어짜서 만드나\" - 경인종합일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE1fR0w4RXpib3dHTHF5bTlUYS1jYlZUSTlKdDYxLWNaQ092Nk9KUEJFS1dwRWxMVVpmS3ZyUmQzanMxaEdmT2htMEpJU1cwTk5neVJDVmY0WkdkeTRaTTVVMUExeXFmSEEtQVZsTnFTQQ?oc=5\" target=\"_blank\">천하람 \"조희대 탄핵 사유 쥐어짜서 만드나\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">경인종합일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fR0w4RXpib3dHTHF5bTlUYS1jYlZUSTlKdDYxLWNaQ092Nk9KUEJFS1dwRWxMVVpmS3ZyUmQzanMxaEdmT2htMEpJU1cwTk5neVJDVmY0WkdkeTRaTTVVMUExeXFmSEEtQVZsTnFTQQ?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 06:21:14 GMT",
-        "source": "경인종합일보",
-        "ageHours": 2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "2f1f5d6de4d6ca4aa7cb057286479bfc9c80ca78a341031122977f193f30b1b2",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "김민석 \"국민 위해 새 각오\"…정청래 \"작금의 현실 가슴 아파\" - 신아일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBvVzlBN1E3TlozSDBtbzhrVHJjcjJCdGdpVllGdlUxLWxCSnVpYVdjcERYZGE4QmxFVzk0MFhsTTllWXU4dzBPTXVxeWZab2RGMmVwc0ZNbTdMakNsMjQ5cEtnTlhZSXAtQTRxLV9PbDY?oc=5\" target=\"_blank\">김민석 \"국민 위해 새 각오\"…정청래 \"작금의 현실 가슴 아파\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">신아일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvVzlBN1E3TlozSDBtbzhrVHJjcjJCdGdpVllGdlUxLWxCSnVpYVdjcERYZGE4QmxFVzk0MFhsTTllWXU4dzBPTXVxeWZab2RGMmVwc0ZNbTdMakNsMjQ5cEtnTlhZSXAtQTRxLV9PbDY?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 07:25:20 GMT",
-        "source": "신아일보",
-        "ageHours": 1.1
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "d6ea0b46768e0784b556aba7671260820967fad4057c151a695d05e259fe4e6a",
-        "targetId": "lee_jaemyung",
-        "targetName": "이재명",
-        "targetTitle": "대통령",
-        "title": "이재명 대통령, 수석ㆍ보좌관 회의에서 발언 - 연합뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzQWoxX1R4VUo1WDZaYzdoUFp6RnEyMzA2TlVMZ0FNRU5mZFBxRUd4VkNCZWpFNTBVR2FuaWVKV3NWSW9fU1haUm1lSjRKdHZETV9lMHZHTF9uNFEzZFhWb9IBYEFVX3lxTFBzQWoxX1R4VUo1WDZaYzdoUFp6RnEyMzA2TlVMZ0FNRU5mZFBxRUd4VkNCZWpFNTBVR2FuaWVKV3NWSW9fU1haUm1lSjRKdHZETV9lMHZHTF9uNFEzZFhWbw?oc=5\" target=\"_blank\">이재명 대통령, 수석ㆍ보좌관 회의에서 발언</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzQWoxX1R4VUo1WDZaYzdoUFp6RnEyMzA2TlVMZ0FNRU5mZFBxRUd4VkNCZWpFNTBVR2FuaWVKV3NWSW9fU1haUm1lSjRKdHZETV9lMHZHTF9uNFEzZFhWb9IBYEFVX3lxTFBzQWoxX1R4VUo1WDZaYzdoUFp6RnEyMzA2TlVMZ0FNRU5mZFBxRUd4VkNCZWpFNTBVR2FuaWVKV3NWSW9fU1haUm1lSjRKdHZETV9lMHZHTF9uNFEzZFhWbw?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 05:19:55 GMT",
-        "source": "연합뉴스",
-        "ageHours": 3.4
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "6ddd846aec981dbf2e32f8017e2b7f889bbfe9501c544d76b82c1895dae22575",
@@ -2866,13 +2823,45 @@
         "8fdc3f4b1dbf2dc5122f780054dd64fe1a8a0fcaad00c76ceb9e5b758b49ecc3"
       ],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "5043be3fd013d672bdc8bbd27f1b791f086e8c2caa94e471890c8ea9bfbb15c9",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈 의원, '비상계엄 2년' 기자간담회 - 연합뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kdllBUHAtLXc3RHRZaExTc3ZaTHB6NHFHc3dSdEY0VWFycjd1dHNNSnlkM0JmLWx2OWE5OWpHb1hVTTFIS0VyZVFRVTBGWG9kN2JMYXhCa05kMUxuTnVoN9IBYEFVX3lxTE9kdllBUHAtLXc3RHRZaExTc3ZaTHB6NHFHc3dSdEY0VWFycjd1dHNNSnlkM0JmLWx2OWE5OWpHb1hVTTFIS0VyZVFRVTBGWG9kN2JMYXhCa05kMUxuTnVoNw?oc=5\" target=\"_blank\">한동훈 의원, '비상계엄 2년' 기자간담회</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kdllBUHAtLXc3RHRZaExTc3ZaTHB6NHFHc3dSdEY0VWFycjd1dHNNSnlkM0JmLWx2OWE5OWpHb1hVTTFIS0VyZVFRVTBGWG9kN2JMYXhCa05kMUxuTnVoN9IBYEFVX3lxTE9kdllBUHAtLXc3RHRZaExTc3ZaTHB6NHFHc3dSdEY0VWFycjd1dHNNSnlkM0JmLWx2OWE5OWpHb1hVTTFIS0VyZVFRVTBGWG9kN2JMYXhCa05kMUxuTnVoNw?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 05:42:33 GMT",
+        "source": "연합뉴스",
+        "ageHours": 3.6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "9a7e3979f089073cc6012602a478fbe6ce6399267efe7a7c8ea855ab0ecd9f4e",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "송영길 \"유시민, 긁힌 것 있나?\"...정청래·김민석 합석 불발? [앵커리포트] - YTN",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nSTMzeXNvdjZzdWFDckN3YVNiRTlYWVYwVENFVjUzdkxpV1NLb21qSk5kN2VyWl9zMWc5Y1RFSV9sYjNTcUM2aWRGOGNCM0p2Q0JMRXFtTVRWUjFrelFj?oc=5\" target=\"_blank\">송영길 \"유시민, 긁힌 것 있나?\"...정청래·김민석 합석 불발? [앵커리포트]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">YTN</font>",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nSTMzeXNvdjZzdWFDckN3YVNiRTlYWVYwVENFVjUzdkxpV1NLb21qSk5kN2VyWl9zMWc5Y1RFSV9sYjNTcUM2aWRGOGNCM0p2Q0JMRXFtTVRWUjFrelFj?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 07:21:00 GMT",
+        "source": "YTN",
+        "ageHours": 2
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "6af87d868f10dd7a78448a2c553113ad87c54b24e89a9d7407035b2b283b2962",
-    "title": "Trump pardons boxing legend Joe Louis over tax issues - Al Jazeera",
+    "postId": "d6ea0b46768e0784b556aba7671260820967fad4057c151a695d05e259fe4e6a",
+    "title": "이재명 대통령, 수석ㆍ보좌관 회의에서 발언 - 연합뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "47073488290",
-    "sentAt": "2026-12-03T09:11:18.680Z"
+    "runId": "47075135845",
+    "sentAt": "2026-12-03T09:21:21.379Z"
   }
 }

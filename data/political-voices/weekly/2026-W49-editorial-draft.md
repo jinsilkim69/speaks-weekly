@@ -10024,3 +10024,42 @@
 
 ---
 
+## [검색 후보] 천하람 (직함 확인 필요)
+**기사 제목:** 천하람 "조희대 탄핵 사유 쥐어짜서 만드나" - 경인종합일보
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 천하람 "조희대 탄핵 사유 쥐어짜서 만드나"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE1fR0w4RXpib3dHTHF5bTlUYS1jYlZUSTlKdDYxLWNaQ092Nk9KUEJFS1dwRWxMVVpmS3ZyUmQzanMxaEdmT2htMEpJU1cwTk5neVJDVmY0WkdkeTRaTTVVMUExeXFmSEEtQVZsTnFTQQ?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 "국민 위해 새 각오"…정청래 "작금의 현실 가슴 아파" - 신아일보
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "국민 위해 새 각오"…정청래 "작금의 현실 가슴 아파"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMicEFVX3lxTFBvVzlBN1E3TlozSDBtbzhrVHJjcjJCdGdpVllGdlUxLWxCSnVpYVdjcERYZGE4QmxFVzk0MFhsTTllWXU4dzBPTXVxeWZab2RGMmVwc0ZNbTdMakNsMjQ5cEtnTlhZSXAtQTRxLV9PbDY?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령, 수석ㆍ보좌관 회의에서 발언 - 연합뉴스
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령, 수석ㆍ보좌관 회의에서 발언
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzQWoxX1R4VUo1WDZaYzdoUFp6RnEyMzA2TlVMZ0FNRU5mZFBxRUd4VkNCZWpFNTBVR2FuaWVKV3NWSW9fU1haUm1lSjRKdHZETV9lMHZHTF9uNFEzZFhWb9IBYEFVX3lxTFBzQWoxX1R4VUo1WDZaYzdoUFp6RnEyMzA2TlVMZ0FNRU5mZFBxRUd4VkNCZWpFNTBVR2FuaWVKV3NWSW9fU1haUm1lSjRKdHZETV9lMHZHTF9uNFEzZFhWbw?oc=5)
+
+---
+
