@@ -8763,3 +8763,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 이 대통령, 7일 김민석·정청래 등 與 4선들과 靑 만찬 - 대전일보
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이 대통령, 7일 김민석·정청래 등 與 4선들과 靑 만찬
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE5xaC13Tzl0UzZiVzdRY19LU0F4ZE94OFJmdVVhYjdDMkFIaWN2bkZoZ3g0TXpfaXJUZ1Z6bHQ3RjBVaHBWOTJqNGFuOHl5aUlaTVZTQ3ViR0ZyaThGdWVycVl2aWZYU3ZqeWNJOXNxTdIBc0FVX3lxTE9KbVJ4b3gyM2xCU2hpTm5ESE1XNUtBMVJpVHozVzNuUFRBQnVWX0JsVXdLQ0k1eURSM1NMUW44azBULXpHTmxFLW9QR1ZlU2trY1otY0pPNWtnUE5Ma0lTTFhDUlRJbGp3c1FUU1dES3JZRTg?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국 “집권당 허약해 내란 세력이 李에 폭언하고 국민 기만” - 세계일보
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국 “집권당 허약해 내란 세력이 李에 폭언하고 국민 기만”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iMGhaMmQtR0tTdmlPcXI2dHdxRE9XLXBQQUZ0UjFfblBqaVFVQ1psSVpqcXFBUFN6d1BBUnE1MEdWNDV0em5GanFZQndueDd0bzk3eFFHM1PSAVRBVV95cUxNUnB2Z1E2T2h1MzBkWTJnQUNDc2t2TFN1dTNBR2Q4VlhOM2pVeVo2cnVUSjBqZEFoVFRIbTZpTXpCQXZNUi1zSDdRczFmZmxEUlh2M0M?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump threatens unspecified federal action over John Wayne Airport renaming - The Washington Post
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump threatens unspecified federal action over John Wayne Airport renaming
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNGRrS0lneXdfYmdCLVNUZ29feHVLSEJvT3pCcS1RRmRHdjY3LWJSUHZfcUlVbVRLRExkZDkxZ0Fka0NOSnBmOHBUZl9WZVQyYTJ2T2d0bGJRcG12WFRSZmh0Z2E2MGZSZjZtLXJ2NWxaRl9IVmpSNTFEVXlmYVhWQm5MRW9mVktXR0FCZWJ3RldSazB5NktfeXRGVGszS29NbXhqUmtHd2RvU1pfWHRTaG5DdXZpNkdXaC1rclMxdkxvaFU?oc=5)
+
+---
+
