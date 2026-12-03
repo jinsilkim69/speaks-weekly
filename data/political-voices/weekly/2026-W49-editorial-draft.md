@@ -10336,3 +10336,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 발언하는 무소속 한동훈 의원 - 데일리안
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 발언하는 무소속 한동훈 의원
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQYW4zR1VhM1VjTTdQNmYtRkt5MEpvOFNObEltZldjNGluMW5tOU40NjRHTmpaUWpSR2E1RUZRUWY1MFEtYVRHcTVNLTZCaG9wOTE3ZGw3d1pvdlhHSGJ1azE3a05LaUtzZ3JqRU9pZGc3aHBONll3UTk1LTZQcXBERXhFbnZ6TnktN3FRWk9xY3RXd3J2eWN0TVBtRFFxYmVMVHVMSGlXNWUwdUZnYUZ1ZDJYY192cmJCTTBYQnFwcjFIYjFLeWdDS1RzcGNiMFdPOGRSQmtadVoyS1Fwbk52SUlTQ1dfUXh3aGJHVzVGZVgyQQ?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 영화 '서울의 밤' 관람 온 김민석 대표 - 연합뉴스
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 영화 '서울의 밤' 관람 온 김민석 대표
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rdFdLRWh2ZUJOYkt6VUR2VXdLbEk1SzF0QUI4ZnV0MlBUYVc5RGN4RkJqaF9jRy1ZMGpaemtDQmRaaVRsTXFKQVRmLXlIMnZUdXdFc2Zfakc4WXl6eXpiU9IBYEFVX3lxTE5rdFdLRWh2ZUJOYkt6VUR2VXdLbEk1SzF0QUI4ZnV0MlBUYVc5RGN4RkJqaF9jRy1ZMGpaemtDQmRaaVRsTXFKQVRmLXlIMnZUdXdFc2Zfakc4WXl6eXpiUw?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump takes down image from his social media platform that depicted him as a Jesus-like figure - ABC News - Breaking News, Latest News and Videos
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump takes down image from his social media platform that depicted him as a Jesus-like figure
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMipAFBVV95cUxNYXNiOEgwd3JrMjlEeFlzTDNqTXA3SGd4MGZuRTRBaWpuYlN5cUxCVDB0Ulh4THJTYzFjRUh0TmZLcFp5T1l1bFdCam5VZ0hIb09zVlF3dC1aWmZON3dVanlna2hydFJRVDA0SmczdlctRlVSMjcyZnMyN2ZqYndCNUZqQnR0N2lZSEJ4SFhnVjZ6dEx5emVOUDRvQzB4R2UyQ3p3ddIBqgFBVV95cUxPVHVOdk1raXZfc2JQQjJVYk9GTUxNWDMybmowbHBraDFGV2xwMzFlemdYcFdDSmdkVDVqUE83SmxYSk83MV9qZU9oQWk5cU1DNlhnZG5oQXFwX2pfem1OelhxU0UyTGZMc0h1c0tRVGxJRzVfYXpNdkx5RzBJRGlweDdvLTh0WU1HMkh3VV9qOFBuWFFkVlhGMlVGXy1GSENsWGpFRzE1SFlxQQ?oc=5)
+
+---
+
