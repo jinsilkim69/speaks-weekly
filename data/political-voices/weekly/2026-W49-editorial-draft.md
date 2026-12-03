@@ -9036,3 +9036,42 @@
 
 ---
 
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길 “친청계, ‘최민희의 강’ 건너야…승복·자숙해야” - 서울경제
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 “친청계, ‘최민희의 강’ 건너야…승복·자숙해야”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xSXVJVlZlaXVCNzZBUEJVVU9QdGI4ajFPRVBoNlVHRmlDcHp2OTQtZUlXbUpvSFo0NGhneW9UY3NZbGJ4czdMOHpJU1VtYzJleGfSAVNBVV95cUxNbXNKSy1Tam00SVlLWUYzbVZfN3V4Q2UxYUdNRGJ2VEpQOXdSZ2J3UlpUTjlXNVdUVFpVZ0lPZGZCVVh0NUk2dTVuVTA5QkxGWmtZdw?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 “체포·암살 각오하고 여의도로”…12·3의 밤 회고 - 인천일보
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 “체포·암살 각오하고 여의도로”…12·3의 밤 회고
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE1MMGJnRTBubk93Zkp5blNUNFZ3aWFXZTQ0Tk5FUDN0SFhiUjhJVUFJNGIxenUzYUphNUV3V0lha254ekcxako0REZsUWQxOEZaZmZzZ2ppMXFLeGx1NjJ2X3VLNGZic0lrc2c?oc=5)
+
+---
+
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 이기인 비대위원장 단식농성장 방문한 이준석 의원 - 데일리한국
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이기인 비대위원장 단식농성장 방문한 이준석 의원
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE5jWTJENTluVW9NQkZjRjlpSVlmT19MbFQwMXZpR2owTnF4MjNEZjlZSjBka0t0dzdHWjRnZW14OFRDelhVV3hLZTVuMzNtX2tLeGxmel9rb2RhRWxsS253bUZWSGdqT3NTRkE3WFNDVdIBc0FVX3lxTE14Smc0ajNHMWZWcE5vTUhoR2RQLVZWY0VHU3FqaHVzVjk0NFVrRzJPbDZMNXpWSUpaZWxuUEN1M01COUxEeWdXMkhzdWxVNmpoQXpBMDBTUEsxY3ZnQmxlMW1JcXg5UzJhVEVFUkNoNXNzb2s?oc=5)
+
+---
+
