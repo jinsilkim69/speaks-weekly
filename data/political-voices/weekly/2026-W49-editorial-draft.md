@@ -8919,3 +8919,42 @@
 
 ---
 
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길 “정청래 ‘최민희의 강’ 건너야···승복·자숙하는 모습 보여라” - 주간경향
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 “정청래 ‘최민희의 강’ 건너야···승복·자숙하는 모습 보여라”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtQlZIelNrVFJtVjlVSkQ5cTVfRWlOZXN1b0VUeVZFRW5YZkZiV09xUDVUQ05IeVowSUdXRlhZakxzakxodERVQVZXN25oQl9PTU1nUlVPdl9mQTlveXc?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 이 대통령, 김민석·정청래 불렀다···여 4선 의원 7일 청와대 만찬 - 주간경향
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이 대통령, 김민석·정청래 불렀다···여 4선 의원 7일 청와대 만찬
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE02dnR4VUxwaE96anhENHlLbXNZaFQySWJiWXBTWTk3YmNRSTVyNGZ0RzJ6ZTE5Ui1uNzgzVWZ2aGptbzl5NmdLejF0TURoR3JHejdBVGFiUUwzVWxaM0E?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** '계엄은 내란' 여론 줄어드는데 … 국민의힘, '한동훈 복당파'만 또 사과 - 뉴데일리
+
+- **수집일**: 2026-12-03 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '계엄은 내란' 여론 줄어드는데 … 국민의힘, '한동훈 복당파'만 또 사과
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMie0FVX3lxTE0xVjNfdkFrb0Q1VGRaaUswTzdjY2dPQVVyaTR2dEwxd3ctRFVQUnhoZjBRdGFVNEM4ZHZlYzY4bFhUbkhteEJfUjB4eDJfN3BUU0x6Wl95SllqU2hnTkVmcEZFYlRSMGJaRF9RcUs3anZGNjBTd0pkV0dZVdIBgAFBVV95cUxQVnFfQVlsalNGam5qclF0YUo3Z2dwZWFoSFl0cFFuam8tanFQVVhIT196NllPLXo2aWp4VFppOUR0aFIzalNXSFRCZXFiSjdRYnF6czdaOFY0UXphaDdwZUJ4b0Z6a2hHTXJfYzVqdDR0bUJOTTFOZWhxRndwV29wZQ?oc=5)
+
+---
+
