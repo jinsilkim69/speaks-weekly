@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T08:01:17.623Z",
+  "lastCheckedAt": "2026-12-04T08:11:16.133Z",
   "seenPostIds": {
-    "c7c68cdd4696710c2c29de703c01cd314850baf4e14c1e30c797338584705c12": {
-      "seenAt": "2026-12-02T04:51:15.330Z",
-      "title": "Trump supports Iraqi PM’s disarmament - Middle East Eye",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "e4779f70122d7f6865cc78329cc3fda39f4a3cced6e776a87d933fd8832b9569": {
       "seenAt": "2026-12-02T05:01:20.672Z",
       "title": "김민석 “반도체 추가세수에 국민 기여 존재”…연일 ‘국민배당’ 구상 언급 - 경향신문",
@@ -2505,14 +2500,24 @@
       "seenAt": "2026-12-04T08:01:19.321Z",
       "title": "송영길 \"정청래, '최민희의 강' 건너라\"…발끈한 鄭 \"입도 싸다\" - 프레시안",
       "targetName": "송영길"
+    },
+    "d97b8924b85975700b672dbe3315f061d3076677e91f8847d9e52a50ba5ae51c": {
+      "seenAt": "2026-12-04T08:11:17.524Z",
+      "title": "홍준표, 계엄 비판 이어 ‘한동훈 복당’ 힘 싣는 국힘 인사 겨냥 - 경북매일",
+      "targetName": "한동훈"
+    },
+    "e4979b7c1caa41644a329d533591ccbc98c6600ff17bd1aad8babd0090ad423f": {
+      "seenAt": "2026-12-04T08:11:18.330Z",
+      "title": "박정훈 \"한동훈 '제명 효력 정지' 가처분 시작…조용히 지켜볼 시점\" - 머니투데이",
+      "targetName": "한동훈"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "f3a9e09f5ce810629ec3460f86f801d1903feeb4e723102cc5e30c5df7e24a10",
-    "title": "송영길 \"정청래, '최민희의 강' 건너라\"…발끈한 鄭 \"입도 싸다\" - 프레시안",
+    "postId": "e4979b7c1caa41644a329d533591ccbc98c6600ff17bd1aad8babd0090ad423f",
+    "title": "박정훈 \"한동훈 '제명 효력 정지' 가처분 시작…조용히 지켜볼 시점\" - 머니투데이",
     "bot": "jongsuk_pol_bot",
-    "runId": "47293884350",
-    "sentAt": "2026-12-04T08:01:18.599Z"
+    "runId": "47295308501",
+    "sentAt": "2026-12-04T08:11:17.949Z"
   }
 }
