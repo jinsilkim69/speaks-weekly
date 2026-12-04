@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-04T13:21:13.724Z",
+  "lastCheckedAt": "2026-12-04T13:31:17.168Z",
   "seenPostIds": {
     "5b71aec245997e9b8622fcc7ff35cb9692fdab6f644812bf9b7b0d7e2b47dc85": {
       "seenAt": "2026-12-02T08:51:15.997Z",
@@ -2500,14 +2500,46 @@
       "seenAt": "2026-12-04T12:41:17.322Z",
       "title": "정청래 “노무현 전 대통령과 같은 심정···시끄럽다고 계파 갈등 덮고 갈 수 없어” - 경향신문",
       "targetName": "정청래"
+    },
+    "385b9bab95cf0d1ec9819bb05e64bcab2f7ef1d40586ade8fa8899d105d57cf9": {
+      "seenAt": "2026-12-04T13:31:18.461Z",
+      "title": "이재명 대통령 \"특검 끝났다고 진상규명 끝난 것 아니다\" | - 연합투데이",
+      "targetName": "이재명"
+    },
+    "192a3fd74151fa09d38139c8ab369fd60b713d5c4d7a33dac94231ba2d25faf0": {
+      "seenAt": "2026-12-04T13:31:19.135Z",
+      "title": "정청래, ‘김민석과 화해’ 요구에 “시끄러우니 퉁치고 덮자? 그건 안돼” - 중앙일보",
+      "targetName": "정청래"
+    },
+    "a12050a78dbdafbdc5481572095730b077affe686e3707358e305861496676f4": {
+      "seenAt": "2026-12-04T13:31:19.814Z",
+      "title": "이 대통령, 7일 만찬 중재 나서지만...정청래, 여전한 앙금 - YTN",
+      "targetName": "정청래"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "173d79ef9a781c6516e7b54536019284872413cc3972672edbf32c90f086c1f0",
+        "targetId": "song_younggil",
+        "targetName": "송영길",
+        "targetTitle": "소나무당 대표",
+        "title": "함명준 고성군수, 송영길·이인영 국회의원 만나 지역 현안 해결·국회 지원 요청 - 뉴데일리",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFBKTTV6SmZhcWN3U0hJSnNia2dXUWk0QkJxM1F4clhJaEhfMXRmbm5ZTENmaHo2WDRWM2hqVy1maDJnTlNKNjU5c1cxeEVJNUkyX181QlprSXBYN1VjQTdDcnRBWC1uZTB0b29lOWJ0VDd1UEpPdGxCelNn0gF_QVVfeXFMT0xxaGcycTczdXUta2t6czkwQWtOUndDRVB3UnltaFFsbnNkRXB3NEN3WEtuNVFIMjRsRWNkc29rLXZzdzhCSlRkblRadmxKaVJnT2xDM0hyTEpSMklNOTBxcm5henQ2NEFsX0pDVW9DNG1YdGdPZ3FfV3haWU0tSQ?oc=5\" target=\"_blank\">함명준 고성군수, 송영길·이인영 국회의원 만나 지역 현안 해결·국회 지원 요청</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴데일리</font>",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBKTTV6SmZhcWN3U0hJSnNia2dXUWk0QkJxM1F4clhJaEhfMXRmbm5ZTENmaHo2WDRWM2hqVy1maDJnTlNKNjU5c1cxeEVJNUkyX181QlprSXBYN1VjQTdDcnRBWC1uZTB0b29lOWJ0VDd1UEpPdGxCelNn0gF_QVVfeXFMT0xxaGcycTczdXUta2t6czkwQWtOUndDRVB3UnltaFFsbnNkRXB3NEN3WEtuNVFIMjRsRWNkc29rLXZzdzhCSlRkblRadmxKaVJnT2xDM0hyTEpSMklNOTBxcm5henQ2NEFsX0pDVW9DNG1YdGdPZ3FfV3haWU0tSQ?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 16:12:00 GMT",
+        "source": "뉴데일리",
+        "ageHours": 21.3
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "d66faa37ece4dd0d7a057d1287b5582579ad09272d63d2941a04621bc28db3ac",
-    "title": "정청래 “노무현 전 대통령과 같은 심정···시끄럽다고 계파 갈등 덮고 갈 수 없어” - 경향신문",
+    "postId": "a12050a78dbdafbdc5481572095730b077affe686e3707358e305861496676f4",
+    "title": "이 대통령, 7일 만찬 중재 나서지만...정청래, 여전한 앙금 - YTN",
     "bot": "jongsuk_pol_bot",
-    "runId": "47336502923",
-    "sentAt": "2026-12-04T12:41:16.970Z"
+    "runId": "47344524862",
+    "sentAt": "2026-12-04T13:31:19.469Z"
   }
 }
