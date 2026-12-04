@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T22:31:14.962Z",
+  "lastCheckedAt": "2026-12-04T22:41:14.334Z",
   "seenPostIds": {
-    "ba77d0c97d7e31442b08c438cb888080715e39b046fbbfa1bea9e10f3484d621": {
-      "seenAt": "2026-12-02T12:51:20.352Z",
-      "title": "Trump Takes Victory Lap After USAID Files Released: ‘Unbelievably Bad’ - Newsweek",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "bd85ce0764c6376c2fd3605360751273d6945198a4da5e0cdd740c2274ce152d": {
       "seenAt": "2026-12-02T13:01:16.107Z",
       "title": "\"Don't Let The Dummies Fool You,\" Trump Rips Tariff Critics After EU Lawmaker Calls New 20% Tariff \"Absurd\" - 24/7 Wall St.",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-04T22:31:16.017Z",
       "title": "한동훈, 차기 정치지도자 선호도 10% 선두…오세훈 8% - 국제뉴스",
       "targetName": "한동훈"
+    },
+    "7758d682f0e0508e96e9c3b9adf6dba92e5d02964b7037697e28e1f616487667": {
+      "seenAt": "2026-12-04T22:41:15.422Z",
+      "title": "李 “김민석의 ‘미친’ 예측과 경고, 계엄 대비 효과 분명했다” - 아시아투데이",
+      "targetName": "김민석"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "301b1fa2aba92465975288e157cb2d3fcf2bcc7c5b61b95459c63b6265ef523e",
-    "title": "한동훈, 차기 정치지도자 선호도 10% 선두…오세훈 8% - 국제뉴스",
+    "postId": "7758d682f0e0508e96e9c3b9adf6dba92e5d02964b7037697e28e1f616487667",
+    "title": "李 “김민석의 ‘미친’ 예측과 경고, 계엄 대비 효과 분명했다” - 아시아투데이",
     "bot": "jongsuk_pol_bot",
-    "runId": "47438831262",
-    "sentAt": "2026-12-04T22:31:15.521Z"
+    "runId": "47440317596",
+    "sentAt": "2026-12-04T22:41:14.890Z"
   }
 }
