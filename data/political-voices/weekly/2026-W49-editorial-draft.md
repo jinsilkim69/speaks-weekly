@@ -13963,3 +13963,16 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 李대통령, 김민석 콕 찝어 띄우기…"계엄 경고 예측 효과 분명했다" - 데일리안
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 李대통령, 김민석 콕 찝어 띄우기…"계엄 경고 예측 효과 분명했다"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMilwJBVV95cUxPZ09UZnljOWxOZUZrRG0wU19sZEFUb1g3VVN1ZWcxR3I1VzdiVzhWdG1paGpnWnc5VzlTU1VJdy1ad1NWa2VmNWcwb1M2NjlKUFduZTVzN3lrT2tUcm5SRGRPZF9aQlZmelVrSTVnbktpbkp5Vi1UYnhrd3JmWUg5d2tJQldXUHAtczZGQjhLOG1kTFZTRWw3ckZYeEZSczNMV0pROXlBTmZ3R3J4WGRERXhCVjR3UVBDZWxGWkVTeTRuN0xEMGRLUFJ4YXZCN2lnendjejRsam1GZlFNcnlYdFNuM01yVWtwMkxIZnZFOUNmMGEtenNQSmFKc21tU3lqMUlZdC1PX0FoZXdTN2I0TkVRLXNnZjQ?oc=5)
+
+---
+

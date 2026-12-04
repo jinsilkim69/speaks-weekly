@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T22:51:18.541Z",
+  "lastCheckedAt": "2026-12-04T23:01:15.038Z",
   "seenPostIds": {
-    "8788f78b8596aaa932d7a3227c5ed5f2186bf17403f22ed835f1d273b6ac1b48": {
-      "seenAt": "2026-12-02T13:01:16.759Z",
-      "title": "Trump defends tariffs, says ‘mere mention’ helped settle five wars - Free Press Kashmir",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "276c84ad52c198341a0846cb2c6359e6e06d31c28d39f4009e8825c65f3ac655": {
       "seenAt": "2026-12-02T13:21:20.861Z",
       "title": "김민석 \"역대급 세수, 국민 기여 분명 있다…K-보너스 고민해볼만 해\" - 머니투데이",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-04T22:51:19.987Z",
       "title": "이재명 대통령 '내란' 직접 겨냥.. 특검 후속 수사 고삐 > 뉴스 - 지데일리",
       "targetName": "이재명"
+    },
+    "caa39d5e21f248730efd07a282491f3161a65d26269e328d803802062e52ba5c": {
+      "seenAt": "2026-12-04T23:01:16.157Z",
+      "title": "李대통령, 김민석 콕 찝어 띄우기…\"계엄 경고 예측 효과 분명했다\" - 데일리안",
+      "targetName": "김민석"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "ff305b9de0bd98efb9ecad539629bd05d0a4917c875dde04e367a494814f1a08",
-    "title": "이재명 대통령 '내란' 직접 겨냥.. 특검 후속 수사 고삐 > 뉴스 - 지데일리",
+    "postId": "caa39d5e21f248730efd07a282491f3161a65d26269e328d803802062e52ba5c",
+    "title": "李대통령, 김민석 콕 찝어 띄우기…\"계엄 경고 예측 효과 분명했다\" - 데일리안",
     "bot": "jongsuk_pol_bot",
-    "runId": "47441786212",
-    "sentAt": "2026-12-04T22:51:19.470Z"
+    "runId": "47443177972",
+    "sentAt": "2026-12-04T23:01:15.632Z"
   }
 }
