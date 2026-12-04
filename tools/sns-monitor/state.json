@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T03:21:16.517Z",
+  "lastCheckedAt": "2026-12-04T03:31:14.667Z",
   "seenPostIds": {
-    "747e50d9925ad66fa80ca48ac69e090102610a7d5103017414ed7bc7119f052b": {
-      "seenAt": "2026-12-02T00:01:15.940Z",
-      "title": "US President Trump hails bipartisan American Affordability and Jobs Act 2026 on Truth Social - Newsquawk",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "0a949a7bd456740f88459c2fe6b57b0a8739b2f4da896ed6ea717116a3195115": {
-      "seenAt": "2026-12-02T00:11:17.054Z",
-      "title": "“한동훈이 ‘형수님’만 했다면!” 돌아온 김건희 은밀한 전화 - 중앙일보",
-      "targetName": "한동훈"
-    },
-    "ecd1c89756ce728558591b596d085a9f61c73c16ccca205a8eefd26d8b9f0666": {
-      "seenAt": "2026-12-02T00:11:17.648Z",
-      "title": "삼성전자·SK하이닉스 웃을 때 국민도 웃나.. 김민석 국민배당 제안 파장 > 뉴스 - 지데일리",
-      "targetName": "김민석"
-    },
     "b5089fc554907848a523a586d7bd81d528f49338ff2e9cebe4f7d7825fc82527": {
       "seenAt": "2026-12-02T00:11:18.290Z",
       "title": "최민희 \"가혹한 결정…김민석, 나보다 더 큰 징계 받아야\" - 연합뉴스TV",
@@ -2515,47 +2500,46 @@
       "seenAt": "2026-12-04T03:21:19.225Z",
       "title": "한동훈, ‘윤석열 사과문 대필’ 주장에 “명백한 허위…사법 대응” - 키즈맘",
       "targetName": "한동훈"
+    },
+    "7f8c758574ec1313609c6be0d24cbe0299da0d7c84a8ce89ff125ed0fa0131f6": {
+      "seenAt": "2026-12-04T03:31:16.015Z",
+      "title": "정청래 \"최민희가 2년 징계면 김민석은 20년\"…공세 재차 고삐 - 연합뉴스",
+      "targetName": "정청래"
+    },
+    "aa13c15ad7dcc922ecd7d45a840506588bb0a61a518d3fbc32178bdf8fd79ade": {
+      "seenAt": "2026-12-04T03:31:16.640Z",
+      "title": "차기 대통령 선호도…한동훈 10% 오세훈 8% 조국 6% [한국갤럽] - 중앙일보",
+      "targetName": "조국"
+    },
+    "3ac073e8d6bd9694fb294601190cbc9a68c30c5cda8741abb9252e27f45e7c4b": {
+      "seenAt": "2026-12-04T03:31:17.294Z",
+      "title": "홍준표 \"국힘 중진도 한동훈 패거리에 줄 서…망둥이들 전성시대\" - TV조선뉴스",
+      "targetName": "한동훈"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "7f8c758574ec1313609c6be0d24cbe0299da0d7c84a8ce89ff125ed0fa0131f6",
+        "id": "bf489b9e5f11de45eeabeecc9c4a41b64db44c9f24089ccce3946c19f1c2171c",
         "targetId": "jung_cheongrae",
         "targetName": "정청래",
         "targetTitle": "국회 법제사법위원장",
-        "title": "정청래 \"최민희가 2년 징계면 김민석은 20년\"…공세 재차 고삐 - 연합뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHZ2Y4SjRuWU9FOUwyMGw2MjRkYTB4R2JseEtQVUE1Szl2RHFwQXVLZm9razRncm9zM05Qb2FmTVlLSTJoajBNakZ2YmVLTU5WbF84RzFLdEJSd03SAWBBVV95cUxPbmRTWEdoUFN0YVc4OGRVdHplUE83S0xGNjhMY001cXVrLW9Zd0NwdklJX0lrUGtVSnJVWDZDVTFNaS13RWRQdE1EOURHc1dZUHN2eTVfbTBlbnkwUHlZUVY?oc=5\" target=\"_blank\">정청래 \"최민희가 2년 징계면 김민석은 20년\"…공세 재차 고삐</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHZ2Y4SjRuWU9FOUwyMGw2MjRkYTB4R2JseEtQVUE1Szl2RHFwQXVLZm9razRncm9zM05Qb2FmTVlLSTJoajBNakZ2YmVLTU5WbF84RzFLdEJSd03SAWBBVV95cUxPbmRTWEdoUFN0YVc4OGRVdHplUE83S0xGNjhMY001cXVrLW9Zd0NwdklJX0lrUGtVSnJVWDZDVTFNaS13RWRQdE1EOURHc1dZUHN2eTVfbTBlbnkwUHlZUVY?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 03:01:27 GMT",
-        "source": "연합뉴스",
-        "ageHours": 0.3
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "aa13c15ad7dcc922ecd7d45a840506588bb0a61a518d3fbc32178bdf8fd79ade",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "차기 대통령 선호도…한동훈 10% 오세훈 8% 조국 6% [한국갤럽] - 중앙일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fa1RqNmZ2OGJIdTU2b1owUl9VcEpVLXUtNXd6RnhuNGJUM0lYWTlQd29OSWdPYXRRc0lFd1NfMzJCX1pyNXlackdmb0VlVFJXWklxNDZR?oc=5\" target=\"_blank\">차기 대통령 선호도…한동훈 10% 오세훈 8% 조국 6% [한국갤럽]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중앙일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fa1RqNmZ2OGJIdTU2b1owUl9VcEpVLXUtNXd6RnhuNGJUM0lYWTlQd29OSWdPYXRRc0lFd1NfMzJCX1pyNXlackdmb0VlVFJXWklxNDZR?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 01:46:49 GMT",
-        "source": "중앙일보",
-        "ageHours": 1.6
+        "title": "송영길 \"최민희의 강 건너야\"…정청래 \"무자격자, 입도 싸고 다언이 병\" - KBC광주방송",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE5FRzhtMGhsMUo3RTVfZ2lOS05uMG55b0dRZzJyX09ucjkxNHpWYnlmYmFWdWtoTzFZQmlFWm9wczRFcGxzRmZscnlVVFI5eU5ualZONnJTd0FYYTJYUFRSQ3d0bk9rbUFIemJ3WUJBaWVkTHNKVTlKTHFPWQ?oc=5\" target=\"_blank\">송영길 \"최민희의 강 건너야\"…정청래 \"무자격자, 입도 싸고 다언이 병\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBC광주방송</font>",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5FRzhtMGhsMUo3RTVfZ2lOS05uMG55b0dRZzJyX09ucjkxNHpWYnlmYmFWdWtoTzFZQmlFWm9wczRFcGxzRmZscnlVVFI5eU5ualZONnJTd0FYYTJYUFRSQ3d0bk9rbUFIemJ3WUJBaWVkTHNKVTlKTHFPWQ?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 07:58:29 GMT",
+        "source": "KBC광주방송",
+        "ageHours": 19.5
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "3f55329cfab153accf162b03f5ceb39363ae873d4be884788b1e2dcaf4b2491c",
-    "title": "한동훈, ‘윤석열 사과문 대필’ 주장에 “명백한 허위…사법 대응” - 키즈맘",
+    "postId": "3ac073e8d6bd9694fb294601190cbc9a68c30c5cda8741abb9252e27f45e7c4b",
+    "title": "홍준표 \"국힘 중진도 한동훈 패거리에 줄 서…망둥이들 전성시대\" - TV조선뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "47258499740",
-    "sentAt": "2026-12-04T03:21:18.861Z"
+    "runId": "47259766785",
+    "sentAt": "2026-12-04T03:31:16.975Z"
   }
 }

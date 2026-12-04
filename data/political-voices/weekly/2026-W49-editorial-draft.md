@@ -12104,3 +12104,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 "최민희가 2년 징계면 김민석은 20년"…공세 재차 고삐 - 연합뉴스
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 "최민희가 2년 징계면 김민석은 20년"…공세 재차 고삐
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHZ2Y4SjRuWU9FOUwyMGw2MjRkYTB4R2JseEtQVUE1Szl2RHFwQXVLZm9razRncm9zM05Qb2FmTVlLSTJoajBNakZ2YmVLTU5WbF84RzFLdEJSd03SAWBBVV95cUxPbmRTWEdoUFN0YVc4OGRVdHplUE83S0xGNjhMY001cXVrLW9Zd0NwdklJX0lrUGtVSnJVWDZDVTFNaS13RWRQdE1EOURHc1dZUHN2eTVfbTBlbnkwUHlZUVY?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 차기 대통령 선호도…한동훈 10% 오세훈 8% 조국 6% [한국갤럽] - 중앙일보
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 차기 대통령 선호도…한동훈 10% 오세훈 8% 조국 6%
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fa1RqNmZ2OGJIdTU2b1owUl9VcEpVLXUtNXd6RnhuNGJUM0lYWTlQd29OSWdPYXRRc0lFd1NfMzJCX1pyNXlackdmb0VlVFJXWklxNDZR?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 홍준표 "국힘 중진도 한동훈 패거리에 줄 서…망둥이들 전성시대" - TV조선뉴스
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 홍준표 "국힘 중진도 한동훈 패거리에 줄 서…망둥이들 전성시대"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMif0FVX3lxTFBJangtQm52TFA1aXBZSEJraDJyWkVrRC0zdkIyOXVHSWxyT0ZNU3UwQTY5V3BvTnd1TnZSUE02WkFMTGpwZERwdFlKSmNJdElRUmVCcVNaRzRvaGg5NXc2d3JtUnAtVWhuaFE3VFhrYjdoRWlvcWtnWVl0TFJPN28?oc=5)
+
+---
+
