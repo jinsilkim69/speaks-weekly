@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T05:41:15.874Z",
+  "lastCheckedAt": "2026-12-04T05:51:14.762Z",
   "seenPostIds": {
-    "46a10bf3685d341e9191f5c0ee4b16d1a8010097d705b492bcef8e5649ec2077": {
-      "seenAt": "2026-12-02T02:11:18.474Z",
-      "title": "US House approves bipartisan energy permitting bill, sending it to Trump - Modesto Bee",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "f9fc0b85b8dd57df1d4748ccd02cad6caf7d25e6bc1ee8c179dba70ed388e32b": {
-      "seenAt": "2026-12-02T02:21:17.547Z",
-      "title": "[포토] 축사하는 한동훈 무소속 의원 - 뉴데일리",
-      "targetName": "한동훈"
-    },
-    "10e6078afbca60111ff1f112fb7f8f611706a8b7e02db47c39cb44206ddc53e1": {
-      "seenAt": "2026-12-02T02:21:18.282Z",
-      "title": "신인규 \"김민석 징계 청원은 보험사기\"…물타기 직격 - 평화나무",
-      "targetName": "김민석"
-    },
     "54edee1654613987bdf7a4e340380599d34bb992b722cf7378afe8957645f90c": {
       "seenAt": "2026-12-02T02:21:18.910Z",
       "title": "김민석 민주당 대표, K-보너스·예산 '법정시한 내 처리' - 브레이크뉴스",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-04T05:41:19.068Z",
       "title": "이 대통령 \"김민석·박선원의 계엄 예측·분석, 대응에 큰 도움\" - JTBC",
       "targetName": "김민석"
+    },
+    "402c523bd0567f4f891ba239e446efa5509ee2665028f3cfd4ca9f444a0a2226": {
+      "seenAt": "2026-12-04T05:51:15.942Z",
+      "title": "정청래 “최민희 징계 2년이면 김민석 20년”…민주당 내홍 지속 - 경기일보",
+      "targetName": "김민석"
+    },
+    "ef83de1be9cc305671a172fd8c8dee2d135d93eb7a71e889b33f1278eef55b21": {
+      "seenAt": "2026-12-04T05:51:16.594Z",
+      "title": "李대통령 \"김민석의 '미친' 예측과 경고…계엄 경고·대비 유효했다\" - 뉴스1",
+      "targetName": "김민석"
+    },
+    "eaf5a81dd5f9633266ebebee09cbd4c21ec36706f4164dce93bf04503b2f6072": {
+      "seenAt": "2026-12-04T05:51:17.295Z",
+      "title": "이준석·한동훈, 한준호 동시 저격…\"인종혐오자 사퇴\" \"허언증 안돼\" - 조세일보",
+      "targetName": "이준석"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "402c523bd0567f4f891ba239e446efa5509ee2665028f3cfd4ca9f444a0a2226",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "정청래 “최민희 징계 2년이면 김민석 20년”…민주당 내홍 지속 - 경기일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pQmtGOE14aHlNeWlxRFVlSkt3OWV3M2FnaG5sTGVvU3c5U0J1UXluZGFrM2QyY1FUeG51bV9zVGF2bGo0VHRwaDQyYndiLTItYnB0TVJKWWRLamc?oc=5\" target=\"_blank\">정청래 “최민희 징계 2년이면 김민석 20년”…민주당 내홍 지속</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">경기일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pQmtGOE14aHlNeWlxRFVlSkt3OWV3M2FnaG5sTGVvU3c5U0J1UXluZGFrM2QyY1FUeG51bV9zVGF2bGo0VHRwaDQyYndiLTItYnB0TVJKWWRLamc?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 05:26:55 GMT",
-        "source": "경기일보",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "ef83de1be9cc305671a172fd8c8dee2d135d93eb7a71e889b33f1278eef55b21",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "李대통령 \"김민석의 '미친' 예측과 경고…계엄 경고·대비 유효했다\" - 뉴스1",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIVy04cldXQWd1VFN3Nl9EMXpCYTJyY1lqMFd1M3ZlQ09tWS1yQkVOdk9IU29IZ2hOajVNdGhTZzBhXzJTLVhrUk1RZ19tSDE3dUdKRFBnNXRjRm8?oc=5\" target=\"_blank\">李대통령 \"김민석의 '미친' 예측과 경고…계엄 경고·대비 유효했다\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스1</font>",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIVy04cldXQWd1VFN3Nl9EMXpCYTJyY1lqMFd1M3ZlQ09tWS1yQkVOdk9IU29IZ2hOajVNdGhTZzBhXzJTLVhrUk1RZ19tSDE3dUdKRFBnNXRjRm8?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 05:23:25 GMT",
-        "source": "뉴스1",
-        "ageHours": 0.3
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "eaf5a81dd5f9633266ebebee09cbd4c21ec36706f4164dce93bf04503b2f6072",
-        "targetId": "lee_junseok",
-        "targetName": "이준석",
-        "targetTitle": "개혁신당 의원",
-        "title": "이준석·한동훈, 한준호 동시 저격…\"인종혐오자 사퇴\" \"허언증 안돼\" - 조세일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE92aDRMOU44a1E2MjlpbkJaWGtqbnVjZGY3V0x1bnVzX2EwWERLc0tzMFVYdHpmUlVaS3BUalVxYWJ6UGVUOExUNzNEM1o5ZEVQeGVEeG96Q1NHU1lKdkhIcWFtUkJPTk13WGxOMVN5czRaRXQ4?oc=5\" target=\"_blank\">이준석·한동훈, 한준호 동시 저격…\"인종혐오자 사퇴\" \"허언증 안돼\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">조세일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92aDRMOU44a1E2MjlpbkJaWGtqbnVjZGY3V0x1bnVzX2EwWERLc0tzMFVYdHpmUlVaS3BUalVxYWJ6UGVUOExUNzNEM1o5ZEVQeGVEeG96Q1NHU1lKdkhIcWFtUkJPTk13WGxOMVN5czRaRXQ4?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 05:31:40 GMT",
-        "source": "조세일보",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "8e7d2d418c0538c7d60ee921c505363afb683ff0967e489400a317b01da48d0c",
@@ -2581,13 +2533,29 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "98b2d01018fadd9c448c97c5804a9845f7f753b2de9255995e7b59b66981de33",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "이 대통령 “김민석의 ’미친’ 계엄 예측…국민이 위기 이겨내“ - 연합뉴스TV",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKbjV3RG1zaW8yS0hKQTN0cjR4ZjUxUURVZHB0VXRWeGthQ2FWNTJyZFk0VDVzQUdOUmVacDZuRmxiQnNLZGJmaTRabUVUNFpqRkJGRVU3Z0dPT2VqblFMVTMycTF5bjA?oc=5\" target=\"_blank\">이 대통령 “김민석의 ’미친’ 계엄 예측…국민이 위기 이겨내“</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스TV</font>",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKbjV3RG1zaW8yS0hKQTN0cjR4ZjUxUURVZHB0VXRWeGthQ2FWNTJyZFk0VDVzQUdOUmVacDZuRmxiQnNLZGJmaTRabUVUNFpqRkJGRVU3Z0dPT2VqblFMVTMycTF5bjA?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 05:34:00 GMT",
+        "source": "연합뉴스TV",
+        "ageHours": 0.3
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "1fe41697289ffab5abb1cdaf18830a60c06b3195f2c78bf94f5fc5600e1aa9b8",
-    "title": "이 대통령 \"김민석·박선원의 계엄 예측·분석, 대응에 큰 도움\" - JTBC",
+    "postId": "eaf5a81dd5f9633266ebebee09cbd4c21ec36706f4164dce93bf04503b2f6072",
+    "title": "이준석·한동훈, 한준호 동시 저격…\"인종혐오자 사퇴\" \"허언증 안돼\" - 조세일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47275665996",
-    "sentAt": "2026-12-04T05:41:18.700Z"
+    "runId": "47276877037",
+    "sentAt": "2026-12-04T05:51:16.937Z"
   }
 }
