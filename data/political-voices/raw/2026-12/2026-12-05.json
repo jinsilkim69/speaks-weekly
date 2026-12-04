@@ -524,5 +524,30 @@
       ],
       "impact": "추가 출처 및 맥락 확인 필요"
     }
+  },
+  {
+    "id": "c48dc40efca373f27b63039f1b59e9e75754e152aa087b806bc3ac4b25b3dac1",
+    "targetId": "donald_trump",
+    "targetName": "도널드 트럼프 (Donald Trump)",
+    "targetTitle": "미국 대통령",
+    "title": "ICE Likes a Post and Accidentally Gives Away Trump’s Latest Scheme - The New Republic",
+    "desc": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQTGpheDdpMkdDUHZOb1lOZjhDemxOLUJoLXRoYVZNV0pEWEhkWHhKNEpWT3lDa0h0aGt0RVhHcWZGY2JkMHBwUlY0cnI2Vk41QkNnZHhBSmpLVHk1aUd6Z3RfVkRiRlJWU2U1OVRCX0FReUFNOXByVlJiU3h2elBremdqQ3N0eTlKRTBuQkJRTEdPRFU?oc=5\" target=\"_blank\">ICE Likes a Post and Accidentally Gives Away Trump’s Latest Scheme</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New Republic</font>",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTGpheDdpMkdDUHZOb1lOZjhDemxOLUJoLXRoYVZNV0pEWEhkWHhKNEpWT3lDa0h0aGt0RVhHcWZGY2JkMHBwUlY0cnI2Vk41QkNnZHhBSmpLVHk1aUd6Z3RfVkRiRlJWU2U1OVRCX0FReUFNOXByVlJiU3h2elBremdqQ3N0eTlKRTBuQkJRTEdPRFU?oc=5",
+    "pubDate": "Fri, 04 Dec 2026 20:09:31 GMT",
+    "source": "The New Republic",
+    "ageHours": 0.7,
+    "analysis": {
+      "summaryPoints": [
+        "📰 [검색 후보] ICE Likes a Post and Accidentally Gives Away Trump’s Latest Scheme",
+        "🔎 발언 원문·작성일과 당시 직함 확인 필요",
+        "⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음"
+      ],
+      "keywords": [
+        "도널드 트럼프 (Donald Trump)",
+        "정치속보",
+        "SNS발언"
+      ],
+      "impact": "추가 출처 및 맥락 확인 필요"
+    }
   }
 ]

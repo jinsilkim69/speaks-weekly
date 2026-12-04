@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T20:41:16.304Z",
+  "lastCheckedAt": "2026-12-04T20:51:16.771Z",
   "seenPostIds": {
-    "68beeb756f51ee5fe66a6a2a0c99200ccd990d1aa6876bb7d24eeb78c1263e8f": {
-      "seenAt": "2026-12-02T11:01:20.082Z",
-      "title": "Trump doubles down on Reflecting Pool vandalism claims without providing evidence - ABC News - Breaking News, Latest News and Videos",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "346736732320d83b155c6f1545307eb7dbf7f521ff8171c2f705208c5a9d5fbc": {
       "seenAt": "2026-12-02T11:11:16.486Z",
       "title": "\"민주당 국민의힘처럼 변했다\"...유시민, 이재명 정부 향해 쏟아낸 비판 [자막뉴스] - YTN",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-04T20:41:17.540Z",
       "title": "한동훈 제명 놓고 벌어진 진실게임 - 굿모닝충청",
       "targetName": "한동훈"
+    },
+    "c48dc40efca373f27b63039f1b59e9e75754e152aa087b806bc3ac4b25b3dac1": {
+      "seenAt": "2026-12-04T20:51:18.044Z",
+      "title": "ICE Likes a Post and Accidentally Gives Away Trump’s Latest Scheme - The New Republic",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "da05743adf37c3d0380f2f00babad1174694923b171a376795efbc33ca03c216",
-    "title": "한동훈 제명 놓고 벌어진 진실게임 - 굿모닝충청",
+    "postId": "c48dc40efca373f27b63039f1b59e9e75754e152aa087b806bc3ac4b25b3dac1",
+    "title": "ICE Likes a Post and Accidentally Gives Away Trump’s Latest Scheme - The New Republic",
     "bot": "jongsuk_pol_bot",
-    "runId": "47421062569",
-    "sentAt": "2026-12-04T20:41:16.972Z"
+    "runId": "47422735546",
+    "sentAt": "2026-12-04T20:51:17.430Z"
   }
 }
