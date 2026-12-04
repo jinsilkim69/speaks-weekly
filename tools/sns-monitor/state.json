@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T16:31:21.804Z",
+  "lastCheckedAt": "2026-12-04T16:41:21.048Z",
   "seenPostIds": {
-    "bdcb581e440fbda860de34ba902401a5b34a44777cf866ba35ba3c9767a33b24": {
-      "seenAt": "2026-12-02T09:41:25.664Z",
-      "title": "Manic Trump, 80, Explodes at ‘Dummies’ in Bonkers Late-Night Truth Social Tariff Tirade - The Daily Beast",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "30764f7c566e3432a63cbf21aab9f3f56bc6fd3039f0a433ec0c644d7c758c17": {
       "seenAt": "2026-12-02T09:51:19.171Z",
       "title": "이준석, 이재명의 '권력의 광인 행태' 글에 \"왜 자꾸 자기소개 하나?\" - 사이렌스",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-04T16:31:23.736Z",
       "title": "“최민희 강 건너야” 송영길에 정청래 “거 참 말 많으시다” - 문화일보",
       "targetName": "송영길"
+    },
+    "582ce87c0828adc91237212330c385afd584a31365df07ac8529bfdb22b87023": {
+      "seenAt": "2026-12-04T16:41:22.750Z",
+      "title": "“최민희 강 건너야” 송영길에 정청래 “거 참 말 많으시다” - 문화일보",
+      "targetName": "정청래"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "8487b9315caf0dee40cb58bf18e5cee7c7e0f5d1d1ab4cbee2b0b2c91bc40638",
+    "postId": "582ce87c0828adc91237212330c385afd584a31365df07ac8529bfdb22b87023",
     "title": "“최민희 강 건너야” 송영길에 정청래 “거 참 말 많으시다” - 문화일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47376816045",
-    "sentAt": "2026-12-04T16:31:22.983Z"
+    "runId": "47378691661",
+    "sentAt": "2026-12-04T16:41:21.990Z"
   }
 }
