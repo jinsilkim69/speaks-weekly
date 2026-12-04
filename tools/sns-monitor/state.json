@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-04T17:21:14.995Z",
+  "lastCheckedAt": "2026-12-04T17:31:18.446Z",
   "seenPostIds": {
     "6ae3baf2b6e18be7b0711bea6101dbdf57bd6ea5faad8246391f4023c0907e4b": {
       "seenAt": "2026-12-02T10:11:17.185Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-04T17:11:17.917Z",
       "title": "[KBS 열린토론] “한동훈, 이준석, 조국…누가 먼저 돌아갈까?” - KBS 뉴스",
       "targetName": "한동훈"
+    },
+    "fb58dd598dcc14ecb80685dd64ebb78fa835c662bb29866bf4e0ce84ac14770b": {
+      "seenAt": "2026-12-04T17:31:19.902Z",
+      "title": "조국 지지 이호철 징계 안 한 與…\"전략공천이 진영 분열 야기\" 수긍 - 뉴스1",
+      "targetName": "조국"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "056e7ba2ad9ee19d06de1c81bf6ab8ac7aef61e59a67eb4a2f32d39afd7d46d9",
-    "title": "[KBS 열린토론] “한동훈, 이준석, 조국…누가 먼저 돌아갈까?” - KBS 뉴스",
+    "postId": "fb58dd598dcc14ecb80685dd64ebb78fa835c662bb29866bf4e0ce84ac14770b",
+    "title": "조국 지지 이호철 징계 안 한 與…\"전략공천이 진영 분열 야기\" 수긍 - 뉴스1",
     "bot": "jongsuk_pol_bot",
-    "runId": "47384188712",
-    "sentAt": "2026-12-04T17:11:17.281Z"
+    "runId": "47387830545",
+    "sentAt": "2026-12-04T17:31:19.203Z"
   }
 }
