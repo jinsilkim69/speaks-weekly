@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T23:21:13.805Z",
+  "lastCheckedAt": "2026-12-04T23:31:15.556Z",
   "seenPostIds": {
-    "918e40b26b4f74bb53f72ad88cbfbae9d36016b76beba18db9367e0a7b6b4ae8": {
-      "seenAt": "2026-12-02T13:21:21.519Z",
-      "title": "정청래 “내란의 밤 동지들 똘똘 뭉쳐야···어떻게 잡은 정권인데 멈출 수 없어” - 주간경향",
-      "targetName": "정청래"
-    },
-    "abafa371d573e507cca45fbb5a98f13644a5747b6447a317afb7d7ad22ce17e0": {
-      "seenAt": "2026-12-02T13:21:22.191Z",
-      "title": "조국혁신당, 여야 ‘밀실 예산 합의’ 규탄…2027년도 예산안 기권 - 매일일보",
-      "targetName": "조국"
-    },
     "a3c2cd52923ed5286e8db04675308de70307fed8f366874b6c142a3f96fee002": {
       "seenAt": "2026-12-02T13:41:16.440Z",
       "title": "Trump praises permitting reform passage: ‘Investment will pour in’ - The Hill",
@@ -2510,14 +2500,19 @@
       "seenAt": "2026-12-04T23:21:15.584Z",
       "title": "한동훈 가족 당원게시판 사건, 어느 쪽 말이 맞을까 - 주간경향",
       "targetName": "한동훈"
+    },
+    "cd040195b0f32af5267213a04ef7fc964243adb0b033c452322315fd11861e87": {
+      "seenAt": "2026-12-04T23:31:16.776Z",
+      "title": "‘조국 지지’ 이호철 징계 안 한 민주 윤리위 “김용남, 당 정체성 부합 의구심” - 주간경향",
+      "targetName": "조국"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "e14f141e4a1db2fdb1433f9853f617473aaf609be6df5e0d7f521ee49df29ad3",
-    "title": "한동훈 가족 당원게시판 사건, 어느 쪽 말이 맞을까 - 주간경향",
+    "postId": "cd040195b0f32af5267213a04ef7fc964243adb0b033c452322315fd11861e87",
+    "title": "‘조국 지지’ 이호철 징계 안 한 민주 윤리위 “김용남, 당 정체성 부합 의구심” - 주간경향",
     "bot": "jongsuk_pol_bot",
-    "runId": "47446005757",
-    "sentAt": "2026-12-04T23:21:15.266Z"
+    "runId": "47447353905",
+    "sentAt": "2026-12-04T23:31:16.215Z"
   }
 }
