@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T06:51:24.073Z",
+  "lastCheckedAt": "2026-12-04T07:01:22.016Z",
   "seenPostIds": {
-    "5d605549bf5b004ce9486dc2679b6b84806df9f08f6ff5e00da463d58d79b64a": {
-      "seenAt": "2026-12-02T03:41:16.401Z",
-      "title": "[남도초대석] 천하람은 왜 다시 순천인가 - 남도방송",
-      "targetName": "천하람"
-    },
-    "9f50bef3f6a776ebe2f25dc9da3e1a1260c3d2855d066dd2baa50a201603b505": {
-      "seenAt": "2026-12-02T03:51:16.006Z",
-      "title": "\"조국혁신당 뽑혔다고 자기 당 의원들 징계하는 민주당, 국힘같아\" - 뉴스1",
-      "targetName": "조국"
-    },
-    "e1d294476631ef80ffa20b30a23cf03bda7f0d50d83eb8a72e28d16cec6c7927": {
-      "seenAt": "2026-12-02T03:51:16.638Z",
-      "title": "조국혁신당 \"협치가 해당행위냐\"…민주당 남구의원 9명 징계 철회 촉구 - 노컷뉴스",
-      "targetName": "조국"
-    },
     "075b5418d24fa0165df4f2e253f098d41cbee54c8563948c6545731e4fad1b36": {
       "seenAt": "2026-12-02T04:01:15.914Z",
       "title": "유시민 \"이재명, 윤석열 닮아가\"…李도 SNS로 응수? - 폴리스TV",
@@ -2515,63 +2500,29 @@
       "seenAt": "2026-12-04T06:51:27.453Z",
       "title": "‘팔로워 106만’ 조국 트위터, 돌연 사라졌다 복구 - JTBC",
       "targetName": "조국"
+    },
+    "bd21b1b2251a3853efb8964a819c926642bb598c9b186065db2992cc52d74709": {
+      "seenAt": "2026-12-04T07:01:23.441Z",
+      "title": "차기 정치지도자 선호도…한동훈 10%·오세훈 8%·조국 6%·김민석 4% - KBC광주방송",
+      "targetName": "조국"
+    },
+    "1266c89f6ed46dc97fee15917bd4b33042e19e56abbc20477f1975de1bae4b60": {
+      "seenAt": "2026-12-04T07:01:24.090Z",
+      "title": "이재명 대통령 무역의 날 기념식 참석…수출 1조 달러 달성에 \"빛나는 성취\" - 연합뉴스",
+      "targetName": "이재명"
+    },
+    "40806c7de93b5643b70d3e05af2552feb5f177d8357cc7b8141f3b6eb7ac39dc": {
+      "seenAt": "2026-12-04T07:01:24.712Z",
+      "title": "차기 정치지도자 선호도…한동훈 10%·오세훈 8%·조국 6% [한국갤럽] - 서울경제",
+      "targetName": "조국"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "bd21b1b2251a3853efb8964a819c926642bb598c9b186065db2992cc52d74709",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "차기 정치지도자 선호도…한동훈 10%·오세훈 8%·조국 6%·김민석 4% - KBC광주방송",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oZmlRa2g4eHN5RHp6ZHZfeGNfZGhqZFVWYTl3Qkw2N3J3LXlTcXFPdGh1NWM3bnlqeENtRmV3VTUyR0JianNTeENqZlhVcGJqZXVWVmJVVVNDYzhGTS1wbw?oc=5\" target=\"_blank\">차기 정치지도자 선호도…한동훈 10%·오세훈 8%·조국 6%·김민석 4%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBC광주방송</font>",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oZmlRa2g4eHN5RHp6ZHZfeGNfZGhqZFVWYTl3Qkw2N3J3LXlTcXFPdGh1NWM3bnlqeENtRmV3VTUyR0JianNTeENqZlhVcGJqZXVWVmJVVVNDYzhGTS1wbw?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 04:55:34 GMT",
-        "source": "KBC광주방송",
-        "ageHours": 1.8
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "1266c89f6ed46dc97fee15917bd4b33042e19e56abbc20477f1975de1bae4b60",
-        "targetId": "lee_jaemyung",
-        "targetName": "이재명",
-        "targetTitle": "대통령",
-        "title": "이재명 대통령 무역의 날 기념식 참석…수출 1조 달러 달성에 \"빛나는 성취\" - 연합뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YNTZkbzdsMVNqVU90SXkyYjhZVVZWaERaZ1Rnd3Q1MzcyWjNJZVpRbDB3b3VscS1RYWtPSHU5TXJBdGJvWEx6S3RyX3RlWWEtaF9NZ05zMG02SjQ?oc=5\" target=\"_blank\">이재명 대통령 무역의 날 기념식 참석…수출 1조 달러 달성에 \"빛나는 성취\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YNTZkbzdsMVNqVU90SXkyYjhZVVZWaERaZ1Rnd3Q1MzcyWjNJZVpRbDB3b3VscS1RYWtPSHU5TXJBdGJvWEx6S3RyX3RlWWEtaF9NZ05zMG02SjQ?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 02:02:55 GMT",
-        "source": "연합뉴스",
-        "ageHours": 4.8
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "40806c7de93b5643b70d3e05af2552feb5f177d8357cc7b8141f3b6eb7ac39dc",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "차기 정치지도자 선호도…한동훈 10%·오세훈 8%·조국 6% [한국갤럽] - 서울경제",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jVFpweTE1b183dGFNa3Z2NHluUkVoUmV3SEdYYS1KWVVuOUhUV0hmNXJpV0R2bjgtQkU1SC1aUE52aWwtc1NsbnQtRUZkTFFYa3fSAVNBVV95cUxNcWpEWnJ6Q29TZ3N0cmxadmJQVzhkMzFBeExPNFVOendEMndxX2tKVi01RlFaUkNIYTQyd3duSFFlZ0NPTkZhckE2MHB0emdZNDI4QQ?oc=5\" target=\"_blank\">차기 정치지도자 선호도…한동훈 10%·오세훈 8%·조국 6% [한국갤럽]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">서울경제</font>",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jVFpweTE1b183dGFNa3Z2NHluUkVoUmV3SEdYYS1KWVVuOUhUV0hmNXJpV0R2bjgtQkU1SC1aUE52aWwtc1NsbnQtRUZkTFFYa3fSAVNBVV95cUxNcWpEWnJ6Q29TZ3N0cmxadmJQVzhkMzFBeExPNFVOendEMndxX2tKVi01RlFaUkNIYTQyd3duSFFlZ0NPTkZhckE2MHB0emdZNDI4QQ?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 06:00:38 GMT",
-        "source": "서울경제",
-        "ageHours": 0.8
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "ec4edae09d0cbfa29f5088cbb1b56ac0d9e3d63827f88eea2e907c7cdfb05150",
-    "title": "‘팔로워 106만’ 조국 트위터, 돌연 사라졌다 복구 - JTBC",
+    "postId": "40806c7de93b5643b70d3e05af2552feb5f177d8357cc7b8141f3b6eb7ac39dc",
+    "title": "차기 정치지도자 선호도…한동훈 10%·오세훈 8%·조국 6% [한국갤럽] - 서울경제",
     "bot": "jongsuk_pol_bot",
-    "runId": "47284535261",
-    "sentAt": "2026-12-04T06:51:27.052Z"
+    "runId": "47285815544",
+    "sentAt": "2026-12-04T07:01:24.414Z"
   }
 }

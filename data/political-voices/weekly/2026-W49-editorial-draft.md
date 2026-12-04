@@ -12663,3 +12663,42 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 차기 정치지도자 선호도…한동훈 10%·오세훈 8%·조국 6%·김민석 4% - KBC광주방송
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 차기 정치지도자 선호도…한동훈 10%·오세훈 8%·조국 6%·김민석 4%
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oZmlRa2g4eHN5RHp6ZHZfeGNfZGhqZFVWYTl3Qkw2N3J3LXlTcXFPdGh1NWM3bnlqeENtRmV3VTUyR0JianNTeENqZlhVcGJqZXVWVmJVVVNDYzhGTS1wbw?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 무역의 날 기념식 참석…수출 1조 달러 달성에 "빛나는 성취" - 연합뉴스
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 무역의 날 기념식 참석…수출 1조 달러 달성에 "빛나는 성취"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YNTZkbzdsMVNqVU90SXkyYjhZVVZWaERaZ1Rnd3Q1MzcyWjNJZVpRbDB3b3VscS1RYWtPSHU5TXJBdGJvWEx6S3RyX3RlWWEtaF9NZ05zMG02SjQ?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 차기 정치지도자 선호도…한동훈 10%·오세훈 8%·조국 6% [한국갤럽] - 서울경제
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 차기 정치지도자 선호도…한동훈 10%·오세훈 8%·조국 6%
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jVFpweTE1b183dGFNa3Z2NHluUkVoUmV3SEdYYS1KWVVuOUhUV0hmNXJpV0R2bjgtQkU1SC1aUE52aWwtc1NsbnQtRUZkTFFYa3fSAVNBVV95cUxNcWpEWnJ6Q29TZ3N0cmxadmJQVzhkMzFBeExPNFVOendEMndxX2tKVi01RlFaUkNIYTQyd3duSFFlZ0NPTkZhckE2MHB0emdZNDI4QQ?oc=5)
+
+---
+
