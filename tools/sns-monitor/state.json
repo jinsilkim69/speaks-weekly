@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T15:01:35.601Z",
+  "lastCheckedAt": "2026-12-04T15:11:14.820Z",
   "seenPostIds": {
-    "e8f492d291c4b512761cc0b65491497c18556b17635331d185be98f5d3d6ed94": {
-      "seenAt": "2026-12-02T09:11:21.011Z",
-      "title": "‘분노의 포도’는 김민석의 ‘국민배당’을 지지한다 - 뉴스투데이",
-      "targetName": "김민석"
-    },
-    "1612945147938f83fe4dc11416081289a3b2133896e55968bcd6113ade4d6c1d": {
-      "seenAt": "2026-12-02T09:11:21.705Z",
-      "title": "\"민주당 국민의힘처럼 변했다\"...유시민, 이재명 정부 향해 쏟아낸 비판 [자막뉴스] - YTN",
-      "targetName": "이재명"
-    },
     "d47758e6dba3e42b844ca54f0801037b322da73148354793aa453a56a4c0fb33": {
       "seenAt": "2026-12-02T09:21:21.743Z",
       "title": "한동훈, 결국 제명효력정지 가처분... \"절차, 내용 모두 잘못\" - OhmyNews",
@@ -2510,14 +2500,24 @@
       "seenAt": "2026-12-04T15:01:37.498Z",
       "title": "이 대통령 \"윤계엄 확신 김민석 '미친' 예측, 국민에 대비 효과\" - YTN",
       "targetName": "김민석"
+    },
+    "7d726a16030cfa7043d2757fdcc3ac647ccbb3e14a4d03fec8afc652dbec7791": {
+      "seenAt": "2026-12-04T15:11:15.875Z",
+      "title": "이 대통령 \"김민석의 '미친' 예측\" 재조명… 曺 탄핵 앞두고 힘 싣기? - 한국일보",
+      "targetName": "김민석"
+    },
+    "1dc148cbed17721c7d92d2d7b75da68fae8835c6601839d1cc0c064f139f4e26": {
+      "seenAt": "2026-12-04T15:11:16.687Z",
+      "title": "Collapsing Trump Media living up to name - A.V. Club",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "9f9d09fc21daaf011b5aa3187d58a2f1e541623df81d8366f7854c2e57eaab4c",
-    "title": "이 대통령 \"윤계엄 확신 김민석 '미친' 예측, 국민에 대비 효과\" - YTN",
+    "postId": "1dc148cbed17721c7d92d2d7b75da68fae8835c6601839d1cc0c064f139f4e26",
+    "title": "Collapsing Trump Media living up to name - A.V. Club",
     "bot": "jongsuk_pol_bot",
-    "runId": "47360102359",
-    "sentAt": "2026-12-04T15:01:37.155Z"
+    "runId": "47361963315",
+    "sentAt": "2026-12-04T15:11:16.344Z"
   }
 }
