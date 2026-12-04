@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T03:01:17.631Z",
+  "lastCheckedAt": "2026-12-04T03:11:15.909Z",
   "seenPostIds": {
-    "b4254d369733edc70e44197269e8b92c7a2b180274afd983f08afa6ee97f616b": {
-      "seenAt": "2026-12-01T23:31:16.061Z",
-      "title": "[정가표정]-한동훈 의원 법적 대응...당 지도부는 '무시' 분위기 - 부산경남대표방송 KNN 뉴스",
-      "targetName": "한동훈"
-    },
-    "64a965a7a9edab32527c99d7563136a29c8576eec344629dab3e4d6c51c54c2b": {
-      "seenAt": "2026-12-01T23:31:16.677Z",
-      "title": "[지역현안] 송영길, 중고차 수출진흥법 연내 통과 총력 … 수출단지 이전 힘 싣는다 - 인천뉴스",
-      "targetName": "송영길"
-    },
-    "8e808c6f1823c4eed5ebd7cc03a4e6d5f58ac3fd843dff5425a37f672deb2038": {
-      "seenAt": "2026-12-01T23:31:17.265Z",
-      "title": "President Trump says DC golf course flooded by ‘Act of God’ as redevelopment dispute rages - Christian Post",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "8b1f61aada3cb5b4bd651d5b4b8d027102a7dec680f7226177266dee860a1f8c": {
       "seenAt": "2026-12-01T23:41:16.277Z",
       "title": "김재욱 \"김민석은 사마의, 한동훈은 손책…조국, 장동혁은?\"[한판승부] - 노컷뉴스",
@@ -2515,14 +2500,62 @@
       "seenAt": "2026-12-04T03:01:20.760Z",
       "title": "송영길 \"최민희의 강 건너야\"…정청래 \"무자격자, 입도 싸고 다언이 병\" - KBC광주방송",
       "targetName": "송영길"
+    },
+    "0616559c9dd160da3b0496fb089f1f72ae3f87fc4ad23ba5288c714b6f41d5c9": {
+      "seenAt": "2026-12-04T03:11:17.212Z",
+      "title": "김민석 “정년 연장 논의에 청년 세심한 배려 필요” - 경향신문",
+      "targetName": "김민석"
+    },
+    "12f61fbda1b99b20ca675445549af2a02208b605c4eefabf0bb29ce2b8da3b33": {
+      "seenAt": "2026-12-04T03:11:17.828Z",
+      "title": "한동훈 10% 오세훈 8%, 조국 6%, 김민석·장동혁 4% [한국갤럽] - 조선일보",
+      "targetName": "조국"
+    },
+    "5fd850b222c6ef9b46d71ae5047f2de5e9cca9a1d7cb58ae0cdc987a68eed4ad": {
+      "seenAt": "2026-12-04T03:11:18.553Z",
+      "title": "조국혁신당 지지층, 이 대통령 부정평가 63% - 미디어스",
+      "targetName": "조국"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "965fdd3f467ec1118bc26380548d376cd06b8de2fc8c9ab0b73182b4457a2f46",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump: Republicans should ‘feel comfortable’ to do what they want in Huang investigation - The Hill",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPN3o4RXlTUmZ1VTJQYTI3aHNULVdiUGhwVlNOQzFjSTFGTVFHZWJ2SndyOXd5UXZaUWhBSzg4TUpMdU1JbTdTcW1SRnA3cnJ3N09ETE94b2FSTVE0a2UwY0tqWFZLRGVQQXlpZ0J2RE4wRGFCTFpZYnhaU3dhWTI4MXdHalRDRTEzUWp3YTRmcmlsNy0tNHkw0gGcAUFVX3lxTE93UHlGbTIwMmNCa2lTUXVLSDItQzF5dWRyWnFTVElfMFJ3MTdzQmtScFNTSWJNZ2ZfNzBOWGlVajBuS251dXUyS0Q3UkZ2N1A1WWZDYjB5QUJPRGFaWGxQYXhBWEdqaWdVWFl4MEhEX0MwLTg0V1BiRGRLQ0luejVPaHoxaTVEeE1SZ0pwVW1wdkpHT2dJRTJzYzhxZA?oc=5\" target=\"_blank\">Trump: Republicans should ‘feel comfortable’ to do what they want in Huang investigation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Hill</font>",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN3o4RXlTUmZ1VTJQYTI3aHNULVdiUGhwVlNOQzFjSTFGTVFHZWJ2SndyOXd5UXZaUWhBSzg4TUpMdU1JbTdTcW1SRnA3cnJ3N09ETE94b2FSTVE0a2UwY0tqWFZLRGVQQXlpZ0J2RE4wRGFCTFpZYnhaU3dhWTI4MXdHalRDRTEzUWp3YTRmcmlsNy0tNHkw0gGcAUFVX3lxTE93UHlGbTIwMmNCa2lTUXVLSDItQzF5dWRyWnFTVElfMFJ3MTdzQmtScFNTSWJNZ2ZfNzBOWGlVajBuS251dXUyS0Q3UkZ2N1A1WWZDYjB5QUJPRGFaWGxQYXhBWEdqaWdVWFl4MEhEX0MwLTg0V1BiRGRLQ0luejVPaHoxaTVEeE1SZ0pwVW1wdkpHT2dJRTJzYzhxZA?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 22:38:00 GMT",
+        "source": "The Hill",
+        "ageHours": 4.6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "8c182c8c1a1c8da090afb5a037a91639694f8205f0744059d0b51017f4b623ce",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump blasts decision to remove John Wayne's name from Orange County airport - ABC7 New York",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOTDB1eW5MdjR0bVd6ZFdGMlE3eXNjZ1FRUXN0eUtqRGo0eUVGSUh6cElGbW9VMjFiS2JCdFkzdl83T05GSmY4d1BVbWN3bHpZTjJDemxRN21lRmNTbF9VR1EteGxyaWtIYlZhNUtOUGJaa2xLS1EzMDFmSWJnYWwtM2M0TzZXaWFOX2s0ZFBkN3FlSEgxSURUX2VGLVIyeTBodGdOSw?oc=5\" target=\"_blank\">Trump blasts decision to remove John Wayne's name from Orange County airport</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC7 New York</font>",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTDB1eW5MdjR0bVd6ZFdGMlE3eXNjZ1FRUXN0eUtqRGo0eUVGSUh6cElGbW9VMjFiS2JCdFkzdl83T05GSmY4d1BVbWN3bHpZTjJDemxRN21lRmNTbF9VR1EteGxyaWtIYlZhNUtOUGJaa2xLS1EzMDFmSWJnYWwtM2M0TzZXaWFOX2s0ZFBkN3FlSEgxSURUX2VGLVIyeTBodGdOSw?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 15:22:27 GMT",
+        "source": "ABC7 New York",
+        "ageHours": 11.8
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "d58cfd19dce826ac173e11dfe6d16148865ba6b063dcbaf00f12262c99aedb45",
-    "title": "송영길 \"최민희의 강 건너야\"…정청래 \"무자격자, 입도 싸고 다언이 병\" - KBC광주방송",
+    "postId": "5fd850b222c6ef9b46d71ae5047f2de5e9cca9a1d7cb58ae0cdc987a68eed4ad",
+    "title": "조국혁신당 지지층, 이 대통령 부정평가 63% - 미디어스",
     "bot": "jongsuk_pol_bot",
-    "runId": "47255961294",
-    "sentAt": "2026-12-04T03:01:20.365Z"
+    "runId": "47257237061",
+    "sentAt": "2026-12-04T03:11:18.232Z"
   }
 }

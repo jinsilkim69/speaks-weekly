@@ -12026,3 +12026,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 “정년 연장 논의에 청년 세심한 배려 필요” - 경향신문
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 “정년 연장 논의에 청년 세심한 배려 필요”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE43RnZZdlpjYmdJTFhWTUlFNFBZbmtZM1Y0SEhueXo0Wl82clVoVFlkUkdjaWViRDMydTcyNTFxeUs0SThwNWZXQTVxSVlVamNlNktMQ3JmakZwUdIBX0FVX3lxTE11dGFPb3gtMDZZYnluUEtFaEFBVXhablJXSFp3dUtiMEF0V0V3aFM0N3duM2U5cVdkUThwcUxIZTRBNWtKTGRlMFZSWjRFZEQxOWdtYzdLX0dsdTZ3WGVR?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 한동훈 10% 오세훈 8%, 조국 6%, 김민석·장동혁 4% [한국갤럽] - 조선일보
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 10% 오세훈 8%, 조국 6%, 김민석·장동혁 4%
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMikAFBVV95cUxPdkF6UnZ0LUhIVjZNVUs5Yy03SmtraklIak9iaVFKZ3JmY1pOVmExRzhqeFZGVjZRQlRPZVZ4bm9qaFNtQko3bjJkVFJURms4TldHQ0RxS1F5YjUzc0xOc3FXcGZXdW0xdnRLaXhSZnJsY3E5TXk0RTJRWGRQa1pnaXVLQkt1YUQ5eGlxa2tZajM?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당 지지층, 이 대통령 부정평가 63% - 미디어스
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당 지지층, 이 대통령 부정평가 63%
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE1oSkhBWFFpT3Bwcl81a0p0WEhBaGVwRXBzMHFzbTV2Z0NNRWg4RWdaYTVIc092ZndtVnV1T1RmWHRsWk93RWpOb3hYTU9CT0UzNy1hM25fWTZUSVFtWUZGd2tlZ3VCQ0ZXdktqY9IBcEFVX3lxTFBzRHp0cERFeDcyTDJjN2ZaQVEyZnEwZ3d3MXE3dmt6N3hnUWxhTGVtamhFeGxUZ3puRGxIY09TRmxnODNCVVRBdGJsRE9MSmlOc0pvby1XQ1Z5c0Y4M0lUQmc3TlJiLXdsYklvd29LQjA?oc=5)
+
+---
+
