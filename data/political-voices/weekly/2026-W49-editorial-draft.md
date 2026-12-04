@@ -12182,3 +12182,29 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 송영길 "'최민희의 강' 건너야"... 정청래 "거 참 말 많네" - OhmyNews
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 "'최민희의 강' 건너야"... 정청래 "거 참 말 많네"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTE1kbnR1NlJ6WFMxaUNVXzl1M05SSFdvVkFhSndNd2pxdnVyV2ljX2locGl2TW01ZmJXOWF6WFlzdFNNZXJHSlVmeHA3THl4YUJTd2RtOXdhbllyclJNTEFtUGVsWHpvbHpaM18zNUJ3MVNXLXpQV2w40gF0QVVfeXFMTmFPUzR1S01VUzFPTm1zeGhtaU54ZlRMOG54MzV4M041N2FJRldyWGwzeHVKMUF0T1VFN0g3YWpuWkluNFFHRk9MMDFpQVRHcHF4YVo0MGZDVnVYUGpvdGhCVEY5MTlad2lHdDkxcVlKR05EZjU?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** [속보] ‘차기 대권’ 한동훈 10%·오세훈 8%·조국 6%…김민석·장동혁 각각 4% - www.dt.co.kr
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] ‘차기 대권’ 한동훈 10%·오세훈 8%·조국 6%…김민석·장동혁 각각 4%
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6TnBGYnpBcGEwTk5OdlBzYWJXNGVhV1N2djczUDFjWV9RdGM4aC1nY1pHTnZPbHpSMkh6N3k0dTZOeEJKaHJtaGJaYzZnR1prSDJ6bWgzUk1TNUE?oc=5)
+
+---
+
