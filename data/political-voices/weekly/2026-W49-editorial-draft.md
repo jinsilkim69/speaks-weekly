@@ -13807,3 +13807,16 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump reacts to ‘sleazebag’ Bolton’s sentence: ‘This is what should happen’ - The Hill
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump reacts to ‘sleazebag’ Bolton’s sentence: ‘This is what should happen’
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWHNybFVsMmVNTFN6MDVMN01SZFQxMm1zTGY0bmw4UHB0Z2xhczlxNkVnUVZocHNydHRmZUVMM3l6SF96VEhXRy12dThkRWJ5RThnaTlLSi1DNEh5MXFndUk0T1NKUy1RdDNwVE9CVVhqRWZlbzlHcVNOYXRIc29WYXpfTmY3RFpfTE5mRmNnY0RpZmd2bDNVRjItTVViSnPSAaQBQVVfeXFMUFBUQlVoZzk5ZGxHQkRBeHhZVnhZNkRjcklGQnNLYmNvenFaOW9nN3FRWXFsamJQWEpWUmc4cVpmWTFEWURaZGFrZHRjaC1sTmhXZkEwdXVxWEwyeDJ5blVPU3BxWDJQQzA4djVvOW9mbTlBUnFGY2t6UHN4TnpJUEQwQklxVE1HS0ZNYkNDS01wRDlSa0NudVNpZXZvQWdZanNBMHM?oc=5)
+
+---
+

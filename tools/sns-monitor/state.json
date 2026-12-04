@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-04T20:01:16.194Z",
+  "lastCheckedAt": "2026-12-04T20:11:16.357Z",
   "seenPostIds": {
     "8434d1d884659461aa5ef94384bbb9ce3d5e0fb25bc35a15ce77ec62125ace72": {
       "seenAt": "2026-12-02T10:51:22.496Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-04T19:41:16.908Z",
       "title": "박정훈 \"한동훈 '제명 효력 정지' 가처분 시작…조용히 지켜볼 시점\" - 머니투데이",
       "targetName": "한동훈"
+    },
+    "22b94835011310984fb0392a2d6932dc0b472476467747b85e3ede413e3612e8": {
+      "seenAt": "2026-12-04T20:11:17.625Z",
+      "title": "Trump reacts to ‘sleazebag’ Bolton’s sentence: ‘This is what should happen’ - The Hill",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "c8eabba5ad17bd6fed7b52e25f3a3046ec65221e93a3ff8ba31270e8ef3ea3d2",
-    "title": "박정훈 \"한동훈 '제명 효력 정지' 가처분 시작…조용히 지켜볼 시점\" - 머니투데이",
+    "postId": "22b94835011310984fb0392a2d6932dc0b472476467747b85e3ede413e3612e8",
+    "title": "Trump reacts to ‘sleazebag’ Bolton’s sentence: ‘This is what should happen’ - The Hill",
     "bot": "jongsuk_pol_bot",
-    "runId": "47410834061",
-    "sentAt": "2026-12-04T19:41:16.332Z"
+    "runId": "47415950274",
+    "sentAt": "2026-12-04T20:11:16.946Z"
   }
 }
