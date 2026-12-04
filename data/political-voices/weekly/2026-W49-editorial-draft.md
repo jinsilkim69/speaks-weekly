@@ -13313,3 +13313,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈, 장동혁 '韓 비서실 당게 셧다운 지시'에 '익명성 보호·디도스 점검, 당에서 글삭제 안해' 반박 - 매일신문
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈, 장동혁 '韓 비서실 당게 셧다운 지시'에 '익명성 보호·디도스 점검, 당에서 글삭제 안해' 반박
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYkFVX3lxTE16UHpDZng1NHFaQmNKQTdZOHNaZmlhZkdJbDJVWEhzVlNOZ3RlUFBSTlhiMmRjbmFSb3pZU3FJenN1LVQ1VG9uc2Z1ZGJyampmYWtOc0E3M2MtS1BtWUNEZkdR?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 조갑제 "한동훈 배신자론 안 먹혀"…TK 여론조사 두고 한 말 - 이데일리
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조갑제 "한동훈 배신자론 안 먹혀"…TK 여론조사 두고 한 말
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMigAFBVV95cUxOeTFOSXhKSEtvcTBzQk15NGVwNTMzaElZQktIbk50MHpwMktPb0JqVE9fNXpDTmZaNjJHd0RrejVBT2NLYU1hX2R3dERFNjY5ei1neHl0TmtDeUdDV3JvVlVBODVwOFIwY0cxV1liWktpZjR6SXhkbWlQeE80MzNKSQ?oc=5)
+
+---
+
