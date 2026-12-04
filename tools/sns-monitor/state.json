@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-04T04:11:14.306Z",
+  "lastCheckedAt": "2026-12-04T04:21:18.546Z",
   "seenPostIds": {
     "8553fe32ef010e52abda73a7360c3d25f4cbcd560e7c17ae491198021f85684e": {
       "seenAt": "2026-12-02T00:51:24.632Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-04T04:01:18.964Z",
       "title": "[속보] ‘차기 대권’ 한동훈 10%·오세훈 8%·조국 6%…김민석·장동혁 각각 4% - www.dt.co.kr",
       "targetName": "조국"
+    },
+    "28fba4bc5024f9cbb570e37f0ff05afbf8608b06d4e9dfaf984a87f321da3385": {
+      "seenAt": "2026-12-04T04:21:20.207Z",
+      "title": "[속보] '싱가포르에 더러운 인종들 모여'…한준호 15년 전 발언에 이준석 '행안부 장관 후보자 사퇴하라' - 매일신문",
+      "targetName": "이준석"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "432d8099a5eb854fcb7ce7d7006130f6befe68b5a624ca976410c7eff5b4d74f",
-    "title": "[속보] ‘차기 대권’ 한동훈 10%·오세훈 8%·조국 6%…김민석·장동혁 각각 4% - www.dt.co.kr",
+    "postId": "28fba4bc5024f9cbb570e37f0ff05afbf8608b06d4e9dfaf984a87f321da3385",
+    "title": "[속보] '싱가포르에 더러운 인종들 모여'…한준호 15년 전 발언에 이준석 '행안부 장관 후보자 사퇴하라' - 매일신문",
     "bot": "jongsuk_pol_bot",
-    "runId": "47263381819",
-    "sentAt": "2026-12-04T04:01:18.550Z"
+    "runId": "47265910888",
+    "sentAt": "2026-12-04T04:21:19.627Z"
   }
 }
