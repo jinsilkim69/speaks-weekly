@@ -12286,3 +12286,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 친한계 '인용 200% 확신'에…박정훈 “한동훈 가처분, 조용히 지켜볼 때” - 전자신문
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 친한계 '인용 200% 확신'에…박정훈 “한동훈 가처분, 조용히 지켜볼 때”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1tTUlKbkt2OGlTSDNqOEIxZFc3X1NGV3lIdVprN1BsN0d1b3o0bDgxc003bFVha0RGZDd3Y1NMU25RWk5uN0xrSHh3SHhwdw?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 이재명 대통령, 7일 민주당 중진 13명 청와대 만찬…김민석·정청래 갈등 속 회동 - 더퍼블릭
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령, 7일 민주당 중진 13명 청와대 만찬…김민석·정청래 갈등 속 회동
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTFBVUmRVNVVrd1d2ajBjNktXSXowcnJoRVk2NkpQUnB2alQ2TXR0ckk1M0ZSY2ZRdGc0eTZqUGk0QUhYd0ZnUzVKRWJ6RjJzV1ZZOFhrUEZpd1NiTUJtNlVwMkhVSGljSkZxczNz0gFvQVVfeXFMUE1NWC14MFFzUzJlSGo5WEFnYm1oZ3k4UDFtWFZGTGlNM0M0X3dKbm84eXc1Unc2QXd1UDJ2dExEUUFQUDZQbW9WQnl6YXlZRHo5ZHlYNTVqdllDam9EU05RMGNYQm54dlhtc25fQnNB?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 차기 정치지도자 선호도…한동훈 10%·오세훈 8%·조국 6% - 아주경제
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 차기 정치지도자 선호도…한동훈 10%·오세훈 8%·조국 6%
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SbzNxUS1OOVZlWDZpckpOVGlzZ1B3ZktYRm4wMFhWQkg3QmJFbXNBYnFUblFZcjZUbGZPZWlRTlJNaklSblBjYng1RjE1Y1NTVzBHMDBSX1pnUdIBWEFVX3lxTE1hd3V3amt3d2RVUVBnSDg0VDdxSnVCUFFnQnloOFV5VnFRekNUcC14bUFhQWYyejFJX2cwOW9JOWFxb2lfRWpNbkZqU2hFX3RHdjBTNzZGWjg?oc=5)
+
+---
+
