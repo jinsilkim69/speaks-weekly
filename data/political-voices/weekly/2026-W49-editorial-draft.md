@@ -11662,3 +11662,16 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이철우 "의대 신설, 사실상 이재명 대통령 결단 덕분"…정파 넘어 공(功) 인정한 '큰 정치' - www.hidomin.com
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이철우 "의대 신설, 사실상 이재명 대통령 결단 덕분"…정파 넘어 공(功) 인정한 '큰 정치'
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE02Q0hrRTEwMTd5ZTZlbWI5LTVLajdzWE9zZTc4SGZZazR1YUlJZzZtR2lFeXdfM2RpMkVWOFEyNkc1VWZoWGRsYmx0N3ZUM0NnNmdIaVVIanF6ZTFJMUc5UjBKYTlocmQ4YUE?oc=5)
+
+---
+
