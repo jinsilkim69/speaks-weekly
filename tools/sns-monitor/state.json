@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-04T14:41:18.240Z",
+  "lastCheckedAt": "2026-12-04T14:51:15.741Z",
   "seenPostIds": {
     "03883934caf14f1a593e99c8b880ca7facc509ebf11d0597f630b4896c2f5778": {
       "seenAt": "2026-12-02T09:11:20.316Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-04T13:51:17.009Z",
       "title": "Trump has Nvidia CEO Jensen Huang’s back — for now - The Washington Post",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "055dae321c66c25eb127597012a9f92f245da0a17d389e4eecc46fcb2ac1a5f1": {
+      "seenAt": "2026-12-04T14:51:16.896Z",
+      "title": "Trump Cheers Ouster of Nobel Peace Prize Committee Chair - Time Magazine",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "a709c482ec314c5d250a6852c94db26a9351f37fd8e93a70ced04cd65947a584",
-    "title": "Trump has Nvidia CEO Jensen Huang’s back — for now - The Washington Post",
+    "postId": "055dae321c66c25eb127597012a9f92f245da0a17d389e4eecc46fcb2ac1a5f1",
+    "title": "Trump Cheers Ouster of Nobel Peace Prize Committee Chair - Time Magazine",
     "bot": "jongsuk_pol_bot",
-    "runId": "47347818943",
-    "sentAt": "2026-12-04T13:51:16.324Z"
+    "runId": "47358314855",
+    "sentAt": "2026-12-04T14:51:16.366Z"
   }
 }
