@@ -13469,3 +13469,29 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 이 대통령, 7일 만찬 중재 나서지만...정청래, 여전한 앙금 - YTN
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이 대통령, 7일 만찬 중재 나서지만...정청래, 여전한 앙금
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WdjNoZkt0YWlHRmlYVzh6RkdPR2w0X1M5N0doYkI3TTFiS2FlU0ViSjFvcGszNlVIQmluZERQX0F2VjA1WGNBTEpnUmkyVk1xcFNHQjhGWFlSMmN4WHc?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 “노무현 전 대통령과 같은 심정···시끄럽다고 계파 갈등 덮고 갈 수 없어” - 경향신문
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 “노무현 전 대통령과 같은 심정···시끄럽다고 계파 갈등 덮고 갈 수 없어”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEemdoRE9TNTNsQkxNWGJPT1BfT08wVnVMLVpuOXB2UnYwclk3RDlsWW5vc0tRVEltYWhuQ3FldFFOT0sxWTV6aVVNRnRROFNIRTBSZElPZmtBZ9IBX0FVX3lxTE85ZFF5S2hKNFBBWXJWMWNTSEFaS2VsMmZZYWRJdzVoM0xiSTBnRnZxYjE5X2ZrODVsTzlyWkdRWjl6aE5lcXBhLXNuTWhLV3ZGRUpyTEo5NmFRa3BMRGVB?oc=5)
+
+---
+
