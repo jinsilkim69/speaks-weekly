@@ -11675,3 +11675,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 홍준표 “국힘 망둥이들 전성시대···중진도 한동훈 패거리에 줄서” - 주간경향
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 홍준표 “국힘 망둥이들 전성시대···중진도 한동훈 패거리에 줄서”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE55QWVWcTFGTzVJSkpzMG1QVEpWeHp1ektBY0JlTUNoRE1uNEc2c0FJNXk0dWFFTDhaTGtvYVZESkZyRmVDbHZ3ZEF3dGJtcnYzbWwwX1pDWVE2aEFzeFE?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 홍준표 "중진도 한동훈 패거리에 줄 서… 국힘 망둥이들 전성시대 돼" - 대전일보
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 홍준표 "중진도 한동훈 패거리에 줄 서… 국힘 망둥이들 전성시대 돼"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTFA0VW1Wd0ZQaEhXTmVmSWV2MVA4emd2TlBfV2xkMXVRZHE5Vk0zUVJmWG0tWDd5MFZCcHdQcnBhWDRxVzN4SDdQYlVMbnRJN0JQeENrVEJjRnNoTkJWaVVlcy1hLUsxQVBGd3QxQXhqUQ?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 홀로서기 강수? 합당 협상용 포석? 조국혁신당 ‘총선 출마 지역 공개’ 속내 - 일요신문
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 홀로서기 강수? 합당 협상용 포석? 조국혁신당 ‘총선 출마 지역 공개’ 속내
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZkFVX3lxTE50UzlHQWJIb2h4Vl9KRVJJYS10TFhDeGhXR0h6WmZTNkFEREhzWTlVZl9ja0JEWWlkWTdNV0lLNkRudVhLVngzZzF1X1hXbEtFeGpzb0F1MV90YUJNVm92UkJLbUZHUQ?oc=5)
+
+---
+
