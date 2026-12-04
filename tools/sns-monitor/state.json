@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-04T12:01:14.462Z",
+  "lastCheckedAt": "2026-12-04T12:11:16.627Z",
   "seenPostIds": {
     "d5c59c1196fbefd06b864f56e2f16a38c1d2748c17330343717e7c124ddf0893": {
       "seenAt": "2026-12-02T08:21:17.904Z",
@@ -2500,14 +2500,29 @@
       "seenAt": "2026-12-04T11:41:20.170Z",
       "title": "정청래 “최민희가 2년이면 김민석은 20년감···송영길 천지분간 못하면 안 돼” - 주간경향",
       "targetName": "송영길"
+    },
+    "336a2e3ed39af1ccb764e1b449cedbdfea0fa1cab837fd81da958117d6514d6e": {
+      "seenAt": "2026-12-04T12:11:17.889Z",
+      "title": "李 대통령 \"김민석·박선원 계엄 예측, 신속 대응에 큰 도움\" - 데일리굿뉴스",
+      "targetName": "김민석"
+    },
+    "4c0a55721d77304d62b82fffc64b89c33b869445936c9e86d9d4a0942c48c455": {
+      "seenAt": "2026-12-04T12:11:18.597Z",
+      "title": "[비하인드 뉴스] ‘김민석 옆자리’ 좀 부담? 정청래 \"뒤가 더 좋아\" - JTBC",
+      "targetName": "정청래"
+    },
+    "2ef437f647ddada186f5ea0739a2c02feec520db6e8f91e819ea9afb7111fe45": {
+      "seenAt": "2026-12-04T12:11:19.380Z",
+      "title": "Trump’s Truth Social Posts Emphasize Policy‑Scoring Criteria, No New Announcements - Forth.News",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "feaa56d1e4cdef8695987f45644084e89eb246b4b53cfadff9b92cc1d7ef7589",
-    "title": "정청래 “최민희가 2년이면 김민석은 20년감···송영길 천지분간 못하면 안 돼” - 주간경향",
+    "postId": "2ef437f647ddada186f5ea0739a2c02feec520db6e8f91e819ea9afb7111fe45",
+    "title": "Trump’s Truth Social Posts Emphasize Policy‑Scoring Criteria, No New Announcements - Forth.News",
     "bot": "jongsuk_pol_bot",
-    "runId": "47327397282",
-    "sentAt": "2026-12-04T11:41:19.804Z"
+    "runId": "47331867875",
+    "sentAt": "2026-12-04T12:11:19.047Z"
   }
 }

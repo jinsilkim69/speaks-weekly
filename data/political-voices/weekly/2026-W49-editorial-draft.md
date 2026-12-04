@@ -13378,3 +13378,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 李 대통령 "김민석·박선원 계엄 예측, 신속 대응에 큰 도움" - 데일리굿뉴스
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 李 대통령 "김민석·박선원 계엄 예측, 신속 대응에 큰 도움"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE1xNkMtTFR3OUZjWWcyR2J4cUo2MFBIb09rX1c1cE95NDBLRXlPU2FoVXdHOFRmY1hJeHR1UUpjOUVMM0VOMmFONnc5Zm5FbERTbzcwUk42RnhHR2tjZ2VDUXVGU3BDSEdfZVJV?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** [비하인드 뉴스] ‘김민석 옆자리’ 좀 부담? 정청래 "뒤가 더 좋아" - JTBC
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] ‘김민석 옆자리’ 좀 부담? 정청래 "뒤가 더 좋아"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkMk5PTm95Y0NwME5RcWx6TGRvUFBfRE9nV0FaQlgzckhLRjZ4MHBBRGsxQjRNNl9yb2dyRXk2Z3lzNlpSUzBnV29FYmdQQnhfbnc?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump’s Truth Social Posts Emphasize Policy‑Scoring Criteria, No New Announcements - Forth.News
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump’s Truth Social Posts Emphasize Policy‑Scoring Criteria, No New Announcements
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBuYlNzZFQwaHhETFFNS0drX2xMV0RLTkk4ZUFqTEJ0YWhQWTRORkZiNFV1QzZSbE1pRGQ5TkVtQzdMTl8tLURlNndmUGhDMkU2UEZUUE5DOC1uLS14UGZqQ2RR?oc=5)
+
+---
+
