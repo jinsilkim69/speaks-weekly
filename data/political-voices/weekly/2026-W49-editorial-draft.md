@@ -11883,3 +11883,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 차기 대통령 선호도…한동훈 10% 오세훈 8% 조국 6% [한국갤럽] - 중앙일보
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 차기 대통령 선호도…한동훈 10% 오세훈 8% 조국 6%
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fa1RqNmZ2OGJIdTU2b1owUl9VcEpVLXUtNXd6RnhuNGJUM0lYWTlQd29OSWdPYXRRc0lFd1NfMzJCX1pyNXlackdmb0VlVFJXWklxNDZR?oc=5)
+
+---
+
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 이준석 “한준호, ‘세상에서 제일 더러운 인종’ 발언… 내각에 인종혐오자 있어선 안 돼” - 천지일보
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이준석 “한준호, ‘세상에서 제일 더러운 인종’ 발언… 내각에 인종혐오자 있어선 안 돼”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE1kb0o1azNaQklhQjRSaS01Z2hheHF2dTRCNG44cWdjY3JydzBRV1I2QjJfMGdrUHIwbWhTakNBelpfZzRuTEZxekx0ZWhnZzNSdGJxMUt1NDE3dWlGYXRUV2VSSFZGcU03Vmc?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Major crypto political donors lend Trump Media $450 million to help repay debt - CNBC
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Major crypto political donors lend Trump Media $450 million to help repay debt
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUDFwTmlJNHJqOFlQV29EZkJfRE9CZHRfVm53RFNERjdva2J4cTFyeW5MdWMtQUVUeVNjUGExMFpiWXUxeDF4LXFVRUpaN1dyOU1NSjFNZkhhcnl4OXdSNFJKTnBUS0RtckJpX1h0UjFIaE03NDR4TGY5c3Ria2FjbEdYT0pqaVBf?oc=5)
+
+---
+

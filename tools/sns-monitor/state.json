@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T02:21:15.058Z",
+  "lastCheckedAt": "2026-12-04T02:31:24.020Z",
   "seenPostIds": {
-    "8dc0f1b5c4df06bb8b689890caaf364643eb4571380fa51f4f730461f1b28713": {
-      "seenAt": "2026-12-01T22:41:16.958Z",
-      "title": "\"최민희 중징계 '부당'\"…정청래, 또 '김민석 직격' - 뉴스토마토",
-      "targetName": "정청래"
-    },
-    "5dfe0b0a6bff126aa7b4f0bd045119b28341002969d626c81fe9d728f227d2bc": {
-      "seenAt": "2026-12-01T22:51:22.706Z",
-      "title": "'맨날 법이야'...한동훈의 세 가지 정치적 패착 - 뉴스버스",
-      "targetName": "한동훈"
-    },
-    "3fbb9d0782b8a01f728aaf8c32df8f064d88865fc50d7cc69018ea1d12ed1491": {
-      "seenAt": "2026-12-01T22:51:23.322Z",
-      "title": "국민의힘에서 튕겨나간 이준석, 왜 '컴백' 기회를 못 잡을까? - 최보식의언론",
-      "targetName": "이준석"
-    },
     "7398b5c06bc28fb42600fd065d200b18523602a63f5c7c1873cc4f6df18c7ab7": {
       "seenAt": "2026-12-01T22:51:23.926Z",
       "title": "'정청래 조국당 가라' 친명계에…신장식 \"전대 좀 끝내라. 남자들 군대 얘기냐\" - 프레시안",
@@ -2515,14 +2500,29 @@
       "seenAt": "2026-12-04T02:21:17.668Z",
       "title": "차기 정치지도자 선호도…한동훈 10%·오세훈 8%·조국 6%[한국갤럽] - 연합뉴스",
       "targetName": "조국"
+    },
+    "16b4cfda71712de845e85e407ae21d160eed5a84f7e424283a768a122f83af51": {
+      "seenAt": "2026-12-04T02:31:25.961Z",
+      "title": "차기 대통령 선호도…한동훈 10% 오세훈 8% 조국 6% [한국갤럽] - 중앙일보",
+      "targetName": "한동훈"
+    },
+    "3a94bce0e1cd4d00e89541b44eac3b4cb81340210524191ff7ab826012abfaf3": {
+      "seenAt": "2026-12-04T02:31:26.737Z",
+      "title": "이준석 “한준호, ‘세상에서 제일 더러운 인종’ 발언… 내각에 인종혐오자 있어선 안 돼” - 천지일보",
+      "targetName": "이준석"
+    },
+    "407965e6da1733b3e0a99bf1f3f3886374f05b4db0e05fe1a918697e08dec382": {
+      "seenAt": "2026-12-04T02:31:27.660Z",
+      "title": "Major crypto political donors lend Trump Media $450 million to help repay debt - CNBC",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "4f26854a13d1faff61ee4cddf17f8eb6d2ee7571fc517744f2bc7c7716165b09",
-    "title": "차기 정치지도자 선호도…한동훈 10%·오세훈 8%·조국 6%[한국갤럽] - 연합뉴스",
+    "postId": "407965e6da1733b3e0a99bf1f3f3886374f05b4db0e05fe1a918697e08dec382",
+    "title": "Major crypto political donors lend Trump Media $450 million to help repay debt - CNBC",
     "bot": "jongsuk_pol_bot",
-    "runId": "47250885331",
-    "sentAt": "2026-12-04T02:21:17.331Z"
+    "runId": "47252181608",
+    "sentAt": "2026-12-04T02:31:27.124Z"
   }
 }
