@@ -12858,3 +12858,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** '한동훈 가처분 인용' 확신론 경계하는 친한계…"신중히 지켜봐야" 등 [12/4(금) 데일리안 퇴근길 뉴스] - 데일리안
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '한동훈 가처분 인용' 확신론 경계하는 친한계…"신중히 지켜봐야" 등
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMilwJBVV95cUxOampfdlZJMmVfSHp5MVhfT3RFdllWZVNYc3ZOZS1POVg4c205NnpWeVFteTJhVlVtZE5BTC00TFdzdVRfSlRlTl94M2NkUFkyUTNMamhzdXpyay1xeWE1SUE3WE1mcEV6Q1RxY1FHOE5zMTRMYlBqWW12c01HNGNlZl9PWnIxNEw1OHo2QVRKakd3TGtvTlhtRFVORmVYdG0xSU93TGxVNC1WMVh2QVQ5SWM3eHZsalRyX3pDZXlvMURTYkpsTEVURkhleEk4dklIVWpXZkhvZmc4Mk1KcmhydzZRRkg5ZklKNF80YzAzSm1XeXY0LVpPUXl0cTZjcTR6TzI2ak5ydnVzb0FWbzg0b05fd3R5NTQ?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 李 대통령 "김민석 尹 계엄 예측, 대응에 큰 도움 됐다" - 한국경제
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 李 대통령 "김민석 尹 계엄 예측, 대응에 큰 도움 됐다"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OTkctVGktX21mMHBESTJNV2tPT1gtMGNpYU9URmh2LXphdmpVb2g1dXFMeDRUeXB6eXQtR0xHYm5wcG8zV3lMMzFhWHRnSWMwVFk2d1drMWNKdw?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 李대통령 김민석 미친 계엄 예측, 효과 분명했다 - 아주경제
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 李대통령 김민석 미친 계엄 예측, 효과 분명했다
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yU28wOXh6bFhsZEdrRDczMDZqMk0zWm1zZWR3dnNJZVVGcGdlaHhFbDBZbUZwTHRBdnJCNDB3YkJyV1VET3NLbXhvWmpKS01ESm5sM0RaOW1md9IBWEFVX3lxTE9DQjNSazloV05BVjkzbTl5OTBFdnlURVNxRGt6dFFydk1zSFhZbklmMFJ5eDNSWnljSGwtd1pQbEwtazRHdTJKOWpNX1luT1ByMkxfYUI4Mkg?oc=5)
+
+---
+
