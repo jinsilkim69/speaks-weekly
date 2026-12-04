@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-04T19:21:15.181Z",
+  "lastCheckedAt": "2026-12-04T19:31:13.864Z",
   "seenPostIds": {
     "3c8122cce31100b7474eefd623e8b699a4fe58e643634bd8dbd280e558e57f9f": {
       "seenAt": "2026-12-02T10:31:20.288Z",
@@ -2500,28 +2500,14 @@
       "seenAt": "2026-12-04T17:51:17.180Z",
       "title": "이 대통령, 7일 만찬 중재 나서지만...정청래, 여전한 앙금 - YTN",
       "targetName": "정청래"
+    },
+    "d2e732a4cb848c26d8ea244d06bc2675dcfe2e4da01d1cb2c46e35fb6142b5cd": {
+      "seenAt": "2026-12-04T19:31:14.495Z",
+      "title": "Trump Celebrates John Bolton’s Prison Sentence Over Classified Docs - The New Republic",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "d2e732a4cb848c26d8ea244d06bc2675dcfe2e4da01d1cb2c46e35fb6142b5cd",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Trump Celebrates John Bolton’s Prison Sentence Over Classified Docs - The New Republic",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPTkRaTnNvZDJ0em5YYWVuUm43Rkp4N3VLRjN0NTFEOXp6UmwzT2JWN1pDYWpQZFNKUjBRUzBlaDNuMnZRZ1RMYllONHhBR3d6RS15Z2t5SFNHQm5RS3FSakJ0M1Nwbm5kUDhxRjBVWlIwX2gtV0tYWXlybUtZT2tQa2hGaHhOM2lma3JRZ1RPMVNSV1NSYnZFMDhrakQ?oc=5\" target=\"_blank\">Trump Celebrates John Bolton’s Prison Sentence Over Classified Docs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New Republic</font>",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTkRaTnNvZDJ0em5YYWVuUm43Rkp4N3VLRjN0NTFEOXp6UmwzT2JWN1pDYWpQZFNKUjBRUzBlaDNuMnZRZ1RMYllONHhBR3d6RS15Z2t5SFNHQm5RS3FSakJ0M1Nwbm5kUDhxRjBVWlIwX2gtV0tYWXlybUtZT2tQa2hGaHhOM2lma3JRZ1RPMVNSV1NSYnZFMDhrakQ?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 18:58:09 GMT",
-        "source": "The New Republic",
-        "ageHours": 0.4
-      },
-      "delivered": [
-        "7feb08519b5a3fb6ed164637254ee2b714d6a2d9ee36ef370074d084638ccc5a"
-      ],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
     "postId": "d2e732a4cb848c26d8ea244d06bc2675dcfe2e4da01d1cb2c46e35fb6142b5cd",
     "title": "Trump Celebrates John Bolton’s Prison Sentence Over Classified Docs - The New Republic",
