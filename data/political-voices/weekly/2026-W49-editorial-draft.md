@@ -12065,3 +12065,42 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump: Republicans should ‘feel comfortable’ to do what they want in Huang investigation - The Hill
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump: Republicans should ‘feel comfortable’ to do what they want in Huang investigation
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMilwFBVV95cUxPN3o4RXlTUmZ1VTJQYTI3aHNULVdiUGhwVlNOQzFjSTFGTVFHZWJ2SndyOXd5UXZaUWhBSzg4TUpMdU1JbTdTcW1SRnA3cnJ3N09ETE94b2FSTVE0a2UwY0tqWFZLRGVQQXlpZ0J2RE4wRGFCTFpZYnhaU3dhWTI4MXdHalRDRTEzUWp3YTRmcmlsNy0tNHkw0gGcAUFVX3lxTE93UHlGbTIwMmNCa2lTUXVLSDItQzF5dWRyWnFTVElfMFJ3MTdzQmtScFNTSWJNZ2ZfNzBOWGlVajBuS251dXUyS0Q3UkZ2N1A1WWZDYjB5QUJPRGFaWGxQYXhBWEdqaWdVWFl4MEhEX0MwLTg0V1BiRGRLQ0luejVPaHoxaTVEeE1SZ0pwVW1wdkpHT2dJRTJzYzhxZA?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump blasts decision to remove John Wayne's name from Orange County airport - ABC7 New York
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump blasts decision to remove John Wayne's name from Orange County airport
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMipAFBVV95cUxOTDB1eW5MdjR0bVd6ZFdGMlE3eXNjZ1FRUXN0eUtqRGo0eUVGSUh6cElGbW9VMjFiS2JCdFkzdl83T05GSmY4d1BVbWN3bHpZTjJDemxRN21lRmNTbF9VR1EteGxyaWtIYlZhNUtOUGJaa2xLS1EzMDFmSWJnYWwtM2M0TzZXaWFOX2s0ZFBkN3FlSEgxSURUX2VGLVIyeTBodGdOSw?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈, ‘윤석열 사과문 대필’ 주장에 “명백한 허위…사법 대응” - 키즈맘
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈, ‘윤석열 사과문 대필’ 주장에 “명백한 허위…사법 대응”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZcW9DejRLZzhLNDNma3RYWnlDX3kyM2wwcHB4Tno2aC1kbllfMnhuU0hvRFNfSUtnbTVRZnpvanQ1ZGtIV0dxUkRZQjNGaHZhSUhjZzN6YTFjRloxT0NmQ3BrNlZVMXh3?oc=5)
+
+---
+

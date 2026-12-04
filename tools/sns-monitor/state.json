@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T03:11:15.909Z",
+  "lastCheckedAt": "2026-12-04T03:21:16.517Z",
   "seenPostIds": {
-    "8b1f61aada3cb5b4bd651d5b4b8d027102a7dec680f7226177266dee860a1f8c": {
-      "seenAt": "2026-12-01T23:41:16.277Z",
-      "title": "김재욱 \"김민석은 사마의, 한동훈은 손책…조국, 장동혁은?\"[한판승부] - 노컷뉴스",
-      "targetName": "한동훈"
-    },
-    "3bdef5b576a21cb2724681e6295aa5ef98536b0bfadc2d1ce2fb1aedb8d311ce": {
-      "seenAt": "2026-12-01T23:51:17.093Z",
-      "title": "김민석은 'K-보너스', 이재명은 '데이터 배당' : 당정, 이틀 연속 국민 보상 구상 꺼내 들었다 - 허프포스트코리아",
-      "targetName": "김민석"
-    },
-    "aeda017733c5225e4c341f8bda71abfa3550625520a0f8f9c697521f4a243d39": {
-      "seenAt": "2026-12-02T00:01:15.185Z",
-      "title": "조국 오르고 김민석 내렸다…대선 적합도 오세훈 18.6% - 한국경제",
-      "targetName": "조국"
-    },
     "747e50d9925ad66fa80ca48ac69e090102610a7d5103017414ed7bc7119f052b": {
       "seenAt": "2026-12-02T00:01:15.940Z",
       "title": "US President Trump hails bipartisan American Affordability and Jobs Act 2026 on Truth Social - Newsquawk",
@@ -2515,47 +2500,62 @@
       "seenAt": "2026-12-04T03:11:18.553Z",
       "title": "조국혁신당 지지층, 이 대통령 부정평가 63% - 미디어스",
       "targetName": "조국"
+    },
+    "965fdd3f467ec1118bc26380548d376cd06b8de2fc8c9ab0b73182b4457a2f46": {
+      "seenAt": "2026-12-04T03:21:17.915Z",
+      "title": "Trump: Republicans should ‘feel comfortable’ to do what they want in Huang investigation - The Hill",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "8c182c8c1a1c8da090afb5a037a91639694f8205f0744059d0b51017f4b623ce": {
+      "seenAt": "2026-12-04T03:21:18.550Z",
+      "title": "Trump blasts decision to remove John Wayne's name from Orange County airport - ABC7 New York",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "3f55329cfab153accf162b03f5ceb39363ae873d4be884788b1e2dcaf4b2491c": {
+      "seenAt": "2026-12-04T03:21:19.225Z",
+      "title": "한동훈, ‘윤석열 사과문 대필’ 주장에 “명백한 허위…사법 대응” - 키즈맘",
+      "targetName": "한동훈"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "965fdd3f467ec1118bc26380548d376cd06b8de2fc8c9ab0b73182b4457a2f46",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Trump: Republicans should ‘feel comfortable’ to do what they want in Huang investigation - The Hill",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPN3o4RXlTUmZ1VTJQYTI3aHNULVdiUGhwVlNOQzFjSTFGTVFHZWJ2SndyOXd5UXZaUWhBSzg4TUpMdU1JbTdTcW1SRnA3cnJ3N09ETE94b2FSTVE0a2UwY0tqWFZLRGVQQXlpZ0J2RE4wRGFCTFpZYnhaU3dhWTI4MXdHalRDRTEzUWp3YTRmcmlsNy0tNHkw0gGcAUFVX3lxTE93UHlGbTIwMmNCa2lTUXVLSDItQzF5dWRyWnFTVElfMFJ3MTdzQmtScFNTSWJNZ2ZfNzBOWGlVajBuS251dXUyS0Q3UkZ2N1A1WWZDYjB5QUJPRGFaWGxQYXhBWEdqaWdVWFl4MEhEX0MwLTg0V1BiRGRLQ0luejVPaHoxaTVEeE1SZ0pwVW1wdkpHT2dJRTJzYzhxZA?oc=5\" target=\"_blank\">Trump: Republicans should ‘feel comfortable’ to do what they want in Huang investigation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Hill</font>",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN3o4RXlTUmZ1VTJQYTI3aHNULVdiUGhwVlNOQzFjSTFGTVFHZWJ2SndyOXd5UXZaUWhBSzg4TUpMdU1JbTdTcW1SRnA3cnJ3N09ETE94b2FSTVE0a2UwY0tqWFZLRGVQQXlpZ0J2RE4wRGFCTFpZYnhaU3dhWTI4MXdHalRDRTEzUWp3YTRmcmlsNy0tNHkw0gGcAUFVX3lxTE93UHlGbTIwMmNCa2lTUXVLSDItQzF5dWRyWnFTVElfMFJ3MTdzQmtScFNTSWJNZ2ZfNzBOWGlVajBuS251dXUyS0Q3UkZ2N1A1WWZDYjB5QUJPRGFaWGxQYXhBWEdqaWdVWFl4MEhEX0MwLTg0V1BiRGRLQ0luejVPaHoxaTVEeE1SZ0pwVW1wdkpHT2dJRTJzYzhxZA?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 22:38:00 GMT",
-        "source": "The Hill",
-        "ageHours": 4.6
+        "id": "7f8c758574ec1313609c6be0d24cbe0299da0d7c84a8ce89ff125ed0fa0131f6",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "정청래 \"최민희가 2년 징계면 김민석은 20년\"…공세 재차 고삐 - 연합뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHZ2Y4SjRuWU9FOUwyMGw2MjRkYTB4R2JseEtQVUE1Szl2RHFwQXVLZm9razRncm9zM05Qb2FmTVlLSTJoajBNakZ2YmVLTU5WbF84RzFLdEJSd03SAWBBVV95cUxPbmRTWEdoUFN0YVc4OGRVdHplUE83S0xGNjhMY001cXVrLW9Zd0NwdklJX0lrUGtVSnJVWDZDVTFNaS13RWRQdE1EOURHc1dZUHN2eTVfbTBlbnkwUHlZUVY?oc=5\" target=\"_blank\">정청래 \"최민희가 2년 징계면 김민석은 20년\"…공세 재차 고삐</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHZ2Y4SjRuWU9FOUwyMGw2MjRkYTB4R2JseEtQVUE1Szl2RHFwQXVLZm9razRncm9zM05Qb2FmTVlLSTJoajBNakZ2YmVLTU5WbF84RzFLdEJSd03SAWBBVV95cUxPbmRTWEdoUFN0YVc4OGRVdHplUE83S0xGNjhMY001cXVrLW9Zd0NwdklJX0lrUGtVSnJVWDZDVTFNaS13RWRQdE1EOURHc1dZUHN2eTVfbTBlbnkwUHlZUVY?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 03:01:27 GMT",
+        "source": "연합뉴스",
+        "ageHours": 0.3
       },
       "delivered": [],
       "archived": false
     },
     {
       "post": {
-        "id": "8c182c8c1a1c8da090afb5a037a91639694f8205f0744059d0b51017f4b623ce",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Trump blasts decision to remove John Wayne's name from Orange County airport - ABC7 New York",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOTDB1eW5MdjR0bVd6ZFdGMlE3eXNjZ1FRUXN0eUtqRGo0eUVGSUh6cElGbW9VMjFiS2JCdFkzdl83T05GSmY4d1BVbWN3bHpZTjJDemxRN21lRmNTbF9VR1EteGxyaWtIYlZhNUtOUGJaa2xLS1EzMDFmSWJnYWwtM2M0TzZXaWFOX2s0ZFBkN3FlSEgxSURUX2VGLVIyeTBodGdOSw?oc=5\" target=\"_blank\">Trump blasts decision to remove John Wayne's name from Orange County airport</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC7 New York</font>",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTDB1eW5MdjR0bVd6ZFdGMlE3eXNjZ1FRUXN0eUtqRGo0eUVGSUh6cElGbW9VMjFiS2JCdFkzdl83T05GSmY4d1BVbWN3bHpZTjJDemxRN21lRmNTbF9VR1EteGxyaWtIYlZhNUtOUGJaa2xLS1EzMDFmSWJnYWwtM2M0TzZXaWFOX2s0ZFBkN3FlSEgxSURUX2VGLVIyeTBodGdOSw?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 15:22:27 GMT",
-        "source": "ABC7 New York",
-        "ageHours": 11.8
+        "id": "aa13c15ad7dcc922ecd7d45a840506588bb0a61a518d3fbc32178bdf8fd79ade",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "차기 대통령 선호도…한동훈 10% 오세훈 8% 조국 6% [한국갤럽] - 중앙일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fa1RqNmZ2OGJIdTU2b1owUl9VcEpVLXUtNXd6RnhuNGJUM0lYWTlQd29OSWdPYXRRc0lFd1NfMzJCX1pyNXlackdmb0VlVFJXWklxNDZR?oc=5\" target=\"_blank\">차기 대통령 선호도…한동훈 10% 오세훈 8% 조국 6% [한국갤럽]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중앙일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fa1RqNmZ2OGJIdTU2b1owUl9VcEpVLXUtNXd6RnhuNGJUM0lYWTlQd29OSWdPYXRRc0lFd1NfMzJCX1pyNXlackdmb0VlVFJXWklxNDZR?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 01:46:49 GMT",
+        "source": "중앙일보",
+        "ageHours": 1.6
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "5fd850b222c6ef9b46d71ae5047f2de5e9cca9a1d7cb58ae0cdc987a68eed4ad",
-    "title": "조국혁신당 지지층, 이 대통령 부정평가 63% - 미디어스",
+    "postId": "3f55329cfab153accf162b03f5ceb39363ae873d4be884788b1e2dcaf4b2491c",
+    "title": "한동훈, ‘윤석열 사과문 대필’ 주장에 “명백한 허위…사법 대응” - 키즈맘",
     "bot": "jongsuk_pol_bot",
-    "runId": "47257237061",
-    "sentAt": "2026-12-04T03:11:18.232Z"
+    "runId": "47258499740",
+    "sentAt": "2026-12-04T03:21:18.861Z"
   }
 }
