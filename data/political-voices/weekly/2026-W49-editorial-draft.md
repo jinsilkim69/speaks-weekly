@@ -11610,3 +11610,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 홍준표 "중진도 한동훈 패거리에 줄 서…국힘 망둥이들 전성시대" - 뉴스1
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 홍준표 "중진도 한동훈 패거리에 줄 서…국힘 망둥이들 전성시대"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kQlp2NWxtajRlSzg3VmF6UHJIaU1CeDZXWjBKa2J2M2d2dTRYU2x4eUIyQVpHR3hublpHVGxGdV9lRzg4dl9ndVlSSXR2d0p3dnU5SDI2c2JzZw?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 李 만찬 중재 나서는데…정청래 “김민석 20년 징계” - 서울경제
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 李 만찬 중재 나서는데…정청래 “김민석 20년 징계”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0S1Q5UXlHcGxWV2VZREpSejNRMHh3R213UVJQNzhvQ0Z1azhJY05pWVZHQk5UWm1SU1ZibmJhYklXaHlQdV9GbGt3bi1LODZLNXfSAVNBVV95cUxPbnJEUDRsWldUTEJ4LXlrNEM3dFpuV001aE9Cbm9MY0VGSUd3NF80QVZRcFBRcFU4NDV2UW9udzB6SUhmMWhkSEtkUDJJay1WQVZ4OA?oc=5)
+
+---
+
