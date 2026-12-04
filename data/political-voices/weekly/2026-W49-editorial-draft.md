@@ -11844,3 +11844,42 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 이 대통령 지지율 40%, 1%p↓... 장래 지도자, 한동훈·오세훈·조국 순 [한국갤럽] - 여성신문
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이 대통령 지지율 40%, 1%p↓... 장래 지도자, 한동훈·오세훈·조국 순
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE96RG91ek9OSE43a05FZDkxV0RfWnU0WFpvQ0p2OU9ETVIyZ0NJTFFZeGk1TTdrdW1mZUFac0htRzEyQjhvMnlWVzlISVQ5aEcxaFRUWkpobHhfVEc4clhsOUpjRmZna3dJYlJmd09lVdIBc0FVX3lxTE9aSVAtbzdtVlNDTUhFbGhnVXNzbXU3Mm05NnRSRTNmOFY3VUs0a0xiU2pFaWJJektFTU5EWldGRWFxQ1BTSk5WVDc1d1ozWXM5d0N6bC02dHpOMEs3YmJoekZ1Y2tBMUVOUGdNU3gzRXk4alE?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 장래 정치 지도자 선호도 한동훈 10%, 오세훈 8%, 조국 6% [갤럽] - 동아일보
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 장래 정치 지도자 선호도 한동훈 10%, 오세훈 8%, 조국 6%
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTE1zQWcwcERlOVJ4VGhpM0VMNUkzUWVjdjM4RWwwd0plMnNmdFpyZFpMYXJGUWdQSTVYUkFBdXh5YmptS0k5Y1VNOC1NRlpCRTFNbVBUVG5zTXZoUERDdlE4ZDUwX1RRU2tSLUZoOVJiUXMzTnozV1FJ0gFmQVVfeXFMTnJoWWt5U1FtOW1Ic2U5dnY3X0ZGbFFaZmhiVUNkZFdQZmQzb2E0TW9fWmt6d0gxSlpaREdmY2sxazFUQmprWHdOWThFaFR1cmRoTWJ2dUhRb2tHczRNdmVrVkRIMXBR?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 차기 정치지도자 선호도…한동훈 10%·오세훈 8%·조국 6%[한국갤럽] - 연합뉴스
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 차기 정치지도자 선호도…한동훈 10%·오세훈 8%·조국 6%
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQbVVQZEkxYmF4SFJHU3QxR01XQkZPU0hEWnl6NWtOQmx3LXBrVWFLdk4zcXVsWWtDcGFBYlN6YVBENnpfaVBlZHdOc0pTU3NxaW5EOVZqNk1kNkHSAWBBVV95cUxNTThSMWh0MUZtaWMtVUp1RUtEcDdyc1VlNWJRRDBKcUg5WFU3QkM5SzY0QVdEdHBLNkdmQU1SaWlUem5oNDBXOFo4cXREVElKeTFLRmJfMkptRURpX29ySnA?oc=5)
+
+---
+

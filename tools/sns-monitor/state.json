@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T02:11:16.061Z",
+  "lastCheckedAt": "2026-12-04T02:21:15.058Z",
   "seenPostIds": {
-    "6a7fdd3d4184f4418406057229a13016fc5ff7f0a7923fd0ffb957e9679191f9": {
-      "seenAt": "2026-12-01T22:11:33.733Z",
-      "title": "4년 전 지지율 폭락에 송영길은 '쇄신론' 꺼냈는데…김민석은 결단 없이 침묵하나 - 데일리안",
-      "targetName": "송영길"
-    },
-    "1d429ace5fc0c3a3508210f5bb6667a94be95903512cbb125151642036a12a9e": {
-      "seenAt": "2026-12-01T22:21:16.765Z",
-      "title": "송영길 \"정청래, 이 대통령 지지하며 김민석 비판…자기 모순\" - 조세일보",
-      "targetName": "송영길"
-    },
-    "006e8816b45844a4c807380fbcecd15975674b7fa99304a485da97ab02121cfc": {
-      "seenAt": "2026-12-01T22:31:24.537Z",
-      "title": "'정청래 조국당 가라' 친명계에…신장식 \"전대 좀 끝내라. 남자들 군대 얘기냐\" - 프레시안",
-      "targetName": "신장식"
-    },
     "8dc0f1b5c4df06bb8b689890caaf364643eb4571380fa51f4f730461f1b28713": {
       "seenAt": "2026-12-01T22:41:16.958Z",
       "title": "\"최민희 중징계 '부당'\"…정청래, 또 '김민석 직격' - 뉴스토마토",
@@ -2515,31 +2500,29 @@
       "seenAt": "2026-12-04T02:11:19.245Z",
       "title": "젠슨 황, 美상원서 여야 협공 … \"중국에 조국 팔아넘겼다\" 맹비난 - 뉴데일리",
       "targetName": "조국"
+    },
+    "70f8d9021dda69c16cd1900425a95413ea0c50f2649e2de2119514a3d013ca97": {
+      "seenAt": "2026-12-04T02:21:16.300Z",
+      "title": "이 대통령 지지율 40%, 1%p↓... 장래 지도자, 한동훈·오세훈·조국 순 [한국갤럽] - 여성신문",
+      "targetName": "조국"
+    },
+    "7b1df5e3009dd7a817736e47f6413ff672da89b43bc200753df7717812e867c2": {
+      "seenAt": "2026-12-04T02:21:16.980Z",
+      "title": "장래 정치 지도자 선호도 한동훈 10%, 오세훈 8%, 조국 6% [갤럽] - 동아일보",
+      "targetName": "조국"
+    },
+    "4f26854a13d1faff61ee4cddf17f8eb6d2ee7571fc517744f2bc7c7716165b09": {
+      "seenAt": "2026-12-04T02:21:17.668Z",
+      "title": "차기 정치지도자 선호도…한동훈 10%·오세훈 8%·조국 6%[한국갤럽] - 연합뉴스",
+      "targetName": "조국"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "70f8d9021dda69c16cd1900425a95413ea0c50f2649e2de2119514a3d013ca97",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "이 대통령 지지율 40%, 1%p↓... 장래 지도자, 한동훈·오세훈·조국 순 [한국갤럽] - 여성신문",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE96RG91ek9OSE43a05FZDkxV0RfWnU0WFpvQ0p2OU9ETVIyZ0NJTFFZeGk1TTdrdW1mZUFac0htRzEyQjhvMnlWVzlISVQ5aEcxaFRUWkpobHhfVEc4clhsOUpjRmZna3dJYlJmd09lVdIBc0FVX3lxTE9aSVAtbzdtVlNDTUhFbGhnVXNzbXU3Mm05NnRSRTNmOFY3VUs0a0xiU2pFaWJJektFTU5EWldGRWFxQ1BTSk5WVDc1d1ozWXM5d0N6bC02dHpOMEs3YmJoekZ1Y2tBMUVOUGdNU3gzRXk4alE?oc=5\" target=\"_blank\">이 대통령 지지율 40%, 1%p↓... 장래 지도자, 한동훈·오세훈·조국 순 [한국갤럽]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">여성신문</font>",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE96RG91ek9OSE43a05FZDkxV0RfWnU0WFpvQ0p2OU9ETVIyZ0NJTFFZeGk1TTdrdW1mZUFac0htRzEyQjhvMnlWVzlISVQ5aEcxaFRUWkpobHhfVEc4clhsOUpjRmZna3dJYlJmd09lVdIBc0FVX3lxTE9aSVAtbzdtVlNDTUhFbGhnVXNzbXU3Mm05NnRSRTNmOFY3VUs0a0xiU2pFaWJJektFTU5EWldGRWFxQ1BTSk5WVDc1d1ozWXM5d0N6bC02dHpOMEs3YmJoekZ1Y2tBMUVOUGdNU3gzRXk4alE?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 01:29:35 GMT",
-        "source": "여성신문",
-        "ageHours": 0.7
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "8da3cce315d63712becad49e6c729a9753c78964ae4359d8a4634db7a3885e70",
-    "title": "젠슨 황, 美상원서 여야 협공 … \"중국에 조국 팔아넘겼다\" 맹비난 - 뉴데일리",
+    "postId": "4f26854a13d1faff61ee4cddf17f8eb6d2ee7571fc517744f2bc7c7716165b09",
+    "title": "차기 정치지도자 선호도…한동훈 10%·오세훈 8%·조국 6%[한국갤럽] - 연합뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "47249579602",
-    "sentAt": "2026-12-04T02:11:18.910Z"
+    "runId": "47250885331",
+    "sentAt": "2026-12-04T02:21:17.331Z"
   }
 }
