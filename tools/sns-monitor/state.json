@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T05:21:17.492Z",
+  "lastCheckedAt": "2026-12-04T05:31:18.629Z",
   "seenPostIds": {
-    "7695c06f365ef44c406d58b65e0d6d4e3ad6ced36eed189e07aa5bd48f53535f": {
-      "seenAt": "2026-12-02T01:51:20.662Z",
-      "title": "US House approves bipartisan energy permitting bill, sending it to Trump - Sun Herald",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "92f12d382eeed3025a81bfe437ec61c5c2f158ada9088bb4897642e0f1c98d3a": {
       "seenAt": "2026-12-02T02:01:26.776Z",
       "title": "김민석이 띄운 '국민배당' 지급 어떻게?… 미래기금 이어 논쟁 수순 - 한국일보",
@@ -2505,14 +2500,24 @@
       "seenAt": "2026-12-04T05:21:19.061Z",
       "title": "李대통령 “김민석의 ‘미친’ 계엄 예측·경고 통했다” - 서울경제",
       "targetName": "김민석"
+    },
+    "df5c5b35224dd495988a878d7545bfdb4255c5bc3d2934e8cb9dc5d9fcb6fd2e": {
+      "seenAt": "2026-12-04T05:31:20.034Z",
+      "title": "'한동훈 가처분 인용' 확신론 경계하는 친한계…\"신중히 지켜봐야\" - 데일리안",
+      "targetName": "한동훈"
+    },
+    "b3ed5b24d8953b13880fbc2423cf7d17f7e7896b2b5fb26038655c2d49b2518f": {
+      "seenAt": "2026-12-04T05:31:20.713Z",
+      "title": "이 대통령 지지율 40%…‘장래 지도자’ 한동훈 10%·오세훈 8%·조국 6%[한국갤럽] - 경향신문",
+      "targetName": "조국"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "3c63f79a90fc6910bdb82edb63479e735c61400a25598a9beec853ca43e6c03b",
-    "title": "李대통령 “김민석의 ‘미친’ 계엄 예측·경고 통했다” - 서울경제",
+    "postId": "b3ed5b24d8953b13880fbc2423cf7d17f7e7896b2b5fb26038655c2d49b2518f",
+    "title": "이 대통령 지지율 40%…‘장래 지도자’ 한동훈 10%·오세훈 8%·조국 6%[한국갤럽] - 경향신문",
     "bot": "jongsuk_pol_bot",
-    "runId": "47273207001",
-    "sentAt": "2026-12-04T05:21:18.426Z"
+    "runId": "47274430373",
+    "sentAt": "2026-12-04T05:31:20.372Z"
   }
 }
