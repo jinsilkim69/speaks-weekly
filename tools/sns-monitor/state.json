@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T07:21:15.531Z",
+  "lastCheckedAt": "2026-12-04T07:31:16.304Z",
   "seenPostIds": {
-    "3122bc31df3a384e09bd88363bf15caf096bc9d67953928b44dce0658ffe50d7": {
-      "seenAt": "2026-12-02T04:21:16.642Z",
-      "title": "[속보] ‘여야 대통령감’ 조국이 김민석 첫 추월…진보층 曺 25.5% 金 13.9% 정청래 13.6% - www.dt.co.kr",
-      "targetName": "조국"
-    },
-    "021ef3bdf39651b51e6cf95e130e97652a3f286b2af0b84fa30b10286f6e5f75": {
-      "seenAt": "2026-12-02T04:21:17.292Z",
-      "title": "US House approves bipartisan energy permitting bill, sending it to Trump - WTVB",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "a6afd13989fceaffd732858f2c2fd49ac6daac13eb3fb2ae38b88d6b1ac3b8cc": {
-      "seenAt": "2026-12-02T04:21:17.944Z",
-      "title": "[전격시사] 유시민 저격에 움찔 ‘민주’ 한동훈 공격에 흔들 ‘국힘’? (이용우) “유시민 뇌피셜 문제” vs (박충권) “한동훈에 공감대 없어” - KBS 뉴스",
-      "targetName": "한동훈"
-    },
     "0e9003bb1061d63b91cf94a74a1a7dd5ca6f5080720e090c45ed635f86e8f60c": {
       "seenAt": "2026-12-02T04:31:24.314Z",
       "title": "李 \"권력에 '광인' 행태 보이는 사람 있어\"…이준석 \"자기소개하는 이유가 뭔가\" - 데일리안",
@@ -2515,31 +2500,19 @@
       "seenAt": "2026-12-04T07:21:18.060Z",
       "title": "이재명 “김민석의 ‘미친’ 계엄 예측, 효과·대비 유효했다” - 경기일보",
       "targetName": "이재명"
+    },
+    "03370a72aae21e786a80de636573dcf40199f5cfe857885fc0e7f26378f55a3d": {
+      "seenAt": "2026-12-04T07:31:17.622Z",
+      "title": "이재명 “김민석의 ‘미친’ 계엄 예측, 효과·대비 유효했다” - 경기일보",
+      "targetName": "김민석"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "03370a72aae21e786a80de636573dcf40199f5cfe857885fc0e7f26378f55a3d",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "이재명 “김민석의 ‘미친’ 계엄 예측, 효과·대비 유효했다” - 경기일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PWFlEdjdZT1Q3TFp2QkhQVHVBSnA4SDZkSVdTMVdfUW1DU3ZoUU91aWFfekFZcjk1dDVaalFLdF90cnZRblk4Uy1tMmIwWDhhQ2FhejBUbDJoRXM?oc=5\" target=\"_blank\">이재명 “김민석의 ‘미친’ 계엄 예측, 효과·대비 유효했다”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">경기일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PWFlEdjdZT1Q3TFp2QkhQVHVBSnA4SDZkSVdTMVdfUW1DU3ZoUU91aWFfekFZcjk1dDVaalFLdF90cnZRblk4Uy1tMmIwWDhhQ2FhejBUbDJoRXM?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 07:08:32 GMT",
-        "source": "경기일보",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "78d49ec3a95342efe96d0b3720f8efceb00bebc0053f73816c341df115a05c1c",
+    "postId": "03370a72aae21e786a80de636573dcf40199f5cfe857885fc0e7f26378f55a3d",
     "title": "이재명 “김민석의 ‘미친’ 계엄 예측, 효과·대비 유효했다” - 경기일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47288476361",
-    "sentAt": "2026-12-04T07:21:17.748Z"
+    "runId": "47289825918",
+    "sentAt": "2026-12-04T07:31:16.994Z"
   }
 }
