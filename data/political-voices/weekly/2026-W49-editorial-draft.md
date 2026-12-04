@@ -13040,3 +13040,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 홍준표, 한동훈 지지하는 국힘 의원들 직격…"망둥이들 전성시대" - 뉴시스
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 홍준표, 한동훈 지지하는 국힘 의원들 직격…"망둥이들 전성시대"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTE1ST0s0ak5BV2tMeVZKYWlxbTRNOXNnNTFKeWd6THFCMmR3ZnJYQ0xDVFRadHg4Vi1kbFlDUTZpT1RXbjdLcmpnMGk1RGxaNnZETTdJeG5FZ2xCX0lGNWV0R0drb0FNZHFxUVgydEd5R3RmdF9XV2pRd9IBeEFVX3lxTE1ST0s0ak5BV2tMeVZKYWlxbTRNOXNnNTFKeWd6THFCMmR3ZnJYQ0xDVFRadHg4Vi1kbFlDUTZpT1RXbjdLcmpnMGk1RGxaNnZETTdJeG5FZ2xCX0lGNWV0R0drb0FNZHFxUVgydEd5R3RmdF9XV2pRdw?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 정청래 "최민희 끝까지 지킬 것"…송영길 반박엔 "입도 싸" - m.edaily.co.kr
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 "최민희 끝까지 지킬 것"…송영길 반박엔 "입도 싸"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMic0FVX3lxTE5nN0xFXzFHUUFfSl9MdHFOSm9Hd0gyTGlmMHdoUVFvdWtZVURYTFhBVUNWWGZhVVRBTTRIaGtMcE9ON2p2emp4azZXT3JsV3daM3F1UjZVaHdHZHVhU2d0SlhsMFlRbVVLUC0zRC1XeFpHSEE?oc=5)
+
+---
+
