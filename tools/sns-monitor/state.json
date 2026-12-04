@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T04:41:19.355Z",
+  "lastCheckedAt": "2026-12-04T04:51:13.710Z",
   "seenPostIds": {
-    "2f2e64806005539716a950baf210a3fbc329ea983fb291e29feab91ceb04ff0d": {
-      "seenAt": "2026-12-02T01:11:23.960Z",
-      "title": "Trump Pauses 50% Tariffs on Canada as Trade Talks Advance – Keystone XL Back in Spotlight - EnergyNow.com",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "a0c186bd25a8a3a2ab42e874b31c18884545ab7211b864455b4ce52a73829a66": {
       "seenAt": "2026-12-02T01:11:24.653Z",
       "title": "Trump’s Obsession With Renaming AI - The Atlantic",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-04T04:41:21.224Z",
       "title": "Trump reacts as Jensen Huang faces bipartisan grilling on Capitol Hill - CBS News",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "276bbad5a86a9311f3acbe7634d02ed47bb9304d247f42008569fdc39b9c1621": {
+      "seenAt": "2026-12-04T04:51:14.705Z",
+      "title": "차기 정치지도자 선호도…한동훈 10%·오세훈 8%·조국 6% - BBS 불교방송",
+      "targetName": "조국"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "9afc9f3364bc3eb50a0a84631c5b0ffb2e0371acaf5bcb73c5cecc464abffbed",
-    "title": "Trump reacts as Jensen Huang faces bipartisan grilling on Capitol Hill - CBS News",
+    "postId": "276bbad5a86a9311f3acbe7634d02ed47bb9304d247f42008569fdc39b9c1621",
+    "title": "차기 정치지도자 선호도…한동훈 10%·오세훈 8%·조국 6% - BBS 불교방송",
     "bot": "jongsuk_pol_bot",
-    "runId": "47268357344",
-    "sentAt": "2026-12-04T04:41:20.622Z"
+    "runId": "47269548108",
+    "sentAt": "2026-12-04T04:51:14.218Z"
   }
 }
