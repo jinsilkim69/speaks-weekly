@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T12:11:16.627Z",
+  "lastCheckedAt": "2026-12-04T12:21:15.311Z",
   "seenPostIds": {
-    "d5c59c1196fbefd06b864f56e2f16a38c1d2748c17330343717e7c124ddf0893": {
-      "seenAt": "2026-12-02T08:21:17.904Z",
-      "title": "'정청래 조국당 가라' 친명계에…신장식 \"전대 좀 끝내라. 남자들 군대 얘기냐\" - 프레시안",
-      "targetName": "정청래"
-    },
-    "1784ec9bf96cac7c0411872a8f6e55bd990ee7b05557d74678cae12cd100b11b": {
-      "seenAt": "2026-12-02T08:21:18.574Z",
-      "title": "이 대통령, 유시민 저격?...장동혁 \"거울 봤나\"·\"이준석 \"자기 소개\" [앵커리포트] - YTN",
-      "targetName": "이준석"
-    },
-    "2f093fd81b5b516ce9843c1f892a7def025f9fba94d71679337be7e8e041c4e2": {
-      "seenAt": "2026-12-02T08:31:16.812Z",
-      "title": "\"절차, 내용 모두 잘못\"…한동훈, 마침내 제명무효소송·효력정지 가처분 신청 등 [12/2(수) 데일리안 퇴근길 뉴스] - 데일리안",
-      "targetName": "한동훈"
-    },
     "6a25b0c4b5f148b73cd5460ea8caa01ad5ce5f48a4b3bc68a1adfceaadc93544": {
       "seenAt": "2026-12-02T08:31:17.553Z",
       "title": "최민희 \"신천지 의혹 책임 안 묻겠다\"…이성윤 \"김민석 책임 물어야\" - 스페셜타임스",
@@ -2515,14 +2500,19 @@
       "seenAt": "2026-12-04T12:11:19.380Z",
       "title": "Trump’s Truth Social Posts Emphasize Policy‑Scoring Criteria, No New Announcements - Forth.News",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "4c83d2b3bdcb90435d001fee8bc11f3b745d1e7a02bcc23e9832232515f93807": {
+      "seenAt": "2026-12-04T12:21:16.781Z",
+      "title": "李대통령 \"저 역시 尹 계엄 확신…김민석 '경고' 효과 분명\" - 프레시안",
+      "targetName": "김민석"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "2ef437f647ddada186f5ea0739a2c02feec520db6e8f91e819ea9afb7111fe45",
-    "title": "Trump’s Truth Social Posts Emphasize Policy‑Scoring Criteria, No New Announcements - Forth.News",
+    "postId": "4c83d2b3bdcb90435d001fee8bc11f3b745d1e7a02bcc23e9832232515f93807",
+    "title": "李대통령 \"저 역시 尹 계엄 확신…김민석 '경고' 효과 분명\" - 프레시안",
     "bot": "jongsuk_pol_bot",
-    "runId": "47331867875",
-    "sentAt": "2026-12-04T12:11:19.047Z"
+    "runId": "47333410322",
+    "sentAt": "2026-12-04T12:21:16.096Z"
   }
 }

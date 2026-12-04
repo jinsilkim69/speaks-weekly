@@ -13417,3 +13417,16 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 李대통령 "저 역시 尹 계엄 확신…김민석 '경고' 효과 분명" - 프레시안
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 李대통령 "저 역시 尹 계엄 확신…김민석 '경고' 효과 분명"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE1WVFp6bEFHdHZvOGtCU0JIQXVJMG55cnJqMy1zdFNRZ0lXb21fT1pIcThuWnJwUkstZFQ4VXdtVzc3NUNyc1pMY2dIaUd2Mm1NandfSmwzRWF5WmN6VXRuV1BRTEp3c0ltdEhv?oc=5)
+
+---
+
