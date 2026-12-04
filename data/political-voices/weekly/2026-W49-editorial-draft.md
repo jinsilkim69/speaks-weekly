@@ -12442,3 +12442,42 @@
 
 ---
 
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 이준석 "대한민국 내각에 인종혐오자 안 돼"…한준호 사퇴 촉구 | - 연합투데이
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이준석 "대한민국 내각에 인종혐오자 안 돼"…한준호 사퇴 촉구 |
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTFBBMDVRcW9WYVhJV1ZiNjdJc2RqUXo4YnJJOV9RTTZ5VzV3bTZrZ2Q0TklBN1pidmp0S0toYXZRVlM2N1pvOUJmbjFWX2lOeXJoLUF0V3RYWVNhLU1JS2JES1BPQ0NKYkdRZ3hwZzV1WQ?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 이 대통령 “김민석의 ’미친’ 계엄 예측…국민이 위기 이겨내“ - 연합뉴스TV
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이 대통령 “김민석의 ’미친’ 계엄 예측…국민이 위기 이겨내“
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKbjV3RG1zaW8yS0hKQTN0cjR4ZjUxUURVZHB0VXRWeGthQ2FWNTJyZFk0VDVzQUdOUmVacDZuRmxiQnNLZGJmaTRabUVUNFpqRkJGRVU3Z0dPT2VqblFMVTMycTF5bjA?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 李대통령 "尹계엄 확신…김민석 '미친' 예측, 국민에 대비 효과" - 연합뉴스
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 李대통령 "尹계엄 확신…김민석 '미친' 예측, 국민에 대비 효과"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sdGp2TlhSZlJuWFZDOVZYWUF1QWNMX0g3SzJFeEF0ZkFUQWZYWnk5RGxXc2ltNGdnX1ZET3hMbklyZFZIek1ta2ZGNXNObTZoNldoTlZNOWYteXPSAWBBVV95cUxQcGxYdHo4ZHYyV0hlY0FFMm0xZUkxaldwVE0wZ3NRSU5rSHpiQU1ET2NmOFg5a3pIWVM0cHM2NnlsbVF2UmNrUDdDOU5aT29BUWpxSG9RWURHZ1hUQzJyUXQ?oc=5)
+
+---
+

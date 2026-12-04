@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T05:51:14.762Z",
+  "lastCheckedAt": "2026-12-04T06:01:17.568Z",
   "seenPostIds": {
-    "54edee1654613987bdf7a4e340380599d34bb992b722cf7378afe8957645f90c": {
-      "seenAt": "2026-12-02T02:21:18.910Z",
-      "title": "김민석 민주당 대표, K-보너스·예산 '법정시한 내 처리' - 브레이크뉴스",
-      "targetName": "김민석"
-    },
-    "ca109802657e33c140a124a22e04c3727b7d995b01d8c50cb70f2f5c1d482eb2": {
-      "seenAt": "2026-12-02T02:31:17.031Z",
-      "title": "李 \"권력에 '광인' 행태 보이는 사람 있어\"…이준석 \"자기소개하는 이유가 뭔가\" - 데일리안",
-      "targetName": "이준석"
-    },
-    "96ccab05e6f445ddb34f0c6bce57fc6367087963b98922deda72b1c8ed1577d3": {
-      "seenAt": "2026-12-02T02:31:17.738Z",
-      "title": "[정국진단] 천하람 \"최대한 경기남부서 성과 내야…'동탄 모델' 작동하면 희망적\" - 뉴스핌",
-      "targetName": "천하람"
-    },
     "2010ec6c6f1f7055953d17c8defa48930aab0676102cc13563a6eb542be6db54": {
       "seenAt": "2026-12-02T02:31:18.472Z",
       "title": "[전격시사] 신장식 조국혁신당 대표 - “국힘 ‘윤 어게인’ 주류화 심각, 제도권 극우 세력 막을 것…‘탄핵 반대’ 법관대표들, 고발할 것” 조국혁신당 “자강 필요”, 왜? - KBS 뉴스",
@@ -2515,47 +2500,62 @@
       "seenAt": "2026-12-04T05:51:17.295Z",
       "title": "이준석·한동훈, 한준호 동시 저격…\"인종혐오자 사퇴\" \"허언증 안돼\" - 조세일보",
       "targetName": "이준석"
+    },
+    "8e7d2d418c0538c7d60ee921c505363afb683ff0967e489400a317b01da48d0c": {
+      "seenAt": "2026-12-04T06:01:19.013Z",
+      "title": "이준석 \"대한민국 내각에 인종혐오자 안 돼\"…한준호 사퇴 촉구 | - 연합투데이",
+      "targetName": "이준석"
+    },
+    "98b2d01018fadd9c448c97c5804a9845f7f753b2de9255995e7b59b66981de33": {
+      "seenAt": "2026-12-04T06:01:19.679Z",
+      "title": "이 대통령 “김민석의 ’미친’ 계엄 예측…국민이 위기 이겨내“ - 연합뉴스TV",
+      "targetName": "김민석"
+    },
+    "d8f54f303eb677c0585b2435c8663d36df1d6810069272c897507aad4ffb406e": {
+      "seenAt": "2026-12-04T06:01:20.372Z",
+      "title": "李대통령 \"尹계엄 확신…김민석 '미친' 예측, 국민에 대비 효과\" - 연합뉴스",
+      "targetName": "김민석"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "8e7d2d418c0538c7d60ee921c505363afb683ff0967e489400a317b01da48d0c",
-        "targetId": "lee_junseok",
-        "targetName": "이준석",
-        "targetTitle": "개혁신당 의원",
-        "title": "이준석 \"대한민국 내각에 인종혐오자 안 돼\"…한준호 사퇴 촉구 | - 연합투데이",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFBBMDVRcW9WYVhJV1ZiNjdJc2RqUXo4YnJJOV9RTTZ5VzV3bTZrZ2Q0TklBN1pidmp0S0toYXZRVlM2N1pvOUJmbjFWX2lOeXJoLUF0V3RYWVNhLU1JS2JES1BPQ0NKYkdRZ3hwZzV1WQ?oc=5\" target=\"_blank\">이준석 \"대한민국 내각에 인종혐오자 안 돼\"…한준호 사퇴 촉구 |</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합투데이</font>",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBMDVRcW9WYVhJV1ZiNjdJc2RqUXo4YnJJOV9RTTZ5VzV3bTZrZ2Q0TklBN1pidmp0S0toYXZRVlM2N1pvOUJmbjFWX2lOeXJoLUF0V3RYWVNhLU1JS2JES1BPQ0NKYkdRZ3hwZzV1WQ?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 04:30:26 GMT",
-        "source": "연합투데이",
-        "ageHours": 1.2
+        "id": "b9da947804f64202e27c7bc852728c39066f0fd7d8e6552ed0123202ec230145",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "차기 대통령감 한동훈 10%로 1위…오세훈·조국·김민석·장동혁 순 - 주간조선",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE5haFZLallGb2NxbENNeTR1Z2dwWHNxQURqa0NKM1dhTjBQa252V2E0NnBmbE16SDFxcFVXcWdZUjdQQVVBaG1wbS1jMWRwdmtyTGdCUkszLTBGdWNPcVlZREZXSms5VHBYY00w?oc=5\" target=\"_blank\">차기 대통령감 한동훈 10%로 1위…오세훈·조국·김민석·장동혁 순</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">주간조선</font>",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5haFZLallGb2NxbENNeTR1Z2dwWHNxQURqa0NKM1dhTjBQa252V2E0NnBmbE16SDFxcFVXcWdZUjdQQVVBaG1wbS1jMWRwdmtyTGdCUkszLTBGdWNPcVlZREZXSms5VHBYY00w?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 05:17:18 GMT",
+        "source": "주간조선",
+        "ageHours": 0.7
       },
       "delivered": [],
       "archived": false
     },
     {
       "post": {
-        "id": "98b2d01018fadd9c448c97c5804a9845f7f753b2de9255995e7b59b66981de33",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "이 대통령 “김민석의 ’미친’ 계엄 예측…국민이 위기 이겨내“ - 연합뉴스TV",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKbjV3RG1zaW8yS0hKQTN0cjR4ZjUxUURVZHB0VXRWeGthQ2FWNTJyZFk0VDVzQUdOUmVacDZuRmxiQnNLZGJmaTRabUVUNFpqRkJGRVU3Z0dPT2VqblFMVTMycTF5bjA?oc=5\" target=\"_blank\">이 대통령 “김민석의 ’미친’ 계엄 예측…국민이 위기 이겨내“</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스TV</font>",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKbjV3RG1zaW8yS0hKQTN0cjR4ZjUxUURVZHB0VXRWeGthQ2FWNTJyZFk0VDVzQUdOUmVacDZuRmxiQnNLZGJmaTRabUVUNFpqRkJGRVU3Z0dPT2VqblFMVTMycTF5bjA?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 05:34:00 GMT",
-        "source": "연합뉴스TV",
-        "ageHours": 0.3
+        "id": "30eb755db4c486d4c1119537ed1e7bef11940a393d189a6277e0814f9e888646",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "외교부, 조국 日 입국 거부에 유감·항의 전달…\"사실관계 확인 요청\" > 뉴스포커스 - SeattleN",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE9MUUNSWl9JeXZEOXpFTDRjMjRkRHRsdkRwNXJrZC1vOWZLQm1IekRYSkNYZmlrRGtyX0JrYkRyb1JlbEszSWNzZGVrTng?oc=5\" target=\"_blank\">외교부, 조국 日 입국 거부에 유감·항의 전달…\"사실관계 확인 요청\" > 뉴스포커스</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeattleN</font>",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9MUUNSWl9JeXZEOXpFTDRjMjRkRHRsdkRwNXJrZC1vOWZLQm1IekRYSkNYZmlrRGtyX0JrYkRyb1JlbEszSWNzZGVrTng?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 04:50:24 GMT",
+        "source": "SeattleN",
+        "ageHours": 1.2
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "eaf5a81dd5f9633266ebebee09cbd4c21ec36706f4164dce93bf04503b2f6072",
-    "title": "이준석·한동훈, 한준호 동시 저격…\"인종혐오자 사퇴\" \"허언증 안돼\" - 조세일보",
+    "postId": "d8f54f303eb677c0585b2435c8663d36df1d6810069272c897507aad4ffb406e",
+    "title": "李대통령 \"尹계엄 확신…김민석 '미친' 예측, 국민에 대비 효과\" - 연합뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "47276877037",
-    "sentAt": "2026-12-04T05:51:16.937Z"
+    "runId": "47278070572",
+    "sentAt": "2026-12-04T06:01:20.018Z"
   }
 }
