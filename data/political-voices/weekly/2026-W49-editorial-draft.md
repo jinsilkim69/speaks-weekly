@@ -13573,3 +13573,29 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 지지율 40%…부정평가 50% [한국갤럽] - CBC뉴스
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 지지율 40%…부정평가 50%
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KVl9CLVhoeV92S1l3LTR5a3BLOEF3dlZvUXJVWDB5TklncHE2d2trUDEta1FlcExXYUdBcHNEbnJBbWYwSkdzX3NXYlVDWWV0bV9KbU45MmlNbVJtUWRET3hsajQ0V1kt?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 이 대통령 "윤계엄 확신 김민석 '미친' 예측, 국민에 대비 효과" - YTN
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이 대통령 "윤계엄 확신 김민석 '미친' 예측, 국민에 대비 효과"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pdnhPSXhUdlVON01HWUhURjEyY0oxeXhBQ1JBZUY0NVozTGNSZTdILW55MkFMOEVpZC1Jdmw3SXUwd1Zrem5DSkdmaGp4ZmhkekQzX0JEeERlbDBaT2c?oc=5)
+
+---
+
