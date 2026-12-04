@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T22:01:14.770Z",
+  "lastCheckedAt": "2026-12-04T22:11:16.090Z",
   "seenPostIds": {
-    "e40d42b64393bffba812de3a0bc86e64aadcd473259688a802ebb88193139cce": {
-      "seenAt": "2026-12-02T12:21:16.758Z",
-      "title": "\"반도체 호황 과실 국민과 나누겠다\"…'K-보너스' 띄운 김민석 - 머니투데이",
-      "targetName": "김민석"
-    },
     "f626e5fcd336354dd77e103dde34a49f8b7c54270a3e08253161c3170773f387": {
       "seenAt": "2026-12-02T12:41:17.740Z",
       "title": "이재명 대통령 광인 행태 언급…유시민 비판 뒤 공방 - شبكة تواصل الإخبارية",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-04T22:01:16.119Z",
       "title": "Trump Team Wages Weird War Over John Wayne Airport Renaming - The New Republic",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "efcdbd3d0ff222d1948c921fda379d0bc595675008876aa769f1bde1992f647c": {
+      "seenAt": "2026-12-04T22:11:17.195Z",
+      "title": "Trump Questions ‘If America Would Have Been Better Off’ If He Never Ran for President in ‘It’s a Wonderful Life’ AI Clip - People.com",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "ddc3b41793b112483b2d85c34872f15f8b50c96b9d9602fc02596cd5c7937b61",
-    "title": "Trump Team Wages Weird War Over John Wayne Airport Renaming - The New Republic",
+    "postId": "efcdbd3d0ff222d1948c921fda379d0bc595675008876aa769f1bde1992f647c",
+    "title": "Trump Questions ‘If America Would Have Been Better Off’ If He Never Ran for President in ‘It’s a Wonderful Life’ AI Clip - People.com",
     "bot": "jongsuk_pol_bot",
-    "runId": "47434118987",
-    "sentAt": "2026-12-04T22:01:15.524Z"
+    "runId": "47435738513",
+    "sentAt": "2026-12-04T22:11:16.674Z"
   }
 }
