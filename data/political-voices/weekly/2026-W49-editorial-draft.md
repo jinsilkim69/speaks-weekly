@@ -13131,3 +13131,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 윤상현 “홍준표 선배, 품격 보여달라”…洪 ‘한동훈 갈아타기’ 반박 - 헤럴드경제
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 윤상현 “홍준표 선배, 품격 보여달라”…洪 ‘한동훈 갈아타기’ 반박
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FdkJNNGxROUFnQkl1QnpWYmkySlM4N0lMOGZTQzN6bkhDUWd0S3dnS0lXS1BCeTRmVFNsVDlodF9oenBrU1BhZTN2TkJJVWJ3ZWJEemRn?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 상식·이성 안 통해 직접 조율?…李, 7일 김민석·정청래와 만찬 - 아시아투데이
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 상식·이성 안 통해 직접 조율?…李, 7일 김민석·정청래와 만찬
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE1WWDhvaF9aSjFHNi11Z2cyNUlDYTdEQWpuNGZsb2kxSUt5dFNMb08za2dTUDFrRVY5SFFRS3BUWmozVEJydFlwTzZCS1lWTGRvcjF5aEN2NFBkQjlQa25rYzVSVnBLdmQ3TjZrcnNR?oc=5)
+
+---
+
