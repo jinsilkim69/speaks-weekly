@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T20:11:16.357Z",
+  "lastCheckedAt": "2026-12-04T20:21:14.471Z",
   "seenPostIds": {
-    "8434d1d884659461aa5ef94384bbb9ce3d5e0fb25bc35a15ce77ec62125ace72": {
-      "seenAt": "2026-12-02T10:51:22.496Z",
-      "title": "[전격시사] 신장식 조국혁신당 대표 - “국힘 ‘윤 어게인’ 주류화 심각, 제도권 극우 세력 막을 것…‘탄핵 반대’ 법관대표들, 고발할 것” 조국혁신당 “자강 필요”, 왜? - KBS 뉴스",
-      "targetName": "조국"
-    },
     "62705b3827f98afb6a11dc3585b0491dbbc23342c4c4d27ccaa4611e2a1acf31": {
       "seenAt": "2026-12-02T10:51:23.238Z",
       "title": "'Absolute chaos': Gunman charges White House correspondents' dinner checkpoint with Trump inside - ABC News - Breaking News, Latest News and Videos",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-04T20:11:17.625Z",
       "title": "Trump reacts to ‘sleazebag’ Bolton’s sentence: ‘This is what should happen’ - The Hill",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "6af2fca116cb49c6807544d9228333e654a78186ca24496c3211e723e1a64403": {
+      "seenAt": "2026-12-04T20:21:15.529Z",
+      "title": "Eric Trump’s New Venture Fund, Perigon, Promises Special Access to Deals - The New York Times",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "22b94835011310984fb0392a2d6932dc0b472476467747b85e3ede413e3612e8",
-    "title": "Trump reacts to ‘sleazebag’ Bolton’s sentence: ‘This is what should happen’ - The Hill",
+    "postId": "6af2fca116cb49c6807544d9228333e654a78186ca24496c3211e723e1a64403",
+    "title": "Eric Trump’s New Venture Fund, Perigon, Promises Special Access to Deals - The New York Times",
     "bot": "jongsuk_pol_bot",
-    "runId": "47415950274",
-    "sentAt": "2026-12-04T20:11:16.946Z"
+    "runId": "47417668545",
+    "sentAt": "2026-12-04T20:21:15.032Z"
   }
 }
