@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T07:51:24.679Z",
+  "lastCheckedAt": "2026-12-04T08:01:17.623Z",
   "seenPostIds": {
-    "cf7d0da41893f632d6e3f4e092a17e8cab90c95f41fe645115a34cc24b253c64": {
-      "seenAt": "2026-12-02T04:31:25.505Z",
-      "title": "[남도초대석] 천하람은 왜 다시 순천인가 - 남도방송",
-      "targetName": "천하람"
-    },
     "c7c68cdd4696710c2c29de703c01cd314850baf4e14c1e30c797338584705c12": {
       "seenAt": "2026-12-02T04:51:15.330Z",
       "title": "Trump supports Iraqi PM’s disarmament - Middle East Eye",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-04T07:51:26.410Z",
       "title": "李 대통령 “김민석 尹 계엄 예측, 대응에 큰 도움 돼” - 중앙일보",
       "targetName": "김민석"
+    },
+    "f3a9e09f5ce810629ec3460f86f801d1903feeb4e723102cc5e30c5df7e24a10": {
+      "seenAt": "2026-12-04T08:01:19.321Z",
+      "title": "송영길 \"정청래, '최민희의 강' 건너라\"…발끈한 鄭 \"입도 싸다\" - 프레시안",
+      "targetName": "송영길"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "780ed3bd34d1aaf8adff6116c1aaa939a733bd1d3838e4fe7ebd2601be0ff6e0",
-    "title": "李 대통령 “김민석 尹 계엄 예측, 대응에 큰 도움 돼” - 중앙일보",
+    "postId": "f3a9e09f5ce810629ec3460f86f801d1903feeb4e723102cc5e30c5df7e24a10",
+    "title": "송영길 \"정청래, '최민희의 강' 건너라\"…발끈한 鄭 \"입도 싸다\" - 프레시안",
     "bot": "jongsuk_pol_bot",
-    "runId": "47292532489",
-    "sentAt": "2026-12-04T07:51:25.710Z"
+    "runId": "47293884350",
+    "sentAt": "2026-12-04T08:01:18.599Z"
   }
 }
