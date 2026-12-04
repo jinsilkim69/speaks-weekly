@@ -11779,3 +11779,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 홍준표, 윤석열·김건희·한동훈 싸잡아 비판…"깜도 아니었다" - JTBC
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 홍준표, 윤석열·김건희·한동훈 싸잡아 비판…"깜도 아니었다"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TSFVIeW5TTi1QbHA0VWQyb2JTRTJNWHBLUUF3cE5oR191LURRTU1OOWI1eVIzZzg1dmF6bFoxV3hFQmo2a3JRRkFBamJ6cXpsRWJ6Zg?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 계엄 때 조국에게 화가 났던 정구승? #shorts - 오마이TV - OhmyNews
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 계엄 때 조국에게 화가 났던 정구승? #shorts
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMif0FVX3lxTE1QbWpkdmFHRWxhaXZfR2t4RFJSSVhURkl1aWJpYVNaalRRX2lnWUlHY0pBNTBoVEkyMzltUW5VY2ZNX2wwTlh0Z2JfUWxCWGVfU1dJSF9hb1ppVkFmM3JpU3EyQmJKWmp1UHlaZWdHYUd0M0hyTzJHMkxwYTlKRDQ?oc=5)
+
+---
+
