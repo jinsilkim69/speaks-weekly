@@ -12624,3 +12624,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래 “최민희 2년 징계면 김민석은 20년”…與 계파 갈등 재점화 - 전자신문
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 “최민희 2년 징계면 김민석은 20년”…與 계파 갈등 재점화
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zV081VmdLc19kaGN4M2J2anZXdGkybnJzMFA5U3RvcmJYLUhRNVdzQlh3RTR5c1FOOWZoNzdPNmlyc0h3YW45U3FnWnd0dw?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 “최민희 2년 징계면 김민석은 20년”…與 계파 갈등 재점화 - 전자신문
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 “최민희 2년 징계면 김민석은 20년”…與 계파 갈등 재점화
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zV081VmdLc19kaGN4M2J2anZXdGkybnJzMFA5U3RvcmJYLUhRNVdzQlh3RTR5c1FOOWZoNzdPNmlyc0h3YW45U3FnWnd0dw?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** ‘팔로워 106만’ 조국 트위터, 돌연 사라졌다 복구 - JTBC
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] ‘팔로워 106만’ 조국 트위터, 돌연 사라졌다 복구
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mQ0hVeUN1aGlYV2ZWMExoUlhHSkdCaVlYNWdLTFZJRWstNW9iQVZNb1ZLMmJuM3N4ZE1RN3V0R2tib3RqU1R1aUZ4aXE0dE5uV25KbA?oc=5)
+
+---
+

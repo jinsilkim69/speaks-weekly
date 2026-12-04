@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T06:41:16.801Z",
+  "lastCheckedAt": "2026-12-04T06:51:24.073Z",
   "seenPostIds": {
-    "38914286a2aa31cbc0713efda4d21d05f6fef3d76bbf00eb186477b1a0180fed": {
-      "seenAt": "2026-12-02T03:21:17.407Z",
-      "title": "이재명 대통령 “권력 얻거나 잃을 때 극단 행태 보이는 사람들 안타깝다” - 스페셜타임스",
-      "targetName": "이재명"
-    },
-    "790f40495818c1ec44b4fe4acd04493001c4a8db1f74269be5ab3317f4ee9dd9": {
-      "seenAt": "2026-12-02T03:21:18.059Z",
-      "title": "“한동훈, 전대 출마 뜻 있어···복당하면 관망파 60~70명 동참할 것” - 주간경향",
-      "targetName": "한동훈"
-    },
-    "f735dc7c0d7eb4f0554dddd65402ae39ba2e06c5ae39b0de82b73e3b34e677ca": {
-      "seenAt": "2026-12-02T03:31:15.300Z",
-      "title": "“국정농단·조국·대장동수사했지만… 공소취소 특검 웃겨” - 문화일보",
-      "targetName": "조국"
-    },
     "5d605549bf5b004ce9486dc2679b6b84806df9f08f6ff5e00da463d58d79b64a": {
       "seenAt": "2026-12-02T03:41:16.401Z",
       "title": "[남도초대석] 천하람은 왜 다시 순천인가 - 남도방송",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-04T06:41:19.808Z",
       "title": "이 대통령 \"김민석의 '미친' 계엄 예측, 대비에 큰 도움\"…與 내홍 속 金에 힘 실어주나 - www.hidomin.com",
       "targetName": "김민석"
+    },
+    "398dc6360be373200fa291696e1a9670a0a067b43f0330273236505293aaaa01": {
+      "seenAt": "2026-12-04T06:51:25.926Z",
+      "title": "정청래 “최민희 2년 징계면 김민석은 20년”…與 계파 갈등 재점화 - 전자신문",
+      "targetName": "김민석"
+    },
+    "4fd6c8f40007bb9cf2d91fd052b176d70c3874708fccce0f6d27b2443d8727dc": {
+      "seenAt": "2026-12-04T06:51:26.685Z",
+      "title": "정청래 “최민희 2년 징계면 김민석은 20년”…與 계파 갈등 재점화 - 전자신문",
+      "targetName": "정청래"
+    },
+    "ec4edae09d0cbfa29f5088cbb1b56ac0d9e3d63827f88eea2e907c7cdfb05150": {
+      "seenAt": "2026-12-04T06:51:27.453Z",
+      "title": "‘팔로워 106만’ 조국 트위터, 돌연 사라졌다 복구 - JTBC",
+      "targetName": "조국"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "398dc6360be373200fa291696e1a9670a0a067b43f0330273236505293aaaa01",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "정청래 “최민희 2년 징계면 김민석은 20년”…與 계파 갈등 재점화 - 전자신문",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zV081VmdLc19kaGN4M2J2anZXdGkybnJzMFA5U3RvcmJYLUhRNVdzQlh3RTR5c1FOOWZoNzdPNmlyc0h3YW45U3FnWnd0dw?oc=5\" target=\"_blank\">정청래 “최민희 2년 징계면 김민석은 20년”…與 계파 갈등 재점화</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">전자신문</font>",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zV081VmdLc19kaGN4M2J2anZXdGkybnJzMFA5U3RvcmJYLUhRNVdzQlh3RTR5c1FOOWZoNzdPNmlyc0h3YW45U3FnWnd0dw?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 06:24:24 GMT",
-        "source": "전자신문",
-        "ageHours": 0.3
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "4fd6c8f40007bb9cf2d91fd052b176d70c3874708fccce0f6d27b2443d8727dc",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "정청래 “최민희 2년 징계면 김민석은 20년”…與 계파 갈등 재점화 - 전자신문",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zV081VmdLc19kaGN4M2J2anZXdGkybnJzMFA5U3RvcmJYLUhRNVdzQlh3RTR5c1FOOWZoNzdPNmlyc0h3YW45U3FnWnd0dw?oc=5\" target=\"_blank\">정청래 “최민희 2년 징계면 김민석은 20년”…與 계파 갈등 재점화</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">전자신문</font>",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zV081VmdLc19kaGN4M2J2anZXdGkybnJzMFA5U3RvcmJYLUhRNVdzQlh3RTR5c1FOOWZoNzdPNmlyc0h3YW45U3FnWnd0dw?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 06:24:24 GMT",
-        "source": "전자신문",
-        "ageHours": 0.3
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "ec4edae09d0cbfa29f5088cbb1b56ac0d9e3d63827f88eea2e907c7cdfb05150",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "‘팔로워 106만’ 조국 트위터, 돌연 사라졌다 복구 - JTBC",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mQ0hVeUN1aGlYV2ZWMExoUlhHSkdCaVlYNWdLTFZJRWstNW9iQVZNb1ZLMmJuM3N4ZE1RN3V0R2tib3RqU1R1aUZ4aXE0dE5uV25KbA?oc=5\" target=\"_blank\">‘팔로워 106만’ 조국 트위터, 돌연 사라졌다 복구</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">JTBC</font>",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mQ0hVeUN1aGlYV2ZWMExoUlhHSkdCaVlYNWdLTFZJRWstNW9iQVZNb1ZLMmJuM3N4ZE1RN3V0R2tib3RqU1R1aUZ4aXE0dE5uV25KbA?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 00:24:17 GMT",
-        "source": "JTBC",
-        "ageHours": 6.3
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "bd21b1b2251a3853efb8964a819c926642bb598c9b186065db2992cc52d74709",
@@ -2581,13 +2533,45 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "1266c89f6ed46dc97fee15917bd4b33042e19e56abbc20477f1975de1bae4b60",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "이재명 대통령 무역의 날 기념식 참석…수출 1조 달러 달성에 \"빛나는 성취\" - 연합뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YNTZkbzdsMVNqVU90SXkyYjhZVVZWaERaZ1Rnd3Q1MzcyWjNJZVpRbDB3b3VscS1RYWtPSHU5TXJBdGJvWEx6S3RyX3RlWWEtaF9NZ05zMG02SjQ?oc=5\" target=\"_blank\">이재명 대통령 무역의 날 기념식 참석…수출 1조 달러 달성에 \"빛나는 성취\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YNTZkbzdsMVNqVU90SXkyYjhZVVZWaERaZ1Rnd3Q1MzcyWjNJZVpRbDB3b3VscS1RYWtPSHU5TXJBdGJvWEx6S3RyX3RlWWEtaF9NZ05zMG02SjQ?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 02:02:55 GMT",
+        "source": "연합뉴스",
+        "ageHours": 4.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "40806c7de93b5643b70d3e05af2552feb5f177d8357cc7b8141f3b6eb7ac39dc",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "차기 정치지도자 선호도…한동훈 10%·오세훈 8%·조국 6% [한국갤럽] - 서울경제",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jVFpweTE1b183dGFNa3Z2NHluUkVoUmV3SEdYYS1KWVVuOUhUV0hmNXJpV0R2bjgtQkU1SC1aUE52aWwtc1NsbnQtRUZkTFFYa3fSAVNBVV95cUxNcWpEWnJ6Q29TZ3N0cmxadmJQVzhkMzFBeExPNFVOendEMndxX2tKVi01RlFaUkNIYTQyd3duSFFlZ0NPTkZhckE2MHB0emdZNDI4QQ?oc=5\" target=\"_blank\">차기 정치지도자 선호도…한동훈 10%·오세훈 8%·조국 6% [한국갤럽]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">서울경제</font>",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jVFpweTE1b183dGFNa3Z2NHluUkVoUmV3SEdYYS1KWVVuOUhUV0hmNXJpV0R2bjgtQkU1SC1aUE52aWwtc1NsbnQtRUZkTFFYa3fSAVNBVV95cUxNcWpEWnJ6Q29TZ3N0cmxadmJQVzhkMzFBeExPNFVOendEMndxX2tKVi01RlFaUkNIYTQyd3duSFFlZ0NPTkZhckE2MHB0emdZNDI4QQ?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 06:00:38 GMT",
+        "source": "서울경제",
+        "ageHours": 0.8
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "8647765e9348dfd6d848a29ded79084c573f13da2106a1c9bb7da851ddfca525",
-    "title": "이 대통령 \"김민석의 '미친' 계엄 예측, 대비에 큰 도움\"…與 내홍 속 金에 힘 실어주나 - www.hidomin.com",
+    "postId": "ec4edae09d0cbfa29f5088cbb1b56ac0d9e3d63827f88eea2e907c7cdfb05150",
+    "title": "‘팔로워 106만’ 조국 트위터, 돌연 사라졌다 복구 - JTBC",
     "bot": "jongsuk_pol_bot",
-    "runId": "47283221589",
-    "sentAt": "2026-12-04T06:41:19.406Z"
+    "runId": "47284535261",
+    "sentAt": "2026-12-04T06:51:27.052Z"
   }
 }
