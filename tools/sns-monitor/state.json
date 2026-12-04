@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-04T16:11:15.383Z",
+  "lastCheckedAt": "2026-12-04T16:21:15.821Z",
   "seenPostIds": {
     "101a576fbbe69d3daf48abb72911155f60a5da23ececaabdb5c40bb9f1be3117": {
       "seenAt": "2026-12-02T09:31:18.564Z",
@@ -2500,14 +2500,24 @@
       "seenAt": "2026-12-04T15:51:15.636Z",
       "title": "장동혁 \"당원게시판 셧다운, 한동훈 비서실이 지시 확인\" - 조선일보",
       "targetName": "한동훈"
+    },
+    "e836303f9c1853573927efc9f7c12e223f391fca7f271f77c27b7acf50536374": {
+      "seenAt": "2026-12-04T16:21:17.368Z",
+      "title": "이 대통령, 7일 만찬 중재 나서지만...정청래, 여전한 앙금 - YTN",
+      "targetName": "정청래"
+    },
+    "90987e3203c87b049c6fdc00efa9a9426c46b9a830860a89abd5aa24c42deefd": {
+      "seenAt": "2026-12-04T16:21:18.068Z",
+      "title": "정청래 “’신천지 사과’ 당원들 움직임 있어야 저도 뜻 받들어 해결“ - 연합뉴스TV",
+      "targetName": "정청래"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "d28bbbaad53af19bc09b3fd9bd6031b1fe7382542180515c50ff38dea188a0c3",
-    "title": "장동혁 \"당원게시판 셧다운, 한동훈 비서실이 지시 확인\" - 조선일보",
+    "postId": "90987e3203c87b049c6fdc00efa9a9426c46b9a830860a89abd5aa24c42deefd",
+    "title": "정청래 “’신천지 사과’ 당원들 움직임 있어야 저도 뜻 받들어 해결“ - 연합뉴스TV",
     "bot": "jongsuk_pol_bot",
-    "runId": "47369352511",
-    "sentAt": "2026-12-04T15:51:15.079Z"
+    "runId": "47374927394",
+    "sentAt": "2026-12-04T16:21:17.702Z"
   }
 }
