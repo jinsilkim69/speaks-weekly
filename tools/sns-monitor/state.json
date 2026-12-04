@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T19:31:13.864Z",
+  "lastCheckedAt": "2026-12-04T19:41:15.457Z",
   "seenPostIds": {
-    "3c8122cce31100b7474eefd623e8b699a4fe58e643634bd8dbd280e558e57f9f": {
-      "seenAt": "2026-12-02T10:31:20.288Z",
-      "title": "李대통령 ‘권력에 광인 행태’ 말하자…이준석 “자기소개인가?” - 경기일보",
-      "targetName": "이준석"
-    },
     "38bf8ef4b2a71e3e2e6a9238f8ff606c336a131ad7ac9b8dffc1fbd99ae45237": {
       "seenAt": "2026-12-02T10:41:26.433Z",
       "title": "“험난한 전쟁”…한동훈, 제명 10개월 만에 법적 대응 - 채널A",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-04T19:31:14.495Z",
       "title": "Trump Celebrates John Bolton’s Prison Sentence Over Classified Docs - The New Republic",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "c8eabba5ad17bd6fed7b52e25f3a3046ec65221e93a3ff8ba31270e8ef3ea3d2": {
+      "seenAt": "2026-12-04T19:41:16.908Z",
+      "title": "박정훈 \"한동훈 '제명 효력 정지' 가처분 시작…조용히 지켜볼 시점\" - 머니투데이",
+      "targetName": "한동훈"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "d2e732a4cb848c26d8ea244d06bc2675dcfe2e4da01d1cb2c46e35fb6142b5cd",
-    "title": "Trump Celebrates John Bolton’s Prison Sentence Over Classified Docs - The New Republic",
+    "postId": "c8eabba5ad17bd6fed7b52e25f3a3046ec65221e93a3ff8ba31270e8ef3ea3d2",
+    "title": "박정훈 \"한동훈 '제명 효력 정지' 가처분 시작…조용히 지켜볼 시점\" - 머니투데이",
     "bot": "jongsuk_pol_bot",
-    "runId": "47407361637",
-    "sentAt": "2026-12-04T19:21:15.757Z"
+    "runId": "47410834061",
+    "sentAt": "2026-12-04T19:41:16.332Z"
   }
 }
