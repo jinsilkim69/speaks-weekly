@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T17:31:18.446Z",
+  "lastCheckedAt": "2026-12-04T17:41:23.702Z",
   "seenPostIds": {
-    "6ae3baf2b6e18be7b0711bea6101dbdf57bd6ea5faad8246391f4023c0907e4b": {
-      "seenAt": "2026-12-02T10:11:17.185Z",
-      "title": "이재명 대통령, 유시민 ‘권력 중독’ 비판에 맞불 - 시사위크",
-      "targetName": "이재명"
-    },
     "63a36e9b3a93ecd6d55c7de0db99a5133c8d74622864fc045913dcac3c34a210": {
       "seenAt": "2026-12-02T10:11:17.841Z",
       "title": "[심층분석]한동훈 가처분은 명백한 ‘자충수’...인용돼도 당게논란 ‘급부상 불가피’ - 더퍼블릭",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-04T17:31:19.902Z",
       "title": "조국 지지 이호철 징계 안 한 與…\"전략공천이 진영 분열 야기\" 수긍 - 뉴스1",
       "targetName": "조국"
+    },
+    "45ced22bfdaf195fa5595bf3916e5731e2fa0fae3399cb7e46590c17bd7671f8": {
+      "seenAt": "2026-12-04T17:41:25.231Z",
+      "title": "이 대통령, 7일 만찬 중재 나서지만...정청래, 여전한 앙금 - YTN",
+      "targetName": "정청래"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "fb58dd598dcc14ecb80685dd64ebb78fa835c662bb29866bf4e0ce84ac14770b",
-    "title": "조국 지지 이호철 징계 안 한 與…\"전략공천이 진영 분열 야기\" 수긍 - 뉴스1",
+    "postId": "45ced22bfdaf195fa5595bf3916e5731e2fa0fae3399cb7e46590c17bd7671f8",
+    "title": "이 대통령, 7일 만찬 중재 나서지만...정청래, 여전한 앙금 - YTN",
     "bot": "jongsuk_pol_bot",
-    "runId": "47387830545",
-    "sentAt": "2026-12-04T17:31:19.203Z"
+    "runId": "47389622426",
+    "sentAt": "2026-12-04T17:41:24.727Z"
   }
 }
