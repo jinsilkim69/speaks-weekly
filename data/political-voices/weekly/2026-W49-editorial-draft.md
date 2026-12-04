@@ -13833,3 +13833,16 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 제명 놓고 벌어진 진실게임 - 굿모닝충청
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 제명 놓고 벌어진 진실게임
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMickFVX3lxTE5sRWd4ajc2WHhSV0F3RHdrVnpPUGZyNThENjNiTGlkYzJvRGRFMnZfc3RFb0N5aGdRbnh1bXl2NWZkb2ZxMEV3SmlyUzl6RDZpYWhLSkdxbDVwaHRGV1JMUUxla0dYODVVRVJDNWRhdE1JUQ?oc=5)
+
+---
+
