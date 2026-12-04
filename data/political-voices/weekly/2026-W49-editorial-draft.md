@@ -13235,3 +13235,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령, 청소년 동원 SNS 마약 유통에 “강력 대응”…53명 구속 - 시선뉴스
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령, 청소년 동원 SNS 마약 유통에 “강력 대응”…53명 구속
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE1naHUtVzhwNTFkQWpneXFMYkx0U1k4MTFEQ1J0QTR5MlI2UFp0XzhJa2pfbEVETm5pUzltUUpyRjdEam8xSURiN29kZlExcEJrYzFwMnlmMk52NnNGM08yMFRYa1hQQzJ6TmVRbXFn0gFyQVVfeXFMT1lYNGEydm9jYTZLc0lmNlJKd19QX3RhdE5XQndkOXhkNGFkYUhBc0UyYjlpa3h5NFBERUhyWjVaVlNvTXliRDNmeS1oRGFQSDYxTGc5WFpGeGNWaHdmY3BhN2lRNk8wdjJ5N092cDhwR1ZB?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 차기 정치 지도자 선호도 한동훈 10%·오세훈 8%·조국 6%…김민석·장동혁 4% - 연합뉴스TV
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 차기 정치 지도자 선호도 한동훈 10%·오세훈 8%·조국 6%…김민석·장동혁 4%
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84eFNoVFhvb2dqTnV3djRUZzJEdWNtanNWM3R1dzV3a1NLeEZKZkdONi1kd0gweHBnVC1JT0U5cDZkQk1HVXRMamV5V0loMS1PZVZERkJoR2RpRlFtVngydEx2cjNxbEE?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 야쿠자 심부름꾼이 된 소년, 조국을 꿈꾸다 [핫웹툰] - 서울경제
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 야쿠자 심부름꾼이 된 소년, 조국을 꿈꾸다
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Dakd4T3dXQk5IaEFMa0xqb0VHMnhfREp6NkYyMFlIU1lsSm1hMmxTQXU0SHV1ODl0UTBuZGhYLWdoUWQtampHRFE2X0hpcWFNNGfSAVNBVV95cUxQQUR4bUZtOGtsZms1ZFZqUG41blg0Z25Zd2JwVlZrZDRmck9FR25ZYUlCclNkcV9QeDZ2QXY1Q052TVhPUklMc2owSmVuZ1NFeVQ1OA?oc=5)
+
+---
+
