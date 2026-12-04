@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T23:31:15.556Z",
+  "lastCheckedAt": "2026-12-04T23:41:20.795Z",
   "seenPostIds": {
-    "a3c2cd52923ed5286e8db04675308de70307fed8f366874b6c142a3f96fee002": {
-      "seenAt": "2026-12-02T13:41:16.440Z",
-      "title": "Trump praises permitting reform passage: ‘Investment will pour in’ - The Hill",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "e73e704cb034548c6275e69af99f94a6d4e032941d3e02a5a92c657e0b3915fa": {
       "seenAt": "2026-12-02T13:51:21.011Z",
       "title": "김민석에 \"신천지 의혹, 책임 묻지 않겠다\"는 최민희…중징계 뒤집힐까 - 프레시안",
@@ -2505,14 +2500,24 @@
       "seenAt": "2026-12-04T23:31:16.776Z",
       "title": "‘조국 지지’ 이호철 징계 안 한 민주 윤리위 “김용남, 당 정체성 부합 의구심” - 주간경향",
       "targetName": "조국"
+    },
+    "ff49b322786a6d55d05efa0892584d6e72b3c90b2ac5fe18368d76d8d3283551": {
+      "seenAt": "2026-12-04T23:41:22.164Z",
+      "title": "홍준표 \"한동훈으로 갈아타\"…윤상현 \"자신의 정치 여정 돌아보라\" - 뉴스1",
+      "targetName": "한동훈"
+    },
+    "3a3e0f863517eb61fb1073a8ac1b6737c3189d3dcbaebe6b4ba30b3f1aa2d840": {
+      "seenAt": "2026-12-04T23:41:22.747Z",
+      "title": "Trump Media transfers $25 million to cover Blockchain.com margin call, source says - Reuters",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "cd040195b0f32af5267213a04ef7fc964243adb0b033c452322315fd11861e87",
-    "title": "‘조국 지지’ 이호철 징계 안 한 민주 윤리위 “김용남, 당 정체성 부합 의구심” - 주간경향",
+    "postId": "3a3e0f863517eb61fb1073a8ac1b6737c3189d3dcbaebe6b4ba30b3f1aa2d840",
+    "title": "Trump Media transfers $25 million to cover Blockchain.com margin call, source says - Reuters",
     "bot": "jongsuk_pol_bot",
-    "runId": "47447353905",
-    "sentAt": "2026-12-04T23:31:16.215Z"
+    "runId": "47448683269",
+    "sentAt": "2026-12-04T23:41:22.455Z"
   }
 }
