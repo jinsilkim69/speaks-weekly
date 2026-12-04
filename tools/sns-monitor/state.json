@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T15:41:16.204Z",
+  "lastCheckedAt": "2026-12-04T15:51:14.477Z",
   "seenPostIds": {
-    "56bf94eeff4ae1b97ea956599203d1dec2747b5277375721ab9672b787109394": {
-      "seenAt": "2026-12-02T09:21:23.491Z",
-      "title": "최민희 한발 물러섰지만, 김민석 책임론 또 꺼낸 이성윤… 친청 미묘한 균열 - 아시아투데이",
-      "targetName": "김민석"
-    },
-    "b213c12d42a6ea38af2de9012db8d9c78b86df7941aa60924c87df8ddeb0f6d5": {
-      "seenAt": "2026-12-02T09:31:17.178Z",
-      "title": "정청래 \"속초해경 72정 인양 예산 반영…유가족 한 풀기를\" - 뉴스1",
-      "targetName": "정청래"
-    },
     "8182add004661ca19cf1e94cb3b345bb8b6eef0afb192e76ff7a8c0d97b3f58f": {
       "seenAt": "2026-12-02T09:31:17.878Z",
       "title": "로버트 잉거솔 인용한 李대통령에 이준석 “자기 소개 박력있다” - 문화일보",
@@ -2510,14 +2500,19 @@
       "seenAt": "2026-12-04T15:41:18.252Z",
       "title": "Trump East Potomac golf course plan advances despite opposition - The Hill",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "d28bbbaad53af19bc09b3fd9bd6031b1fe7382542180515c50ff38dea188a0c3": {
+      "seenAt": "2026-12-04T15:51:15.636Z",
+      "title": "장동혁 \"당원게시판 셧다운, 한동훈 비서실이 지시 확인\" - 조선일보",
+      "targetName": "한동훈"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "fdc5606d6a0448c0d2fb8bc0da0ee24b86b64e8faf84bff1b89a1d193d7e84f9",
-    "title": "Trump East Potomac golf course plan advances despite opposition - The Hill",
+    "postId": "d28bbbaad53af19bc09b3fd9bd6031b1fe7382542180515c50ff38dea188a0c3",
+    "title": "장동혁 \"당원게시판 셧다운, 한동훈 비서실이 지시 확인\" - 조선일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47367513746",
-    "sentAt": "2026-12-04T15:41:17.916Z"
+    "runId": "47369352511",
+    "sentAt": "2026-12-04T15:51:15.079Z"
   }
 }
