@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T16:41:21.048Z",
+  "lastCheckedAt": "2026-12-04T16:51:16.365Z",
   "seenPostIds": {
-    "30764f7c566e3432a63cbf21aab9f3f56bc6fd3039f0a433ec0c644d7c758c17": {
-      "seenAt": "2026-12-02T09:51:19.171Z",
-      "title": "이준석, 이재명의 '권력의 광인 행태' 글에 \"왜 자꾸 자기소개 하나?\" - 사이렌스",
-      "targetName": "이준석"
-    },
     "c014897f21e979f90dd832cae87ce98af9e095cb01983726a8461fe5a599e412": {
       "seenAt": "2026-12-02T09:51:19.884Z",
       "title": "오세훈·조국, 차기 대선후보 적합도 1위·4위 - 부산일보",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-04T16:41:22.750Z",
       "title": "“최민희 강 건너야” 송영길에 정청래 “거 참 말 많으시다” - 문화일보",
       "targetName": "정청래"
+    },
+    "272587d05f46f8967ae15bb3291ad1245669c0cc08d7b1834a8b58b800e7745c": {
+      "seenAt": "2026-12-04T16:51:17.850Z",
+      "title": "No, Donald Trump did not post about Warren Buffett death, post is fake - USA Today",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "582ce87c0828adc91237212330c385afd584a31365df07ac8529bfdb22b87023",
-    "title": "“최민희 강 건너야” 송영길에 정청래 “거 참 말 많으시다” - 문화일보",
+    "postId": "272587d05f46f8967ae15bb3291ad1245669c0cc08d7b1834a8b58b800e7745c",
+    "title": "No, Donald Trump did not post about Warren Buffett death, post is fake - USA Today",
     "bot": "jongsuk_pol_bot",
-    "runId": "47378691661",
-    "sentAt": "2026-12-04T16:41:21.990Z"
+    "runId": "47380538697",
+    "sentAt": "2026-12-04T16:51:17.178Z"
   }
 }
