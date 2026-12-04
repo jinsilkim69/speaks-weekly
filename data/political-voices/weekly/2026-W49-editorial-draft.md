@@ -12481,3 +12481,29 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 차기 대통령감 한동훈 10%로 1위…오세훈·조국·김민석·장동혁 순 - 주간조선
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 차기 대통령감 한동훈 10%로 1위…오세훈·조국·김민석·장동혁 순
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE5haFZLallGb2NxbENNeTR1Z2dwWHNxQURqa0NKM1dhTjBQa252V2E0NnBmbE16SDFxcFVXcWdZUjdQQVVBaG1wbS1jMWRwdmtyTGdCUkszLTBGdWNPcVlZREZXSms5VHBYY00w?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 외교부, 조국 日 입국 거부에 유감·항의 전달…"사실관계 확인 요청" > 뉴스포커스 - SeattleN
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 외교부, 조국 日 입국 거부에 유감·항의 전달…"사실관계 확인 요청" > 뉴스포커스
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9MUUNSWl9JeXZEOXpFTDRjMjRkRHRsdkRwNXJrZC1vOWZLQm1IekRYSkNYZmlrRGtyX0JrYkRyb1JlbEszSWNzZGVrTng?oc=5)
+
+---
+
