@@ -13157,3 +13157,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 장동혁 “한동훈 비서실, 셧다운 지시…당게 사건 브리핑할 것” - 중앙일보
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 장동혁 “한동훈 비서실, 셧다운 지시…당게 사건 브리핑할 것”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE95a09xcTVVSWRuaHFHTWZYdkd3SnRFOTYtYS04NEFNeDBiS0gwb0pLSDVfb3E0bHFKcEhCcV82dHVaME1wcWthTUlxWWZSbjQ2WEN2UFVR?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 李 대통령 "김민석·박선원 계엄 예측, 신속 대응에 큰 도움" | - 데일리굿뉴스
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 李 대통령 "김민석·박선원 계엄 예측, 신속 대응에 큰 도움" |
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMicEFVX3lxTE9fbi0zU2lwUm9zSWo3T2lxOFo1cmdxWV9kR2tCbDRsODR1MEUxS0dmLWtHbTZ1RG1DVTF0NzdGVFVPbTYyN2RTbm9SYXJhOU03T0oweXcwQVFUTXNnT2lrYnAtYjBjeXNDNF9jV0MyQUc?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Donald Trump Asks Congress for $1.5T for Military Budget as China Spending Soars - Military.com
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Donald Trump Asks Congress for $1.5T for Military Budget as China Spending Soars
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMihgFBVV95cUxNQlYyaFVEalh1US1ONkJKaDBYa1EzcDBzMXhuMmpqcEJ4YlpkNUR0Rk9razA1aWZuZDVtLVNlaFZiSGdRZ0YwWkM3aXFtVWpOeXJuVFdTdWV5MzVPcFFFSTJQc2Q3Y2xDaW5yQmRDemoxM0YwdXktQmNmUGs1ZmFXX3FaUkdhdw?oc=5)
+
+---
+
