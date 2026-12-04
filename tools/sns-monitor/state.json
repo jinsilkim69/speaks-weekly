@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T04:21:18.546Z",
+  "lastCheckedAt": "2026-12-04T04:31:16.576Z",
   "seenPostIds": {
-    "8553fe32ef010e52abda73a7360c3d25f4cbcd560e7c17ae491198021f85684e": {
-      "seenAt": "2026-12-02T00:51:24.632Z",
-      "title": "US House approves bipartisan energy permitting bill, sending it to Trump - Columbus Ledger-Enquirer",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "7719e6eb781acea4854a76cd12d639510907dfe4ba92a8639f841aff142a4712": {
       "seenAt": "2026-12-02T01:01:17.258Z",
       "title": "신장식 \"조국혁신당, 당명 바꾼다…민주당과 합당 검토 안 해\" - 조세일보",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-04T04:21:20.207Z",
       "title": "[속보] '싱가포르에 더러운 인종들 모여'…한준호 15년 전 발언에 이준석 '행안부 장관 후보자 사퇴하라' - 매일신문",
       "targetName": "이준석"
+    },
+    "90e7b37c803d5c466146d44a255720caf92807fc4991c81e46b485d3d5b3a0c0": {
+      "seenAt": "2026-12-04T04:31:18.244Z",
+      "title": "조국혁신당 전북도당 “경북대 추가 선정 확정 보도 사실과 달라” - 투데이안",
+      "targetName": "조국"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "28fba4bc5024f9cbb570e37f0ff05afbf8608b06d4e9dfaf984a87f321da3385",
-    "title": "[속보] '싱가포르에 더러운 인종들 모여'…한준호 15년 전 발언에 이준석 '행안부 장관 후보자 사퇴하라' - 매일신문",
+    "postId": "90e7b37c803d5c466146d44a255720caf92807fc4991c81e46b485d3d5b3a0c0",
+    "title": "조국혁신당 전북도당 “경북대 추가 선정 확정 보도 사실과 달라” - 투데이안",
     "bot": "jongsuk_pol_bot",
-    "runId": "47265910888",
-    "sentAt": "2026-12-04T04:21:19.627Z"
+    "runId": "47267131402",
+    "sentAt": "2026-12-04T04:31:17.543Z"
   }
 }
