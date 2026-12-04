@@ -12975,3 +12975,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 이재명 대통령, 7일 민주당 중진 13명 청와대 만찬…김민석·정청래 갈등 속 회동 - 더퍼블릭
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령, 7일 민주당 중진 13명 청와대 만찬…김민석·정청래 갈등 속 회동
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTFBNTVgteDBRc1MyZUhqOVhBZ2JtaGd5OFAxbVhWRkxpTTNDNF93Sm5vOHl3NVJ3NkF3dVAydnRMRFFBUFA2UG1vVkJ5emF5WUR6OWR5WDU1anZZQ2pvRFNOUTBjWEJueHZYbXNuX0JzQdIBb0FVX3lxTFBNTVgteDBRc1MyZUhqOVhBZ2JtaGd5OFAxbVhWRkxpTTNDNF93Sm5vOHl3NVJ3NkF3dVAydnRMRFFBUFA2UG1vVkJ5emF5WUR6OWR5WDU1anZZQ2pvRFNOUTBjWEJueHZYbXNuX0JzQQ?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** “다음 대통령은?” 한동훈 10%, 오세훈 8%, 조국 6% [한국갤럽] - 시사저널
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] “다음 대통령은?” 한동훈 10%, 오세훈 8%, 조국 6%
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE9oZVQzaUJJZmhYbFRwSi1jNmU1WXBQRV80cDJpMFJJZ1VHTzRYN2R1ZDlCV01LTkR2UGRjWnFSTzgtOVUtUVlFb2p3dmtVeTFpenpubjNzeDA0RmhmeWpjbTJJNVpVcVI2Nk1Jb3VNc9IBc0FVX3lxTFBQTjVSRUg2ZGxwcnRlcE1XM054azR3aU5DZVZjWEFVZDFHT016RXFOZWl0T2gtekd5ejRDdjlqTTAwdWFEX0RIZlYySW1INlFXSWcyVmxUMWJMVDBOdFZoallYSm5uUjhaTThDUEZTQ2d4eFU?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 이 대통령 “김민석 ‘미친’ 계엄 경고 통해…21세기 최대 위기 이겨내” - KBS 뉴스
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이 대통령 “김민석 ‘미친’ 계엄 경고 통해…21세기 최대 위기 이겨내”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RWE1uSDZZLUloYjVvaUJVaHRZUUYybms4ejljZEVXZDhEMUd4eU1fSlZxMUtwMFRXYWVuYl9oYVZzX3Bqa0R3RFZ4cHpMS2ZISmlCekRYUy01N0E?oc=5)
+
+---
+
