@@ -13625,3 +13625,29 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** No, Donald Trump did not post about Warren Buffett death, post is fake - Yahoo
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] No, Donald Trump did not post about Warren Buffett death, post is fake
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZkJORVpuSGkxU3pTUDA4OVNpTEhoNUxSQm9iTVkxTDJiRHVnNEN2ejlJaDFxckpuQWxVSVBPbUtJSFlncHItM3RCSmtONFBiWFFqRDc3VWJabWsyd19yYlhwWVZyQUhQczBfVTJHdlNTYUt6NGdRUG1HYUlnWWJLalVBRkpHUFJ6am00?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump East Potomac golf course plan advances despite opposition - The Hill
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump East Potomac golf course plan advances despite opposition
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMzdjdnBfNWVWbkMtWWhuaWZ3elY2dzQ4VmRGUmJfUlNUS0FwelFWMWNiRlEzV190UmRZQkl5WS1QcXpGRFVxMmo4OWotNmlhYm15Y0V1UFhfTUIzYzAtVFhJUWcwMHpiMXZ3SUhsSkNfSlFhX3BpVGpOaFNUM1NDbm92SDB2Y3JBZjlDc3lndmtHdnBWUVNfN25oSTFBcVJhTUtOcjFpUWs3WTFlVHpYNmJFS2d6N3Nrd2M5bVFmUXZ5b1EwTXZrcEtHamQ4MW5DMGF4dUFaTDJpM0wydHQtbnNDaWhVa3BNUkHSAeoBQVVfeXFMTjM3Y3ZwXzVlVm5DLVlobmlmd3pWNnc0OFZkRlJiX1JTVEtBcHpRVjFjYkZRM1dfdFJkWUJJeVktUHF6RkRVcTJqODlqLTZpYWJteWNFdVBYX01CM2MwLVRYSVFnMDB6YjF2d0lIbEpDX0pRYV9waVRqTmhTVDNTQ25vdkgwdmNyQWY5Q3N5Z3ZrR3ZwVlFTXzduaEkxQXFSYU1LTnIxaVFrN1kxZVR6WDZiRUtnejdza3djOW1RZlF2eW9RME12a3BLR2pkODFuQzBheHVBWkwyaTNMMnR0LW5zQ2loVWtwTVJB?oc=5)
+
+---
+

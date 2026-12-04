@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-04T15:31:34.288Z",
+  "lastCheckedAt": "2026-12-04T15:41:16.204Z",
   "seenPostIds": {
     "56bf94eeff4ae1b97ea956599203d1dec2747b5277375721ab9672b787109394": {
       "seenAt": "2026-12-02T09:21:23.491Z",
@@ -2500,14 +2500,24 @@
       "seenAt": "2026-12-04T15:11:16.687Z",
       "title": "Collapsing Trump Media living up to name - A.V. Club",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "2b56ba506bd796c00fb2891f54a245e4bf91f708d94c8ce050795d80a483876d": {
+      "seenAt": "2026-12-04T15:41:17.560Z",
+      "title": "No, Donald Trump did not post about Warren Buffett death, post is fake - Yahoo",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "fdc5606d6a0448c0d2fb8bc0da0ee24b86b64e8faf84bff1b89a1d193d7e84f9": {
+      "seenAt": "2026-12-04T15:41:18.252Z",
+      "title": "Trump East Potomac golf course plan advances despite opposition - The Hill",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "1dc148cbed17721c7d92d2d7b75da68fae8835c6601839d1cc0c064f139f4e26",
-    "title": "Collapsing Trump Media living up to name - A.V. Club",
+    "postId": "fdc5606d6a0448c0d2fb8bc0da0ee24b86b64e8faf84bff1b89a1d193d7e84f9",
+    "title": "Trump East Potomac golf course plan advances despite opposition - The Hill",
     "bot": "jongsuk_pol_bot",
-    "runId": "47361963315",
-    "sentAt": "2026-12-04T15:11:16.344Z"
+    "runId": "47367513746",
+    "sentAt": "2026-12-04T15:41:17.916Z"
   }
 }
