@@ -13534,3 +13534,16 @@
 
 ---
 
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 함명준 고성군수, 송영길·이인영 국회의원 만나 지역 현안 해결·국회 지원 요청 - 뉴데일리
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 함명준 고성군수, 송영길·이인영 국회의원 만나 지역 현안 해결·국회 지원 요청
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiekFVX3lxTFBKTTV6SmZhcWN3U0hJSnNia2dXUWk0QkJxM1F4clhJaEhfMXRmbm5ZTENmaHo2WDRWM2hqVy1maDJnTlNKNjU5c1cxeEVJNUkyX181QlprSXBYN1VjQTdDcnRBWC1uZTB0b29lOWJ0VDd1UEpPdGxCelNn0gF_QVVfeXFMT0xxaGcycTczdXUta2t6czkwQWtOUndDRVB3UnltaFFsbnNkRXB3NEN3WEtuNVFIMjRsRWNkc29rLXZzdzhCSlRkblRadmxKaVJnT2xDM0hyTEpSMklNOTBxcm5henQ2NEFsX0pDVW9DNG1YdGdPZ3FfV3haWU0tSQ?oc=5)
+
+---
+

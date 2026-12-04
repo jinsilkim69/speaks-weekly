@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T13:31:17.168Z",
+  "lastCheckedAt": "2026-12-04T13:41:22.060Z",
   "seenPostIds": {
-    "5b71aec245997e9b8622fcc7ff35cb9692fdab6f644812bf9b7b0d7e2b47dc85": {
-      "seenAt": "2026-12-02T08:51:15.997Z",
-      "title": "결국 법원으로 간 한동훈…관망파 누구 손 들어줄까 [불편한 여의도] - 중앙일보",
-      "targetName": "한동훈"
-    },
-    "4fa321616e4485377bc5fa6b60dbc05c774daa6d46e7bcb4cc2f2e2845e9a4ea": {
-      "seenAt": "2026-12-02T08:51:16.609Z",
-      "title": "김재욱 \"김민석은 사마의, 한동훈은 손책…조국, 장동혁은?\"[한판승부] - 노컷뉴스",
-      "targetName": "김민석"
-    },
-    "2c9c579ef4d1338b71c1631e5c66f7fca7e357c4edd9bdcde0e60b0c66b08cf4": {
-      "seenAt": "2026-12-02T09:01:18.885Z",
-      "title": "이재명 대통령, “집값 띄우기 대한 과태료 3000만 원은 너무 적어” - 국제신문",
-      "targetName": "이재명"
-    },
     "0f8bbda1d2f6336b65493973a13dce900532041c0aa9fb0d647694d179bd0975": {
       "seenAt": "2026-12-02T09:01:19.617Z",
       "title": "李 대통령 “권력 앞 극단적 행태” 지적에…이준석 “자기소개하나” - www.dt.co.kr",
@@ -2515,31 +2500,19 @@
       "seenAt": "2026-12-04T13:31:19.814Z",
       "title": "이 대통령, 7일 만찬 중재 나서지만...정청래, 여전한 앙금 - YTN",
       "targetName": "정청래"
+    },
+    "173d79ef9a781c6516e7b54536019284872413cc3972672edbf32c90f086c1f0": {
+      "seenAt": "2026-12-04T13:41:23.342Z",
+      "title": "함명준 고성군수, 송영길·이인영 국회의원 만나 지역 현안 해결·국회 지원 요청 - 뉴데일리",
+      "targetName": "송영길"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "173d79ef9a781c6516e7b54536019284872413cc3972672edbf32c90f086c1f0",
-        "targetId": "song_younggil",
-        "targetName": "송영길",
-        "targetTitle": "소나무당 대표",
-        "title": "함명준 고성군수, 송영길·이인영 국회의원 만나 지역 현안 해결·국회 지원 요청 - 뉴데일리",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFBKTTV6SmZhcWN3U0hJSnNia2dXUWk0QkJxM1F4clhJaEhfMXRmbm5ZTENmaHo2WDRWM2hqVy1maDJnTlNKNjU5c1cxeEVJNUkyX181QlprSXBYN1VjQTdDcnRBWC1uZTB0b29lOWJ0VDd1UEpPdGxCelNn0gF_QVVfeXFMT0xxaGcycTczdXUta2t6czkwQWtOUndDRVB3UnltaFFsbnNkRXB3NEN3WEtuNVFIMjRsRWNkc29rLXZzdzhCSlRkblRadmxKaVJnT2xDM0hyTEpSMklNOTBxcm5henQ2NEFsX0pDVW9DNG1YdGdPZ3FfV3haWU0tSQ?oc=5\" target=\"_blank\">함명준 고성군수, 송영길·이인영 국회의원 만나 지역 현안 해결·국회 지원 요청</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴데일리</font>",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBKTTV6SmZhcWN3U0hJSnNia2dXUWk0QkJxM1F4clhJaEhfMXRmbm5ZTENmaHo2WDRWM2hqVy1maDJnTlNKNjU5c1cxeEVJNUkyX181QlprSXBYN1VjQTdDcnRBWC1uZTB0b29lOWJ0VDd1UEpPdGxCelNn0gF_QVVfeXFMT0xxaGcycTczdXUta2t6czkwQWtOUndDRVB3UnltaFFsbnNkRXB3NEN3WEtuNVFIMjRsRWNkc29rLXZzdzhCSlRkblRadmxKaVJnT2xDM0hyTEpSMklNOTBxcm5henQ2NEFsX0pDVW9DNG1YdGdPZ3FfV3haWU0tSQ?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 16:12:00 GMT",
-        "source": "뉴데일리",
-        "ageHours": 21.3
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "a12050a78dbdafbdc5481572095730b077affe686e3707358e305861496676f4",
-    "title": "이 대통령, 7일 만찬 중재 나서지만...정청래, 여전한 앙금 - YTN",
+    "postId": "173d79ef9a781c6516e7b54536019284872413cc3972672edbf32c90f086c1f0",
+    "title": "함명준 고성군수, 송영길·이인영 국회의원 만나 지역 현안 해결·국회 지원 요청 - 뉴데일리",
     "bot": "jongsuk_pol_bot",
-    "runId": "47344524862",
-    "sentAt": "2026-12-04T13:31:19.469Z"
+    "runId": "47346153382",
+    "sentAt": "2026-12-04T13:41:22.825Z"
   }
 }
