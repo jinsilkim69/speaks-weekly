@@ -11948,3 +11948,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 "윤석열 탄핵 전 '사과문 대필', 명백한 허위사실...법적 대응" - 조세일보
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 "윤석열 탄핵 전 '사과문 대필', 명백한 허위사실...법적 대응"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidEFVX3lxTE9fUVNtTmJPd2IyNzV5b2JyeWUycXNoSlQ3Q2NWVWxmVTZXbjFQNG1SMWllR3hXOC1uX2FWX0ZCZmh1aGlEU0ZVbWhZZWx6eF9nMFJGTHQ2UVIyS1pMTlZwTEdvRGk2VDUzTGtSVjhoVDNPU0d2?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국, 조작된 김건희 녹취록 공유했다 삭제 - JTBC
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국, 조작된 김건희 녹취록 공유했다 삭제
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVEFVX3lxTE04TUptckdOenBuVVhFRnUzb0xqcGF5RlRLU2JNVUJoTVBHYVAyLXpuVWNtQmt4RW40eHFFNkJaYUVEWjcxbnpTZ1BhZFdXYzljRUJiXw?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 차기 정치지도자 선호도…한동훈 10%·오세훈 8%·조국 6%[한국갤럽] - 연합뉴스 한민족센터
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 차기 정치지도자 선호도…한동훈 10%·오세훈 8%·조국 6%
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidEFVX3lxTFA5QTJnR3hrX0w3d1hDYXBmUVhaVWVzVlBtbUlFYnN2WWlqZjBtVkxMaFhUQllDUzR3TGtsWkpjSUp5enJGX0J2VHNBb3Z5ZVdTVHktZThYS0Q1ZmNYMGZKQWgwWDRQb2pQY2JSRmhNNGExQ0Zw?oc=5)
+
+---
+
