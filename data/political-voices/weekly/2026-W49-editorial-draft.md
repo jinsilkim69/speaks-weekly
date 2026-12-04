@@ -11987,3 +11987,42 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 민주당 때린 조국, 왜? - 채널A
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 민주당 때린 조국, 왜?
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5tZGhNTFY2U0ZtT2hDWFVyUXJJVE9RY25zUEFYb3pDaEdGYXREcWh0TzRoTzR0dHlEUEVyT3JtRkJjRE5jQktpak16SWx6Tzg1QWd4bXBKOThzbUMxeFHSAWNBVV95cUxPd1ZkSVJmd3VkakYxcC0xdVVJT1FXR05jOEFLQWdiOG5SamlyZl95UHh1cmxzQS0xeWtKWlpWM2tCOVotUTlwQjBnc1pIekdzbTJNREt6WUY3eVJzVlJkZEFYQjA?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 "윤석열 탄핵 전 '사과문 대필', 명백한 허위사실...법적 대응" - 조세일보
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 "윤석열 탄핵 전 '사과문 대필', 명백한 허위사실...법적 대응"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE1kLWhzc05DOXU3R1NsTXZqNk4wTE5RNTNEWS1TQmUyX3VLb1NkTXZ2MjVta1NkTzhob0ROTDBZRjlVdDBBeTM0blhqZVFlZC1Kb1J1WTY0OXZMYlJ6Mkc0ZFFsandjOGVUb3ZmU3NEZw?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길 "최민희의 강 건너야"…정청래 "무자격자, 입도 싸고 다언이 병" - KBC광주방송
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 "최민희의 강 건너야"…정청래 "무자격자, 입도 싸고 다언이 병"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMie0FVX3lxTE5FRzhtMGhsMUo3RTVfZ2lOS05uMG55b0dRZzJyX09ucjkxNHpWYnlmYmFWdWtoTzFZQmlFWm9wczRFcGxzRmZscnlVVFI5eU5ualZONnJTd0FYYTJYUFRSQ3d0bk9rbUFIemJ3WUJBaWVkTHNKVTlKTHFPWQ?oc=5)
+
+---
+
