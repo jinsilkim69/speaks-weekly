@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T12:21:15.311Z",
+  "lastCheckedAt": "2026-12-04T12:31:16.369Z",
   "seenPostIds": {
-    "6a25b0c4b5f148b73cd5460ea8caa01ad5ce5f48a4b3bc68a1adfceaadc93544": {
-      "seenAt": "2026-12-02T08:31:17.553Z",
-      "title": "최민희 \"신천지 의혹 책임 안 묻겠다\"…이성윤 \"김민석 책임 물어야\" - 스페셜타임스",
-      "targetName": "김민석"
-    },
     "231522f09530a1145fc74dbe3c5cf149970582d18c9117529e639d8a613b0168": {
       "seenAt": "2026-12-02T08:31:18.309Z",
       "title": "송영길 \"정청래, 정체성 불분명…조국혁신당 좋으면 가시라\" - 아이뉴스24",
@@ -2505,14 +2500,29 @@
       "seenAt": "2026-12-04T12:21:16.781Z",
       "title": "李대통령 \"저 역시 尹 계엄 확신…김민석 '경고' 효과 분명\" - 프레시안",
       "targetName": "김민석"
+    },
+    "f3730181e712ab6b9b41bec90b5db2be26bec086d3cbd3a889a5f0f1f11cf789": {
+      "seenAt": "2026-12-04T12:31:17.631Z",
+      "title": "李 \"김민석 '미친' 예측, 박선원 분석으로 계엄 대응\" - MBC 뉴스",
+      "targetName": "김민석"
+    },
+    "58c483d3fa6b1ff3bcfe2a3111838946f21f31dce9e7fae4e6c319186abc4713": {
+      "seenAt": "2026-12-04T12:31:18.334Z",
+      "title": "李대통령 \"尹계엄 확신…김민석 '미친' 예측, 국민에 대비 효과\" - 연합뉴스",
+      "targetName": "김민석"
+    },
+    "be4b954b171ae333b0d145c5dec89e029c2ab4c76bafd72ad0ddea37fd2a5a3c": {
+      "seenAt": "2026-12-04T12:31:19.028Z",
+      "title": "Trump posts surreal AI version of himself starring in It’s a Wonderful Life – and Ronald Reagan’s there too - The Independent",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "4c83d2b3bdcb90435d001fee8bc11f3b745d1e7a02bcc23e9832232515f93807",
-    "title": "李대통령 \"저 역시 尹 계엄 확신…김민석 '경고' 효과 분명\" - 프레시안",
+    "postId": "be4b954b171ae333b0d145c5dec89e029c2ab4c76bafd72ad0ddea37fd2a5a3c",
+    "title": "Trump posts surreal AI version of himself starring in It’s a Wonderful Life – and Ronald Reagan’s there too - The Independent",
     "bot": "jongsuk_pol_bot",
-    "runId": "47333410322",
-    "sentAt": "2026-12-04T12:21:16.096Z"
+    "runId": "47334959529",
+    "sentAt": "2026-12-04T12:31:18.688Z"
   }
 }

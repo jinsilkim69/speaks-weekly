@@ -13430,3 +13430,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 李 "김민석 '미친' 예측, 박선원 분석으로 계엄 대응" - MBC 뉴스
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 李 "김민석 '미친' 예측, 박선원 분석으로 계엄 대응"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTFBiak91YnRUU2ZGdUxRSW9JNV80M1BQRkNXMktkclBBcExSRkRSZXY4SGVub0ZfZERBQ241VkwycTdoSEhRaG0wQk9jdU1BV1VzLS1kOWpzY3FNSWNCbTBhakQxMDZNcTZyWHNFTlAya0dxbTNlT01PONIBeEFVX3lxTFBiak91YnRUU2ZGdUxRSW9JNV80M1BQRkNXMktkclBBcExSRkRSZXY4SGVub0ZfZERBQ241VkwycTdoSEhRaG0wQk9jdU1BV1VzLS1kOWpzY3FNSWNCbTBhakQxMDZNcTZyWHNFTlAya0dxbTNlT01POA?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 李대통령 "尹계엄 확신…김민석 '미친' 예측, 국민에 대비 효과" - 연합뉴스
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 李대통령 "尹계엄 확신…김민석 '미친' 예측, 국민에 대비 효과"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwbFh0ejhkdjJXSGVjQUUybTFlSTFqV3BUTTBnc1FJTmtIemJBTURPY2Y4WDlrekhZUzRwczY2eWxtUXZSY2tQN0M5TlpPb0FRanFIb1FZREdnWFRDMnJRdNIBYEFVX3lxTFBwbFh0ejhkdjJXSGVjQUUybTFlSTFqV3BUTTBnc1FJTmtIemJBTURPY2Y4WDlrekhZUzRwczY2eWxtUXZSY2tQN0M5TlpPb0FRanFIb1FZREdnWFRDMnJRdA?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump posts surreal AI version of himself starring in It’s a Wonderful Life – and Ronald Reagan’s there too - The Independent
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump posts surreal AI version of himself starring in It’s a Wonderful Life – and Ronald Reagan’s there too
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcTRCRnNtLUFNbl9ndHIwWHNQN3hXdHllMURaRVBhOVJFN2dMNU4wVGhzWmhzcnhZNHlXY3Q4R3c1d05iSW5wQWNYWXBnVmNxR2ZJdWJGd0ltXzBWbXVGVFRObVhmblRCVG5NZUZBV1R0LV94LS1VcG1QSnRrNVVYTkVPLTZWcTYwS0FCNERoYVJ3Z1J5c1V4bUNqNVNqclg5NGxiNW5EOGs4S1owRUVjRFdUWW5BaDN5SWQ4?oc=5)
+
+---
+
