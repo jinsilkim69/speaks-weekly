@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T09:11:13.212Z",
+  "lastCheckedAt": "2026-12-04T09:21:14.738Z",
   "seenPostIds": {
-    "9fc01500ee8392f8d02394184c2dc8a820a5690bb995bfa914b9ff99cb45a169": {
-      "seenAt": "2026-12-02T06:41:18.227Z",
-      "title": "한동훈, 국민의힘 제명 무효 소송…효력정지 가처분도 신청 - 전자신문",
-      "targetName": "한동훈"
-    },
-    "39e811031a02ef1ee532b441d1feca211c1dddd1edfcbe1ef23abec46cf08bd5": {
-      "seenAt": "2026-12-02T06:51:15.699Z",
-      "title": "김성회 “한동훈·친한계 반란 실패”…의총 이후 창당·연대 카드도 ‘난관’ - 더퍼블릭",
-      "targetName": "한동훈"
-    },
     "809d373dfbdd477646b553ca19aa1d0bce548e24151ffff50427df9afe74535b": {
       "seenAt": "2026-12-02T06:51:16.371Z",
       "title": "\"절차, 내용 모두 잘못\"…한동훈, 마침내 제명무효소송·효력정지 가처분 신청 - 데일리안",
@@ -2510,14 +2500,24 @@
       "seenAt": "2026-12-04T09:11:15.322Z",
       "title": "정청래 \"최민희 끝까지 지킬 것\"…송영길 반박엔 \"입도 싸\" - m.edaily.co.kr",
       "targetName": "송영길"
+    },
+    "5200990688c203a3471d7af51215f0b765c5f70394b2d02e296c4b8f3dca1bb3": {
+      "seenAt": "2026-12-04T09:21:15.931Z",
+      "title": "이재명 대통령, 北 태권도 유네스코 단독 등재에 \"반드시 남북 공동유산으로\" - www.ppss.kr",
+      "targetName": "이재명"
+    },
+    "7500bd6fca306bb7515f4565d866a0a685929729bbeb36bae55690e3082f5744": {
+      "seenAt": "2026-12-04T09:21:16.551Z",
+      "title": "[KBS 열린토론] “한동훈, 이준석, 조국…누가 먼저 돌아갈까?” - KBS 뉴스",
+      "targetName": "조국"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "1e0698083d1cff48deff813c4824ccfe6c8f39afaed82efe601f7b7f314b568e",
-    "title": "정청래 \"최민희 끝까지 지킬 것\"…송영길 반박엔 \"입도 싸\" - m.edaily.co.kr",
+    "postId": "7500bd6fca306bb7515f4565d866a0a685929729bbeb36bae55690e3082f5744",
+    "title": "[KBS 열린토론] “한동훈, 이준석, 조국…누가 먼저 돌아갈까?” - KBS 뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "47304128024",
-    "sentAt": "2026-12-04T09:11:14.937Z"
+    "runId": "47305687481",
+    "sentAt": "2026-12-04T09:21:16.252Z"
   }
 }
