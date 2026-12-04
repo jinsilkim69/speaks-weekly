@@ -12260,3 +12260,29 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령, 7일 민주당 중진 13명 청와대 만찬…김민석·정청래 갈등 속 회동 - 더퍼블릭
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령, 7일 민주당 중진 13명 청와대 만찬…김민석·정청래 갈등 속 회동
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTFBVUmRVNVVrd1d2ajBjNktXSXowcnJoRVk2NkpQUnB2alQ2TXR0ckk1M0ZSY2ZRdGc0eTZqUGk0QUhYd0ZnUzVKRWJ6RjJzV1ZZOFhrUEZpd1NiTUJtNlVwMkhVSGljSkZxczNz0gFvQVVfeXFMUE1NWC14MFFzUzJlSGo5WEFnYm1oZ3k4UDFtWFZGTGlNM0M0X3dKbm84eXc1Unc2QXd1UDJ2dExEUUFQUDZQbW9WQnl6YXlZRHo5ZHlYNTVqdllDam9EU05RMGNYQm54dlhtc25fQnNB?oc=5)
+
+---
+
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** [KBS 열린토론] “한동훈, 이준석, 조국…누가 먼저 돌아갈까?” - KBS 뉴스
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] “한동훈, 이준석, 조국…누가 먼저 돌아갈까?”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE44VGJnMUQ3eGJhQ0UxM1cyV1BZaDJScVhjTWRUNmFNc0hiVEZGWDNMMkRabFZDcDhaN3cxREstOTVReGRrcG13aUNCSDJPS2RHdDBHN1lmUlVzRkE?oc=5)
+
+---
+
