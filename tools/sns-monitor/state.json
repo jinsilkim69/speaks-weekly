@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T06:21:13.539Z",
+  "lastCheckedAt": "2026-12-04T06:31:16.022Z",
   "seenPostIds": {
-    "7b8c00e0cae13d54afd4f53513b9f13704611a25aa668f1da183ed96e4143f8e": {
-      "seenAt": "2026-12-02T02:51:16.572Z",
-      "title": "이준석 \"이재명, 자꾸 자기소개...취약한 자존감에 상실불안감\" - 펜앤마이크",
-      "targetName": "이재명"
-    },
-    "d28c992a9ee783400f38a9a967544f13e0418ba26b7ef3495b7a883c98ac9dac": {
-      "seenAt": "2026-12-02T02:51:17.195Z",
-      "title": "이준석 \"이재명, 자꾸 자기소개...취약한 자존감에 상실불안감\" - 펜앤마이크",
-      "targetName": "이준석"
-    },
-    "a5bb3225396876deeff7a613666e420ac53e2e793250ad82f21b390342d9fca1": {
-      "seenAt": "2026-12-02T03:01:16.407Z",
-      "title": "오세훈 18.6% 차기 1위…조국 11.1% vs 김민석 9.1% [여론 뒤집기] - 이데일리",
-      "targetName": "조국"
-    },
     "f03fd199c282d6850ab300134e2c20c4f9dc3d0b517b875a93e2efb3c9d6dbb3": {
       "seenAt": "2026-12-02T03:01:16.999Z",
       "title": "[강준만의 화이부동]한동훈, 왜 자꾸 국민의힘 주변을 맴도는가 - 경향신문",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-04T06:21:15.850Z",
       "title": "李대통령, 비상계엄 회고하며 \"김민석 예측…국민에게 대비 효과\" - 뉴스핌",
       "targetName": "김민석"
+    },
+    "6ac3462b3f29ee5046d3116d18f67a433bc30c7da88bfb2ee6c3ebd9ae89f4d1": {
+      "seenAt": "2026-12-04T06:31:17.526Z",
+      "title": "李대통령 \"김민석 '미친' 예측은 국민에 '계엄' 대비하는 효과\" - 신아일보",
+      "targetName": "김민석"
+    },
+    "3cd67f82900d6b23480de7ff21f2e950ff349e9fa4fc170562db8e821991b253": {
+      "seenAt": "2026-12-04T06:31:18.272Z",
+      "title": "정청래 \"최민희가 2년 징계면 김민석은 20년\"… 계파 갈등 다시 수면 위로 - 로이슈",
+      "targetName": "정청래"
+    },
+    "5fab4f8e325860273e2f6a05e2a2935afd1432321125020cc6d8412a7fa0e424": {
+      "seenAt": "2026-12-04T06:31:18.990Z",
+      "title": "정청래 “최민희 징계 2년이면 김민석 20년”…민주당 내홍 지속 - 경기일보",
+      "targetName": "정청래"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "6ac3462b3f29ee5046d3116d18f67a433bc30c7da88bfb2ee6c3ebd9ae89f4d1",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "李대통령 \"김민석 '미친' 예측은 국민에 '계엄' 대비하는 효과\" - 신아일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9WdDRkcHBkdFFka1lhMUI5ZWU4aXBPNHJxVDhaYThjREtSVlBLU3VieTNYWThGXzNMZk5HTjdNZm15TXpYa0ZLV3FSUDFlMXNGVm4zczU1eHlCWnpvel9xeW1rSnM1WTY1Q1hvTGxTd0I?oc=5\" target=\"_blank\">李대통령 \"김민석 '미친' 예측은 국민에 '계엄' 대비하는 효과\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">신아일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WdDRkcHBkdFFka1lhMUI5ZWU4aXBPNHJxVDhaYThjREtSVlBLU3VieTNYWThGXzNMZk5HTjdNZm15TXpYa0ZLV3FSUDFlMXNGVm4zczU1eHlCWnpvel9xeW1rSnM1WTY1Q1hvTGxTd0I?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 06:06:58 GMT",
-        "source": "신아일보",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "3cd67f82900d6b23480de7ff21f2e950ff349e9fa4fc170562db8e821991b253",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "정청래 \"최민희가 2년 징계면 김민석은 20년\"… 계파 갈등 다시 수면 위로 - 로이슈",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFBfRlhwaDhiZ2hnaFQ5TW1HWDlpYnBCVjRhVkxNTE4xUFFrTmJ3Zy1qQVpEc2Z1UzJxRzNGWXFIWDJRWG90NWUzb1VSQkFydUVQWUR2Ykl4d0s4S2VvZXpfMk11aVBJbDFZUVlacmplb0Q2N3YtMi1jb0F3?oc=5\" target=\"_blank\">정청래 \"최민희가 2년 징계면 김민석은 20년\"… 계파 갈등 다시 수면 위로</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">로이슈</font>",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBfRlhwaDhiZ2hnaFQ5TW1HWDlpYnBCVjRhVkxNTE4xUFFrTmJ3Zy1qQVpEc2Z1UzJxRzNGWXFIWDJRWG90NWUzb1VSQkFydUVQWUR2Ykl4d0s4S2VvZXpfMk11aVBJbDFZUVlacmplb0Q2N3YtMi1jb0F3?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 03:52:19 GMT",
-        "source": "로이슈",
-        "ageHours": 2.5
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "5fab4f8e325860273e2f6a05e2a2935afd1432321125020cc6d8412a7fa0e424",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "정청래 “최민희 징계 2년이면 김민석 20년”…민주당 내홍 지속 - 경기일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pQmtGOE14aHlNeWlxRFVlSkt3OWV3M2FnaG5sTGVvU3c5U0J1UXluZGFrM2QyY1FUeG51bV9zVGF2bGo0VHRwaDQyYndiLTItYnB0TVJKWWRLamc?oc=5\" target=\"_blank\">정청래 “최민희 징계 2년이면 김민석 20년”…민주당 내홍 지속</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">경기일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pQmtGOE14aHlNeWlxRFVlSkt3OWV3M2FnaG5sTGVvU3c5U0J1UXluZGFrM2QyY1FUeG51bV9zVGF2bGo0VHRwaDQyYndiLTItYnB0TVJKWWRLamc?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 05:26:55 GMT",
-        "source": "경기일보",
-        "ageHours": 0.9
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "ee4074f9da3cbe499c04ddb03ed63c7a0496ecbc0079ff95b1fcc621ad439d4f",
@@ -2581,13 +2533,45 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "2217328019eb1a0b4eca162ed709e904a10019a709b6ae34a338fdc60b4ce083",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "李대통령 \"尹계엄 확신…김민석 '미친' 예측, 효과 분명했다\" - 파이낸셜뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE5heHE5TXJyMXBHZXl0Skl1RTRRSjdjWWhJZVAyeXo4clg3M1JWdDZSSThNRU1Kc19ydy1fbEk4NnliMHZUU05FVjdUMmFwS0RockhMdndaTjNxUQ?oc=5\" target=\"_blank\">李대통령 \"尹계엄 확신…김민석 '미친' 예측, 효과 분명했다\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">파이낸셜뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5heHE5TXJyMXBHZXl0Skl1RTRRSjdjWWhJZVAyeXo4clg3M1JWdDZSSThNRU1Kc19ydy1fbEk4NnliMHZUU05FVjdUMmFwS0RockhMdndaTjNxUQ?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 06:28:12 GMT",
+        "source": "파이낸셜뉴스",
+        "ageHours": 0.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "8647765e9348dfd6d848a29ded79084c573f13da2106a1c9bb7da851ddfca525",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "이 대통령 \"김민석의 '미친' 계엄 예측, 대비에 큰 도움\"…與 내홍 속 金에 힘 실어주나 - www.hidomin.com",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5jZHVxWEplSFVkb3EtMEt2cDhQZVU3azFxTmNHR3pFZnFKeFJEbUctemJTTXZpYTAySjRjNF91bEIxWnNKc0FjSjZCZ1oxLUJvY2RCbFdiWjZrVXBydUlEOW1BeUN3MjU0X1E?oc=5\" target=\"_blank\">이 대통령 \"김민석의 '미친' 계엄 예측, 대비에 큰 도움\"…與 내홍 속 金에 힘 실어주나</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.hidomin.com</font>",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jZHVxWEplSFVkb3EtMEt2cDhQZVU3azFxTmNHR3pFZnFKeFJEbUctemJTTXZpYTAySjRjNF91bEIxWnNKc0FjSjZCZ1oxLUJvY2RCbFdiWjZrVXBydUlEOW1BeUN3MjU0X1E?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 06:04:34 GMT",
+        "source": "www.hidomin.com",
+        "ageHours": 0.4
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "12e5f8150f34a8c27ed0a66df1da843f932c4b1404b413ee84b251a84ddfeb2e",
-    "title": "李대통령, 비상계엄 회고하며 \"김민석 예측…국민에게 대비 효과\" - 뉴스핌",
+    "postId": "5fab4f8e325860273e2f6a05e2a2935afd1432321125020cc6d8412a7fa0e424",
+    "title": "정청래 “최민희 징계 2년이면 김민석 20년”…민주당 내홍 지속 - 경기일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47280619315",
-    "sentAt": "2026-12-04T06:21:15.506Z"
+    "runId": "47281924829",
+    "sentAt": "2026-12-04T06:31:18.629Z"
   }
 }
