@@ -13976,3 +13976,29 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** [정민서의 장군멍군] 이재명·유시민, SNS·유튜브 타고 번진 진보 진영 내홍 - 뉴스웍스
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명·유시민, SNS·유튜브 타고 번진 진보 진영 내홍
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE9zT01USGFFMmJjXzd3NjFVMXpJOEVtSFRJQmZ4VkxJazVrYkdrRE5lU1FEVVV3TVRGQS1POGJSbldsTzdZU1NDOFZJaWtsVFAzWFB2T0VjX3lrOElmd1JndzdQZDBKRjlkX2tpMXo5MNIBc0FVX3lxTE15ZURtNjNLUnV1VmRidnQ2cUFTUlVNOWZVSDBMVTBNVm51a1ZzaFVZVGVJR1BHQ2NUei1wbkhHMDdsVHdGTE5KcmtEMVlaRkZFYnBVN0JSUm52MDJoWFFNX0pzRGsxZGc4cV81OGhSOGRPX1U?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 가족 당원게시판 사건, 어느 쪽 말이 맞을까 - 주간경향
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 가족 당원게시판 사건, 어느 쪽 말이 맞을까
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuOWdpWmtnOGJRUDZKS3ZkMVhoRE5hLUFPZmFSUVREUWtyVDg5VzRIb1dLNjFqM2I2UU1NWVQ0RUZTTG1wa2hBZ0FiS01Bc3FLR0tuSUJRX2w0NGFwc3c?oc=5)
+
+---
+

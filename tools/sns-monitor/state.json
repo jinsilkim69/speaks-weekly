@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-04T23:11:15.101Z",
+  "lastCheckedAt": "2026-12-04T23:21:13.805Z",
   "seenPostIds": {
     "918e40b26b4f74bb53f72ad88cbfbae9d36016b76beba18db9367e0a7b6b4ae8": {
       "seenAt": "2026-12-02T13:21:21.519Z",
@@ -2500,14 +2500,24 @@
       "seenAt": "2026-12-04T23:01:16.157Z",
       "title": "李대통령, 김민석 콕 찝어 띄우기…\"계엄 경고 예측 효과 분명했다\" - 데일리안",
       "targetName": "김민석"
+    },
+    "4f293a9bd0550af1c36100667f3d4886ff6c6c8905d16006484fab027814e36a": {
+      "seenAt": "2026-12-04T23:21:14.951Z",
+      "title": "[정민서의 장군멍군] 이재명·유시민, SNS·유튜브 타고 번진 진보 진영 내홍 - 뉴스웍스",
+      "targetName": "이재명"
+    },
+    "e14f141e4a1db2fdb1433f9853f617473aaf609be6df5e0d7f521ee49df29ad3": {
+      "seenAt": "2026-12-04T23:21:15.584Z",
+      "title": "한동훈 가족 당원게시판 사건, 어느 쪽 말이 맞을까 - 주간경향",
+      "targetName": "한동훈"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "caa39d5e21f248730efd07a282491f3161a65d26269e328d803802062e52ba5c",
-    "title": "李대통령, 김민석 콕 찝어 띄우기…\"계엄 경고 예측 효과 분명했다\" - 데일리안",
+    "postId": "e14f141e4a1db2fdb1433f9853f617473aaf609be6df5e0d7f521ee49df29ad3",
+    "title": "한동훈 가족 당원게시판 사건, 어느 쪽 말이 맞을까 - 주간경향",
     "bot": "jongsuk_pol_bot",
-    "runId": "47443177972",
-    "sentAt": "2026-12-04T23:01:15.632Z"
+    "runId": "47446005757",
+    "sentAt": "2026-12-04T23:21:15.266Z"
   }
 }
