@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T06:14:04.829Z",
+  "lastCheckedAt": "2026-12-04T06:21:13.539Z",
   "seenPostIds": {
-    "06cb27f5d833dbf756f8adeb43059b4119e4072276bb45919d322f13f2bb8a45": {
-      "seenAt": "2026-12-02T02:41:17.824Z",
-      "title": "조국혁신당 \"162조 밀실 협상하려는 국회 규탄\" - OhmyNews",
-      "targetName": "조국"
-    },
-    "75a27d5854ef87f215a7180d2718df2e3fcac9841246a66bf802ecd6f34038af": {
-      "seenAt": "2026-12-02T02:51:15.969Z",
-      "title": "최민희 “김민석 대표가 더 큰 징계 받아야” 반발 - 기호일보",
-      "targetName": "김민석"
-    },
     "7b8c00e0cae13d54afd4f53513b9f13704611a25aa668f1da183ed96e4143f8e": {
       "seenAt": "2026-12-02T02:51:16.572Z",
       "title": "이준석 \"이재명, 자꾸 자기소개...취약한 자존감에 상실불안감\" - 펜앤마이크",
@@ -2510,14 +2500,94 @@
       "seenAt": "2026-12-04T06:14:07.142Z",
       "title": "외교부, 조국 日 입국 거부에 유감·항의 전달…\"사실관계 확인 요청\" > 뉴스포커스 - SeattleN",
       "targetName": "조국"
+    },
+    "531c2943182f9b9f07a763d98edf47b534f297303cf8e1c10b1392f1587c0de5": {
+      "seenAt": "2026-12-04T06:21:14.575Z",
+      "title": "李 \"김민석 '미친' 예측, 박선원 분석으로 계엄 대응\" - MBC 뉴스",
+      "targetName": "김민석"
+    },
+    "42c669481c8b91689f2eb65077b034c29173106e63fcb20d77a768a4a180fd9a": {
+      "seenAt": "2026-12-04T06:21:15.201Z",
+      "title": "이 대통령 \"계엄 당시 김민석의 '미친 경고' 큰 도움…대비 효과 분명\" - 뉴시스",
+      "targetName": "김민석"
+    },
+    "12e5f8150f34a8c27ed0a66df1da843f932c4b1404b413ee84b251a84ddfeb2e": {
+      "seenAt": "2026-12-04T06:21:15.850Z",
+      "title": "李대통령, 비상계엄 회고하며 \"김민석 예측…국민에게 대비 효과\" - 뉴스핌",
+      "targetName": "김민석"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "6ac3462b3f29ee5046d3116d18f67a433bc30c7da88bfb2ee6c3ebd9ae89f4d1",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "李대통령 \"김민석 '미친' 예측은 국민에 '계엄' 대비하는 효과\" - 신아일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9WdDRkcHBkdFFka1lhMUI5ZWU4aXBPNHJxVDhaYThjREtSVlBLU3VieTNYWThGXzNMZk5HTjdNZm15TXpYa0ZLV3FSUDFlMXNGVm4zczU1eHlCWnpvel9xeW1rSnM1WTY1Q1hvTGxTd0I?oc=5\" target=\"_blank\">李대통령 \"김민석 '미친' 예측은 국민에 '계엄' 대비하는 효과\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">신아일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WdDRkcHBkdFFka1lhMUI5ZWU4aXBPNHJxVDhaYThjREtSVlBLU3VieTNYWThGXzNMZk5HTjdNZm15TXpYa0ZLV3FSUDFlMXNGVm4zczU1eHlCWnpvel9xeW1rSnM1WTY1Q1hvTGxTd0I?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 06:06:58 GMT",
+        "source": "신아일보",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "3cd67f82900d6b23480de7ff21f2e950ff349e9fa4fc170562db8e821991b253",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "정청래 \"최민희가 2년 징계면 김민석은 20년\"… 계파 갈등 다시 수면 위로 - 로이슈",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFBfRlhwaDhiZ2hnaFQ5TW1HWDlpYnBCVjRhVkxNTE4xUFFrTmJ3Zy1qQVpEc2Z1UzJxRzNGWXFIWDJRWG90NWUzb1VSQkFydUVQWUR2Ykl4d0s4S2VvZXpfMk11aVBJbDFZUVlacmplb0Q2N3YtMi1jb0F3?oc=5\" target=\"_blank\">정청래 \"최민희가 2년 징계면 김민석은 20년\"… 계파 갈등 다시 수면 위로</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">로이슈</font>",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBfRlhwaDhiZ2hnaFQ5TW1HWDlpYnBCVjRhVkxNTE4xUFFrTmJ3Zy1qQVpEc2Z1UzJxRzNGWXFIWDJRWG90NWUzb1VSQkFydUVQWUR2Ykl4d0s4S2VvZXpfMk11aVBJbDFZUVlacmplb0Q2N3YtMi1jb0F3?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 03:52:19 GMT",
+        "source": "로이슈",
+        "ageHours": 2.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "5fab4f8e325860273e2f6a05e2a2935afd1432321125020cc6d8412a7fa0e424",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "정청래 “최민희 징계 2년이면 김민석 20년”…민주당 내홍 지속 - 경기일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pQmtGOE14aHlNeWlxRFVlSkt3OWV3M2FnaG5sTGVvU3c5U0J1UXluZGFrM2QyY1FUeG51bV9zVGF2bGo0VHRwaDQyYndiLTItYnB0TVJKWWRLamc?oc=5\" target=\"_blank\">정청래 “최민희 징계 2년이면 김민석 20년”…민주당 내홍 지속</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">경기일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pQmtGOE14aHlNeWlxRFVlSkt3OWV3M2FnaG5sTGVvU3c5U0J1UXluZGFrM2QyY1FUeG51bV9zVGF2bGo0VHRwaDQyYndiLTItYnB0TVJKWWRLamc?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 05:26:55 GMT",
+        "source": "경기일보",
+        "ageHours": 0.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "ee4074f9da3cbe499c04ddb03ed63c7a0496ecbc0079ff95b1fcc621ad439d4f",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump says Nobel chair's ouster shows Peace Prize 'politically controlled' - Reuters",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPYm5XbmM2bEhfbDZScFU0QUdFZVJJVmwwblBTaVQ5WXdCaFFvcDdvTGtISzFrX2ZKWmVDSG1SeXZwZW5YY0RqUlhLbHd6UDhmLVFreVNYWkZKdTVHSm5sQ3NfblpNU2FPeGwwM2N0MjNmWE1mUklPblJzQXZITzNuWlMwb3JsbEdUbC1TdTZVTGY5NjdfNmtVWFNSOUxTQWdzYTN3NlVNZDZFODlMMjJ0ampjVUo5NEloOG82NQ?oc=5\" target=\"_blank\">Trump says Nobel chair's ouster shows Peace Prize 'politically controlled'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYm5XbmM2bEhfbDZScFU0QUdFZVJJVmwwblBTaVQ5WXdCaFFvcDdvTGtISzFrX2ZKWmVDSG1SeXZwZW5YY0RqUlhLbHd6UDhmLVFreVNYWkZKdTVHSm5sQ3NfblpNU2FPeGwwM2N0MjNmWE1mUklPblJzQXZITzNuWlMwb3JsbEdUbC1TdTZVTGY5NjdfNmtVWFNSOUxTQWdzYTN3NlVNZDZFODlMMjJ0ampjVUo5NEloOG82NQ?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 22:42:25 GMT",
+        "source": "Reuters",
+        "ageHours": 7.6
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "30eb755db4c486d4c1119537ed1e7bef11940a393d189a6277e0814f9e888646",
-    "title": "외교부, 조국 日 입국 거부에 유감·항의 전달…\"사실관계 확인 요청\" > 뉴스포커스 - SeattleN",
+    "postId": "12e5f8150f34a8c27ed0a66df1da843f932c4b1404b413ee84b251a84ddfeb2e",
+    "title": "李대통령, 비상계엄 회고하며 \"김민석 예측…국민에게 대비 효과\" - 뉴스핌",
     "bot": "jongsuk_pol_bot",
-    "runId": "47279341460",
-    "sentAt": "2026-12-04T06:14:06.729Z"
+    "runId": "47280619315",
+    "sentAt": "2026-12-04T06:21:15.506Z"
   }
 }

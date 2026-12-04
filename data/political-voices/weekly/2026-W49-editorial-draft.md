@@ -12507,3 +12507,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 李 "김민석 '미친' 예측, 박선원 분석으로 계엄 대응" - MBC 뉴스
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 李 "김민석 '미친' 예측, 박선원 분석으로 계엄 대응"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTE9UTnY5em1EUmlFZ2RiWGZhR0IyamJiQVRGQWlVSTJVRWtYT2oyVmNEdnlEelo3UkVmbjh6MVIxS051ei1XSWx1dHh2YzlMcjVPck14Y1ZGMTdneFZPa0ZFU2pEakxUOF8zZmtSZ0dPSFhfSk5LN2Fia9IBeEFVX3lxTFBiak91YnRUU2ZGdUxRSW9JNV80M1BQRkNXMktkclBBcExSRkRSZXY4SGVub0ZfZERBQ241VkwycTdoSEhRaG0wQk9jdU1BV1VzLS1kOWpzY3FNSWNCbTBhakQxMDZNcTZyWHNFTlAya0dxbTNlT01POA?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 이 대통령 "계엄 당시 김민석의 '미친 경고' 큰 도움…대비 효과 분명" - 뉴시스
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이 대통령 "계엄 당시 김민석의 '미친 경고' 큰 도움…대비 효과 분명"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jYkFESmV2N2xRVWNqMVJRSlFwOEFPLUtLNUZOZl9uaDg1T000U1hGNzdsQkEwc1dVcGJ3cTZoa2lEZGxrVzl3ZTdSUlZfY2E4T3JIZDNBMDMyRWdpbXVWc9IBeEFVX3lxTE54b2ZaekN2NTNhbHdqVHNXTlhzMWd0b1VKVlJVeVRiM0NlRTg0SUxzRGUtcUFUMWlNZ2xLbHppMnFyN1p4aU1CNEkzd3F6N3hYVlo3WWw5TkJmOEdyNXQzZ0I5SDVFUExaNWxBY0t4T1B6SndpSXB6eA?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 李대통령, 비상계엄 회고하며 "김민석 예측…국민에게 대비 효과" - 뉴스핌
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 李대통령, 비상계엄 회고하며 "김민석 예측…국민에게 대비 효과"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zQmc2TnZBMFR6RFo5MXhaNnNHbTExWExBNVFyU3FfeGZla3lrMlBNUV9fbk5qZHFLM0NBU01HdzBqN3RTU1BqY0JkLTFzdFJtVDVUaHRoU3Z2azRP?oc=5)
+
+---
+
