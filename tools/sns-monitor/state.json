@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T09:31:13.845Z",
+  "lastCheckedAt": "2026-12-04T09:41:22.417Z",
   "seenPostIds": {
-    "675b1885ca9ddef26cc371fd2b06c37002fd69d249f02b19df8c638645a2b847": {
-      "seenAt": "2026-12-02T07:01:28.306Z",
-      "title": "[속보] 한동훈, 제명 무효 소송·효력정지 가처분 신청 - 뉴데일리",
-      "targetName": "한동훈"
-    },
     "2165680cd5c97b2bd581b5ca705d23e35151cfc3b141f89ff0183084320b6aff": {
       "seenAt": "2026-12-02T07:01:29.087Z",
       "title": "송영길 \"정청래, 정체성 불분명…조국혁신당 좋으면 가시라\" - 아이뉴스24",
@@ -2505,14 +2500,24 @@
       "seenAt": "2026-12-04T09:31:15.320Z",
       "title": "이 대통령, 김민석 대표 계엄 예측에 “대응에 큰 도움” - 스페셜타임스",
       "targetName": "김민석"
+    },
+    "671e335d4200e1cdd67012820dee8ba3042ce0c2ffd474499834c1ffedf9c71d": {
+      "seenAt": "2026-12-04T09:41:23.939Z",
+      "title": "李 “김민석의 ‘미친’ 예측과 경고, 계엄 대비 효과 분명했다” - 아시아투데이",
+      "targetName": "김민석"
+    },
+    "9b92db6f4aa355e5adb493b8b373075b3348205d022d91605dada59978f54ef9": {
+      "seenAt": "2026-12-04T09:41:24.553Z",
+      "title": "Trump Questions Becoming President in AI Video: ‘Maybe I Made a Mistake’ - Newsweek",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "005dc6998c3d1783b5801a9599fb11870273099c85c2dce62ec10603c5dd24f9",
-    "title": "이 대통령, 김민석 대표 계엄 예측에 “대응에 큰 도움” - 스페셜타임스",
+    "postId": "9b92db6f4aa355e5adb493b8b373075b3348205d022d91605dada59978f54ef9",
+    "title": "Trump Questions Becoming President in AI Video: ‘Maybe I Made a Mistake’ - Newsweek",
     "bot": "jongsuk_pol_bot",
-    "runId": "47307239729",
-    "sentAt": "2026-12-04T09:31:14.741Z"
+    "runId": "47308798515",
+    "sentAt": "2026-12-04T09:41:24.238Z"
   }
 }

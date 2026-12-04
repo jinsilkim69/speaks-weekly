@@ -13105,3 +13105,29 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 李 “김민석의 ‘미친’ 예측과 경고, 계엄 대비 효과 분명했다” - 아시아투데이
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 李 “김민석의 ‘미친’ 예측과 경고, 계엄 대비 효과 분명했다”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE52X1poWGlwSDRuTk1jd1ZkOVNYc0lXbUJTbFJIaHB6STM0czNlV1pSYkZVS0RTUHFzcEc3bmZIaFg3cTZneVl3VC1qSDBpdk53aGNBTEx5ZVJXeVFrbDVBSmV0UzhDNGI4UWxCMg?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump Questions Becoming President in AI Video: ‘Maybe I Made a Mistake’ - Newsweek
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump Questions Becoming President in AI Video: ‘Maybe I Made a Mistake’
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQnBFTzRCdm9ndGtqZTJTZV9hOUM1YUdqMjBCeGdfblNOZVY3Mm81TEh2dTNTYk5KSXFHNWZzc0I2Tkk3YzRVYmVhQmJfSVBqdWEzWnZBUmlzdklBNGJZUFJQRU0tUExWc3JabGk5X09yRzJjNHZqUmtNQUs4MWlkT3RScVRmYjVyYWxrQkc3VEpmcHNlYmF3Y09JQlAtbXVfcXBvWmtB?oc=5)
+
+---
+
