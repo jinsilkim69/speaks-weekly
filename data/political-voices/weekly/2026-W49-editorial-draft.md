@@ -11805,3 +11805,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** [심층분석]이재명 대통령 지지율 40%·부정평가 50%…민주당 37%·국민의힘 28%, 한동훈 10% [한국갤럽] - 창업일보
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 지지율 40%·부정평가 50%…민주당 37%·국민의힘 28%, 한동훈 10%
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ydWVqemlkTVd0UjBmWHNlSnZJZkNQb0xKcHd6WjNMd1UwMkFqc1J0aXpwMXE1Q3dOZ0xVQ041cUx5aFdrTGN1V056bjNZUk5NbGc2bVMxOVdvQ0U3aElyUzgwZ1hSeURZ?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** "조국 팔아넘겨" 젠슨황 십자포화…여당마저 "당신말 못믿겠다" - 연합뉴스
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] "조국 팔아넘겨" 젠슨황 십자포화…여당마저 "당신말 못믿겠다"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tRGJEUVZlV2hEb0dITWJhc0xGTzdiWktNdzNBbHBlMFFJOGg0ZEFLWld2dnZHQ2t3Nk55TkN5eEpGOEtWR3VKX0NYdVFEVjhsNkh0blJwZHVvZ1nSAWBBVV95cUxQdENsWTlycmV1N0V3aXNnSW5KSjYxdGk3SVJFbTJlSEpiU0lvWHhRY2tRcGJQTUREeEFkNWdlUW9pTEFaY2drTlhTNHN0ZG1KcnA3UGRMYV9LXzktQUFDdWI?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 젠슨 황, 美상원서 여야 협공 … "중국에 조국 팔아넘겼다" 맹비난 - 뉴데일리
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 젠슨 황, 美상원서 여야 협공 … "중국에 조국 팔아넘겼다" 맹비난
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMie0FVX3lxTE9VY1M3S1VDUmpYdUdISkRKUFcxaWJVcnpHUnpKNGRMRTcxTGVzVTRSUUNhYTVJLUdsRmVMQ1BtS0RwZWt0b19PUERGZXZvU2hpdVVBdFBaNlU0RWxsV2dfS2tFQlNkaGJ1OWs5UDZjY291UHp4cVRpWUF4c9IBgAFBVV95cUxPNnF6eHNOUnlQV3RZWWN0T1NHaVpCVkdDODNTZUd3MENnSlFSSUtheUhhT0pGc0R1b1ZhXzVkQ1RaanZ2ZjRaSGFPdHFwT1BCcTMxWmEtcG1qMnc1UWl6VW9yTmFJcV9ZUjFXNER1V19HT1RoanZTdm81UHRkZTVqTg?oc=5)
+
+---
+

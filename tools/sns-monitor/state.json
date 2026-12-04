@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-04T02:01:17.963Z",
+  "lastCheckedAt": "2026-12-04T02:11:16.061Z",
   "seenPostIds": {
     "6a7fdd3d4184f4418406057229a13016fc5ff7f0a7923fd0ffb957e9679191f9": {
       "seenAt": "2026-12-01T22:11:33.733Z",
@@ -2500,14 +2500,46 @@
       "seenAt": "2026-12-04T01:41:16.847Z",
       "title": "계엄 때 조국에게 화가 났던 정구승? #shorts - 오마이TV - OhmyNews",
       "targetName": "조국"
+    },
+    "c93a3e901e251e6dfb316b2f65774f864416bc2fda4b00799c6c068dc799f0bd": {
+      "seenAt": "2026-12-04T02:11:17.656Z",
+      "title": "[심층분석]이재명 대통령 지지율 40%·부정평가 50%…민주당 37%·국민의힘 28%, 한동훈 10% [한국갤럽] - 창업일보",
+      "targetName": "이재명"
+    },
+    "7677a98d457dac5a6d69dd378388ea4cf25f70745650357d09ff8122bfa9b67c": {
+      "seenAt": "2026-12-04T02:11:18.579Z",
+      "title": "\"조국 팔아넘겨\" 젠슨황 십자포화…여당마저 \"당신말 못믿겠다\" - 연합뉴스",
+      "targetName": "조국"
+    },
+    "8da3cce315d63712becad49e6c729a9753c78964ae4359d8a4634db7a3885e70": {
+      "seenAt": "2026-12-04T02:11:19.245Z",
+      "title": "젠슨 황, 美상원서 여야 협공 … \"중국에 조국 팔아넘겼다\" 맹비난 - 뉴데일리",
+      "targetName": "조국"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "70f8d9021dda69c16cd1900425a95413ea0c50f2649e2de2119514a3d013ca97",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "이 대통령 지지율 40%, 1%p↓... 장래 지도자, 한동훈·오세훈·조국 순 [한국갤럽] - 여성신문",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE96RG91ek9OSE43a05FZDkxV0RfWnU0WFpvQ0p2OU9ETVIyZ0NJTFFZeGk1TTdrdW1mZUFac0htRzEyQjhvMnlWVzlISVQ5aEcxaFRUWkpobHhfVEc4clhsOUpjRmZna3dJYlJmd09lVdIBc0FVX3lxTE9aSVAtbzdtVlNDTUhFbGhnVXNzbXU3Mm05NnRSRTNmOFY3VUs0a0xiU2pFaWJJektFTU5EWldGRWFxQ1BTSk5WVDc1d1ozWXM5d0N6bC02dHpOMEs3YmJoekZ1Y2tBMUVOUGdNU3gzRXk4alE?oc=5\" target=\"_blank\">이 대통령 지지율 40%, 1%p↓... 장래 지도자, 한동훈·오세훈·조국 순 [한국갤럽]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">여성신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE96RG91ek9OSE43a05FZDkxV0RfWnU0WFpvQ0p2OU9ETVIyZ0NJTFFZeGk1TTdrdW1mZUFac0htRzEyQjhvMnlWVzlISVQ5aEcxaFRUWkpobHhfVEc4clhsOUpjRmZna3dJYlJmd09lVdIBc0FVX3lxTE9aSVAtbzdtVlNDTUhFbGhnVXNzbXU3Mm05NnRSRTNmOFY3VUs0a0xiU2pFaWJJektFTU5EWldGRWFxQ1BTSk5WVDc1d1ozWXM5d0N6bC02dHpOMEs3YmJoekZ1Y2tBMUVOUGdNU3gzRXk4alE?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 01:29:35 GMT",
+        "source": "여성신문",
+        "ageHours": 0.7
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "c28304975f37594fc515dc29c10244b7ed22a9c84e806973662deeccdb450bb7",
-    "title": "계엄 때 조국에게 화가 났던 정구승? #shorts - 오마이TV - OhmyNews",
+    "postId": "8da3cce315d63712becad49e6c729a9753c78964ae4359d8a4634db7a3885e70",
+    "title": "젠슨 황, 美상원서 여야 협공 … \"중국에 조국 팔아넘겼다\" 맹비난 - 뉴데일리",
     "bot": "jongsuk_pol_bot",
-    "runId": "47245533674",
-    "sentAt": "2026-12-04T01:41:16.529Z"
+    "runId": "47249579602",
+    "sentAt": "2026-12-04T02:11:18.910Z"
   }
 }
