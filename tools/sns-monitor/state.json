@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T10:11:15.107Z",
+  "lastCheckedAt": "2026-12-04T10:21:13.973Z",
   "seenPostIds": {
-    "af5c24330c78392faecce45d80f65fa051499e727a086783ba86c16f13dc7202": {
-      "seenAt": "2026-12-02T07:11:22.455Z",
-      "title": "송영길 \"정청래, 이 대통령 지지하며 김민석 비판…자기 모순\" - 조세일보",
-      "targetName": "정청래"
-    },
-    "b67e7497d58fdbceb012a7809b5e09fde73381debe18b36c13f55789e6744300": {
-      "seenAt": "2026-12-02T07:21:16.245Z",
-      "title": "한동훈, 제명효력정지 가처분 신청 - 국제뉴스",
-      "targetName": "한동훈"
-    },
-    "534839adc6bf256ff3f3b89c67d4953d3447d428d5979c8316451869fc41a452": {
-      "seenAt": "2026-12-02T07:21:16.938Z",
-      "title": "한동훈 “절차·내용 모두 무효”…제명 무효 소송·가처분 신청 - 경기일보",
-      "targetName": "한동훈"
-    },
     "b02900b6c43624f49fe4479cb02955be8cb9d71ced2990ecbfba34fa6b151b37": {
       "seenAt": "2026-12-02T07:21:17.602Z",
       "title": "한동훈, 법원에 제명 무효 소송·효력정지 가처분 신청 - 조선일보",
@@ -2515,14 +2500,19 @@
       "seenAt": "2026-12-04T10:11:17.664Z",
       "title": "Donald Trump Asks Congress for $1.5T for Military Budget as China Spending Soars - Military.com",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "b9705428ab355313b8dff8e44ce8528cdc788eda379ea32f732abd5349ce32ae": {
+      "seenAt": "2026-12-04T10:21:15.168Z",
+      "title": "이 대통령, 7일 만찬 중재 나서지만...정청래, 여전한 앙금 - YTN",
+      "targetName": "정청래"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "507f9dbd75d825c2029d90a739c14f90621d4da0ec8b8390ec0c3a7dc31c7565",
-    "title": "Donald Trump Asks Congress for $1.5T for Military Budget as China Spending Soars - Military.com",
+    "postId": "b9705428ab355313b8dff8e44ce8528cdc788eda379ea32f732abd5349ce32ae",
+    "title": "이 대통령, 7일 만찬 중재 나서지만...정청래, 여전한 앙금 - YTN",
     "bot": "jongsuk_pol_bot",
-    "runId": "47313485326",
-    "sentAt": "2026-12-04T10:11:17.317Z"
+    "runId": "47315067091",
+    "sentAt": "2026-12-04T10:21:14.600Z"
   }
 }
