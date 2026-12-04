@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-04T10:41:14.553Z",
+  "lastCheckedAt": "2026-12-04T10:51:24.145Z",
   "seenPostIds": {
     "a8c4b4d48edbd8db04fca3219f32e880b8e38dd7428fd39319db23d7b02731c0": {
       "seenAt": "2026-12-02T07:31:15.943Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-04T10:21:15.168Z",
       "title": "이 대통령, 7일 만찬 중재 나서지만...정청래, 여전한 앙금 - YTN",
       "targetName": "정청래"
+    },
+    "7eb0a451674c0bf03982a2ad06f7157ed716674b3e35bd06205e5e9ded5500e6": {
+      "seenAt": "2026-12-04T10:51:25.907Z",
+      "title": "정청래 “김민석 징계 청원, 기각·경고로 끝나면 납득할 당원 있겠나” - 한겨레",
+      "targetName": "정청래"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "b9705428ab355313b8dff8e44ce8528cdc788eda379ea32f732abd5349ce32ae",
-    "title": "이 대통령, 7일 만찬 중재 나서지만...정청래, 여전한 앙금 - YTN",
+    "postId": "7eb0a451674c0bf03982a2ad06f7157ed716674b3e35bd06205e5e9ded5500e6",
+    "title": "정청래 “김민석 징계 청원, 기각·경고로 끝나면 납득할 당원 있겠나” - 한겨레",
     "bot": "jongsuk_pol_bot",
-    "runId": "47315067091",
-    "sentAt": "2026-12-04T10:21:14.600Z"
+    "runId": "47319748134",
+    "sentAt": "2026-12-04T10:51:25.211Z"
   }
 }
