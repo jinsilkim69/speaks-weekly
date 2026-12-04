@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-04T21:01:19.325Z",
+  "lastCheckedAt": "2026-12-04T21:11:19.897Z",
   "seenPostIds": {
     "7ad08986a4db841855d1bb12651ed0475a0fd3fdb3154c36fa7215ef99ad2e09": {
       "seenAt": "2026-12-02T11:31:17.581Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-04T20:51:18.044Z",
       "title": "ICE Likes a Post and Accidentally Gives Away Trump’s Latest Scheme - The New Republic",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "1d0c0cb023b9fce2d73f609e2860e57c299c5039fd9c691a97b352cf5d3a24fb": {
+      "seenAt": "2026-12-04T21:11:21.310Z",
+      "title": "Trump's total backing for Nvidia boss Jensen Huang comes with stark political risk - BBC",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "c48dc40efca373f27b63039f1b59e9e75754e152aa087b806bc3ac4b25b3dac1",
-    "title": "ICE Likes a Post and Accidentally Gives Away Trump’s Latest Scheme - The New Republic",
+    "postId": "1d0c0cb023b9fce2d73f609e2860e57c299c5039fd9c691a97b352cf5d3a24fb",
+    "title": "Trump's total backing for Nvidia boss Jensen Huang comes with stark political risk - BBC",
     "bot": "jongsuk_pol_bot",
-    "runId": "47422735546",
-    "sentAt": "2026-12-04T20:51:17.430Z"
+    "runId": "47426046309",
+    "sentAt": "2026-12-04T21:11:20.639Z"
   }
 }
