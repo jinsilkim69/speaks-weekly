@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T03:31:14.667Z",
+  "lastCheckedAt": "2026-12-04T03:41:14.186Z",
   "seenPostIds": {
-    "b5089fc554907848a523a586d7bd81d528f49338ff2e9cebe4f7d7825fc82527": {
-      "seenAt": "2026-12-02T00:11:18.290Z",
-      "title": "최민희 \"가혹한 결정…김민석, 나보다 더 큰 징계 받아야\" - 연합뉴스TV",
-      "targetName": "김민석"
-    },
-    "32a443ce4577a1cfbb1e793cc9d2094d77ca121043a144a8834c35e6269da55b": {
-      "seenAt": "2026-12-02T00:21:15.790Z",
-      "title": "'정청래 조국당 가라' 친명계에…신장식 \"전대 좀 끝내라. 남자들 군대 얘기냐\" - 프레시안",
-      "targetName": "신장식"
-    },
-    "245e49e9696864811fd18127e916f94abdeee5acf0451236f21d48214f0b8cd5": {
-      "seenAt": "2026-12-02T00:21:16.390Z",
-      "title": "Fact Check: AI Image Shows FAKE Trump Post Saying He 'Uninvited' Knicks From White House - Yahoo",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "3dac41c4770698f915b7383c2836651fc763364c3f87f4fd570bd5b88a5df223": {
       "seenAt": "2026-12-02T00:31:19.515Z",
       "title": "김민석 민주당 대표, K-보너스·예산 시한 총력전 - 브레이크뉴스",
@@ -2515,31 +2500,24 @@
       "seenAt": "2026-12-04T03:31:17.294Z",
       "title": "홍준표 \"국힘 중진도 한동훈 패거리에 줄 서…망둥이들 전성시대\" - TV조선뉴스",
       "targetName": "한동훈"
+    },
+    "bf489b9e5f11de45eeabeecc9c4a41b64db44c9f24089ccce3946c19f1c2171c": {
+      "seenAt": "2026-12-04T03:41:15.570Z",
+      "title": "송영길 \"최민희의 강 건너야\"…정청래 \"무자격자, 입도 싸고 다언이 병\" - KBC광주방송",
+      "targetName": "정청래"
+    },
+    "415a33496bdc3ed50d1253231cae0a0e7a31973fb0b6a11dbc9218398f6cd57c": {
+      "seenAt": "2026-12-04T03:41:16.198Z",
+      "title": "이재명 대통령 무역의 날 기념식 참석…수출 1조 달러 달성에 \"빛나는 성취\" - 연합뉴스",
+      "targetName": "이재명"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "bf489b9e5f11de45eeabeecc9c4a41b64db44c9f24089ccce3946c19f1c2171c",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "송영길 \"최민희의 강 건너야\"…정청래 \"무자격자, 입도 싸고 다언이 병\" - KBC광주방송",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE5FRzhtMGhsMUo3RTVfZ2lOS05uMG55b0dRZzJyX09ucjkxNHpWYnlmYmFWdWtoTzFZQmlFWm9wczRFcGxzRmZscnlVVFI5eU5ualZONnJTd0FYYTJYUFRSQ3d0bk9rbUFIemJ3WUJBaWVkTHNKVTlKTHFPWQ?oc=5\" target=\"_blank\">송영길 \"최민희의 강 건너야\"…정청래 \"무자격자, 입도 싸고 다언이 병\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBC광주방송</font>",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5FRzhtMGhsMUo3RTVfZ2lOS05uMG55b0dRZzJyX09ucjkxNHpWYnlmYmFWdWtoTzFZQmlFWm9wczRFcGxzRmZscnlVVFI5eU5ualZONnJTd0FYYTJYUFRSQ3d0bk9rbUFIemJ3WUJBaWVkTHNKVTlKTHFPWQ?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 07:58:29 GMT",
-        "source": "KBC광주방송",
-        "ageHours": 19.5
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "3ac073e8d6bd9694fb294601190cbc9a68c30c5cda8741abb9252e27f45e7c4b",
-    "title": "홍준표 \"국힘 중진도 한동훈 패거리에 줄 서…망둥이들 전성시대\" - TV조선뉴스",
+    "postId": "415a33496bdc3ed50d1253231cae0a0e7a31973fb0b6a11dbc9218398f6cd57c",
+    "title": "이재명 대통령 무역의 날 기념식 참석…수출 1조 달러 달성에 \"빛나는 성취\" - 연합뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "47259766785",
-    "sentAt": "2026-12-04T03:31:16.975Z"
+    "runId": "47260990523",
+    "sentAt": "2026-12-04T03:41:15.877Z"
   }
 }

@@ -12143,3 +12143,29 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 송영길 "최민희의 강 건너야"…정청래 "무자격자, 입도 싸고 다언이 병" - KBC광주방송
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 "최민희의 강 건너야"…정청래 "무자격자, 입도 싸고 다언이 병"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMie0FVX3lxTE5FRzhtMGhsMUo3RTVfZ2lOS05uMG55b0dRZzJyX09ucjkxNHpWYnlmYmFWdWtoTzFZQmlFWm9wczRFcGxzRmZscnlVVFI5eU5ualZONnJTd0FYYTJYUFRSQ3d0bk9rbUFIemJ3WUJBaWVkTHNKVTlKTHFPWQ?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 무역의 날 기념식 참석…수출 1조 달러 달성에 "빛나는 성취" - 연합뉴스
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 무역의 날 기념식 참석…수출 1조 달러 달성에 "빛나는 성취"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTE1RQi1UZUpSUDA1ajVMWkNEdmktal85UElmd2FkMHZnUXlDb0pFOWVUZ2ZRMFVCQkNFd0VYLWJNT19paUhZZV95VDcxenJNYzBVTlZVajNJY0pReVVUYjJXR1BUazV0T0VhUnB2Y05lanRGLUk0WXNOXw?oc=5)
+
+---
+
