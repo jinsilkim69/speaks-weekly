@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T07:11:14.525Z",
+  "lastCheckedAt": "2026-12-04T07:21:15.531Z",
   "seenPostIds": {
-    "9ccf196e9d6a82911f2c76314b75661b076086472cd9e774d0adb4ccbd7299ce": {
-      "seenAt": "2026-12-02T04:11:15.098Z",
-      "title": "이준석 \"이재명, 자꾸 자기소개...취약한 자존감에 상실불안감\" - 펜앤마이크",
-      "targetName": "이준석"
-    },
-    "8c6754f64c7b85216a8044d40cf93810ac9ea368ccc072a9466f153373202b30": {
-      "seenAt": "2026-12-02T04:11:15.708Z",
-      "title": "US House approves bipartisan energy permitting bill, sending it to Trump - WHBL News",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "2232997f9a5185f11fa07ccc719b31eb136921bbb04f3f03346c84e52f5eab2f": {
-      "seenAt": "2026-12-02T04:11:16.334Z",
-      "title": "당정협의 발언하는 김민석 민주당 대표 - 데일리안",
-      "targetName": "김민석"
-    },
     "3122bc31df3a384e09bd88363bf15caf096bc9d67953928b44dce0658ffe50d7": {
       "seenAt": "2026-12-02T04:21:16.642Z",
       "title": "[속보] ‘여야 대통령감’ 조국이 김민석 첫 추월…진보층 曺 25.5% 金 13.9% 정청래 13.6% - www.dt.co.kr",
@@ -2515,47 +2500,46 @@
       "seenAt": "2026-12-04T07:11:16.754Z",
       "title": "李대통령 \"김민석·박선원 분석, 계엄 예측·신속 대응에 큰 도움\" - 중앙이코노미뉴스",
       "targetName": "김민석"
+    },
+    "c4d9e71f3f96a9da56b4ea7298d7d3f631ff88b115e562a3e9bdbce02e829f59": {
+      "seenAt": "2026-12-04T07:21:16.753Z",
+      "title": "정청래 \"최민희가 2년 징계면 김민석은 20년\"…친청계 공세 고삐 - 연합뉴스TV",
+      "targetName": "정청래"
+    },
+    "17486bc0914773b557919ee1b9a1a9af39f56a4f75b8c2b8ad4ee53f393b01e6": {
+      "seenAt": "2026-12-04T07:21:17.386Z",
+      "title": "차기 정치지도자 선호도 한동훈 10%·오세훈 8%·조국 6% [한국갤럽] - 뉴스핌",
+      "targetName": "조국"
+    },
+    "78d49ec3a95342efe96d0b3720f8efceb00bebc0053f73816c341df115a05c1c": {
+      "seenAt": "2026-12-04T07:21:18.060Z",
+      "title": "이재명 “김민석의 ‘미친’ 계엄 예측, 효과·대비 유효했다” - 경기일보",
+      "targetName": "이재명"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "c4d9e71f3f96a9da56b4ea7298d7d3f631ff88b115e562a3e9bdbce02e829f59",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "정청래 \"최민희가 2년 징계면 김민석은 20년\"…친청계 공세 고삐 - 연합뉴스TV",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKVXZfQ1Q4MXRBUjZuVTU3ekp2VnhoUnU4bVhPT0d1TUYzOTNHS0NGcVhFamwxQnQxYUNnWXl1ZjQtVVdnNGZlNWJiUmN1VmRvRWFpemdmOWh3THJZWTVaekJ1Wl9UUVE?oc=5\" target=\"_blank\">정청래 \"최민희가 2년 징계면 김민석은 20년\"…친청계 공세 고삐</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스TV</font>",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKVXZfQ1Q4MXRBUjZuVTU3ekp2VnhoUnU4bVhPT0d1TUYzOTNHS0NGcVhFamwxQnQxYUNnWXl1ZjQtVVdnNGZlNWJiUmN1VmRvRWFpemdmOWh3THJZWTVaekJ1Wl9UUVE?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 05:27:00 GMT",
-        "source": "연합뉴스TV",
-        "ageHours": 1.7
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "17486bc0914773b557919ee1b9a1a9af39f56a4f75b8c2b8ad4ee53f393b01e6",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "차기 정치지도자 선호도 한동훈 10%·오세훈 8%·조국 6% [한국갤럽] - 뉴스핌",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1a3FuOG00ZFQ5LWtmRDB0Y2JtQVRBLU9SUnhSMFRJbGYxUHdJNUlZN2pYX0lQbDhBTExUek9pYVJ3bExIek03MVpubjhkQ0ltR1FGZDRJU2lBTUFM?oc=5\" target=\"_blank\">차기 정치지도자 선호도 한동훈 10%·오세훈 8%·조국 6% [한국갤럽]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스핌</font>",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1a3FuOG00ZFQ5LWtmRDB0Y2JtQVRBLU9SUnhSMFRJbGYxUHdJNUlZN2pYX0lQbDhBTExUek9pYVJ3bExIek03MVpubjhkQ0ltR1FGZDRJU2lBTUFM?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 06:52:00 GMT",
-        "source": "뉴스핌",
-        "ageHours": 0.3
+        "id": "03370a72aae21e786a80de636573dcf40199f5cfe857885fc0e7f26378f55a3d",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "이재명 “김민석의 ‘미친’ 계엄 예측, 효과·대비 유효했다” - 경기일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PWFlEdjdZT1Q3TFp2QkhQVHVBSnA4SDZkSVdTMVdfUW1DU3ZoUU91aWFfekFZcjk1dDVaalFLdF90cnZRblk4Uy1tMmIwWDhhQ2FhejBUbDJoRXM?oc=5\" target=\"_blank\">이재명 “김민석의 ‘미친’ 계엄 예측, 효과·대비 유효했다”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">경기일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PWFlEdjdZT1Q3TFp2QkhQVHVBSnA4SDZkSVdTMVdfUW1DU3ZoUU91aWFfekFZcjk1dDVaalFLdF90cnZRblk4Uy1tMmIwWDhhQ2FhejBUbDJoRXM?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 07:08:32 GMT",
+        "source": "경기일보",
+        "ageHours": 0.2
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "97b641cf5de6ee800fd7d83b409097776d71b9994d8c070ff6d4d26d60be4b01",
-    "title": "李대통령 \"김민석·박선원 분석, 계엄 예측·신속 대응에 큰 도움\" - 중앙이코노미뉴스",
+    "postId": "78d49ec3a95342efe96d0b3720f8efceb00bebc0053f73816c341df115a05c1c",
+    "title": "이재명 “김민석의 ‘미친’ 계엄 예측, 효과·대비 유효했다” - 경기일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47287142986",
-    "sentAt": "2026-12-04T07:11:16.454Z"
+    "runId": "47288476361",
+    "sentAt": "2026-12-04T07:21:17.748Z"
   }
 }

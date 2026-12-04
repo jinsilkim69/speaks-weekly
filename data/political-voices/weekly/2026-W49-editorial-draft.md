@@ -12741,3 +12741,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 "최민희가 2년 징계면 김민석은 20년"…친청계 공세 고삐 - 연합뉴스TV
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 "최민희가 2년 징계면 김민석은 20년"…친청계 공세 고삐
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKVXZfQ1Q4MXRBUjZuVTU3ekp2VnhoUnU4bVhPT0d1TUYzOTNHS0NGcVhFamwxQnQxYUNnWXl1ZjQtVVdnNGZlNWJiUmN1VmRvRWFpemdmOWh3THJZWTVaekJ1Wl9UUVE?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 차기 정치지도자 선호도 한동훈 10%·오세훈 8%·조국 6% [한국갤럽] - 뉴스핌
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 차기 정치지도자 선호도 한동훈 10%·오세훈 8%·조국 6%
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1a3FuOG00ZFQ5LWtmRDB0Y2JtQVRBLU9SUnhSMFRJbGYxUHdJNUlZN2pYX0lQbDhBTExUek9pYVJ3bExIek03MVpubjhkQ0ltR1FGZDRJU2lBTUFM?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 “김민석의 ‘미친’ 계엄 예측, 효과·대비 유효했다” - 경기일보
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 “김민석의 ‘미친’ 계엄 예측, 효과·대비 유효했다”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PWFlEdjdZT1Q3TFp2QkhQVHVBSnA4SDZkSVdTMVdfUW1DU3ZoUU91aWFfekFZcjk1dDVaalFLdF90cnZRblk4Uy1tMmIwWDhhQ2FhejBUbDJoRXM?oc=5)
+
+---
+
