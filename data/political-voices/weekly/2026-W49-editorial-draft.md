@@ -12936,3 +12936,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 계엄 2주기 어색한 만남 김민석·정청래...손 다시 잡을까? [시사정각] - YTN
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 계엄 2주기 어색한 만남 김민석·정청래...손 다시 잡을까?
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQZmxlc19wSDM0TXZPeEVDdUR5dkk0SndaTWxQZDdFWEQySTFBVk9hZnpJT2NkSDF2QzJtQ00xRHZacUExdFFqOW9hejFLT2RfZExJUkVEd2xsV2ZnbGc?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 홍준표, 한동훈 지지하는 국힘 의원들 직격…"망둥이들 전성시대" - 뉴시스
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 홍준표, 한동훈 지지하는 국힘 의원들 직격…"망둥이들 전성시대"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xT3ZtQkdpRDVMM1JOUFFnT0paTi1XR3FNcXNnUkxRWjN0dk9feFpCazBjY054ZkdaV0RzUEVhMnlkTjVrZGZJczFKRFF5UTRpT041MjJvMzJNcTFjTVdMVdIBeEFVX3lxTE1ST0s0ak5BV2tMeVZKYWlxbTRNOXNnNTFKeWd6THFCMmR3ZnJYQ0xDVFRadHg4Vi1kbFlDUTZpT1RXbjdLcmpnMGk1RGxaNnZETTdJeG5FZ2xCX0lGNWV0R0drb0FNZHFxUVgydEd5R3RmdF9XV2pRdw?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 차기 대권주자 한동훈 10%·오세훈 8%·조국 6%⋯여권 주자 부각 안 돼 - 경북신문
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 차기 대권주자 한동훈 10%·오세훈 8%·조국 6%⋯여권 주자 부각 안 돼
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yRVRMTlVvMDZUaUJhd09GVGRhekp3ZlhJbG1Jc3VjTTlWRmZJSnRRZHlVUUZXRGVINmxDTVZqeFE5WVNsZzBjSmczQjRGZGNTSEdweklMRlA?oc=5)
+
+---
+
