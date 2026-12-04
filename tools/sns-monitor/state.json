@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T08:51:19.063Z",
+  "lastCheckedAt": "2026-12-04T08:59:32.868Z",
   "seenPostIds": {
-    "4be9553ea70627cef4a40872f3c5c851fdd90d257d86c4fe05934089754cdb97": {
-      "seenAt": "2026-12-02T06:21:15.897Z",
-      "title": "조국혁신당, 강동원 법관대표회의 의장 고발…\"정치적 중립·집단행위 금지 위반\" - KBC광주방송",
-      "targetName": "조국"
-    },
-    "18116dfb9b639b0646aeb3402edef6d7506104e110b9f7397b3ab4826140cdbe": {
-      "seenAt": "2026-12-02T06:21:16.658Z",
-      "title": "'차기 대통령감' 진보층 조사서 조국 25.5% vs 김민석 13.9% … 여권 지각 변동 - 뉴데일리",
-      "targetName": "조국"
-    },
-    "a4c269dd90a3874d02807527b3b702e49f78d188ab36bb54161feb8bee269711": {
-      "seenAt": "2026-12-02T06:31:19.542Z",
-      "title": "여전히 출구 안 보이는 ‘명청대전’…김민석 민주당 대표 험난한 12월 - 일요신문",
-      "targetName": "김민석"
-    },
     "a347ca13ca3c9d5f6f8403782779bf3740bb0a47056a5e6f4849dde316a58744": {
       "seenAt": "2026-12-02T06:41:16.743Z",
       "title": "한동훈, '국힘 제명' 징계 불복…무효 소송·효력정지 가처분 신청 - 뉴시스",
@@ -2515,31 +2500,19 @@
       "seenAt": "2026-12-04T08:51:22.083Z",
       "title": "이 대통령 “김민석 ‘미친’ 계엄 경고 통해…21세기 최대 위기 이겨내” - KBS 뉴스",
       "targetName": "김민석"
+    },
+    "f6ae4f335c71de6317be2d8b86ce1e7c047683f91325f05153108d7707caaf9f": {
+      "seenAt": "2026-12-04T08:59:34.023Z",
+      "title": "[단독] 송영길, KTX 특실 공용테이블에 ′발 올리고 취침′...공공의식 논란 - 시사타파NEWS",
+      "targetName": "송영길"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "f6ae4f335c71de6317be2d8b86ce1e7c047683f91325f05153108d7707caaf9f",
-        "targetId": "song_younggil",
-        "targetName": "송영길",
-        "targetTitle": "소나무당 대표",
-        "title": "[단독] 송영길, KTX 특실 공용테이블에 ′발 올리고 취침′...공공의식 논란 - 시사타파NEWS",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1THZyYmJLc1RnRXVJZTRGQzEyVEpMMEZRQ3JDX1VjcDJPT2FnUXd6aXVtb3VoajdOTk5wYXJyQkNzSnRzQ3ROSlVkeGMtSUV4RmN1SHdCRHhFVENuSWNiaFZB?oc=5\" target=\"_blank\">[단독] 송영길, KTX 특실 공용테이블에 ′발 올리고 취침′...공공의식 논란</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">시사타파NEWS</font>",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1THZyYmJLc1RnRXVJZTRGQzEyVEpMMEZRQ3JDX1VjcDJPT2FnUXd6aXVtb3VoajdOTk5wYXJyQkNzSnRzQ3ROSlVkeGMtSUV4RmN1SHdCRHhFVENuSWNiaFZB?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 13:53:18 GMT",
-        "source": "시사타파NEWS",
-        "ageHours": 19
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "d9c89e6e78257f4f5a10a9f5b65c6a7ce0cacc1042e98903a229494af9acc169",
-    "title": "이 대통령 “김민석 ‘미친’ 계엄 경고 통해…21세기 최대 위기 이겨내” - KBS 뉴스",
+    "postId": "f6ae4f335c71de6317be2d8b86ce1e7c047683f91325f05153108d7707caaf9f",
+    "title": "[단독] 송영길, KTX 특실 공용테이블에 ′발 올리고 취침′...공공의식 논란 - 시사타파NEWS",
     "bot": "jongsuk_pol_bot",
-    "runId": "47301125355",
-    "sentAt": "2026-12-04T08:51:21.752Z"
+    "runId": "47302328767",
+    "sentAt": "2026-12-04T08:59:33.516Z"
   }
 }
