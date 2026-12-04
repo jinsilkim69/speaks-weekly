@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T08:21:19.710Z",
+  "lastCheckedAt": "2026-12-04T08:31:14.974Z",
   "seenPostIds": {
-    "e62302e62741522d0d07b3d647ce4ab5f9b51495a724b7e8b1b6135e549ea118": {
-      "seenAt": "2026-12-02T05:11:17.098Z",
-      "title": "Trump claims he ‘saved the stock market’ by getting Jensen Huang back at Nvidia - The Independent",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "d3825a59c8570a571999f6ed88ce1cf6a5c569048e97ad0699c3ee58f587ae09": {
-      "seenAt": "2026-12-02T05:21:18.939Z",
-      "title": "[그래픽 뉴스] 차기 대선 적합도 오세훈 18.6%, 장동혁 14.3%, 한동훈 13.4% - 스트레이트뉴스",
-      "targetName": "한동훈"
-    },
-    "fdebf046a4f4a79ad36381fbf4b62dd6b2eeb19a7ac7009749391ac228989e98": {
-      "seenAt": "2026-12-02T05:41:17.513Z",
-      "title": "[포토] 인사 나누는 한동훈 - 뉴데일리",
-      "targetName": "한동훈"
-    },
     "4435dde9a355f3f7873f669d16e3c6a05e40c8b99689b6ff4152fdb0c4024869": {
       "seenAt": "2026-12-02T05:41:18.187Z",
       "title": "김민석 “반도체 추가세수에 국민 기여 존재”…연일 ‘국민배당’ 구상 언급 - 경향신문",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-04T08:21:22.161Z",
       "title": "李대통령 김민석 미친 계엄 예측, 효과 분명했다 - 아주경제",
       "targetName": "김민석"
+    },
+    "b94d21fc691d648918bc28dbe79ed2d0e32de7a58e1049b423993be056d0466f": {
+      "seenAt": "2026-12-04T08:31:16.029Z",
+      "title": "이 대통령 `尹계엄 선포 확신했다…김민석 `미친` 예측이 국민들에 대비 효과` - 부산일보",
+      "targetName": "김민석"
+    },
+    "b8fdf52a42b4ccaf51d4f16a62afb758e146b34943f02f52e0ecff9ed5f6eca1": {
+      "seenAt": "2026-12-04T08:31:16.743Z",
+      "title": "김민석, 영화관서 `이리 오세요` 옆자리 제안하자, 정청래 두 손 들어 `거절`…두 줄 뒤로 - 매일신문",
+      "targetName": "정청래"
+    },
+    "dd92d64f2c6cfdfb7a16abb608f509871c62971856b80f05020040e9bbf7ad9f": {
+      "seenAt": "2026-12-04T08:31:17.387Z",
+      "title": "정청래 “최민희가 2년 징계면 김민석은 20년”…당권파는 ‘무대응’ - www.dt.co.kr",
+      "targetName": "정청래"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "b94d21fc691d648918bc28dbe79ed2d0e32de7a58e1049b423993be056d0466f",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "이 대통령 `尹계엄 선포 확신했다…김민석 `미친` 예측이 국민들에 대비 효과` - 부산일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE4xRFBIOFZuaUpHUjRtT0JHbnlJajdZQ1Q3SDNMdXNSVmZfOTREalhFbGlYRTdNVi1MZ0NmTmpla1cyemI2UTRJSl9fWTJ5OVJGR3BmLWFEekdQOUZLSlNPNHRleUluRWFxeVNMOThBOXQ5NnBP?oc=5\" target=\"_blank\">이 대통령 `尹계엄 선포 확신했다…김민석 `미친` 예측이 국민들에 대비 효과`</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">부산일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xRFBIOFZuaUpHUjRtT0JHbnlJajdZQ1Q3SDNMdXNSVmZfOTREalhFbGlYRTdNVi1MZ0NmTmpla1cyemI2UTRJSl9fWTJ5OVJGR3BmLWFEekdQOUZLSlNPNHRleUluRWFxeVNMOThBOXQ5NnBP?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 07:27:07 GMT",
-        "source": "부산일보",
-        "ageHours": 0.9
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "b8fdf52a42b4ccaf51d4f16a62afb758e146b34943f02f52e0ecff9ed5f6eca1",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "김민석, 영화관서 `이리 오세요` 옆자리 제안하자, 정청래 두 손 들어 `거절`…두 줄 뒤로 - 매일신문",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE04UmlnZml3SUwwcVpaS2ZHMUVTYzFCWmJNeG1IbDB2QVZLZVMza1J2QjlvQjE5N0xDSDFUdE9LSXJIRmc0NGJ2U21MdFF5b3piV3hBb0VrQlJOVUFmaGVvQlVn?oc=5\" target=\"_blank\">김민석, 영화관서 `이리 오세요` 옆자리 제안하자, 정청래 두 손 들어 `거절`…두 줄 뒤로</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일신문</font>",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE04UmlnZml3SUwwcVpaS2ZHMUVTYzFCWmJNeG1IbDB2QVZLZVMza1J2QjlvQjE5N0xDSDFUdE9LSXJIRmc0NGJ2U21MdFF5b3piV3hBb0VrQlJOVUFmaGVvQlVn?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 03:53:12 GMT",
-        "source": "매일신문",
-        "ageHours": 4.5
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "dd92d64f2c6cfdfb7a16abb608f509871c62971856b80f05020040e9bbf7ad9f",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "정청래 “최민희가 2년 징계면 김민석은 20년”…당권파는 ‘무대응’ - www.dt.co.kr",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTFBaU1ZNSzc3SWV3eGZrbUJpZHR1MHVCOVBkQ1BTNzFvb2UxcHloTUZjNHowSnBwSzhJMkUzSWRjclVpal9aaVBrSURUU21SUQ?oc=5\" target=\"_blank\">정청래 “최민희가 2년 징계면 김민석은 20년”…당권파는 ‘무대응’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.dt.co.kr</font>",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBaU1ZNSzc3SWV3eGZrbUJpZHR1MHVCOVBkQ1BTNzFvb2UxcHloTUZjNHowSnBwSzhJMkUzSWRjclVpal9aaVBrSURUU21SUQ?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 04:01:10 GMT",
-        "source": "www.dt.co.kr",
-        "ageHours": 4.3
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "1303a3444b64eca98d25d05f0a162518b0020e25182bab67d63f19e6694a6260",
@@ -2581,13 +2533,45 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "c3f1f0ef41456afd43b933cc426067f92139b9d05e82ffc0a9c40492d83bb638",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "홍준표, 한동훈 지지하는 국힘 의원들 직격…\"망둥이들 전성시대\" - 뉴시스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xT3ZtQkdpRDVMM1JOUFFnT0paTi1XR3FNcXNnUkxRWjN0dk9feFpCazBjY054ZkdaV0RzUEVhMnlkTjVrZGZJczFKRFF5UTRpT041MjJvMzJNcTFjTVdMVdIBeEFVX3lxTE1ST0s0ak5BV2tMeVZKYWlxbTRNOXNnNTFKeWd6THFCMmR3ZnJYQ0xDVFRadHg4Vi1kbFlDUTZpT1RXbjdLcmpnMGk1RGxaNnZETTdJeG5FZ2xCX0lGNWV0R0drb0FNZHFxUVgydEd5R3RmdF9XV2pRdw?oc=5\" target=\"_blank\">홍준표, 한동훈 지지하는 국힘 의원들 직격…\"망둥이들 전성시대\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴시스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xT3ZtQkdpRDVMM1JOUFFnT0paTi1XR3FNcXNnUkxRWjN0dk9feFpCazBjY054ZkdaV0RzUEVhMnlkTjVrZGZJczFKRFF5UTRpT041MjJvMzJNcTFjTVdMVdIBeEFVX3lxTE1ST0s0ak5BV2tMeVZKYWlxbTRNOXNnNTFKeWd6THFCMmR3ZnJYQ0xDVFRadHg4Vi1kbFlDUTZpT1RXbjdLcmpnMGk1RGxaNnZETTdJeG5FZ2xCX0lGNWV0R0drb0FNZHFxUVgydEd5R3RmdF9XV2pRdw?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
+        "source": "뉴시스",
+        "ageHours": 0.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "4b96c219bd9ffe4f85f7291140bd846551867d67da926daa041eeadf44d357da",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "차기 대권주자 한동훈 10%·오세훈 8%·조국 6%⋯여권 주자 부각 안 돼 - 경북신문",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yRVRMTlVvMDZUaUJhd09GVGRhekp3ZlhJbG1Jc3VjTTlWRmZJSnRRZHlVUUZXRGVINmxDTVZqeFE5WVNsZzBjSmczQjRGZGNTSEdweklMRlA?oc=5\" target=\"_blank\">차기 대권주자 한동훈 10%·오세훈 8%·조국 6%⋯여권 주자 부각 안 돼</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">경북신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yRVRMTlVvMDZUaUJhd09GVGRhekp3ZlhJbG1Jc3VjTTlWRmZJSnRRZHlVUUZXRGVINmxDTVZqeFE5WVNsZzBjSmczQjRGZGNTSEdweklMRlA?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 07:35:03 GMT",
+        "source": "경북신문",
+        "ageHours": 0.9
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "b46b226625b95df7ab0aaebb59a45a3e51d8ec93ba737ea93109232fa98f204f",
-    "title": "李대통령 김민석 미친 계엄 예측, 효과 분명했다 - 아주경제",
+    "postId": "dd92d64f2c6cfdfb7a16abb608f509871c62971856b80f05020040e9bbf7ad9f",
+    "title": "정청래 “최민희가 2년 징계면 김민석은 20년”…당권파는 ‘무대응’ - www.dt.co.kr",
     "bot": "jongsuk_pol_bot",
-    "runId": "47296751640",
-    "sentAt": "2026-12-04T08:21:21.841Z"
+    "runId": "47298212853",
+    "sentAt": "2026-12-04T08:31:17.053Z"
   }
 }
