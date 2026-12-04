@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T02:31:24.020Z",
+  "lastCheckedAt": "2026-12-04T02:41:15.168Z",
   "seenPostIds": {
-    "7398b5c06bc28fb42600fd065d200b18523602a63f5c7c1873cc4f6df18c7ab7": {
-      "seenAt": "2026-12-01T22:51:23.926Z",
-      "title": "'정청래 조국당 가라' 친명계에…신장식 \"전대 좀 끝내라. 남자들 군대 얘기냐\" - 프레시안",
-      "targetName": "조국"
-    },
-    "8cc1fa602d1729b1ced3af5d8c68beca95cbf03b13a43b5e6b6c98bf65bd908e": {
-      "seenAt": "2026-12-01T23:01:19.473Z",
-      "title": "송영길, 유시민 '민주당 망해 간다' 발언에 \"틀렸다, 바로서는 길\" - 뉴스1",
-      "targetName": "송영길"
-    },
-    "aec32aa594e667cca10dae4642915195ab7bbc3ff7e3365902cc7c2616b82dbc": {
-      "seenAt": "2026-12-01T23:11:15.483Z",
-      "title": "최민희 “김민석은 더 큰 징계 받아야”…정청래 “징계 앞에 평등해야” - KBS 뉴스",
-      "targetName": "김민석"
-    },
     "f887d98f794b6bb15c060b8d0af349af6025f426bf6ad4dfe4cab7a673b5d2dd": {
       "seenAt": "2026-12-01T23:11:16.089Z",
       "title": "'He Deserves It': Trump Celebrates Chuck Schumer Winning Majority Leader Vote a Week After Bashing Him on Truth Social - Yahoo",
@@ -2515,14 +2500,24 @@
       "seenAt": "2026-12-04T02:31:27.660Z",
       "title": "Major crypto political donors lend Trump Media $450 million to help repay debt - CNBC",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "44ff5fb0e1d5acba1fb80b580801ce846d6148c08712a9401551f0a17cd4d867": {
+      "seenAt": "2026-12-04T02:41:16.525Z",
+      "title": "이 대통령 지지율 40%…장래 지도자 한동훈 10%·오세훈 8%·조국 6%[한국갤럽] - 경향신문",
+      "targetName": "조국"
+    },
+    "535f466c050333aeec5ddad0cde98fadd34308f228d423910abe6aae3fb6fd53": {
+      "seenAt": "2026-12-04T02:41:17.229Z",
+      "title": "[갤럽] '차기 대통령감' 묻자…한동훈 10%, 오세훈 8%, 조국 6%, 김민석·장동혁 4% - 프레시안",
+      "targetName": "조국"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "407965e6da1733b3e0a99bf1f3f3886374f05b4db0e05fe1a918697e08dec382",
-    "title": "Major crypto political donors lend Trump Media $450 million to help repay debt - CNBC",
+    "postId": "535f466c050333aeec5ddad0cde98fadd34308f228d423910abe6aae3fb6fd53",
+    "title": "[갤럽] '차기 대통령감' 묻자…한동훈 10%, 오세훈 8%, 조국 6%, 김민석·장동혁 4% - 프레시안",
     "bot": "jongsuk_pol_bot",
-    "runId": "47252181608",
-    "sentAt": "2026-12-04T02:31:27.124Z"
+    "runId": "47253478148",
+    "sentAt": "2026-12-04T02:41:16.883Z"
   }
 }
