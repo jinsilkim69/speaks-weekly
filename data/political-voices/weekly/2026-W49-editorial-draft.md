@@ -12169,3 +12169,16 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump says he could 'very easily' change his mind on Jensen Huang - ABC News - Breaking News, Latest News and Videos
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump says he could 'very easily' change his mind on Jensen Huang
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMijgFBVV95cUxNN3ZvaXVjc2c5YXRjWHBGZFRDdUhTbXR1OVBpVXFBRmViMWlqWVY1bkVMWUY1QUgwRkpUTFdPWTd4d0ZPV241YXJDTDNrZUpTSHJ3aHFEMEcxS1p4SGRBTWRER296bGlTNGxtTUJPOWhYNmE4eUd4ZTNPNlluRm4wb3c0NldINVlhNGRYZzVB0gGTAUFVX3lxTFBMZk5DbjY0dlVyZV9uZjBVRklqUDluc3ZPWUc2c0ZQS1pya2NWTmlDMmloNUVCZmx2ZTJKRWZ4WV8tbl9JNU5UY3NXU3BIUy0wTFBRRjB3NVYycWZmYkgtaC0xZ1BnZzhDUFpidzd3Y2FCUUZmYTJNc0RzMk1xelhlWENHSlJZQWRnT214ZjFQWnVoWQ?oc=5)
+
+---
+

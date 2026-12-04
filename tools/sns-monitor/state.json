@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T03:41:14.186Z",
+  "lastCheckedAt": "2026-12-04T03:51:13.395Z",
   "seenPostIds": {
-    "3dac41c4770698f915b7383c2836651fc763364c3f87f4fd570bd5b88a5df223": {
-      "seenAt": "2026-12-02T00:31:19.515Z",
-      "title": "김민석 민주당 대표, K-보너스·예산 시한 총력전 - 브레이크뉴스",
-      "targetName": "김민석"
-    },
-    "d33d829b6ea344f14ef9ae2fe71e1b95e18f56a9ed8dcef72482b47ad51a7f8a": {
-      "seenAt": "2026-12-02T00:41:16.556Z",
-      "title": "[뉴스브리핑] 송영길 폭로 \"신천지, 민주당 들어와 제2노사모 만들려 해\" 2026년 12월 2일 - 평화나무",
-      "targetName": "송영길"
-    },
     "23a44c782045e568a70c31fc2e700d45370f323729c1e2d487521ae9ba461953": {
       "seenAt": "2026-12-02T00:41:17.159Z",
       "title": "'정청래 조국당 가라' 친명계에…신장식 \"전대 좀 끝내라. 남자들 군대 얘기냐\" - 프레시안",
@@ -2510,14 +2500,19 @@
       "seenAt": "2026-12-04T03:41:16.198Z",
       "title": "이재명 대통령 무역의 날 기념식 참석…수출 1조 달러 달성에 \"빛나는 성취\" - 연합뉴스",
       "targetName": "이재명"
+    },
+    "e6687b2f7eef2b4fa6bf812eefaed23a11e6e4fa3c47191e51b13993b374863f": {
+      "seenAt": "2026-12-04T03:51:14.580Z",
+      "title": "Trump says he could 'very easily' change his mind on Jensen Huang - ABC News - Breaking News, Latest News and Videos",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "415a33496bdc3ed50d1253231cae0a0e7a31973fb0b6a11dbc9218398f6cd57c",
-    "title": "이재명 대통령 무역의 날 기념식 참석…수출 1조 달러 달성에 \"빛나는 성취\" - 연합뉴스",
+    "postId": "e6687b2f7eef2b4fa6bf812eefaed23a11e6e4fa3c47191e51b13993b374863f",
+    "title": "Trump says he could 'very easily' change his mind on Jensen Huang - ABC News - Breaking News, Latest News and Videos",
     "bot": "jongsuk_pol_bot",
-    "runId": "47260990523",
-    "sentAt": "2026-12-04T03:41:15.877Z"
+    "runId": "47262215386",
+    "sentAt": "2026-12-04T03:51:14.015Z"
   }
 }
