@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T07:41:17.486Z",
+  "lastCheckedAt": "2026-12-04T07:51:24.679Z",
   "seenPostIds": {
-    "9e6da7a0647091902bf23598abe4a0067aebed55a591d7ea87ef56dd7bc32786": {
-      "seenAt": "2026-12-02T04:31:24.903Z",
-      "title": "이준석 \"이재명, 자꾸 자기소개...취약한 자존감에 상실불안감\" - 펜앤마이크",
-      "targetName": "이재명"
-    },
     "cf7d0da41893f632d6e3f4e092a17e8cab90c95f41fe645115a34cc24b253c64": {
       "seenAt": "2026-12-02T04:31:25.505Z",
       "title": "[남도초대석] 천하람은 왜 다시 순천인가 - 남도방송",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-04T07:41:18.893Z",
       "title": "李대통령 \"김민석의 '미친' 예측과 경고…계엄 대응에 큰 도움\" - 이데일리",
       "targetName": "김민석"
+    },
+    "780ed3bd34d1aaf8adff6116c1aaa939a733bd1d3838e4fe7ebd2601be0ff6e0": {
+      "seenAt": "2026-12-04T07:51:26.410Z",
+      "title": "李 대통령 “김민석 尹 계엄 예측, 대응에 큰 도움 돼” - 중앙일보",
+      "targetName": "김민석"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "8dd6a9de9acad20e014fd47cdb740f51e67387d4b65775ccdf07faaddc6303cd",
-    "title": "李대통령 \"김민석의 '미친' 예측과 경고…계엄 대응에 큰 도움\" - 이데일리",
+    "postId": "780ed3bd34d1aaf8adff6116c1aaa939a733bd1d3838e4fe7ebd2601be0ff6e0",
+    "title": "李 대통령 “김민석 尹 계엄 예측, 대응에 큰 도움 돼” - 중앙일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47291184216",
-    "sentAt": "2026-12-04T07:41:18.307Z"
+    "runId": "47292532489",
+    "sentAt": "2026-12-04T07:51:25.710Z"
   }
 }

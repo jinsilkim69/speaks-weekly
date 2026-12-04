@@ -12806,3 +12806,16 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 李 대통령 “김민석 尹 계엄 예측, 대응에 큰 도움 돼” - 중앙일보
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 李 대통령 “김민석 尹 계엄 예측, 대응에 큰 도움 돼”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XbXdRZkZqamY0Z2hJMnpreGFNMGo4U1lrMUduaGpSb0lWcUlsS012OHRGaU16aTI3UEVDZUFGd21WZ2p3TlhHdmZtUEV3S0ktMk1CVHBn?oc=5)
+
+---
+
