@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T07:01:22.016Z",
+  "lastCheckedAt": "2026-12-04T07:11:14.525Z",
   "seenPostIds": {
-    "075b5418d24fa0165df4f2e253f098d41cbee54c8563948c6545731e4fad1b36": {
-      "seenAt": "2026-12-02T04:01:15.914Z",
-      "title": "유시민 \"이재명, 윤석열 닮아가\"…李도 SNS로 응수? - 폴리스TV",
-      "targetName": "이재명"
-    },
-    "7946c241ed3969a255bed3ead24a323584744acb5506cd7824f7b42aacd08bd1": {
-      "seenAt": "2026-12-02T04:01:16.581Z",
-      "title": "[포토] 축사하는 한동훈 무소속 의원 - 뉴데일리",
-      "targetName": "한동훈"
-    },
-    "0780f25fe28c42743da75c49deef07ea32c3434cb8654c32cfce784b145cad92": {
-      "seenAt": "2026-12-02T04:01:17.184Z",
-      "title": "김민석, 조희대 겨낭해 \"부당한 재판 지연도 내란 지지 행동\" - MBC 뉴스",
-      "targetName": "김민석"
-    },
     "9ccf196e9d6a82911f2c76314b75661b076086472cd9e774d0adb4ccbd7299ce": {
       "seenAt": "2026-12-02T04:11:15.098Z",
       "title": "이준석 \"이재명, 자꾸 자기소개...취약한 자존감에 상실불안감\" - 펜앤마이크",
@@ -2515,14 +2500,62 @@
       "seenAt": "2026-12-04T07:01:24.712Z",
       "title": "차기 정치지도자 선호도…한동훈 10%·오세훈 8%·조국 6% [한국갤럽] - 서울경제",
       "targetName": "조국"
+    },
+    "969df5c4d95c6e813902a327f3500a3ec7db7c808b939fa258fb13e40337cea0": {
+      "seenAt": "2026-12-04T07:11:15.521Z",
+      "title": "한준호 논란 일파만파…폭발한 한동훈이 올린 글 관심 - 위키트리",
+      "targetName": "한동훈"
+    },
+    "28fe634b4e851f8cf26a3dc985d8c32ffbb591d0d866162fa3dc735e9293cf97": {
+      "seenAt": "2026-12-04T07:11:16.167Z",
+      "title": "李대통령 “김민석의 ‘미친 예측’ 적중…계엄 경고와 대비 유효했다” - 시사저널",
+      "targetName": "김민석"
+    },
+    "97b641cf5de6ee800fd7d83b409097776d71b9994d8c070ff6d4d26d60be4b01": {
+      "seenAt": "2026-12-04T07:11:16.754Z",
+      "title": "李대통령 \"김민석·박선원 분석, 계엄 예측·신속 대응에 큰 도움\" - 중앙이코노미뉴스",
+      "targetName": "김민석"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "c4d9e71f3f96a9da56b4ea7298d7d3f631ff88b115e562a3e9bdbce02e829f59",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "정청래 \"최민희가 2년 징계면 김민석은 20년\"…친청계 공세 고삐 - 연합뉴스TV",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKVXZfQ1Q4MXRBUjZuVTU3ekp2VnhoUnU4bVhPT0d1TUYzOTNHS0NGcVhFamwxQnQxYUNnWXl1ZjQtVVdnNGZlNWJiUmN1VmRvRWFpemdmOWh3THJZWTVaekJ1Wl9UUVE?oc=5\" target=\"_blank\">정청래 \"최민희가 2년 징계면 김민석은 20년\"…친청계 공세 고삐</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스TV</font>",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKVXZfQ1Q4MXRBUjZuVTU3ekp2VnhoUnU4bVhPT0d1TUYzOTNHS0NGcVhFamwxQnQxYUNnWXl1ZjQtVVdnNGZlNWJiUmN1VmRvRWFpemdmOWh3THJZWTVaekJ1Wl9UUVE?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 05:27:00 GMT",
+        "source": "연합뉴스TV",
+        "ageHours": 1.7
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "17486bc0914773b557919ee1b9a1a9af39f56a4f75b8c2b8ad4ee53f393b01e6",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "차기 정치지도자 선호도 한동훈 10%·오세훈 8%·조국 6% [한국갤럽] - 뉴스핌",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1a3FuOG00ZFQ5LWtmRDB0Y2JtQVRBLU9SUnhSMFRJbGYxUHdJNUlZN2pYX0lQbDhBTExUek9pYVJ3bExIek03MVpubjhkQ0ltR1FGZDRJU2lBTUFM?oc=5\" target=\"_blank\">차기 정치지도자 선호도 한동훈 10%·오세훈 8%·조국 6% [한국갤럽]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스핌</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1a3FuOG00ZFQ5LWtmRDB0Y2JtQVRBLU9SUnhSMFRJbGYxUHdJNUlZN2pYX0lQbDhBTExUek9pYVJ3bExIek03MVpubjhkQ0ltR1FGZDRJU2lBTUFM?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 06:52:00 GMT",
+        "source": "뉴스핌",
+        "ageHours": 0.3
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "40806c7de93b5643b70d3e05af2552feb5f177d8357cc7b8141f3b6eb7ac39dc",
-    "title": "차기 정치지도자 선호도…한동훈 10%·오세훈 8%·조국 6% [한국갤럽] - 서울경제",
+    "postId": "97b641cf5de6ee800fd7d83b409097776d71b9994d8c070ff6d4d26d60be4b01",
+    "title": "李대통령 \"김민석·박선원 분석, 계엄 예측·신속 대응에 큰 도움\" - 중앙이코노미뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "47285815544",
-    "sentAt": "2026-12-04T07:01:24.414Z"
+    "runId": "47287142986",
+    "sentAt": "2026-12-04T07:11:16.454Z"
   }
 }

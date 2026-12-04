@@ -12702,3 +12702,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한준호 논란 일파만파…폭발한 한동훈이 올린 글 관심 - 위키트리
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한준호 논란 일파만파…폭발한 한동훈이 올린 글 관심
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE02Tmt4cVZ4TmQ0ek9aOS13ZEpSOTRCUlR4al83SEI4amdMTm5SZm9sU3M4cm5NYUk1YnNYaVpNYjI0VGs1TXp5aGN3NGg2LU5sUmVpSktR?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 李대통령 “김민석의 ‘미친 예측’ 적중…계엄 경고와 대비 유효했다” - 시사저널
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 李대통령 “김민석의 ‘미친 예측’ 적중…계엄 경고와 대비 유효했다”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE5zYVB3bHdVdWNtaUUyYTUtWmtvTW9lTVFCLTJJUjNCdTJYeENJNm0ybTN0RUJTdjdhNnV2TVYydkNKczB0Tkoza0hCWHNSeWtBeXFNRE9GcmdWUXJsc1Q1eWtEdmlXLWYzSnRqV21vMNIBc0FVX3lxTE5jNDlHR2dBczBJcUxsd3FqUTdhcDJjMktWVkQ1UzNsWUJTQnJNUDhkTkFPVkp4VlpKZFhVdjd5UkVJaXdHWkVqTGhjWWVockpuMWdJOXhHN2IxbTJER093NjhOd3FXWkZsQnA1Y1czaU9qQTA?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 李대통령 "김민석·박선원 분석, 계엄 예측·신속 대응에 큰 도움" - 중앙이코노미뉴스
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 李대통령 "김민석·박선원 분석, 계엄 예측·신속 대응에 큰 도움"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMickFVX3lxTE51TTREb2xya3pKb2ZCbzVFSDJ1d0NTM0VvaTNjdFlJbWVXa1drLWxfTzAyREs1c1ozbjEzSEF1T0pCdng0c2ljZ0pEd29XYTZKZ1EyMm1zTUFUMmhMcmdMcDY1OXYxU05JdGRWY3djTXcyZw?oc=5)
+
+---
+
