@@ -12585,3 +12585,42 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump says Nobel chair's ouster shows Peace Prize 'politically controlled' - Reuters
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump says Nobel chair's ouster shows Peace Prize 'politically controlled'
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMivAFBVV95cUxPYm5XbmM2bEhfbDZScFU0QUdFZVJJVmwwblBTaVQ5WXdCaFFvcDdvTGtISzFrX2ZKWmVDSG1SeXZwZW5YY0RqUlhLbHd6UDhmLVFreVNYWkZKdTVHSm5sQ3NfblpNU2FPeGwwM2N0MjNmWE1mUklPblJzQXZITzNuWlMwb3JsbEdUbC1TdTZVTGY5NjdfNmtVWFNSOUxTQWdzYTN3NlVNZDZFODlMMjJ0ampjVUo5NEloOG82NQ?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 李대통령 "尹계엄 확신…김민석 '미친' 예측, 효과 분명했다" - 파이낸셜뉴스
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 李대통령 "尹계엄 확신…김민석 '미친' 예측, 효과 분명했다"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5heHE5TXJyMXBHZXl0Skl1RTRRSjdjWWhJZVAyeXo4clg3M1JWdDZSSThNRU1Kc19ydy1fbEk4NnliMHZUU05FVjdUMmFwS0RockhMdndaTjNxUQ?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 이 대통령 "김민석의 '미친' 계엄 예측, 대비에 큰 도움"…與 내홍 속 金에 힘 실어주나 - www.hidomin.com
+
+- **수집일**: 2026-12-04 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이 대통령 "김민석의 '미친' 계엄 예측, 대비에 큰 도움"…與 내홍 속 金에 힘 실어주나
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE5jZHVxWEplSFVkb3EtMEt2cDhQZVU3azFxTmNHR3pFZnFKeFJEbUctemJTTXZpYTAySjRjNF91bEIxWnNKc0FjSjZCZ1oxLUJvY2RCbFdiWjZrVXBydUlEOW1BeUN3MjU0X1E?oc=5)
+
+---
+

@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T06:31:16.022Z",
+  "lastCheckedAt": "2026-12-04T06:41:16.801Z",
   "seenPostIds": {
-    "f03fd199c282d6850ab300134e2c20c4f9dc3d0b517b875a93e2efb3c9d6dbb3": {
-      "seenAt": "2026-12-02T03:01:16.999Z",
-      "title": "[강준만의 화이부동]한동훈, 왜 자꾸 국민의힘 주변을 맴도는가 - 경향신문",
-      "targetName": "한동훈"
-    },
-    "6802e78afd10f4a3b81a667e2054c70e5a175f661edf4b134cc4ac16291fd06c": {
-      "seenAt": "2026-12-02T03:01:17.610Z",
-      "title": "李 \"권력에 '광인' 행태 보이는 사람 있어\"…이준석 \"자기소개하는 이유가 뭔가\" - 데일리안",
-      "targetName": "이준석"
-    },
-    "1209dc569ffc611e3e2def118c422eabed236f060c6d87818e7993ecdbcb9818": {
-      "seenAt": "2026-12-02T03:11:15.414Z",
-      "title": "이재명 대통령 “권력 얻거나 잃을 때 극단 행태 보이는 사람들 안타깝다” - 스페셜타임스",
-      "targetName": "이재명"
-    },
     "38914286a2aa31cbc0713efda4d21d05f6fef3d76bbf00eb186477b1a0180fed": {
       "seenAt": "2026-12-02T03:21:17.407Z",
       "title": "이재명 대통령 “권력 얻거나 잃을 때 극단 행태 보이는 사람들 안타깝다” - 스페셜타임스",
@@ -2515,63 +2500,94 @@
       "seenAt": "2026-12-04T06:31:18.990Z",
       "title": "정청래 “최민희 징계 2년이면 김민석 20년”…민주당 내홍 지속 - 경기일보",
       "targetName": "정청래"
+    },
+    "ee4074f9da3cbe499c04ddb03ed63c7a0496ecbc0079ff95b1fcc621ad439d4f": {
+      "seenAt": "2026-12-04T06:41:18.257Z",
+      "title": "Trump says Nobel chair's ouster shows Peace Prize 'politically controlled' - Reuters",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "2217328019eb1a0b4eca162ed709e904a10019a709b6ae34a338fdc60b4ce083": {
+      "seenAt": "2026-12-04T06:41:19.034Z",
+      "title": "李대통령 \"尹계엄 확신…김민석 '미친' 예측, 효과 분명했다\" - 파이낸셜뉴스",
+      "targetName": "김민석"
+    },
+    "8647765e9348dfd6d848a29ded79084c573f13da2106a1c9bb7da851ddfca525": {
+      "seenAt": "2026-12-04T06:41:19.808Z",
+      "title": "이 대통령 \"김민석의 '미친' 계엄 예측, 대비에 큰 도움\"…與 내홍 속 金에 힘 실어주나 - www.hidomin.com",
+      "targetName": "김민석"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "ee4074f9da3cbe499c04ddb03ed63c7a0496ecbc0079ff95b1fcc621ad439d4f",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Trump says Nobel chair's ouster shows Peace Prize 'politically controlled' - Reuters",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPYm5XbmM2bEhfbDZScFU0QUdFZVJJVmwwblBTaVQ5WXdCaFFvcDdvTGtISzFrX2ZKWmVDSG1SeXZwZW5YY0RqUlhLbHd6UDhmLVFreVNYWkZKdTVHSm5sQ3NfblpNU2FPeGwwM2N0MjNmWE1mUklPblJzQXZITzNuWlMwb3JsbEdUbC1TdTZVTGY5NjdfNmtVWFNSOUxTQWdzYTN3NlVNZDZFODlMMjJ0ampjVUo5NEloOG82NQ?oc=5\" target=\"_blank\">Trump says Nobel chair's ouster shows Peace Prize 'politically controlled'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYm5XbmM2bEhfbDZScFU0QUdFZVJJVmwwblBTaVQ5WXdCaFFvcDdvTGtISzFrX2ZKWmVDSG1SeXZwZW5YY0RqUlhLbHd6UDhmLVFreVNYWkZKdTVHSm5sQ3NfblpNU2FPeGwwM2N0MjNmWE1mUklPblJzQXZITzNuWlMwb3JsbEdUbC1TdTZVTGY5NjdfNmtVWFNSOUxTQWdzYTN3NlVNZDZFODlMMjJ0ampjVUo5NEloOG82NQ?oc=5",
-        "pubDate": "Thu, 03 Dec 2026 22:42:25 GMT",
-        "source": "Reuters",
-        "ageHours": 7.6
+        "id": "398dc6360be373200fa291696e1a9670a0a067b43f0330273236505293aaaa01",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "정청래 “최민희 2년 징계면 김민석은 20년”…與 계파 갈등 재점화 - 전자신문",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zV081VmdLc19kaGN4M2J2anZXdGkybnJzMFA5U3RvcmJYLUhRNVdzQlh3RTR5c1FOOWZoNzdPNmlyc0h3YW45U3FnWnd0dw?oc=5\" target=\"_blank\">정청래 “최민희 2년 징계면 김민석은 20년”…與 계파 갈등 재점화</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">전자신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zV081VmdLc19kaGN4M2J2anZXdGkybnJzMFA5U3RvcmJYLUhRNVdzQlh3RTR5c1FOOWZoNzdPNmlyc0h3YW45U3FnWnd0dw?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 06:24:24 GMT",
+        "source": "전자신문",
+        "ageHours": 0.3
       },
       "delivered": [],
       "archived": false
     },
     {
       "post": {
-        "id": "2217328019eb1a0b4eca162ed709e904a10019a709b6ae34a338fdc60b4ce083",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "李대통령 \"尹계엄 확신…김민석 '미친' 예측, 효과 분명했다\" - 파이낸셜뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE5heHE5TXJyMXBHZXl0Skl1RTRRSjdjWWhJZVAyeXo4clg3M1JWdDZSSThNRU1Kc19ydy1fbEk4NnliMHZUU05FVjdUMmFwS0RockhMdndaTjNxUQ?oc=5\" target=\"_blank\">李대통령 \"尹계엄 확신…김민석 '미친' 예측, 효과 분명했다\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">파이낸셜뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5heHE5TXJyMXBHZXl0Skl1RTRRSjdjWWhJZVAyeXo4clg3M1JWdDZSSThNRU1Kc19ydy1fbEk4NnliMHZUU05FVjdUMmFwS0RockhMdndaTjNxUQ?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 06:28:12 GMT",
-        "source": "파이낸셜뉴스",
-        "ageHours": 0.1
+        "id": "4fd6c8f40007bb9cf2d91fd052b176d70c3874708fccce0f6d27b2443d8727dc",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "정청래 “최민희 2년 징계면 김민석은 20년”…與 계파 갈등 재점화 - 전자신문",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zV081VmdLc19kaGN4M2J2anZXdGkybnJzMFA5U3RvcmJYLUhRNVdzQlh3RTR5c1FOOWZoNzdPNmlyc0h3YW45U3FnWnd0dw?oc=5\" target=\"_blank\">정청래 “최민희 2년 징계면 김민석은 20년”…與 계파 갈등 재점화</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">전자신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zV081VmdLc19kaGN4M2J2anZXdGkybnJzMFA5U3RvcmJYLUhRNVdzQlh3RTR5c1FOOWZoNzdPNmlyc0h3YW45U3FnWnd0dw?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 06:24:24 GMT",
+        "source": "전자신문",
+        "ageHours": 0.3
       },
       "delivered": [],
       "archived": false
     },
     {
       "post": {
-        "id": "8647765e9348dfd6d848a29ded79084c573f13da2106a1c9bb7da851ddfca525",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "이 대통령 \"김민석의 '미친' 계엄 예측, 대비에 큰 도움\"…與 내홍 속 金에 힘 실어주나 - www.hidomin.com",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5jZHVxWEplSFVkb3EtMEt2cDhQZVU3azFxTmNHR3pFZnFKeFJEbUctemJTTXZpYTAySjRjNF91bEIxWnNKc0FjSjZCZ1oxLUJvY2RCbFdiWjZrVXBydUlEOW1BeUN3MjU0X1E?oc=5\" target=\"_blank\">이 대통령 \"김민석의 '미친' 계엄 예측, 대비에 큰 도움\"…與 내홍 속 金에 힘 실어주나</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.hidomin.com</font>",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jZHVxWEplSFVkb3EtMEt2cDhQZVU3azFxTmNHR3pFZnFKeFJEbUctemJTTXZpYTAySjRjNF91bEIxWnNKc0FjSjZCZ1oxLUJvY2RCbFdiWjZrVXBydUlEOW1BeUN3MjU0X1E?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 06:04:34 GMT",
-        "source": "www.hidomin.com",
-        "ageHours": 0.4
+        "id": "ec4edae09d0cbfa29f5088cbb1b56ac0d9e3d63827f88eea2e907c7cdfb05150",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "‘팔로워 106만’ 조국 트위터, 돌연 사라졌다 복구 - JTBC",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mQ0hVeUN1aGlYV2ZWMExoUlhHSkdCaVlYNWdLTFZJRWstNW9iQVZNb1ZLMmJuM3N4ZE1RN3V0R2tib3RqU1R1aUZ4aXE0dE5uV25KbA?oc=5\" target=\"_blank\">‘팔로워 106만’ 조국 트위터, 돌연 사라졌다 복구</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">JTBC</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mQ0hVeUN1aGlYV2ZWMExoUlhHSkdCaVlYNWdLTFZJRWstNW9iQVZNb1ZLMmJuM3N4ZE1RN3V0R2tib3RqU1R1aUZ4aXE0dE5uV25KbA?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 00:24:17 GMT",
+        "source": "JTBC",
+        "ageHours": 6.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "bd21b1b2251a3853efb8964a819c926642bb598c9b186065db2992cc52d74709",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "차기 정치지도자 선호도…한동훈 10%·오세훈 8%·조국 6%·김민석 4% - KBC광주방송",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oZmlRa2g4eHN5RHp6ZHZfeGNfZGhqZFVWYTl3Qkw2N3J3LXlTcXFPdGh1NWM3bnlqeENtRmV3VTUyR0JianNTeENqZlhVcGJqZXVWVmJVVVNDYzhGTS1wbw?oc=5\" target=\"_blank\">차기 정치지도자 선호도…한동훈 10%·오세훈 8%·조국 6%·김민석 4%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBC광주방송</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oZmlRa2g4eHN5RHp6ZHZfeGNfZGhqZFVWYTl3Qkw2N3J3LXlTcXFPdGh1NWM3bnlqeENtRmV3VTUyR0JianNTeENqZlhVcGJqZXVWVmJVVVNDYzhGTS1wbw?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 04:55:34 GMT",
+        "source": "KBC광주방송",
+        "ageHours": 1.8
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "5fab4f8e325860273e2f6a05e2a2935afd1432321125020cc6d8412a7fa0e424",
-    "title": "정청래 “최민희 징계 2년이면 김민석 20년”…민주당 내홍 지속 - 경기일보",
+    "postId": "8647765e9348dfd6d848a29ded79084c573f13da2106a1c9bb7da851ddfca525",
+    "title": "이 대통령 \"김민석의 '미친' 계엄 예측, 대비에 큰 도움\"…與 내홍 속 金에 힘 실어주나 - www.hidomin.com",
     "bot": "jongsuk_pol_bot",
-    "runId": "47281924829",
-    "sentAt": "2026-12-04T06:31:18.629Z"
+    "runId": "47283221589",
+    "sentAt": "2026-12-04T06:41:19.406Z"
   }
 }
