@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-04T05:11:14.288Z",
+  "lastCheckedAt": "2026-12-04T05:21:17.492Z",
   "seenPostIds": {
-    "2aece90321dbf42f4189f6dfd520adfeb334d33b2915f225d7be36807f9072f4": {
-      "seenAt": "2026-12-02T01:41:16.817Z",
-      "title": "이재명 대통령 ‘절대반지, 완장’ 유시민 ‘동물농장’…하루 간격 권력 비판 발언 주목 - CBC뉴스",
-      "targetName": "이재명"
-    },
-    "c28254aad22ee61eb4be51b3efc9abeeeaf74939d86f449ded233956fff9affa": {
-      "seenAt": "2026-12-02T01:41:17.434Z",
-      "title": "조국 \"내부도 정리 안 된 민주당과 통합 논의?…독자노선 갈 것\" - 프레시안",
-      "targetName": "조국"
-    },
-    "07e3ac04c28df52a07543324f4b108fee5d7c0279508e212fa928a8a1a1bdabd": {
-      "seenAt": "2026-12-02T01:51:19.911Z",
-      "title": "이준석, 李대통령 '무거운 왕관' 발언에 \"취약한 자존감에 대한 상실불안감\" - 뉴스핌",
-      "targetName": "이준석"
-    },
     "7695c06f365ef44c406d58b65e0d6d4e3ad6ced36eed189e07aa5bd48f53535f": {
       "seenAt": "2026-12-02T01:51:20.662Z",
       "title": "US House approves bipartisan energy permitting bill, sending it to Trump - Sun Herald",
@@ -2515,14 +2500,19 @@
       "seenAt": "2026-12-04T05:11:16.835Z",
       "title": "차기 정치지도자 선호도…한동훈 10%·오세훈 8%·조국 6% - 아주경제",
       "targetName": "조국"
+    },
+    "3c63f79a90fc6910bdb82edb63479e735c61400a25598a9beec853ca43e6c03b": {
+      "seenAt": "2026-12-04T05:21:19.061Z",
+      "title": "李대통령 “김민석의 ‘미친’ 계엄 예측·경고 통했다” - 서울경제",
+      "targetName": "김민석"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "ae71f3a338aebd6a67b1edccab57c2fd0c78c52cd9aedf88f0217db1327f3924",
-    "title": "차기 정치지도자 선호도…한동훈 10%·오세훈 8%·조국 6% - 아주경제",
+    "postId": "3c63f79a90fc6910bdb82edb63479e735c61400a25598a9beec853ca43e6c03b",
+    "title": "李대통령 “김민석의 ‘미친’ 계엄 예측·경고 통했다” - 서울경제",
     "bot": "jongsuk_pol_bot",
-    "runId": "47271954010",
-    "sentAt": "2026-12-04T05:11:16.503Z"
+    "runId": "47273207001",
+    "sentAt": "2026-12-04T05:21:18.426Z"
   }
 }
