@@ -15029,3 +15029,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** TK 찾은 한동훈 "대충하면 與 못이긴다…국힘 복귀해 선봉설 것" - 부산일보
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] TK 찾은 한동훈 "대충하면 與 못이긴다…국힘 복귀해 선봉설 것"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidEFVX3lxTE9NSWxoVE93U0JCelo0RGxNblkyOF92RXpicHlCZzNGR0NZR2Q5NEVtc2dMR2s3eFd0d0NJbmxvTjJhN3JWbG14R3gxVUI2SWJVVHFidlA2U1hjNGlRVFJkbTRmWWlkNDFFZVR4UmRIYlJmTkF6?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 "대충하면 못 이긴다, 합쳐야"…영주서 국힘 복당 재확인 - 공감신문
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 "대충하면 못 이긴다, 합쳐야"…영주서 국힘 복당 재확인
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uVDFmZmlGc0l5Tmo0dl9JR3NyTDJKY0hiR0o5SDVDdkI5ZHNlb1ZRNTluZnkyU3BUaU9Fc1p1a1ZhNG1Gako4RXVpNVZkc0xtZk8yYzV6c3Fyc1J1Sm10VUNjVGVmRk80?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump names UN envoy Mike Waltz as White House press secretary - Al Jazeera
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump names UN envoy Mike Waltz as White House press secretary
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMirAFBVV95cUxNUFhVQzBWeElGblotUTdZYmc4RC0tWHhZck4wY3U1dGNEZzJwUGpHcU1uNE1HY0lRZ2xMX3FDUEZ5dnlPRmhYVi02TW1lOFl2VzJZWVJJTUprdDMyNnFEV1RYODZSLUkzY09UbnI2QWU2aXRreEhncTNIbDVCeEljR0hla0lTQVRTbjA2LVU3WUprTnVsQmIwc25KYUNoQ3RscmFud2lndFExTUZu0gGyAUFVX3lxTE4zenBZd3VHQmwxSzhOUFVUQkg0dGZ6aHZlb25DTTdrekhHSTFIQWt0S2otOVFQX3Bwb3R6RzNHUDVLRWc4WlBzUGNzZmp6SWowUnJhUm5JSHowQ2MxbUxzTTZpX29IZE9sYzdIZlRVTFJhOTZzbUJTRmNBbVNYbHZuRDRMQkx1NmF5czlVdDFjWjNfNUdPajRRYzU0RTUzYUtXUUloSnMzLUstbW9zRmJLR3c?oc=5)
+
+---
+

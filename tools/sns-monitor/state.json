@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-05T11:51:14.915Z",
+  "lastCheckedAt": "2026-12-05T12:01:20.395Z",
   "seenPostIds": {
-    "e3acbc3a734e83d849ade6619ce97a6b0f5467b2fa8020da8996f98217909a08": {
-      "seenAt": "2026-12-03T02:41:22.384Z",
-      "title": "개혁신당 천하람 \"비상계엄처럼 대법원장 탄핵도 헌법 파괴…민주당 정신차려야\" - OBS경인TV",
-      "targetName": "천하람"
-    },
     "a2f061b688de090874846bbf74cc74503ac7c30939d4b1ee77a0a899775a7250": {
       "seenAt": "2026-12-03T02:51:18.829Z",
       "title": "발언하는 신장식 조국혁신당 대표 - 서울뉴스통신",
@@ -2505,14 +2500,29 @@
       "seenAt": "2026-12-05T11:51:16.111Z",
       "title": "US: Trump appoints UN ambassador Mike Waltz as press secretary - DW.com",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "2fffb8e11e2d9d0cfc947bf58bb86516fe98b1d3589de036c46b1f849c255867": {
+      "seenAt": "2026-12-05T12:01:21.893Z",
+      "title": "TK 찾은 한동훈 \"대충하면 與 못이긴다…국힘 복귀해 선봉설 것\" - 부산일보",
+      "targetName": "한동훈"
+    },
+    "5f09bd9b05d345a465842e9b3f1785a80a8bcf1688251a1d20a1f4aee1004871": {
+      "seenAt": "2026-12-05T12:01:22.522Z",
+      "title": "한동훈 \"대충하면 못 이긴다, 합쳐야\"…영주서 국힘 복당 재확인 - 공감신문",
+      "targetName": "한동훈"
+    },
+    "59be035147a06502c1560da7765b4fb396c395ff2f2df25358369464fef8f77e": {
+      "seenAt": "2026-12-05T12:01:23.139Z",
+      "title": "Trump names UN envoy Mike Waltz as White House press secretary - Al Jazeera",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "0db24c4b46d4772ff6eaf8803b1b7e1b2c214b886ca33d679b567fb197ad659f",
-    "title": "US: Trump appoints UN ambassador Mike Waltz as press secretary - DW.com",
+    "postId": "59be035147a06502c1560da7765b4fb396c395ff2f2df25358369464fef8f77e",
+    "title": "Trump names UN envoy Mike Waltz as White House press secretary - Al Jazeera",
     "bot": "jongsuk_pol_bot",
-    "runId": "47516553991",
-    "sentAt": "2026-12-05T11:51:15.549Z"
+    "runId": "47517392739",
+    "sentAt": "2026-12-05T12:01:22.816Z"
   }
 }
