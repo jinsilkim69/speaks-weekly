@@ -14197,3 +14197,29 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 李대통령, 김민석 콕 찝어 띄우기…"계엄 경고 예측 효과 분명했다" - 데일리안
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 李대통령, 김민석 콕 찝어 띄우기…"계엄 경고 예측 효과 분명했다"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aRnBadnM5V05zS2pFWm10bGFPemVFSEttWGs2eTROS09TcGtZc3BpUURnM0hHMDh4RlRQX1JpeEl3bkxkb00xdHhQbmZmd1hBbkt3?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 이 대통령 `尹계엄 선포 확신했다…김민석 `미친` 예측이 국민들에 대비 효과` - 부산일보
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이 대통령 `尹계엄 선포 확신했다…김민석 `미친` 예측이 국민들에 대비 효과`
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTE8wZGp3OGtLUjBWT0lJb3BHVUMwb29rTGtSbk5KeGJzNzFmdzBmMGVqREthcTgxNEhteVB4VnBQX3phVEZ5TnZaS3pZVjU3MTllYXVNcnRzOFo3WE5vV0RNMEtET1hxNUllYmtmazRIYnBNeXR4b2tYcg?oc=5)
+
+---
+
