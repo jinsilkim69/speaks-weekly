@@ -14808,3 +14808,16 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 이재명 ˝김민석·박선원 예측이 계엄 대응 큰 도움…국민과 함께 위기 이겨내˝:경찰연합신문 - 경찰연합신문
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 ˝김민석·박선원 예측이 계엄 대응 큰 도움…국민과 함께 위기 이겨내˝:경찰연합신문
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1HUDkyY05iemNLQTgyMEh4UWxkbU9yby1TNl80M21FRm0xVHU0ZkFkZ2R4c2RLT2JPN1h6Ylg4bHZkOGtXUTJBOTVGdm5UaXBn0gFsQVVfeXFMTmN1Njlwa1ZQWGlZc1oxeDUxUnVMWTNHNGlTamdBc09ISnUtdHlWWGhrVmhGLTJsdzlBSGR5TEpCZDJQRlM0Q2hvdlIwZGpDLU94SXpxRHcteHB4blZGa3E4ZnpPUWN6R1A1eUN1?oc=5)
+
+---
+

@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-05T09:31:14.014Z",
+  "lastCheckedAt": "2026-12-05T09:41:12.848Z",
   "seenPostIds": {
-    "5deeab1e1628a4cdc3261354e150a217a7a959294b75b89d9c483885ad9a311b": {
-      "seenAt": "2026-12-03T01:41:19.906Z",
-      "title": "허종식·송영길·정일영, 총리에 재외동포청 인천 존치 요청 - 일간경기",
-      "targetName": "송영길"
-    },
-    "c3b6c34ce4948ac2af688b4046f174b427560ab0e99d5f0d0ad53a5f333daf0d": {
-      "seenAt": "2026-12-03T01:51:20.369Z",
-      "title": "송영길, 정청래 향해 '승복' 촉구…\"최민희의 강 건너야\" - 데일리안",
-      "targetName": "송영길"
-    },
     "760743e564b6615aa950937e6a48ec35a7f1aa27f7a0165ba6c39d7d429c32ef": {
       "seenAt": "2026-12-03T01:51:21.116Z",
       "title": "「M포토」 조국혁신당 ‘빛의 혁명 2주년’ 기념 - M이코노미뉴스",
@@ -2510,14 +2500,19 @@
       "seenAt": "2026-12-05T09:31:15.849Z",
       "title": "Trump Taps UN Envoy Mike Waltz as New White House Press Secretary - Haaretz",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "7c72bc65360de0b3cc9527711ddb38e484d7b1fb88be5a57b2b8d5842ae17f17": {
+      "seenAt": "2026-12-05T09:41:14.062Z",
+      "title": "이재명 ˝김민석·박선원 예측이 계엄 대응 큰 도움…국민과 함께 위기 이겨내˝:경찰연합신문 - 경찰연합신문",
+      "targetName": "김민석"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "950d5a5622c0b806444d3d3d18db2b06db9e2279fc9dfb733a8dae3a04990be3",
-    "title": "Trump Taps UN Envoy Mike Waltz as New White House Press Secretary - Haaretz",
+    "postId": "7c72bc65360de0b3cc9527711ddb38e484d7b1fb88be5a57b2b8d5842ae17f17",
+    "title": "이재명 ˝김민석·박선원 예측이 계엄 대응 큰 도움…국민과 함께 위기 이겨내˝:경찰연합신문 - 경찰연합신문",
     "bot": "jongsuk_pol_bot",
-    "runId": "47504642120",
-    "sentAt": "2026-12-05T09:31:15.523Z"
+    "runId": "47505500339",
+    "sentAt": "2026-12-05T09:41:13.477Z"
   }
 }
