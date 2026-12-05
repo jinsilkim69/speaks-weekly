@@ -15614,3 +15614,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 차기 정치지도자 선호도 조사…한동훈 10% 선두, 오세훈 8%·조국 6% - 이슈밸리
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 차기 정치지도자 선호도 조사…한동훈 10% 선두, 오세훈 8%·조국 6%
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE1UMUluQi1RX1M0bHdRMEs4UTVOTW1paFEwMG5uM2djUmZPbkRLNWlDQy01VGxKNVgtVkZzMW1ZdjA5MjV1V2Z6Tm1zNWhFVVNYeHE0ajBVT29SSFpvYjhsMzNwa2ZYQmRyLWE1ajVn?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Who is Mike Waltz, Donald Trump’s new White House press secretary? - Al Jazeera
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Who is Mike Waltz, Donald Trump’s new White House press secretary?
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMipwFBVV95cUxQVXYwQnd3TEpuMUN2V3JaZzhVVmRNY01PUjhqazYzcTkwYS1kSkdnR29nWUJIQjc5Ml8yVUk0NVNjY2Z2bFk1S2dHX1lSRm51Q2dtR2ZTM0ZuRnliMDdsdmVsSlFaM2hfREZJeEZ2SlFLVTJlVEFpRWNvcFY2WmUwLXE5eHgzSS1QM1VZdVNNUk1JaER5N016Q3lPNjY1Q2xlTFYzT1NXSdIBrAFBVV95cUxOdkI3dG8wMkpDdVVsZWx2WExtVWpTaktSN1RXenlzODB4elEyRkVVTWVvOE4yOXkwZTk2NUZwNGdFMGtYdlZ6Vi13V3puWDM4WGxXWEtKSG5fX2VDNGMyMkN2WjBGYk5xUXhaMW1PY29uZU9mZVpPQ2dSM3IyVW1Vak5RRm9fTzRCSm9iNGNTaFdUOXNOZTRfTWh6bWtiYnVmdVoxb2lWUzEyS2pX?oc=5)
+
+---
+
