@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-05T10:21:12.729Z",
+  "lastCheckedAt": "2026-12-05T10:31:14.841Z",
   "seenPostIds": {
     "5ba89166da7d1d55b130e7d08562a4f5d621165a7f62f187fddf07234fed5cef": {
       "seenAt": "2026-12-03T02:11:16.657Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-05T10:11:17.470Z",
       "title": "정청래, 김민석과 화해 요구 일축…\"밀실에서 해결될 문제 아니다\" - 아시아경제",
       "targetName": "정청래"
+    },
+    "9d875a91b5fc4cc803dfa0e648f57342247a7e89afc5f5e6b6e6b3fe4863d554": {
+      "seenAt": "2026-12-05T10:31:16.299Z",
+      "title": "Trump Names UN Envoy Mike Waltz As White House Press Secretary - i24NEWS",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "7498794360cbb2da2e4bf5b955138807bde2f57f61f8653a68843396c322e70b",
-    "title": "정청래, 김민석과 화해 요구 일축…\"밀실에서 해결될 문제 아니다\" - 아시아경제",
+    "postId": "9d875a91b5fc4cc803dfa0e648f57342247a7e89afc5f5e6b6e6b3fe4863d554",
+    "title": "Trump Names UN Envoy Mike Waltz As White House Press Secretary - i24NEWS",
     "bot": "jongsuk_pol_bot",
-    "runId": "47508038437",
-    "sentAt": "2026-12-05T10:11:16.968Z"
+    "runId": "47509765152",
+    "sentAt": "2026-12-05T10:31:15.672Z"
   }
 }
