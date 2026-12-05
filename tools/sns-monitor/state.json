@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-05T07:31:17.074Z",
+  "lastCheckedAt": "2026-12-05T07:41:18.927Z",
   "seenPostIds": {
     "7a70ee0c888ca4ff63b4b6dcdb71a41f832c2b76c3e1c5edf01dc27f450ac2c7": {
       "seenAt": "2026-12-03T00:31:26.553Z",
@@ -2500,14 +2500,29 @@
       "seenAt": "2026-12-05T07:21:16.076Z",
       "title": "[주간政談] 싸늘하다…김민석·정청래 어색한 만남 - 정치 | 기사 - 더팩트",
       "targetName": "김민석"
+    },
+    "e6ffabcd17036fbd44929f17aa357f2c979617f896d8da43b66aa3f2135be82f": {
+      "seenAt": "2026-12-05T07:41:20.763Z",
+      "title": "김민석, 확대간부회의 첫 주재 \"청년·지방 리더십 목소리 내게 할 것\" - 머니투데이",
+      "targetName": "김민석"
+    },
+    "c2e1f2d741d421c4a58b80fd9ecc1d83db4d3646361e85b0b3d30e84e398f9a9": {
+      "seenAt": "2026-12-05T07:41:21.680Z",
+      "title": "장래 정치지도자 한동훈 10%·오세훈 8%·조국 6%…李 지지율 40% [한국갤럽] - 인사이더뉴스",
+      "targetName": "조국"
+    },
+    "81c6d362d7f42c9cd1834c430fef399d8f56b50af9f22266b7156520bf8215c8": {
+      "seenAt": "2026-12-05T07:41:22.880Z",
+      "title": "US: Trump appoints UN ambassador Mike Waltz as press secretary - DW.com",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "11f51e7b77c732e0f9ae697896814d3b194db0c7af926d1c27ab86c0aa5f7d9f",
-    "title": "[주간政談] 싸늘하다…김민석·정청래 어색한 만남 - 정치 | 기사 - 더팩트",
+    "postId": "81c6d362d7f42c9cd1834c430fef399d8f56b50af9f22266b7156520bf8215c8",
+    "title": "US: Trump appoints UN ambassador Mike Waltz as press secretary - DW.com",
     "bot": "jongsuk_pol_bot",
-    "runId": "47493589464",
-    "sentAt": "2026-12-05T07:21:15.522Z"
+    "runId": "47495272945",
+    "sentAt": "2026-12-05T07:41:22.461Z"
   }
 }

@@ -14535,3 +14535,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석, 확대간부회의 첫 주재 "청년·지방 리더십 목소리 내게 할 것" - 머니투데이
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석, 확대간부회의 첫 주재 "청년·지방 리더십 목소리 내게 할 것"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE1CcFc2QkV5ZThPQjd4WURTSllWMm02akRSbVhqU0ZkR0w1UjJEb1lOVnllU25FOVVMVHAzRVhOR3Npc1d6dTg2M2lrYl8tUVRNV1hhQXBVRzBJdFNjRjlJNncwQXg0YXRCNThQOdIBckFVX3lxTE5WbUpWVThia3ZsTmctaTlGcldwRWR6Ry1FSzc0bjBlTFctQ2FBWjI0R0NkaW1XSHlLMFVJajFmdHZQeS0zYVh4ZlRJWHhkeUhoUFA3RDFyNkI4a0JFMXZQSXExTmIyMmlkTElQRXlFQXVuUQ?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 장래 정치지도자 한동훈 10%·오세훈 8%·조국 6%…李 지지율 40% [한국갤럽] - 인사이더뉴스
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 장래 정치지도자 한동훈 10%·오세훈 8%·조국 6%…李 지지율 40%
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMicEFVX3lxTFB1V010QXhQUlNzNjR3RnVTVHg4QjdMeC1NcWx0QVZ4OUFTdHM4WkV2WUp2aFZYS0hyZk1BVDVXeVZZWmdHaVRObllGTzBEbjk0N242ajhpam5vbjNRQjZYMzNOUnlTVWVIZWtEY0xna3Y?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** US: Trump appoints UN ambassador Mike Waltz as press secretary - DW.com
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] US: Trump appoints UN ambassador Mike Waltz as press secretary
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMimgFBVV95cUxOQlBCT1U2SXl0S1pIUGR4VVlOdkdQQmNNUHEySS1nY3RjcW44NmdtQ0ZfaElDWWRCRmx1RUk5bWdLUVE0TFU3bTA4emI3VWo1ZUpDOEpZTWk1c29sVmIxQ0RPYldyRFg1UUJXZnZQODJzc0tpamxyZTBWSkxJYkUwenJHNTJzRDE4YWczOXBxeUg3UVFnVlQzemFn0gGaAUFVX3lxTE5CUEJPVTZJeXRLWkhQZHhVWU52R1BCY01QcTJJLWdjdGNxbjg2Z21DRl9oSUNZZEJGbHVFSTltZ0tRUTRMVTdtMDh6YjdVajVlSkM4SllNaTVzb2xWYjFDRE9iV3JEWDVRQldmdlA4MnNzS2lqbHJlMFZKTEliRTB6ckc1MnNEMThhZzM5cHF5SDdRUWdWVDN6YWc?oc=5)
+
+---
+
