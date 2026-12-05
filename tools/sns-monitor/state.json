@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-05T06:01:18.331Z",
+  "lastCheckedAt": "2026-12-05T06:11:16.919Z",
   "seenPostIds": {
     "b0f41272d3133c4c8c44adf187a2b8c296433fafc822dd5fa6ad3ab57bf777f6": {
       "seenAt": "2026-12-02T21:01:17.312Z",
@@ -2500,33 +2500,24 @@
       "seenAt": "2026-12-05T05:41:15.934Z",
       "title": "Donald Trump Names Mike Waltz As Next White House Press Secretary - Deadline",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "cbdc15a5bcf8e957fa3fede74a673163bcc62f74da9884c35b050d0f97cff416": {
+      "seenAt": "2026-12-05T06:11:17.877Z",
+      "title": "야쿠자 심부름꾼이 된 소년, 조국을 꿈꾸다 [핫웹툰] - 서울경제",
+      "targetName": "조국"
+    },
+    "8ba3abc2c5634d55a916e534cd9d7e7ae4a271ed73f17a2b8ce4602dfba16282": {
+      "seenAt": "2026-12-05T06:11:18.744Z",
+      "title": "이재명 대통령 “극좌·극우 선동 결합해 사욕 포장…가장 심각” - 세계일보",
+      "targetName": "이재명"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "cbdc15a5bcf8e957fa3fede74a673163bcc62f74da9884c35b050d0f97cff416",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "야쿠자 심부름꾼이 된 소년, 조국을 꿈꾸다 [핫웹툰] - 서울경제",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE5nZTRUNTE5Ry1wQUp4emdoaEd1UGptRWRUS0NIRnhidUFHOWdzNVVRUUdxZHhEeXk4QXp1VjQtb1lHa2VUd0NLZlliWlh4TEdVRmw4cXAwSmFSaWVWOG1MS3dodHFmQdIBU0FVX3lxTFBBRHhtRm04a2xmazVkVmpQbjVuWDRnbll3YnBWVmtkNGZyT0VHbllhSUJyU2RxX1B4NnZBdjVDTnZNWE9SSUxzajBKZW5nU0V5VDU4?oc=5\" target=\"_blank\">야쿠자 심부름꾼이 된 소년, 조국을 꿈꾸다 [핫웹툰]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">서울경제</font>",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5nZTRUNTE5Ry1wQUp4emdoaEd1UGptRWRUS0NIRnhidUFHOWdzNVVRUUdxZHhEeXk4QXp1VjQtb1lHa2VUd0NLZlliWlh4TEdVRmw4cXAwSmFSaWVWOG1MS3dodHFmQdIBU0FVX3lxTFBBRHhtRm04a2xmazVkVmpQbjVuWDRnbll3YnBWVmtkNGZyT0VHbllhSUJyU2RxX1B4NnZBdjVDTnZNWE9SSUxzajBKZW5nU0V5VDU4?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 08:22:41 GMT",
-        "source": "서울경제",
-        "ageHours": 21.6
-      },
-      "delivered": [
-        "8fdc3f4b1dbf2dc5122f780054dd64fe1a8a0fcaad00c76ceb9e5b758b49ecc3"
-      ],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "e364764e69d80031ba48c93b2572dee5537b2193548eea9488b0c279bdf46c1c",
-    "title": "Donald Trump Names Mike Waltz As Next White House Press Secretary - Deadline",
+    "postId": "8ba3abc2c5634d55a916e534cd9d7e7ae4a271ed73f17a2b8ce4602dfba16282",
+    "title": "이재명 대통령 “극좌·극우 선동 결합해 사욕 포장…가장 심각” - 세계일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47485069279",
-    "sentAt": "2026-12-05T05:41:15.325Z"
+    "runId": "47487588243",
+    "sentAt": "2026-12-05T06:11:18.403Z"
   }
 }
