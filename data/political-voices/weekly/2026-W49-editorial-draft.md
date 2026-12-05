@@ -15380,3 +15380,16 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 점입가경... 정청래가 김민석에게 심술(?) 압박 ㅡ "사과는 피해자가 그만하라 할 때까지" : 양영태박사 TV - 인터넷타임즈
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 점입가경... 정청래가 김민석에게 심술(?) 압박 ㅡ "사과는 피해자가 그만하라 할 때까지" : 양영태박사 TV
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE1nSFQ0QzJCTVRSMHFYWl9WU3I1WHhfUkl6SEgybDZXYV9paU9CZkl5dHNaS2pubUxSMEllaWJEaW42eFpaZGw5YlFWdmpzNHozamVMSTNBRktOT3k2LWl3NUhmX1BESW1PTllFaw?oc=5)
+
+---
+
