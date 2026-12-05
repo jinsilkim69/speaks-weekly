@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-05T11:21:14.540Z",
+  "lastCheckedAt": "2026-12-05T11:31:15.452Z",
   "seenPostIds": {
-    "3b2b85a21a05e6cffbb03f2951788fa1018c7284e65e54c1d098f72588a46595": {
-      "seenAt": "2026-12-03T02:31:23.128Z",
-      "title": "송영길 \"정청래, '최민희의 강' 건너야… 승복하고 자숙할 때\" - 대전일보",
-      "targetName": "정청래"
-    },
-    "ac100e847a3bfdf751817ea0f548096803ac5920bfe729c4b6cb6116a263dc10": {
-      "seenAt": "2026-12-03T02:31:23.726Z",
-      "title": "지연되는 여당발 '조희대 탄핵안'…천하람 \"탄핵 사유 쥐어짜서 만드나\" - 데일리안",
-      "targetName": "천하람"
-    },
     "db143445ec2f603c755707340e5cddf59de21f494201062173537a7623d0e080": {
       "seenAt": "2026-12-03T02:31:24.319Z",
       "title": "이재명 대통령 “12·3 비상계엄 2년…더 위대한 대한민국 만들겠다” - 공감신문",
@@ -2510,14 +2500,19 @@
       "seenAt": "2026-12-05T11:21:16.567Z",
       "title": "‘놀뭐’ 김민석-이규형 파격 선곡에 현장 술렁…유재석 “이거야!” - MBC",
       "targetName": "김민석"
+    },
+    "b37203c0c7af656b34ce2b2309485f8c02bdc51b6f6f15756fc09be0db17e875": {
+      "seenAt": "2026-12-05T11:31:16.676Z",
+      "title": "'Profoundly corrupt': Trump sued in federal court over selling early access to Truth Social posts - ABC News - Breaking News, Latest News and Videos",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "c00ea0ea91ef4bbed8db0ff9291a2854712ced9eb97eeb7c2bfb3ed6d001ce18",
-    "title": "‘놀뭐’ 김민석-이규형 파격 선곡에 현장 술렁…유재석 “이거야!” - MBC",
+    "postId": "b37203c0c7af656b34ce2b2309485f8c02bdc51b6f6f15756fc09be0db17e875",
+    "title": "'Profoundly corrupt': Trump sued in federal court over selling early access to Truth Social posts - ABC News - Breaking News, Latest News and Videos",
     "bot": "jongsuk_pol_bot",
-    "runId": "47514008303",
-    "sentAt": "2026-12-05T11:21:16.209Z"
+    "runId": "47514857148",
+    "sentAt": "2026-12-05T11:31:16.093Z"
   }
 }
