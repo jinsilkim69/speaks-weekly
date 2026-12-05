@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-05T03:31:23.769Z",
+  "lastCheckedAt": "2026-12-05T03:41:14.004Z",
   "seenPostIds": {
     "2e077e42358b62e49999b1e1f6ae93ab928511acdcbe1a0c1010bbfb9d502d1c": {
       "seenAt": "2026-12-02T16:41:20.828Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-05T02:51:16.026Z",
       "title": "이재명 대통령 SNS에 \"극좌·극우 선동 결합한 사익 연합이 가장 심각한 문제\" - BBS 불교방송",
       "targetName": "이재명"
+    },
+    "91d39bfaec3cb08253d7ce67218132dce523523a6f4979bcab6af0355e24468e": {
+      "seenAt": "2026-12-05T03:41:15.193Z",
+      "title": "이재명 대통령, \"국민주권 민주공화정을 지켜내야 한다\" | - 대전일보",
+      "targetName": "이재명"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "93d16664c1296362f44f7c91da4d89cf7664e045dee915fb84de2fdfa2836ba4",
-    "title": "이재명 대통령 SNS에 \"극좌·극우 선동 결합한 사익 연합이 가장 심각한 문제\" - BBS 불교방송",
+    "postId": "91d39bfaec3cb08253d7ce67218132dce523523a6f4979bcab6af0355e24468e",
+    "title": "이재명 대통령, \"국민주권 민주공화정을 지켜내야 한다\" | - 대전일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47469919401",
-    "sentAt": "2026-12-05T02:51:15.323Z"
+    "runId": "47474594462",
+    "sentAt": "2026-12-05T03:41:14.651Z"
   }
 }
