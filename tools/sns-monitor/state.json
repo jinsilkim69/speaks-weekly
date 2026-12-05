@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-05T08:41:15.822Z",
+  "lastCheckedAt": "2026-12-05T08:51:22.619Z",
   "seenPostIds": {
-    "68497452ddf2025989f5137158cf985993189d3ad0237024343b76de093faa74": {
-      "seenAt": "2026-12-03T01:21:16.755Z",
-      "title": "조국 \"與 중심으론 연합 한계…혁신당이 민주진영 중심정당 될 것\" - 뉴스1",
-      "targetName": "조국"
-    },
     "ffafe5675a51f701b771c4fa318160ee61e82c559f34bc746d930ff0c5d21bd0": {
       "seenAt": "2026-12-03T01:31:16.703Z",
       "title": "조국 “민주당 중심으론 강력한 연합 구축 못 해…혁신당이 중심 정당 될 것” - 매일경제",
@@ -2505,14 +2500,24 @@
       "seenAt": "2026-12-05T08:41:17.093Z",
       "title": "[KBS 열린토론] 이용호 “조희대 탄핵 명분 없어…정청래 발언? 어깃장 놓는 것” - KBS 뉴스",
       "targetName": "정청래"
+    },
+    "80378db11bb3d841482573e2a0e50567d7828ad0c0d8d65a44794d9984474bfd": {
+      "seenAt": "2026-12-05T08:51:24.319Z",
+      "title": "홍준표, 윤석열·김건희·한동훈 싸잡아 비판…\"깜도 아니었다\" - JTBC",
+      "targetName": "한동훈"
+    },
+    "89635f2edfae999491836291b139dc428cdc0a9db2d866d210f61f473608b5b2": {
+      "seenAt": "2026-12-05T08:51:24.930Z",
+      "title": "Trump Names Mike Waltz New White House Press Secretary - The Hollywood Reporter",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "8592939f909ae2c29f36d021049295eb61002b9f5a7c41e984546c8d881841e4",
-    "title": "[KBS 열린토론] 이용호 “조희대 탄핵 명분 없어…정청래 발언? 어깃장 놓는 것” - KBS 뉴스",
+    "postId": "89635f2edfae999491836291b139dc428cdc0a9db2d866d210f61f473608b5b2",
+    "title": "Trump Names Mike Waltz New White House Press Secretary - The Hollywood Reporter",
     "bot": "jongsuk_pol_bot",
-    "runId": "47500354512",
-    "sentAt": "2026-12-05T08:41:16.427Z"
+    "runId": "47501187343",
+    "sentAt": "2026-12-05T08:51:24.635Z"
   }
 }
