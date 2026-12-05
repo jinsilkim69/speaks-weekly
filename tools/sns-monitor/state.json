@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-05T05:31:16.990Z",
+  "lastCheckedAt": "2026-12-05T05:41:14.693Z",
   "seenPostIds": {
-    "9f3cc48d8e734b1570253a66f7cc8c3d64049e8dab22825613416f7225c4a535": {
-      "seenAt": "2026-12-02T19:51:24.499Z",
-      "title": "법관회의 '대법원장 탄핵 규탄' 입장에…조국혁신당 \"법관회의 의장 고발\" - 프레시안",
-      "targetName": "조국"
-    },
-    "00a10cc4ff2f5994981bf1d5ddacfabbd4ae00cac0f8e435b5a7d92ce1516d98": {
-      "seenAt": "2026-12-02T20:21:21.244Z",
-      "title": "Canada taking Trump's threat of new tariffs seriously, negotiator says - Bradenton Herald",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "772b48a1d431b0c05ca2e97ed3b86938a3aebabfb480c0279d8951c989d14fd8": {
       "seenAt": "2026-12-02T20:31:19.335Z",
       "title": "Trump reveals plans to intervene in renaming of John Wayne Airport in OC: ‘Will act accordingly’ - New York Post",
@@ -2510,14 +2500,19 @@
       "seenAt": "2026-12-05T05:31:19.111Z",
       "title": "Trump names Mike Waltz as next White House press secretary - KATU",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "e364764e69d80031ba48c93b2572dee5537b2193548eea9488b0c279bdf46c1c": {
+      "seenAt": "2026-12-05T05:41:15.934Z",
+      "title": "Donald Trump Names Mike Waltz As Next White House Press Secretary - Deadline",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "e119ee77c26b3b7c25ff48ac8c1fc513e19cc495a68ab7cdaa067a9de8394b97",
-    "title": "Trump names Mike Waltz as next White House press secretary - KATU",
+    "postId": "e364764e69d80031ba48c93b2572dee5537b2193548eea9488b0c279bdf46c1c",
+    "title": "Donald Trump Names Mike Waltz As Next White House Press Secretary - Deadline",
     "bot": "jongsuk_pol_bot",
-    "runId": "47484217508",
-    "sentAt": "2026-12-05T05:31:18.765Z"
+    "runId": "47485069279",
+    "sentAt": "2026-12-05T05:41:15.325Z"
   }
 }
