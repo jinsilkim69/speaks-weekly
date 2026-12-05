@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-05T09:01:16.500Z",
+  "lastCheckedAt": "2026-12-05T09:11:13.918Z",
   "seenPostIds": {
     "42dcc89d5f5bb5047c90152168fb8707b1efb4137b1195c75326c161e3bdf599": {
       "seenAt": "2026-12-03T01:31:17.901Z",
@@ -2500,14 +2500,29 @@
       "seenAt": "2026-12-05T08:51:24.930Z",
       "title": "Trump Names Mike Waltz New White House Press Secretary - The Hollywood Reporter",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "be36f713919a7f5835df78e4245f86816d015b20988fe1d40f277a961ae1376b": {
+      "seenAt": "2026-12-05T09:11:15.316Z",
+      "title": "한동훈 \"합쳐야 이긴다…'조작 징계' 바로잡고 국힘 복귀할 것\" - 한국경제",
+      "targetName": "한동훈"
+    },
+    "f171a9f0327f9886d95de52399d011fa5bc2fa762a8584059920ba8d30a053ee": {
+      "seenAt": "2026-12-05T09:11:16.012Z",
+      "title": "정청래, 김민석과 화해 요구 일축…\"밀실에서 해결될 문제 아니다\" - 아시아경제",
+      "targetName": "김민석"
+    },
+    "2be515703fa55f40aec2b530477b2694986ff3b99dbb6154d0f25d7b211e046e": {
+      "seenAt": "2026-12-05T09:11:16.775Z",
+      "title": "Trump Picks Waltz as White House Press Secretary - Tasnim",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "89635f2edfae999491836291b139dc428cdc0a9db2d866d210f61f473608b5b2",
-    "title": "Trump Names Mike Waltz New White House Press Secretary - The Hollywood Reporter",
+    "postId": "2be515703fa55f40aec2b530477b2694986ff3b99dbb6154d0f25d7b211e046e",
+    "title": "Trump Picks Waltz as White House Press Secretary - Tasnim",
     "bot": "jongsuk_pol_bot",
-    "runId": "47501187343",
-    "sentAt": "2026-12-05T08:51:24.635Z"
+    "runId": "47502902718",
+    "sentAt": "2026-12-05T09:11:16.379Z"
   }
 }
