@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-05T06:41:14.381Z",
+  "lastCheckedAt": "2026-12-05T06:51:13.826Z",
   "seenPostIds": {
-    "1b2d583d63080643861d38a126c3f69fd348fc9a26e99ba7e9d0e35d21eb9cb7": {
-      "seenAt": "2026-12-02T21:11:19.089Z",
-      "title": "Trump criticizes vote to rename John Wayne Airport in Orange County - KTLA",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "1d154a88ef4c646b860af4952754191823e32e463a9b87a8141a8103cbf876d7": {
-      "seenAt": "2026-12-02T23:01:16.451Z",
-      "title": "한동훈, '제명 징계' 법정으로…인용여부 따라 복당 갈림길(종합) - 연합뉴스",
-      "targetName": "한동훈"
-    },
     "389e19d65203be0e3f61c7c79f450a58866ab5fc581da015293d993e3113c285": {
       "seenAt": "2026-12-02T23:01:17.085Z",
       "title": "Donald Trump Slams Decision to Rename John Wayne Airport - Variety",
@@ -2510,14 +2500,29 @@
       "seenAt": "2026-12-05T06:41:16.268Z",
       "title": "Trump picks Mike Waltz as next White House press secretary - The Guardian",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "c8c83ce6398a77e0f7036b8e5ce23632d14239002365474cd1d55f59a8cd0742": {
+      "seenAt": "2026-12-05T06:51:15.109Z",
+      "title": "정청래 \"시끄러우니 퉁치고 덮을 수 없다...盧와 같은 심정\" - 티제이비",
+      "targetName": "정청래"
+    },
+    "33c9930bc1985246a59ec3be40fac6154e31ae32a6f58455628fcab8870a6d23": {
+      "seenAt": "2026-12-05T06:51:15.824Z",
+      "title": "이준석, 눈물의 기자회견 후 SNS에 \"당원 가입하기 좋은 날\" - JTBC",
+      "targetName": "이준석"
+    },
+    "cf8d5bc99cd7ed6809f918ec864f38949946d6558dcabd267d157a7dbdcbca0a": {
+      "seenAt": "2026-12-05T06:51:16.517Z",
+      "title": "Trump taps US Ambassador Michael Waltz to be next WH press secretary - USA Today",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "ca912441a64421128176e73b8486c987a734c5b87bac537b2682021d2d6fe275",
-    "title": "Trump picks Mike Waltz as next White House press secretary - The Guardian",
+    "postId": "cf8d5bc99cd7ed6809f918ec864f38949946d6558dcabd267d157a7dbdcbca0a",
+    "title": "Trump taps US Ambassador Michael Waltz to be next WH press secretary - USA Today",
     "bot": "jongsuk_pol_bot",
-    "runId": "47490187851",
-    "sentAt": "2026-12-05T06:41:15.917Z"
+    "runId": "47491046091",
+    "sentAt": "2026-12-05T06:51:16.176Z"
   }
 }
