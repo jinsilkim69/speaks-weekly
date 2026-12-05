@@ -15211,3 +15211,16 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** ‘Trump loves a bad boy’: why sex scandals fail to topple powerful men in the US - The Guardian
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] ‘Trump loves a bad boy’: why sex scandals fail to topple powerful men in the US
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcFpfUEpKYkhDaGdMdF9Dd1ZuNFhzTjROMldYZ3BRbmNoNmU5NXl0V1VWZFlURWdwRFNTSnU5b01kWjhWNkFzOFBySWszUHpPYWhlaUhNUDA4LTRTVVp0SGkyMUlHQU56Ykh1VjZNUXQ3REtxWjJBZWNzaWgyYUcwcmpDYklLcW5DVE04?oc=5)
+
+---
+
