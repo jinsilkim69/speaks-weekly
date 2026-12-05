@@ -15185,3 +15185,29 @@
 
 ---
 
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 이준석, 한준호 지명 철회 촉구…“인종혐오 발언 현지 확산” - 경기일보
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이준석, 한준호 지명 철회 촉구…“인종혐오 발언 현지 확산”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wQnJNcWtBd3hlVWp6VEREaTFjcWRUdTRZcE1DM0FJX2JCNWRrVFVvbmdDRjNKMGR6eFNrc05GVU1hYXNaSWNJV3JscDFzcjhkc2dxRWdhSXNHT1E?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump Names Michael Waltz as Next White House Press Secretary - Time Magazine
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump Names Michael Waltz as Next White House Press Secretary
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMinwFBVV95cUxOd2pNeGYtYVhyaDNaWXItakk5WURhMlhjZGdTVUhDRkQwTkl0enJHTC1QVnBnejJreFExbTg5MFNhRzdNN2NycW5kWW56S3Y4amFoSlZpb3J2OVF1TGYxUjQ3aTJKc1B4ZVR5MTRvSVJNRWVRNUVWVjVQa2kwZWdrSlRIQ25uTVlhMG5wcVN0MUVJMC1LQ3ZITkJwS1N0bGc?oc=5)
+
+---
+

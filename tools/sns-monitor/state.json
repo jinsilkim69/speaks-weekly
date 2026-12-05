@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-05T13:01:16.600Z",
+  "lastCheckedAt": "2026-12-05T13:11:16.809Z",
   "seenPostIds": {
-    "cf55ba98ce54d6c8a19ad02dc71d4c1dbd8600f9a8adef9fb8ef9fa077cf5502": {
-      "seenAt": "2026-12-03T03:21:17.251Z",
-      "title": "李대통령, 7일 김민석·정청래 등 與4선들과 靑만찬…갈등봉합? - 중앙일보",
-      "targetName": "김민석"
-    },
     "7be8e83273328eaf5b5026dd1f97cdfcecadfc97194d04d09004d0beab23776c": {
       "seenAt": "2026-12-03T03:31:23.261Z",
       "title": "이 대통령, 7일 김민석·정청래 등 여당 4선들과 만찬 - MBC 뉴스",
@@ -2505,14 +2500,24 @@
       "seenAt": "2026-12-05T13:01:17.969Z",
       "title": "정청래, 5·18묘지 참배…방명록에 ‘이재명 정부의 성공!’ - 동아일보",
       "targetName": "정청래"
+    },
+    "3b6d18666566ea2ae3824e82462b271c11a046b9d2e71c96204e9a6bcae6e75c": {
+      "seenAt": "2026-12-05T13:11:19.478Z",
+      "title": "이준석, 한준호 지명 철회 촉구…“인종혐오 발언 현지 확산” - 경기일보",
+      "targetName": "이준석"
+    },
+    "f45cab29be04124152abf6bbfd0bf89c6693c76641a0395064721a3c55072ceb": {
+      "seenAt": "2026-12-05T13:11:20.156Z",
+      "title": "Trump Names Michael Waltz as Next White House Press Secretary - Time Magazine",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "cb8f00887502a8fcd06620a848bc15bf5e100f1e76b5247c9cf0789e176f8a00",
-    "title": "정청래, 5·18묘지 참배…방명록에 ‘이재명 정부의 성공!’ - 동아일보",
+    "postId": "f45cab29be04124152abf6bbfd0bf89c6693c76641a0395064721a3c55072ceb",
+    "title": "Trump Names Michael Waltz as Next White House Press Secretary - Time Magazine",
     "bot": "jongsuk_pol_bot",
-    "runId": "47522683149",
-    "sentAt": "2026-12-05T13:01:17.347Z"
+    "runId": "47523603730",
+    "sentAt": "2026-12-05T13:11:19.787Z"
   }
 }
