@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-05T02:31:13.457Z",
+  "lastCheckedAt": "2026-12-05T02:41:15.451Z",
   "seenPostIds": {
-    "9c0c14aaf398e8643b64163796430479cbb106cc12f20696ae52dd12e1afff93": {
-      "seenAt": "2026-12-02T15:11:17.496Z",
-      "title": "정청래 \"내란의 밤 동지들, 똘똘 뭉쳐야\"…국회 담 넘는 CCTV 공개 - 연합뉴스TV",
-      "targetName": "정청래"
-    },
     "9e6021b707919b7f7313589bcc3cc6704c157ab6a947bebeac16ff2c2a5917bc": {
       "seenAt": "2026-12-02T16:01:20.619Z",
       "title": "'차기 주자' 김민석 추월, 조국 또 광주행…\"총선 민주당과 경쟁\" - 뉴스1",
@@ -2505,14 +2500,24 @@
       "seenAt": "2026-12-05T02:31:14.590Z",
       "title": "이재명 대통령, \"국민주권 민주공화정을 지켜내야 한다\" - 대전일보",
       "targetName": "이재명"
+    },
+    "e490365b06078132cea9e15e6fa31f361aa668844c2a8d03e05eca5539eecd90": {
+      "seenAt": "2026-12-05T02:41:16.888Z",
+      "title": "이재명 대통령 \"극좌·극우 선동의 사익연합 경계\"…여권 내 갈등 겨냥했나 - 미디어인뉴스",
+      "targetName": "이재명"
+    },
+    "e8ae88cc27f6ce0a76d79f4a64123458193545ca15246afb2f3e7918098c4f0a": {
+      "seenAt": "2026-12-05T02:41:17.572Z",
+      "title": "Steele tells Trump to ‘focus on being president’ after AI Christmas spoof - MS NOW",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "9a4c027ce21f762d080cebd27d47b6d2e5ae839ed1511d3301ee753386506a82",
-    "title": "이재명 대통령, \"국민주권 민주공화정을 지켜내야 한다\" - 대전일보",
+    "postId": "e8ae88cc27f6ce0a76d79f4a64123458193545ca15246afb2f3e7918098c4f0a",
+    "title": "Steele tells Trump to ‘focus on being president’ after AI Christmas spoof - MS NOW",
     "bot": "jongsuk_pol_bot",
-    "runId": "47467997554",
-    "sentAt": "2026-12-05T02:31:14.035Z"
+    "runId": "47468977841",
+    "sentAt": "2026-12-05T02:41:17.241Z"
   }
 }
