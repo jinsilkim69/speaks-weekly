@@ -14847,3 +14847,16 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump Names UN Ambassador Michael Waltz, a Former Fox News Contributor, as Next White House Press Secretary - Variety
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump Names UN Ambassador Michael Waltz, a Former Fox News Contributor, as Next White House Press Secretary
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMipwFBVV95cUxNUnplRm9DUG1JdGNBT2daVzlJUmtOQVNKcXZPS2pOVkRpSmV4NkQxMkl5MUJpU1hTajk5b3BubWZPNF84dDNuRm4wd1RvQ0hfeUFxS0FFUHlraVp5dHUzbW9IRmg4T280RndKeHd1RE1WMjBXNVV2N1hfY2ozSk5kVUNTb2ZySnR1UzgyWnZOLUQwekhibm1IZDBKR2JxbnlvZUtXNzZoaw?oc=5)
+
+---
+
