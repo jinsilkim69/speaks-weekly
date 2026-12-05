@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-05T15:21:15.688Z",
+  "lastCheckedAt": "2026-12-05T15:31:13.193Z",
   "seenPostIds": {
-    "2ecb617b0a750093bcb0d5785c7e220c34befaeb658a371e48d2d0b880aa50e9": {
-      "seenAt": "2026-12-03T04:11:18.570Z",
-      "title": "장동혁, 이재명 대통령에 \"진짜 내란 벌이는 자는 누구인가\" - 시사포커스",
-      "targetName": "이재명"
-    },
-    "5d06577e860d3d32665dff6d0412dccfcdc3f75cc7cd909075e2f74ce5a9c0af": {
-      "seenAt": "2026-12-03T04:11:19.342Z",
-      "title": "송영길 “유시민, 거의 70인데 눈빛이 무서워…적개심과 분노가 이글” - 매일경제",
-      "targetName": "송영길"
-    },
     "ca4d4d73ff72dbd62002a2f09aba80f6da402c13fdcc059f4f38288945cf0a94": {
       "seenAt": "2026-12-03T04:11:20.073Z",
       "title": "조국 “지금 민주당 중심으론 연합 못해…혁신당이 중심될 것” - 서울경제",
@@ -2510,14 +2500,19 @@
       "seenAt": "2026-12-05T15:21:17.870Z",
       "title": "Trump Rages Against James Carville In Truly Unhinged Late-Night Social Media Rant - HuffPost",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "f622e858026faf050b1193e7c4ffc653b62a880469e0334b155a539a507e7a47": {
+      "seenAt": "2026-12-05T15:31:14.275Z",
+      "title": "“뻔뻔한 지도부, 당권은 짧다”…‘정청래 사퇴론’ 광주서도 터져나왔다 - 동아일보",
+      "targetName": "정청래"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "0d677d02f63078ecf29e5121274e3bf6d1f47e53a060ff730bb708d301ea8e90",
-    "title": "Trump Rages Against James Carville In Truly Unhinged Late-Night Social Media Rant - HuffPost",
+    "postId": "f622e858026faf050b1193e7c4ffc653b62a880469e0334b155a539a507e7a47",
+    "title": "“뻔뻔한 지도부, 당권은 짧다”…‘정청래 사퇴론’ 광주서도 터져나왔다 - 동아일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47535684327",
-    "sentAt": "2026-12-05T15:21:17.514Z"
+    "runId": "47536643533",
+    "sentAt": "2026-12-05T15:31:13.765Z"
   }
 }
