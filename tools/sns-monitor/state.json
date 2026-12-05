@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-05T12:21:14.178Z",
+  "lastCheckedAt": "2026-12-05T12:31:14.101Z",
   "seenPostIds": {
     "d713a520f2a58b95002ffdb4495a206f0beb93bf3abc6ec43b14bfb58745d083": {
       "seenAt": "2026-12-03T03:01:16.855Z",
@@ -2500,14 +2500,38 @@
       "seenAt": "2026-12-05T12:11:17.999Z",
       "title": "[속보]이준석 “지금 싱가포르 와있는데, 한준호 ‘더러운 인종’ 발언 일파만파” - 문화일보",
       "targetName": "이준석"
+    },
+    "ed221daf8665343c512647487f79defab6e19b7c49183e3ca505cd605971927d": {
+      "seenAt": "2026-12-05T12:31:16.847Z",
+      "title": "\"덮고 갈 수 없다\"는 정청래…중진들 중재에도 민주당 갈등 '평행선' - 조세일보",
+      "targetName": "정청래"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "15ea693a1b6ad3a891e580a58653d03d60315398600617b9be95d2fd4de4b5f8",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "정청래 “최민희 2년이면 김민석은 20년… 퉁치고 덮고 갈 수 없어” - 세계일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFBjcGZHN25oMG5wQVFBX1lwWXFXaVBQaDJWekd6emlEZDhEbEs2TzBHT1R3X2ZUOGhNOUtBOWw2dTNJM0d4eVYwUHNEOFc3aFlJSXVqT2d1MGUtSUZYU0JaVzFLazFwUEFkWDBV0gFUQVVfeXFMUE5oWktGNnoxMDFsS1l2ZlNCQlctMGtUbFBnOGJ1MXpCT1NJVGdFY0stRVJpNkdGMElIeVdydGhmQ3Z6REVhYU5BdEVrT1JBXzdyLWx0?oc=5\" target=\"_blank\">정청래 “최민희 2년이면 김민석은 20년… 퉁치고 덮고 갈 수 없어”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">세계일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjcGZHN25oMG5wQVFBX1lwWXFXaVBQaDJWekd6emlEZDhEbEs2TzBHT1R3X2ZUOGhNOUtBOWw2dTNJM0d4eVYwUHNEOFc3aFlJSXVqT2d1MGUtSUZYU0JaVzFLazFwUEFkWDBV0gFUQVVfeXFMUE5oWktGNnoxMDFsS1l2ZlNCQlctMGtUbFBnOGJ1MXpCT1NJVGdFY0stRVJpNkdGMElIeVdydGhmQ3Z6REVhYU5BdEVrT1JBXzdyLWx0?oc=5",
+        "pubDate": "Sat, 05 Dec 2026 02:31:29 GMT",
+        "source": "세계일보",
+        "ageHours": 10
+      },
+      "delivered": [
+        "8fdc3f4b1dbf2dc5122f780054dd64fe1a8a0fcaad00c76ceb9e5b758b49ecc3"
+      ],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "b8afb8ed8a7e11d543071cd059091705232de9e4d9927415423ac16977d549e9",
-    "title": "[속보]이준석 “지금 싱가포르 와있는데, 한준호 ‘더러운 인종’ 발언 일파만파” - 문화일보",
+    "postId": "ed221daf8665343c512647487f79defab6e19b7c49183e3ca505cd605971927d",
+    "title": "\"덮고 갈 수 없다\"는 정청래…중진들 중재에도 민주당 갈등 '평행선' - 조세일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47518272837",
-    "sentAt": "2026-12-05T12:11:17.603Z"
+    "runId": "47520066211",
+    "sentAt": "2026-12-05T12:31:16.400Z"
   }
 }
