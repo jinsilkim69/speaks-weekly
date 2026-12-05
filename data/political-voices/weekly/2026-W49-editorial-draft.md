@@ -14080,3 +14080,16 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Bitcoin sell-off tests Trump Media’s new $200 million loan - CNBC
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Bitcoin sell-off tests Trump Media’s new $200 million loan
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdW1Ua0FSM1pNMVo1eUNMc05RTWEtQUo0OTl4OFRQdjRCXzBmUWtuQ3pyZHpYZWZWZlJTT3dFenkyTDc2MlpJWGpsSDNndUNmU1NVWEx0c01ENWNxckExUGlQTjVVVEJWZG1fWlg1aEl1QjRjTHFqRmJwcjNPMXlMYVNQa2tkSmpxQ1hEdklXcUFzS1RMVmdJ0gGcAUFVX3lxTE5fSmhMcFBHYnpKZ1ozVDd0YmRzNzE2bmZBempsWFRQdXJRZUhMc1ExMmJqT3pXSGtqck1MZnA2WnBFck1LVHN3TFBwSHF1M1FkRE5qY3N5RHRNMngzbFEtMlE5elBTZXhuN3haVUJjZ1BGUDhOT2RNY19vNjRZUkNyNDlWXzlwdmRWZERwVVM5WDRYa191Q3Z3ZzVFTA?oc=5)
+
+---
+

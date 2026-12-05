@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-05T01:11:19.825Z",
+  "lastCheckedAt": "2026-12-05T01:21:15.871Z",
   "seenPostIds": {
     "4b4e7f98120ec47eb158411f5b546c2470e9e9d2e943e976a602ef58fa82f828": {
       "seenAt": "2026-12-02T14:21:18.777Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-05T00:41:16.432Z",
       "title": "홍준표 '한동훈 갈아타기·망둥이' 저격에 윤상현 \"정치에도 품격 있다\" - 조세일보",
       "targetName": "한동훈"
+    },
+    "455af7f7bed5200ef7c45baf19e5e6cab0214fc82b577eb2255c1306ffbf4c77": {
+      "seenAt": "2026-12-05T01:21:17.875Z",
+      "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan - CNBC",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "e25b3ff9e1508bd34942f1e067023d6c42c5fda0ce12ec5f01872fd8050b6559",
-    "title": "홍준표 '한동훈 갈아타기·망둥이' 저격에 윤상현 \"정치에도 품격 있다\" - 조세일보",
+    "postId": "455af7f7bed5200ef7c45baf19e5e6cab0214fc82b577eb2255c1306ffbf4c77",
+    "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan - CNBC",
     "bot": "jongsuk_pol_bot",
-    "runId": "47456135457",
-    "sentAt": "2026-12-05T00:41:15.820Z"
+    "runId": "47460747080",
+    "sentAt": "2026-12-05T01:21:17.073Z"
   }
 }
