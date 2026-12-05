@@ -15341,3 +15341,29 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** "덮고 갈 수 없다"는 정청래…중진들 중재에도 민주당 갈등 '평행선' - 조세일보
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] "덮고 갈 수 없다"는 정청래…중진들 중재에도 민주당 갈등 '평행선'
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidEFVX3lxTE1lbWRKWVAxTnRiajN4Rmgyb0txT1VkUGJKQnZ0bUhBMDlvTF9oNzNyQklWWVJSVXV3NHVRakFBNUVvdlczNThsaTRPWmdNa1NvQ1pJeTZUMzE4bUVxTTFxRXhsRzlFZndKVURsaEM5bTFpd1c2?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump Rages Against James Carville In Truly Unhinged Late-Night Social Media Rant - HuffPost
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump Rages Against James Carville In Truly Unhinged Late-Night Social Media Rant
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMipgFBVV95cUxOV09yVWRndjZubi04TERUUnVBV2xJaGNWcWFZVFN4TDNCbjVpUUxxN3RLTHlIOVBKeUNGR29ZTGZUX0FETUh4N1RiSlloWWxUemY4UFNjRVo1cU9JR1FTeFVVVTFCMFpyNzYtZTVxWVZ4NzZoOG9hXzlOd0wtd1dvNmJUd01KTzQzXzhmcGNIM3Y1S2MxaFJyRl9XSUN5X3ZPWnR4Q3pn0gGrAUFVX3lxTE1EWlpPNzFKamtjTm5hY3A1dXF6TDNUcUhVRUhwbkhSLTU0T3FYa2g1djlFbUhBelRyWTJrbTNZM2dYWkF6dmRvVGcxeG15TTEzNWZxc0ZOUEE2aFRPbXZjVEVmbjY4Q1pxZnJOdnFJZ3hKZEs4MjUtMlU3VmNMcDE3LXRNU0N3Z0xpSndyTUptWExqdDBSZGhVeG5NRGVva05jcm0zSVJkU2luMA?oc=5)
+
+---
+

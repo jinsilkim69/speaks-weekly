@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-05T15:11:13.765Z",
+  "lastCheckedAt": "2026-12-05T15:21:15.688Z",
   "seenPostIds": {
     "2ecb617b0a750093bcb0d5785c7e220c34befaeb658a371e48d2d0b880aa50e9": {
       "seenAt": "2026-12-03T04:11:18.570Z",
@@ -2500,14 +2500,24 @@
       "seenAt": "2026-12-05T14:51:14.720Z",
       "title": "[속보] 싱가포르 찾은 이준석 \"韓 혐오 발언 현지서 확산\" 지명 철회 촉구 - 대전일보",
       "targetName": "이준석"
+    },
+    "f6332fba99b106d65a085240c981a13018a27b4f9b3e5941ad9c345050ce1dfd": {
+      "seenAt": "2026-12-05T15:21:17.169Z",
+      "title": "\"덮고 갈 수 없다\"는 정청래…중진들 중재에도 민주당 갈등 '평행선' - 조세일보",
+      "targetName": "정청래"
+    },
+    "0d677d02f63078ecf29e5121274e3bf6d1f47e53a060ff730bb708d301ea8e90": {
+      "seenAt": "2026-12-05T15:21:17.870Z",
+      "title": "Trump Rages Against James Carville In Truly Unhinged Late-Night Social Media Rant - HuffPost",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "58f044009c988150208fedead47220b2cde88eafd4352c09ec2d013d00ecc479",
-    "title": "[속보] 싱가포르 찾은 이준석 \"韓 혐오 발언 현지서 확산\" 지명 철회 촉구 - 대전일보",
+    "postId": "0d677d02f63078ecf29e5121274e3bf6d1f47e53a060ff730bb708d301ea8e90",
+    "title": "Trump Rages Against James Carville In Truly Unhinged Late-Night Social Media Rant - HuffPost",
     "bot": "jongsuk_pol_bot",
-    "runId": "47532826117",
-    "sentAt": "2026-12-05T14:51:14.185Z"
+    "runId": "47535684327",
+    "sentAt": "2026-12-05T15:21:17.514Z"
   }
 }
