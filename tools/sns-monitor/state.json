@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-05T05:01:14.257Z",
+  "lastCheckedAt": "2026-12-05T05:11:17.742Z",
   "seenPostIds": {
-    "b6810aa7f1e682c4010cadebd494744acbef87afe13a99ccf73dae85c4c7e025": {
-      "seenAt": "2026-12-02T17:41:18.529Z",
-      "title": "Trump: US ‘respected again’ because of tariffs - The Hill",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "4866dff318f1d2f9c29ac5db50ec6e27bb71ab370499482d05cfce8d1e48d1fa": {
-      "seenAt": "2026-12-02T17:41:19.275Z",
-      "title": "Trump Warns Orange County After It Votes To Rename John Wayne Airport - Deadline",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "69fac6df36b744b4757a7b5b9430ee3d13ba4ae93deac36eb00dcc163d2d53c3": {
       "seenAt": "2026-12-02T18:31:20.578Z",
       "title": "한동훈, 국민의힘 ‘제명’에 법적 대응…가처분·무효 소송 제기 - KBS 뉴스",
@@ -2510,14 +2500,19 @@
       "seenAt": "2026-12-05T05:01:16.209Z",
       "title": "Trump says U.N. ambassador Michael Waltz to be press secretary - NBC News",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "52ebe28c01a4c0f3fd8c2d32b1298837a5583dc7d2122b151b60bca5583d5266": {
+      "seenAt": "2026-12-05T05:11:19.231Z",
+      "title": "Trump Administration Vows to Save John Wayne’s Name in Airport Standoff - The New York Times",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "01394a15c4108fee7a45273fa019b668638c71c97a7bd4732577dfcc8b0a31d1",
-    "title": "Trump says U.N. ambassador Michael Waltz to be press secretary - NBC News",
+    "postId": "52ebe28c01a4c0f3fd8c2d32b1298837a5583dc7d2122b151b60bca5583d5266",
+    "title": "Trump Administration Vows to Save John Wayne’s Name in Airport Standoff - The New York Times",
     "bot": "jongsuk_pol_bot",
-    "runId": "47481610561",
-    "sentAt": "2026-12-05T05:01:15.873Z"
+    "runId": "47482496723",
+    "sentAt": "2026-12-05T05:11:18.647Z"
   }
 }
