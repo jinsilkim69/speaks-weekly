@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-05T09:21:16.488Z",
+  "lastCheckedAt": "2026-12-05T09:31:14.014Z",
   "seenPostIds": {
     "5deeab1e1628a4cdc3261354e150a217a7a959294b75b89d9c483885ad9a311b": {
       "seenAt": "2026-12-03T01:41:19.906Z",
@@ -2500,14 +2500,24 @@
       "seenAt": "2026-12-05T09:11:16.775Z",
       "title": "Trump Picks Waltz as White House Press Secretary - Tasnim",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "179cccb6929ca4ef56e5407941d130a09285ecc4841ca4240bea4c38a3031362": {
+      "seenAt": "2026-12-05T09:31:15.210Z",
+      "title": "Trump Announces New Press Secretary in Late-Night Post - The Daily Beast",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "950d5a5622c0b806444d3d3d18db2b06db9e2279fc9dfb733a8dae3a04990be3": {
+      "seenAt": "2026-12-05T09:31:15.849Z",
+      "title": "Trump Taps UN Envoy Mike Waltz as New White House Press Secretary - Haaretz",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "2be515703fa55f40aec2b530477b2694986ff3b99dbb6154d0f25d7b211e046e",
-    "title": "Trump Picks Waltz as White House Press Secretary - Tasnim",
+    "postId": "950d5a5622c0b806444d3d3d18db2b06db9e2279fc9dfb733a8dae3a04990be3",
+    "title": "Trump Taps UN Envoy Mike Waltz as New White House Press Secretary - Haaretz",
     "bot": "jongsuk_pol_bot",
-    "runId": "47502902718",
-    "sentAt": "2026-12-05T09:11:16.379Z"
+    "runId": "47504642120",
+    "sentAt": "2026-12-05T09:31:15.523Z"
   }
 }
