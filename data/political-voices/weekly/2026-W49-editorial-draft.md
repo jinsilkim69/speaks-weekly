@@ -14912,3 +14912,42 @@
 
 ---
 
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 싱가포르 국회의장 만난 이준석, 현지 언론엔 한준호 인종비하 발언 "참담하다" - 매일신문
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 싱가포르 국회의장 만난 이준석, 현지 언론엔 한준호 인종비하 발언 "참담하다"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1OamlvUnpZeHFaaVNsc1NlWTdkRDVPc1RuV1J2X0ZrSDRQNW9ackdNWUw5RkNtU1ZWZU5JX1Jqc1h0VzE0YTUwenFqRnI5N1BXVEFUemg4c0VtV2F3NC1kV21n?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** 'I made the deal': Trump says he 'convinced' Nvidia board to reinstate Jensen Huang - ABC News - Breaking News, Latest News and Videos
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 'I made the deal': Trump says he 'convinced' Nvidia board to reinstate Jensen Huang
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMipgFBVV95cUxQV1BycWdUdWhjNlNFMEs0YlM3NWQ0WnFoSXg3bXFwMW45cUQtNnVzNFZ3Y2pEV2RYMVVzN2JUbXI4ZTFLa2cwc3NMWHlxbXN3NXFGa1dfOGpvR09rRjFqaHZucDVvWFFhOERZbTFCWXVrNGxQUmphWFNrdnRkbFN1OWtNQUdtdWxyODZhZlluUk1aSUtFRUViQ09mZ2h6Xy1FQmZUVTVn?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Donald Trump announced that he has selected Mike Waltz, the U.S. ambassador to the United Nations, to serve as his next White House press secretary. Read more below. - Facebook
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Donald Trump announced that he has selected Mike Waltz, the U.S. ambassador to the United Nations, to serve as his next White House press secretary. Read more below.
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOV0tocVo2Z2ZoaDNpai1SSm9WQmRDLXJ6M1dSTE9fcFp1elVPbVh2eDgyRmM5djhQekRiQ2tkWmZrU3J1MU1pd1FVSEl3QWRadm01NFp3ajQxcF9jSl9OZlN5RjZ5VXljdjN2YUN4cnRHZ0YzU1cyRjFKSjRZVDJVWFFjSHF2YnFMV0dpVTljSzZEek51cEdQX3lFMGV0T3RuYkxEUUppeG5EUTNnd0pjSm04a1l5VEtWaDZmd1NncVBHSFBhcGgtWW1UUGZnRWJxMGk4?oc=5)
+
+---
+
