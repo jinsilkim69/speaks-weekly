@@ -1276,5 +1276,30 @@
       ],
       "impact": "추가 출처 및 맥락 확인 필요"
     }
+  },
+  {
+    "id": "38d4fe5b75902f22ee04df27914b4bc1fb6ec03083aa4bf56a150d111d8456bb",
+    "targetId": "donald_trump",
+    "targetName": "도널드 트럼프 (Donald Trump)",
+    "targetTitle": "미국 대통령",
+    "title": "Fact Check: Trump Did NOT Write Post Describing Warren Buffett As 'Wasted Life And Supporter Of Crooked Hillary' -- SynthID Detected - Yahoo",
+    "desc": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxPSDQxT3VFTUNyamJzRWsxMlBwRF9fX2lVc3A4YS1MZDZMT0RQaEJ1SV9ZT0libTdYQnRYaUV5ZTc5bGdudVprbWdScnh3SUxBU2VqQUJmY1FZSzIzQ0JxZ1o0Z2pQNHpUeXljdDFDMFNCbW55eVpkVG9aUU9QUGlucUpoblFzaEI4MTFvdQ?oc=5\" target=\"_blank\">Fact Check: Trump Did NOT Write Post Describing Warren Buffett As 'Wasted Life And Supporter Of Crooked Hillary' -- SynthID Detected</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo</font>",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSDQxT3VFTUNyamJzRWsxMlBwRF9fX2lVc3A4YS1MZDZMT0RQaEJ1SV9ZT0libTdYQnRYaUV5ZTc5bGdudVprbWdScnh3SUxBU2VqQUJmY1FZSzIzQ0JxZ1o0Z2pQNHpUeXljdDFDMFNCbW55eVpkVG9aUU9QUGlucUpoblFzaEI4MTFvdQ?oc=5",
+    "pubDate": "Sat, 05 Dec 2026 04:38:00 GMT",
+    "source": "Yahoo",
+    "ageHours": 0.1,
+    "analysis": {
+      "summaryPoints": [
+        "📰 [검색 후보] Fact Check: Trump Did NOT Write Post Describing Warren Buffett As 'Wasted Life And Supporter Of Crooked Hillary' -- SynthID Detected",
+        "🔎 발언 원문·작성일과 당시 직함 확인 필요",
+        "⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음"
+      ],
+      "keywords": [
+        "도널드 트럼프 (Donald Trump)",
+        "정치속보",
+        "SNS발언"
+      ],
+      "impact": "추가 출처 및 맥락 확인 필요"
+    }
   }
 ]

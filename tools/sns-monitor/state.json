@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-05T04:31:13.334Z",
+  "lastCheckedAt": "2026-12-05T04:41:22.850Z",
   "seenPostIds": {
     "23a8b98b033333c4d515805f4e8925ea44d0f6785707e0e87736a8b4456598b9": {
       "seenAt": "2026-12-02T17:11:17.728Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-05T04:11:20.310Z",
       "title": "송영길 \"정청래 깃발? 뭔지 모르겠지만 잘 되길 바라\" - 뉴스1",
       "targetName": "정청래"
+    },
+    "38d4fe5b75902f22ee04df27914b4bc1fb6ec03083aa4bf56a150d111d8456bb": {
+      "seenAt": "2026-12-05T04:41:24.569Z",
+      "title": "Fact Check: Trump Did NOT Write Post Describing Warren Buffett As 'Wasted Life And Supporter Of Crooked Hillary' -- SynthID Detected - Yahoo",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "1335bdeccc0624ef82e9be340d9b5940210ae9bb9660b65e28edb6f0361833a3",
-    "title": "송영길 \"정청래 깃발? 뭔지 모르겠지만 잘 되길 바라\" - 뉴스1",
+    "postId": "38d4fe5b75902f22ee04df27914b4bc1fb6ec03083aa4bf56a150d111d8456bb",
+    "title": "Fact Check: Trump Did NOT Write Post Describing Warren Buffett As 'Wasted Life And Supporter Of Crooked Hillary' -- SynthID Detected - Yahoo",
     "bot": "jongsuk_pol_bot",
-    "runId": "47477251023",
-    "sentAt": "2026-12-05T04:11:19.702Z"
+    "runId": "47479937006",
+    "sentAt": "2026-12-05T04:41:23.848Z"
   }
 }
