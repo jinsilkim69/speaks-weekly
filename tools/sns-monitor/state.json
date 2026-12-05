@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-05T06:51:13.826Z",
+  "lastCheckedAt": "2026-12-05T07:01:14.327Z",
   "seenPostIds": {
-    "389e19d65203be0e3f61c7c79f450a58866ab5fc581da015293d993e3113c285": {
-      "seenAt": "2026-12-02T23:01:17.085Z",
-      "title": "Donald Trump Slams Decision to Rename John Wayne Airport - Variety",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "4fb947c8bb267340735137e84c533d7b438dd3f4ccd99055372d5e447db570c0": {
-      "seenAt": "2026-12-02T23:11:20.009Z",
-      "title": "정청래, 계엄 당시 국회 담장 넘는 영상 공개 - 뉴스프리존",
-      "targetName": "정청래"
-    },
-    "7ae7642a00eacb0756a7b5c005803d583da89eeb80326436f4299e432025c0ef": {
-      "seenAt": "2026-12-02T23:31:22.306Z",
-      "title": "조국혁신당, 밀실 예산 규탄…\"10조 원 증액 합의문에 없다\" 비판 - 한국사회복지저널",
-      "targetName": "조국"
-    },
     "041287273fcda7c79c08d9b11571e0f2f660a4d59b89b521f8d12868d7e1d9db": {
       "seenAt": "2026-12-03T00:01:21.849Z",
       "title": "이재명 대통령 “태권도 남북 공동등재 무산 안타까워…한국 태권도 등재에 최선” - www.wtu.kr",
@@ -2515,14 +2500,24 @@
       "seenAt": "2026-12-05T06:51:16.517Z",
       "title": "Trump taps US Ambassador Michael Waltz to be next WH press secretary - USA Today",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "6a54962b6c160d1836df059b8a18ba0ed1e2a566e320ab3b5999aeb9026ed905": {
+      "seenAt": "2026-12-05T07:01:15.608Z",
+      "title": "[주간政談] 싸늘하다…김민석·정청래 어색한 만남 - 정치 | 기사 - 더팩트",
+      "targetName": "정청래"
+    },
+    "608f33665cb6a53f65707330b59edd08b4118a7edc311cd693de013bb1c2599f": {
+      "seenAt": "2026-12-05T07:01:16.454Z",
+      "title": "차기 정치지도자 선호도 조사…한동훈 10% 선두, 오세훈 8%·조국 6% - 이슈밸리",
+      "targetName": "조국"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "cf8d5bc99cd7ed6809f918ec864f38949946d6558dcabd267d157a7dbdcbca0a",
-    "title": "Trump taps US Ambassador Michael Waltz to be next WH press secretary - USA Today",
+    "postId": "608f33665cb6a53f65707330b59edd08b4118a7edc311cd693de013bb1c2599f",
+    "title": "차기 정치지도자 선호도 조사…한동훈 10% 선두, 오세훈 8%·조국 6% - 이슈밸리",
     "bot": "jongsuk_pol_bot",
-    "runId": "47491046091",
-    "sentAt": "2026-12-05T06:51:16.176Z"
+    "runId": "47491860254",
+    "sentAt": "2026-12-05T07:01:16.079Z"
   }
 }
