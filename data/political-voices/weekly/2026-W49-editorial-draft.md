@@ -15718,3 +15718,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 비판과 반박 이어져…수사기록 공개·복당 논란의 쟁점은 - CBC뉴스
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 비판과 반박 이어져…수사기록 공개·복당 논란의 쟁점은
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiaEFVX3lxTE80NElwRG1wbms1RTdDdHZPLUZQNDMwekRHVnVHQmNwOXQ4X2xQWDNwbTdUejlLZlRxTzNzV2NsTGlDOXlVWXlJcHY0VW5mU0V6blM4Yk9Ed05BN1NFQ0N5emhkYmM1SEdv?oc=5)
+
+---
+
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 싱가포르 간 이준석 “한준호 '인종혐오 발언' 현지서 확산" - 싱글리스트
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 싱가포르 간 이준석 “한준호 '인종혐오 발언' 현지서 확산"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2alNjWXpaT2E4aFFJa0tDZjZ6ZmpNdi01a3I4ZlN5LXFjRk1nOS1jbmJhd1N4bEdJUzUxbjM3NTVTQ05zR081TW5hVlcyYUt4MmJTTDJEOFpXYnV1ZFZsTXgtQ0t3dw?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당 '속도전' 압박에도 민주당, '曺 탄핵'에 신중 또 신중…왜? - 데일리안
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당 '속도전' 압박에도 민주당, '曺 탄핵'에 신중 또 신중…왜?
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiowJBVV95cUxPemJ2aUNteGllcVd3NjM3OEVrUTlsMXoyalk3cll1U2ZzWVZDY2VhREJfU0FlaTJlZTlhd1l1MklrQ3Q3TE9mTXk3V242TFNkRHB6YVBwei1obVBsT01sUlBpZlFTTnNhSmUwWl9ZLTJ5ZGhZalZ3aTd0bEhqNzdsYVVRZlpDSmM2S201Rk84RnBMXzI3bVc4Z1VnQnkzTU4wc1U3aDJ3ellfT2J0QUhFMi0wWHMwcWdKekdNOWg2X2VBalBOOWg2VTdlUjNPMWFZUWdwcVFVNnhWQnlIX1YtQ0x2dDFLQU1KRkROenlGQnlOY1hxZ1FDT3NlMUpUcERKREZnM25jRm9Odm1vZGVVMU5fTy1HWnJqWFpUX3N1dEkybUU?oc=5)
+
+---
+
