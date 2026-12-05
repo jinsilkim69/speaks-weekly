@@ -14821,3 +14821,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 같은 적, 다른 깃발…TK로 향한 장동혁·한동훈 - 아이뉴스24
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 같은 적, 다른 깃발…TK로 향한 장동혁·한동훈
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0ta0E0aTlHaWl5dmtrQjVJTkI2MUVhclVpNkZYSC1XV0FlaWsteWJtTXJrWEpEZ01hcG5JeTZqb2ZFd1hoR3EyYUpRbw?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** “퉁치고 덮고 갈 수 없어”…전면전 예고한 정청래? - 채널A
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] “퉁치고 덮고 갈 수 없어”…전면전 예고한 정청래?
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9vdENnMTZ3T3UxYldvUW5URmw1czlSalZXbG02OVJvVlFDbFFtV3JZYTFWenZvN2dzM1Fub0t6ZjNmZ0kwWE03dG9jOHBNdXBrZm0wSnZSVXFqSkJ0cmfSAWNBVV95cUxPdXhpaDBvUEdtRE5yWVRtUEVXMmUyNXUyMnRTTTVhMm5Md1dMWHd2b28wcUQtVS1SeG1IRVhybVd4QVFkYm4zNFJhbmRpSTQ0OUxKY2M4eHZUM3JnOFphRGRZYmM?oc=5)
+
+---
+
