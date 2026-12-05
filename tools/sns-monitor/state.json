@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-05T07:41:18.927Z",
+  "lastCheckedAt": "2026-12-05T07:51:22.260Z",
   "seenPostIds": {
-    "7a70ee0c888ca4ff63b4b6dcdb71a41f832c2b76c3e1c5edf01dc27f450ac2c7": {
-      "seenAt": "2026-12-03T00:31:26.553Z",
-      "title": "송영길 “장동혁 탄핵의 강처럼, 정청래 ‘최민희의 강’ 건너야” - 조선일보",
-      "targetName": "정청래"
-    },
-    "868bcb6714ae634b6a9aa712fd623913ac4302c2d6cc62419a81153accc525a9": {
-      "seenAt": "2026-12-03T00:31:27.215Z",
-      "title": "조국 \"민주진보진영, 민생·복지 대연합으로 나아가야…세 번째 승리 준비\" - 아시아경제",
-      "targetName": "조국"
-    },
-    "687b0613aa381e51e0e0bbcdbc75c5456806391ac4a625f53852903cfb0a2338": {
-      "seenAt": "2026-12-03T00:41:22.987Z",
-      "title": "President Trump, Warren Buffett disagreed on taxes, tariffs - WOWT",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "40ce60ba1ebc692a7cadcf5bb65289088cb231dd00c3c6514d99122373534120": {
       "seenAt": "2026-12-03T00:41:23.681Z",
       "title": "송영길 “정청래, ‘최민희의 강’ 건너야…승복하고 자숙해야” - 중앙일보",
@@ -2515,14 +2500,29 @@
       "seenAt": "2026-12-05T07:41:22.880Z",
       "title": "US: Trump appoints UN ambassador Mike Waltz as press secretary - DW.com",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "6e48f204ca67717c3e5f82f2286d7b49b682a31a6f6375d4f6e447bf4d3997af": {
+      "seenAt": "2026-12-05T07:51:23.827Z",
+      "title": "정청래 \"사과는 피해자가 그만하랄 때까지\"…故 노무현 탄핵 정국까지 소환 - 매일신문",
+      "targetName": "정청래"
+    },
+    "e230ab63dd516e885710d4d725c33c6b14bd1b3797febb385b719455542e8c7d": {
+      "seenAt": "2026-12-05T07:51:24.554Z",
+      "title": "외교부 '조국 日입국거부 요인은 형 선고 이력'…독도 방문과 무관 - 뉴스통",
+      "targetName": "조국"
+    },
+    "367c2cf823bfc0a31a3292a9103253c174ea992817881e73ceeccaa6edd8e5a8": {
+      "seenAt": "2026-12-05T07:51:25.137Z",
+      "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan - CNBC",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "81c6d362d7f42c9cd1834c430fef399d8f56b50af9f22266b7156520bf8215c8",
-    "title": "US: Trump appoints UN ambassador Mike Waltz as press secretary - DW.com",
+    "postId": "367c2cf823bfc0a31a3292a9103253c174ea992817881e73ceeccaa6edd8e5a8",
+    "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan - CNBC",
     "bot": "jongsuk_pol_bot",
-    "runId": "47495272945",
-    "sentAt": "2026-12-05T07:41:22.461Z"
+    "runId": "47496099858",
+    "sentAt": "2026-12-05T07:51:24.845Z"
   }
 }
