@@ -14951,3 +14951,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 “대충 비비면 되겠나. 절대로 민주당 이길 수 없다” - 주간경향
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 “대충 비비면 되겠나. 절대로 민주당 이길 수 없다”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1OYnQ5Z2hRaXhFTDlYSkNWMjNHYjhISGRRR2dMdDJyUURuVDNyLUFpZTRNeWktZTRUWEM2LTV6V0loNW1vSTdFcl9GQ21wWF92NTdZSTY2SXEtVUxBR3c?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** ‘놀뭐’ 김민석-이규형 파격 선곡에 현장 술렁…유재석 “이거야!” - MBC
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] ‘놀뭐’ 김민석-이규형 파격 선곡에 현장 술렁…유재석 “이거야!”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5yQ0VMdExadlVnTFBGLVRSYXNuclpFQ2E5SXVpTUxRX1FhaHluYWdPU1FEcXh4NnBuVjE5Y2xzamhuNkUzRXR1OHhSbGw?oc=5)
+
+---
+

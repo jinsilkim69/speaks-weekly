@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-05T11:11:13.577Z",
+  "lastCheckedAt": "2026-12-05T11:21:14.540Z",
   "seenPostIds": {
-    "006ba511752d115685a6ec5266f7fd8c2ab68c2cbd5a5c11ae89e357757af4ca": {
-      "seenAt": "2026-12-03T02:21:18.969Z",
-      "title": "송영길 \"정청래, '최민희의 강' 건너야… 승복하고 자숙할 때\" - 대전일보",
-      "targetName": "송영길"
-    },
-    "09ba4ad1788e6be9f317899accae7769076b228dd2b4e78fe42ee9e5c5a01d1a": {
-      "seenAt": "2026-12-03T02:21:19.662Z",
-      "title": "지연되는 여당발 '조희대 탄핵안'…천하람 \"탄핵 사유 쥐어짜서 만드나\" - 데일리안",
-      "targetName": "천하람"
-    },
-    "d26f9c36741bed7decd49c8d7f36528a565ebe6ea7e0693b40a4bed615559960": {
-      "seenAt": "2026-12-03T02:21:20.310Z",
-      "title": "李, 김민석·정청래 등 민주당 4선 의원 7일 청와대 만찬 - 조선일보",
-      "targetName": "정청래"
-    },
     "3b2b85a21a05e6cffbb03f2951788fa1018c7284e65e54c1d098f72588a46595": {
       "seenAt": "2026-12-03T02:31:23.128Z",
       "title": "송영길 \"정청래, '최민희의 강' 건너야… 승복하고 자숙할 때\" - 대전일보",
@@ -2515,14 +2500,24 @@
       "seenAt": "2026-12-05T11:11:15.797Z",
       "title": "Donald Trump announced that he has selected Mike Waltz, the U.S. ambassador to the United Nations, to serve as his next White House press secretary. Read more below. - Facebook",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "6145194b50ce8786279a801bc3644724d2f051233cd3191cea08561fee5885a6": {
+      "seenAt": "2026-12-05T11:21:15.854Z",
+      "title": "한동훈 “대충 비비면 되겠나. 절대로 민주당 이길 수 없다” - 주간경향",
+      "targetName": "한동훈"
+    },
+    "c00ea0ea91ef4bbed8db0ff9291a2854712ced9eb97eeb7c2bfb3ed6d001ce18": {
+      "seenAt": "2026-12-05T11:21:16.567Z",
+      "title": "‘놀뭐’ 김민석-이규형 파격 선곡에 현장 술렁…유재석 “이거야!” - MBC",
+      "targetName": "김민석"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "ef1dc44403dd43d7be7b7a4a712cb6a96dd182acbbc5e6749cb2e1665a933236",
-    "title": "Donald Trump announced that he has selected Mike Waltz, the U.S. ambassador to the United Nations, to serve as his next White House press secretary. Read more below. - Facebook",
+    "postId": "c00ea0ea91ef4bbed8db0ff9291a2854712ced9eb97eeb7c2bfb3ed6d001ce18",
+    "title": "‘놀뭐’ 김민석-이규형 파격 선곡에 현장 술렁…유재석 “이거야!” - MBC",
     "bot": "jongsuk_pol_bot",
-    "runId": "47513143393",
-    "sentAt": "2026-12-05T11:11:15.492Z"
+    "runId": "47514008303",
+    "sentAt": "2026-12-05T11:21:16.209Z"
   }
 }
