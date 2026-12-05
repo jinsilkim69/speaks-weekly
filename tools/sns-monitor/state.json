@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-05T04:41:22.850Z",
+  "lastCheckedAt": "2026-12-05T04:51:13.699Z",
   "seenPostIds": {
-    "23a8b98b033333c4d515805f4e8925ea44d0f6785707e0e87736a8b4456598b9": {
-      "seenAt": "2026-12-02T17:11:17.728Z",
-      "title": "강경숙 국회의원(조국혁신당), 시험 부정행위 방지를 위한 「전파법」 개정안 대표발의 - 의정일보",
-      "targetName": "조국"
-    },
     "2f7d39bc06620aa45e0c15f95abcadd94acfd7ff768ee2f953146d285a83ae81": {
       "seenAt": "2026-12-02T17:11:18.494Z",
       "title": "'100% against': Trump slams removal of John Wayne's name from airport - USA Today",
@@ -2505,14 +2500,29 @@
       "seenAt": "2026-12-05T04:41:24.569Z",
       "title": "Fact Check: Trump Did NOT Write Post Describing Warren Buffett As 'Wasted Life And Supporter Of Crooked Hillary' -- SynthID Detected - Yahoo",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "71df8f04619f08f75b01702e8e154f52af9918f51c06c3b3ed594d94a04599db": {
+      "seenAt": "2026-12-05T04:51:14.840Z",
+      "title": "징계 기각된 이호철 전 민정수석… 조국 평택 출마 뒷이야기 공개 - OhmyNews",
+      "targetName": "조국"
+    },
+    "3b3b1bd8c2a7746d9a05a01357cb5e66d972b4b62cdee8d15e8587483a9d850f": {
+      "seenAt": "2026-12-05T04:51:15.438Z",
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material - BBC",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "c1f764d0df91642d11a8f2a2f703ed0c53340fd53a23c3adc74d67bca8362937": {
+      "seenAt": "2026-12-05T04:51:16.044Z",
+      "title": "Trump names Mike Waltz as White House press secretary - CBS News",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "38d4fe5b75902f22ee04df27914b4bc1fb6ec03083aa4bf56a150d111d8456bb",
-    "title": "Fact Check: Trump Did NOT Write Post Describing Warren Buffett As 'Wasted Life And Supporter Of Crooked Hillary' -- SynthID Detected - Yahoo",
+    "postId": "c1f764d0df91642d11a8f2a2f703ed0c53340fd53a23c3adc74d67bca8362937",
+    "title": "Trump names Mike Waltz as White House press secretary - CBS News",
     "bot": "jongsuk_pol_bot",
-    "runId": "47479937006",
-    "sentAt": "2026-12-05T04:41:23.848Z"
+    "runId": "47480789610",
+    "sentAt": "2026-12-05T04:51:15.739Z"
   }
 }

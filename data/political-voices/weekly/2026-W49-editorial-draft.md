@@ -14249,3 +14249,42 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 징계 기각된 이호철 전 민정수석… 조국 평택 출마 뒷이야기 공개 - OhmyNews
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 징계 기각된 이호철 전 민정수석… 조국 평택 출마 뒷이야기 공개
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTE83dFlxWXpkUkl2V1EyemdWT25KY1ZTWkdFUmpneTVfRnQtbWVYR214Z1BIQ094RE5hemZfWERfcGhCSnN4bEFJbkU3M1lJRlF5ZkdaRTg1blBNVVdla3ZKQ2F2RTJrZGxBSTJwZzVOa0NKWmU1Q1hV0gF0QVVfeXFMT3J0VXZpVThrZXZJNW5qSUtNRzY4RC0wdUVmTlZlckZmUlVzc2ppNjJ1aVFLMXVYdFN2bkxoRXU2d3F4R21EY0tjOVR5YXpKUHE2YUZadDhtemJuUW55ZUk5eGd4NUxMZVE0UGpYSVFuU1FCcEs?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Ex-Trump adviser John Bolton jailed for mishandling classified material - BBC
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Ex-Trump adviser John Bolton jailed for mishandling classified material
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE54WmF4elQyeDJyZ2JfY2psMmJIT1N4Yk01WU5VQklDcGNWaW1iREhPM2k3dklIQUxHa01VWUk3WjFZemt0allURXFqMUF5SGVuRjBQTWFXYlJ0SjQ?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump names Mike Waltz as White House press secretary - CBS News
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump names Mike Waltz as White House press secretary
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMif0FVX3lxTE5Jbm9tZWhrdDdSdThpb0hzWVJ6dnEwQkxEUm5XWHZ4WVcwTEJPamVFNUtVUWlCNnVocndMcnNYZW5nTEdwcEd0WFdScjY3c3NpYWF3bFBYVVpHd0ZkQlhwNUQ5U1ZkSVM3eVE0OVQ3RS15MHdRdTRnUTAwdXRvNFk?oc=5)
+
+---
+
