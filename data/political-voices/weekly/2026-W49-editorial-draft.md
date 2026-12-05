@@ -15445,3 +15445,29 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** US President Donald Trump was among those who shared the video, posting it to his more than 13 million followers on Truth Social - Facebook
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] US President Donald Trump was among those who shared the video, posting it to his more than 13 million followers on Truth Social
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMi3wFBVV95cUxObDRSVVcwY0JTM0R5OWZ1SjFnVFUtT19rLUxfUjZsWHM2QW5WbzZyN09RbV9NV29TWFVObnh5SEE0X2RNNFpRc2szT3NVUTJDZEFNT3dYLXlkOEJVQVVqaFFXUE45ajYyZDZPR281aGUwX3lGZzV3UEFoRWRhOGNWLWdVanRsei00SlBJdUFKdWl1QmFobVVBOUQ1QXhvbjZwT0thMUFFZXBZVXB3eTNXRm9oVEFWWVlvS25VVnQ5R01UZGk0a0dkNnNhLXJ1c2EzUkFBX3BTT2ZjbnRISGdv?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Zacharia congratulates Waltz on press secretary role: ‘Trump chose the right man’ - The Hill
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Zacharia congratulates Waltz on press secretary role: ‘Trump chose the right man’
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMimgFBVV95cUxOZDlSaUNOM2doQ21zM3pGRUJFOHFVdkIxamdWYlN5YTZEbHlYNVZ6THc2MTdXc2xiYjhtbTcwUEFvUGg4RE9xNm1tOWRpQmNWQlJITUtlQ0gwSVJjZEQ5RkxFU1BvSTdpZEt4SkZDUTJUZXUtc2dqWWlsMFdRSGhfOHBVSTFIUndYVFFRZXZDNEdockdidXQ1S0xR0gGfAUFVX3lxTE9xdUpKcHpURklQaEEyT0ZzQW4wQTJzTlo5c1JQZGxiWmljQ2hicEtrRDF2VU9xWS1WdGxaZUF6NTN5Q1FSSjlMUFY2WnFqYWw3ZjVQQmVtVkZ3OGloRFdwcGdnVEVPRnptNUFRODN0aEVRZG1EejZGUkFuNmVPWXRad0p1MjkwajZnN2laNndqR3h6dUZVVTNlNlA3V2JMZw?oc=5)
+
+---
+
