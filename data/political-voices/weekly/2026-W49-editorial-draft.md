@@ -15588,3 +15588,16 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** '수사기록 SNS 공개' 한동훈 정조준한 경찰…법리 벽 넘을까 - 파이낸셜뉴스
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '수사기록 SNS 공개' 한동훈 정조준한 경찰…법리 벽 넘을까
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uMzJuZTZOdzVNNHFYT1JaenB0RUdCZ05KYjRMNXZWTEFLTm9vUkRwSkFvRGZIS29YcWZxYnFKVWlrWmsyRnRkajQwcm5nQW9CZ0lhdS1NbDZVZw?oc=5)
+
+---
+
