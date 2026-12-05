@@ -14899,3 +14899,16 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 장동혁 행사 간 날, 10㎞ 옆엔 한동훈···“힘 합쳐야 민주당 이긴다” 복당 뜻 재차 내비쳐 - 경향신문
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 장동혁 행사 간 날, 10㎞ 옆엔 한동훈···“힘 합쳐야 민주당 이긴다” 복당 뜻 재차 내비쳐
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBidjJRRDZ3Y0I1Wm5xLWdjUGxlRmlRMjM1aFBZQVJLSU1MUEJVeUwwLU51SlgyS250N051Z3VjeUEyNWRmcXdod0hXTHFpT19LZEJzZFNuNGlFQdIBX0FVX3lxTFBqQ1FKVlRidEstQjRwTHA1NXlHMUloWG9DWGQ0MThEV19PX00yVkJSb2YyNUZWUENoay1qU2tHaGY5azRxRGNvUTNlUE1fVzNEOUV5Y2k0VHppY3RTZnpj?oc=5)
+
+---
+
