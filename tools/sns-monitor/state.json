@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-05T12:31:14.101Z",
+  "lastCheckedAt": "2026-12-05T12:41:14.198Z",
   "seenPostIds": {
-    "d713a520f2a58b95002ffdb4495a206f0beb93bf3abc6ec43b14bfb58745d083": {
-      "seenAt": "2026-12-03T03:01:16.855Z",
-      "title": "李, 김민석·정청래 등 4선 의원 7일 만찬…당 내분 수습 나서나 - 중앙일보",
-      "targetName": "정청래"
-    },
     "7677d7336b2356134b010ccea7c67ce6ff7282c2e5c5305f22056e2637e08083": {
       "seenAt": "2026-12-03T03:11:19.293Z",
       "title": "李대통령, 7일 김민석·정청래 등 與4선들과 靑만찬…통합 - 연합뉴스 한민족센터",
@@ -2505,33 +2500,46 @@
       "seenAt": "2026-12-05T12:31:16.847Z",
       "title": "\"덮고 갈 수 없다\"는 정청래…중진들 중재에도 민주당 갈등 '평행선' - 조세일보",
       "targetName": "정청래"
+    },
+    "15ea693a1b6ad3a891e580a58653d03d60315398600617b9be95d2fd4de4b5f8": {
+      "seenAt": "2026-12-05T12:41:15.054Z",
+      "title": "정청래 “최민희 2년이면 김민석은 20년… 퉁치고 덮고 갈 수 없어” - 세계일보",
+      "targetName": "정청래"
+    },
+    "29016dc59753bd059d82fedc3b96e7d8fea9de99fa9314880c357c586c964d1c": {
+      "seenAt": "2026-12-05T12:41:15.900Z",
+      "title": "정청래 “최민희 2년이면 김민석은 20년… 퉁치고 덮고 갈 수 없어” - 세계일보",
+      "targetName": "김민석"
+    },
+    "5b2695ccd245c5e59f43443071144159fb0326a7a9797ce6827a0317eec8eeec": {
+      "seenAt": "2026-12-05T12:41:16.621Z",
+      "title": "[속보] 싱가포르 찾은 이준석 \"韓 혐오 발언 현지서 확산\" 지명 철회 촉구 - 대전일보",
+      "targetName": "이준석"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "15ea693a1b6ad3a891e580a58653d03d60315398600617b9be95d2fd4de4b5f8",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "정청래 “최민희 2년이면 김민석은 20년… 퉁치고 덮고 갈 수 없어” - 세계일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFBjcGZHN25oMG5wQVFBX1lwWXFXaVBQaDJWekd6emlEZDhEbEs2TzBHT1R3X2ZUOGhNOUtBOWw2dTNJM0d4eVYwUHNEOFc3aFlJSXVqT2d1MGUtSUZYU0JaVzFLazFwUEFkWDBV0gFUQVVfeXFMUE5oWktGNnoxMDFsS1l2ZlNCQlctMGtUbFBnOGJ1MXpCT1NJVGdFY0stRVJpNkdGMElIeVdydGhmQ3Z6REVhYU5BdEVrT1JBXzdyLWx0?oc=5\" target=\"_blank\">정청래 “최민희 2년이면 김민석은 20년… 퉁치고 덮고 갈 수 없어”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">세계일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjcGZHN25oMG5wQVFBX1lwWXFXaVBQaDJWekd6emlEZDhEbEs2TzBHT1R3X2ZUOGhNOUtBOWw2dTNJM0d4eVYwUHNEOFc3aFlJSXVqT2d1MGUtSUZYU0JaVzFLazFwUEFkWDBV0gFUQVVfeXFMUE5oWktGNnoxMDFsS1l2ZlNCQlctMGtUbFBnOGJ1MXpCT1NJVGdFY0stRVJpNkdGMElIeVdydGhmQ3Z6REVhYU5BdEVrT1JBXzdyLWx0?oc=5",
-        "pubDate": "Sat, 05 Dec 2026 02:31:29 GMT",
-        "source": "세계일보",
-        "ageHours": 10
+        "id": "ffd2b8f8dfd573918ac2b09c6757dc9880cb9ff13bc339a2f0e1584dc3b6c59e",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Bill Press: Trump and Nvidia: Follow the money - Hartford Courant",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPRTdFY3dvZHUyTmlaSVY1OF9EX0Y3cHBBRjRoaEc2bDVtSWxfRVB1SVhXelVkX2g4eVlPUmhFYnFxckFGMVJabWtjdnIzbzdTdGRCQVBfWVJnWUxBV24wSEt4QktTbWJNRlowNlEtVnVjMWNqWmVBSTBXUkcySm53ZTZsUXRrQ0U?oc=5\" target=\"_blank\">Bill Press: Trump and Nvidia: Follow the money</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Hartford Courant</font>",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRTdFY3dvZHUyTmlaSVY1OF9EX0Y3cHBBRjRoaEc2bDVtSWxfRVB1SVhXelVkX2g4eVlPUmhFYnFxckFGMVJabWtjdnIzbzdTdGRCQVBfWVJnWUxBV24wSEt4QktTbWJNRlowNlEtVnVjMWNqWmVBSTBXUkcySm53ZTZsUXRrQ0U?oc=5",
+        "pubDate": "Sat, 05 Dec 2026 10:03:28 GMT",
+        "source": "Hartford Courant",
+        "ageHours": 2.6
       },
-      "delivered": [
-        "8fdc3f4b1dbf2dc5122f780054dd64fe1a8a0fcaad00c76ceb9e5b758b49ecc3"
-      ],
+      "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "ed221daf8665343c512647487f79defab6e19b7c49183e3ca505cd605971927d",
-    "title": "\"덮고 갈 수 없다\"는 정청래…중진들 중재에도 민주당 갈등 '평행선' - 조세일보",
+    "postId": "5b2695ccd245c5e59f43443071144159fb0326a7a9797ce6827a0317eec8eeec",
+    "title": "[속보] 싱가포르 찾은 이준석 \"韓 혐오 발언 현지서 확산\" 지명 철회 촉구 - 대전일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47520066211",
-    "sentAt": "2026-12-05T12:31:16.400Z"
+    "runId": "47520958466",
+    "sentAt": "2026-12-05T12:41:16.247Z"
   }
 }
