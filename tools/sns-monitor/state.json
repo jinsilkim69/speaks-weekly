@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-05T04:51:13.699Z",
+  "lastCheckedAt": "2026-12-05T05:01:14.257Z",
   "seenPostIds": {
-    "2f7d39bc06620aa45e0c15f95abcadd94acfd7ff768ee2f953146d285a83ae81": {
-      "seenAt": "2026-12-02T17:11:18.494Z",
-      "title": "'100% against': Trump slams removal of John Wayne's name from airport - USA Today",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "9d93fc40fefa5c53c357b63e6893d7222390e1d1b89f275d7f68b628e0fde5ea": {
-      "seenAt": "2026-12-02T17:21:20.816Z",
-      "title": "'I made the deal': Trump says he 'convinced' Nvidia board to reinstate Jensen Huang - ABC News - Breaking News, Latest News and Videos",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "9d049f9fcbcab4d3ca48f5541582e1bd52bf00ad20810dd2cd5e8be2df8cf600": {
-      "seenAt": "2026-12-02T17:41:17.776Z",
-      "title": "[속보] ‘여야 대통령감’ 조국이 김민석 첫 추월…진보층 曺 25.5% 金 13.9% 정청래 13.6% - www.dt.co.kr",
-      "targetName": "정청래"
-    },
     "b6810aa7f1e682c4010cadebd494744acbef87afe13a99ccf73dae85c4c7e025": {
       "seenAt": "2026-12-02T17:41:18.529Z",
       "title": "Trump: US ‘respected again’ because of tariffs - The Hill",
@@ -2515,14 +2500,24 @@
       "seenAt": "2026-12-05T04:51:16.044Z",
       "title": "Trump names Mike Waltz as White House press secretary - CBS News",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "65bb77021dd1f417418f6555a1429cb15c73a3eaa37453f3a22b061df2eda14a": {
+      "seenAt": "2026-12-05T05:01:15.579Z",
+      "title": "외교부 '조국 日입국거부 요인은 형 선고 이력'…독도 방문과 무관 - 뉴스통",
+      "targetName": "조국"
+    },
+    "01394a15c4108fee7a45273fa019b668638c71c97a7bd4732577dfcc8b0a31d1": {
+      "seenAt": "2026-12-05T05:01:16.209Z",
+      "title": "Trump says U.N. ambassador Michael Waltz to be press secretary - NBC News",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "c1f764d0df91642d11a8f2a2f703ed0c53340fd53a23c3adc74d67bca8362937",
-    "title": "Trump names Mike Waltz as White House press secretary - CBS News",
+    "postId": "01394a15c4108fee7a45273fa019b668638c71c97a7bd4732577dfcc8b0a31d1",
+    "title": "Trump says U.N. ambassador Michael Waltz to be press secretary - NBC News",
     "bot": "jongsuk_pol_bot",
-    "runId": "47480789610",
-    "sentAt": "2026-12-05T04:51:15.739Z"
+    "runId": "47481610561",
+    "sentAt": "2026-12-05T05:01:15.873Z"
   }
 }

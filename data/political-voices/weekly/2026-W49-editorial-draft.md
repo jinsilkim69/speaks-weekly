@@ -14288,3 +14288,29 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 외교부 '조국 日입국거부 요인은 형 선고 이력'…독도 방문과 무관 - 뉴스통
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 외교부 '조국 日입국거부 요인은 형 선고 이력'…독도 방문과 무관
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMitwFBVV95cUxPVjVzV2RZSVFRNmVHWFNmVEtMNVBMenoxU25qNVZMUExMOXBwb0h0WVdkckk5R1NENmJHUXFoTzNBTlNzZVlMNGJhMnBsNlIwZGt4VkFxb25rSE92THcwejhkUUVqUlFmQlBobmJzYldsZDk5QnZPMEZ2TzV6dnIyMU01dkxTcUtUQnAxd1RBeTZCX1ljN09tMkZhSXhNOHdfYnZxU3EtRW5JbV9XeTFzdmpwTnN2aVU?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump says U.N. ambassador Michael Waltz to be press secretary - NBC News
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump says U.N. ambassador Michael Waltz to be press secretary
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiowFBVV95cUxPMVJTZVpBWC1WZzZJMmdFTjVKY0VIeGdyR18zT2JoLWJHdFhjdlQ4a1JWbF9VODU2bkM4ZTBZeV90dF9JbVA5MS1iR3FOSlRrUm9LZmdoclFTYjR0VnVWNjJsNmhZSGtLQ3djTDIwUTNrRVV2X3VmdlVxZFFpQkNIbjZnSkZHZHp1QzlPRjFGY25oMFd1T2tzVU83b1BCanVLRURF?oc=5)
+
+---
+
