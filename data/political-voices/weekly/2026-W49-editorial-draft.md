@@ -15406,3 +15406,16 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Donald Trump announced that he has selected Mike Waltz, the U.S. ambassador to the United Nations, to serve as his next White House press secretary. Read more below. - Facebook
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Donald Trump announced that he has selected Mike Waltz, the U.S. ambassador to the United Nations, to serve as his next White House press secretary. Read more below.
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcXlzZ043Mk9yQzFMQkxHb2Vzb1QzeWlMdDllQ2MwTWFNNDRSZU8xYThtNWZTRTVqOTcwY0s5WWdMN3ZVUWhmX2xNaTZqcjRjOURrRFV2bzJTa0ltYVNmOHpFRENWMllaVkpZb003WGxiejljVUhRSURzNUREaE5HM0hiNEdiRV9NaG5Wc1N5ZXI2enpJeDd6YjY4MXg5dEhFOWZZRWVwNTVOLXR3QmVLWmtCT3c2TkdzbFNmNXVIb2RZZXlrNUstV0M1V2hQZnZfUjZrQUdn?oc=5)
+
+---
+

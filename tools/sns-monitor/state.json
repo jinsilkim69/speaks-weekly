@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-05T17:06:44.136Z",
+  "lastCheckedAt": "2026-12-05T17:11:14.142Z",
   "seenPostIds": {
     "9a5e96a07fb1baa1b23213667b34d856bdd8dd30c539c2e0d3f6cef5bb847503": {
       "seenAt": "2026-12-03T04:21:18.305Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-05T16:41:15.051Z",
       "title": "의원 152명 화합 성명에도 빠진 김민석·정청래… 7일 이 대통령과 만찬 - JIBS제주방송",
       "targetName": "김민석"
+    },
+    "346c5f42b876b953b002adf23508186264f026c1344069186767254d0a3ca927": {
+      "seenAt": "2026-12-05T17:11:15.505Z",
+      "title": "Donald Trump announced that he has selected Mike Waltz, the U.S. ambassador to the United Nations, to serve as his next White House press secretary. Read more below. - Facebook",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "383454c462d0870ebef4169cdc618f6bfad43b3ac819f8a11c51975c8749e6e7",
-    "title": "의원 152명 화합 성명에도 빠진 김민석·정청래… 7일 이 대통령과 만찬 - JIBS제주방송",
+    "postId": "346c5f42b876b953b002adf23508186264f026c1344069186767254d0a3ca927",
+    "title": "Donald Trump announced that he has selected Mike Waltz, the U.S. ambassador to the United Nations, to serve as his next White House press secretary. Read more below. - Facebook",
     "bot": "jongsuk_pol_bot",
-    "runId": "47543428873",
-    "sentAt": "2026-12-05T16:41:14.463Z"
+    "runId": "47546331355",
+    "sentAt": "2026-12-05T17:11:14.839Z"
   }
 }
