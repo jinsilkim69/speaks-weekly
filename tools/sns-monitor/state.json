@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-05T05:11:17.742Z",
+  "lastCheckedAt": "2026-12-05T05:21:14.117Z",
   "seenPostIds": {
-    "69fac6df36b744b4757a7b5b9430ee3d13ba4ae93deac36eb00dcc163d2d53c3": {
-      "seenAt": "2026-12-02T18:31:20.578Z",
-      "title": "한동훈, 국민의힘 ‘제명’에 법적 대응…가처분·무효 소송 제기 - KBS 뉴스",
-      "targetName": "한동훈"
-    },
     "dd90a0faf3b9650531fe95e0ac2454d7e8151ca3b56199f51262078e402ff83a": {
       "seenAt": "2026-12-02T19:11:20.274Z",
       "title": "Trump condemns decision to strip John Wayne's name from California airport - BBC",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-05T05:11:19.231Z",
       "title": "Trump Administration Vows to Save John Wayne’s Name in Airport Standoff - The New York Times",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "b29eb8e8c189d73651b41b387e1ae58f1ba100163d4513f88871b54ed276e91d": {
+      "seenAt": "2026-12-05T05:21:15.206Z",
+      "title": "국민의힘, 이재명 대통령 SNS 발언에 “사익 추구 논란부터 전면 재검토해야” - 한국사회복지저널",
+      "targetName": "이재명"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "52ebe28c01a4c0f3fd8c2d32b1298837a5583dc7d2122b151b60bca5583d5266",
-    "title": "Trump Administration Vows to Save John Wayne’s Name in Airport Standoff - The New York Times",
+    "postId": "b29eb8e8c189d73651b41b387e1ae58f1ba100163d4513f88871b54ed276e91d",
+    "title": "국민의힘, 이재명 대통령 SNS 발언에 “사익 추구 논란부터 전면 재검토해야” - 한국사회복지저널",
     "bot": "jongsuk_pol_bot",
-    "runId": "47482496723",
-    "sentAt": "2026-12-05T05:11:18.647Z"
+    "runId": "47483367047",
+    "sentAt": "2026-12-05T05:21:14.696Z"
   }
 }
