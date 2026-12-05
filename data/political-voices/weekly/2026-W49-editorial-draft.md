@@ -15757,3 +15757,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래 오늘 10시30분 회견…깃발에 '김민석 책임론' 새길까 - OBC 뉴스
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 오늘 10시30분 회견…깃발에 '김민석 책임론' 새길까
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE5xS0wwT0tUY0F6Rmp5Z2gyOEVrNDN4dXpxa3FRV1lMcGlxbW1zQUZyYmwwLWJLRHdmTlplcFhZZ1NOdHE1TkhqSW5MenBfcVVKdmdNMUJucklxUGJ5bW9pMURvbEEyUEltTkE?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 이재명 ˝김민석·박선원 분석이 계엄 대응 큰 도움˝…˝'하느님이 보우하사' 기도문처럼 되뇌어˝:경찰연합신문 - 경찰연합신문
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 ˝김민석·박선원 분석이 계엄 대응 큰 도움˝…˝'하느님이 보우하사' 기도문처럼 되뇌어˝:경찰연합신문
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXEFVX3lxTE14TVFMc2hfai1oRFpsVmRXb3hZd3pUSkRXdDZxdlNfbjFORTVLWU5aZUNjVEM3ckRkS1FLUEtTSVVNTXdXVS1lUXppNU5YTmRacnc5djZMNTNjaTZt0gFsQVVfeXFMT1J0d3dUV1hpVHYwYmFwdzFVdXNOb1NRWm0wZjFnM1hlQ2RhcVBlSWRGeGVadU8ydWRoVEJBdTlSUGN4cF9aN3EtQVMyQm1BQ0NkdnQ1UWlrVGo2RkhrS2J1Y0ZJWlNXMHd0NlFQ?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 오늘 10시30분 회견…깃발에 '김민석 책임론' 새길까 - OBC 뉴스
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 오늘 10시30분 회견…깃발에 '김민석 책임론' 새길까
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE5xS0wwT0tUY0F6Rmp5Z2gyOEVrNDN4dXpxa3FRV1lMcGlxbW1zQUZyYmwwLWJLRHdmTlplcFhZZ1NOdHE1TkhqSW5MenBfcVVKdmdNMUJucklxUGJ5bW9pMURvbEEyUEltTkE?oc=5)
+
+---
+
