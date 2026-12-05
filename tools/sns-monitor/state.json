@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-05T19:51:16.355Z",
+  "lastCheckedAt": "2026-12-05T20:01:19.952Z",
   "seenPostIds": {
     "0123f7cbe438c3c893f2507db42ddca7151ee57046888697be0f8c530749d995": {
       "seenAt": "2026-12-03T04:41:17.220Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-05T19:41:14.632Z",
       "title": "의원 152명 화합 성명에도 빠진 김민석·정청래… 7일 이 대통령과 만찬 - JIBS제주방송",
       "targetName": "정청래"
+    },
+    "195a1bf2096df7bf0a487954e1fc1c78738f407b8dc8d33dfae54ba45db536b8": {
+      "seenAt": "2026-12-05T20:01:21.502Z",
+      "title": "[긴급토론] 송영길. 양부남 국회의원, '조희대 탄핵 때가 됐다!' - 썬뉴스",
+      "targetName": "송영길"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "5206bafd53016dbd27c5f653191c479af433742cab538e30d5bc2c3ba16347ec",
-    "title": "의원 152명 화합 성명에도 빠진 김민석·정청래… 7일 이 대통령과 만찬 - JIBS제주방송",
+    "postId": "195a1bf2096df7bf0a487954e1fc1c78738f407b8dc8d33dfae54ba45db536b8",
+    "title": "[긴급토론] 송영길. 양부남 국회의원, '조희대 탄핵 때가 됐다!' - 썬뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "47560994762",
-    "sentAt": "2026-12-05T19:41:14.068Z"
+    "runId": "47562881172",
+    "sentAt": "2026-12-05T20:01:20.749Z"
   }
 }
