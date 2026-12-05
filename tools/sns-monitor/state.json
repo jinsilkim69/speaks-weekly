@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-05T13:31:16.152Z",
+  "lastCheckedAt": "2026-12-05T13:41:14.667Z",
   "seenPostIds": {
-    "1d86ff039a48c499ab96afe7e4f3bbec1cce442b65413f30e15d1448bdb9fb31": {
-      "seenAt": "2026-12-03T03:31:24.476Z",
-      "title": "고성군, 송영길·이인영 국회의원 면담에서 지역 현안 건의 > 뉴스데스크 - MBC 강원영동",
-      "targetName": "송영길"
-    },
     "e8817c147ebd44895d0cbbc15ef036328d0bef63f0f64eee9888270e02d3cde1": {
       "seenAt": "2026-12-03T03:41:19.527Z",
       "title": "[포토] 이준석 의원, 이기인 위원장 단식농성장 찾아 대화 - 파이낸스투데이",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-05T13:31:17.482Z",
       "title": "‘Trump loves a bad boy’: why sex scandals fail to topple powerful men in the US - The Guardian",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "88e0c9e2404e3740fd7b07b660f8607fa3ee4c3c7207a305f915d09df77dfca1": {
+      "seenAt": "2026-12-05T13:41:16.184Z",
+      "title": "싱가포르 간 이준석 “한준호 발언 현지서 확산… 이 대통령이 분명하게 정리해야” - 위키트리",
+      "targetName": "이준석"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "7115dd35aa8e5e4ab494ee75a9e40c1bfe1f7ac17693950674a9c1e35c5156e1",
-    "title": "‘Trump loves a bad boy’: why sex scandals fail to topple powerful men in the US - The Guardian",
+    "postId": "88e0c9e2404e3740fd7b07b660f8607fa3ee4c3c7207a305f915d09df77dfca1",
+    "title": "싱가포르 간 이준석 “한준호 발언 현지서 확산… 이 대통령이 분명하게 정리해야” - 위키트리",
     "bot": "jongsuk_pol_bot",
-    "runId": "47525419933",
-    "sentAt": "2026-12-05T13:31:16.958Z"
+    "runId": "47526323059",
+    "sentAt": "2026-12-05T13:41:15.541Z"
   }
 }

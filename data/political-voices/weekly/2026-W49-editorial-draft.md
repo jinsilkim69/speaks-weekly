@@ -15224,3 +15224,16 @@
 
 ---
 
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 싱가포르 간 이준석 “한준호 발언 현지서 확산… 이 대통령이 분명하게 정리해야” - 위키트리
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 싱가포르 간 이준석 “한준호 발언 현지서 확산… 이 대통령이 분명하게 정리해야”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XR19KeHhPeWNtS0J2MTdjNUdyaUxIOHRnOVhNT1gySUdWSmlQM1VmNkQ0NnVVY1lqSFlrU2F1YUFqWUVKQjQ0SDZBaG01OVgwQlphWU1B?oc=5)
+
+---
+
