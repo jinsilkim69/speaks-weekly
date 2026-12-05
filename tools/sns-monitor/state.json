@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-05T17:21:16.621Z",
+  "lastCheckedAt": "2026-12-05T17:31:14.687Z",
   "seenPostIds": {
     "1122db2280d4ea8c213405741a131bf30d7626e559b7c736b8427ffe98ce605e": {
       "seenAt": "2026-12-03T04:31:19.213Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-05T17:11:15.505Z",
       "title": "Donald Trump announced that he has selected Mike Waltz, the U.S. ambassador to the United Nations, to serve as his next White House press secretary. Read more below. - Facebook",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "f14db24cd9dddd955346514cc1859e9203cff7e5152a0fd01fa6fcc0472b7f5a": {
+      "seenAt": "2026-12-05T17:31:16.071Z",
+      "title": "\"싱가포르에 더러운 인종들 모여\"…한준호 15년 전 발언에 이준석 \"행안부 장관 후보자 사퇴하라\" - JTBC",
+      "targetName": "이준석"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "346c5f42b876b953b002adf23508186264f026c1344069186767254d0a3ca927",
-    "title": "Donald Trump announced that he has selected Mike Waltz, the U.S. ambassador to the United Nations, to serve as his next White House press secretary. Read more below. - Facebook",
+    "postId": "f14db24cd9dddd955346514cc1859e9203cff7e5152a0fd01fa6fcc0472b7f5a",
+    "title": "\"싱가포르에 더러운 인종들 모여\"…한준호 15년 전 발언에 이준석 \"행안부 장관 후보자 사퇴하라\" - JTBC",
     "bot": "jongsuk_pol_bot",
-    "runId": "47546331355",
-    "sentAt": "2026-12-05T17:11:14.839Z"
+    "runId": "47548286769",
+    "sentAt": "2026-12-05T17:31:15.407Z"
   }
 }
