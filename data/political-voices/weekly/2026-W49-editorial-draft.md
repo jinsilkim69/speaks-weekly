@@ -14418,3 +14418,29 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** US: Trump appoints UN ambassador Mike Waltz as press secretary - DW.com
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] US: Trump appoints UN ambassador Mike Waltz as press secretary
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMimgFBVV95cUxPWjkwWlJzSEI4S2l3V25HRHpJbXFkZVcyYmRua2JJekVFV3F6ZlZYMlRWNVJrdFdaUXcyZXV4dGxMS2tvZk96TGpaSkFKWVRsa0k1eWlfeUtkZWNRX0VXaU5YaFFSVGU1T2dDemlIQV9uUlk2akVIUW02UUllVG5NcjNQeUl6cHRYb3NPa0piWjZGazA0OU90YU1n?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump picks Mike Waltz as next White House press secretary - The Guardian
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump picks Mike Waltz as next White House press secretary
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQmNkdXkySjR1eXctbUhSUDZpZGYxNlY1V1NndmJZVWVHZTgwLXU2eVpDSUdUMTJkT2U2ZFlsUEdkaWNYRENCTWxTb2pnd3E0V1lyTWd1NUxES0JuY1A0RzVEd1hlRkpxZFlnN2xrMWdGWVFGaW9yZU1sYnJfYmtpYW96Z2RuSDViZEREbEZkTGV3bHNjdnBNYWZNZWxKbF9FcVRwV3o5QTMyZw?oc=5)
+
+---
+

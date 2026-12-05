@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-05T06:31:14.106Z",
+  "lastCheckedAt": "2026-12-05T06:41:14.381Z",
   "seenPostIds": {
-    "604cdbded8e50b6bf2943f5aed9a6a9f50a2529ace11f4733793535434919287": {
-      "seenAt": "2026-12-02T21:11:18.493Z",
-      "title": "[천지일보 여론조사] 범여권 차기 대선후보 적합도, 김민석 15.8%·정청래 9.3%… 오차범위 밖 - 천지일보",
-      "targetName": "정청래"
-    },
     "1b2d583d63080643861d38a126c3f69fd348fc9a26e99ba7e9d0e35d21eb9cb7": {
       "seenAt": "2026-12-02T21:11:19.089Z",
       "title": "Trump criticizes vote to rename John Wayne Airport in Orange County - KTLA",
@@ -2505,14 +2500,24 @@
       "seenAt": "2026-12-05T06:31:15.407Z",
       "title": "[주간政談] 싸늘하다…김민석·정청래 어색한 만남 - 더팩트",
       "targetName": "정청래"
+    },
+    "d2668f1b463a789fcf75afe0b2372a722e1815591513473fb831ca51fc083c61": {
+      "seenAt": "2026-12-05T06:41:15.576Z",
+      "title": "US: Trump appoints UN ambassador Mike Waltz as press secretary - DW.com",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "ca912441a64421128176e73b8486c987a734c5b87bac537b2682021d2d6fe275": {
+      "seenAt": "2026-12-05T06:41:16.268Z",
+      "title": "Trump picks Mike Waltz as next White House press secretary - The Guardian",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "3558dba00bc45d85c3e0753ad81753804c3a03938d63798622f33b36b805a716",
-    "title": "[주간政談] 싸늘하다…김민석·정청래 어색한 만남 - 더팩트",
+    "postId": "ca912441a64421128176e73b8486c987a734c5b87bac537b2682021d2d6fe275",
+    "title": "Trump picks Mike Waltz as next White House press secretary - The Guardian",
     "bot": "jongsuk_pol_bot",
-    "runId": "47489329394",
-    "sentAt": "2026-12-05T06:31:14.783Z"
+    "runId": "47490187851",
+    "sentAt": "2026-12-05T06:41:15.917Z"
   }
 }
