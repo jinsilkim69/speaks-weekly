@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-05T14:41:14.194Z",
+  "lastCheckedAt": "2026-12-05T14:51:13.604Z",
   "seenPostIds": {
-    "452000a0afa3b041d35e3210d0905d4bf1d6898b8ebb9cd55db410714d8ebfe1": {
-      "seenAt": "2026-12-03T03:51:20.607Z",
-      "title": "Trump threatens unspecified federal action over John Wayne Airport renaming - The Washington Post",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "aea260fc122c01bb17c95c4081eb177d96dc97a7b1501c1477d8598a59f9a1c5": {
-      "seenAt": "2026-12-03T04:01:27.822Z",
-      "title": "송영길 \"정청래, '최민희의 강' 건너야\" … 친청계, 김민석 책임론 미묘한 '온도차' - 뉴데일리",
-      "targetName": "김민석"
-    },
-    "48133bb2fc1e341b86612705067d399af5bde3b3477d9c43b54f9ef05d69a5c9": {
-      "seenAt": "2026-12-03T04:01:28.588Z",
-      "title": "김민석 \"사법부, 비상계엄 때 발언했어야..굉장히 부끄럽다\" - MBC 뉴스",
-      "targetName": "김민석"
-    },
     "e62159882ce7080b62a3f81b5611aa27a05d35406c2be6db4121d0efe9d61c0b": {
       "seenAt": "2026-12-03T04:01:29.323Z",
       "title": "이 대통령, 7일 김민석·정청래 등 민주당 4선 초청 만찬 - KBS 뉴스",
@@ -2515,14 +2500,19 @@
       "seenAt": "2026-12-05T14:41:16.561Z",
       "title": "[긴급토론] 송영길. 양부남 국회의원, '조희대 탄핵 때가 됐다!' - 썬뉴스",
       "targetName": "송영길"
+    },
+    "58f044009c988150208fedead47220b2cde88eafd4352c09ec2d013d00ecc479": {
+      "seenAt": "2026-12-05T14:51:14.720Z",
+      "title": "[속보] 싱가포르 찾은 이준석 \"韓 혐오 발언 현지서 확산\" 지명 철회 촉구 - 대전일보",
+      "targetName": "이준석"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "7370b29be8ae3fc989739bc05cb19a29164a57f23a080a2e44cbd5795a773d5d",
-    "title": "[긴급토론] 송영길. 양부남 국회의원, '조희대 탄핵 때가 됐다!' - 썬뉴스",
+    "postId": "58f044009c988150208fedead47220b2cde88eafd4352c09ec2d013d00ecc479",
+    "title": "[속보] 싱가포르 찾은 이준석 \"韓 혐오 발언 현지서 확산\" 지명 철회 촉구 - 대전일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47531902776",
-    "sentAt": "2026-12-05T14:41:16.232Z"
+    "runId": "47532826117",
+    "sentAt": "2026-12-05T14:51:14.185Z"
   }
 }
