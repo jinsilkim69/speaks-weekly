@@ -15289,3 +15289,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령, ‘극좌·극우 사익 연합’ 경계…"국민주권 지켜야" - https://www.ppss.kr/
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령, ‘극좌·극우 사익 연합’ 경계…"국민주권 지켜야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3UmtmQmt6cm5CQmJpVXdIMDFfakRQN29kV21OMWx1Y3ZjbEl3eTZPclpHNWE2S1lRYjJYc2N1bzVnTDJObWhVeEctb0FHTERtMzFBZnFJZTlXWTZtY3lZSjQwOWs?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** [비하인드 뉴스] ‘김민석 옆자리’ 좀 부담? 정청래 "뒤가 더 좋아" - JTBC
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] ‘김민석 옆자리’ 좀 부담? 정청래 "뒤가 더 좋아"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zQWtpS3VmZElmMERxWFhYNlh0QWV0YXh6aF8wVW5kN2kyUlhscFZRY1RwQ3ZXNFZPMTZWYlJyQjk1UGk1TGhPMy1YdWIxVXhPdlE?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** [긴급토론] 송영길. 양부남 국회의원, '조희대 탄핵 때가 됐다!' - 썬뉴스
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길. 양부남 국회의원, '조희대 탄핵 때가 됐다!'
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE5yQlpTY0l3QXNUX0F4VUNTMzc1eEZGbTFpaGtGelVWRjFjWlZIM0thN2xIMnIyeXdodDR2bXBOQVFGcWphXzctUF91QWV4ODRiR184Y2FDVGJVUDNQVWJDQUd1eXFJbHAxdmJzMA?oc=5)
+
+---
+
