@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-05T23:12:46.906Z",
+  "lastCheckedAt": "2026-12-05T23:21:13.974Z",
   "seenPostIds": {
-    "02f8e8fd938189c56e06f172c2b1d9038c198ca74a1b5d5bfa563a828d6c6f74": {
-      "seenAt": "2026-12-03T05:31:35.004Z",
-      "title": "발언하는 신장식 조국혁신당 대표 - www.gukjenews.com",
-      "targetName": "신장식"
-    },
-    "618e9ebc90f86148e1a68d08396ed20c9110d95a2aee0f8926f1e1092f77a8ae": {
-      "seenAt": "2026-12-03T05:41:24.295Z",
-      "title": "Trump pardons boxing legend Joe Louis over unpaid taxes - WCNC",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "71947c6c5f0f426b0b5171415752aa8316cf6355f4e73a82734b2f40e4c06440": {
       "seenAt": "2026-12-03T05:41:25.101Z",
       "title": "송영길 \"최민희의 강 같이 건너야\"…정청래 \"무자격자 나서\"(종합) - 연합뉴스",
@@ -2510,14 +2500,24 @@
       "seenAt": "2026-12-05T23:12:48.611Z",
       "title": "조국혁신당 '속도전' 압박에도 민주당, '曺 탄핵'에 신중 또 신중…왜? - 데일리안",
       "targetName": "조국"
+    },
+    "4c64be88d03e53a7b9c858a6953efd751fada451000acf156f0a6666dc1aa066": {
+      "seenAt": "2026-12-05T23:21:15.240Z",
+      "title": "정청래, 反김민석 투쟁 나서나...국회서 기자회견 - KBC광주방송",
+      "targetName": "김민석"
+    },
+    "28644ffee22e82aebbf4e963e122573b6841ebe8c3f717ecc1ae0fb4d9705146": {
+      "seenAt": "2026-12-05T23:21:15.839Z",
+      "title": "정청래, 反김민석 투쟁 나서나...국회서 기자회견 - KBC광주방송",
+      "targetName": "정청래"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "71ad39cb54585099aeca11b41e0590efadd627d3f3b6d3dc1ca67d87f1e12103",
-    "title": "조국혁신당 '속도전' 압박에도 민주당, '曺 탄핵'에 신중 또 신중…왜? - 데일리안",
+    "postId": "28644ffee22e82aebbf4e963e122573b6841ebe8c3f717ecc1ae0fb4d9705146",
+    "title": "정청래, 反김민석 투쟁 나서나...국회서 기자회견 - KBC광주방송",
     "bot": "jongsuk_pol_bot",
-    "runId": "47581164360",
-    "sentAt": "2026-12-05T23:12:48.297Z"
+    "runId": "47581936474",
+    "sentAt": "2026-12-05T23:21:15.536Z"
   }
 }
