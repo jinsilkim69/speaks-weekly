@@ -14340,3 +14340,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** [뉴스 즉설]가처분에 다 걸은 한동훈과 장동혁, 관망파 70명 '이기는 게 우리 편' - 대전일보
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 가처분에 다 걸은 한동훈과 장동혁, 관망파 70명 '이기는 게 우리 편'
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMic0FVX3lxTFBvWXNzWXlLYXB3UVpick5QeVpBUXQ4VDlVOEV1UHhxc0pRUjhDZjFPOFZ6c2pZSzNzX0dTSDgtSVdaamhtR0piNnljeXRwOGJuY2pzUDFzR25tdkRtOEsyaGd4c3NROG82MUxNbE1IaGZrOTDSAXNBVV95cUxQb1lzc1l5S2Fwd1FaYnJOUHlaQVF0OFQ5VThFdVB4cXNKUVI4Q2YxTzhWenNqWUszc19HU0g4LUlXWmpobUdKYjZ5Y3l0cDhibmNqc1Axc0dubXZEbThLMmhneHNzUThvNjFMTWxNSGhmazkw?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump names Mike Waltz as next White House press secretary - KATU
+
+- **수집일**: 2026-12-05 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump names Mike Waltz as next White House press secretary
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMioANBVV95cUxNd180N1VuWUdFUWprQkdxazdOUTRyRXFPcjJnSzRWdUNyWEE1dHRpTTJTdGFBY3JMLTYtTE55NWpGSl9DT3FKaHdUWnMtQmZVRnN3aDN3NzJzdDBHUVQ5N1BHV01LNlNvRDVxMEdJX0ZCVHBtSGkwMEtmb2RUcVF0bFpYb1IxREFTYTdXc1ZvMTRYejcxc2VKeFFsdDhxSFpMWGhBUC1wdm1wazEzeGRBS0JTWkIwanhCNFptb0o0RXM2dUxLWkxvakZvR1FwdFlnOUVpRjhxUFRKbkRaMG1sNzRkTks3RUNuSHhXY3ZpYXA3VENObENqWFBvWWVSNVpMU1hsWUJrbkNkQ2FlaFZTdDgxU0xaajdrOUhEVlN5YjBRaXFWT1plQmdHbzVwa2ZPRTVUUXNHa2ZUblFXMnFTOXE0V0pyN09USGt6R2JBSjdWUGJuNHJNOEhYSnhBRUFkT1dCMTdpR2JNTG9VMTNpcm9vX25FT2JDSm40NFR2amZsYUlyemJqY1Bwd1lwd0kyV1k4cVYzaV9NN3hKaGpFZA?oc=5)
+
+---
+

@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-05T05:21:14.117Z",
+  "lastCheckedAt": "2026-12-05T05:31:16.990Z",
   "seenPostIds": {
-    "dd90a0faf3b9650531fe95e0ac2454d7e8151ca3b56199f51262078e402ff83a": {
-      "seenAt": "2026-12-02T19:11:20.274Z",
-      "title": "Trump condemns decision to strip John Wayne's name from California airport - BBC",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "9f3cc48d8e734b1570253a66f7cc8c3d64049e8dab22825613416f7225c4a535": {
       "seenAt": "2026-12-02T19:51:24.499Z",
       "title": "법관회의 '대법원장 탄핵 규탄' 입장에…조국혁신당 \"법관회의 의장 고발\" - 프레시안",
@@ -2505,14 +2500,24 @@
       "seenAt": "2026-12-05T05:21:15.206Z",
       "title": "국민의힘, 이재명 대통령 SNS 발언에 “사익 추구 논란부터 전면 재검토해야” - 한국사회복지저널",
       "targetName": "이재명"
+    },
+    "babce56d7d8b392aa956fc0631b7210df494ea54b8fcbe4b72c20d2f472b8651": {
+      "seenAt": "2026-12-05T05:31:18.453Z",
+      "title": "[뉴스 즉설]가처분에 다 걸은 한동훈과 장동혁, 관망파 70명 '이기는 게 우리 편' - 대전일보",
+      "targetName": "한동훈"
+    },
+    "e119ee77c26b3b7c25ff48ac8c1fc513e19cc495a68ab7cdaa067a9de8394b97": {
+      "seenAt": "2026-12-05T05:31:19.111Z",
+      "title": "Trump names Mike Waltz as next White House press secretary - KATU",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "b29eb8e8c189d73651b41b387e1ae58f1ba100163d4513f88871b54ed276e91d",
-    "title": "국민의힘, 이재명 대통령 SNS 발언에 “사익 추구 논란부터 전면 재검토해야” - 한국사회복지저널",
+    "postId": "e119ee77c26b3b7c25ff48ac8c1fc513e19cc495a68ab7cdaa067a9de8394b97",
+    "title": "Trump names Mike Waltz as next White House press secretary - KATU",
     "bot": "jongsuk_pol_bot",
-    "runId": "47483367047",
-    "sentAt": "2026-12-05T05:21:14.696Z"
+    "runId": "47484217508",
+    "sentAt": "2026-12-05T05:31:18.765Z"
   }
 }
