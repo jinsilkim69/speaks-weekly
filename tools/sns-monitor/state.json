@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-05T11:31:15.452Z",
+  "lastCheckedAt": "2026-12-05T11:41:15.775Z",
   "seenPostIds": {
-    "db143445ec2f603c755707340e5cddf59de21f494201062173537a7623d0e080": {
-      "seenAt": "2026-12-03T02:31:24.319Z",
-      "title": "이재명 대통령 “12·3 비상계엄 2년…더 위대한 대한민국 만들겠다” - 공감신문",
-      "targetName": "이재명"
-    },
     "cf8a44828a924570a8674a9f19249681eeca4596d501d0bf5b9c5f56eeb4568c": {
       "seenAt": "2026-12-03T02:41:20.864Z",
       "title": "김민석, 曺겨냥 “계엄 때 침묵한 사법부 부끄러워” - 중앙일보",
@@ -2505,14 +2500,24 @@
       "seenAt": "2026-12-05T11:31:16.676Z",
       "title": "'Profoundly corrupt': Trump sued in federal court over selling early access to Truth Social posts - ABC News - Breaking News, Latest News and Videos",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "3bcef415deef87253c2d35ddf6afb0b37afd8d3cec0bf044327cbf0a0b068b3d": {
+      "seenAt": "2026-12-05T11:41:17.224Z",
+      "title": "장동혁과 같은 날, TK 찾은 한동훈 “합쳐야 이긴다, 그게 복귀 이유” - 중앙일보",
+      "targetName": "한동훈"
+    },
+    "73460316cbf515d6ea9d646446d1909546de99b4be9dd24873b6d5089e6c31ad": {
+      "seenAt": "2026-12-05T11:41:17.957Z",
+      "title": "장동혁·한동훈, 오늘 각각 TK 찾아 '조희대 탄핵 추진' 규탄 - MBC 뉴스",
+      "targetName": "한동훈"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "b37203c0c7af656b34ce2b2309485f8c02bdc51b6f6f15756fc09be0db17e875",
-    "title": "'Profoundly corrupt': Trump sued in federal court over selling early access to Truth Social posts - ABC News - Breaking News, Latest News and Videos",
+    "postId": "73460316cbf515d6ea9d646446d1909546de99b4be9dd24873b6d5089e6c31ad",
+    "title": "장동혁·한동훈, 오늘 각각 TK 찾아 '조희대 탄핵 추진' 규탄 - MBC 뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "47514857148",
-    "sentAt": "2026-12-05T11:31:16.093Z"
+    "runId": "47515707343",
+    "sentAt": "2026-12-05T11:41:17.598Z"
   }
 }
