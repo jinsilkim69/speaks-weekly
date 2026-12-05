@@ -15601,3 +15601,16 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 SNS 수사기록 공개, 경찰은 ‘교사·가담’ 정조준 : 사회 - 재경일보
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 SNS 수사기록 공개, 경찰은 ‘교사·가담’ 정조준 : 사회
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SdHU1d0R0U0NOUlpGR0hrSmk0RmI5T0lRVVNUbV9GSmRKbWZtczNRT3B2Ulo3NmViOXhOVV9pUGJYNDBqaTVxa3R1NA?oc=5)
+
+---
+
