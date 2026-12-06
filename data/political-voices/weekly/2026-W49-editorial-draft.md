@@ -16446,3 +16446,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 “민주당, 무능·무기력에 빠져”… 10대 개혁과제 제안 - 천지일보
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 “민주당, 무능·무기력에 빠져”… 10대 개혁과제 제안
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE1VVi01RGZkTXZJVllTanpTbFJaeUsxMWlMaUU2SnNxbUx2bFlrVzVUNXJROGJ3Wm45d3pNdWVMTllWdTkyTHRPVHNPenNBd25UdkdBRHlrZUxUOVJqU1VkUjdtWTlHTXJtV2c?oc=5)
+
+---
+
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 정치권 강타한 이준석의 ‘SNS 정치’…소통도 대응도 페북으로 - JTBC
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정치권 강타한 이준석의 ‘SNS 정치’…소통도 대응도 페북으로
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVEFVX3lxTE16N2dOVG12cnJVQWFBOEpfT1pDd3FKcGdHNWlmbG8tQ3F6d2hJVmNvc1VLSDcwcGRMWWNsWC1oWEFwbGRxdXlTYmZ6NEVaQjlnNjEzag?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** “당대표 1인 중심정당 안 돼”…‘반석’ 깃발 든 정청래 - 시사저널
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] “당대표 1인 중심정당 안 돼”…‘반석’ 깃발 든 정청래
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTFBQQUtvUjdmWDZOV3kzd1FTV0Jpcnp3X0p2NlVQdGcwX0ZsUTg1amdUSDBhcS1NUUd3WGhhcE1FU1UtU29ka284RElhR2VGdFZ6ZV9WUEptSUcxdldmS1RGanU2a0Z4cGZ3a3Q5c2M4Z9IBc0FVX3lxTE8wZHc0dklTSDZtUld4QTE0b2t5eFVkd3dsd0tTZUNtS0VoX3lGbnpzZlpIUzZkVGlQWUVzQWZqZ29CMENIN1pzNzMtbk5HTXRqUlF1aWZJQmh3TkF5N1YySGZ2TnktUUJVemlTRThfM2RWVEk?oc=5)
+
+---
+

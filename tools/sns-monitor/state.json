@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T03:01:15.336Z",
+  "lastCheckedAt": "2026-12-06T03:11:17.225Z",
   "seenPostIds": {
-    "1323e03067f6a76454cb55e898f7f13051b02548ba12b45a64c5cfdcaeaf4933": {
-      "seenAt": "2026-12-03T08:41:20.277Z",
-      "title": "정청래, ‘최민희의 강 건너라’는 송영길에 “거 참 말 많네” - 매일경제",
-      "targetName": "송영길"
-    },
-    "ca2aeb6470d5d185f6679f5dbce21bdb152aa67ccd9efa6e3e6591be4b74656c": {
-      "seenAt": "2026-12-03T08:51:16.422Z",
-      "title": "Trump pardons boxing legend Joe Louis over tax issues - Al Jazeera",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "67fd99387e573734d1703a5c261eb94389a29f2ddf6ed7247eb29f14732ea9b6": {
-      "seenAt": "2026-12-03T08:51:17.199Z",
-      "title": "Trump shares cartoon of UFC CEO Dana White as White House press secretary on Truth Social - WXLV",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "54cbe026fdeca17874896b5ec4c5db9ac1fbcbd4cf4452e6eb9616a6a291642e": {
       "seenAt": "2026-12-03T08:51:17.957Z",
       "title": "송영길 \"최민희의 강 건너야\"…정청래 \"무자격자, 입도 싸고 다언이 병\" - KBC광주방송",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-06T03:01:17.988Z",
       "title": "정청래 \"'위헌·범법위험' 정당 만든게 누군가\"…金체제에 반기(종합) - 연합뉴스",
       "targetName": "정청래"
+    },
+    "37dbc77b1f22fa8a16231bdd4318b4f5f30165e87532d466c967bfeace2f14aa": {
+      "seenAt": "2026-12-06T03:11:18.748Z",
+      "title": "정청래 “민주당, 무능·무기력에 빠져”… 10대 개혁과제 제안 - 천지일보",
+      "targetName": "정청래"
+    },
+    "eb25477e305da19837df2187dc0fd30b66e8f17683b41944186f4d3d28598498": {
+      "seenAt": "2026-12-06T03:11:19.530Z",
+      "title": "정치권 강타한 이준석의 ‘SNS 정치’…소통도 대응도 페북으로 - JTBC",
+      "targetName": "이준석"
+    },
+    "2bdd164df65a013b65b8ff1b66ab081f61e05e60e3b3a1544392f1f00ea8cf62": {
+      "seenAt": "2026-12-06T03:11:20.293Z",
+      "title": "“당대표 1인 중심정당 안 돼”…‘반석’ 깃발 든 정청래 - 시사저널",
+      "targetName": "정청래"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "37dbc77b1f22fa8a16231bdd4318b4f5f30165e87532d466c967bfeace2f14aa",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "정청래 “민주당, 무능·무기력에 빠져”… 10대 개혁과제 제안 - 천지일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1VVi01RGZkTXZJVllTanpTbFJaeUsxMWlMaUU2SnNxbUx2bFlrVzVUNXJROGJ3Wm45d3pNdWVMTllWdTkyTHRPVHNPenNBd25UdkdBRHlrZUxUOVJqU1VkUjdtWTlHTXJtV2c?oc=5\" target=\"_blank\">정청래 “민주당, 무능·무기력에 빠져”… 10대 개혁과제 제안</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">천지일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VVi01RGZkTXZJVllTanpTbFJaeUsxMWlMaUU2SnNxbUx2bFlrVzVUNXJROGJ3Wm45d3pNdWVMTllWdTkyTHRPVHNPenNBd25UdkdBRHlrZUxUOVJqU1VkUjdtWTlHTXJtV2c?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 02:11:44 GMT",
-        "source": "천지일보",
-        "ageHours": 0.7
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "eb25477e305da19837df2187dc0fd30b66e8f17683b41944186f4d3d28598498",
-        "targetId": "lee_junseok",
-        "targetName": "이준석",
-        "targetTitle": "개혁신당 의원",
-        "title": "정치권 강타한 이준석의 ‘SNS 정치’…소통도 대응도 페북으로 - JTBC",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE16N2dOVG12cnJVQWFBOEpfT1pDd3FKcGdHNWlmbG8tQ3F6d2hJVmNvc1VLSDcwcGRMWWNsWC1oWEFwbGRxdXlTYmZ6NEVaQjlnNjEzag?oc=5\" target=\"_blank\">정치권 강타한 이준석의 ‘SNS 정치’…소통도 대응도 페북으로</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">JTBC</font>",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16N2dOVG12cnJVQWFBOEpfT1pDd3FKcGdHNWlmbG8tQ3F6d2hJVmNvc1VLSDcwcGRMWWNsWC1oWEFwbGRxdXlTYmZ6NEVaQjlnNjEzag?oc=5",
-        "pubDate": "Sat, 05 Dec 2026 21:40:48 GMT",
-        "source": "JTBC",
-        "ageHours": 5.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "2bdd164df65a013b65b8ff1b66ab081f61e05e60e3b3a1544392f1f00ea8cf62",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "“당대표 1인 중심정당 안 돼”…‘반석’ 깃발 든 정청래 - 시사저널",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFBQQUtvUjdmWDZOV3kzd1FTV0Jpcnp3X0p2NlVQdGcwX0ZsUTg1amdUSDBhcS1NUUd3WGhhcE1FU1UtU29ka284RElhR2VGdFZ6ZV9WUEptSUcxdldmS1RGanU2a0Z4cGZ3a3Q5c2M4Z9IBc0FVX3lxTE8wZHc0dklTSDZtUld4QTE0b2t5eFVkd3dsd0tTZUNtS0VoX3lGbnpzZlpIUzZkVGlQWUVzQWZqZ29CMENIN1pzNzMtbk5HTXRqUlF1aWZJQmh3TkF5N1YySGZ2TnktUUJVemlTRThfM2RWVEk?oc=5\" target=\"_blank\">“당대표 1인 중심정당 안 돼”…‘반석’ 깃발 든 정청래</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">시사저널</font>",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBQQUtvUjdmWDZOV3kzd1FTV0Jpcnp3X0p2NlVQdGcwX0ZsUTg1amdUSDBhcS1NUUd3WGhhcE1FU1UtU29ka284RElhR2VGdFZ6ZV9WUEptSUcxdldmS1RGanU2a0Z4cGZ3a3Q5c2M4Z9IBc0FVX3lxTE8wZHc0dklTSDZtUld4QTE0b2t5eFVkd3dsd0tTZUNtS0VoX3lGbnpzZlpIUzZkVGlQWUVzQWZqZ29CMENIN1pzNzMtbk5HTXRqUlF1aWZJQmh3TkF5N1YySGZ2TnktUUJVemlTRThfM2RWVEk?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 02:46:05 GMT",
-        "source": "시사저널",
-        "ageHours": 0.3
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "756e40875852f8bf22c1e5e29ce8e48c409cb6a5d3e5bc5de009f85573a131bd",
@@ -2597,13 +2549,61 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "162229957b5579ae0f0cf5bae04dfe95e9edcee822087f94c84c670b8b89d3a9",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "정청래 \"민주당, 무책임·무능\"‥靑 만찬 앞두고 김민석 체제 직격 - MBC 뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE1YYm52RlgtUEl1ckxMVk5WRmdLbi00eVR0Y3ZieHhybkRKNGFXTTdOQzY2NTNxbTE0cGRSN25jZWc5allVU1ExcGtBN2E0Rm02ZlNJNzY0a1pSTkxMWnJpNkJlME5ETVVmbDZzcW5VUWp0SzA3UE5vLdIBeEFVX3lxTE1TS0pRZXlKVFk4LWYtbzF1T1FtbGVoeE1mNnk0d1pYaWxfalFVQXB3ZVZ5YjhlYVN3MU1NdUZyTjd6RzRkc3Z5YmRUN0x4cjhOaG5rd2lCRTc1MDVXTHRZa2Vidk1hNmVzSUQwVVR4YWkxcDkwcjZrRg?oc=5\" target=\"_blank\">정청래 \"민주당, 무책임·무능\"‥靑 만찬 앞두고 김민석 체제 직격</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MBC 뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YYm52RlgtUEl1ckxMVk5WRmdLbi00eVR0Y3ZieHhybkRKNGFXTTdOQzY2NTNxbTE0cGRSN25jZWc5allVU1ExcGtBN2E0Rm02ZlNJNzY0a1pSTkxMWnJpNkJlME5ETVVmbDZzcW5VUWp0SzA3UE5vLdIBeEFVX3lxTE1TS0pRZXlKVFk4LWYtbzF1T1FtbGVoeE1mNnk0d1pYaWxfalFVQXB3ZVZ5YjhlYVN3MU1NdUZyTjd6RzRkc3Z5YmRUN0x4cjhOaG5rd2lCRTc1MDVXTHRZa2Vidk1hNmVzSUQwVVR4YWkxcDkwcjZrRg?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 02:39:05 GMT",
+        "source": "MBC 뉴스",
+        "ageHours": 0.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "e55c02d240f1dec3ee7b5efc9c7a3ad48be52ca6f61694560a28ff4e6ba414b1",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "정청래, 김민석 체제에 공개 반기 … \"민주당 무결정·무결단·무단결\" - 뉴데일리",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE5XQW82aXpmWWRFbmV5X0twOU5jbkRYTjk0MWcwaVVIUkF5VENrRng5WHdtb3IyNDhWMFZiWEh2VTk5eTNqYXpvdDBCUmtkZDIxdm5vOENLWHo2eXIyZ2I2UDZnd0J5SzJMaWN1MmZxM3BSN2FFb2p5V2cxMNIBgAFBVV95cUxPQ1ZWRDFrV3o4U2VJaEdHU1NkMlNvR192SFFiQWt4amEyb2dzWkF0RVpPLXgxYTV1VjluTnljQ1drdEI1Skl5OFdkSVZ5YlBXOThKOFlqSDVTOFVycHZPd0hOaVVPMjZtMXpHSjZobUdRNXBTeF9lRGdwUlQ4djdDRw?oc=5\" target=\"_blank\">정청래, 김민석 체제에 공개 반기 … \"민주당 무결정·무결단·무단결\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴데일리</font>",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5XQW82aXpmWWRFbmV5X0twOU5jbkRYTjk0MWcwaVVIUkF5VENrRng5WHdtb3IyNDhWMFZiWEh2VTk5eTNqYXpvdDBCUmtkZDIxdm5vOENLWHo2eXIyZ2I2UDZnd0J5SzJMaWN1MmZxM3BSN2FFb2p5V2cxMNIBgAFBVV95cUxPQ1ZWRDFrV3o4U2VJaEdHU1NkMlNvR192SFFiQWt4amEyb2dzWkF0RVpPLXgxYTV1VjluTnljQ1drdEI1Skl5OFdkSVZ5YlBXOThKOFlqSDVTOFVycHZPd0hOaVVPMjZtMXpHSjZobUdRNXBTeF9lRGdwUlQ4djdDRw?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 02:28:00 GMT",
+        "source": "뉴데일리",
+        "ageHours": 0.7
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "c0d55cf8693641d6db3f91fe22e38056cbd375e94c029716a9bde2d09eca7cb1",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "정청래 \"민주당, 무책임·무능\"‥靑 만찬 앞두고 김민석 체제 직격 - MBC 뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE1YYm52RlgtUEl1ckxMVk5WRmdLbi00eVR0Y3ZieHhybkRKNGFXTTdOQzY2NTNxbTE0cGRSN25jZWc5allVU1ExcGtBN2E0Rm02ZlNJNzY0a1pSTkxMWnJpNkJlME5ETVVmbDZzcW5VUWp0SzA3UE5vLdIBeEFVX3lxTE1TS0pRZXlKVFk4LWYtbzF1T1FtbGVoeE1mNnk0d1pYaWxfalFVQXB3ZVZ5YjhlYVN3MU1NdUZyTjd6RzRkc3Z5YmRUN0x4cjhOaG5rd2lCRTc1MDVXTHRZa2Vidk1hNmVzSUQwVVR4YWkxcDkwcjZrRg?oc=5\" target=\"_blank\">정청래 \"민주당, 무책임·무능\"‥靑 만찬 앞두고 김민석 체제 직격</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MBC 뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YYm52RlgtUEl1ckxMVk5WRmdLbi00eVR0Y3ZieHhybkRKNGFXTTdOQzY2NTNxbTE0cGRSN25jZWc5allVU1ExcGtBN2E0Rm02ZlNJNzY0a1pSTkxMWnJpNkJlME5ETVVmbDZzcW5VUWp0SzA3UE5vLdIBeEFVX3lxTE1TS0pRZXlKVFk4LWYtbzF1T1FtbGVoeE1mNnk0d1pYaWxfalFVQXB3ZVZ5YjhlYVN3MU1NdUZyTjd6RzRkc3Z5YmRUN0x4cjhOaG5rd2lCRTc1MDVXTHRZa2Vidk1hNmVzSUQwVVR4YWkxcDkwcjZrRg?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 02:39:05 GMT",
+        "source": "MBC 뉴스",
+        "ageHours": 0.5
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "2290b1f9810a83b4c035f6a071fd8556c919bb56fe5a325a5b484f5110e53978",
-    "title": "정청래 \"'위헌·범법위험' 정당 만든게 누군가\"…金체제에 반기(종합) - 연합뉴스",
+    "postId": "2bdd164df65a013b65b8ff1b66ab081f61e05e60e3b3a1544392f1f00ea8cf62",
+    "title": "“당대표 1인 중심정당 안 돼”…‘반석’ 깃발 든 정청래 - 시사저널",
     "bot": "jongsuk_pol_bot",
-    "runId": "47601083469",
-    "sentAt": "2026-12-06T03:01:17.636Z"
+    "runId": "47601933558",
+    "sentAt": "2026-12-06T03:11:19.924Z"
   }
 }
