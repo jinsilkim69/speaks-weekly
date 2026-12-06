@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T09:41:13.640Z",
+  "lastCheckedAt": "2026-12-06T09:51:16.279Z",
   "seenPostIds": {
-    "001909740fbe38b4a84a2af62dc65d4c6e669fd8fc44912b51090ad9c7b4e65c": {
-      "seenAt": "2026-12-03T16:21:17.937Z",
-      "title": "Trump denies ‘false’ report he wants to replace Hegseth as US defense secretary - The Guardian",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "9a68e0bcb0fa7c26cf2887359007449af4840f0ee549c9c2fd3c37db7853d627": {
       "seenAt": "2026-12-03T16:31:18.005Z",
       "title": "문호철 전 MBC 보도국장 \"한동훈식 '내란' 규정은 정치적 계산…조선일보, 이를 지렛대로 장동혁 흔들어\" - 프리진뉴스",
@@ -2505,14 +2500,24 @@
       "seenAt": "2026-12-06T09:41:15.102Z",
       "title": "조국 \"참여자 안전 최우선\"…독도 방문 프로그램 연기 | - 연합투데이",
       "targetName": "조국"
+    },
+    "b169e9d7d3fed07d09b5cb7f21b607ae1ee6d43497e5153d164ba0fdffe520c6": {
+      "seenAt": "2026-12-06T09:51:17.742Z",
+      "title": "정청래, 김민석 때리며 ‘마이웨이’ 선언…더 격화되는 與 내분 - 부산일보",
+      "targetName": "김민석"
+    },
+    "076770e915787ea7b7789b80c9032569ac5c2c257b60e3f30b67cf4e90b791e1": {
+      "seenAt": "2026-12-06T09:51:18.554Z",
+      "title": "신장식 조국혁신당 대표, 261206 기자회견 백블 현장본 - 의정일보",
+      "targetName": "신장식"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "c783751e899a3b25aff4b22b2a0eefcbbfcdf4a69031c5ef0b680258094e831d",
-    "title": "조국 \"참여자 안전 최우선\"…독도 방문 프로그램 연기 | - 연합투데이",
+    "postId": "076770e915787ea7b7789b80c9032569ac5c2c257b60e3f30b67cf4e90b791e1",
+    "title": "신장식 조국혁신당 대표, 261206 기자회견 백블 현장본 - 의정일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47634412479",
-    "sentAt": "2026-12-06T09:41:14.500Z"
+    "runId": "47635284635",
+    "sentAt": "2026-12-06T09:51:18.133Z"
   }
 }
