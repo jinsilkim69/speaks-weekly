@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T22:31:14.177Z",
+  "lastCheckedAt": "2026-12-06T22:41:13.541Z",
   "seenPostIds": {
-    "5fd850b222c6ef9b46d71ae5047f2de5e9cca9a1d7cb58ae0cdc987a68eed4ad": {
-      "seenAt": "2026-12-04T03:11:18.553Z",
-      "title": "조국혁신당 지지층, 이 대통령 부정평가 63% - 미디어스",
-      "targetName": "조국"
-    },
     "965fdd3f467ec1118bc26380548d376cd06b8de2fc8c9ab0b73182b4457a2f46": {
       "seenAt": "2026-12-04T03:21:17.915Z",
       "title": "Trump: Republicans should ‘feel comfortable’ to do what they want in Huang investigation - The Hill",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-06T22:31:15.198Z",
       "title": "'So Cute': Trump Raves About AI Babies In Bizarre Social Media Dump - HuffPost",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "197f7876311da5917e8cbb00ecd07289215d5420ec1f3bbd10383f235eb0d1d2": {
+      "seenAt": "2026-12-06T22:41:14.617Z",
+      "title": "'So Cute': Trump Raves About AI Babies In Bizarre Social Media Dump - HuffPost",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "66baf98a5f21e7ca97297217b1c080dd89b1e9c4fce89c7ef72d39f59a9e1cd1",
+    "postId": "197f7876311da5917e8cbb00ecd07289215d5420ec1f3bbd10383f235eb0d1d2",
     "title": "'So Cute': Trump Raves About AI Babies In Bizarre Social Media Dump - HuffPost",
     "bot": "jongsuk_pol_bot",
-    "runId": "47710562903",
-    "sentAt": "2026-12-06T22:31:14.723Z"
+    "runId": "47711574493",
+    "sentAt": "2026-12-06T22:41:14.144Z"
   }
 }
