@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-06T23:31:16.631Z",
+  "lastCheckedAt": "2026-12-06T23:41:17.208Z",
   "seenPostIds": {
     "bf489b9e5f11de45eeabeecc9c4a41b64db44c9f24089ccce3946c19f1c2171c": {
       "seenAt": "2026-12-04T03:41:15.570Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-06T23:11:15.427Z",
       "title": "'So Cute': Trump Raves About AI Babies In Bizarre Social Media Dump - Yahoo",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "dfd17b2e1ea2dd0f53a88e214e74bc678b1830bae5561df882c61d119e2b949e": {
+      "seenAt": "2026-12-06T23:41:18.666Z",
+      "title": "“만찬 하루 전 정청래 기자회견, 대통령 등 뒤서 총 쏜 격” - 주간경향",
+      "targetName": "정청래"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "001a40ec87fc73ed686fd2d85e8c724c4ff378a64779f2f970ee80b4bbbb0fef",
-    "title": "'So Cute': Trump Raves About AI Babies In Bizarre Social Media Dump - Yahoo",
+    "postId": "dfd17b2e1ea2dd0f53a88e214e74bc678b1830bae5561df882c61d119e2b949e",
+    "title": "“만찬 하루 전 정청래 기자회견, 대통령 등 뒤서 총 쏜 격” - 주간경향",
     "bot": "jongsuk_pol_bot",
-    "runId": "47714637305",
-    "sentAt": "2026-12-06T23:11:14.893Z"
+    "runId": "47717661568",
+    "sentAt": "2026-12-06T23:41:18.028Z"
   }
 }
