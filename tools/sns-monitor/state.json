@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T12:41:15.440Z",
+  "lastCheckedAt": "2026-12-06T12:51:22.105Z",
   "seenPostIds": {
-    "65abe0df9315e81fa894ba476690045d2c337d0b42bc3b3cfec50371ee199483": {
-      "seenAt": "2026-12-03T22:01:23.453Z",
-      "title": "President Trump denies looking for replacement for Defense Secretary Hegseth - Spectrum News",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "aa0cefe97f5a4c45cd0746449ab7a5a52d25f91cf64e4855b86e72eae8a18681": {
-      "seenAt": "2026-12-03T22:11:22.830Z",
-      "title": "Trump Takes Swipe at Long-Dead President in 390-Word Rant - Yahoo",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "40833d71b3765b4eda1ca32aec745fc80962f3b8205a14552edb7c8020305826": {
-      "seenAt": "2026-12-03T22:41:17.278Z",
-      "title": "홍준표, 윤 전 대통령·한동훈 비판…\"한국사회 3년 농단\" - 뉴시스",
-      "targetName": "한동훈"
-    },
     "f12dadbb607d5a709844b309b241c31a060ef81762d13aac3092b25371343cc8": {
       "seenAt": "2026-12-03T22:41:17.878Z",
       "title": "[이충재 칼럼] '검사 한동훈' 대 '판사 장동혁'의 출구 없는 싸움 - OhmyNews",
@@ -2515,14 +2500,19 @@
       "seenAt": "2026-12-06T12:41:18.386Z",
       "title": "정청래 '마이웨이' 선언에 與내분 격화…김민석 \"원칙있게 정리\"(종합) - 연합뉴스",
       "targetName": "정청래"
+    },
+    "41aca61db5e5c0d6e441b59758ad408dc9b3bcbe67c5cd550b38effd8a5e7d69": {
+      "seenAt": "2026-12-06T12:51:24.034Z",
+      "title": "정청래 독자 행보 선언에 친명 \"깃발 내려라\"…김민석 \"단결이 대원칙\" - OBC 뉴스",
+      "targetName": "정청래"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "f9c5c87c9d94e20f55583764ad5fe81307976c9a02e777358f2f7619365d11ea",
-    "title": "정청래 '마이웨이' 선언에 與내분 격화…김민석 \"원칙있게 정리\"(종합) - 연합뉴스",
+    "postId": "41aca61db5e5c0d6e441b59758ad408dc9b3bcbe67c5cd550b38effd8a5e7d69",
+    "title": "정청래 독자 행보 선언에 친명 \"깃발 내려라\"…김민석 \"단결이 대원칙\" - OBC 뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "47650647310",
-    "sentAt": "2026-12-06T12:41:18.033Z"
+    "runId": "47651567319",
+    "sentAt": "2026-12-06T12:51:23.146Z"
   }
 }
