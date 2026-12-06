@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T02:01:16.879Z",
+  "lastCheckedAt": "2026-12-06T02:11:16.333Z",
   "seenPostIds": {
-    "0c23861ad90e4d5a91b21b3b7a8642154667c009673f6e0bd0cf682e705c1c16": {
-      "seenAt": "2026-12-03T07:41:19.543Z",
-      "title": "송영길 “‘최민희의 강’ 건너야”…정청래 “무자격자가 나서” - KBS 뉴스",
-      "targetName": "송영길"
-    },
-    "e68b587db14c60392d925212be1e24ffe96bc0207675385c70973caf2e97c242": {
-      "seenAt": "2026-12-03T07:51:26.869Z",
-      "title": "정청래, '최민희의 강 건너라'는 송영길에 \"입도 싸고 다언이 병\" - 뉴시스",
-      "targetName": "송영길"
-    },
-    "f55864b098d041670fc95a2f281ef5e40f5e5cd46c79224492ea306ca42f1796": {
-      "seenAt": "2026-12-03T07:51:27.671Z",
-      "title": "정청래, 송영길 두고 “거 참 말 많으시네. 입도 싸고…다언이 병” [자막뉴스] - 채널A",
-      "targetName": "송영길"
-    },
     "d2501c2d4af38cfca3d4f41f5c50b5bbce354fd9bad6762cd9a3d6c258204573": {
       "seenAt": "2026-12-03T07:51:28.482Z",
       "title": "한동훈, ‘국힘 제명' 불복…무효 소송·가처분 - 동방일보",
@@ -2515,31 +2500,78 @@
       "seenAt": "2026-12-06T02:01:19.217Z",
       "title": "[속보] 정청래 \"민주당, 국민과 멀어져…당대표 1인 중심정당 안 돼\" - 매일신문",
       "targetName": "정청래"
+    },
+    "3e848f400ff47b4b60d329367da5ae236b82e89d430e60e5ad33497bc9784306": {
+      "seenAt": "2026-12-06T02:11:17.726Z",
+      "title": "싱가포르 간 이준석 \"한준호 '더러운 인종' 혐오 발언, 참담한 마음\" - 한국일보",
+      "targetName": "이준석"
+    },
+    "0688c6f7c85d792c5217ba013c6d6241594215d26ff281015bebd5072fbe90ad": {
+      "seenAt": "2026-12-06T02:11:18.482Z",
+      "title": "[속보] '反김민석' 정청래 \"당대표 1인 중심 안 돼...'반분신' 먹구름 해소해야\" - KBC광주방송",
+      "targetName": "김민석"
+    },
+    "f0164999756f6e88b4a9402a54f3ac0259e459ce16e4f77a6fae4358d1340c4d": {
+      "seenAt": "2026-12-06T02:11:19.217Z",
+      "title": "정청래, 김민석 지도부 직격…“민주당 무능·무기력, 하는 것도 되는 것도 없어” - 서울경제",
+      "targetName": "김민석"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "3e848f400ff47b4b60d329367da5ae236b82e89d430e60e5ad33497bc9784306",
-        "targetId": "lee_junseok",
-        "targetName": "이준석",
-        "targetTitle": "개혁신당 의원",
-        "title": "싱가포르 간 이준석 \"한준호 '더러운 인종' 혐오 발언, 참담한 마음\" - 한국일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBCMUZLc2IyMk1YOEJoeXFRTGpFR3Q2eHVfSmh0eHJHZXU2T3RRX001YllzVHI2dmgwS0J6MVJMRVdROVNIUzdpMjB5MzcwNjJCWHZhbjZiaUFFZHlVdlFLLWZwUlJvYVZfcWo2ZnIyNUdNS2fSAXNBVV95cUxQQjFGS3NiMjJNWDhCaHlxUUxqRUd0Nnh1X0podHhyR2V1Nk90UV9NNWJZc1RyNnZoMEtCejFSTEVXUTlTSFM3aTIweTM3MDYyQlh2YW42YmlBRWR5VXZRSy1mcFJSb2FWX3FqNmZyMjVHTUtn?oc=5\" target=\"_blank\">싱가포르 간 이준석 \"한준호 '더러운 인종' 혐오 발언, 참담한 마음\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한국일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCMUZLc2IyMk1YOEJoeXFRTGpFR3Q2eHVfSmh0eHJHZXU2T3RRX001YllzVHI2dmgwS0J6MVJMRVdROVNIUzdpMjB5MzcwNjJCWHZhbjZiaUFFZHlVdlFLLWZwUlJvYVZfcWo2ZnIyNUdNS2fSAXNBVV95cUxQQjFGS3NiMjJNWDhCaHlxUUxqRUd0Nnh1X0podHhyR2V1Nk90UV9NNWJZc1RyNnZoMEtCejFSTEVXUTlTSFM3aTIweTM3MDYyQlh2YW42YmlBRWR5VXZRSy1mcFJSb2FWX3FqNmZyMjVHTUtn?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 00:29:00 GMT",
-        "source": "한국일보",
-        "ageHours": 1.5
+        "id": "ab817665d12c7860a5997c7dba5a55cdc149130c8b6cbd870c9019c029d3dbf0",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "정청래, 김민석 지도부 직격…“민주당 무능·무기력, 하는 것도 되는 것도 없어” - 서울경제",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NVTZidE5ScTQ5amZUb2dXRUItR1JtOEFXVGlZaGU4LUN5bGtQYmRSQ0R3dTBLMjkwdGRTN3hlQzljX0dFV3dYVGo2TXJHaFFwcHfSAVNBVV95cUxOTTBqckY2cXVjMUl0aGk1eW1yY0xxb3FKT1hVbFZ2NExoUFlxR2k0bF92al9aRFJ1TFdCVkwzU3AyMTVtVnBTRVNmMkxIOGZ0MF9sYw?oc=5\" target=\"_blank\">정청래, 김민석 지도부 직격…“민주당 무능·무기력, 하는 것도 되는 것도 없어”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">서울경제</font>",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NVTZidE5ScTQ5amZUb2dXRUItR1JtOEFXVGlZaGU4LUN5bGtQYmRSQ0R3dTBLMjkwdGRTN3hlQzljX0dFV3dYVGo2TXJHaFFwcHfSAVNBVV95cUxOTTBqckY2cXVjMUl0aGk1eW1yY0xxb3FKT1hVbFZ2NExoUFlxR2k0bF92al9aRFJ1TFdCVkwzU3AyMTVtVnBTRVNmMkxIOGZ0MF9sYw?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 01:54:27 GMT",
+        "source": "서울경제",
+        "ageHours": 0.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "34e6227a1456669739f43efd81d237082275a89a103449f392af526a8fa85ff9",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "[속보] 정청래 \"민주당, 국민과 멀어져…당대표 1인 중심 정당 안 돼\" - 뉴스웍스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE4yRjc5RGhCdXVCVFVtekRZcEFRMXdLN2FDWjBfQTJabWxsLTRyWmRjdWw3bGhfcURJX1V0QTBEMnRSLWVSYXRqWU5ua1Vsb0ExZkx2XzRFclpETWd5cmFzV3RaMF9tbkV3Nl9UeTdxRdIBc0FVX3lxTE9BTDRqeXBSNFlTRWxtdkdmUW1VMDBRdW9LaTdTbWFkdWs3emQtdDQ3LS1vUzdhcF9CUUhGTEFwZXppWUdldTNDVUFCOU5hUHhrV1U3QWZnTGlfeEZuS3pTaktrcVZ2NmNldTVVd0s5dEc3cmM?oc=5\" target=\"_blank\">[속보] 정청래 \"민주당, 국민과 멀어져…당대표 1인 중심 정당 안 돼\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스웍스</font>",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yRjc5RGhCdXVCVFVtekRZcEFRMXdLN2FDWjBfQTJabWxsLTRyWmRjdWw3bGhfcURJX1V0QTBEMnRSLWVSYXRqWU5ua1Vsb0ExZkx2XzRFclpETWd5cmFzV3RaMF9tbkV3Nl9UeTdxRdIBc0FVX3lxTE9BTDRqeXBSNFlTRWxtdkdmUW1VMDBRdW9LaTdTbWFkdWs3emQtdDQ3LS1vUzdhcF9CUUhGTEFwZXppWUdldTNDVUFCOU5hUHhrV1U3QWZnTGlfeEZuS3pTaktrcVZ2NmNldTVVd0s5dEc3cmM?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 01:57:33 GMT",
+        "source": "뉴스웍스",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "4c7ffd8caffb0bcf2dec151368266778a811e0031b30cf307086c3d911fdac53",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "민주당 정청래 전 대표 \"무기력하고 민주주의 사라진 민주당 개혁해야\" [현장영상+] - YTN",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BZlZZOG9YOFpGUk9ZX1h6RUNVN1lDWkpPZ0RWTTltUzZTbkVTM2dpMG5pVkVPNTFncjdPYUZHOW5MSlZaeXZxbXhpZmtsbUVkQk1zWEJBVTlpY3J5eHc?oc=5\" target=\"_blank\">민주당 정청래 전 대표 \"무기력하고 민주주의 사라진 민주당 개혁해야\" [현장영상+]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">YTN</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BZlZZOG9YOFpGUk9ZX1h6RUNVN1lDWkpPZ0RWTTltUzZTbkVTM2dpMG5pVkVPNTFncjdPYUZHOW5MSlZaeXZxbXhpZmtsbUVkQk1zWEJBVTlpY3J5eHc?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 01:37:00 GMT",
+        "source": "YTN",
+        "ageHours": 0.6
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "2557604da8e44f80c211d6770a296c9421b56ab380c8a583c434a3da5859f214",
-    "title": "[속보] 정청래 \"민주당, 국민과 멀어져…당대표 1인 중심정당 안 돼\" - 매일신문",
+    "postId": "f0164999756f6e88b4a9402a54f3ac0259e459ce16e4f77a6fae4358d1340c4d",
+    "title": "정청래, 김민석 지도부 직격…“민주당 무능·무기력, 하는 것도 되는 것도 없어” - 서울경제",
     "bot": "jongsuk_pol_bot",
-    "runId": "47596003393",
-    "sentAt": "2026-12-06T02:01:18.923Z"
+    "runId": "47596878839",
+    "sentAt": "2026-12-06T02:11:18.843Z"
   }
 }

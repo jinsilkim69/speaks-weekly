@@ -16212,3 +16212,42 @@
 
 ---
 
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 싱가포르 간 이준석 "한준호 '더러운 인종' 혐오 발언, 참담한 마음" - 한국일보
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 싱가포르 간 이준석 "한준호 '더러운 인종' 혐오 발언, 참담한 마음"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMic0FVX3lxTFBCMUZLc2IyMk1YOEJoeXFRTGpFR3Q2eHVfSmh0eHJHZXU2T3RRX001YllzVHI2dmgwS0J6MVJMRVdROVNIUzdpMjB5MzcwNjJCWHZhbjZiaUFFZHlVdlFLLWZwUlJvYVZfcWo2ZnIyNUdNS2fSAXNBVV95cUxQQjFGS3NiMjJNWDhCaHlxUUxqRUd0Nnh1X0podHhyR2V1Nk90UV9NNWJZc1RyNnZoMEtCejFSTEVXUTlTSFM3aTIweTM3MDYyQlh2YW42YmlBRWR5VXZRSy1mcFJSb2FWX3FqNmZyMjVHTUtn?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** [속보] '反김민석' 정청래 "당대표 1인 중심 안 돼...'반분신' 먹구름 해소해야" - KBC광주방송
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '反김민석' 정청래 "당대표 1인 중심 안 돼...'반분신' 먹구름 해소해야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2eVdXZ3U1eWFmZVk0YTJLYkZ2NjVGNG5udF9vWFFJb3A3UUprVW1fdUlId25NWFUxZGdhZjJYY1VxTm1HQ1Q2dEtVbU5xOUtpWHRsazZkaXpRYTY4aWpPMQ?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래, 김민석 지도부 직격…“민주당 무능·무기력, 하는 것도 되는 것도 없어” - 서울경제
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 김민석 지도부 직격…“민주당 무능·무기력, 하는 것도 되는 것도 없어”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NVTZidE5ScTQ5amZUb2dXRUItR1JtOEFXVGlZaGU4LUN5bGtQYmRSQ0R3dTBLMjkwdGRTN3hlQzljX0dFV3dYVGo2TXJHaFFwcHfSAVNBVV95cUxOTTBqckY2cXVjMUl0aGk1eW1yY0xxb3FKT1hVbFZ2NExoUFlxR2k0bF92al9aRFJ1TFdCVkwzU3AyMTVtVnBTRVNmMkxIOGZ0MF9sYw?oc=5)
+
+---
+
