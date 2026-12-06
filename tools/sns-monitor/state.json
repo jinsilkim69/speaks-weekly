@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T13:11:18.193Z",
+  "lastCheckedAt": "2026-12-06T13:21:18.546Z",
   "seenPostIds": {
-    "105fa26b90694c05d6ba6942cef932439c9fd3b664cba9b7f61ebdb744ad4655": {
-      "seenAt": "2026-12-03T23:01:16.021Z",
-      "title": "\"조국 팔아넘겨\" 젠슨황 십자포화…여당마저 \"당신말 못믿겠다\" - 연합뉴스",
-      "targetName": "조국"
-    },
     "7417141c492699752d1721ecc339518da7e3002346b8913928597aaa76635713": {
       "seenAt": "2026-12-03T23:11:21.240Z",
       "title": "홍준표 “애초부터 깜이 아니었다”...윤석열·김건희·한동훈 “한국 사회 3년간 농단” - 경기일보",
@@ -2505,14 +2500,29 @@
       "seenAt": "2026-12-06T13:11:19.856Z",
       "title": "Trump brags about US deaths and rages over ‘trash island’ in latest meltdown - Irish Star",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "f65577d2f01cc808d6206b71d9159df37c4471f371ed6c3d39238ac004bb6a60": {
+      "seenAt": "2026-12-06T13:21:20.239Z",
+      "title": "이재명 대통령 부부, 청와대 관저 입주…복귀 마무리 - 경기일보",
+      "targetName": "이재명"
+    },
+    "741af93cf27e49275681be59dcdacd24c890773f245241b09484501f211653ee": {
+      "seenAt": "2026-12-06T13:21:21.032Z",
+      "title": "'6무 민주당' 정청래 직격에도... 확전 자제한 김민석 - OhmyNews",
+      "targetName": "김민석"
+    },
+    "9de85078715f85470992c10069af4184ddd20e64a68d3781102822cd1904624e": {
+      "seenAt": "2026-12-06T13:21:21.801Z",
+      "title": "62 of the most stupid things Donald Trump has ever said - Indy100",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "a1f0e55301e34b4605b07b8814c2fcfdd273e1d804bd7c9ebbb2b8b1cf2a87e9",
-    "title": "Trump brags about US deaths and rages over ‘trash island’ in latest meltdown - Irish Star",
+    "postId": "9de85078715f85470992c10069af4184ddd20e64a68d3781102822cd1904624e",
+    "title": "62 of the most stupid things Donald Trump has ever said - Indy100",
     "bot": "jongsuk_pol_bot",
-    "runId": "47653466994",
-    "sentAt": "2026-12-06T13:11:19.296Z"
+    "runId": "47654452468",
+    "sentAt": "2026-12-06T13:21:21.418Z"
   }
 }
