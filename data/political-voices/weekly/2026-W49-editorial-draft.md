@@ -16901,3 +16901,42 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 정청래 “반분신 먹구름 해소해야…조국혁신당 합당 빠를수록 좋다” - 미디어오늘
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 “반분신 먹구름 해소해야…조국혁신당 합당 빠를수록 좋다”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMicEFVX3lxTE40N3VSOWNFYUVvLUZCUkdXRkM2RXotbngxRHFtU19UWXlaeHJOTWRPcTVBbVo1YVlkQllBWFJ1RFFFMGg2Ni13clVLWDRfRDEzTmhMbGcwOXMtbTBwZVB0YW1mMFhRbUdqTThtQ1RpVGs?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 "소년원 입소는 허위사실…강용석·김용호 등 고발" - JTBC
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 "소년원 입소는 허위사실…강용석·김용호 등 고발"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVEFVX3lxTE15c0h1QzhCMXpJU1RrV0VEUk5JUXZ5LUJ1N1QwQ1FUVUJyc290LUxNSnF0b0tmZDdld1lfZXVzTzV3TmFlR296MXA3enlfRFpVbndBMw?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래 ‘반석’ 회견 직후…김민석 “당의 단결이 대원칙” - 시사저널
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 ‘반석’ 회견 직후…김민석 “당의 단결이 대원칙”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE1hOFprTGJEYVhCMWp3WU1Wc0JPT3d6RlJoejZ1WHFHaURZeWxiei04VkZjZ0hBUnFGRWNxYTdiZWpybDZxMDJITFIta2tIY2tGTm9NYUs0WXhHekJQQUIxY3UxdDg1UnJ1bjROeE13TdIBc0FVX3lxTFBhUjRPbGJfNlBYbnQ1ZEUwcF9OMkZXMXZDdUc5XzJMMEhsb3VCTTRhOXNjWXNvcUFyT1FKWmx1MjF0bVNxNDQ3TEs5Q2dJRkRyYTFtR0p1cVQ5UUFTdTJHSXUwU0FhemJZYXZnVjBMRjZmcnc?oc=5)
+
+---
+
