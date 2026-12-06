@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T20:51:13.923Z",
+  "lastCheckedAt": "2026-12-06T21:01:18.504Z",
   "seenPostIds": {
-    "535f466c050333aeec5ddad0cde98fadd34308f228d423910abe6aae3fb6fd53": {
-      "seenAt": "2026-12-04T02:41:17.229Z",
-      "title": "[갤럽] '차기 대통령감' 묻자…한동훈 10%, 오세훈 8%, 조국 6%, 김민석·장동혁 4% - 프레시안",
-      "targetName": "조국"
-    },
-    "ba9734928872b27ec94c8467928a7281b08bf5b52384169b94d8e3044e9df219": {
-      "seenAt": "2026-12-04T02:51:15.286Z",
-      "title": "한동훈 \"윤석열 탄핵 전 '사과문 대필', 명백한 허위사실...법적 대응\" - 조세일보",
-      "targetName": "한동훈"
-    },
     "7493a60036e143a44dc5f92e4aec7eca6860f33b67906c953748791da5ace0e4": {
       "seenAt": "2026-12-04T02:51:15.967Z",
       "title": "조국, 조작된 김건희 녹취록 공유했다 삭제 - JTBC",
@@ -2510,14 +2500,19 @@
       "seenAt": "2026-12-06T20:51:16.010Z",
       "title": "Trump, 80, Leaves Reporters Hanging to Post Bunny Video - The Daily Beast",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "fdaa61b1ee92381aae5b9b842fc121e0a2912844ee5b65bb9c3e3aba22e5d3f6": {
+      "seenAt": "2026-12-06T21:01:19.857Z",
+      "title": "`수사기록 SNS 공개` 한동훈 정조준한 경찰…법리 벽 넘을까 - 시사일보",
+      "targetName": "한동훈"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "0029e8edd6efc46a0e6551ea952521151ef89b0df03e85d735d97041e6e9e3aa",
-    "title": "Trump, 80, Leaves Reporters Hanging to Post Bunny Video - The Daily Beast",
+    "postId": "fdaa61b1ee92381aae5b9b842fc121e0a2912844ee5b65bb9c3e3aba22e5d3f6",
+    "title": "`수사기록 SNS 공개` 한동훈 정조준한 경찰…법리 벽 넘을까 - 시사일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47700172607",
-    "sentAt": "2026-12-06T20:51:15.688Z"
+    "runId": "47701185953",
+    "sentAt": "2026-12-06T21:01:19.339Z"
   }
 }
