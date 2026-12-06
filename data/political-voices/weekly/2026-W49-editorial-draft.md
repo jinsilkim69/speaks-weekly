@@ -16979,3 +16979,42 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당, 민주당에 "10일 조희대 탄핵안 의결하자" 제안 - MBC 뉴스
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당, 민주당에 "10일 조희대 탄핵안 의결하자" 제안
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTE1qb3hLNy1QUzNYVmd4cVNQdF9qMjV5eE90MW1oMGFPdFZzLUl4MXg4QkVkYmhsUDNPOUQ5d1BOdWdmSVJTRnNySkRadzduMGVmUHNSSUQyMjZvLV80Q3RlV2tsOUt6VkgwNzVsMjNmdUdBQVJiTlZVadIBeEFVX3lxTE5tbGlDalhpNm8tTmVrNktJLWVPbWlpLXNLTXNLS3JoR3N3dUxLeDFReTFiVkJqMTRTUGdJc09BRFNMMzM1TnN0MFlqMkZiTzdRbXJPY0ZKQ2g0OE5UYzg2RVFhTzBrUTFIOUx5YVNpZWZaODdxeWtvNg?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당, 김민석 지도부 압박 “조희대 탄핵안 초안도 못 받아…9일 발의·10일 의결 촉구” - 동아일보
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당, 김민석 지도부 압박 “조희대 탄핵안 초안도 못 받아…9일 발의·10일 의결 촉구”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTE9ISjVaSm1rRE9fYk8xbjBSVDV5OEdLekF5cERMczJiNjVmM0dMVHJ0bnprTk5iSno5SEVDbEF2T2ZWN3NvYUQ5bDBDaVlBUUNWYllhV3c5dVZ4RExucVpQRHI5amFMRm1hM192ZGlfVHZNeTlFN3Nj?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump posts pictures that appear to show Kennedy Center post-renovation - NBC4 Washington
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump posts pictures that appear to show Kennedy Center post-renovation
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMivgFBVV95cUxPclZyZExfMGZ4RWJfT0VVM0dzWlVHbEZ4R0dkTWM0bTJBNXRNMFYwc2ZmVkZuX1ZZMkYzTGFVbkVaNWg4a242ZjBOLTdTOW1wZ0VxSUdaNGdrYTFwcktpR0xBcHh2U3pQYWw3U3p4Wl9uUkJkbWVNWjFBdC1BOXFraUFhLWRfb1VfZkl0MGdhV0ZQRFFhQ0pfMDZUMjBOalduci12UnY0cFE2dmtQN0xjRmFHZWpVY2NocEh6TFZ30gHGAUFVX3lxTE1ZWm1BTVRRcWQwYkc2SGtDWTI0T2NDOVVCelJXTEwzRUxSbUZuNktKOEhCSHFjdkxmbENtZTBBZ0wzeFdib1dMY1BSN0t4RVNXc0FGSXJlZjV5ZG04X081eHhRZGNIVEhTOXdvNHcxQXFuSVh0UzB2U25XLTJjU1BkcHpZbFNXMWk0UzN6MUZFcXJlU1A3aHZWSGRnTkpOaEVkWE00aEpuRXhlc1h5ZGJsRjJObGx2YXFOaVoxbVhCSy1uQ0dtZw?oc=5)
+
+---
+
