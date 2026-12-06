@@ -352,3 +352,29 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 靑 만찬 하루 전 정청래 기자회견에 박지원 "등 뒤에 총 쏜 격이라는 지적 있어" - 프레시안
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 靑 만찬 하루 전 정청래 기자회견에 박지원 "등 뒤에 총 쏜 격이라는 지적 있어"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMif0FVX3lxTE1BZWdDTUVvUDJWLWhiVDFnQ1ZrSk9ua3hFaEs4Q1hOeTREUUpwVmlobjRsVG5YVUFWaTFsYW01bHllUTJuTVR1azVFLXBOc2dqa2dOMTRyQ29nRXRxWjUtUzZVZDBId2wwZzRld0JzVVF0c0NPNV9pOWw2eWRUeTg?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump, 80, Leaves Reporters Hanging to Post Bunny Video - Yahoo
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump, 80, Leaves Reporters Hanging to Post Bunny Video
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMimAFBVV95cUxPUS1uSjE2YmFORkp6OTRqX1JlcHdCZUdxTFVxMlgxeGx5LXF1NTV1WEhoZXFiUzRnc3lKRzV2UDBhSGViY3R5OEMtSV9SYzhnS2dHdTZpSlUyNVJHMHlySVFvSmtIc0xEZndQMzdlREtpUDltUzlfamtzNHQxbDJmNG01dklTUmtodGEwbEg1NTZXTXlpZ2habQ?oc=5)
+
+---
+
