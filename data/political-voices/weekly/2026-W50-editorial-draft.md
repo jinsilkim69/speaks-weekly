@@ -27,3 +27,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 동명이인 주장은 조선일보 기자 … 이호선 교수 "68년생 한동훈 없다. 또 거짓말하면 법적 조치!" - 뉴데일리
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 동명이인 주장은 조선일보 기자 … 이호선 교수 "68년생 한동훈 없다. 또 거짓말하면 법적 조치!"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMie0FVX3lxTE4tUEZNY0NVcEhERV8yM19qRWlnYWFJZnBqZFpERm5iR0ZsM25FS2NBaWoyQVhMdGZER19Tc0ZGaXJFTURZT2hFTkRGOUVJTGt2eXltajlmMzJDaTlJNnZtcFhycGZqMWtnaVhmN0R4ekJJX0lSYVlsQ0s0d9IBgAFBVV95cUxPT09hZjVOdDlmU0lFTEl6RTFINTNLSW16Mkh3OUpnSkV4SWlJLVVybFFlMVZZWUdEWmlidzgtUTZWT05XbVBjSFpMdGt2cjgzTUVCSUdQVklILXVtWHRsR1dUeEhjOUh0aDM5U0c2azRlWkZuLXBYSFdNV0ZzTDVVXw?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 신장식 조국혁신당 대표, 261206 기자회견 백블 현장본 - 의정일보
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 신장식 조국혁신당 대표, 261206 기자회견 백블 현장본
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE9pT1BTSi1SNGtHclpmZ3dOUUU1QThVMWtESVlRU2Y0bUkxWjRMYmxvYjNnZTZGUUdVcy1hSW9QY2pwcTdMUkZWU1lQemJwd2VxV3lDc0xyUUg2WndZa2xVcTg4dldrdTNVcWc?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** ‘8 wars won’ Trump makes outrageous new claim about Nobel Peace Prize - SILive.com
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] ‘8 wars won’ Trump makes outrageous new claim about Nobel Peace Prize
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMisgFBVV95cUxQWS1oTnhlVHBUQXd0bVdJOF9NZFF6UEsyTFozenNvT1hVOGFPbGltVzBISXF0Y2ViTFdPU1ZJRDRsNDVvMXFnNk5FWm1VZzE2NW5CV08taGFXd3djaEZOa2VsTzViMjgtb0pmWGJweDQ0akd1ZkFHbDBHQW5nbXRkc0xTNGlIN1Qya1VHQmhoUWlDaWZrbWo5VWw4Wmo5Yl9tdFdaTnZwUU04elhNWmU1OHZ3?oc=5)
+
+---
+
