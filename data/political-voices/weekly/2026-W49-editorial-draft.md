@@ -16329,3 +16329,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** [속보] '反김민석' 정청래 "당대표 1인 중심 안 돼...'반분신' 먹구름 해소해야" - KBC광주방송
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '反김민석' 정청래 "당대표 1인 중심 안 돼...'반분신' 먹구름 해소해야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2eVdXZ3U1eWFmZVk0YTJLYkZ2NjVGNG5udF9vWFFJb3A3UUprVW1fdUlId25NWFUxZGdhZjJYY1VxTm1HQ1Q2dEtVbU5xOUtpWHRsazZkaXpRYTY4aWpPMQ?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 "위헌·범법정당 만든 게 누군가…'반분신' 먹구름 해소해야" - 연합뉴스
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 "위헌·범법정당 만든 게 누군가…'반분신' 먹구름 해소해야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE80X0Z3RVpMQm84Umo0emRCejcwdnhHSnh3Vzd1LUkzdzVoZldlS2ZDc2wxUkFvM1FHV1BPQnVXSFFPVXk5b1d2TkRNVmIxWF9JR2hhNVJhZWRqNGPSAWBBVV95cUxPRXdnbElLZW1CeC1aNjAyM0FFSFE4NUlYTEsxMkZKUFoxSVZ3U05FMDN4MGVuM0ZEaDBaeC1SNVhGcmVXU09udVFZWVpOVUFfMlF5NElUZmdsTWF5QmVYMXY?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** [속보] 깃발 든 정청래 “민주, 국민과 멀어지고 당원 뜻 외면” - 주간경향
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 깃발 든 정청래 “민주, 국민과 멀어지고 당원 뜻 외면”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5WWZtYmNGaEpnYU9ZNktLd1owWEk1ZGowQ0tfbENyUjVYZHh4UjZtSGItNk5sRTdyczhaY0hrZzR2Y0pGcVBUYzRxbGl6enNacWhkX29TWVZLdjBKMFE?oc=5)
+
+---
+

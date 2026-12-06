@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T02:31:15.031Z",
+  "lastCheckedAt": "2026-12-06T02:41:14.609Z",
   "seenPostIds": {
-    "4ddf2495b3d444101286709ece65723d019d158172c7a0114badea085caef955": {
-      "seenAt": "2026-12-03T08:11:24.089Z",
-      "title": "김민석 \"이리오세요\"·정청래 \"뒤가 잘 보여\"‥영화 관람도 냉랭 - MBC 뉴스",
-      "targetName": "정청래"
-    },
-    "6afe204cd57b888f3291d8f85811501f8f2e0a055aa3f778948f9a884237782c": {
-      "seenAt": "2026-12-03T08:21:16.371Z",
-      "title": "12·3 계엄 2년, 장동혁 \"내란몰이\"...한동훈 \"큰 잘못 사과\" - 조세일보",
-      "targetName": "한동훈"
-    },
-    "43b05a97ef90786e37c8144b1714547d80ad0d2c12fef4b4612f319c2a617fed": {
-      "seenAt": "2026-12-03T08:21:17.230Z",
-      "title": "[바로이뉴스]'12·3 비상계엄' 2년 맞은 한동훈…카메라 똑바로 보더니 꺼낸 말 - SBS 뉴스",
-      "targetName": "한동훈"
-    },
     "531382f1903a943790442f3bfaad2ee6e8de0441647e0e02860815ee1c2b4362": {
       "seenAt": "2026-12-03T08:21:18.079Z",
       "title": "한동훈 국힘 복당, ‘반대’ 47.6% VS 찬성 35.4% - 주간경향",
@@ -2515,63 +2500,78 @@
       "seenAt": "2026-12-06T02:31:17.316Z",
       "title": "정청래, '反김민석' 깃발 꽂았다…李 만찬 하루 앞두고 파격 회견 - 한국경제",
       "targetName": "정청래"
+    },
+    "e1e647975edef38472ab84d9702a94847718b820f0b16a22c5bc3dafe060172b": {
+      "seenAt": "2026-12-06T02:41:16.009Z",
+      "title": "[속보] '反김민석' 정청래 \"당대표 1인 중심 안 돼...'반분신' 먹구름 해소해야\" - KBC광주방송",
+      "targetName": "정청래"
+    },
+    "0af40bba11afdfdd940f4abc389b649fbd7c54c61f9693863b486d7fb7a574cc": {
+      "seenAt": "2026-12-06T02:41:16.715Z",
+      "title": "정청래 \"위헌·범법정당 만든 게 누군가…'반분신' 먹구름 해소해야\" - 연합뉴스",
+      "targetName": "정청래"
+    },
+    "82a0e3c0799ab5bbfd5a8566fb09eb50a901a276359519f010396efe52350be3": {
+      "seenAt": "2026-12-06T02:41:17.420Z",
+      "title": "[속보] 깃발 든 정청래 “민주, 국민과 멀어지고 당원 뜻 외면” - 주간경향",
+      "targetName": "정청래"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "e1e647975edef38472ab84d9702a94847718b820f0b16a22c5bc3dafe060172b",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "[속보] '反김민석' 정청래 \"당대표 1인 중심 안 돼...'반분신' 먹구름 해소해야\" - KBC광주방송",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2eVdXZ3U1eWFmZVk0YTJLYkZ2NjVGNG5udF9vWFFJb3A3UUprVW1fdUlId25NWFUxZGdhZjJYY1VxTm1HQ1Q2dEtVbU5xOUtpWHRsazZkaXpRYTY4aWpPMQ?oc=5\" target=\"_blank\">[속보] '反김민석' 정청래 \"당대표 1인 중심 안 돼...'반분신' 먹구름 해소해야\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBC광주방송</font>",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2eVdXZ3U1eWFmZVk0YTJLYkZ2NjVGNG5udF9vWFFJb3A3UUprVW1fdUlId25NWFUxZGdhZjJYY1VxTm1HQ1Q2dEtVbU5xOUtpWHRsazZkaXpRYTY4aWpPMQ?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 02:04:15 GMT",
-        "source": "KBC광주방송",
-        "ageHours": 0.3
+        "id": "4f51a9012d690ea84ab6cf954edb4eca42c44db2cb7a6e3d3b2c6bb3522927b0",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "[속보] 정청래, 反김민석 깃발…“당대표 1인 중심 정당 안돼” - 중앙일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmOFRFQVBxNzUzRjM3RzJ2dFJKUEszWnNndGNhclBsT2kwVHNKdHg1dzFfTVB5NnVQWTMyUlBaNENqcmR6Y3FOaFVrWlFhYktkdkxDWkJB?oc=5\" target=\"_blank\">[속보] 정청래, 反김민석 깃발…“당대표 1인 중심 정당 안돼”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중앙일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmOFRFQVBxNzUzRjM3RzJ2dFJKUEszWnNndGNhclBsT2kwVHNKdHg1dzFfTVB5NnVQWTMyUlBaNENqcmR6Y3FOaFVrWlFhYktkdkxDWkJB?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 01:48:53 GMT",
+        "source": "중앙일보",
+        "ageHours": 0.9
       },
       "delivered": [],
       "archived": false
     },
     {
       "post": {
-        "id": "0af40bba11afdfdd940f4abc389b649fbd7c54c61f9693863b486d7fb7a574cc",
+        "id": "172898033018852b5013955352cccea116114536df705b80b8e87155d8128ed7",
         "targetId": "jung_cheongrae",
         "targetName": "정청래",
         "targetTitle": "국회 법제사법위원장",
-        "title": "정청래 \"위헌·범법정당 만든 게 누군가…'반분신' 먹구름 해소해야\" - 연합뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE80X0Z3RVpMQm84Umo0emRCejcwdnhHSnh3Vzd1LUkzdzVoZldlS2ZDc2wxUkFvM1FHV1BPQnVXSFFPVXk5b1d2TkRNVmIxWF9JR2hhNVJhZWRqNGPSAWBBVV95cUxPRXdnbElLZW1CeC1aNjAyM0FFSFE4NUlYTEsxMkZKUFoxSVZ3U05FMDN4MGVuM0ZEaDBaeC1SNVhGcmVXU09udVFZWVpOVUFfMlF5NElUZmdsTWF5QmVYMXY?oc=5\" target=\"_blank\">정청래 \"위헌·범법정당 만든 게 누군가…'반분신' 먹구름 해소해야\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80X0Z3RVpMQm84Umo0emRCejcwdnhHSnh3Vzd1LUkzdzVoZldlS2ZDc2wxUkFvM1FHV1BPQnVXSFFPVXk5b1d2TkRNVmIxWF9JR2hhNVJhZWRqNGPSAWBBVV95cUxPRXdnbElLZW1CeC1aNjAyM0FFSFE4NUlYTEsxMkZKUFoxSVZ3U05FMDN4MGVuM0ZEaDBaeC1SNVhGcmVXU09udVFZWVpOVUFfMlF5NElUZmdsTWF5QmVYMXY?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 02:01:53 GMT",
-        "source": "연합뉴스",
-        "ageHours": 0.3
+        "title": "[속보] 정청래 “위헌·범법정당 만든 게 누군가…’반분신’ 먹구름 해소해야“ - 연합뉴스TV",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FNW9jbVRBUTlwdTNHOHRzNmdqS2l5S2pSX1Z5RTgza3pJUnhkX3JJUDNod1BxeUhuV2lBbXZLdVk2ZFI0NnBYMHJNeG5ELU9iMWdHaTBMWnZIM3pEa1VzZ0loaDgwMGc?oc=5\" target=\"_blank\">[속보] 정청래 “위헌·범법정당 만든 게 누군가…’반분신’ 먹구름 해소해야“</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스TV</font>",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FNW9jbVRBUTlwdTNHOHRzNmdqS2l5S2pSX1Z5RTgza3pJUnhkX3JJUDNod1BxeUhuV2lBbXZLdVk2ZFI0NnBYMHJNeG5ELU9iMWdHaTBMWnZIM3pEa1VzZ0loaDgwMGc?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 01:56:00 GMT",
+        "source": "연합뉴스TV",
+        "ageHours": 0.8
       },
       "delivered": [],
       "archived": false
     },
     {
       "post": {
-        "id": "82a0e3c0799ab5bbfd5a8566fb09eb50a901a276359519f010396efe52350be3",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "[속보] 깃발 든 정청래 “민주, 국민과 멀어지고 당원 뜻 외면” - 주간경향",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5WWZtYmNGaEpnYU9ZNktLd1owWEk1ZGowQ0tfbENyUjVYZHh4UjZtSGItNk5sRTdyczhaY0hrZzR2Y0pGcVBUYzRxbGl6enNacWhkX29TWVZLdjBKMFE?oc=5\" target=\"_blank\">[속보] 깃발 든 정청래 “민주, 국민과 멀어지고 당원 뜻 외면”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">주간경향</font>",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5WWZtYmNGaEpnYU9ZNktLd1owWEk1ZGowQ0tfbENyUjVYZHh4UjZtSGItNk5sRTdyczhaY0hrZzR2Y0pGcVBUYzRxbGl6enNacWhkX29TWVZLdjBKMFE?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 01:47:00 GMT",
-        "source": "주간경향",
-        "ageHours": 0.7
+        "id": "31c787555671230145c4256de2b1bba63423e6b78529384308581b5104564d50",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국 “‘내란격퇴연합’ 내부 균열…새로운 연합 만들어야” - 한겨레",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE93aFNNanY4OWlJdU56Mm5vSmk2VTNxVGt6al9xX2J6LS1YX0VjSnZXQ3ZnNjVjUC1yb3JBelNpSHV1VjFJSVhiRHJYOXdIdnd3NTNxRE42S1RibzJkeFpZTzBFemZoaHNzc3JnWEpBODB6akZr?oc=5\" target=\"_blank\">조국 “‘내란격퇴연합’ 내부 균열…새로운 연합 만들어야”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한겨레</font>",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93aFNNanY4OWlJdU56Mm5vSmk2VTNxVGt6al9xX2J6LS1YX0VjSnZXQ3ZnNjVjUC1yb3JBelNpSHV1VjFJSVhiRHJYOXdIdnd3NTNxRE42S1RibzJkeFpZTzBFemZoaHNzc3JnWEpBODB6akZr?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 02:33:00 GMT",
+        "source": "한겨레",
+        "ageHours": 0.1
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "c62d28bd487af1a0c83dbaaaddb736b615aa7045fc11b931a61560d9d1707690",
-    "title": "정청래, '反김민석' 깃발 꽂았다…李 만찬 하루 앞두고 파격 회견 - 한국경제",
+    "postId": "82a0e3c0799ab5bbfd5a8566fb09eb50a901a276359519f010396efe52350be3",
+    "title": "[속보] 깃발 든 정청래 “민주, 국민과 멀어지고 당원 뜻 외면” - 주간경향",
     "bot": "jongsuk_pol_bot",
-    "runId": "47598628838",
-    "sentAt": "2026-12-06T02:31:16.997Z"
+    "runId": "47599473496",
+    "sentAt": "2026-12-06T02:41:17.073Z"
   }
 }
