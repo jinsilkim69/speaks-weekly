@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T15:51:15.538Z",
+  "lastCheckedAt": "2026-12-06T16:01:16.172Z",
   "seenPostIds": {
-    "dc644ad89906a349866dbdc5d809e8db3a48767419ebe34726cdec4548d44640": {
-      "seenAt": "2026-12-04T00:51:25.896Z",
-      "title": "홀로서기 강수? 합당 협상용 포석? 조국혁신당 ‘총선 출마 지역 공개’ 속내 - 일요신문",
-      "targetName": "조국"
-    },
-    "540c6a6f2b91a9b2ae74ca68a456251db8ed69e1e09529b6607627cb91da111b": {
-      "seenAt": "2026-12-04T01:21:21.765Z",
-      "title": "정청래 “입 싼 송영길은 무자격자…반성이나 하시길” - 에너지경제신문",
-      "targetName": "정청래"
-    },
-    "979b39840dac0d464b0e961305178871a581e6708ab35afe373d28a2c1845d92": {
-      "seenAt": "2026-12-04T01:21:22.446Z",
-      "title": "정청래 “입 싼 송영길은 무자격자…반성이나 하시길” - 에너지경제신문",
-      "targetName": "송영길"
-    },
     "11b60c338ba0e2d2ae3a0e3b0748d83d8d01c1e99d5f857b2ee83d2be4b71f20": {
       "seenAt": "2026-12-04T01:31:16.746Z",
       "title": "청년고용 확대 정책 당정 입장하는 김민석 대표 - 연합뉴스",
@@ -2515,14 +2500,19 @@
       "seenAt": "2026-12-06T15:51:18.416Z",
       "title": "‘8 wars won’ Trump makes outrageous new claim about Nobel Peace Prize - SILive.com",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "693ecd576b02e5a08135191fe22e785d92acef3091468994a1c7b3d75386633e": {
+      "seenAt": "2026-12-06T16:01:17.445Z",
+      "title": "Trump Touts Memo Tying Obama to 2016 Crossfire Hurricane Discussion - Newsweek",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "7e50feecbcc23675f9d3831b0481b5233b973a8a4dfa7069c9cad6bc6e01e132",
-    "title": "‘8 wars won’ Trump makes outrageous new claim about Nobel Peace Prize - SILive.com",
+    "postId": "693ecd576b02e5a08135191fe22e785d92acef3091468994a1c7b3d75386633e",
+    "title": "Trump Touts Memo Tying Obama to 2016 Crossfire Hurricane Discussion - Newsweek",
     "bot": "jongsuk_pol_bot",
-    "runId": "47669413205",
-    "sentAt": "2026-12-06T15:51:18.063Z"
+    "runId": "47670409031",
+    "sentAt": "2026-12-06T16:01:16.965Z"
   }
 }

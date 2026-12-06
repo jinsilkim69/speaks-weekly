@@ -66,3 +66,16 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump Touts Memo Tying Obama to 2016 Crossfire Hurricane Discussion - Newsweek
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump Touts Memo Tying Obama to 2016 Crossfire Hurricane Discussion
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMilwFBVV95cUxNWC1UeDBlRzNxYkwwRGdFdmhYYW5KeklNLWk4Z3dZUTFlNmZpbHVHN1JfaFlqNmlSaFN6ckluYWNWV2dNSUhLMEtQSnBscmJNYjQtYmJCRjIxdE5PemIzUGxDQmNkYUpKTUViWnpNYlN2b21rMU12OThpN1BfY2tDNGFZcFhSUjF3X3BBcWZSdEpWWlAyMnVJ?oc=5)
+
+---
+
