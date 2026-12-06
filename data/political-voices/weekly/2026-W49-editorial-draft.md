@@ -17057,3 +17057,42 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당, 민주당에 8대 개혁·민생 입법 연내 처리 제안 - 굿모닝충청
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당, 민주당에 8대 개혁·민생 입법 연내 처리 제안
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMickFVX3lxTE1VbzBEUEtDZFYtczQwUHdLd3gzd0xGS1Via294ek5YRy1nSmI5dUpZWG1JTzdlVktRbXJDSEg0ZUpVUnFWT1V5QVl5VFNPWEg5alZXUWdCaERVQ3dKZ0RBdjAxUTRieElIa1UxQU5vamZoZw?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당, 조희대 탄핵안 9일 공동 발의 제안… “10일 의결하자” - 천지일보
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당, 조희대 탄핵안 9일 공동 발의 제안… “10일 의결하자”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE92endpc20ySWd1dVZxOW91WDNuVjd4WDk3MmVaYTh1clZ1UnA3TzFZWEp5TXRYMmYxV25NMkJIV09NdDVBRUM5MHBNekpMRl9LVU53SWVZc0pJNm1YMlI5NG1pcXY1U3A1SXc?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래 "반분신 해소"…김민석 "원칙있게 정리" - 연합뉴스TV
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 "반분신 해소"…김민석 "원칙있게 정리"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBldWdpOHZQRndjYTBDdUVjdFFJRkFzWUFlRTB1ZUxFdnNDQkpCbVZtdFRGTzl3YTJTckQ5ZWFLektfY3NsOU12c01NY1RKalJOd282NWFiYllMVkMyM09jR2lvaWVmb3M?oc=5)
+
+---
+

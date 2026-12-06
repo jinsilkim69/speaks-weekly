@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T05:31:22.425Z",
+  "lastCheckedAt": "2026-12-06T05:41:23.208Z",
   "seenPostIds": {
-    "d737838413db8ca2d5775eb514d4889b8889971f07cc154ec9e628801ddcf200": {
-      "seenAt": "2026-12-03T11:31:23.810Z",
-      "title": "李, 김민석·정청래 등 여당 4선 의원들과 7일 청와대 만찬 - 동아일보",
-      "targetName": "김민석"
-    },
-    "2759f6bb0034146b13fabb3a1edc1bea1b794254a2d52268d7820c67854d1b07": {
-      "seenAt": "2026-12-03T11:31:24.459Z",
-      "title": "정청래 \"최민희가 당원정지 2년이면 '반분신'은 20년\" 김민석 겨냥 - 뉴스1",
-      "targetName": "정청래"
-    },
-    "3c4c24d51c0574d7989dc1c9a6511655c3293ce64d30c987112f30fa6fb0bfde": {
-      "seenAt": "2026-12-03T11:31:25.087Z",
-      "title": "정청래 \"최민희 끝까지 지킬 것\"…송영길 반박엔 \"입도 싸\" - 이데일리",
-      "targetName": "송영길"
-    },
     "94b55082a0f3f4b8b3ae1d94846d87b13d6e20b7e3ac9098b55213b369be2576": {
       "seenAt": "2026-12-03T11:41:21.329Z",
       "title": "이재명 대통령, 12·3 국민주권의 날 국민 속으로 #Shorts - 오마이TV - OhmyNews",
@@ -2515,47 +2500,94 @@
       "seenAt": "2026-12-06T05:31:25.919Z",
       "title": "조국혁신당 “조국 7일 독도 방문 일정 연기…기상 악화” - 채널A",
       "targetName": "조국"
+    },
+    "406cae2c14cbf0ddce133929e34c1f1acd0d65926509bbdb6c555b4109e3fed6": {
+      "seenAt": "2026-12-06T05:41:25.229Z",
+      "title": "조국혁신당, 민주당에 8대 개혁·민생 입법 연내 처리 제안 - 굿모닝충청",
+      "targetName": "조국"
+    },
+    "3ececb19ae58794526d4397a397aae3c1b9db37c95bcbb7c0c4f4e391d8adb99": {
+      "seenAt": "2026-12-06T05:41:26.000Z",
+      "title": "조국혁신당, 조희대 탄핵안 9일 공동 발의 제안… “10일 의결하자” - 천지일보",
+      "targetName": "조국"
+    },
+    "adac09f39d7b01bf4e55d7606a80748a085ba31e119b218a2b4fcbae445b6b76": {
+      "seenAt": "2026-12-06T05:41:26.735Z",
+      "title": "정청래 \"반분신 해소\"…김민석 \"원칙있게 정리\" - 연합뉴스TV",
+      "targetName": "김민석"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "406cae2c14cbf0ddce133929e34c1f1acd0d65926509bbdb6c555b4109e3fed6",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "조국혁신당, 민주당에 8대 개혁·민생 입법 연내 처리 제안 - 굿모닝충청",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE1VbzBEUEtDZFYtczQwUHdLd3gzd0xGS1Via294ek5YRy1nSmI5dUpZWG1JTzdlVktRbXJDSEg0ZUpVUnFWT1V5QVl5VFNPWEg5alZXUWdCaERVQ3dKZ0RBdjAxUTRieElIa1UxQU5vamZoZw?oc=5\" target=\"_blank\">조국혁신당, 민주당에 8대 개혁·민생 입법 연내 처리 제안</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">굿모닝충청</font>",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1VbzBEUEtDZFYtczQwUHdLd3gzd0xGS1Via294ek5YRy1nSmI5dUpZWG1JTzdlVktRbXJDSEg0ZUpVUnFWT1V5QVl5VFNPWEg5alZXUWdCaERVQ3dKZ0RBdjAxUTRieElIa1UxQU5vamZoZw?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 04:30:45 GMT",
-        "source": "굿모닝충청",
-        "ageHours": 1
+        "id": "390315a87ad174dce987ed96341e538b616a7a1305e2654076db1256f85f908c",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "김민석 “민주당, 어려움 극복해왔고 이번에도 그럴 것…정부 성공과 당의 단결이 대원칙” - 채널A",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE9DTFMxaTdBUVNBdmdiVnRmdGlrVjlPNGNFWkxTQ1RvTUI2TmMtbW1VZ0RzTU1MWkd4V0VZdTcya0E5eG9oV1o4NEJRWXR3V0Y3RDA1aFdJY3pqSFg5TkHSAWNBVV95cUxNblZzeDlMYTdmU0Z6MEJrRlp1SDhlT3EzM2FvSFh5MXpyWHFFX3NIMXNhV2xlNWE5TENFOVZqa3JHOXlMUEdlZUswLXo3Rlh2bmR4RVY0dlJzYWFJMUl5cTNTVGM?oc=5\" target=\"_blank\">김민석 “민주당, 어려움 극복해왔고 이번에도 그럴 것…정부 성공과 당의 단결이 대원칙”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">채널A</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9DTFMxaTdBUVNBdmdiVnRmdGlrVjlPNGNFWkxTQ1RvTUI2TmMtbW1VZ0RzTU1MWkd4V0VZdTcya0E5eG9oV1o4NEJRWXR3V0Y3RDA1aFdJY3pqSFg5TkHSAWNBVV95cUxNblZzeDlMYTdmU0Z6MEJrRlp1SDhlT3EzM2FvSFh5MXpyWHFFX3NIMXNhV2xlNWE5TENFOVZqa3JHOXlMUEdlZUswLXo3Rlh2bmR4RVY0dlJzYWFJMUl5cTNTVGM?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 04:51:00 GMT",
+        "source": "채널A",
+        "ageHours": 0.8
       },
       "delivered": [],
       "archived": false
     },
     {
       "post": {
-        "id": "3ececb19ae58794526d4397a397aae3c1b9db37c95bcbb7c0c4f4e391d8adb99",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "조국혁신당, 조희대 탄핵안 9일 공동 발의 제안… “10일 의결하자” - 천지일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE92endpc20ySWd1dVZxOW91WDNuVjd4WDk3MmVaYTh1clZ1UnA3TzFZWEp5TXRYMmYxV25NMkJIV09NdDVBRUM5MHBNekpMRl9LVU53SWVZc0pJNm1YMlI5NG1pcXY1U3A1SXc?oc=5\" target=\"_blank\">조국혁신당, 조희대 탄핵안 9일 공동 발의 제안… “10일 의결하자”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">천지일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92endpc20ySWd1dVZxOW91WDNuVjd4WDk3MmVaYTh1clZ1UnA3TzFZWEp5TXRYMmYxV25NMkJIV09NdDVBRUM5MHBNekpMRl9LVU53SWVZc0pJNm1YMlI5NG1pcXY1U3A1SXc?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 04:43:37 GMT",
-        "source": "천지일보",
-        "ageHours": 0.8
+        "id": "a111d0c5195186eb272aebec6a84a9074f26ccb6ea9a704f595f7be7afac892c",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "민주 “정청래, 이젠 멈춰야 할 때”…국힘 “맞는 말 했다” 옹호 - 중앙일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE45QWpDS2FhY253ZlhHbW1ORmEwaXZROGdMZXE3OTRxWlRCeFUtNmkzUmtFSmFRRHF0b1FRYkhFbTZmMGtyQnp6dmVFMFFicjRwLXRxeGlB?oc=5\" target=\"_blank\">민주 “정청래, 이젠 멈춰야 할 때”…국힘 “맞는 말 했다” 옹호</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중앙일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45QWpDS2FhY253ZlhHbW1ORmEwaXZROGdMZXE3OTRxWlRCeFUtNmkzUmtFSmFRRHF0b1FRYkhFbTZmMGtyQnp6dmVFMFFicjRwLXRxeGlB?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 05:22:18 GMT",
+        "source": "중앙일보",
+        "ageHours": 0.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "3cb791ac7486d5be5da347177b6b4abf264499899c57824e2636fdc96bf119e4",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "김민석, 정청래 공개 직격에 \"이재명 정부 성공과 당의 단결이 대원칙\" - www.hidomin.com",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9EM2IyZFpZQmE4dDdyY0lPZlhjZndjYkxFM1RsNkFUWjYxcXBBbDFGTXQwWmV3SEhtYUs0Y2p2emtJTXpRSGt0WURsLVVDX1RtczYxa1pLcGJFb0h2cmpiazkyTzNJbjI4N2c?oc=5\" target=\"_blank\">김민석, 정청래 공개 직격에 \"이재명 정부 성공과 당의 단결이 대원칙\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.hidomin.com</font>",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EM2IyZFpZQmE4dDdyY0lPZlhjZndjYkxFM1RsNkFUWjYxcXBBbDFGTXQwWmV3SEhtYUs0Y2p2emtJTXpRSGt0WURsLVVDX1RtczYxa1pLcGJFb0h2cmpiazkyTzNJbjI4N2c?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 05:07:33 GMT",
+        "source": "www.hidomin.com",
+        "ageHours": 0.6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "3e12f6905a58790d18248e25e9599fe65f965b51e71e3fe2814d47a1e0a62181",
+        "targetId": "shin_jangsik",
+        "targetName": "신장식",
+        "targetTitle": "조국혁신당 원내대변인",
+        "title": "신장식 \"김민석, 우물쭈물 그만\"…임시국회 첫날 曺 탄핵안 의결 제안 - 데일리안",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTFAyNE1STkt6dUNBZmRMY0VFZ2V5aXFocUQyczlhdV9zb0FRSlpibnRMdTNZT25DZEszTTBMVnBwUDEtemtrRmZaenBYZ040bFhfZllQcEQ1VQ?oc=5\" target=\"_blank\">신장식 \"김민석, 우물쭈물 그만\"…임시국회 첫날 曺 탄핵안 의결 제안</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">데일리안</font>",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAyNE1STkt6dUNBZmRMY0VFZ2V5aXFocUQyczlhdV9zb0FRSlpibnRMdTNZT25DZEszTTBMVnBwUDEtemtrRmZaenBYZ040bFhfZllQcEQ1VQ?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 05:32:00 GMT",
+        "source": "데일리안",
+        "ageHours": 0.2
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "249ec5ee18ae97e502a4c0c06368a750ed497c37d0d8e5e0fcc94a5849b3ae33",
-    "title": "조국혁신당 “조국 7일 독도 방문 일정 연기…기상 악화” - 채널A",
+    "postId": "adac09f39d7b01bf4e55d7606a80748a085ba31e119b218a2b4fcbae445b6b76",
+    "title": "정청래 \"반분신 해소\"…김민석 \"원칙있게 정리\" - 연합뉴스TV",
     "bot": "jongsuk_pol_bot",
-    "runId": "47613446450",
-    "sentAt": "2026-12-06T05:31:25.516Z"
+    "runId": "47614241464",
+    "sentAt": "2026-12-06T05:41:26.361Z"
   }
 }
