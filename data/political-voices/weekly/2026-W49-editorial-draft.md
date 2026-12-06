@@ -16862,3 +16862,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 “당 단결이 대원칙”…정청래 비판에 결속 강조 - 한겨레
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 “당 단결이 대원칙”…정청래 비판에 결속 강조
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidEFVX3lxTE9GM0N0ZHB2UmpoVXFwNmdSdW1NSGt4TUp3Z0toZlJTU0d4blRhSmxyOG5DQWVyblk5cW5ZcF9tcjRHRkZ3VjdfYlFTc1ZMUUpkeXZYZnljTXpyNnJDbGM5d3ZPRlFaeUhaSEx2TUdJZUhwUFZf?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 깃발 든 정청래에...김민석 "당 내외 여러 의견, 단결이 대원칙" - 머니투데이
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 깃발 든 정청래에...김민석 "당 내외 여러 의견, 단결이 대원칙"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE1UMzA1ZzBZMS1CQlVTMTZmZHNBejhfN1p5VDVrQVU1MmpxQ04xUDdqbl9DMnpnSTJLU3NaY0Vfc19keU9UWmFpVzExbnpmVlVSMHZLUXoybHlXTjM3NFhJektpbno3ampFdXdadNIBckFVX3lxTE5PcWhDaGJVRGpUaHBGX29zVHFMcHgteXlSMHMtakZoS0hJUnVLTmRrbzZWMDZyTlF0SWpIMGZIWGVES1JxQ2JFOUlFNTFCS0N6RkhNMG5EMTdCbERfOFkzeE1iMEthdmZLMy1KZWo4VUZndw?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 김민석 “당 단결이 대원칙”…정청래 비판에 결속 강조 - 한겨레
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 “당 단결이 대원칙”…정청래 비판에 결속 강조
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidEFVX3lxTE9GM0N0ZHB2UmpoVXFwNmdSdW1NSGt4TUp3Z0toZlJTU0d4blRhSmxyOG5DQWVyblk5cW5ZcF9tcjRHRkZ3VjdfYlFTc1ZMUUpkeXZYZnljTXpyNnJDbGM5d3ZPRlFaeUhaSEx2TUdJZUhwUFZf?oc=5)
+
+---
+
