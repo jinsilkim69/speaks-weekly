@@ -16017,3 +16017,42 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조빠(조국 열성 지지자)들이 심히 두려워하는 한준호 장관 후보자 - 브레이크뉴스
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조빠(조국 열성 지지자)들이 심히 두려워하는 한준호 장관 후보자
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBrNGdkbG0wMzV3Rmt1MGZZSFFPS3NtN2VWb2p5QWNHQzZTdjlyQ1ZaTzRONmgtcVdUTUp0SFhhUTAzZw?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** US President Donald Trump was among those who shared the video, posting it to his more than 13 million followers on Truth Social - Facebook
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] US President Donald Trump was among those who shared the video, posting it to his more than 13 million followers on Truth Social
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQd0FmS2pveFdUX1pKcERMQXdjR2JHN2NlSG9yRVlXbTlaRGdzU0VjN2NZTHVqLWhFczVxMzJuOGJ6Vm1uNHowcF9HWE5lTE9HeUE3RlZVMjdHU01FYzhteEFTRk91TWs2Zlh1UXRZdWx6dm55NC01NTg5NjZCZHdaTnZCWHVCRHVTb2tRSlF2TzFhY3ZnQXlkVDVVZEVlYjhRQkUzZDRMVDhwTF9VWktUNTR0N29ENnNzck5TMmk5VTlxTE04Wk1JNjVqa2ROaEtHVUVZV2hUY2g4YVZRS0d0UQ?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 국민의힘, 이재명 대통령 발언·의사봉 대응에 “민심에 귀 닫았다” 비판 - 한국사회복지저널
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 국민의힘, 이재명 대통령 발언·의사봉 대응에 “민심에 귀 닫았다” 비판
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTFBhTzQ3U0dQRjJXTGtINHp5dWd2aDRtWlBfZEljVjU0U1FSSl9jbl9sVnJEWWx2UkZCS2RRZmlGcjJfRTFhVFh3YzhMcVk1MU5ZOXpRbU5RWVR6Q2p4bmlyaUZIdFlCZG9idXlj?oc=5)
+
+---
+
