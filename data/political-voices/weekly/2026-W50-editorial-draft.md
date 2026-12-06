@@ -209,3 +209,16 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** ‘We need a giant cut’: Trump steps up pressure on Federal Reserve over interest rates - The Times of India
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] ‘We need a giant cut’: Trump steps up pressure on Federal Reserve over interest rates
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMihwJBVV95cUxPXzZyUDJSa2tOeU9MbGhCeWE2dEdPVEZZb0Q1cXptZ0pKWGRSMHc1bjhLTzFFblNEVXJkNnl6T2RTcmxneFVXTzgxMk1zMnpMLVl4M0xsNU1ja09QaXNwc0lXR3RxZ2xFQVpOOTFJR3JkRjQweXhWQTB4OTZyanhwLWpBbnNJZW82TmNOZ1VxMzlyUnpEZzJSUjdtZmxaeUFyQWZTYzAtczY5dEZwakxQV1ZGX1M0a0gtY3ZrcWR0Ml90SXgtZmVOa21jS1UwMk92WHJTblE3THI5VUF1SXFPcUhnZmQ3bjctRjFCTmtFZDFvUlUxcU9EWDJxY0tDQUMxNG10ZE1lVdIBjAJBVV95cUxPaW8yT1BIQ0ZPTGR1c2o1dkJOM3RTMG03c0ZvaFRKcDVEaTA5ekVHSlZiTGJpdDQteElqQ2p4U0xEOXp4YnkzMnppSEFYc3A5bE4tOGJISTNmSGZ3dVBoVnNsR0tnZmcwX0I4T0lScDZpU0VSVmk3WGsxNnpfcGhDQXI3NVRUZXB3NlhLTndRX1cydjc4cURzNDNQd0pzUTItSWNrUHc3MDBCZm1kOVVhdlRtUzlWbU5XNzNOYXV3UU9vVVlZaEx3c2JIUHU1Z0dUR3lfUWhmX3h5eTd5eVNGSFRSZ1J0elJqTU1MQTE4YlVZbjF5SVVHUlBxSFAtdkxHOFJIZU5Ba2p4Wmp3?oc=5)
+
+---
+
