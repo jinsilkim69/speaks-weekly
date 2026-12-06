@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T23:01:14.530Z",
+  "lastCheckedAt": "2026-12-06T23:11:14.193Z",
   "seenPostIds": {
-    "aa13c15ad7dcc922ecd7d45a840506588bb0a61a518d3fbc32178bdf8fd79ade": {
-      "seenAt": "2026-12-04T03:31:16.640Z",
-      "title": "차기 대통령 선호도…한동훈 10% 오세훈 8% 조국 6% [한국갤럽] - 중앙일보",
-      "targetName": "조국"
-    },
     "3ac073e8d6bd9694fb294601190cbc9a68c30c5cda8741abb9252e27f45e7c4b": {
       "seenAt": "2026-12-04T03:31:17.294Z",
       "title": "홍준표 \"국힘 중진도 한동훈 패거리에 줄 서…망둥이들 전성시대\" - TV조선뉴스",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-06T23:01:15.572Z",
       "title": "President Trump unveiled a rendering of a reimagined Kennedy Center, replacing the venue’s modernist design with neoclassical columns reminiscent of his proposed White House ballroom. The rendering depicts ornate columns and what appear to be marbl - Facebook",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "001a40ec87fc73ed686fd2d85e8c724c4ff378a64779f2f970ee80b4bbbb0fef": {
+      "seenAt": "2026-12-06T23:11:15.427Z",
+      "title": "'So Cute': Trump Raves About AI Babies In Bizarre Social Media Dump - Yahoo",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "38608b51bbe47b88fa569b2dcc10ff5cbe8792ee0728a2a84220b51acf28dc64",
-    "title": "President Trump unveiled a rendering of a reimagined Kennedy Center, replacing the venue’s modernist design with neoclassical columns reminiscent of his proposed White House ballroom. The rendering depicts ornate columns and what appear to be marbl - Facebook",
+    "postId": "001a40ec87fc73ed686fd2d85e8c724c4ff378a64779f2f970ee80b4bbbb0fef",
+    "title": "'So Cute': Trump Raves About AI Babies In Bizarre Social Media Dump - Yahoo",
     "bot": "jongsuk_pol_bot",
-    "runId": "47713568532",
-    "sentAt": "2026-12-06T23:01:15.091Z"
+    "runId": "47714637305",
+    "sentAt": "2026-12-06T23:11:14.893Z"
   }
 }
