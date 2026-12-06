@@ -326,3 +326,16 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 장동혁측 “배신 DNA 단절” 한동훈 “복귀해 이길것” - 동아일보
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 장동혁측 “배신 DNA 단절” 한동훈 “복귀해 이길것”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTE9RdWstZmxtbUN2SWppZjJPYUZ3ell3SW5Nbjh6aVpVenJScFZFWllwempWdnFCRm9TdC1YUm9lcldmS3B5MWxodjlxblh2Tlg0cFBJNXhZSGpmZ3gybkw4MGh4VDlJRjFBZHB0Q3hOak8xS0cxU05R0gFmQVVfeXFMTWdpWUczZU9tYlRrcU51bjZRZjgtd2RHeWZ2SzZYcF9FN3E2QXpLSVQ1WGlOS3lzY1B4TUZjd0ZUV3BnRWR3a3NSU3VjV25OSjdHVUU5RlpaR2ZJUC00ZUFFeFAwQTBn?oc=5)
+
+---
+
