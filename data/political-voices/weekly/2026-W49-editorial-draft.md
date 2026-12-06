@@ -17486,3 +17486,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** [클로드 분석] 이재명 대통령의 '광인'관련 X 게시물 - 이론경제
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령의 '광인'관련 X 게시물
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTFBnRUw5M2c2OEdKMFRrOW92UnlDQXdjYjdycmVOR3pfNnN4czRRbDJzU1dmVF9nOS1iS2tYek80eTVKSlo1MW5fckQyQ1NvWTYxMVl6TEFyV3BwNFFUVjNiQ1hDNnBwZ3dOZEx4VQ?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈, 한준호 겨냥 "허언증·인종혐오 장관…임명하려면 해보라" - 뉴스1
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈, 한준호 겨냥 "허언증·인종혐오 장관…임명하려면 해보라"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE80SlN5S3JXQ0FFX05aTl93MVpEQ0dka1Ffa3ppN2dNdjFKSlhxTXZoS2plcEtLdlpadVYxVUVlVElnQm1HekM3NTVCdnNULVRtR3NhUXBIOEpNdw?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** “오죽하면 당원들이 사퇴집회?” 정청래, 김민석에 “어떻게 책임질지 연구하고 발표하라” - 주간경향
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] “오죽하면 당원들이 사퇴집회?” 정청래, 김민석에 “어떻게 책임질지 연구하고 발표하라”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE44SGJEWnR4VjF5RXYteElQQ09RWUdXdmZYN2x1RXFNd0trUUVBRFhEcHp2MG9pcmlHYjB1UzU5WkVSZWpQR2h2Wi1LdFYzdTJ4QXlrUFZ3MUs2N1VTNHc?oc=5)
+
+---
+
