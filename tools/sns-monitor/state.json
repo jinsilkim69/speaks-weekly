@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T06:31:15.667Z",
+  "lastCheckedAt": "2026-12-06T06:41:17.749Z",
   "seenPostIds": {
-    "52eb574e09d5de9cb0fc9e52580afd0b62df095388658af0c857661fa63d532b": {
-      "seenAt": "2026-12-03T12:51:16.132Z",
-      "title": "정청래, 김민석 저격…\"최민희 당원정지 2년이면 '반분신'은 20년\" - 뉴시스",
-      "targetName": "김민석"
-    },
-    "4bf18c5b175ef5588f159df8c75260b2835e271219864dc0dae19e18faa90418": {
-      "seenAt": "2026-12-03T12:51:16.814Z",
-      "title": "President Trump Pardons Boxing Legend Joe Louis - WGY",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "5887393fe7737c5309efd2d9b09e6318acef44dbdbe00d99460632ab375b0b62": {
-      "seenAt": "2026-12-03T13:01:24.167Z",
-      "title": "정청래, 김민석 겨냥 “최민희가 당원정지 2년이면 ‘반분신’은 20년” - 중앙일보",
-      "targetName": "김민석"
-    },
     "dfeeb335961556bbf01659d24562024ac5d330e638d379abda257ded4cebc11c": {
       "seenAt": "2026-12-03T13:11:16.649Z",
       "title": "[김종석의 왜]김민석 “이리로 오라”…정청래, 끝내 ‘거절’ - 채널A",
@@ -2515,31 +2500,62 @@
       "seenAt": "2026-12-06T06:31:18.596Z",
       "title": "정청래 \"조국혁신당과 합당 빠르면 빠를수록 좋아\" #shorts #오마이tv - 오마이TV - OhmyNews",
       "targetName": "조국"
+    },
+    "0ccf78ca23730ad9fa100cc264656797b72d107c994fe6f8ddc573c22430ca18": {
+      "seenAt": "2026-12-06T06:41:19.469Z",
+      "title": "'日 입국 거부' 조국, 기상 악화로 7일 독도 방문 연기 - 뉴스핌",
+      "targetName": "조국"
+    },
+    "8f10d28e0b69143e47b83a5857fc601d199eae7c836b2862ec0e1ed298f6ec6a": {
+      "seenAt": "2026-12-06T06:41:20.207Z",
+      "title": "‘鄭 직격에’ 김민석 “李 정부 성공 위해 원칙 있게 정리해 갈 것” - 이데일리",
+      "targetName": "김민석"
+    },
+    "7089606dbd980eeb1685ab8f63cf3f3385b694478422177150ae619eb3e034c5": {
+      "seenAt": "2026-12-06T06:41:20.968Z",
+      "title": "김민석 \"이재명 정부 성공·당 단결이 대원칙…당 현안도 원칙있게 정리\" - 뉴시스",
+      "targetName": "김민석"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "0ccf78ca23730ad9fa100cc264656797b72d107c994fe6f8ddc573c22430ca18",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "'日 입국 거부' 조국, 기상 악화로 7일 독도 방문 연기 - 뉴스핌",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkTWpLbXprLXB1aFY2STBHZl9Yc3RZcDdyVk1obEEwVDlDU2h1NzZxZ1JlSUFfdVZ3ekVtWlRfY0JHMGYyWXl5TzJoTnkxLU9BYmNxSDU2X2lDdzI1?oc=5\" target=\"_blank\">'日 입국 거부' 조국, 기상 악화로 7일 독도 방문 연기</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스핌</font>",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkTWpLbXprLXB1aFY2STBHZl9Yc3RZcDdyVk1obEEwVDlDU2h1NzZxZ1JlSUFfdVZ3ekVtWlRfY0JHMGYyWXl5TzJoTnkxLU9BYmNxSDU2X2lDdzI1?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 06:25:00 GMT",
-        "source": "뉴스핌",
-        "ageHours": 0.1
+        "id": "824fb5c72f0eff188102d2be8e669d414a3fed265b0578b023e2a1e8bc6555c2",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "정청래 '당 쇄신' 요구…김민석 \"李정부 성공·당의 단결이 대원칙\" - 매일일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Ec2xKeUFYaWE5SU9zeXozRXdQT0ZZLXNMSk5PazlNN3N3Nm8wbXdrTTJ3TGlRUGNOUHMxWGl6T3RCRXpDbF9JSHhmRUVIOHlzR3I3VTYwV2dHWkRKcVh1bUQ5Ujc?oc=5\" target=\"_blank\">정청래 '당 쇄신' 요구…김민석 \"李정부 성공·당의 단결이 대원칙\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Ec2xKeUFYaWE5SU9zeXozRXdQT0ZZLXNMSk5PazlNN3N3Nm8wbXdrTTJ3TGlRUGNOUHMxWGl6T3RCRXpDbF9JSHhmRUVIOHlzR3I3VTYwV2dHWkRKcVh1bUQ5Ujc?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 04:54:24 GMT",
+        "source": "매일일보",
+        "ageHours": 1.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "7040247cc640ca68a733b0436f34e79294004ee271c70b3a3d19efbad8eb5640",
+        "targetId": "shin_jangsik",
+        "targetName": "신장식",
+        "targetTitle": "조국혁신당 원내대변인",
+        "title": "신장식 “與, 개혁 우물쭈물 말라”…정기국회 끝날 曺 탄핵안 발의 제안 - 서울신문",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1wQWRidDYyS09vLU9laWV5UWU0dkgxcWNIU2pHZ2tWcm1ReE9YUDVaOFNOeWFiclMtNXh3MTRWbzlIUmtzRy1CYTRRQXVDdE8yOE9YM2VIZ1liTUJncjdHVEN1ZVlvblQ1RGs4d05zVXc?oc=5\" target=\"_blank\">신장식 “與, 개혁 우물쭈물 말라”…정기국회 끝날 曺 탄핵안 발의 제안</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">서울신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wQWRidDYyS09vLU9laWV5UWU0dkgxcWNIU2pHZ2tWcm1ReE9YUDVaOFNOeWFiclMtNXh3MTRWbzlIUmtzRy1CYTRRQXVDdE8yOE9YM2VIZ1liTUJncjdHVEN1ZVlvblQ1RGs4d05zVXc?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 06:26:54 GMT",
+        "source": "서울신문",
+        "ageHours": 0.2
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "a66d51399339524f79c88f2d34107189194ca79d7e2e8c5ee57668397d5bfb0a",
-    "title": "정청래 \"조국혁신당과 합당 빠르면 빠를수록 좋아\" #shorts #오마이tv - 오마이TV - OhmyNews",
+    "postId": "7089606dbd980eeb1685ab8f63cf3f3385b694478422177150ae619eb3e034c5",
+    "title": "김민석 \"이재명 정부 성공·당 단결이 대원칙…당 현안도 원칙있게 정리\" - 뉴시스",
     "bot": "jongsuk_pol_bot",
-    "runId": "47618298671",
-    "sentAt": "2026-12-06T06:31:18.218Z"
+    "runId": "47619122361",
+    "sentAt": "2026-12-06T06:41:20.568Z"
   }
 }

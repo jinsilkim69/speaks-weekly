@@ -17291,3 +17291,42 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** '日 입국 거부' 조국, 기상 악화로 7일 독도 방문 연기 - 뉴스핌
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '日 입국 거부' 조국, 기상 악화로 7일 독도 방문 연기
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkTWpLbXprLXB1aFY2STBHZl9Yc3RZcDdyVk1obEEwVDlDU2h1NzZxZ1JlSUFfdVZ3ekVtWlRfY0JHMGYyWXl5TzJoTnkxLU9BYmNxSDU2X2lDdzI1?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** ‘鄭 직격에’ 김민석 “李 정부 성공 위해 원칙 있게 정리해 갈 것” - 이데일리
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] ‘鄭 직격에’ 김민석 “李 정부 성공 위해 원칙 있게 정리해 갈 것”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ1BFdXpCSVhPbGVKb0lLbUlST3FoeWQ3ZGxNUXJ2WFc0eDlBXzhVOEV0Q25tWFE3Ym1DT05hWlMtbHdfdHk1VkZCT0I3NjZFcUNtdi1mWTZiVlY2aURqLUltWC1Hd012X3A2VGlCbms2WGk5cmtqYU5TNzV0bDNMYg?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 "이재명 정부 성공·당 단결이 대원칙…당 현안도 원칙있게 정리" - 뉴시스
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "이재명 정부 성공·당 단결이 대원칙…당 현안도 원칙있게 정리"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTFBfRUpDVjJYX2Q0WnJfRVlybkhWaTR6cGwwdzd3RnZZWUhLdThfbnRLTzBNRDJZZ1ZsM3hhUkpkR0lDd3V4YTlkQTBhZURZVXZZbUpubDY2cVhKSUpnQV9QQWNuTk9ib1doUWgxVk1remZ6dmpPYU1FN9IBeEFVX3lxTFBfRUpDVjJYX2Q0WnJfRVlybkhWaTR6cGwwdzd3RnZZWUhLdThfbnRLTzBNRDJZZ1ZsM3hhUkpkR0lDd3V4YTlkQTBhZURZVXZZbUpubDY2cVhKSUpnQV9QQWNuTk9ib1doUWgxVk1remZ6dmpPYU1FNw?oc=5)
+
+---
+
