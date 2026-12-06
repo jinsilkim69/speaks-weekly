@@ -16706,3 +16706,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래, ‘反김민석’ 깃발 들었다..."'위헌·범법위험' 정당 만든게 누군가" - 프리진경제
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, ‘反김민석’ 깃발 들었다..."'위헌·범법위험' 정당 만든게 누군가"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE5UTFpMZ2ZQd3FOaUZBQ1JibWgwc0N5SlkwZXdxZW5WR0REbzcxYlBBa29KUGNZNFQxNmE3NEZ2MUtLOURuYzZrY2ktTE5LOTVILVdDbGVmME1fWnZ1ZXBGNXg1TUtGYWVESHNmcA?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** [속보] 김민석 “당내외 여러 의견, 단결이 대원칙” - 중앙일보
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 “당내외 여러 의견, 단결이 대원칙”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tTFRKWlFyaTF4RGJrMGVVc2E2MXZmLV9sOFloNVVnWURQTXZiemhIcUV3TUUteGNsOGo1MWlaT1hDV0gwRUl0akhBSVQzQm9SUUh5SjdR?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** [전문] “하는 것도, 되는 것도 없다”…정청래, 당 쇄신 10대 과제 제시 - 시사저널
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] “하는 것도, 되는 것도 없다”…정청래, 당 쇄신 10대 과제 제시
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTFBTajh2T2paWDFXOUZEOEc1cWtzYUZWbWs3amxyaXhnZVFHWGI1WnZTb1VYMFNJYVVNWTZtYU42Y29mSDJ0dnlCajlzbWpQcjJ1U1ZVSGFla1dndG5KNUNoWUhST1luNHlJSDdaVEZRSdIBc0FVX3lxTE9KTFpUR0VxN010UjRfZ1Q3OE12WmJBS2dfRzFYWXY1N2pkOW0zWnpVMlhLNzU3TC02SHdPY1hXNVZ1UmNfeklRblBZUU1ESkxTLTFEbUlKbjVoWlJCWENUa0RONUR3VGdYRThTMXBDbkFWWDQ?oc=5)
+
+---
+

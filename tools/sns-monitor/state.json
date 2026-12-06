@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T04:01:12.222Z",
+  "lastCheckedAt": "2026-12-06T04:11:15.413Z",
   "seenPostIds": {
-    "5e24eb89bde6d2bc2f5f668e8e4b1089066f4159b54afb906be89cfc767bb924": {
-      "seenAt": "2026-12-03T09:51:29.411Z",
-      "title": "한동훈 \"조희대 탄핵 추진이야말로 내란\" - OhmyNews",
-      "targetName": "한동훈"
-    },
-    "4d62317a7d9f41fde9c2893248182021f189d0ccfb9bbc19e81d92a128021dc6": {
-      "seenAt": "2026-12-03T10:01:16.613Z",
-      "title": "[포토] '계엄 사과·현안 입장' 간담회장 입장하는 한동훈 의원 - 뉴데일리",
-      "targetName": "한동훈"
-    },
-    "e1d0ab2671223397cf01e6eee95a412a759db16908cc85fea791028556fd339d": {
-      "seenAt": "2026-12-03T10:01:17.260Z",
-      "title": "정청래 의원에게 자리 권하는 김민석 대표 - 연합뉴스",
-      "targetName": "정청래"
-    },
     "76b52c169f24493ea996af6c40dd06c54a46eb47319acce94231b03823008366": {
       "seenAt": "2026-12-03T10:01:17.949Z",
       "title": "한동훈·윤상현 릴레이 사과에도…장동혁, 귀 닫은 채 '내란 옹호' - 뉴스토마토",
@@ -2515,63 +2500,62 @@
       "seenAt": "2026-12-06T04:01:14.733Z",
       "title": "개혁 및 민생 8대 입법과제 연내처리 촉구하는 신장식-김선민 - 뉴스핌",
       "targetName": "신장식"
+    },
+    "3351db76cc5ac5be575a1a5f9ee0f41bcfff3107b788ff20dc58582ff22d5e52": {
+      "seenAt": "2026-12-06T04:11:16.638Z",
+      "title": "정청래, ‘反김민석’ 깃발 들었다...\"'위헌·범법위험' 정당 만든게 누군가\" - 프리진경제",
+      "targetName": "김민석"
+    },
+    "d3fb55dd18b512b488836d84b27a5317f264ae133dd4b16ba6877c9f501388ff": {
+      "seenAt": "2026-12-06T04:11:17.299Z",
+      "title": "[속보] 김민석 “당내외 여러 의견, 단결이 대원칙” - 중앙일보",
+      "targetName": "김민석"
+    },
+    "8392c368e5dcfc2f972633038cd00c49fc0be570781a6ac79d6c2f9b8b122b41": {
+      "seenAt": "2026-12-06T04:11:17.950Z",
+      "title": "[전문] “하는 것도, 되는 것도 없다”…정청래, 당 쇄신 10대 과제 제시 - 시사저널",
+      "targetName": "정청래"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "3351db76cc5ac5be575a1a5f9ee0f41bcfff3107b788ff20dc58582ff22d5e52",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "정청래, ‘反김민석’ 깃발 들었다...\"'위헌·범법위험' 정당 만든게 누군가\" - 프리진경제",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5UTFpMZ2ZQd3FOaUZBQ1JibWgwc0N5SlkwZXdxZW5WR0REbzcxYlBBa29KUGNZNFQxNmE3NEZ2MUtLOURuYzZrY2ktTE5LOTVILVdDbGVmME1fWnZ1ZXBGNXg1TUtGYWVESHNmcA?oc=5\" target=\"_blank\">정청래, ‘反김민석’ 깃발 들었다...\"'위헌·범법위험' 정당 만든게 누군가\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">프리진경제</font>",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UTFpMZ2ZQd3FOaUZBQ1JibWgwc0N5SlkwZXdxZW5WR0REbzcxYlBBa29KUGNZNFQxNmE3NEZ2MUtLOURuYzZrY2ktTE5LOTVILVdDbGVmME1fWnZ1ZXBGNXg1TUtGYWVESHNmcA?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 02:58:49 GMT",
-        "source": "프리진경제",
-        "ageHours": 0.9
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "d3fb55dd18b512b488836d84b27a5317f264ae133dd4b16ba6877c9f501388ff",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "[속보] 김민석 “당내외 여러 의견, 단결이 대원칙” - 중앙일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tTFRKWlFyaTF4RGJrMGVVc2E2MXZmLV9sOFloNVVnWURQTXZiemhIcUV3TUUteGNsOGo1MWlaT1hDV0gwRUl0akhBSVQzQm9SUUh5SjdR?oc=5\" target=\"_blank\">[속보] 김민석 “당내외 여러 의견, 단결이 대원칙”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중앙일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tTFRKWlFyaTF4RGJrMGVVc2E2MXZmLV9sOFloNVVnWURQTXZiemhIcUV3TUUteGNsOGo1MWlaT1hDV0gwRUl0akhBSVQzQm9SUUh5SjdR?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 03:51:01 GMT",
-        "source": "중앙일보",
-        "ageHours": 0.1
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "8392c368e5dcfc2f972633038cd00c49fc0be570781a6ac79d6c2f9b8b122b41",
+        "id": "d990c4f37c0766086eaef06befd74025cf7c43b9a7c98b8539cdf5de1c3e5bd4",
         "targetId": "jung_cheongrae",
         "targetName": "정청래",
         "targetTitle": "국회 법제사법위원장",
-        "title": "[전문] “하는 것도, 되는 것도 없다”…정청래, 당 쇄신 10대 과제 제시 - 시사저널",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFBTajh2T2paWDFXOUZEOEc1cWtzYUZWbWs3amxyaXhnZVFHWGI1WnZTb1VYMFNJYVVNWTZtYU42Y29mSDJ0dnlCajlzbWpQcjJ1U1ZVSGFla1dndG5KNUNoWUhST1luNHlJSDdaVEZRSdIBc0FVX3lxTE9KTFpUR0VxN010UjRfZ1Q3OE12WmJBS2dfRzFYWXY1N2pkOW0zWnpVMlhLNzU3TC02SHdPY1hXNVZ1UmNfeklRblBZUU1ESkxTLTFEbUlKbjVoWlJCWENUa0RONUR3VGdYRThTMXBDbkFWWDQ?oc=5\" target=\"_blank\">[전문] “하는 것도, 되는 것도 없다”…정청래, 당 쇄신 10대 과제 제시</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">시사저널</font>",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTajh2T2paWDFXOUZEOEc1cWtzYUZWbWs3amxyaXhnZVFHWGI1WnZTb1VYMFNJYVVNWTZtYU42Y29mSDJ0dnlCajlzbWpQcjJ1U1ZVSGFla1dndG5KNUNoWUhST1luNHlJSDdaVEZRSdIBc0FVX3lxTE9KTFpUR0VxN010UjRfZ1Q3OE12WmJBS2dfRzFYWXY1N2pkOW0zWnpVMlhLNzU3TC02SHdPY1hXNVZ1UmNfeklRblBZUU1ESkxTLTFEbUlKbjVoWlJCWENUa0RONUR3VGdYRThTMXBDbkFWWDQ?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 02:51:38 GMT",
+        "title": "당대표 퇴진 집회 두둔한 정청래의 ‘민주당 쇄신’은 무엇이 다를까 - 주간경향",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE44SGJEWnR4VjF5RXYteElQQ09RWUdXdmZYN2x1RXFNd0trUUVBRFhEcHp2MG9pcmlHYjB1UzU5WkVSZWpQR2h2Wi1LdFYzdTJ4QXlrUFZ3MUs2N1VTNHc?oc=5\" target=\"_blank\">당대표 퇴진 집회 두둔한 정청래의 ‘민주당 쇄신’은 무엇이 다를까</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">주간경향</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44SGJEWnR4VjF5RXYteElQQ09RWUdXdmZYN2x1RXFNd0trUUVBRFhEcHp2MG9pcmlHYjB1UzU5WkVSZWpQR2h2Wi1LdFYzdTJ4QXlrUFZ3MUs2N1VTNHc?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 04:02:00 GMT",
+        "source": "주간경향",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "062500c04aae672a9c500c71c49a716fe1c64ee106a5e93f63804c54b4a7148e",
+        "targetId": "lee_junseok",
+        "targetName": "이준석",
+        "targetTitle": "개혁신당 의원",
+        "title": "이준석 “인종혐오 행안부 장관 안 돼…李 대통령이 정리해야” - 시사저널",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFBHczc3ZGFoMVZRTU9EcnZmM0RRQlEtWXM1V3BBOFRvSy1pRS1PYUdiLTBRYVFXdFZlQ1pKem54QmdOMlh2QWpRYnF0Qm5ZNk5rNzMwQmtGVlBHZENmbzRGLUQ2akJTT1I0dmRPNzJtc9IBc0FVX3lxTE5DYVB3Rno1WjByV0FBTGtlQWJPU0xJcXlMT05fRHd3QTBoM3hPeEx3WlpUdHBCUHdUemxCZ3VaRTdjM1FMcEd3N3lNN181anQzWFFDY3JtLXRNU211N2paMFQwdHBNQzNxYXlOcnZkaG05S0E?oc=5\" target=\"_blank\">이준석 “인종혐오 행안부 장관 안 돼…李 대통령이 정리해야”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">시사저널</font>",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHczc3ZGFoMVZRTU9EcnZmM0RRQlEtWXM1V3BBOFRvSy1pRS1PYUdiLTBRYVFXdFZlQ1pKem54QmdOMlh2QWpRYnF0Qm5ZNk5rNzMwQmtGVlBHZENmbzRGLUQ2akJTT1I0dmRPNzJtc9IBc0FVX3lxTE5DYVB3Rno1WjByV0FBTGtlQWJPU0xJcXlMT05fRHd3QTBoM3hPeEx3WlpUdHBCUHdUemxCZ3VaRTdjM1FMcEd3N3lNN181anQzWFFDY3JtLXRNU211N2paMFQwdHBNQzNxYXlOcnZkaG05S0E?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 04:04:32 GMT",
         "source": "시사저널",
-        "ageHours": 1.2
+        "ageHours": 0.1
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "3c2698bae23b898fdc969fa3dc174a29f0b80b9763c9fb94f86cea3f9fdb6b4f",
-    "title": "개혁 및 민생 8대 입법과제 연내처리 촉구하는 신장식-김선민 - 뉴스핌",
+    "postId": "8392c368e5dcfc2f972633038cd00c49fc0be570781a6ac79d6c2f9b8b122b41",
+    "title": "[전문] “하는 것도, 되는 것도 없다”…정청래, 당 쇄신 10대 과제 제시 - 시사저널",
     "bot": "jongsuk_pol_bot",
-    "runId": "47606088222",
-    "sentAt": "2026-12-06T04:01:14.379Z"
+    "runId": "47606926375",
+    "sentAt": "2026-12-06T04:11:17.609Z"
   }
 }
