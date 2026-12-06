@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T09:11:20.003Z",
+  "lastCheckedAt": "2026-12-06T09:21:15.612Z",
   "seenPostIds": {
-    "73534699e9dc9e9d082b5f70de0b257987ae78b58e296ac3f9981ace51ddb1a9": {
-      "seenAt": "2026-12-03T15:31:26.040Z",
-      "title": "“2년만 ‘내란 격퇴 연합’ 흩어져…민주당 중심 안돼” 조국의 말 - 문화일보",
-      "targetName": "조국"
-    },
-    "3b52a30a0dbc1d1437da73c11ab468d54b0bd75ea193e0ab1ac6cdbcaaf90b76": {
-      "seenAt": "2026-12-03T15:41:23.638Z",
-      "title": "Major crypto political donors lend Trump Media $450 million to help repay debt - CNBC",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "f8969371288faf476fbb06e404599b90c7aff927ec4ebafda098ac0747c2d3a7": {
-      "seenAt": "2026-12-03T15:41:24.406Z",
-      "title": "Trump denies planning to sack ‘Bad Ass’ defence chief Hegseth - South China Morning Post",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "1423beaca26205c2082d5fb5888afc567ad5b6ffc699e4f8ad5e2690f8f6be58": {
       "seenAt": "2026-12-03T15:51:25.165Z",
       "title": "Trump denies planning to fire ‘smart’ and ‘tough’ defence secretary Hegseth - Al Jazeera",
@@ -2515,14 +2500,19 @@
       "seenAt": "2026-12-06T09:11:23.288Z",
       "title": "추미애 경기지사 아들 결혼…정청래·조국 등 참석 - 연합뉴스TV",
       "targetName": "조국"
+    },
+    "ee5b0b5de2cb96ad158736fa66e4db0d9774f1c98418c4cf79bbcab14c3dfca6": {
+      "seenAt": "2026-12-06T09:21:16.872Z",
+      "title": "김민석, 정청래 회견 직후 “이재명 정부 성공, 당 단결” - 미디어오늘",
+      "targetName": "김민석"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "5c47fa4f1a75c09bdfd177f562bca77b6437f61b0f6f575622a739e0cfefca2c",
-    "title": "추미애 경기지사 아들 결혼…정청래·조국 등 참석 - 연합뉴스TV",
+    "postId": "ee5b0b5de2cb96ad158736fa66e4db0d9774f1c98418c4cf79bbcab14c3dfca6",
+    "title": "김민석, 정청래 회견 직후 “이재명 정부 성공, 당 단결” - 미디어오늘",
     "bot": "jongsuk_pol_bot",
-    "runId": "47631735227",
-    "sentAt": "2026-12-06T09:11:22.861Z"
+    "runId": "47632632914",
+    "sentAt": "2026-12-06T09:21:16.341Z"
   }
 }

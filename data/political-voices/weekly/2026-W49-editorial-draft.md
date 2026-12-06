@@ -17785,3 +17785,16 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석, 정청래 회견 직후 “이재명 정부 성공, 당 단결” - 미디어오늘
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석, 정청래 회견 직후 “이재명 정부 성공, 당 단결”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMicEFVX3lxTFB2Q2lDMWp5MTJfczdsRFJERVBKcGNCR0hmMDRJWmlEZ2NFM0xoREQtVExBS0dYYzA5ckZSSWxGTHBxWW83Rk1LQ1g3UDZwZGhPNUZqdFg4SEdXbEpiMDkzd2lvVFNocXdBUzdzdHZ2X1o?oc=5)
+
+---
+
