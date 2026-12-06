@@ -16784,3 +16784,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 "당대표 1인 중심 정당이 아닌 당원주권정당으로" - 굿모닝충청
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 "당대표 1인 중심 정당이 아닌 당원주권정당으로"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMickFVX3lxTE9kbkV2S1JBcXpCZWp5SW5RUkozN0FYendvXzg1V2p1NTlZZWRUTDFjNDRSVG93UjEtWE9Edy14UkNBLUdNVDNkblI5cGJ1blpaUzVNcGtPQlA3WHZFTUJ5RWhpeFN6SlNyYlVzcjNoZHB0UQ?oc=5)
+
+---
+
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** 신장식, 與에 "10일 曺탄핵안 의결하자…개혁·민생 입법도 연내 처리" - 뉴시스
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 신장식, 與에 "10일 曺탄핵안 의결하자…개혁·민생 입법도 연내 처리"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1iXy1Ka2FtWGJqU2JfSlRMaTB4MmY1V2g5WWZJWThCY3JoaHA1SndZMnBwUlc5SHcyNy1mYkFhUEFMdHdxU1ZvUmVER2lpYkhlZVNQak5WS0NCRVV5UmR0Rk93?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 "이재명 정부 성공·당 단결이 대원칙…당 현안도 원칙있게 정리" - 뉴시스
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "이재명 정부 성공·당 단결이 대원칙…당 현안도 원칙있게 정리"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Yd2x3VlJRSDVGWlhXVllIY3REZWtoM0NISUJWNjZTemNCa2prWkRBSk4tRk5ZTVBLZUJwTkhYWTlTOTZxR2haQUVHZHdvaEpIWGlqUzRpRm9lTTFRLTViX9IBeEFVX3lxTFBfRUpDVjJYX2Q0WnJfRVlybkhWaTR6cGwwdzd3RnZZWUhLdThfbnRLTzBNRDJZZ1ZsM3hhUkpkR0lDd3V4YTlkQTBhZURZVXZZbUpubDY2cVhKSUpnQV9QQWNuTk9ib1doUWgxVk1remZ6dmpPYU1FNw?oc=5)
+
+---
+

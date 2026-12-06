@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T04:21:13.154Z",
+  "lastCheckedAt": "2026-12-06T04:31:13.807Z",
   "seenPostIds": {
-    "2c583968697647f380a06b78c58ff7e064f002564897951036ecacd69f5874b4": {
-      "seenAt": "2026-12-03T10:11:18.068Z",
-      "title": "김민석 \"이리로 오세요\"·정청래 \"뒤가 잘 보여\"…어색한 기류 - 연합뉴스TV",
-      "targetName": "김민석"
-    },
-    "0612af7f5b8aacd74d89488ebc451a196df237315dae556d3af6e0f1db8d1441": {
-      "seenAt": "2026-12-03T10:21:17.827Z",
-      "title": "김민석 “이리 오라” 제안에도 정청래는 뒷뒷줄 앉았다 - 중앙일보",
-      "targetName": "정청래"
-    },
-    "b77c991409b925521397b7dcd85c44854edf6e3ad0dddd51f1ffdd877ef6a764": {
-      "seenAt": "2026-12-03T10:21:18.641Z",
-      "title": "정청래, ‘최민희의 강 건너라’는 송영길에 “거 참 말 많네” - 매일경제",
-      "targetName": "정청래"
-    },
     "063f4fd40c0ed65ba4379867e7a95299577d8f4f14435cbe28fdece0b375e38b": {
       "seenAt": "2026-12-03T10:21:19.468Z",
       "title": "송영길 “최민희의 강 건너야”…정청래 “입 싸고 말 많다, 쯧쯧” - 시사저널",
@@ -2515,47 +2500,46 @@
       "seenAt": "2026-12-06T04:21:15.832Z",
       "title": "[속보]정청래 “반분신 먹구름 해소해야” 김민석 “당내 현안, 원칙대로” - 문화일보",
       "targetName": "김민석"
+    },
+    "d56050e17731c98b9b145e306fd59168f532783bdd38829a553a7046999cb2c7": {
+      "seenAt": "2026-12-06T04:31:15.036Z",
+      "title": "정청래 \"당대표 1인 중심 정당이 아닌 당원주권정당으로\" - 굿모닝충청",
+      "targetName": "정청래"
+    },
+    "f32b65309bf0433b156fd5ad0cbb332f8064bb95a5e9bb9a0e172634ef583bc2": {
+      "seenAt": "2026-12-06T04:31:15.663Z",
+      "title": "신장식, 與에 \"10일 曺탄핵안 의결하자…개혁·민생 입법도 연내 처리\" - 뉴시스",
+      "targetName": "신장식"
+    },
+    "c96737f5cf55e1f5e15cb85ffb7675f693ba47fe4311a9ddbcffc6e85706c9d9": {
+      "seenAt": "2026-12-06T04:31:16.271Z",
+      "title": "김민석 \"이재명 정부 성공·당 단결이 대원칙…당 현안도 원칙있게 정리\" - 뉴시스",
+      "targetName": "김민석"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "d56050e17731c98b9b145e306fd59168f532783bdd38829a553a7046999cb2c7",
+        "id": "7302e8218d378f2c75ebf1d28f4944c3e3e35e3a809e0ee3c4d3c7a4de5957c7",
         "targetId": "jung_cheongrae",
         "targetName": "정청래",
         "targetTitle": "국회 법제사법위원장",
-        "title": "정청래 \"당대표 1인 중심 정당이 아닌 당원주권정당으로\" - 굿모닝충청",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE9kbkV2S1JBcXpCZWp5SW5RUkozN0FYendvXzg1V2p1NTlZZWRUTDFjNDRSVG93UjEtWE9Edy14UkNBLUdNVDNkblI5cGJ1blpaUzVNcGtPQlA3WHZFTUJ5RWhpeFN6SlNyYlVzcjNoZHB0UQ?oc=5\" target=\"_blank\">정청래 \"당대표 1인 중심 정당이 아닌 당원주권정당으로\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">굿모닝충청</font>",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9kbkV2S1JBcXpCZWp5SW5RUkozN0FYendvXzg1V2p1NTlZZWRUTDFjNDRSVG93UjEtWE9Edy14UkNBLUdNVDNkblI5cGJ1blpaUzVNcGtPQlA3WHZFTUJ5RWhpeFN6SlNyYlVzcjNoZHB0UQ?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 04:11:29 GMT",
-        "source": "굿모닝충청",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "f32b65309bf0433b156fd5ad0cbb332f8064bb95a5e9bb9a0e172634ef583bc2",
-        "targetId": "shin_jangsik",
-        "targetName": "신장식",
-        "targetTitle": "조국혁신당 원내대변인",
-        "title": "신장식, 與에 \"10일 曺탄핵안 의결하자…개혁·민생 입법도 연내 처리\" - 뉴시스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1iXy1Ka2FtWGJqU2JfSlRMaTB4MmY1V2g5WWZJWThCY3JoaHA1SndZMnBwUlc5SHcyNy1mYkFhUEFMdHdxU1ZvUmVER2lpYkhlZVNQak5WS0NCRVV5UmR0Rk93?oc=5\" target=\"_blank\">신장식, 與에 \"10일 曺탄핵안 의결하자…개혁·민생 입법도 연내 처리\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴시스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1iXy1Ka2FtWGJqU2JfSlRMaTB4MmY1V2g5WWZJWThCY3JoaHA1SndZMnBwUlc5SHcyNy1mYkFhUEFMdHdxU1ZvUmVER2lpYkhlZVNQak5WS0NCRVV5UmR0Rk93?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 03:50:55 GMT",
-        "source": "뉴시스",
-        "ageHours": 0.5
+        "title": "[속보]정청래 “반분신 먹구름 해소해야” 김민석 “당내 현안, 원칙대로” - 문화일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGQ1A4dkNNbWlEaXl0a0x5dHJEZzNYaE9QN3lseFhOQW5aQl9ueWkwM3R3VHo2a0QzYUdDSGVSRU5pNmc0QXNjNFdIZk5hWHA1?oc=5\" target=\"_blank\">[속보]정청래 “반분신 먹구름 해소해야” 김민석 “당내 현안, 원칙대로”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">문화일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGQ1A4dkNNbWlEaXl0a0x5dHJEZzNYaE9QN3lseFhOQW5aQl9ueWkwM3R3VHo2a0QzYUdDSGVSRU5pNmc0QXNjNFdIZk5hWHA1?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 04:10:05 GMT",
+        "source": "문화일보",
+        "ageHours": 0.4
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "8ed16c1de90b86f6c3d42f76ae504b5324b011ec6d9cbb94ffa30ebcc8773926",
-    "title": "[속보]정청래 “반분신 먹구름 해소해야” 김민석 “당내 현안, 원칙대로” - 문화일보",
+    "postId": "c96737f5cf55e1f5e15cb85ffb7675f693ba47fe4311a9ddbcffc6e85706c9d9",
+    "title": "김민석 \"이재명 정부 성공·당 단결이 대원칙…당 현안도 원칙있게 정리\" - 뉴시스",
     "bot": "jongsuk_pol_bot",
-    "runId": "47607770756",
-    "sentAt": "2026-12-06T04:21:15.497Z"
+    "runId": "47608592946",
+    "sentAt": "2026-12-06T04:31:15.964Z"
   }
 }
