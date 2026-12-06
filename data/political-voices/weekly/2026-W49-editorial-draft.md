@@ -17018,3 +17018,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** [속보]김민석, 정청래 '반기'에 "李정부 성공·당 단결이 대원칙"...직접 반박 자제 - KBC광주방송
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석, 정청래 '반기'에 "李정부 성공·당 단결이 대원칙"...직접 반박 자제
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nbXEtTkhCUjdiX1BVZVpJYWVkZExsTjI3TFhUZWFINEhlNkhHR3dNYTlHZ0YtdVhKemkwT1F3UFdVbGtLek4wRDVubVp2SFZITFdYTXN2NDUwZlVwZERVdw?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래 "무책임·무능·무기력"…'김민석 체제'에 반기 - 프레시안
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 "무책임·무능·무기력"…'김민석 체제'에 반기
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE5Db2dQMzFnZXYxWFhZdGF3dTJIYnpoSWdOSUZyNmtMd3ljMzIweEE5Q3F0cjM3UklQb1hteTI1eVR0TnJmc1g0eXpjRS1oYUtIODhyUTFZMHFfWURvb2hYaEhyX1ZWR2daUU5Z?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당 “조국 7일 독도 방문 일정 연기…기상 악화” - 채널A
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당 “조국 7일 독도 방문 일정 연기…기상 악화”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NdjFEUXpzazNxVUNXb0I0NkM3Z2xBR2p2UGZBRDM1dVdPOTFvV0dvVnlYdzJ5YkJEbURMNHloRXlNRGU0LVBfS2pKRmw4aElORHlqckhFb21lNnVTY1HSAWNBVV95cUxPYXZvVlF0YVZHNWdzS3J5bFpqZkx0cWFjdTNvdmVtSzN5anBkTlgwR3VNcTF0eEUyU3hDeTFzUGN1VXJlY2FEamRkSGxxaklnVXJra1VHdXpZTU50U2hSYTljaEU?oc=5)
+
+---
+
