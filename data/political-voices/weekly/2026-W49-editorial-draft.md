@@ -16134,3 +16134,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래, 6일 국회 기자회견…김민석 대표 체제 평가 주목 - 국제뉴스
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 6일 국회 기자회견…김민석 대표 체제 평가 주목
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE0yeEVKaFZWMTF0d0kyREJiblM3NFlzZDZ2WkRGNUc4NUQ1bE5HWkYzdzNNM3Y1RGhwTF9WVEktallzVnJlaHBzY05FTU04cllKQjR2TFpXRm9FY0Rvbmkyd1dOd21vbmxRWnBPa1Jn?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래, 오늘 국회서 기자회견…反김민석 공세 본격화하나 - 국제신문
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 오늘 국회서 기자회견…反김민석 공세 본격화하나
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVzdlVVpOVFhiMERCWU5DVmVKbk1kb3V4VzZ4akxmWjNNQzJCMWFNREQyQ1pWNTN5T3IweXhwVXNwekZBajF4S0FXMlJxX19ISEFBV0tmSlg1UjFnSjZiM3czaFdIU2RXVjg0dzJWMnotUWd0akZlbWlrZ0o0SGs4YmtNU0VoQVdBNktZY21n?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** [속보] 정청래 “與, 당대표 1인 중심정당 안돼…반분신 먹구름 해소해야” - 중앙일보
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 “與, 당대표 1인 중심정당 안돼…반분신 먹구름 해소해야”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmOFRFQVBxNzUzRjM3RzJ2dFJKUEszWnNndGNhclBsT2kwVHNKdHg1dzFfTVB5NnVQWTMyUlBaNENqcmR6Y3FOaFVrWlFhYktkdkxDWkJB?oc=5)
+
+---
+

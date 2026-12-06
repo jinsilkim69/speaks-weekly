@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T01:41:14.798Z",
+  "lastCheckedAt": "2026-12-06T01:51:17.458Z",
   "seenPostIds": {
-    "4f4eef1bcabd919627a1428e8f5d465ae364b82d37b996164c59f9d4e8a56445": {
-      "seenAt": "2026-12-03T07:31:27.329Z",
-      "title": "민주당, 12·3 비상계엄 2주년 맞아 다큐 '서울의 밤' 단체 관람… 정청래 향해 \"이리 오세요\" 자리 권하는 김민석 - OhmyNews",
-      "targetName": "김민석"
-    },
-    "f418496e9e61da34edb3da0502ae37202aa88b897774ba94a68e724870aca6b3": {
-      "seenAt": "2026-12-03T07:31:28.116Z",
-      "title": "‘서울의 밤’ 관람 김민석 “이리 오세요”…정청래는 뒷뒷줄 갔다 - 중앙일보",
-      "targetName": "정청래"
-    },
     "7abafff67947327cd447b6b52ca2c5b7c99a3c625d548fb5e8b08e81dcd90b8b": {
       "seenAt": "2026-12-03T07:31:28.922Z",
       "title": "정청래, '최민희의 강 건너라'는 송영길에 \"입도 싸고 다언이 병\" - 뉴시스",
@@ -2510,14 +2500,46 @@
       "seenAt": "2026-12-06T01:41:16.600Z",
       "title": "정청래, 오늘 국회서 기자회견…反김민석 공세 본격화하나 - 국제신문",
       "targetName": "정청래"
+    },
+    "729490ac44c1f6b0f0adf798b11c72bc4f2b6da7f8747c7fecdec5279c6d1cb4": {
+      "seenAt": "2026-12-06T01:51:18.900Z",
+      "title": "정청래, 6일 국회 기자회견…김민석 대표 체제 평가 주목 - 국제뉴스",
+      "targetName": "김민석"
+    },
+    "0c011209c468a8bec91a702d06ce0aba492f67c83a828e11402710afbfa55e72": {
+      "seenAt": "2026-12-06T01:51:19.554Z",
+      "title": "정청래, 오늘 국회서 기자회견…反김민석 공세 본격화하나 - 국제신문",
+      "targetName": "김민석"
+    },
+    "fa603cbc34f2d707a924ba9490350122d041e28c935b06fd01a7d6df5f6259e0": {
+      "seenAt": "2026-12-06T01:51:20.358Z",
+      "title": "[속보] 정청래 “與, 당대표 1인 중심정당 안돼…반분신 먹구름 해소해야” - 중앙일보",
+      "targetName": "정청래"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "6c6303aa23dd5ac821f32049e2dac975c0040d3b234e2c03da0fec123a395525",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "[속보] 정청래 \"與, 당대표 1인 중심정당 안돼…반분신 먹구름 해소해야\" - 한국경제",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IMi16ZWNSbkVKVmRoSnAzZjIzTjFhRVF5SkFuSU5GNjBpci1qQVIxSS1HY2NSYVBOTFVON2dWRndLd29DMERibDAyODhFQ2lGbi1uR1czd3otUQ?oc=5\" target=\"_blank\">[속보] 정청래 \"與, 당대표 1인 중심정당 안돼…반분신 먹구름 해소해야\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한국경제</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IMi16ZWNSbkVKVmRoSnAzZjIzTjFhRVF5SkFuSU5GNjBpci1qQVIxSS1HY2NSYVBOTFVON2dWRndLd29DMERibDAyODhFQ2lGbi1uR1czd3otUQ?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 01:47:56 GMT",
+        "source": "한국경제",
+        "ageHours": 0.1
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "dddcb32bba08db8feb67b589ddd50f77a61ae1d3bc0d0f24a80974e8763b2611",
-    "title": "정청래, 오늘 국회서 기자회견…反김민석 공세 본격화하나 - 국제신문",
+    "postId": "fa603cbc34f2d707a924ba9490350122d041e28c935b06fd01a7d6df5f6259e0",
+    "title": "[속보] 정청래 “與, 당대표 1인 중심정당 안돼…반분신 먹구름 해소해야” - 중앙일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47594330274",
-    "sentAt": "2026-12-06T01:41:16.269Z"
+    "runId": "47595179323",
+    "sentAt": "2026-12-06T01:51:20.026Z"
   }
 }
