@@ -443,3 +443,16 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** President Trump unveiled a rendering of a reimagined Kennedy Center, replacing the venue’s modernist design with neoclassical columns reminiscent of his proposed White House ballroom. The rendering depicts ornate columns and what appear to be marbl - Facebook
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] President Trump unveiled a rendering of a reimagined Kennedy Center, replacing the venue’s modernist design with neoclassical columns reminiscent of his proposed White House ballroom. The rendering depicts ornate columns and what appear to be marbl
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUVNQa2xFSExoUEVxX3gtd21uOFViN3lyZ3hwZ3hNbzJlZWkxb3AwVUhIS3JaVkM2RFZScm5rZmMtTWR3QXhKeExZVWxoMS1Tck9OM2xvTGkxTkFpMzBGcmNMaS1vZlFtYnVieXJKYVNNZTlFeGdaVmtWWXRxQzZfVkN0NnJHS1V6X0VUZW1JM0lfY1V5STY0YVl6YmJMVFRHbXlObXFzYkhsdWw2TnhGRWtGUEc3ZVFVaFJfY25KSER4V0c0d1pNY2dKYVkycVJwSkdjRnJTakNtWkla?oc=5)
+
+---
+

@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T22:51:17.639Z",
+  "lastCheckedAt": "2026-12-06T23:01:14.530Z",
   "seenPostIds": {
-    "8c182c8c1a1c8da090afb5a037a91639694f8205f0744059d0b51017f4b623ce": {
-      "seenAt": "2026-12-04T03:21:18.550Z",
-      "title": "Trump blasts decision to remove John Wayne's name from Orange County airport - ABC7 New York",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "3f55329cfab153accf162b03f5ceb39363ae873d4be884788b1e2dcaf4b2491c": {
-      "seenAt": "2026-12-04T03:21:19.225Z",
-      "title": "한동훈, ‘윤석열 사과문 대필’ 주장에 “명백한 허위…사법 대응” - 키즈맘",
-      "targetName": "한동훈"
-    },
-    "7f8c758574ec1313609c6be0d24cbe0299da0d7c84a8ce89ff125ed0fa0131f6": {
-      "seenAt": "2026-12-04T03:31:16.015Z",
-      "title": "정청래 \"최민희가 2년 징계면 김민석은 20년\"…공세 재차 고삐 - 연합뉴스",
-      "targetName": "정청래"
-    },
     "aa13c15ad7dcc922ecd7d45a840506588bb0a61a518d3fbc32178bdf8fd79ade": {
       "seenAt": "2026-12-04T03:31:16.640Z",
       "title": "차기 대통령 선호도…한동훈 10% 오세훈 8% 조국 6% [한국갤럽] - 중앙일보",
@@ -2515,14 +2500,19 @@
       "seenAt": "2026-12-06T22:51:20.446Z",
       "title": "정청래 회견 날…조국 \"내란격퇴 연합 와해 중, 새로운 연합 만들어야\" - 뉴스1",
       "targetName": "조국"
+    },
+    "38608b51bbe47b88fa569b2dcc10ff5cbe8792ee0728a2a84220b51acf28dc64": {
+      "seenAt": "2026-12-06T23:01:15.572Z",
+      "title": "President Trump unveiled a rendering of a reimagined Kennedy Center, replacing the venue’s modernist design with neoclassical columns reminiscent of his proposed White House ballroom. The rendering depicts ornate columns and what appear to be marbl - Facebook",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "0857abf3ee8a04f48758522973c787f5c563bc55c6bdc973f0a5c87032952378",
-    "title": "정청래 회견 날…조국 \"내란격퇴 연합 와해 중, 새로운 연합 만들어야\" - 뉴스1",
+    "postId": "38608b51bbe47b88fa569b2dcc10ff5cbe8792ee0728a2a84220b51acf28dc64",
+    "title": "President Trump unveiled a rendering of a reimagined Kennedy Center, replacing the venue’s modernist design with neoclassical columns reminiscent of his proposed White House ballroom. The rendering depicts ornate columns and what appear to be marbl - Facebook",
     "bot": "jongsuk_pol_bot",
-    "runId": "47712580213",
-    "sentAt": "2026-12-06T22:51:20.073Z"
+    "runId": "47713568532",
+    "sentAt": "2026-12-06T23:01:15.091Z"
   }
 }
