@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T06:51:13.676Z",
+  "lastCheckedAt": "2026-12-06T07:01:17.093Z",
   "seenPostIds": {
-    "cee36b5b1035418c2ff3e05b35f8783e2719c9d6c214dc2abb763e9623c254f3": {
-      "seenAt": "2026-12-03T13:21:16.826Z",
-      "title": "Trump blasts decision to remove John Wayne's name from Orange County airport - ABC7 Los Angeles",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "46dfc729e075e5d42c784664a69c5650c2357c404e34a493d4e3cc789daa50bf": {
-      "seenAt": "2026-12-03T13:21:17.584Z",
-      "title": "President Trump Pardons Boxing Legend Joe Louis - WIOD",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "4dc8b34cfc9eafa3b422f6def8a43fccb0950ec405260d2ad2280fb1f59b16de": {
-      "seenAt": "2026-12-03T13:31:28.394Z",
-      "title": "김민석 옆자리 거절한 정청래…당내선 “미래 논할 시간에 정쟁” - 한겨레",
-      "targetName": "김민석"
-    },
     "0fa7ea5d63dc591b065ccdc3fcd2c59324e7027dd8df8181c0378042ffe60a7d": {
       "seenAt": "2026-12-03T13:31:29.066Z",
       "title": "정청래, 김민석 저격…\"최민희 당원정지 2년이면 '반분신'은 20년\" - 뉴시스",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-06T06:51:16.469Z",
       "title": "李와 만찬 하루 전 “무능·무기력·무책임”…김민석 또 때린 정청래 - 중앙일보",
       "targetName": "김민석"
+    },
+    "59f1e5d935d875e1f110be9aa6769b58c18162f090261d5ae3b2db7385736c4d": {
+      "seenAt": "2026-12-06T07:01:18.471Z",
+      "title": "정청래 ‘반기’에 김민석 ‘원칙’ 강조…“정부 성공과 당 단결이 대원칙” - KBS 뉴스",
+      "targetName": "정청래"
+    },
+    "ceab807d8ab26022bbd74b1161cbe91ede1bc30598c81816074d4e3d33af5813": {
+      "seenAt": "2026-12-06T07:01:19.241Z",
+      "title": "李와 만찬 하루 전 “무능·무기력·무책임”…김민석 또 때린 정청래 - 중앙일보",
+      "targetName": "정청래"
+    },
+    "b6e17c69703d5050ee1c88835b1eba8cfcaa0e3d05247feb2e6f6a99fb74a2c4": {
+      "seenAt": "2026-12-06T07:01:20.096Z",
+      "title": "정청래 \"조국혁신당과 합당 빠르면 빠를수록 좋아\" #shorts #오마이tv - 오마이TV - OhmyNews",
+      "targetName": "조국"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "59f1e5d935d875e1f110be9aa6769b58c18162f090261d5ae3b2db7385736c4d",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "정청래 ‘반기’에 김민석 ‘원칙’ 강조…“정부 성공과 당 단결이 대원칙” - KBS 뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QT2s2OFdldk1wWGRYZGxGRnNvRVJ0U3F0TENoVTJBQ2tXV2ZDNWVqZWFMVjYxRjREdi1GU1pxUzhjU0RLUWl1Y01HT2VhcEVLSk5fcUdpNlFTY2s?oc=5\" target=\"_blank\">정청래 ‘반기’에 김민석 ‘원칙’ 강조…“정부 성공과 당 단결이 대원칙”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBS 뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QT2s2OFdldk1wWGRYZGxGRnNvRVJ0U3F0TENoVTJBQ2tXV2ZDNWVqZWFMVjYxRjREdi1GU1pxUzhjU0RLUWl1Y01HT2VhcEVLSk5fcUdpNlFTY2s?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 05:48:00 GMT",
-        "source": "KBS 뉴스",
-        "ageHours": 1.1
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "ceab807d8ab26022bbd74b1161cbe91ede1bc30598c81816074d4e3d33af5813",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "李와 만찬 하루 전 “무능·무기력·무책임”…김민석 또 때린 정청래 - 중앙일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4ZFhtbXJlTXgtREswcjRlYklIR3pmaFd0M1JVTnRTNWhUSXh5TlM1YjRoS1BVRnlSZy12bHRISTJmdGZCeFE1RGtUX01rbmNqbEVXRVV3?oc=5\" target=\"_blank\">李와 만찬 하루 전 “무능·무기력·무책임”…김민석 또 때린 정청래</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중앙일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4ZFhtbXJlTXgtREswcjRlYklIR3pmaFd0M1JVTnRTNWhUSXh5TlM1YjRoS1BVRnlSZy12bHRISTJmdGZCeFE1RGtUX01rbmNqbEVXRVV3?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 06:45:11 GMT",
-        "source": "중앙일보",
-        "ageHours": 0.1
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "b6e17c69703d5050ee1c88835b1eba8cfcaa0e3d05247feb2e6f6a99fb74a2c4",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "정청래 \"조국혁신당과 합당 빠르면 빠를수록 좋아\" #shorts #오마이tv - 오마이TV - OhmyNews",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBWUjdrUE5XVWF6S2VoeUxKZnBPdVRfbU5OemRuVVhsTlhIZ2VzWWJfYUZLYnpqU1hJZm1xc2w3WUFrWUdUSHkzeVJ4Z25saXByTHFzT21XdDFRcWV2YUhGVHNpczhZV3ptOFNQOURwcWhwRkZBekNNTnJYZ3R6N28?oc=5\" target=\"_blank\">정청래 \"조국혁신당과 합당 빠르면 빠를수록 좋아\" #shorts #오마이tv - 오마이TV</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OhmyNews</font>",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWUjdrUE5XVWF6S2VoeUxKZnBPdVRfbU5OemRuVVhsTlhIZ2VzWWJfYUZLYnpqU1hJZm1xc2w3WUFrWUdUSHkzeVJ4Z25saXByTHFzT21XdDFRcWV2YUhGVHNpczhZV3ptOFNQOURwcWhwRkZBekNNTnJYZ3R6N28?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 06:15:09 GMT",
-        "source": "OhmyNews",
-        "ageHours": 0.6
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "7f18c12edf043ea7d4e8bc494dfbbd392037ade7fef36cd0dd70dc2f8ec12985",
@@ -2581,13 +2533,77 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "5a172f29a384b6ffd40643a89db374e17c1b55bfe0c579aeeea284c588b6a52d",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "이재명 대통령, ‘주가 누르기 방지법’ 직접 수정 지시…상속세 상한 조항 삭제 - 일간투데이",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE5HcS1HaHNKLTJOWGUwUlU5TTN0Z2NOOWhtbFBsVUdjdlhpdWFjdXQ5RFowYXBiUHBXbk1kdTdmdGtsR1ZzS1B2bjJKNnc4SE8wNFJ4aFRxdlJ2ckZQdzhuMEF6QnNabkMzLXdF?oc=5\" target=\"_blank\">이재명 대통령, ‘주가 누르기 방지법’ 직접 수정 지시…상속세 상한 조항 삭제</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">일간투데이</font>",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HcS1HaHNKLTJOWGUwUlU5TTN0Z2NOOWhtbFBsVUdjdlhpdWFjdXQ5RFowYXBiUHBXbk1kdTdmdGtsR1ZzS1B2bjJKNnc4SE8wNFJ4aFRxdlJ2ckZQdzhuMEF6QnNabkMzLXdF?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 03:37:17 GMT",
+        "source": "일간투데이",
+        "ageHours": 3.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "cd2b1d86c317558b31156d1f0e388dbb9476696f19ee119905fea6f6d1bbdbd9",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "이재명 대통령 부부, 청와대 관저 입주…1천672일만 '완전한 복귀' - 연합뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE1paWoyN3dSLVlZNF9XNENIWmI5c1FvQzJOdDlSREtaNjBiSFk4djd5clhjM0VVbjVtMUl4SXM0NUI4SzhwTzAxTFoyZTRCY0pYVlNodURoaGlKWHBZTUFxSHl5Ukw0MDJFa1VfZDgtclNnTkVtQVptWg?oc=5\" target=\"_blank\">이재명 대통령 부부, 청와대 관저 입주…1천672일만 '완전한 복귀'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1paWoyN3dSLVlZNF9XNENIWmI5c1FvQzJOdDlSREtaNjBiSFk4djd5clhjM0VVbjVtMUl4SXM0NUI4SzhwTzAxTFoyZTRCY0pYVlNodURoaGlKWHBZTUFxSHl5Ukw0MDJFa1VfZDgtclNnTkVtQVptWg?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 06:54:22 GMT",
+        "source": "연합뉴스",
+        "ageHours": 0.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "c6a04d54647eda8d65eae5991072bd1ac1153de1821c5690d08bc6bef4af9bac",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "[막전막후] 이재명식 유체이탈(幽體離脫), 암호방송(暗號放送) - 펜앤마이크",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE54S21lbl8zSTQwSWFVNkNBTWl2SW1MOG5aMWFISnlaZ1JQZ2tvTEE3ejdfNGpfaTFQSlB3Qmp3cTZRQVhmQm1ES1pZV25kLU5pdVlTMnZtMS1zcTJQQ1o1NWpHQXdjZUNPbUpHWm9ZVdIBb0FVX3lxTE54S21lbl8zSTQwSWFVNkNBTWl2SW1MOG5aMWFISnlaZ1JQZ2tvTEE3ejdfNGpfaTFQSlB3Qmp3cTZRQVhmQm1ES1pZV25kLU5pdVlTMnZtMS1zcTJQQ1o1NWpHQXdjZUNPbUpHWm9ZVQ?oc=5\" target=\"_blank\">[막전막후] 이재명식 유체이탈(幽體離脫), 암호방송(暗號放送)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">펜앤마이크</font>",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54S21lbl8zSTQwSWFVNkNBTWl2SW1MOG5aMWFISnlaZ1JQZ2tvTEE3ejdfNGpfaTFQSlB3Qmp3cTZRQVhmQm1ES1pZV25kLU5pdVlTMnZtMS1zcTJQQ1o1NWpHQXdjZUNPbUpHWm9ZVdIBb0FVX3lxTE54S21lbl8zSTQwSWFVNkNBTWl2SW1MOG5aMWFISnlaZ1JQZ2tvTEE3ejdfNGpfaTFQSlB3Qmp3cTZRQVhmQm1ES1pZV25kLU5pdVlTMnZtMS1zcTJQQ1o1NWpHQXdjZUNPbUpHWm9ZVQ?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 05:52:13 GMT",
+        "source": "펜앤마이크",
+        "ageHours": 1.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "c738a6cce353980c7d478c3ce03fbf81ec72239e3268d60abadbfe3c96e433a0",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "장동혁·한동훈 같은 날 영주행…보수 결집 외쳤지만 해법은 엇갈려 - www.kyongbuk.co.kr",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE92NVBXWWd2LWFmWFBIcTByVnVPU0xheXNJQzZJOEE1ZFN0VFpZVGIxeVp0aXVId24xLWhLMm5YWUdrUHFTc3ZPMzdERkdhR3kyY0tCZjdGZ1B3RkR4VjFQcnE0S2d0MW9lbmVXdVV0Yw?oc=5\" target=\"_blank\">장동혁·한동훈 같은 날 영주행…보수 결집 외쳤지만 해법은 엇갈려</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.kyongbuk.co.kr</font>",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92NVBXWWd2LWFmWFBIcTByVnVPU0xheXNJQzZJOEE1ZFN0VFpZVGIxeVp0aXVId24xLWhLMm5YWUdrUHFTc3ZPMzdERkdhR3kyY0tCZjdGZ1B3RkR4VjFQcnE0S2d0MW9lbmVXdVV0Yw?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 06:48:29 GMT",
+        "source": "www.kyongbuk.co.kr",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "9f788ec4f7cf9c9db46f38a85c06bba6ad9bee0bf0852baf2453dbacd9723848",
-    "title": "李와 만찬 하루 전 “무능·무기력·무책임”…김민석 또 때린 정청래 - 중앙일보",
+    "postId": "b6e17c69703d5050ee1c88835b1eba8cfcaa0e3d05247feb2e6f6a99fb74a2c4",
+    "title": "정청래 \"조국혁신당과 합당 빠르면 빠를수록 좋아\" #shorts #오마이tv - 오마이TV - OhmyNews",
     "bot": "jongsuk_pol_bot",
-    "runId": "47619950966",
-    "sentAt": "2026-12-06T06:51:16.140Z"
+    "runId": "47620731876",
+    "sentAt": "2026-12-06T07:01:19.605Z"
   }
 }
