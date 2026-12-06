@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T02:51:14.979Z",
+  "lastCheckedAt": "2026-12-06T03:01:15.336Z",
   "seenPostIds": {
-    "13d22f923bb8b057cb13700e6a441b34f81793a61e0f621d98224ba8f5aa78cd": {
-      "seenAt": "2026-12-03T08:31:18.616Z",
-      "title": "한동훈이 내란몰이? \"장동혁, 어불성설 이야기\"｜이현종의 뉴스쇼 [문화일보] #shorts - 문화일보",
-      "targetName": "한동훈"
-    },
-    "fb655625e7329b5babb6784d49e93dabbde5e9399fbd7195fbfd9b99590ee2c4": {
-      "seenAt": "2026-12-03T08:41:18.531Z",
-      "title": "오세훈 “반성의 완성은 화합”…한동훈 “돌아봐도 尹탄핵 필요” - 미주중앙일보",
-      "targetName": "한동훈"
-    },
-    "65e6b09f17d3f13d85a3b9c87d940cecc4120c9755658ae3c5994eb95511870a": {
-      "seenAt": "2026-12-03T08:41:19.344Z",
-      "title": "김민석, 曺겨냥 \"사법부, 계엄 때 발언했어야…행동규범 사라져\" - 연합뉴스TV",
-      "targetName": "김민석"
-    },
     "1323e03067f6a76454cb55e898f7f13051b02548ba12b45a64c5cfdcaeaf4933": {
       "seenAt": "2026-12-03T08:41:20.277Z",
       "title": "정청래, ‘최민희의 강 건너라’는 송영길에 “거 참 말 많네” - 매일경제",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-06T02:51:18.028Z",
       "title": "조국 “‘내란격퇴연합’ 내부 균열…새로운 연합 만들어야” - 한겨레",
       "targetName": "조국"
+    },
+    "705c91f1702ab42c14ce658d00ffdb2ae63b6916801f34d68433fa49d0fac64f": {
+      "seenAt": "2026-12-06T03:01:16.601Z",
+      "title": "이재명 대통령 \"기업 저평가 요인 신속 제거\"…코리아 프리미엄 추진 - 국제뉴스",
+      "targetName": "이재명"
+    },
+    "929904e184951d4092eb3642f15bd7fc54ea5617195409a9ec8cc693809e53f5": {
+      "seenAt": "2026-12-06T03:01:17.285Z",
+      "title": "정청래 \"무기력 빠진 민주당 개혁 깃발 들겠다\"…김민석 체제 비판 - 연합뉴스TV",
+      "targetName": "김민석"
+    },
+    "2290b1f9810a83b4c035f6a071fd8556c919bb56fe5a325a5b484f5110e53978": {
+      "seenAt": "2026-12-06T03:01:17.988Z",
+      "title": "정청래 \"'위헌·범법위험' 정당 만든게 누군가\"…金체제에 반기(종합) - 연합뉴스",
+      "targetName": "정청래"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "705c91f1702ab42c14ce658d00ffdb2ae63b6916801f34d68433fa49d0fac64f",
-        "targetId": "lee_jaemyung",
-        "targetName": "이재명",
-        "targetTitle": "대통령",
-        "title": "이재명 대통령 \"기업 저평가 요인 신속 제거\"…코리아 프리미엄 추진 - 국제뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE5LTmdmMU01T2h0SHdjZEdQWmlJS2t1SXpBVnVwaEVESjItMzQtTkdXNFMxTGZDdHJOV0lXLVh0MHcwb1lRNTJrcW0zZXd6V3RpUDU4OVZPQUZaZDZrb3J0NTNxOHVnWmNxM2VLLVJB?oc=5\" target=\"_blank\">이재명 대통령 \"기업 저평가 요인 신속 제거\"…코리아 프리미엄 추진</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">국제뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LTmdmMU01T2h0SHdjZEdQWmlJS2t1SXpBVnVwaEVESjItMzQtTkdXNFMxTGZDdHJOV0lXLVh0MHcwb1lRNTJrcW0zZXd6V3RpUDU4OVZPQUZaZDZrb3J0NTNxOHVnWmNxM2VLLVJB?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 01:54:35 GMT",
-        "source": "국제뉴스",
-        "ageHours": 0.9
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "929904e184951d4092eb3642f15bd7fc54ea5617195409a9ec8cc693809e53f5",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "정청래 \"무기력 빠진 민주당 개혁 깃발 들겠다\"…김민석 체제 비판 - 연합뉴스TV",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45SXJscWtzT2ZGSk1pNm1VMXJnUXA0b3pqa1VRdTkxM082LW5iZlliOVVScENOSjg1M2pmaGV6S0dOejlFTDM2amhYT3BScDhkWUctdWRfT09jZzZRNkQ3SGZiOFd2a0E?oc=5\" target=\"_blank\">정청래 \"무기력 빠진 민주당 개혁 깃발 들겠다\"…김민석 체제 비판</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스TV</font>",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45SXJscWtzT2ZGSk1pNm1VMXJnUXA0b3pqa1VRdTkxM082LW5iZlliOVVScENOSjg1M2pmaGV6S0dOejlFTDM2amhYT3BScDhkWUctdWRfT09jZzZRNkQ3SGZiOFd2a0E?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 02:34:00 GMT",
-        "source": "연합뉴스TV",
-        "ageHours": 0.3
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "2290b1f9810a83b4c035f6a071fd8556c919bb56fe5a325a5b484f5110e53978",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "정청래 \"'위헌·범법위험' 정당 만든게 누군가\"…金체제에 반기(종합) - 연합뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BNWxnS2xEYkpVYkRIczQxeEdOcHdGWDNVSDBRRkc5Q3hOcDNqQW9DSlJMY1ZfanF6VHNnWHNUUy1DZWFvczFQTG1uZW5DT0FkYjMzeFphUlJoRW_SAWBBVV95cUxPUExxdUswY2R4dDRFVVcxaHpTSGR2WHdIMmV4bUR2b0wxU01qYWk3LWo1OElRTE5pNGtyOG12T1dOLUZjd3UwQWQ3ZDQ5S0h1MV83ZUhwSF90OU15ZlluczU?oc=5\" target=\"_blank\">정청래 \"'위헌·범법위험' 정당 만든게 누군가\"…金체제에 반기(종합)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BNWxnS2xEYkpVYkRIczQxeEdOcHdGWDNVSDBRRkc5Q3hOcDNqQW9DSlJMY1ZfanF6VHNnWHNUUy1DZWFvczFQTG1uZW5DT0FkYjMzeFphUlJoRW_SAWBBVV95cUxPUExxdUswY2R4dDRFVVcxaHpTSGR2WHdIMmV4bUR2b0wxU01qYWk3LWo1OElRTE5pNGtyOG12T1dOLUZjd3UwQWQ3ZDQ5S0h1MV83ZUhwSF90OU15ZlluczU?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 02:34:55 GMT",
-        "source": "연합뉴스",
-        "ageHours": 0.3
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "37dbc77b1f22fa8a16231bdd4318b4f5f30165e87532d466c967bfeace2f14aa",
@@ -2597,13 +2549,61 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "2bdd164df65a013b65b8ff1b66ab081f61e05e60e3b3a1544392f1f00ea8cf62",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "“당대표 1인 중심정당 안 돼”…‘반석’ 깃발 든 정청래 - 시사저널",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFBQQUtvUjdmWDZOV3kzd1FTV0Jpcnp3X0p2NlVQdGcwX0ZsUTg1amdUSDBhcS1NUUd3WGhhcE1FU1UtU29ka284RElhR2VGdFZ6ZV9WUEptSUcxdldmS1RGanU2a0Z4cGZ3a3Q5c2M4Z9IBc0FVX3lxTE8wZHc0dklTSDZtUld4QTE0b2t5eFVkd3dsd0tTZUNtS0VoX3lGbnpzZlpIUzZkVGlQWUVzQWZqZ29CMENIN1pzNzMtbk5HTXRqUlF1aWZJQmh3TkF5N1YySGZ2TnktUUJVemlTRThfM2RWVEk?oc=5\" target=\"_blank\">“당대표 1인 중심정당 안 돼”…‘반석’ 깃발 든 정청래</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">시사저널</font>",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBQQUtvUjdmWDZOV3kzd1FTV0Jpcnp3X0p2NlVQdGcwX0ZsUTg1amdUSDBhcS1NUUd3WGhhcE1FU1UtU29ka284RElhR2VGdFZ6ZV9WUEptSUcxdldmS1RGanU2a0Z4cGZ3a3Q5c2M4Z9IBc0FVX3lxTE8wZHc0dklTSDZtUld4QTE0b2t5eFVkd3dsd0tTZUNtS0VoX3lGbnpzZlpIUzZkVGlQWUVzQWZqZ29CMENIN1pzNzMtbk5HTXRqUlF1aWZJQmh3TkF5N1YySGZ2TnktUUJVemlTRThfM2RWVEk?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 02:46:05 GMT",
+        "source": "시사저널",
+        "ageHours": 0.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "756e40875852f8bf22c1e5e29ce8e48c409cb6a5d3e5bc5de009f85573a131bd",
+        "targetId": "lee_junseok",
+        "targetName": "이준석",
+        "targetTitle": "개혁신당 의원",
+        "title": "이준석 \"인종혐오 장관 안 돼\"…외신도 한준호 발언 대서특필 - 한국경제",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LWVdlOHpDWXNyYWoxSHM1SUpKT0k3emlBdnQ0Nk4zanRGSFFnbG1aTTZKaFN5OU9Dd1cxLTlNSDlyUXdHeVdQUkoyTHRIdGNHNV8ySDVJdGo1QQ?oc=5\" target=\"_blank\">이준석 \"인종혐오 장관 안 돼\"…외신도 한준호 발언 대서특필</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한국경제</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LWVdlOHpDWXNyYWoxSHM1SUpKT0k3emlBdnQ0Nk4zanRGSFFnbG1aTTZKaFN5OU9Dd1cxLTlNSDlyUXdHeVdQUkoyTHRIdGNHNV8ySDVJdGo1QQ?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 02:52:47 GMT",
+        "source": "한국경제",
+        "ageHours": 0.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "fd9e6bc8dede58bb44fcba1b589aaa02cd658915e5ed96ff9d5eb52ebef094cb",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Donald Trump Appears Confused by Midterm Results as He Calls Democrats' Sweep 'Our Great Election' - Yahoo Lifestyle Canada",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQaktXWFhLRnBkdnNHTTM1VzlULWphdklfU1ozelZBM0RtU0I2YzV5ZV95VGhoWWRxYzhsUXB4OXBFUlQ1TkRjVUJiQm1yZEFvVzhzTU05eGEyZEU3b3BBSmxkRnJsYlVPNDdQOFR3WGVScjExd0Y2c3RMV0R1NTBLTGI1Z0Uzdw?oc=5\" target=\"_blank\">Donald Trump Appears Confused by Midterm Results as He Calls Democrats' Sweep 'Our Great Election'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Lifestyle Canada</font>",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaktXWFhLRnBkdnNHTTM1VzlULWphdklfU1ozelZBM0RtU0I2YzV5ZV95VGhoWWRxYzhsUXB4OXBFUlQ1TkRjVUJiQm1yZEFvVzhzTU05eGEyZEU3b3BBSmxkRnJsYlVPNDdQOFR3WGVScjExd0Y2c3RMV0R1NTBLTGI1Z0Uzdw?oc=5",
+        "pubDate": "Sat, 05 Dec 2026 19:53:03 GMT",
+        "source": "Yahoo Lifestyle Canada",
+        "ageHours": 7.1
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "31c787555671230145c4256de2b1bba63423e6b78529384308581b5104564d50",
-    "title": "조국 “‘내란격퇴연합’ 내부 균열…새로운 연합 만들어야” - 한겨레",
+    "postId": "2290b1f9810a83b4c035f6a071fd8556c919bb56fe5a325a5b484f5110e53978",
+    "title": "정청래 \"'위헌·범법위험' 정당 만든게 누군가\"…金체제에 반기(종합) - 연합뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "47600297502",
-    "sentAt": "2026-12-06T02:51:17.674Z"
+    "runId": "47601083469",
+    "sentAt": "2026-12-06T03:01:17.636Z"
   }
 }

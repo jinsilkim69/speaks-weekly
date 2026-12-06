@@ -16407,3 +16407,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 "기업 저평가 요인 신속 제거"…코리아 프리미엄 추진 - 국제뉴스
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 "기업 저평가 요인 신속 제거"…코리아 프리미엄 추진
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE5LTmdmMU01T2h0SHdjZEdQWmlJS2t1SXpBVnVwaEVESjItMzQtTkdXNFMxTGZDdHJOV0lXLVh0MHcwb1lRNTJrcW0zZXd6V3RpUDU4OVZPQUZaZDZrb3J0NTNxOHVnWmNxM2VLLVJB?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래 "무기력 빠진 민주당 개혁 깃발 들겠다"…김민석 체제 비판 - 연합뉴스TV
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 "무기력 빠진 민주당 개혁 깃발 들겠다"…김민석 체제 비판
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45SXJscWtzT2ZGSk1pNm1VMXJnUXA0b3pqa1VRdTkxM082LW5iZlliOVVScENOSjg1M2pmaGV6S0dOejlFTDM2amhYT3BScDhkWUctdWRfT09jZzZRNkQ3SGZiOFd2a0E?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 "'위헌·범법위험' 정당 만든게 누군가"…金체제에 반기(종합) - 연합뉴스
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 "'위헌·범법위험' 정당 만든게 누군가"…金체제에 반기(종합)
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BNWxnS2xEYkpVYkRIczQxeEdOcHdGWDNVSDBRRkc5Q3hOcDNqQW9DSlJMY1ZfanF6VHNnWHNUUy1DZWFvczFQTG1uZW5DT0FkYjMzeFphUlJoRW_SAWBBVV95cUxPUExxdUswY2R4dDRFVVcxaHpTSGR2WHdIMmV4bUR2b0wxU01qYWk3LWo1OElRTE5pNGtyOG12T1dOLUZjd3UwQWQ3ZDQ5S0h1MV83ZUhwSF90OU15ZlluczU?oc=5)
+
+---
+
