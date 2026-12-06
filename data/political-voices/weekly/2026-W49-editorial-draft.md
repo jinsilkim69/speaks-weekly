@@ -16056,3 +16056,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래, 오늘 국회서 기자회견…'反김민석 깃발' 꺼내나 - 공감신문
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 오늘 국회서 기자회견…'反김민석 깃발' 꺼내나
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fV292d1FGT1ZhQU5XTVZQTkFuS3FTSnh2OFZZVkNyNUd2T25rSEtJNlZxaDZtdm45Q2FjcE96OWdUYnRDSjA5X3EzcUZnOXRPcUNjNWg2OXFQSG5NRV9ZRGUySkd0S3M?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** ‘놀면 뭐하니’ 유재석 PICK 김민석→이규형 출격 예고 - 뉴스엔
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] ‘놀면 뭐하니’ 유재석 PICK 김민석→이규형 출격 예고
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMie0FVX3lxTE9yZkVmT0ppVk1TYkZwLXhtdm5BQUZaTWFVRVVJYmp0NGl1b2Q3N1JHN1pDWERjV1VMVmFIMlVPY2JaTXRDSXVtY0Q4MEl5RnVLNUMtTjBUOVBKd01nRTJrYXNiMEFfRWR1VUpJY0dsR28xSl9tLWl3TThaaw?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래, 오늘 국회서 기자회견…'反김민석 깃발' 꺼내나 - 공감신문
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 오늘 국회서 기자회견…'反김민석 깃발' 꺼내나
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fV292d1FGT1ZhQU5XTVZQTkFuS3FTSnh2OFZZVkNyNUd2T25rSEtJNlZxaDZtdm45Q2FjcE96OWdUYnRDSjA5X3EzcUZnOXRPcUNjNWg2OXFQSG5NRV9ZRGUySkd0S3M?oc=5)
+
+---
+
