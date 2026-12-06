@@ -17525,3 +17525,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래 전 대표, 국회서 기자회견…김민석 대표 체제에 반기 - 연합뉴스
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 전 대표, 국회서 기자회견…김민석 대표 체제에 반기
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTE40UzVTajdJclNLME1NX3Z2NE1NYTg5bnhXYWFuZ1VzSl9TZzBNWG1YSnhVVThKS1d3c0NRX0xBeE42RlgxZmU5S2JFTFhZbnM3MEx5SWpfSGhLWGpNQ1VVby1WeDVNajNhSE5iWUVldzRTTEpza2FFZA?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래 ‘반기’에 김민석 ‘원칙’ 강조…“정부 성공과 당 단결이 대원칙” - KBS 뉴스
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 ‘반기’에 김민석 ‘원칙’ 강조…“정부 성공과 당 단결이 대원칙”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QT2s2OFdldk1wWGRYZGxGRnNvRVJ0U3F0TENoVTJBQ2tXV2ZDNWVqZWFMVjYxRjREdi1GU1pxUzhjU0RLUWl1Y01HT2VhcEVLSk5fcUdpNlFTY2s?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국, 풍랑주의보에 7일 독도 방문 일정 연기 - 한국경제
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국, 풍랑주의보에 7일 독도 방문 일정 연기
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ma3VpdG5SNmprTzZrdjMtRnQ4cUNwZFlWcVNsSU5WN3hycm5tRGxrSk4wRG5qZGVsMlBiOEs0NU5rR3hkbmEwMjFkX251eG9ULXRXS05LMkNBZw?oc=5)
+
+---
+

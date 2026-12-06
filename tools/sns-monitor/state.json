@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T07:41:12.677Z",
+  "lastCheckedAt": "2026-12-06T07:51:15.341Z",
   "seenPostIds": {
-    "ac529afe46997ee735e7c3ee7166886c223e4ae226cc5bb09da14ccde60c9378": {
-      "seenAt": "2026-12-03T14:11:17.241Z",
-      "title": "Trump Denies Report On Replacing Pete Hegseth - iHeart",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "30a7109a31e087e8579d8f504fa4548cf4e8638d08a38b87600c5bd64f77cc01": {
-      "seenAt": "2026-12-03T14:11:18.068Z",
-      "title": "이재명 대통령 \"5월 광주 참혹한 기억, 2024년 12월 우릴 이끌어\" #Shorts - 오마이TV - OhmyNews",
-      "targetName": "이재명"
-    },
-    "cc6c3fbd1e0f66b56eb6be62323e841bab2674b8a4f6e070d9735adb40048ea8": {
-      "seenAt": "2026-12-03T14:11:18.824Z",
-      "title": "Trump again stands behind Hegseth, slams 'false' report he's looking to replace him - KATU",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "908df8561fa85555cf4aed72b97febd7c1e6699e7973ea6737762409a0be81d3": {
       "seenAt": "2026-12-03T14:21:16.584Z",
       "title": "Trump again stands behind Hegseth, slams 'false' report he's looking to replace him - WPDE",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-06T07:41:15.784Z",
       "title": "“오죽하면 당원들이 사퇴집회?” 정청래, 김민석에 “어떻게 책임질지 연구하고 발표하라” - 주간경향",
       "targetName": "김민석"
+    },
+    "ecd15c5eae66d6d5c07d26b64737fa1b9f0453ab5f38158650ad8faf243a9c19": {
+      "seenAt": "2026-12-06T07:51:16.826Z",
+      "title": "정청래 전 대표, 국회서 기자회견…김민석 대표 체제에 반기 - 연합뉴스",
+      "targetName": "김민석"
+    },
+    "895538ca916a44b9be61bb39661cb2687b741712c5fc9f3f5a95428ab829b5a1": {
+      "seenAt": "2026-12-06T07:51:17.559Z",
+      "title": "정청래 ‘반기’에 김민석 ‘원칙’ 강조…“정부 성공과 당 단결이 대원칙” - KBS 뉴스",
+      "targetName": "김민석"
+    },
+    "c273cb064a9430f22c4c4d1a259ed070ddef80a6e3231d9cb98e8fe54f256d95": {
+      "seenAt": "2026-12-06T07:51:18.278Z",
+      "title": "조국, 풍랑주의보에 7일 독도 방문 일정 연기 - 한국경제",
+      "targetName": "조국"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "ecd15c5eae66d6d5c07d26b64737fa1b9f0453ab5f38158650ad8faf243a9c19",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "정청래 전 대표, 국회서 기자회견…김민석 대표 체제에 반기 - 연합뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE40UzVTajdJclNLME1NX3Z2NE1NYTg5bnhXYWFuZ1VzSl9TZzBNWG1YSnhVVThKS1d3c0NRX0xBeE42RlgxZmU5S2JFTFhZbnM3MEx5SWpfSGhLWGpNQ1VVby1WeDVNajNhSE5iWUVldzRTTEpza2FFZA?oc=5\" target=\"_blank\">정청래 전 대표, 국회서 기자회견…김민석 대표 체제에 반기</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40UzVTajdJclNLME1NX3Z2NE1NYTg5bnhXYWFuZ1VzSl9TZzBNWG1YSnhVVThKS1d3c0NRX0xBeE42RlgxZmU5S2JFTFhZbnM3MEx5SWpfSGhLWGpNQ1VVby1WeDVNajNhSE5iWUVldzRTTEpza2FFZA?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 04:57:45 GMT",
-        "source": "연합뉴스",
-        "ageHours": 2.6
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "895538ca916a44b9be61bb39661cb2687b741712c5fc9f3f5a95428ab829b5a1",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "정청래 ‘반기’에 김민석 ‘원칙’ 강조…“정부 성공과 당 단결이 대원칙” - KBS 뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QT2s2OFdldk1wWGRYZGxGRnNvRVJ0U3F0TENoVTJBQ2tXV2ZDNWVqZWFMVjYxRjREdi1GU1pxUzhjU0RLUWl1Y01HT2VhcEVLSk5fcUdpNlFTY2s?oc=5\" target=\"_blank\">정청래 ‘반기’에 김민석 ‘원칙’ 강조…“정부 성공과 당 단결이 대원칙”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBS 뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QT2s2OFdldk1wWGRYZGxGRnNvRVJ0U3F0TENoVTJBQ2tXV2ZDNWVqZWFMVjYxRjREdi1GU1pxUzhjU0RLUWl1Y01HT2VhcEVLSk5fcUdpNlFTY2s?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 05:48:00 GMT",
-        "source": "KBS 뉴스",
-        "ageHours": 1.7
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "c273cb064a9430f22c4c4d1a259ed070ddef80a6e3231d9cb98e8fe54f256d95",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "조국, 풍랑주의보에 7일 독도 방문 일정 연기 - 한국경제",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ma3VpdG5SNmprTzZrdjMtRnQ4cUNwZFlWcVNsSU5WN3hycm5tRGxrSk4wRG5qZGVsMlBiOEs0NU5rR3hkbmEwMjFkX251eG9ULXRXS05LMkNBZw?oc=5\" target=\"_blank\">조국, 풍랑주의보에 7일 독도 방문 일정 연기</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한국경제</font>",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ma3VpdG5SNmprTzZrdjMtRnQ4cUNwZFlWcVNsSU5WN3hycm5tRGxrSk4wRG5qZGVsMlBiOEs0NU5rR3hkbmEwMjFkX251eG9ULXRXS05LMkNBZw?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 07:09:26 GMT",
-        "source": "한국경제",
-        "ageHours": 0.4
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "c9f53f871218441a79c4bdf2f009c2f2916b6a043bcfe180205dfcbaf98da534",
@@ -2629,13 +2581,29 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "1da178bba2c140b115c573922dcc9de5c3c194899eb168af9780ee6073a1ad6c",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "추미애 경기지사 아들 결혼…정청래·조국 등 범여권 참석 - 연합뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlVWdMR1IwRjl5akIyMC1KdDBLUXpNeWwybFFjWGxaTnZsYl9yRXVnSGJhcFNHQ3FxR0ZGbU9tanJXdXUwM2daS0dnbTZ6cHV1TzV1NmYxM044dnPSAWBBVV95cUxQdm9MdVFQOFNucDhXRzFlZk9VcUhlakZZc1dmcjNSWmdxR0RDM0Ytd2N5RmNmbnFwaGladkZUX1ppMTVXYjlFRU9saVQ5UkFWVVhIQ0kzT29lQXFWT3VIRE8?oc=5\" target=\"_blank\">추미애 경기지사 아들 결혼…정청래·조국 등 범여권 참석</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlVWdMR1IwRjl5akIyMC1KdDBLUXpNeWwybFFjWGxaTnZsYl9yRXVnSGJhcFNHQ3FxR0ZGbU9tanJXdXUwM2daS0dnbTZ6cHV1TzV1NmYxM044dnPSAWBBVV95cUxQdm9MdVFQOFNucDhXRzFlZk9VcUhlakZZc1dmcjNSWmdxR0RDM0Ytd2N5RmNmbnFwaGladkZUX1ppMTVXYjlFRU9saVQ5UkFWVVhIQ0kzT29lQXFWT3VIRE8?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 07:21:49 GMT",
+        "source": "연합뉴스",
+        "ageHours": 0.5
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "5f4ca6fd3898b44e174749529f16cc24923ac19ebcf82063fa4764dfe68ae8af",
-    "title": "“오죽하면 당원들이 사퇴집회?” 정청래, 김민석에 “어떻게 책임질지 연구하고 발표하라” - 주간경향",
+    "postId": "c273cb064a9430f22c4c4d1a259ed070ddef80a6e3231d9cb98e8fe54f256d95",
+    "title": "조국, 풍랑주의보에 7일 독도 방문 일정 연기 - 한국경제",
     "bot": "jongsuk_pol_bot",
-    "runId": "47624058285",
-    "sentAt": "2026-12-06T07:41:15.317Z"
+    "runId": "47624869223",
+    "sentAt": "2026-12-06T07:51:17.909Z"
   }
 }
