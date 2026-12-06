@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T09:21:15.612Z",
+  "lastCheckedAt": "2026-12-06T09:31:14.324Z",
   "seenPostIds": {
-    "1423beaca26205c2082d5fb5888afc567ad5b6ffc699e4f8ad5e2690f8f6be58": {
-      "seenAt": "2026-12-03T15:51:25.165Z",
-      "title": "Trump denies planning to fire ‘smart’ and ‘tough’ defence secretary Hegseth - Al Jazeera",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "1fae6c8bfc98f4b65d15bce97e01f8686c3d79b49900116c40c348f1e83f6d0a": {
       "seenAt": "2026-12-03T16:01:21.635Z",
       "title": "계엄 사과한 오세훈·한동훈… 장동혁은 與 향해 \"진짜 내란 벌여\" - 조선일보",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-06T09:21:16.872Z",
       "title": "김민석, 정청래 회견 직후 “이재명 정부 성공, 당 단결” - 미디어오늘",
       "targetName": "김민석"
+    },
+    "4cf63d2dc370e721c0c569d11f91f48cf75a77023a90a5c0ba189936ca167b46": {
+      "seenAt": "2026-12-06T09:31:15.757Z",
+      "title": "거듭 복당 의지 강조한 한동훈…‘당게’ 의혹 꺼내 든 장동혁 - 부산일보",
+      "targetName": "한동훈"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "ee5b0b5de2cb96ad158736fa66e4db0d9774f1c98418c4cf79bbcab14c3dfca6",
-    "title": "김민석, 정청래 회견 직후 “이재명 정부 성공, 당 단결” - 미디어오늘",
+    "postId": "4cf63d2dc370e721c0c569d11f91f48cf75a77023a90a5c0ba189936ca167b46",
+    "title": "거듭 복당 의지 강조한 한동훈…‘당게’ 의혹 꺼내 든 장동혁 - 부산일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47632632914",
-    "sentAt": "2026-12-06T09:21:16.341Z"
+    "runId": "47633522998",
+    "sentAt": "2026-12-06T09:31:15.062Z"
   }
 }
