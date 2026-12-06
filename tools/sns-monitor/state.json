@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T06:41:17.749Z",
+  "lastCheckedAt": "2026-12-06T06:51:13.676Z",
   "seenPostIds": {
-    "dfeeb335961556bbf01659d24562024ac5d330e638d379abda257ded4cebc11c": {
-      "seenAt": "2026-12-03T13:11:16.649Z",
-      "title": "[김종석의 왜]김민석 “이리로 오라”…정청래, 끝내 ‘거절’ - 채널A",
-      "targetName": "김민석"
-    },
-    "a127d5c4291ab5714d8ace9e66f7f9dcc1f7e52b856535378a53db45314afa2a": {
-      "seenAt": "2026-12-03T13:11:17.411Z",
-      "title": "정청래 \"최민희가 당원정지 2년이면 '반분신'은 20년\" - 한국경제",
-      "targetName": "정청래"
-    },
-    "210ff92145991270337240ec65b191a0f4820950a8bcaafb79d5943dbe0be25f": {
-      "seenAt": "2026-12-03T13:11:18.280Z",
-      "title": "[김종석의 왜]김민석 “이리로 오라”…정청래, 끝내 ‘거절’ - 채널A",
-      "targetName": "정청래"
-    },
     "cee36b5b1035418c2ff3e05b35f8783e2719c9d6c214dc2abb763e9623c254f3": {
       "seenAt": "2026-12-03T13:21:16.826Z",
       "title": "Trump blasts decision to remove John Wayne's name from Orange County airport - ABC7 Los Angeles",
@@ -2515,47 +2500,94 @@
       "seenAt": "2026-12-06T06:41:20.968Z",
       "title": "김민석 \"이재명 정부 성공·당 단결이 대원칙…당 현안도 원칙있게 정리\" - 뉴시스",
       "targetName": "김민석"
+    },
+    "824fb5c72f0eff188102d2be8e669d414a3fed265b0578b023e2a1e8bc6555c2": {
+      "seenAt": "2026-12-06T06:51:15.107Z",
+      "title": "정청래 '당 쇄신' 요구…김민석 \"李정부 성공·당의 단결이 대원칙\" - 매일일보",
+      "targetName": "정청래"
+    },
+    "7040247cc640ca68a733b0436f34e79294004ee271c70b3a3d19efbad8eb5640": {
+      "seenAt": "2026-12-06T06:51:15.824Z",
+      "title": "신장식 “與, 개혁 우물쭈물 말라”…정기국회 끝날 曺 탄핵안 발의 제안 - 서울신문",
+      "targetName": "신장식"
+    },
+    "9f788ec4f7cf9c9db46f38a85c06bba6ad9bee0bf0852baf2453dbacd9723848": {
+      "seenAt": "2026-12-06T06:51:16.469Z",
+      "title": "李와 만찬 하루 전 “무능·무기력·무책임”…김민석 또 때린 정청래 - 중앙일보",
+      "targetName": "김민석"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "824fb5c72f0eff188102d2be8e669d414a3fed265b0578b023e2a1e8bc6555c2",
+        "id": "59f1e5d935d875e1f110be9aa6769b58c18162f090261d5ae3b2db7385736c4d",
         "targetId": "jung_cheongrae",
         "targetName": "정청래",
         "targetTitle": "국회 법제사법위원장",
-        "title": "정청래 '당 쇄신' 요구…김민석 \"李정부 성공·당의 단결이 대원칙\" - 매일일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Ec2xKeUFYaWE5SU9zeXozRXdQT0ZZLXNMSk5PazlNN3N3Nm8wbXdrTTJ3TGlRUGNOUHMxWGl6T3RCRXpDbF9JSHhmRUVIOHlzR3I3VTYwV2dHWkRKcVh1bUQ5Ujc?oc=5\" target=\"_blank\">정청래 '당 쇄신' 요구…김민석 \"李정부 성공·당의 단결이 대원칙\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Ec2xKeUFYaWE5SU9zeXozRXdQT0ZZLXNMSk5PazlNN3N3Nm8wbXdrTTJ3TGlRUGNOUHMxWGl6T3RCRXpDbF9JSHhmRUVIOHlzR3I3VTYwV2dHWkRKcVh1bUQ5Ujc?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 04:54:24 GMT",
-        "source": "매일일보",
-        "ageHours": 1.8
+        "title": "정청래 ‘반기’에 김민석 ‘원칙’ 강조…“정부 성공과 당 단결이 대원칙” - KBS 뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QT2s2OFdldk1wWGRYZGxGRnNvRVJ0U3F0TENoVTJBQ2tXV2ZDNWVqZWFMVjYxRjREdi1GU1pxUzhjU0RLUWl1Y01HT2VhcEVLSk5fcUdpNlFTY2s?oc=5\" target=\"_blank\">정청래 ‘반기’에 김민석 ‘원칙’ 강조…“정부 성공과 당 단결이 대원칙”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBS 뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QT2s2OFdldk1wWGRYZGxGRnNvRVJ0U3F0TENoVTJBQ2tXV2ZDNWVqZWFMVjYxRjREdi1GU1pxUzhjU0RLUWl1Y01HT2VhcEVLSk5fcUdpNlFTY2s?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 05:48:00 GMT",
+        "source": "KBS 뉴스",
+        "ageHours": 1.1
       },
       "delivered": [],
       "archived": false
     },
     {
       "post": {
-        "id": "7040247cc640ca68a733b0436f34e79294004ee271c70b3a3d19efbad8eb5640",
-        "targetId": "shin_jangsik",
-        "targetName": "신장식",
-        "targetTitle": "조국혁신당 원내대변인",
-        "title": "신장식 “與, 개혁 우물쭈물 말라”…정기국회 끝날 曺 탄핵안 발의 제안 - 서울신문",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1wQWRidDYyS09vLU9laWV5UWU0dkgxcWNIU2pHZ2tWcm1ReE9YUDVaOFNOeWFiclMtNXh3MTRWbzlIUmtzRy1CYTRRQXVDdE8yOE9YM2VIZ1liTUJncjdHVEN1ZVlvblQ1RGs4d05zVXc?oc=5\" target=\"_blank\">신장식 “與, 개혁 우물쭈물 말라”…정기국회 끝날 曺 탄핵안 발의 제안</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">서울신문</font>",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wQWRidDYyS09vLU9laWV5UWU0dkgxcWNIU2pHZ2tWcm1ReE9YUDVaOFNOeWFiclMtNXh3MTRWbzlIUmtzRy1CYTRRQXVDdE8yOE9YM2VIZ1liTUJncjdHVEN1ZVlvblQ1RGs4d05zVXc?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 06:26:54 GMT",
-        "source": "서울신문",
-        "ageHours": 0.2
+        "id": "ceab807d8ab26022bbd74b1161cbe91ede1bc30598c81816074d4e3d33af5813",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "李와 만찬 하루 전 “무능·무기력·무책임”…김민석 또 때린 정청래 - 중앙일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4ZFhtbXJlTXgtREswcjRlYklIR3pmaFd0M1JVTnRTNWhUSXh5TlM1YjRoS1BVRnlSZy12bHRISTJmdGZCeFE1RGtUX01rbmNqbEVXRVV3?oc=5\" target=\"_blank\">李와 만찬 하루 전 “무능·무기력·무책임”…김민석 또 때린 정청래</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중앙일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4ZFhtbXJlTXgtREswcjRlYklIR3pmaFd0M1JVTnRTNWhUSXh5TlM1YjRoS1BVRnlSZy12bHRISTJmdGZCeFE1RGtUX01rbmNqbEVXRVV3?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 06:45:11 GMT",
+        "source": "중앙일보",
+        "ageHours": 0.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "b6e17c69703d5050ee1c88835b1eba8cfcaa0e3d05247feb2e6f6a99fb74a2c4",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "정청래 \"조국혁신당과 합당 빠르면 빠를수록 좋아\" #shorts #오마이tv - 오마이TV - OhmyNews",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBWUjdrUE5XVWF6S2VoeUxKZnBPdVRfbU5OemRuVVhsTlhIZ2VzWWJfYUZLYnpqU1hJZm1xc2w3WUFrWUdUSHkzeVJ4Z25saXByTHFzT21XdDFRcWV2YUhGVHNpczhZV3ptOFNQOURwcWhwRkZBekNNTnJYZ3R6N28?oc=5\" target=\"_blank\">정청래 \"조국혁신당과 합당 빠르면 빠를수록 좋아\" #shorts #오마이tv - 오마이TV</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OhmyNews</font>",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWUjdrUE5XVWF6S2VoeUxKZnBPdVRfbU5OemRuVVhsTlhIZ2VzWWJfYUZLYnpqU1hJZm1xc2w3WUFrWUdUSHkzeVJ4Z25saXByTHFzT21XdDFRcWV2YUhGVHNpczhZV3ptOFNQOURwcWhwRkZBekNNTnJYZ3R6N28?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 06:15:09 GMT",
+        "source": "OhmyNews",
+        "ageHours": 0.6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "7f18c12edf043ea7d4e8bc494dfbbd392037ade7fef36cd0dd70dc2f8ec12985",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump Releases 2016 NSA Email On Obama 'Small Group' Meeting - Kurdistan24",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xNUlyQ1pjaUhRVGNFekpUZHRCZXQwdnNqNTZpeGMzaUdSZWtPZjdZZVUzV3o2UGRmalZ6Mk9mNmJZdlNiZC1Falk2NHdiVzJIU1R0aWRB?oc=5\" target=\"_blank\">Trump Releases 2016 NSA Email On Obama 'Small Group' Meeting</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kurdistan24</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xNUlyQ1pjaUhRVGNFekpUZHRCZXQwdnNqNTZpeGMzaUdSZWtPZjdZZVUzV3o2UGRmalZ6Mk9mNmJZdlNiZC1Falk2NHdiVzJIU1R0aWRB?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 05:52:53 GMT",
+        "source": "Kurdistan24",
+        "ageHours": 1
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "7089606dbd980eeb1685ab8f63cf3f3385b694478422177150ae619eb3e034c5",
-    "title": "김민석 \"이재명 정부 성공·당 단결이 대원칙…당 현안도 원칙있게 정리\" - 뉴시스",
+    "postId": "9f788ec4f7cf9c9db46f38a85c06bba6ad9bee0bf0852baf2453dbacd9723848",
+    "title": "李와 만찬 하루 전 “무능·무기력·무책임”…김민석 또 때린 정청래 - 중앙일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47619122361",
-    "sentAt": "2026-12-06T06:41:20.568Z"
+    "runId": "47619950966",
+    "sentAt": "2026-12-06T06:51:16.140Z"
   }
 }
