@@ -131,3 +131,16 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Anchorage Says It Never Held Bitcoin for Trump Media - The Defiant
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Anchorage Says It Never Held Bitcoin for Trump Media
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMipAFBVV95cUxNTXl0eEZRWGJFd3VvbHVucGVFY1drUVQyTk4waTVKcHhRYkxUX21CUnJLN0VMSmcxc2tJTTJxaE05YXp4M1R5ajZ6bzVpbVpIOGxSdFFNd2hOVGZreTY3Y3pTcTFzeGE3Mm45d3VERmc5SWsyaXVjZ3JjdFpVdEl2SWRYN0VUOVNIbEFPLVJydHg1cmtLZkR3WjRmRnBZS3pMYlUycA?oc=5)
+
+---
+

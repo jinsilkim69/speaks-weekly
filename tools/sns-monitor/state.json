@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-06T17:51:14.708Z",
+  "lastCheckedAt": "2026-12-06T18:01:14.402Z",
   "seenPostIds": {
     "c93a3e901e251e6dfb316b2f65774f864416bc2fda4b00799c6c068dc799f0bd": {
       "seenAt": "2026-12-04T02:11:17.656Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-06T17:41:16.059Z",
       "title": "`무능한 민주당`…정청래, 대놓고 靑·당대표에 `반기` - 매일신문",
       "targetName": "정청래"
+    },
+    "c3e16db63ee5993fc2281e343fe4263dd767eb509ccec7f3c097a71a3f06db1a": {
+      "seenAt": "2026-12-06T18:01:15.721Z",
+      "title": "Anchorage Says It Never Held Bitcoin for Trump Media - The Defiant",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "88655fd5b099309782ce8974a3bdcfac2cdd001c35bde5c5e41d5baddf426fbb",
-    "title": "`무능한 민주당`…정청래, 대놓고 靑·당대표에 `반기` - 매일신문",
+    "postId": "c3e16db63ee5993fc2281e343fe4263dd767eb509ccec7f3c097a71a3f06db1a",
+    "title": "Anchorage Says It Never Held Bitcoin for Trump Media - The Defiant",
     "bot": "jongsuk_pol_bot",
-    "runId": "47680593264",
-    "sentAt": "2026-12-06T17:41:15.763Z"
+    "runId": "47682597214",
+    "sentAt": "2026-12-06T18:01:15.083Z"
   }
 }
