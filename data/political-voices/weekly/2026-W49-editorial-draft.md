@@ -16368,3 +16368,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** [속보] 정청래, 反김민석 깃발…“당대표 1인 중심 정당 안돼” - 중앙일보
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 反김민석 깃발…“당대표 1인 중심 정당 안돼”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmOFRFQVBxNzUzRjM3RzJ2dFJKUEszWnNndGNhclBsT2kwVHNKdHg1dzFfTVB5NnVQWTMyUlBaNENqcmR6Y3FOaFVrWlFhYktkdkxDWkJB?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** [속보] 정청래 “위헌·범법정당 만든 게 누군가…’반분신’ 먹구름 해소해야“ - 연합뉴스TV
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 “위헌·범법정당 만든 게 누군가…’반분신’ 먹구름 해소해야“
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FNW9jbVRBUTlwdTNHOHRzNmdqS2l5S2pSX1Z5RTgza3pJUnhkX3JJUDNod1BxeUhuV2lBbXZLdVk2ZFI0NnBYMHJNeG5ELU9iMWdHaTBMWnZIM3pEa1VzZ0loaDgwMGc?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국 “‘내란격퇴연합’ 내부 균열…새로운 연합 만들어야” - 한겨레
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국 “‘내란격퇴연합’ 내부 균열…새로운 연합 만들어야”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidEFVX3lxTE93aFNNanY4OWlJdU56Mm5vSmk2VTNxVGt6al9xX2J6LS1YX0VjSnZXQ3ZnNjVjUC1yb3JBelNpSHV1VjFJSVhiRHJYOXdIdnd3NTNxRE42S1RibzJkeFpZTzBFemZoaHNzc3JnWEpBODB6akZr?oc=5)
+
+---
+

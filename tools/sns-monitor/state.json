@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T02:41:14.609Z",
+  "lastCheckedAt": "2026-12-06T02:51:14.979Z",
   "seenPostIds": {
-    "531382f1903a943790442f3bfaad2ee6e8de0441647e0e02860815ee1c2b4362": {
-      "seenAt": "2026-12-03T08:21:18.079Z",
-      "title": "한동훈 국힘 복당, ‘반대’ 47.6% VS 찬성 35.4% - 주간경향",
-      "targetName": "한동훈"
-    },
-    "ae71f947a8a84a22e6f107e84eb3dd65160270befab9ed359c9ae385520796de": {
-      "seenAt": "2026-12-03T08:31:17.137Z",
-      "title": "한동훈 \"계엄은 큰 잘못, 국민과 당원께 사과...尹, 사과했으면\" - 조선일보",
-      "targetName": "한동훈"
-    },
-    "24a370496d983ecd1a2ab18e8a9bf68c104f62a2d101107ab284a67959ac98d4": {
-      "seenAt": "2026-12-03T08:31:17.879Z",
-      "title": "[영상] 정청래 향해 \"이리 오세요\" 자리 권하는 김민석 - OhmyNews",
-      "targetName": "김민석"
-    },
     "13d22f923bb8b057cb13700e6a441b34f81793a61e0f621d98224ba8f5aa78cd": {
       "seenAt": "2026-12-03T08:31:18.616Z",
       "title": "한동훈이 내란몰이? \"장동혁, 어불성설 이야기\"｜이현종의 뉴스쇼 [문화일보] #shorts - 문화일보",
@@ -2515,20 +2500,35 @@
       "seenAt": "2026-12-06T02:41:17.420Z",
       "title": "[속보] 깃발 든 정청래 “민주, 국민과 멀어지고 당원 뜻 외면” - 주간경향",
       "targetName": "정청래"
+    },
+    "4f51a9012d690ea84ab6cf954edb4eca42c44db2cb7a6e3d3b2c6bb3522927b0": {
+      "seenAt": "2026-12-06T02:51:16.520Z",
+      "title": "[속보] 정청래, 反김민석 깃발…“당대표 1인 중심 정당 안돼” - 중앙일보",
+      "targetName": "김민석"
+    },
+    "172898033018852b5013955352cccea116114536df705b80b8e87155d8128ed7": {
+      "seenAt": "2026-12-06T02:51:17.308Z",
+      "title": "[속보] 정청래 “위헌·범법정당 만든 게 누군가…’반분신’ 먹구름 해소해야“ - 연합뉴스TV",
+      "targetName": "정청래"
+    },
+    "31c787555671230145c4256de2b1bba63423e6b78529384308581b5104564d50": {
+      "seenAt": "2026-12-06T02:51:18.028Z",
+      "title": "조국 “‘내란격퇴연합’ 내부 균열…새로운 연합 만들어야” - 한겨레",
+      "targetName": "조국"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "4f51a9012d690ea84ab6cf954edb4eca42c44db2cb7a6e3d3b2c6bb3522927b0",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "[속보] 정청래, 反김민석 깃발…“당대표 1인 중심 정당 안돼” - 중앙일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmOFRFQVBxNzUzRjM3RzJ2dFJKUEszWnNndGNhclBsT2kwVHNKdHg1dzFfTVB5NnVQWTMyUlBaNENqcmR6Y3FOaFVrWlFhYktkdkxDWkJB?oc=5\" target=\"_blank\">[속보] 정청래, 反김민석 깃발…“당대표 1인 중심 정당 안돼”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중앙일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmOFRFQVBxNzUzRjM3RzJ2dFJKUEszWnNndGNhclBsT2kwVHNKdHg1dzFfTVB5NnVQWTMyUlBaNENqcmR6Y3FOaFVrWlFhYktkdkxDWkJB?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 01:48:53 GMT",
-        "source": "중앙일보",
+        "id": "705c91f1702ab42c14ce658d00ffdb2ae63b6916801f34d68433fa49d0fac64f",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "이재명 대통령 \"기업 저평가 요인 신속 제거\"…코리아 프리미엄 추진 - 국제뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE5LTmdmMU01T2h0SHdjZEdQWmlJS2t1SXpBVnVwaEVESjItMzQtTkdXNFMxTGZDdHJOV0lXLVh0MHcwb1lRNTJrcW0zZXd6V3RpUDU4OVZPQUZaZDZrb3J0NTNxOHVnWmNxM2VLLVJB?oc=5\" target=\"_blank\">이재명 대통령 \"기업 저평가 요인 신속 제거\"…코리아 프리미엄 추진</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">국제뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LTmdmMU01T2h0SHdjZEdQWmlJS2t1SXpBVnVwaEVESjItMzQtTkdXNFMxTGZDdHJOV0lXLVh0MHcwb1lRNTJrcW0zZXd6V3RpUDU4OVZPQUZaZDZrb3J0NTNxOHVnWmNxM2VLLVJB?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 01:54:35 GMT",
+        "source": "국제뉴스",
         "ageHours": 0.9
       },
       "delivered": [],
@@ -2536,42 +2536,74 @@
     },
     {
       "post": {
-        "id": "172898033018852b5013955352cccea116114536df705b80b8e87155d8128ed7",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "[속보] 정청래 “위헌·범법정당 만든 게 누군가…’반분신’ 먹구름 해소해야“ - 연합뉴스TV",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FNW9jbVRBUTlwdTNHOHRzNmdqS2l5S2pSX1Z5RTgza3pJUnhkX3JJUDNod1BxeUhuV2lBbXZLdVk2ZFI0NnBYMHJNeG5ELU9iMWdHaTBMWnZIM3pEa1VzZ0loaDgwMGc?oc=5\" target=\"_blank\">[속보] 정청래 “위헌·범법정당 만든 게 누군가…’반분신’ 먹구름 해소해야“</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스TV</font>",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FNW9jbVRBUTlwdTNHOHRzNmdqS2l5S2pSX1Z5RTgza3pJUnhkX3JJUDNod1BxeUhuV2lBbXZLdVk2ZFI0NnBYMHJNeG5ELU9iMWdHaTBMWnZIM3pEa1VzZ0loaDgwMGc?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 01:56:00 GMT",
+        "id": "929904e184951d4092eb3642f15bd7fc54ea5617195409a9ec8cc693809e53f5",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "정청래 \"무기력 빠진 민주당 개혁 깃발 들겠다\"…김민석 체제 비판 - 연합뉴스TV",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45SXJscWtzT2ZGSk1pNm1VMXJnUXA0b3pqa1VRdTkxM082LW5iZlliOVVScENOSjg1M2pmaGV6S0dOejlFTDM2amhYT3BScDhkWUctdWRfT09jZzZRNkQ3SGZiOFd2a0E?oc=5\" target=\"_blank\">정청래 \"무기력 빠진 민주당 개혁 깃발 들겠다\"…김민석 체제 비판</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스TV</font>",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45SXJscWtzT2ZGSk1pNm1VMXJnUXA0b3pqa1VRdTkxM082LW5iZlliOVVScENOSjg1M2pmaGV6S0dOejlFTDM2amhYT3BScDhkWUctdWRfT09jZzZRNkQ3SGZiOFd2a0E?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 02:34:00 GMT",
         "source": "연합뉴스TV",
-        "ageHours": 0.8
+        "ageHours": 0.3
       },
       "delivered": [],
       "archived": false
     },
     {
       "post": {
-        "id": "31c787555671230145c4256de2b1bba63423e6b78529384308581b5104564d50",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "조국 “‘내란격퇴연합’ 내부 균열…새로운 연합 만들어야” - 한겨레",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE93aFNNanY4OWlJdU56Mm5vSmk2VTNxVGt6al9xX2J6LS1YX0VjSnZXQ3ZnNjVjUC1yb3JBelNpSHV1VjFJSVhiRHJYOXdIdnd3NTNxRE42S1RibzJkeFpZTzBFemZoaHNzc3JnWEpBODB6akZr?oc=5\" target=\"_blank\">조국 “‘내란격퇴연합’ 내부 균열…새로운 연합 만들어야”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한겨레</font>",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93aFNNanY4OWlJdU56Mm5vSmk2VTNxVGt6al9xX2J6LS1YX0VjSnZXQ3ZnNjVjUC1yb3JBelNpSHV1VjFJSVhiRHJYOXdIdnd3NTNxRE42S1RibzJkeFpZTzBFemZoaHNzc3JnWEpBODB6akZr?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 02:33:00 GMT",
-        "source": "한겨레",
-        "ageHours": 0.1
+        "id": "2290b1f9810a83b4c035f6a071fd8556c919bb56fe5a325a5b484f5110e53978",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "정청래 \"'위헌·범법위험' 정당 만든게 누군가\"…金체제에 반기(종합) - 연합뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BNWxnS2xEYkpVYkRIczQxeEdOcHdGWDNVSDBRRkc5Q3hOcDNqQW9DSlJMY1ZfanF6VHNnWHNUUy1DZWFvczFQTG1uZW5DT0FkYjMzeFphUlJoRW_SAWBBVV95cUxPUExxdUswY2R4dDRFVVcxaHpTSGR2WHdIMmV4bUR2b0wxU01qYWk3LWo1OElRTE5pNGtyOG12T1dOLUZjd3UwQWQ3ZDQ5S0h1MV83ZUhwSF90OU15ZlluczU?oc=5\" target=\"_blank\">정청래 \"'위헌·범법위험' 정당 만든게 누군가\"…金체제에 반기(종합)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BNWxnS2xEYkpVYkRIczQxeEdOcHdGWDNVSDBRRkc5Q3hOcDNqQW9DSlJMY1ZfanF6VHNnWHNUUy1DZWFvczFQTG1uZW5DT0FkYjMzeFphUlJoRW_SAWBBVV95cUxPUExxdUswY2R4dDRFVVcxaHpTSGR2WHdIMmV4bUR2b0wxU01qYWk3LWo1OElRTE5pNGtyOG12T1dOLUZjd3UwQWQ3ZDQ5S0h1MV83ZUhwSF90OU15ZlluczU?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 02:34:55 GMT",
+        "source": "연합뉴스",
+        "ageHours": 0.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "37dbc77b1f22fa8a16231bdd4318b4f5f30165e87532d466c967bfeace2f14aa",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "정청래 “민주당, 무능·무기력에 빠져”… 10대 개혁과제 제안 - 천지일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1VVi01RGZkTXZJVllTanpTbFJaeUsxMWlMaUU2SnNxbUx2bFlrVzVUNXJROGJ3Wm45d3pNdWVMTllWdTkyTHRPVHNPenNBd25UdkdBRHlrZUxUOVJqU1VkUjdtWTlHTXJtV2c?oc=5\" target=\"_blank\">정청래 “민주당, 무능·무기력에 빠져”… 10대 개혁과제 제안</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">천지일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VVi01RGZkTXZJVllTanpTbFJaeUsxMWlMaUU2SnNxbUx2bFlrVzVUNXJROGJ3Wm45d3pNdWVMTllWdTkyTHRPVHNPenNBd25UdkdBRHlrZUxUOVJqU1VkUjdtWTlHTXJtV2c?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 02:11:44 GMT",
+        "source": "천지일보",
+        "ageHours": 0.7
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "eb25477e305da19837df2187dc0fd30b66e8f17683b41944186f4d3d28598498",
+        "targetId": "lee_junseok",
+        "targetName": "이준석",
+        "targetTitle": "개혁신당 의원",
+        "title": "정치권 강타한 이준석의 ‘SNS 정치’…소통도 대응도 페북으로 - JTBC",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE16N2dOVG12cnJVQWFBOEpfT1pDd3FKcGdHNWlmbG8tQ3F6d2hJVmNvc1VLSDcwcGRMWWNsWC1oWEFwbGRxdXlTYmZ6NEVaQjlnNjEzag?oc=5\" target=\"_blank\">정치권 강타한 이준석의 ‘SNS 정치’…소통도 대응도 페북으로</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">JTBC</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16N2dOVG12cnJVQWFBOEpfT1pDd3FKcGdHNWlmbG8tQ3F6d2hJVmNvc1VLSDcwcGRMWWNsWC1oWEFwbGRxdXlTYmZ6NEVaQjlnNjEzag?oc=5",
+        "pubDate": "Sat, 05 Dec 2026 21:40:48 GMT",
+        "source": "JTBC",
+        "ageHours": 5.2
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "82a0e3c0799ab5bbfd5a8566fb09eb50a901a276359519f010396efe52350be3",
-    "title": "[속보] 깃발 든 정청래 “민주, 국민과 멀어지고 당원 뜻 외면” - 주간경향",
+    "postId": "31c787555671230145c4256de2b1bba63423e6b78529384308581b5104564d50",
+    "title": "조국 “‘내란격퇴연합’ 내부 균열…새로운 연합 만들어야” - 한겨레",
     "bot": "jongsuk_pol_bot",
-    "runId": "47599473496",
-    "sentAt": "2026-12-06T02:41:17.073Z"
+    "runId": "47600297502",
+    "sentAt": "2026-12-06T02:51:17.674Z"
   }
 }
