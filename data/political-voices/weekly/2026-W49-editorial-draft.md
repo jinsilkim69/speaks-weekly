@@ -15900,3 +15900,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈, 한준호에 “하나둘씩 작은 거짓말 하는 사람들, 안걸리면 거짓에 탑 쌓아” - 주간경향
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈, 한준호에 “하나둘씩 작은 거짓말 하는 사람들, 안걸리면 거짓에 탑 쌓아”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XcXM3N3l6ZW1Fa3gydEVnLTQ1WEowSk1Tc1ViVDdCTF9IdWVrcUZNM18zMndxNGZIdUM3bVo1aVdiTWZaWUxwdDhXN0ZKbW9mOURBTThweGpsZ3V4UkE?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 비판과 반박 이어져…수사기록 공개·복당 논란의 쟁점은 - CBC뉴스
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 비판과 반박 이어져…수사기록 공개·복당 논란의 쟁점은
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpd05tX3VUXzNvT2dkUjllYXdaNHRkRUxBajFsajdHdVd5MzVaX2xrRXgwVklNV1Q2QmxIVlNQSVRWVFJXTVBrSldkQWttRmRZcC02ZGJHTk1ZOUZBT3g2ci01Y0FEb2s?oc=5)
+
+---
+
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 싱가포르 출장 이준석 "한준호 인종혐오 발언 논란 확산…李 정리해야" - 뉴스1
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 싱가포르 출장 이준석 "한준호 인종혐오 발언 논란 확산…李 정리해야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RSHBsV0puQVBvbktuR0NzRTl4N3V0MEVuUEtmb28yVk1LUGtBTllLTzhqZ1ZkLU9uNnhhMFBWYVA4TFRndzJnVWlHaWhrR2dRWW9aTzBWT2h2dw?oc=5)
+
+---
+
