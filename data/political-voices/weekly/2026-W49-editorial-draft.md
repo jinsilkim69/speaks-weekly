@@ -17876,3 +17876,29 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석, 정청래 지도부 비판에 “이재명 정부 성공과 당의 단결이 대원칙” - 신문고뉴스
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석, 정청래 지도부 비판에 “이재명 정부 성공과 당의 단결이 대원칙”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiR0FVX3lxTE14QTZZaE5mbGV6VGUtWGJqVEtCUzFzWlJWbGZodVAtLUNuTld4cFV1c2I1TXBRRWZEZkRMdGFJVnFUWWREOTVZ?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump Shares Before and ‘After’ Kennedy Center Images - Newsweek
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump Shares Before and ‘After’ Kennedy Center Images
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWlVyRVhCYnJKR2YxRC1UUHBQRXFIcmt4dzkwdjhFYnlaQk5hLUhOcmFjTVVRWEM3OGlNVGxzQW1fZkZNNVlNUDdoM29CTE1ubDF0YkVZVVJBOU44VGNSbUtYN0VQdHRnZHBNaVhvajhHN1pCR1k0c0hySHNEay13Mzh4Wm1yUFd6YlZtSjNR?oc=5)
+
+---
+
