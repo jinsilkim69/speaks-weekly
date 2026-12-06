@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T19:01:15.766Z",
+  "lastCheckedAt": "2026-12-06T19:11:14.215Z",
   "seenPostIds": {
-    "8da3cce315d63712becad49e6c729a9753c78964ae4359d8a4634db7a3885e70": {
-      "seenAt": "2026-12-04T02:11:19.245Z",
-      "title": "젠슨 황, 美상원서 여야 협공 … \"중국에 조국 팔아넘겼다\" 맹비난 - 뉴데일리",
-      "targetName": "조국"
-    },
     "70f8d9021dda69c16cd1900425a95413ea0c50f2649e2de2119514a3d013ca97": {
       "seenAt": "2026-12-04T02:21:16.300Z",
       "title": "이 대통령 지지율 40%, 1%p↓... 장래 지도자, 한동훈·오세훈·조국 순 [한국갤럽] - 여성신문",
@@ -2507,12 +2502,31 @@
       "targetName": "한동훈"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "08afd5a190aab7d71b888fb6497e672562a064fdbe0d6b959cc9544f334d776a",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump Media’s week-old loans from the president’s crypto allies are already under strain - Citation Needed by Molly White",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE51ZHBGWk1PQWJEUW5CdTUtclRzdTZWRHpwcXpjZl9udFZvazZBRXdYY1pJWjkxMXJQdXJmWXhwVVgzR1RxVmI0QnIzcHRuLV9ldU13MzRMc18tV1puT1dORHBILVA0T2cxUU1hMHp6cDEwZzdlMVh4NXNQZw?oc=5\" target=\"_blank\">Trump Media’s week-old loans from the president’s crypto allies are already under strain</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Citation Needed by Molly White</font>",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51ZHBGWk1PQWJEUW5CdTUtclRzdTZWRHpwcXpjZl9udFZvazZBRXdYY1pJWjkxMXJQdXJmWXhwVVgzR1RxVmI0QnIzcHRuLV9ldU13MzRMc18tV1puT1dORHBILVA0T2cxUU1hMHp6cDEwZzdlMVh4NXNQZw?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 16:30:53 GMT",
+        "source": "Citation Needed by Molly White",
+        "ageHours": 2.7
+      },
+      "delivered": [
+        "7feb08519b5a3fb6ed164637254ee2b714d6a2d9ee36ef370074d084638ccc5a"
+      ],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "29f7138e3196dfb0ec5469e6ad281ae79cc13ccf8fbfe4f4813ce22b3f96d9f1",
-    "title": "'수사기록 SNS 공개' 한동훈 정조준한 경찰…법리 벽 넘을까 - 연합뉴스",
+    "postId": "08afd5a190aab7d71b888fb6497e672562a064fdbe0d6b959cc9544f334d776a",
+    "title": "Trump Media’s week-old loans from the president’s crypto allies are already under strain - Citation Needed by Molly White",
     "bot": "jongsuk_pol_bot",
-    "runId": "47688766462",
-    "sentAt": "2026-12-06T19:01:17.038Z"
+    "runId": "47689842091",
+    "sentAt": "2026-12-06T19:11:14.844Z"
   }
 }
