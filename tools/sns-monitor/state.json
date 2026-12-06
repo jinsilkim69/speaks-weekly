@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T00:51:13.152Z",
+  "lastCheckedAt": "2026-12-06T01:01:20.774Z",
   "seenPostIds": {
-    "8ba2fb784cbcf9d36342b3e523884e9f1267af6f88f41c61b749951513a540a3": {
-      "seenAt": "2026-12-03T06:51:18.027Z",
-      "title": "與정청래, 송영길 '최민희 강을 건너야' 발언에…\"입도 싸고 다언이 병\" - 머니투데이",
-      "targetName": "송영길"
-    },
     "1e15a81de3de543cb57e6a1b0ae906fb530eb0a38437782f9540654d3a4dd8e8": {
       "seenAt": "2026-12-03T06:51:18.720Z",
       "title": "송영길 \"최민희의 강 같이 건너야\"…정청래 \"무자격자 나서\"(종합) - 연합뉴스",
@@ -2505,14 +2500,62 @@
       "seenAt": "2026-12-06T00:51:14.302Z",
       "title": "“뻔뻔한 지도부, 당권은 짧다”…‘정청래 사퇴론’ 광주서도 터져나왔다 - 동아일보",
       "targetName": "정청래"
+    },
+    "88ffd2f8d14fa91297eb8da02d80ff05412aba9a48388cde8c21bec0daf3d3f0": {
+      "seenAt": "2026-12-06T01:01:22.326Z",
+      "title": "정청래, 反김민석 깃발들고 투쟁 나서나…오늘 국회서 기자회견 - BBS 불교방송",
+      "targetName": "김민석"
+    },
+    "977ae572fa0caf34faa3792833ae36d2c842ef5555dde2961caf704e7f8f5c3d": {
+      "seenAt": "2026-12-06T01:01:23.072Z",
+      "title": "정청래, 反김민석 깃발들고 투쟁 나서나…오늘 국회서 기자회견 - BBS 불교방송",
+      "targetName": "정청래"
+    },
+    "e547873b6df312cc4bfaa1979d341f7be12f89cca2983ceb03fc914acdacd76f": {
+      "seenAt": "2026-12-06T01:01:23.899Z",
+      "title": "이준석 \"싱가포르서 한준호 '인종 발언' 일파만파\" - 뉴시스",
+      "targetName": "이준석"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "0c73d3d7218a9e6905fd455a5d260c392ff4e12b180595e03145937d4d8cdc30",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조빠(조국 열성 지지자)들이 심히 두려워하는 한준호 장관 후보자 - 브레이크뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiQkFVX3lxTFBrNGdkbG0wMzV3Rmt1MGZZSFFPS3NtN2VWb2p5QWNHQzZTdjlyQ1ZaTzRONmgtcVdUTUp0SFhhUTAzZw?oc=5\" target=\"_blank\">조빠(조국 열성 지지자)들이 심히 두려워하는 한준호 장관 후보자</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">브레이크뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBrNGdkbG0wMzV3Rmt1MGZZSFFPS3NtN2VWb2p5QWNHQzZTdjlyQ1ZaTzRONmgtcVdUTUp0SFhhUTAzZw?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 00:43:00 GMT",
+        "source": "브레이크뉴스",
+        "ageHours": 0.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "e1885f69409c860b59f88bcfc6cf5196cdbf2d3148497cb413a2100115637314",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "US President Donald Trump was among those who shared the video, posting it to his more than 13 million followers on Truth Social - Facebook",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxQd0FmS2pveFdUX1pKcERMQXdjR2JHN2NlSG9yRVlXbTlaRGdzU0VjN2NZTHVqLWhFczVxMzJuOGJ6Vm1uNHowcF9HWE5lTE9HeUE3RlZVMjdHU01FYzhteEFTRk91TWs2Zlh1UXRZdWx6dm55NC01NTg5NjZCZHdaTnZCWHVCRHVTb2tRSlF2TzFhY3ZnQXlkVDVVZEVlYjhRQkUzZDRMVDhwTF9VWktUNTR0N29ENnNzck5TMmk5VTlxTE04Wk1JNjVqa2ROaEtHVUVZV2hUY2g4YVZRS0d0UQ?oc=5\" target=\"_blank\">US President Donald Trump was among those who shared the video, posting it to his more than 13 million followers on Truth Social</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Facebook</font>",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQd0FmS2pveFdUX1pKcERMQXdjR2JHN2NlSG9yRVlXbTlaRGdzU0VjN2NZTHVqLWhFczVxMzJuOGJ6Vm1uNHowcF9HWE5lTE9HeUE3RlZVMjdHU01FYzhteEFTRk91TWs2Zlh1UXRZdWx6dm55NC01NTg5NjZCZHdaTnZCWHVCRHVTb2tRSlF2TzFhY3ZnQXlkVDVVZEVlYjhRQkUzZDRMVDhwTF9VWktUNTR0N29ENnNzck5TMmk5VTlxTE04Wk1JNjVqa2ROaEtHVUVZV2hUY2g4YVZRS0d0UQ?oc=5",
+        "pubDate": "Sat, 05 Dec 2026 18:51:39 GMT",
+        "source": "Facebook",
+        "ageHours": 6.2
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "c3b7fedc8db97444086167b7fe8813b95eb70f44da7b840a73f97100a84d9622",
-    "title": "“뻔뻔한 지도부, 당권은 짧다”…‘정청래 사퇴론’ 광주서도 터져나왔다 - 동아일보",
+    "postId": "e547873b6df312cc4bfaa1979d341f7be12f89cca2983ceb03fc914acdacd76f",
+    "title": "이준석 \"싱가포르서 한준호 '인종 발언' 일파만파\" - 뉴시스",
     "bot": "jongsuk_pol_bot",
-    "runId": "47589951187",
-    "sentAt": "2026-12-06T00:51:13.775Z"
+    "runId": "47590844552",
+    "sentAt": "2026-12-06T01:01:23.503Z"
   }
 }
