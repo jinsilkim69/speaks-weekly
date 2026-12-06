@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T10:41:18.875Z",
+  "lastCheckedAt": "2026-12-06T10:51:21.924Z",
   "seenPostIds": {
-    "d6231a008086b6b9e634cfd713c86951570b86af231bcca9b6684b9f4b4f46c1": {
-      "seenAt": "2026-12-03T18:41:21.423Z",
-      "title": "Raging Trump unleashes on ‘Pocahontas’ Warren for ‘grilling’ Jensen Huang in Senate hearing - The Independent",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "5003f19fd64642fc4ab98b76fc774a76863368ebb6710a42e757ae5a345cf6a5": {
       "seenAt": "2026-12-03T18:41:22.861Z",
       "title": "박지원 \"한동훈, 남의 자식은 파헤치고 자기 자식은 이모 찬스\" - JTBC",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-06T10:41:20.442Z",
       "title": "조국 “내란격퇴연합 와해중…새 연합 만들어야” - 한겨레",
       "targetName": "조국"
+    },
+    "dc562ee909f643b006db27cce291ce3d554e04f69da000c4982de1f45f5c9293": {
+      "seenAt": "2026-12-06T10:51:23.862Z",
+      "title": "정청래, 김민석 체제에 반기 “무능한 정당 된 민주당 쇄신” - 한겨레",
+      "targetName": "김민석"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "996560176b89990a5d7a3f046e6a1fe0a6c6c9f158f726499c909b2630bd5919",
-    "title": "조국 “내란격퇴연합 와해중…새 연합 만들어야” - 한겨레",
+    "postId": "dc562ee909f643b006db27cce291ce3d554e04f69da000c4982de1f45f5c9293",
+    "title": "정청래, 김민석 체제에 반기 “무능한 정당 된 민주당 쇄신” - 한겨레",
     "bot": "jongsuk_pol_bot",
-    "runId": "47639748317",
-    "sentAt": "2026-12-06T10:41:19.864Z"
+    "runId": "47640633036",
+    "sentAt": "2026-12-06T10:51:23.108Z"
   }
 }
