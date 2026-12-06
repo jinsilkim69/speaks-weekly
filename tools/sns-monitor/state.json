@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T03:21:14.719Z",
+  "lastCheckedAt": "2026-12-06T03:31:14.221Z",
   "seenPostIds": {
-    "a4fdd55e25878357a1101316624212535e540477764a40bf4d45c806f3257fd2": {
-      "seenAt": "2026-12-03T09:01:17.660Z",
-      "title": "김민석 비판해 중징계 받은 조용우 “입틀막 정치 탄압” - 부산일보",
-      "targetName": "김민석"
-    },
-    "077116b9e586cb452967936cbd3ef9124476fa513b79b390524e478ac37d4c73": {
-      "seenAt": "2026-12-03T09:11:18.351Z",
-      "title": "송영길 \"최민희의 강 건너야\"… 정청래 \"무자격자가 나서면 될 일도 안 돼\" | - 대전일보",
-      "targetName": "송영길"
-    },
-    "6af87d868f10dd7a78448a2c553113ad87c54b24e89a9d7407035b2b283b2962": {
-      "seenAt": "2026-12-03T09:11:19.012Z",
-      "title": "Trump pardons boxing legend Joe Louis over tax issues - Al Jazeera",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "917cba1f1da545db63f109dda13e3bed080de7dac95c4e480f58a64bff32f646": {
       "seenAt": "2026-12-03T09:21:20.203Z",
       "title": "천하람 \"조희대 탄핵 사유 쥐어짜서 만드나\" - 경인종합일보",
@@ -2515,57 +2500,19 @@
       "seenAt": "2026-12-06T03:21:17.269Z",
       "title": "정청래 \"민주당, 무책임·무능\"‥靑 만찬 앞두고 김민석 체제 직격 - MBC 뉴스",
       "targetName": "김민석"
+    },
+    "c0d55cf8693641d6db3f91fe22e38056cbd375e94c029716a9bde2d09eca7cb1": {
+      "seenAt": "2026-12-06T03:31:15.839Z",
+      "title": "정청래 \"민주당, 무책임·무능\"‥靑 만찬 앞두고 김민석 체제 직격 - MBC 뉴스",
+      "targetName": "정청래"
+    },
+    "0befbe036dd5c220431680d27df7aa30b53486e626dabaf8fba307744cc5439e": {
+      "seenAt": "2026-12-06T03:31:17.200Z",
+      "title": "이재명 대통령 “극과 극은 통한다” 발언 논란 폭발 - 위키트리",
+      "targetName": "이재명"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "e55c02d240f1dec3ee7b5efc9c7a3ad48be52ca6f61694560a28ff4e6ba414b1",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "정청래, 김민석 체제에 공개 반기 … \"민주당 무결정·무결단·무단결\" - 뉴데일리",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE5XQW82aXpmWWRFbmV5X0twOU5jbkRYTjk0MWcwaVVIUkF5VENrRng5WHdtb3IyNDhWMFZiWEh2VTk5eTNqYXpvdDBCUmtkZDIxdm5vOENLWHo2eXIyZ2I2UDZnd0J5SzJMaWN1MmZxM3BSN2FFb2p5V2cxMNIBgAFBVV95cUxPQ1ZWRDFrV3o4U2VJaEdHU1NkMlNvR192SFFiQWt4amEyb2dzWkF0RVpPLXgxYTV1VjluTnljQ1drdEI1Skl5OFdkSVZ5YlBXOThKOFlqSDVTOFVycHZPd0hOaVVPMjZtMXpHSjZobUdRNXBTeF9lRGdwUlQ4djdDRw?oc=5\" target=\"_blank\">정청래, 김민석 체제에 공개 반기 … \"민주당 무결정·무결단·무단결\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴데일리</font>",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5XQW82aXpmWWRFbmV5X0twOU5jbkRYTjk0MWcwaVVIUkF5VENrRng5WHdtb3IyNDhWMFZiWEh2VTk5eTNqYXpvdDBCUmtkZDIxdm5vOENLWHo2eXIyZ2I2UDZnd0J5SzJMaWN1MmZxM3BSN2FFb2p5V2cxMNIBgAFBVV95cUxPQ1ZWRDFrV3o4U2VJaEdHU1NkMlNvR192SFFiQWt4amEyb2dzWkF0RVpPLXgxYTV1VjluTnljQ1drdEI1Skl5OFdkSVZ5YlBXOThKOFlqSDVTOFVycHZPd0hOaVVPMjZtMXpHSjZobUdRNXBTeF9lRGdwUlQ4djdDRw?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 02:28:00 GMT",
-        "source": "뉴데일리",
-        "ageHours": 0.7
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "c0d55cf8693641d6db3f91fe22e38056cbd375e94c029716a9bde2d09eca7cb1",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "정청래 \"민주당, 무책임·무능\"‥靑 만찬 앞두고 김민석 체제 직격 - MBC 뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE1YYm52RlgtUEl1ckxMVk5WRmdLbi00eVR0Y3ZieHhybkRKNGFXTTdOQzY2NTNxbTE0cGRSN25jZWc5allVU1ExcGtBN2E0Rm02ZlNJNzY0a1pSTkxMWnJpNkJlME5ETVVmbDZzcW5VUWp0SzA3UE5vLdIBeEFVX3lxTE1TS0pRZXlKVFk4LWYtbzF1T1FtbGVoeE1mNnk0d1pYaWxfalFVQXB3ZVZ5YjhlYVN3MU1NdUZyTjd6RzRkc3Z5YmRUN0x4cjhOaG5rd2lCRTc1MDVXTHRZa2Vidk1hNmVzSUQwVVR4YWkxcDkwcjZrRg?oc=5\" target=\"_blank\">정청래 \"민주당, 무책임·무능\"‥靑 만찬 앞두고 김민석 체제 직격</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MBC 뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YYm52RlgtUEl1ckxMVk5WRmdLbi00eVR0Y3ZieHhybkRKNGFXTTdOQzY2NTNxbTE0cGRSN25jZWc5allVU1ExcGtBN2E0Rm02ZlNJNzY0a1pSTkxMWnJpNkJlME5ETVVmbDZzcW5VUWp0SzA3UE5vLdIBeEFVX3lxTE1TS0pRZXlKVFk4LWYtbzF1T1FtbGVoeE1mNnk0d1pYaWxfalFVQXB3ZVZ5YjhlYVN3MU1NdUZyTjd6RzRkc3Z5YmRUN0x4cjhOaG5rd2lCRTc1MDVXTHRZa2Vidk1hNmVzSUQwVVR4YWkxcDkwcjZrRg?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 02:39:05 GMT",
-        "source": "MBC 뉴스",
-        "ageHours": 0.5
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "0befbe036dd5c220431680d27df7aa30b53486e626dabaf8fba307744cc5439e",
-        "targetId": "lee_jaemyung",
-        "targetName": "이재명",
-        "targetTitle": "대통령",
-        "title": "이재명 대통령 “극과 극은 통한다” 발언 논란 폭발 - 위키트리",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wSW82V2hFVG8yTjRNZHVsY1JSdEtIOHE0eHFLNndGczdEZGc0UFJTSjJMY0xOTWp6bkppYjZKbDNRaERmOUNoaEJzdkFfc0tBYkszc2dB?oc=5\" target=\"_blank\">이재명 대통령 “극과 극은 통한다” 발언 논란 폭발</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">위키트리</font>",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wSW82V2hFVG8yTjRNZHVsY1JSdEtIOHE0eHFLNndGczdEZGc0UFJTSjJMY0xOTWp6bkppYjZKbDNRaERmOUNoaEJzdkFfc0tBYkszc2dB?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 01:47:00 GMT",
-        "source": "위키트리",
-        "ageHours": 1.6
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "d7bee2cf2ff0a3015ee854f20aba115d89c2e1db8fb9804d7e66d2c2e0e6e827",
@@ -2645,13 +2592,47 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "8b4e2e6015d62480762c7b4422d05ec388ab8f8aa31ed3a931114675844c922b",
+        "targetId": "song_younggil",
+        "targetName": "송영길",
+        "targetTitle": "소나무당 대표",
+        "title": "풍향계｜말 안 하겠다던 송영길, 정청래에게 강부터 건너라 했다 - OBC 뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE80RXN6TkhDSkl2NTMxV1NsYUptcmFqWFJqU0UyTkFDR2twLTdvSlFjMkNNRDUyZFVab3p1NjZVN3NENVUyeHBBbnVRV3pVNk9qT3NHSWNHTnZfdUVBVjFNTEFhbXEwMjFXNGc?oc=5\" target=\"_blank\">풍향계｜말 안 하겠다던 송영길, 정청래에게 강부터 건너라 했다</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OBC 뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80RXN6TkhDSkl2NTMxV1NsYUptcmFqWFJqU0UyTkFDR2twLTdvSlFjMkNNRDUyZFVab3p1NjZVN3NENVUyeHBBbnVRV3pVNk9qT3NHSWNHTnZfdUVBVjFNTEFhbXEwMjFXNGc?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 03:19:06 GMT",
+        "source": "OBC 뉴스",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "e55c02d240f1dec3ee7b5efc9c7a3ad48be52ca6f61694560a28ff4e6ba414b1",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "정청래, 김민석 체제에 공개 반기 … \"민주당 무결정·무결단·무단결\" - 뉴데일리",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE5XQW82aXpmWWRFbmV5X0twOU5jbkRYTjk0MWcwaVVIUkF5VENrRng5WHdtb3IyNDhWMFZiWEh2VTk5eTNqYXpvdDBCUmtkZDIxdm5vOENLWHo2eXIyZ2I2UDZnd0J5SzJMaWN1MmZxM3BSN2FFb2p5V2cxMNIBgAFBVV95cUxPQ1ZWRDFrV3o4U2VJaEdHU1NkMlNvR192SFFiQWt4amEyb2dzWkF0RVpPLXgxYTV1VjluTnljQ1drdEI1Skl5OFdkSVZ5YlBXOThKOFlqSDVTOFVycHZPd0hOaVVPMjZtMXpHSjZobUdRNXBTeF9lRGdwUlQ4djdDRw?oc=5\" target=\"_blank\">정청래, 김민석 체제에 공개 반기 … \"민주당 무결정·무결단·무단결\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴데일리</font>",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5XQW82aXpmWWRFbmV5X0twOU5jbkRYTjk0MWcwaVVIUkF5VENrRng5WHdtb3IyNDhWMFZiWEh2VTk5eTNqYXpvdDBCUmtkZDIxdm5vOENLWHo2eXIyZ2I2UDZnd0J5SzJMaWN1MmZxM3BSN2FFb2p5V2cxMNIBgAFBVV95cUxPQ1ZWRDFrV3o4U2VJaEdHU1NkMlNvR192SFFiQWt4amEyb2dzWkF0RVpPLXgxYTV1VjluTnljQ1drdEI1Skl5OFdkSVZ5YlBXOThKOFlqSDVTOFVycHZPd0hOaVVPMjZtMXpHSjZobUdRNXBTeF9lRGdwUlQ4djdDRw?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 02:28:00 GMT",
+        "source": "뉴데일리",
+        "ageHours": 0.7
+      },
+      "delivered": [
+        "7feb08519b5a3fb6ed164637254ee2b714d6a2d9ee36ef370074d084638ccc5a"
+      ],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "162229957b5579ae0f0cf5bae04dfe95e9edcee822087f94c84c670b8b89d3a9",
-    "title": "정청래 \"민주당, 무책임·무능\"‥靑 만찬 앞두고 김민석 체제 직격 - MBC 뉴스",
+    "postId": "0befbe036dd5c220431680d27df7aa30b53486e626dabaf8fba307744cc5439e",
+    "title": "이재명 대통령 “극과 극은 통한다” 발언 논란 폭발 - 위키트리",
     "bot": "jongsuk_pol_bot",
-    "runId": "47602790621",
-    "sentAt": "2026-12-06T03:21:16.900Z"
+    "runId": "47603652880",
+    "sentAt": "2026-12-06T03:31:16.867Z"
   }
 }

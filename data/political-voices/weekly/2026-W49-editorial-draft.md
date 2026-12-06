@@ -16524,3 +16524,29 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 "민주당, 무책임·무능"‥靑 만찬 앞두고 김민석 체제 직격 - MBC 뉴스
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 "민주당, 무책임·무능"‥靑 만찬 앞두고 김민석 체제 직격
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTE1YYm52RlgtUEl1ckxMVk5WRmdLbi00eVR0Y3ZieHhybkRKNGFXTTdOQzY2NTNxbTE0cGRSN25jZWc5allVU1ExcGtBN2E0Rm02ZlNJNzY0a1pSTkxMWnJpNkJlME5ETVVmbDZzcW5VUWp0SzA3UE5vLdIBeEFVX3lxTE1TS0pRZXlKVFk4LWYtbzF1T1FtbGVoeE1mNnk0d1pYaWxfalFVQXB3ZVZ5YjhlYVN3MU1NdUZyTjd6RzRkc3Z5YmRUN0x4cjhOaG5rd2lCRTc1MDVXTHRZa2Vidk1hNmVzSUQwVVR4YWkxcDkwcjZrRg?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 “극과 극은 통한다” 발언 논란 폭발 - 위키트리
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 “극과 극은 통한다” 발언 논란 폭발
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wSW82V2hFVG8yTjRNZHVsY1JSdEtIOHE0eHFLNndGczdEZGc0UFJTSjJMY0xOTWp6bkppYjZKbDNRaERmOUNoaEJzdkFfc0tBYkszc2dB?oc=5)
+
+---
+
