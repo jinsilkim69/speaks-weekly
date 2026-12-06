@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-06T20:41:16.765Z",
+  "lastCheckedAt": "2026-12-06T20:51:13.923Z",
   "seenPostIds": {
     "535f466c050333aeec5ddad0cde98fadd34308f228d423910abe6aae3fb6fd53": {
       "seenAt": "2026-12-04T02:41:17.229Z",
@@ -2500,14 +2500,24 @@
       "seenAt": "2026-12-06T20:31:14.888Z",
       "title": "Trump Posts Images of a Transformed Kennedy Center - The New York Times",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "368d440265c64aaa29b11b1c35d4cad947af9819940cb16914fb667c15cfecec": {
+      "seenAt": "2026-12-06T20:51:15.364Z",
+      "title": "정청래 \"위헌·범법 정당 만든 것 누구\"…김민석 체제에 반기 - 연합뉴스TV",
+      "targetName": "김민석"
+    },
+    "0029e8edd6efc46a0e6551ea952521151ef89b0df03e85d735d97041e6e9e3aa": {
+      "seenAt": "2026-12-06T20:51:16.010Z",
+      "title": "Trump, 80, Leaves Reporters Hanging to Post Bunny Video - The Daily Beast",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "df6fa14152030ada5a7f2c3dfbe08d96f19e2e9b7f729217bd47697610c7f029",
-    "title": "Trump Posts Images of a Transformed Kennedy Center - The New York Times",
+    "postId": "0029e8edd6efc46a0e6551ea952521151ef89b0df03e85d735d97041e6e9e3aa",
+    "title": "Trump, 80, Leaves Reporters Hanging to Post Bunny Video - The Daily Beast",
     "bot": "jongsuk_pol_bot",
-    "runId": "47698109829",
-    "sentAt": "2026-12-06T20:31:14.407Z"
+    "runId": "47700172607",
+    "sentAt": "2026-12-06T20:51:15.688Z"
   }
 }
