@@ -16095,3 +16095,16 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 페이스북 수사기록, 면책특권 안 된다…경찰 '법리 벽' 넘을까 - 공감신문
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 페이스북 수사기록, 면책특권 안 된다…경찰 '법리 벽' 넘을까
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PYUpMSmpSc2lsd0RhbGxldi1VS2MxRDNndU5BRDNDWnZrUmcwNGtuUXNua2doLV9abFdZX2dyelE5Yml1TGI4ZVh4TzA3czROWXp2QlJQY2llTXdtWERMdjBkQVRRTjBB?oc=5)
+
+---
+
