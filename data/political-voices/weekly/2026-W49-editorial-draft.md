@@ -16628,3 +16628,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래, 김민석 체제에 공개 반기 … "민주당 무결정·무결단·무단결" - 뉴데일리
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 김민석 체제에 공개 반기 … "민주당 무결정·무결단·무단결"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMie0FVX3lxTE5XQW82aXpmWWRFbmV5X0twOU5jbkRYTjk0MWcwaVVIUkF5VENrRng5WHdtb3IyNDhWMFZiWEh2VTk5eTNqYXpvdDBCUmtkZDIxdm5vOENLWHo2eXIyZ2I2UDZnd0J5SzJMaWN1MmZxM3BSN2FFb2p5V2cxMNIBgAFBVV95cUxPQ1ZWRDFrV3o4U2VJaEdHU1NkMlNvR192SFFiQWt4amEyb2dzWkF0RVpPLXgxYTV1VjluTnljQ1drdEI1Skl5OFdkSVZ5YlBXOThKOFlqSDVTOFVycHZPd0hOaVVPMjZtMXpHSjZobUdRNXBTeF9lRGdwUlQ4djdDRw?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 국힘 "이재명 대통령 '극과 극 통해' 글에…후안무치" - OBS경인TV
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 국힘 "이재명 대통령 '극과 극 통해' 글에…후안무치"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE0zU0tMclpRbllGVzMzNVV5UVJrRDBIdVJuYlVydnNTWDhqV2g1YzdRUWZmd2EtZU9wdkhHYVdQUUF3MnNfcXFQZW1FVGRCSGF5RXRlZFNyQ291U0c5RG9GU2hnMDBNdE41dDRWamlB?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 개혁·민생 입법과제 처리 촉구하는 조국혁신당 - 뉴스핌
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 개혁·민생 입법과제 처리 촉구하는 조국혁신당
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvb3d4NG50aEdMdmZ6UHltVzExVm9wc0YxSG1MNzJnZ01JeExYbV95S1BCWHRuMWdqR2RRMmIyQU9xc2VNZHZ1VnlFQXlSYUNoZVE3VFVYS0dsQm1R?oc=5)
+
+---
+
