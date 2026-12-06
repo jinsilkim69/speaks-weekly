@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T02:11:16.333Z",
+  "lastCheckedAt": "2026-12-06T02:21:15.050Z",
   "seenPostIds": {
-    "d2501c2d4af38cfca3d4f41f5c50b5bbce354fd9bad6762cd9a3d6c258204573": {
-      "seenAt": "2026-12-03T07:51:28.482Z",
-      "title": "한동훈, ‘국힘 제명' 불복…무효 소송·가처분 - 동방일보",
-      "targetName": "한동훈"
-    },
-    "7a3c4a90b6aaf3572f9c21092596d2b4c7f547befb2442fbb9ffbadcf922f977": {
-      "seenAt": "2026-12-03T08:01:19.125Z",
-      "title": "김민석 \"이리오세요\"·정청래 \"뒤가 잘 보여\"‥영화 관람도 냉랭 - MBC 뉴스",
-      "targetName": "김민석"
-    },
-    "bc96e48e71a545f92af6dc4fb5dc57a2d8f58ed4600b9572d04cbba5ce28b5e2": {
-      "seenAt": "2026-12-03T08:01:19.949Z",
-      "title": "김민석 \"이리로 오세요\"·정청래 \"뒤가 잘 보여\"…어색한 기류 - 연합뉴스TV",
-      "targetName": "정청래"
-    },
     "490ba40198d8de0c8b5865a257f3749eb0fcf0ba9c32c1f196ce570f9d6cb9f4": {
       "seenAt": "2026-12-03T08:01:20.766Z",
       "title": "송영길 \"최민희의 강 같이 건너야\"…정청래 \"무자격자 나서\"(종합) - 연합뉴스",
@@ -2515,36 +2500,35 @@
       "seenAt": "2026-12-06T02:11:19.217Z",
       "title": "정청래, 김민석 지도부 직격…“민주당 무능·무기력, 하는 것도 되는 것도 없어” - 서울경제",
       "targetName": "김민석"
+    },
+    "ab817665d12c7860a5997c7dba5a55cdc149130c8b6cbd870c9019c029d3dbf0": {
+      "seenAt": "2026-12-06T02:21:16.369Z",
+      "title": "정청래, 김민석 지도부 직격…“민주당 무능·무기력, 하는 것도 되는 것도 없어” - 서울경제",
+      "targetName": "정청래"
+    },
+    "34e6227a1456669739f43efd81d237082275a89a103449f392af526a8fa85ff9": {
+      "seenAt": "2026-12-06T02:21:17.059Z",
+      "title": "[속보] 정청래 \"민주당, 국민과 멀어져…당대표 1인 중심 정당 안 돼\" - 뉴스웍스",
+      "targetName": "정청래"
+    },
+    "4c7ffd8caffb0bcf2dec151368266778a811e0031b30cf307086c3d911fdac53": {
+      "seenAt": "2026-12-06T02:21:17.796Z",
+      "title": "민주당 정청래 전 대표 \"무기력하고 민주주의 사라진 민주당 개혁해야\" [현장영상+] - YTN",
+      "targetName": "정청래"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "ab817665d12c7860a5997c7dba5a55cdc149130c8b6cbd870c9019c029d3dbf0",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "정청래, 김민석 지도부 직격…“민주당 무능·무기력, 하는 것도 되는 것도 없어” - 서울경제",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NVTZidE5ScTQ5amZUb2dXRUItR1JtOEFXVGlZaGU4LUN5bGtQYmRSQ0R3dTBLMjkwdGRTN3hlQzljX0dFV3dYVGo2TXJHaFFwcHfSAVNBVV95cUxOTTBqckY2cXVjMUl0aGk1eW1yY0xxb3FKT1hVbFZ2NExoUFlxR2k0bF92al9aRFJ1TFdCVkwzU3AyMTVtVnBTRVNmMkxIOGZ0MF9sYw?oc=5\" target=\"_blank\">정청래, 김민석 지도부 직격…“민주당 무능·무기력, 하는 것도 되는 것도 없어”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">서울경제</font>",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NVTZidE5ScTQ5amZUb2dXRUItR1JtOEFXVGlZaGU4LUN5bGtQYmRSQ0R3dTBLMjkwdGRTN3hlQzljX0dFV3dYVGo2TXJHaFFwcHfSAVNBVV95cUxOTTBqckY2cXVjMUl0aGk1eW1yY0xxb3FKT1hVbFZ2NExoUFlxR2k0bF92al9aRFJ1TFdCVkwzU3AyMTVtVnBTRVNmMkxIOGZ0MF9sYw?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 01:54:27 GMT",
-        "source": "서울경제",
-        "ageHours": 0.3
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "34e6227a1456669739f43efd81d237082275a89a103449f392af526a8fa85ff9",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "[속보] 정청래 \"민주당, 국민과 멀어져…당대표 1인 중심 정당 안 돼\" - 뉴스웍스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE4yRjc5RGhCdXVCVFVtekRZcEFRMXdLN2FDWjBfQTJabWxsLTRyWmRjdWw3bGhfcURJX1V0QTBEMnRSLWVSYXRqWU5ua1Vsb0ExZkx2XzRFclpETWd5cmFzV3RaMF9tbkV3Nl9UeTdxRdIBc0FVX3lxTE9BTDRqeXBSNFlTRWxtdkdmUW1VMDBRdW9LaTdTbWFkdWs3emQtdDQ3LS1vUzdhcF9CUUhGTEFwZXppWUdldTNDVUFCOU5hUHhrV1U3QWZnTGlfeEZuS3pTaktrcVZ2NmNldTVVd0s5dEc3cmM?oc=5\" target=\"_blank\">[속보] 정청래 \"민주당, 국민과 멀어져…당대표 1인 중심 정당 안 돼\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스웍스</font>",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yRjc5RGhCdXVCVFVtekRZcEFRMXdLN2FDWjBfQTJabWxsLTRyWmRjdWw3bGhfcURJX1V0QTBEMnRSLWVSYXRqWU5ua1Vsb0ExZkx2XzRFclpETWd5cmFzV3RaMF9tbkV3Nl9UeTdxRdIBc0FVX3lxTE9BTDRqeXBSNFlTRWxtdkdmUW1VMDBRdW9LaTdTbWFkdWs3emQtdDQ3LS1vUzdhcF9CUUhGTEFwZXppWUdldTNDVUFCOU5hUHhrV1U3QWZnTGlfeEZuS3pTaktrcVZ2NmNldTVVd0s5dEc3cmM?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 01:57:33 GMT",
-        "source": "뉴스웍스",
+        "id": "6524ea0d9441485ab0d08be77fd32640169507ac1338923383a24cadc2278ce3",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "정청래, '反김민석' 깃발 꽂았다…李 만찬 하루 앞두고 파격 회견 - 한국경제",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CUUFJWjFGbWotRmpPc21KN0pDXzFRMmVmaWJBb3IzaV9FZXNQRWNNNlF3YWdKMHJtSmhReWY2bGU3WmlISUx5SWNDazlYd3dKcnV0clJOT25oZw?oc=5\" target=\"_blank\">정청래, '反김민석' 깃발 꽂았다…李 만찬 하루 앞두고 파격 회견</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한국경제</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CUUFJWjFGbWotRmpPc21KN0pDXzFRMmVmaWJBb3IzaV9FZXNQRWNNNlF3YWdKMHJtSmhReWY2bGU3WmlISUx5SWNDazlYd3dKcnV0clJOT25oZw?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 02:09:06 GMT",
+        "source": "한국경제",
         "ageHours": 0.2
       },
       "delivered": [],
@@ -2552,26 +2536,74 @@
     },
     {
       "post": {
-        "id": "4c7ffd8caffb0bcf2dec151368266778a811e0031b30cf307086c3d911fdac53",
+        "id": "f404ffc3e9fe6057f37ba458722c06a559fce1789e9816199b8f01bd3e86fcb3",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "정청래, 反김민석 깃발 들었다…“당대표 1인 중심 안돼” - 동아일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE5JTUNVWTh3STVSRWExVTRuOUlZSUZQajlkTFhJM1ZkanZOTTRhQ0h2cllCQ01jS2ZEZ0xrTzN1WWZCMVpzZ2g4WXhOTzlKYm1NX0RteDA4bE11LWlfOUFhU0lsTkhqOTcyM3A2NzdmRXhMNG45RTlv0gFmQVVfeXFMTmUwRWpBQVEwOFdjNUpUTjF5VVd2WnZ5SzJOQ0paTDJrdkxHMVV4Um5qZVZwcEFxNEdqamJ3VWFVTG1xY2x0c21vdEs1Wll1UGRPRTBhVXl5c2tJdjJQN0c1T3A1c1Bn?oc=5\" target=\"_blank\">정청래, 反김민석 깃발 들었다…“당대표 1인 중심 안돼”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">동아일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JTUNVWTh3STVSRWExVTRuOUlZSUZQajlkTFhJM1ZkanZOTTRhQ0h2cllCQ01jS2ZEZ0xrTzN1WWZCMVpzZ2g4WXhOTzlKYm1NX0RteDA4bE11LWlfOUFhU0lsTkhqOTcyM3A2NzdmRXhMNG45RTlv0gFmQVVfeXFMTmUwRWpBQVEwOFdjNUpUTjF5VVd2WnZ5SzJOQ0paTDJrdkxHMVV4Um5qZVZwcEFxNEdqamJ3VWFVTG1xY2x0c21vdEs1Wll1UGRPRTBhVXl5c2tJdjJQN0c1T3A1c1Bn?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 01:53:00 GMT",
+        "source": "동아일보",
+        "ageHours": 0.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "c62d28bd487af1a0c83dbaaaddb736b615aa7045fc11b931a61560d9d1707690",
         "targetId": "jung_cheongrae",
         "targetName": "정청래",
         "targetTitle": "국회 법제사법위원장",
-        "title": "민주당 정청래 전 대표 \"무기력하고 민주주의 사라진 민주당 개혁해야\" [현장영상+] - YTN",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BZlZZOG9YOFpGUk9ZX1h6RUNVN1lDWkpPZ0RWTTltUzZTbkVTM2dpMG5pVkVPNTFncjdPYUZHOW5MSlZaeXZxbXhpZmtsbUVkQk1zWEJBVTlpY3J5eHc?oc=5\" target=\"_blank\">민주당 정청래 전 대표 \"무기력하고 민주주의 사라진 민주당 개혁해야\" [현장영상+]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">YTN</font>",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BZlZZOG9YOFpGUk9ZX1h6RUNVN1lDWkpPZ0RWTTltUzZTbkVTM2dpMG5pVkVPNTFncjdPYUZHOW5MSlZaeXZxbXhpZmtsbUVkQk1zWEJBVTlpY3J5eHc?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 01:37:00 GMT",
-        "source": "YTN",
-        "ageHours": 0.6
+        "title": "정청래, '反김민석' 깃발 꽂았다…李 만찬 하루 앞두고 파격 회견 - 한국경제",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CUUFJWjFGbWotRmpPc21KN0pDXzFRMmVmaWJBb3IzaV9FZXNQRWNNNlF3YWdKMHJtSmhReWY2bGU3WmlISUx5SWNDazlYd3dKcnV0clJOT25oZw?oc=5\" target=\"_blank\">정청래, '反김민석' 깃발 꽂았다…李 만찬 하루 앞두고 파격 회견</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한국경제</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CUUFJWjFGbWotRmpPc21KN0pDXzFRMmVmaWJBb3IzaV9FZXNQRWNNNlF3YWdKMHJtSmhReWY2bGU3WmlISUx5SWNDazlYd3dKcnV0clJOT25oZw?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 02:09:06 GMT",
+        "source": "한국경제",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "e1e647975edef38472ab84d9702a94847718b820f0b16a22c5bc3dafe060172b",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "[속보] '反김민석' 정청래 \"당대표 1인 중심 안 돼...'반분신' 먹구름 해소해야\" - KBC광주방송",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2eVdXZ3U1eWFmZVk0YTJLYkZ2NjVGNG5udF9vWFFJb3A3UUprVW1fdUlId25NWFUxZGdhZjJYY1VxTm1HQ1Q2dEtVbU5xOUtpWHRsazZkaXpRYTY4aWpPMQ?oc=5\" target=\"_blank\">[속보] '反김민석' 정청래 \"당대표 1인 중심 안 돼...'반분신' 먹구름 해소해야\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBC광주방송</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2eVdXZ3U1eWFmZVk0YTJLYkZ2NjVGNG5udF9vWFFJb3A3UUprVW1fdUlId25NWFUxZGdhZjJYY1VxTm1HQ1Q2dEtVbU5xOUtpWHRsazZkaXpRYTY4aWpPMQ?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 02:04:15 GMT",
+        "source": "KBC광주방송",
+        "ageHours": 0.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "0af40bba11afdfdd940f4abc389b649fbd7c54c61f9693863b486d7fb7a574cc",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "정청래 \"위헌·범법정당 만든 게 누군가…'반분신' 먹구름 해소해야\" - 연합뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE80X0Z3RVpMQm84Umo0emRCejcwdnhHSnh3Vzd1LUkzdzVoZldlS2ZDc2wxUkFvM1FHV1BPQnVXSFFPVXk5b1d2TkRNVmIxWF9JR2hhNVJhZWRqNGPSAWBBVV95cUxPRXdnbElLZW1CeC1aNjAyM0FFSFE4NUlYTEsxMkZKUFoxSVZ3U05FMDN4MGVuM0ZEaDBaeC1SNVhGcmVXU09udVFZWVpOVUFfMlF5NElUZmdsTWF5QmVYMXY?oc=5\" target=\"_blank\">정청래 \"위헌·범법정당 만든 게 누군가…'반분신' 먹구름 해소해야\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80X0Z3RVpMQm84Umo0emRCejcwdnhHSnh3Vzd1LUkzdzVoZldlS2ZDc2wxUkFvM1FHV1BPQnVXSFFPVXk5b1d2TkRNVmIxWF9JR2hhNVJhZWRqNGPSAWBBVV95cUxPRXdnbElLZW1CeC1aNjAyM0FFSFE4NUlYTEsxMkZKUFoxSVZ3U05FMDN4MGVuM0ZEaDBaeC1SNVhGcmVXU09udVFZWVpOVUFfMlF5NElUZmdsTWF5QmVYMXY?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 02:01:53 GMT",
+        "source": "연합뉴스",
+        "ageHours": 0.3
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "f0164999756f6e88b4a9402a54f3ac0259e459ce16e4f77a6fae4358d1340c4d",
-    "title": "정청래, 김민석 지도부 직격…“민주당 무능·무기력, 하는 것도 되는 것도 없어” - 서울경제",
+    "postId": "4c7ffd8caffb0bcf2dec151368266778a811e0031b30cf307086c3d911fdac53",
+    "title": "민주당 정청래 전 대표 \"무기력하고 민주주의 사라진 민주당 개혁해야\" [현장영상+] - YTN",
     "bot": "jongsuk_pol_bot",
-    "runId": "47596878839",
-    "sentAt": "2026-12-06T02:11:18.843Z"
+    "runId": "47597758855",
+    "sentAt": "2026-12-06T02:21:17.452Z"
   }
 }

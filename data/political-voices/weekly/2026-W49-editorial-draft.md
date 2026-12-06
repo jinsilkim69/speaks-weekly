@@ -16251,3 +16251,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래, 김민석 지도부 직격…“민주당 무능·무기력, 하는 것도 되는 것도 없어” - 서울경제
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 김민석 지도부 직격…“민주당 무능·무기력, 하는 것도 되는 것도 없어”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NVTZidE5ScTQ5amZUb2dXRUItR1JtOEFXVGlZaGU4LUN5bGtQYmRSQ0R3dTBLMjkwdGRTN3hlQzljX0dFV3dYVGo2TXJHaFFwcHfSAVNBVV95cUxOTTBqckY2cXVjMUl0aGk1eW1yY0xxb3FKT1hVbFZ2NExoUFlxR2k0bF92al9aRFJ1TFdCVkwzU3AyMTVtVnBTRVNmMkxIOGZ0MF9sYw?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** [속보] 정청래 "민주당, 국민과 멀어져…당대표 1인 중심 정당 안 돼" - 뉴스웍스
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 "민주당, 국민과 멀어져…당대표 1인 중심 정당 안 돼"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE4yRjc5RGhCdXVCVFVtekRZcEFRMXdLN2FDWjBfQTJabWxsLTRyWmRjdWw3bGhfcURJX1V0QTBEMnRSLWVSYXRqWU5ua1Vsb0ExZkx2XzRFclpETWd5cmFzV3RaMF9tbkV3Nl9UeTdxRdIBc0FVX3lxTE9BTDRqeXBSNFlTRWxtdkdmUW1VMDBRdW9LaTdTbWFkdWs3emQtdDQ3LS1vUzdhcF9CUUhGTEFwZXppWUdldTNDVUFCOU5hUHhrV1U3QWZnTGlfeEZuS3pTaktrcVZ2NmNldTVVd0s5dEc3cmM?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 민주당 정청래 전 대표 "무기력하고 민주주의 사라진 민주당 개혁해야" [현장영상+] - YTN
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 민주당 정청래 전 대표 "무기력하고 민주주의 사라진 민주당 개혁해야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BZlZZOG9YOFpGUk9ZX1h6RUNVN1lDWkpPZ0RWTTltUzZTbkVTM2dpMG5pVkVPNTFncjdPYUZHOW5MSlZaeXZxbXhpZmtsbUVkQk1zWEJBVTlpY3J5eHc?oc=5)
+
+---
+
