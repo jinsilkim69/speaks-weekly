@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T08:51:21.220Z",
+  "lastCheckedAt": "2026-12-06T09:01:14.871Z",
   "seenPostIds": {
-    "d9bd844c8f40398b7a92520f3d3ba5c63ac433552332dabed9234b45b81ae08b": {
-      "seenAt": "2026-12-03T15:21:17.533Z",
-      "title": "Trump again stands behind Hegseth, slams 'false' report he's looking to replace him - WTOV",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "bc683bebc769c12b378d77efd4a2a23d551656fb4cecf698244ed5613f667a6c": {
       "seenAt": "2026-12-03T15:21:18.205Z",
       "title": "Trump again stands behind Hegseth, slams 'false' report he's looking to replace him - KBAK",
@@ -2505,14 +2500,24 @@
       "seenAt": "2026-12-06T08:51:22.914Z",
       "title": "Trump calls execution of military base shooter ‘act of justice’ - The Times of Israel",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "c77c3dd9a333d292b000ed22d84f4b31f75607ba84d3dfdab1cc4172768aae0b": {
+      "seenAt": "2026-12-06T09:01:16.258Z",
+      "title": "만찬 전날 깃발 든 정청래…反김민석 불붙은 與내분 - 뉴스경남",
+      "targetName": "김민석"
+    },
+    "50ca642e87c85bc56cd0afa48392a05a2fa92d10b2f86ed887fa0dae67fad441": {
+      "seenAt": "2026-12-06T09:01:17.097Z",
+      "title": "청와대 만찬 하루 전…정청래, '반김민석 깃발' 들었다 - 뉴스토마토",
+      "targetName": "정청래"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "0087c797d442b8c56aeb2a89b2f22f038235d2fa082d661aa476ef073276dce6",
-    "title": "Trump calls execution of military base shooter ‘act of justice’ - The Times of Israel",
+    "postId": "50ca642e87c85bc56cd0afa48392a05a2fa92d10b2f86ed887fa0dae67fad441",
+    "title": "청와대 만찬 하루 전…정청래, '반김민석 깃발' 들었다 - 뉴스토마토",
     "bot": "jongsuk_pol_bot",
-    "runId": "47629993529",
-    "sentAt": "2026-12-06T08:51:22.173Z"
+    "runId": "47630845326",
+    "sentAt": "2026-12-06T09:01:16.637Z"
   }
 }

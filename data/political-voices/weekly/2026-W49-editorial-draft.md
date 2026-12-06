@@ -17720,3 +17720,29 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 만찬 전날 깃발 든 정청래…反김민석 불붙은 與내분 - 뉴스경남
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 만찬 전날 깃발 든 정청래…反김민석 불붙은 與내분
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ySHRfWWlnNWwyN0VHMTNBSkVlSEczWUVfQ1FObS1wTTVHaWFNM3M1Nnp6QUZiN09tc2dWM3FhZ0c3bjNsUkJWS0Nwc0ZVZmFrTTBsNTVIN0xQUGpjLWItYWtyeTY2cmtC?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 청와대 만찬 하루 전…정청래, '반김민석 깃발' 들었다 - 뉴스토마토
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 청와대 만찬 하루 전…정청래, '반김민석 깃발' 들었다
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XWUhLS3ppX21BU3c4ell3eTBGSEYwdWtQR2R0Wk1MNWJOSjI3UXdxSVcwWjh6X0lJclJDdkVQSXhzaDhMZHhqU0ZGdEdEOE5GY09OUzdaNTRUMWxHVmtB?oc=5)
+
+---
+
