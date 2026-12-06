@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T06:01:22.284Z",
+  "lastCheckedAt": "2026-12-06T06:11:16.809Z",
   "seenPostIds": {
-    "8f1b4633cc2528b72fa3e01205cab0a08c064871423e80ac36b521dc6f9b3a50": {
-      "seenAt": "2026-12-03T12:11:20.078Z",
-      "title": "李, 與 만찬 중재 나서는데… 정청래 \"김민석 당원권 정지 20년감\" - 조선일보",
-      "targetName": "김민석"
-    },
-    "70279ca73c89449b5141245d468d4c5a4ebc8aa0c62c6b087539650fc5a9c249": {
-      "seenAt": "2026-12-03T12:21:16.400Z",
-      "title": "與, '서울의 밤' 단체관람…김민석·정청래 떨어져 '냉랭' - 이데일리",
-      "targetName": "정청래"
-    },
-    "e19a035b5739fdaa765f77b231278eb0d07646bc1542313f9594edc01224900f": {
-      "seenAt": "2026-12-03T12:21:17.194Z",
-      "title": "조국 \"2년만에 '내란 격퇴 연합' 흩어져…민주당 중심으론 안 돼\" - 프레시안",
-      "targetName": "조국"
-    },
     "facd71759437c4c6c49a18ef2fbf437f80b14a96aa580589946261d458a6d30e": {
       "seenAt": "2026-12-03T12:31:21.885Z",
       "title": "與, '서울의 밤' 단체관람…김민석·정청래 떨어져 '냉랭' - 이데일리",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-06T06:01:24.823Z",
       "title": "장동혁은 TK·한동훈은 PK…불붙은 주도권 경쟁 - 매일일보",
       "targetName": "한동훈"
+    },
+    "f9c6364838a072e9c0152944ebe7b4700075e8cb16e9a74584e4fe7e2e44ca27": {
+      "seenAt": "2026-12-06T06:11:18.204Z",
+      "title": "정청래 \"무책임·무능·무기력\"…'김민석 체제'에 반기 - 프레시안",
+      "targetName": "김민석"
+    },
+    "8d5f5ad4002070f2599a1849bebf7b3757ca836c17355c7f5cd3be1c4d80c790": {
+      "seenAt": "2026-12-06T06:11:18.915Z",
+      "title": "정청래 \"반분신 해소\"…김민석 \"원칙있게 정리\" - 연합뉴스TV",
+      "targetName": "정청래"
+    },
+    "7f6a01799b6b6a55a8b937eb4e45bea991c88bc4f029f23c8eed655f264c1510": {
+      "seenAt": "2026-12-06T06:11:19.658Z",
+      "title": "정청래 \"무책임·무능·무기력\"…'김민석 체제'에 반기 - 프레시안",
+      "targetName": "정청래"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "f9c6364838a072e9c0152944ebe7b4700075e8cb16e9a74584e4fe7e2e44ca27",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "정청래 \"무책임·무능·무기력\"…'김민석 체제'에 반기 - 프레시안",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOdVpvLVBVcFA1VE9IVnFTblk3dlVVeVNONWR5Q0hyd21Gck9CNGQzUFRkbThCakFrTE5aUGhGX1JKTlB6ZDNrQ2psU3Z6blFNdy1BWkJKMkVtUEhPM0tkdWQycHlsaHgxbnJxdl9QVHBoQXkzTGFXejhIdUNLUTN6bHZ5bV9BeUgwVFI0YlVzYlE2NnFKUU1kTW5n?oc=5\" target=\"_blank\">정청래 \"무책임·무능·무기력\"…'김민석 체제'에 반기</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">프레시안</font>",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdVpvLVBVcFA1VE9IVnFTblk3dlVVeVNONWR5Q0hyd21Gck9CNGQzUFRkbThCakFrTE5aUGhGX1JKTlB6ZDNrQ2psU3Z6blFNdy1BWkJKMkVtUEhPM0tkdWQycHlsaHgxbnJxdl9QVHBoQXkzTGFXejhIdUNLUTN6bHZ5bV9BeUgwVFI0YlVzYlE2NnFKUU1kTW5n?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 04:30:11 GMT",
-        "source": "프레시안",
-        "ageHours": 1.4
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "8d5f5ad4002070f2599a1849bebf7b3757ca836c17355c7f5cd3be1c4d80c790",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "정청래 \"반분신 해소\"…김민석 \"원칙있게 정리\" - 연합뉴스TV",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBldWdpOHZQRndjYTBDdUVjdFFJRkFzWUFlRTB1ZUxFdnNDQkpCbVZtdFRGTzl3YTJTckQ5ZWFLektfY3NsOU12c01NY1RKalJOd282NWFiYllMVkMyM09jR2lvaWVmb3M?oc=5\" target=\"_blank\">정청래 \"반분신 해소\"…김민석 \"원칙있게 정리\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스TV</font>",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBldWdpOHZQRndjYTBDdUVjdFFJRkFzWUFlRTB1ZUxFdnNDQkpCbVZtdFRGTzl3YTJTckQ5ZWFLektfY3NsOU12c01NY1RKalJOd282NWFiYllMVkMyM09jR2lvaWVmb3M?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 05:30:00 GMT",
-        "source": "연합뉴스TV",
-        "ageHours": 0.4
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "7f6a01799b6b6a55a8b937eb4e45bea991c88bc4f029f23c8eed655f264c1510",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "정청래 \"무책임·무능·무기력\"…'김민석 체제'에 반기 - 프레시안",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOdVpvLVBVcFA1VE9IVnFTblk3dlVVeVNONWR5Q0hyd21Gck9CNGQzUFRkbThCakFrTE5aUGhGX1JKTlB6ZDNrQ2psU3Z6blFNdy1BWkJKMkVtUEhPM0tkdWQycHlsaHgxbnJxdl9QVHBoQXkzTGFXejhIdUNLUTN6bHZ5bV9BeUgwVFI0YlVzYlE2NnFKUU1kTW5n?oc=5\" target=\"_blank\">정청래 \"무책임·무능·무기력\"…'김민석 체제'에 반기</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">프레시안</font>",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdVpvLVBVcFA1VE9IVnFTblk3dlVVeVNONWR5Q0hyd21Gck9CNGQzUFRkbThCakFrTE5aUGhGX1JKTlB6ZDNrQ2psU3Z6blFNdy1BWkJKMkVtUEhPM0tkdWQycHlsaHgxbnJxdl9QVHBoQXkzTGFXejhIdUNLUTN6bHZ5bV9BeUgwVFI0YlVzYlE2NnFKUU1kTW5n?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 04:30:11 GMT",
-        "source": "프레시안",
-        "ageHours": 1.4
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "6c8594ad237a85649d6cf5b4426e6b854c4468b3c342cc1de9b5c97f642e20f5",
@@ -2613,13 +2565,45 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "63be3ee04ef01e24ad134d859572cb5acacee151129e404d3d20774a2a29686b",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "정청래 '마이웨이' 선언에 與내분 격화…김민석 \"원칙있게 정리\"(종합) - 연합뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlWWp5dndQMzlsMEdCNk9PWjZhWVdUT2ZFbXlYbmhqSzZVa01JNzEzVnZzd2c3SmtqYTdBTFAzU1lmRkVCYkZOZ1NlRTFZeDhZZTduLVFoRHhVLTjSAWBBVV95cUxNWTVHNEVxb3pPc3lTZHVZRVlyZlBGb182LWhKdkc4N0VFcHVHU0FOSmt0WV94TTlEdjZoVGtMd05OWjN0Yms3RWFfOTRlZUFEZ0pvLXJuR0sxTHE2STgwcHA?oc=5\" target=\"_blank\">정청래 '마이웨이' 선언에 與내분 격화…김민석 \"원칙있게 정리\"(종합)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlWWp5dndQMzlsMEdCNk9PWjZhWVdUT2ZFbXlYbmhqSzZVa01JNzEzVnZzd2c3SmtqYTdBTFAzU1lmRkVCYkZOZ1NlRTFZeDhZZTduLVFoRHhVLTjSAWBBVV95cUxNWTVHNEVxb3pPc3lTZHVZRVlyZlBGb182LWhKdkc4N0VFcHVHU0FOSmt0WV94TTlEdjZoVGtMd05OWjN0Yms3RWFfOTRlZUFEZ0pvLXJuR0sxTHE2STgwcHA?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 05:45:31 GMT",
+        "source": "연합뉴스",
+        "ageHours": 0.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "0cdcc644ecb69f44833ae0993dc71e20564c824a173b6e87e048f6ab76820bc4",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국당, 김민석 저격 “우물쭈물 말라…10일 조희대 탄핵안 의결하자” - 동아일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE9ISjVaSm1rRE9fYk8xbjBSVDV5OEdLekF5cERMczJiNjVmM0dMVHJ0bnprTk5iSno5SEVDbEF2T2ZWN3NvYUQ5bDBDaVlBUUNWYllhV3c5dVZ4RExucVpQRHI5amFMRm1hM192ZGlfVHZNeTlFN3Nj0gFmQVVfeXFMUHhvRElXRkVQcWwyV2hMU0xBcEhBQTlqeGR1dkJ6ZGlWWmpncGdNUVJZX01Lc1B0WVhkdHlZLUMzNGJSQXVBNTdSTUdsZ3JCTFpfRkM1c29QSlcxV2hVYUdyVzhrVEtn?oc=5\" target=\"_blank\">조국당, 김민석 저격 “우물쭈물 말라…10일 조희대 탄핵안 의결하자”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">동아일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ISjVaSm1rRE9fYk8xbjBSVDV5OEdLekF5cERMczJiNjVmM0dMVHJ0bnprTk5iSno5SEVDbEF2T2ZWN3NvYUQ5bDBDaVlBUUNWYllhV3c5dVZ4RExucVpQRHI5amFMRm1hM192ZGlfVHZNeTlFN3Nj0gFmQVVfeXFMUHhvRElXRkVQcWwyV2hMU0xBcEhBQTlqeGR1dkJ6ZGlWWmpncGdNUVJZX01Lc1B0WVhkdHlZLUMzNGJSQXVBNTdSTUdsZ3JCTFpfRkM1c29QSlcxV2hVYUdyVzhrVEtn?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 04:57:00 GMT",
+        "source": "동아일보",
+        "ageHours": 1.2
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "b1334feeb3229af3e0d03c1097476001489534a220a64b812198a80b7754ad2e",
-    "title": "장동혁은 TK·한동훈은 PK…불붙은 주도권 경쟁 - 매일일보",
+    "postId": "7f6a01799b6b6a55a8b937eb4e45bea991c88bc4f029f23c8eed655f264c1510",
+    "title": "정청래 \"무책임·무능·무기력\"…'김민석 체제'에 반기 - 프레시안",
     "bot": "jongsuk_pol_bot",
-    "runId": "47615797775",
-    "sentAt": "2026-12-06T06:01:24.453Z"
+    "runId": "47616630242",
+    "sentAt": "2026-12-06T06:11:19.283Z"
   }
 }

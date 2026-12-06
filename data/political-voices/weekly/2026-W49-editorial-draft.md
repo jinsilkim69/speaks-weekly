@@ -17174,3 +17174,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래 "무책임·무능·무기력"…'김민석 체제'에 반기 - 프레시안
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 "무책임·무능·무기력"…'김민석 체제'에 반기
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMimgFBVV95cUxOdVpvLVBVcFA1VE9IVnFTblk3dlVVeVNONWR5Q0hyd21Gck9CNGQzUFRkbThCakFrTE5aUGhGX1JKTlB6ZDNrQ2psU3Z6blFNdy1BWkJKMkVtUEhPM0tkdWQycHlsaHgxbnJxdl9QVHBoQXkzTGFXejhIdUNLUTN6bHZ5bV9BeUgwVFI0YlVzYlE2NnFKUU1kTW5n?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 "반분신 해소"…김민석 "원칙있게 정리" - 연합뉴스TV
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 "반분신 해소"…김민석 "원칙있게 정리"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBldWdpOHZQRndjYTBDdUVjdFFJRkFzWUFlRTB1ZUxFdnNDQkpCbVZtdFRGTzl3YTJTckQ5ZWFLektfY3NsOU12c01NY1RKalJOd282NWFiYllMVkMyM09jR2lvaWVmb3M?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 "무책임·무능·무기력"…'김민석 체제'에 반기 - 프레시안
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 "무책임·무능·무기력"…'김민석 체제'에 반기
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMimgFBVV95cUxOdVpvLVBVcFA1VE9IVnFTblk3dlVVeVNONWR5Q0hyd21Gck9CNGQzUFRkbThCakFrTE5aUGhGX1JKTlB6ZDNrQ2psU3Z6blFNdy1BWkJKMkVtUEhPM0tkdWQycHlsaHgxbnJxdl9QVHBoQXkzTGFXejhIdUNLUTN6bHZ5bV9BeUgwVFI0YlVzYlE2NnFKUU1kTW5n?oc=5)
+
+---
+
