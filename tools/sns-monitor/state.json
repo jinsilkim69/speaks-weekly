@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T18:01:14.402Z",
+  "lastCheckedAt": "2026-12-06T18:11:15.947Z",
   "seenPostIds": {
-    "c93a3e901e251e6dfb316b2f65774f864416bc2fda4b00799c6c068dc799f0bd": {
-      "seenAt": "2026-12-04T02:11:17.656Z",
-      "title": "[심층분석]이재명 대통령 지지율 40%·부정평가 50%…민주당 37%·국민의힘 28%, 한동훈 10% [한국갤럽] - 창업일보",
-      "targetName": "이재명"
-    },
     "7677a98d457dac5a6d69dd378388ea4cf25f70745650357d09ff8122bfa9b67c": {
       "seenAt": "2026-12-04T02:11:18.579Z",
       "title": "\"조국 팔아넘겨\" 젠슨황 십자포화…여당마저 \"당신말 못믿겠다\" - 연합뉴스",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-06T18:01:15.721Z",
       "title": "Anchorage Says It Never Held Bitcoin for Trump Media - The Defiant",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "8b1b85dbbf3911f34583fdbfad2d9d48ca474e1114f8b2aa81a6b4edff987fb2": {
+      "seenAt": "2026-12-06T18:11:17.187Z",
+      "title": "싱가포르까지 퍼진 한준호 인종 비하 발언…현지 찾은 이준석 \"참담하다\" - 주간조선",
+      "targetName": "이준석"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "c3e16db63ee5993fc2281e343fe4263dd767eb509ccec7f3c097a71a3f06db1a",
-    "title": "Anchorage Says It Never Held Bitcoin for Trump Media - The Defiant",
+    "postId": "8b1b85dbbf3911f34583fdbfad2d9d48ca474e1114f8b2aa81a6b4edff987fb2",
+    "title": "싱가포르까지 퍼진 한준호 인종 비하 발언…현지 찾은 이준석 \"참담하다\" - 주간조선",
     "bot": "jongsuk_pol_bot",
-    "runId": "47682597214",
-    "sentAt": "2026-12-06T18:01:15.083Z"
+    "runId": "47683644234",
+    "sentAt": "2026-12-06T18:11:16.584Z"
   }
 }
