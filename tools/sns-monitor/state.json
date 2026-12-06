@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T08:11:17.073Z",
+  "lastCheckedAt": "2026-12-06T08:21:15.918Z",
   "seenPostIds": {
-    "5cc39fa08445e71a8e65ef4acaa1cae710d9033f8b73cd6cff23b0349f500b82": {
-      "seenAt": "2026-12-03T14:41:17.234Z",
-      "title": "Trump again stands behind Hegseth, slams 'false' report he's looking to replace him - KMTR",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "3833d5628723b79d344847d85c35cff9d9a2a0750631a5e76a24325bd192acf9": {
-      "seenAt": "2026-12-03T14:41:17.963Z",
-      "title": "Trump denied seeking a replacement for Pentagon chief Hegseth - Українські Національні Новини (УНН)",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "ec749a7f87757fe345d3cfab232ef081e8bb527435be31d803cb4edfad96d77b": {
-      "seenAt": "2026-12-03T14:41:18.771Z",
-      "title": "송영길·정청래 정면충돌…민주당 계파 갈등 확산 - 인디포커스",
-      "targetName": "송영길"
-    },
     "bec6a77b9e9d527c7793ce8131ffcdd056a38ced4b80d9a01783480bbcb6b1e8": {
       "seenAt": "2026-12-03T14:51:19.222Z",
       "title": "Trump again stands behind Hegseth, slams 'false' report he's looking to replace him - WJLA",
@@ -2515,47 +2500,29 @@
       "seenAt": "2026-12-06T08:11:20.179Z",
       "title": "한동훈 \"허언증·인종혐오 장관, 한국에 어울리지 않아\" …한준호 직격 - 머니투데이",
       "targetName": "한동훈"
+    },
+    "d077e859de4eff6bc844608467ca7da26273eb19fb9e27c346a88f88a672867e": {
+      "seenAt": "2026-12-06T08:21:17.360Z",
+      "title": "\"맨날 조국당만 부르나? 김어준, 직접 취재 좀 해\" #shorts - 오마이TV - OhmyNews",
+      "targetName": "조국"
+    },
+    "b13a4084eadac70c2925a163ac8dde3a5ba620c3b099ba506e124b9d1a150fa3": {
+      "seenAt": "2026-12-06T08:21:18.119Z",
+      "title": "추미애 아들 강남서 결혼…정청래·조국 등 범여권 인사 참석 - 중앙일보",
+      "targetName": "조국"
+    },
+    "e9888205a90008a273ff085c91c5edaa70b8dc1528e4cef5d24055d0dfd36e37": {
+      "seenAt": "2026-12-06T08:21:18.849Z",
+      "title": "정청래, 김민석 때리며 ‘마이웨이’ 선언…더 격화되는 與 내분 - 부산일보",
+      "targetName": "정청래"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "d077e859de4eff6bc844608467ca7da26273eb19fb9e27c346a88f88a672867e",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "\"맨날 조국당만 부르나? 김어준, 직접 취재 좀 해\" #shorts - 오마이TV - OhmyNews",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBEUmJJMERSTi1Xc0g4SXBma0oxZkNEYzVTUy10NFFwTFJ3Tm94bWFELWpkRUUwV3k0SDZfVnlGdXJFNGVhSmg5N1NGTnl5RjlDc3pEcTB5RDQ5bnc4WlpRbFlEakpHbVhhcmdCR0dfZW9Fd0Zyb2RkT29RbDhNaHM?oc=5\" target=\"_blank\">\"맨날 조국당만 부르나? 김어준, 직접 취재 좀 해\" #shorts - 오마이TV</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OhmyNews</font>",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEUmJJMERSTi1Xc0g4SXBma0oxZkNEYzVTUy10NFFwTFJ3Tm94bWFELWpkRUUwV3k0SDZfVnlGdXJFNGVhSmg5N1NGTnl5RjlDc3pEcTB5RDQ5bnc4WlpRbFlEakpHbVhhcmdCR0dfZW9Fd0Zyb2RkT29RbDhNaHM?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 06:37:56 GMT",
-        "source": "OhmyNews",
-        "ageHours": 1.6
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "b13a4084eadac70c2925a163ac8dde3a5ba620c3b099ba506e124b9d1a150fa3",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "추미애 아들 강남서 결혼…정청래·조국 등 범여권 인사 참석 - 중앙일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE00UHJMZFZrelk0aVl6ZExhX2dJWFpDU1Q3YVp1b2hVcEYxSGpodzRrUFNQQzlHbDNvMkFZSkNiVXhZYzJ6QUF3ZGFKajBvV2N3eUVTQXpR?oc=5\" target=\"_blank\">추미애 아들 강남서 결혼…정청래·조국 등 범여권 인사 참석</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중앙일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00UHJMZFZrelk0aVl6ZExhX2dJWFpDU1Q3YVp1b2hVcEYxSGpodzRrUFNQQzlHbDNvMkFZSkNiVXhZYzJ6QUF3ZGFKajBvV2N3eUVTQXpR?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 07:51:24 GMT",
-        "source": "중앙일보",
-        "ageHours": 0.3
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "9e60c723fdb3a89d53670369e6fe8cfb6eb23dc83cb188bdadbf2a2846f4d26d",
-    "title": "한동훈 \"허언증·인종혐오 장관, 한국에 어울리지 않아\" …한준호 직격 - 머니투데이",
+    "postId": "e9888205a90008a273ff085c91c5edaa70b8dc1528e4cef5d24055d0dfd36e37",
+    "title": "정청래, 김민석 때리며 ‘마이웨이’ 선언…더 격화되는 與 내분 - 부산일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47626539818",
-    "sentAt": "2026-12-06T08:11:19.674Z"
+    "runId": "47627419252",
+    "sentAt": "2026-12-06T08:21:18.470Z"
   }
 }
