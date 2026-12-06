@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T03:31:14.221Z",
+  "lastCheckedAt": "2026-12-06T03:41:15.686Z",
   "seenPostIds": {
-    "917cba1f1da545db63f109dda13e3bed080de7dac95c4e480f58a64bff32f646": {
-      "seenAt": "2026-12-03T09:21:20.203Z",
-      "title": "천하람 \"조희대 탄핵 사유 쥐어짜서 만드나\" - 경인종합일보",
-      "targetName": "천하람"
-    },
-    "2f1f5d6de4d6ca4aa7cb057286479bfc9c80ca78a341031122977f193f30b1b2": {
-      "seenAt": "2026-12-03T09:21:21.027Z",
-      "title": "김민석 \"국민 위해 새 각오\"…정청래 \"작금의 현실 가슴 아파\" - 신아일보",
-      "targetName": "김민석"
-    },
     "d6ea0b46768e0784b556aba7671260820967fad4057c151a695d05e259fe4e6a": {
       "seenAt": "2026-12-03T09:21:21.717Z",
       "title": "이재명 대통령, 수석ㆍ보좌관 회의에서 발언 - 연합뉴스",
@@ -2510,57 +2500,24 @@
       "seenAt": "2026-12-06T03:31:17.200Z",
       "title": "이재명 대통령 “극과 극은 통한다” 발언 논란 폭발 - 위키트리",
       "targetName": "이재명"
+    },
+    "d7bee2cf2ff0a3015ee854f20aba115d89c2e1db8fb9804d7e66d2c2e0e6e827": {
+      "seenAt": "2026-12-06T03:41:16.936Z",
+      "title": "이재명 대통령 ˝극과 극은 통한다…사익연합 경계해야˝:경찰연합신문 - 경찰연합신문",
+      "targetName": "이재명"
+    },
+    "9977cff65d740a81e27aeb9bbfd56e3ca4229fbf240dc2af1f17488a6b25ae06": {
+      "seenAt": "2026-12-06T03:41:17.606Z",
+      "title": "이재명 대통령 “코리아 디스카운트 넘어 코리아 프리미엄”…기업 저평가 해소에 국가 역량 총동원 - 키즈맘",
+      "targetName": "이재명"
+    },
+    "2f6a195f3e692cf408b25573f67ede14a2553989e8dc20f63b70d6d68220711e": {
+      "seenAt": "2026-12-06T03:41:18.209Z",
+      "title": "정청래 \"與, 당대표 1인 중심 정당 안 돼\"…민주당 쇄신 10대 과제 제시 - 뉴스웍스",
+      "targetName": "정청래"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "d7bee2cf2ff0a3015ee854f20aba115d89c2e1db8fb9804d7e66d2c2e0e6e827",
-        "targetId": "lee_jaemyung",
-        "targetName": "이재명",
-        "targetTitle": "대통령",
-        "title": "이재명 대통령 ˝극과 극은 통한다…사익연합 경계해야˝:경찰연합신문 - 경찰연합신문",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5LUWZibmItWkpPclpjM2pfVGY5Rm5DZTFDcWc2SUdBcnczS284alUxNVBETHZwbkZEOEh1Yk8wcjVvd0k5Xzl1MDZwcElPTzV4RFRwSG5vTkdfRDl5bDQwQVJpd3NzTUdBRExTONIBbEFVX3lxTE5LUWZibmItWkpPclpjM2pfVGY5Rm5DZTFDcWc2SUdBcnczS284alUxNVBETHZwbkZEOEh1Yk8wcjVvd0k5Xzl1MDZwcElPTzV4RFRwSG5vTkdfRDl5bDQwQVJpd3NzTUdBRExTOA?oc=5\" target=\"_blank\">이재명 대통령 ˝극과 극은 통한다…사익연합 경계해야˝:경찰연합신문</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">경찰연합신문</font>",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LUWZibmItWkpPclpjM2pfVGY5Rm5DZTFDcWc2SUdBcnczS284alUxNVBETHZwbkZEOEh1Yk8wcjVvd0k5Xzl1MDZwcElPTzV4RFRwSG5vTkdfRDl5bDQwQVJpd3NzTUdBRExTONIBbEFVX3lxTE5LUWZibmItWkpPclpjM2pfVGY5Rm5DZTFDcWc2SUdBcnczS284alUxNVBETHZwbkZEOEh1Yk8wcjVvd0k5Xzl1MDZwcElPTzV4RFRwSG5vTkdfRDl5bDQwQVJpd3NzTUdBRExTOA?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 01:55:04 GMT",
-        "source": "경찰연합신문",
-        "ageHours": 1.4
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "9977cff65d740a81e27aeb9bbfd56e3ca4229fbf240dc2af1f17488a6b25ae06",
-        "targetId": "lee_jaemyung",
-        "targetName": "이재명",
-        "targetTitle": "대통령",
-        "title": "이재명 대통령 “코리아 디스카운트 넘어 코리아 프리미엄”…기업 저평가 해소에 국가 역량 총동원 - 키즈맘",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RVXU0R1lZX0pOWFROZlEyUWN6dnVqNjA3eWRRSUpMSDlhanprV0NHd0ttXzhoaTdVYXZ6cHBfSmNRb0lHNi12OGVMUHgtaWd0QTQtRE5jdkZKcVFPclpoNWdiMjU0RmNZ?oc=5\" target=\"_blank\">이재명 대통령 “코리아 디스카운트 넘어 코리아 프리미엄”…기업 저평가 해소에 국가 역량 총동원</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">키즈맘</font>",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RVXU0R1lZX0pOWFROZlEyUWN6dnVqNjA3eWRRSUpMSDlhanprV0NHd0ttXzhoaTdVYXZ6cHBfSmNRb0lHNi12OGVMUHgtaWd0QTQtRE5jdkZKcVFPclpoNWdiMjU0RmNZ?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 02:17:08 GMT",
-        "source": "키즈맘",
-        "ageHours": 1.1
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "2f6a195f3e692cf408b25573f67ede14a2553989e8dc20f63b70d6d68220711e",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "정청래 \"與, 당대표 1인 중심 정당 안 돼\"…민주당 쇄신 10대 과제 제시 - 뉴스웍스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE9LVWlpWFBQX3J3UnVMcDg0SUNKekNzVHM3OWVENDNRSVAyYWNqeEUyQnZhSzlOajU4TmZ4MUJsRFhibE5JSlZkYzVmZ1dXUnlfcGg3eEJzZlk1R19WbEc0ZGdUWWRzeHZ3VHZaN1JFZ9IBc0FVX3lxTE1OTUc1OHRWbkN3T0p2NUZKZWRLZENlNTZXRWpJRFR5Uk5qYXdJV2U1dnhhR3h6bTVEYmxYVlRvd3RuZzduVmUtZFZKMm1LaVE1N0tEVm9PMXczaUFEcUxfUzNCZ3hEUUxfM1pjZk84ZmExSE0?oc=5\" target=\"_blank\">정청래 \"與, 당대표 1인 중심 정당 안 돼\"…민주당 쇄신 10대 과제 제시</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스웍스</font>",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LVWlpWFBQX3J3UnVMcDg0SUNKekNzVHM3OWVENDNRSVAyYWNqeEUyQnZhSzlOajU4TmZ4MUJsRFhibE5JSlZkYzVmZ1dXUnlfcGg3eEJzZlk1R19WbEc0ZGdUWWRzeHZ3VHZaN1JFZ9IBc0FVX3lxTE1OTUc1OHRWbkN3T0p2NUZKZWRLZENlNTZXRWpJRFR5Uk5qYXdJV2U1dnhhR3h6bTVEYmxYVlRvd3RuZzduVmUtZFZKMm1LaVE1N0tEVm9PMXczaUFEcUxfUzNCZ3hEUUxfM1pjZk84ZmExSE0?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 03:07:00 GMT",
-        "source": "뉴스웍스",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "96187e1e35498f12e72fca301b3dbac6811e066723cfefc7d383d55d247b9657",
@@ -2626,13 +2583,93 @@
         "7feb08519b5a3fb6ed164637254ee2b714d6a2d9ee36ef370074d084638ccc5a"
       ],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "64d1d994190b2b147dd76f282417d27fe5fc6f90911a0a906668061e928f02c8",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "국힘 \"이재명 대통령 '극과 극 통해' 글에…후안무치\" - OBS경인TV",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE0zU0tMclpRbllGVzMzNVV5UVJrRDBIdVJuYlVydnNTWDhqV2g1YzdRUWZmd2EtZU9wdkhHYVdQUUF3MnNfcXFQZW1FVGRCSGF5RXRlZFNyQ291U0c5RG9GU2hnMDBNdE41dDRWamlB?oc=5\" target=\"_blank\">국힘 \"이재명 대통령 '극과 극 통해' 글에…후안무치\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OBS경인TV</font>",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zU0tMclpRbllGVzMzNVV5UVJrRDBIdVJuYlVydnNTWDhqV2g1YzdRUWZmd2EtZU9wdkhHYVdQUUF3MnNfcXFQZW1FVGRCSGF5RXRlZFNyQ291U0c5RG9GU2hnMDBNdE41dDRWamlB?oc=5",
+        "pubDate": "Sat, 05 Dec 2026 08:02:51 GMT",
+        "source": "OBS경인TV",
+        "ageHours": 19.6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "d7a2ef1a0e55d3d5ef0a0c51ce02deb058038ee72d9354554c0c586ad9e0aba9",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "개혁·민생 입법과제 처리 촉구하는 조국혁신당 - 뉴스핌",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvb3d4NG50aEdMdmZ6UHltVzExVm9wc0YxSG1MNzJnZ01JeExYbV95S1BCWHRuMWdqR2RRMmIyQU9xc2VNZHZ1VnlFQXlSYUNoZVE3VFVYS0dsQm1R?oc=5\" target=\"_blank\">개혁·민생 입법과제 처리 촉구하는 조국혁신당</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스핌</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvb3d4NG50aEdMdmZ6UHltVzExVm9wc0YxSG1MNzJnZ01JeExYbV95S1BCWHRuMWdqR2RRMmIyQU9xc2VNZHZ1VnlFQXlSYUNoZVE3VFVYS0dsQm1R?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 03:30:00 GMT",
+        "source": "뉴스핌",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "41f673d19f0d8fdb1c01c9855f74925e1bbd5f93e7beb0ccaf45f1ff15656a7d",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "[포토] 조국혁신당, 개혁 입법과제 처리 촉구 - 아시아투데이",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE1rN1g2aWg1YkY3aGoweHRQRHctZld4UFlqUmVLOHJxUjRvRFp3QllTTDRFNUU2M0p0ak4zaWV0MG5wcl83YlpMQXlXckNmZTlvb3BwbzhHUHVpTVA5T2h1T2ZVc1dYaVFiZzdlY2ZR?oc=5\" target=\"_blank\">[포토] 조국혁신당, 개혁 입법과제 처리 촉구</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">아시아투데이</font>",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rN1g2aWg1YkY3aGoweHRQRHctZld4UFlqUmVLOHJxUjRvRFp3QllTTDRFNUU2M0p0ak4zaWV0MG5wcl83YlpMQXlXckNmZTlvb3BwbzhHUHVpTVA5T2h1T2ZVc1dYaVFiZzdlY2ZR?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 02:53:17 GMT",
+        "source": "아시아투데이",
+        "ageHours": 0.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "1e1bb48784e234b41ffd46db188b540fa85601fc90032dfe8ed6d319b7aa43a8",
+        "targetId": "shin_jangsik",
+        "targetName": "신장식",
+        "targetTitle": "조국혁신당 원내대변인",
+        "title": "신장식 대표, '개혁 및 민생 8대 입법과제 연내처리 촉구' - 뉴스핌",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE50ZVJxc19Gci1qcW11WVpvNGNfUnJEemdiSHVXaENwUkF5ck5NeXFSdGtINmVseGJYQU14TWJ1QzF0c04wZ0lsc3lFUXZqRmFjaXJSaTRWQjlCTTVK?oc=5\" target=\"_blank\">신장식 대표, '개혁 및 민생 8대 입법과제 연내처리 촉구'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스핌</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50ZVJxc19Gci1qcW11WVpvNGNfUnJEemdiSHVXaENwUkF5ck5NeXFSdGtINmVseGJYQU14TWJ1QzF0c04wZ0lsc3lFUXZqRmFjaXJSaTRWQjlCTTVK?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 03:30:00 GMT",
+        "source": "뉴스핌",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "3c2698bae23b898fdc969fa3dc174a29f0b80b9763c9fb94f86cea3f9fdb6b4f",
+        "targetId": "shin_jangsik",
+        "targetName": "신장식",
+        "targetTitle": "조국혁신당 원내대변인",
+        "title": "개혁 및 민생 8대 입법과제 연내처리 촉구하는 신장식-김선민 - 뉴스핌",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE1BSDh0N015M0Ffck56RE1LRkVRVU1wajg3MnVqaW5DaGN6aXZxSnlrQXliQkpxdjg0bURoaHVTaDRfQ1N2dElpZTlObnd3dEZxSUxKQWFiUGtwb2No?oc=5\" target=\"_blank\">개혁 및 민생 8대 입법과제 연내처리 촉구하는 신장식-김선민</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스핌</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1BSDh0N015M0Ffck56RE1LRkVRVU1wajg3MnVqaW5DaGN6aXZxSnlrQXliQkpxdjg0bURoaHVTaDRfQ1N2dElpZTlObnd3dEZxSUxKQWFiUGtwb2No?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 03:30:00 GMT",
+        "source": "뉴스핌",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "0befbe036dd5c220431680d27df7aa30b53486e626dabaf8fba307744cc5439e",
-    "title": "이재명 대통령 “극과 극은 통한다” 발언 논란 폭발 - 위키트리",
+    "postId": "2f6a195f3e692cf408b25573f67ede14a2553989e8dc20f63b70d6d68220711e",
+    "title": "정청래 \"與, 당대표 1인 중심 정당 안 돼\"…민주당 쇄신 10대 과제 제시 - 뉴스웍스",
     "bot": "jongsuk_pol_bot",
-    "runId": "47603652880",
-    "sentAt": "2026-12-06T03:31:16.867Z"
+    "runId": "47604493586",
+    "sentAt": "2026-12-06T03:41:17.895Z"
   }
 }

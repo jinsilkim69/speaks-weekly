@@ -16550,3 +16550,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 ˝극과 극은 통한다…사익연합 경계해야˝:경찰연합신문 - 경찰연합신문
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 ˝극과 극은 통한다…사익연합 경계해야˝:경찰연합신문
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE5LUWZibmItWkpPclpjM2pfVGY5Rm5DZTFDcWc2SUdBcnczS284alUxNVBETHZwbkZEOEh1Yk8wcjVvd0k5Xzl1MDZwcElPTzV4RFRwSG5vTkdfRDl5bDQwQVJpd3NzTUdBRExTONIBbEFVX3lxTE5LUWZibmItWkpPclpjM2pfVGY5Rm5DZTFDcWc2SUdBcnczS284alUxNVBETHZwbkZEOEh1Yk8wcjVvd0k5Xzl1MDZwcElPTzV4RFRwSG5vTkdfRDl5bDQwQVJpd3NzTUdBRExTOA?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 “코리아 디스카운트 넘어 코리아 프리미엄”…기업 저평가 해소에 국가 역량 총동원 - 키즈맘
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 “코리아 디스카운트 넘어 코리아 프리미엄”…기업 저평가 해소에 국가 역량 총동원
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RVXU0R1lZX0pOWFROZlEyUWN6dnVqNjA3eWRRSUpMSDlhanprV0NHd0ttXzhoaTdVYXZ6cHBfSmNRb0lHNi12OGVMUHgtaWd0QTQtRE5jdkZKcVFPclpoNWdiMjU0RmNZ?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 "與, 당대표 1인 중심 정당 안 돼"…민주당 쇄신 10대 과제 제시 - 뉴스웍스
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 "與, 당대표 1인 중심 정당 안 돼"…민주당 쇄신 10대 과제 제시
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE9LVWlpWFBQX3J3UnVMcDg0SUNKekNzVHM3OWVENDNRSVAyYWNqeEUyQnZhSzlOajU4TmZ4MUJsRFhibE5JSlZkYzVmZ1dXUnlfcGg3eEJzZlk1R19WbEc0ZGdUWWRzeHZ3VHZaN1JFZ9IBc0FVX3lxTE1OTUc1OHRWbkN3T0p2NUZKZWRLZENlNTZXRWpJRFR5Uk5qYXdJV2U1dnhhR3h6bTVEYmxYVlRvd3RuZzduVmUtZFZKMm1LaVE1N0tEVm9PMXczaUFEcUxfUzNCZ3hEUUxfM1pjZk84ZmExSE0?oc=5)
+
+---
+
