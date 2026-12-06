@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T04:11:15.413Z",
+  "lastCheckedAt": "2026-12-06T04:21:13.154Z",
   "seenPostIds": {
-    "76b52c169f24493ea996af6c40dd06c54a46eb47319acce94231b03823008366": {
-      "seenAt": "2026-12-03T10:01:17.949Z",
-      "title": "한동훈·윤상현 릴레이 사과에도…장동혁, 귀 닫은 채 '내란 옹호' - 뉴스토마토",
-      "targetName": "한동훈"
-    },
-    "36a80da6ed2eedd5c8d11d80b4795dced6c6c784d5ddbcfea983deebd32dab45": {
-      "seenAt": "2026-12-03T10:11:16.650Z",
-      "title": "김민석 “이리 오라” 제안에도 정청래는 뒷뒷줄 앉았다 - 중앙일보",
-      "targetName": "김민석"
-    },
-    "0441e4a5c234e9787160ecab4a9d241bf6cf745cede0c079e0a0f41c8311e066": {
-      "seenAt": "2026-12-03T10:11:17.361Z",
-      "title": "영화 '서울의 밤' 관람 온 김민석 대표 - 연합뉴스",
-      "targetName": "김민석"
-    },
     "2c583968697647f380a06b78c58ff7e064f002564897951036ecacd69f5874b4": {
       "seenAt": "2026-12-03T10:11:18.068Z",
       "title": "김민석 \"이리로 오세요\"·정청래 \"뒤가 잘 보여\"…어색한 기류 - 연합뉴스TV",
@@ -2515,20 +2500,35 @@
       "seenAt": "2026-12-06T04:11:17.950Z",
       "title": "[전문] “하는 것도, 되는 것도 없다”…정청래, 당 쇄신 10대 과제 제시 - 시사저널",
       "targetName": "정청래"
+    },
+    "d990c4f37c0766086eaef06befd74025cf7c43b9a7c98b8539cdf5de1c3e5bd4": {
+      "seenAt": "2026-12-06T04:21:14.442Z",
+      "title": "당대표 퇴진 집회 두둔한 정청래의 ‘민주당 쇄신’은 무엇이 다를까 - 주간경향",
+      "targetName": "정청래"
+    },
+    "062500c04aae672a9c500c71c49a716fe1c64ee106a5e93f63804c54b4a7148e": {
+      "seenAt": "2026-12-06T04:21:15.151Z",
+      "title": "이준석 “인종혐오 행안부 장관 안 돼…李 대통령이 정리해야” - 시사저널",
+      "targetName": "이준석"
+    },
+    "8ed16c1de90b86f6c3d42f76ae504b5324b011ec6d9cbb94ffa30ebcc8773926": {
+      "seenAt": "2026-12-06T04:21:15.832Z",
+      "title": "[속보]정청래 “반분신 먹구름 해소해야” 김민석 “당내 현안, 원칙대로” - 문화일보",
+      "targetName": "김민석"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "d990c4f37c0766086eaef06befd74025cf7c43b9a7c98b8539cdf5de1c3e5bd4",
+        "id": "d56050e17731c98b9b145e306fd59168f532783bdd38829a553a7046999cb2c7",
         "targetId": "jung_cheongrae",
         "targetName": "정청래",
         "targetTitle": "국회 법제사법위원장",
-        "title": "당대표 퇴진 집회 두둔한 정청래의 ‘민주당 쇄신’은 무엇이 다를까 - 주간경향",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE44SGJEWnR4VjF5RXYteElQQ09RWUdXdmZYN2x1RXFNd0trUUVBRFhEcHp2MG9pcmlHYjB1UzU5WkVSZWpQR2h2Wi1LdFYzdTJ4QXlrUFZ3MUs2N1VTNHc?oc=5\" target=\"_blank\">당대표 퇴진 집회 두둔한 정청래의 ‘민주당 쇄신’은 무엇이 다를까</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">주간경향</font>",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44SGJEWnR4VjF5RXYteElQQ09RWUdXdmZYN2x1RXFNd0trUUVBRFhEcHp2MG9pcmlHYjB1UzU5WkVSZWpQR2h2Wi1LdFYzdTJ4QXlrUFZ3MUs2N1VTNHc?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 04:02:00 GMT",
-        "source": "주간경향",
+        "title": "정청래 \"당대표 1인 중심 정당이 아닌 당원주권정당으로\" - 굿모닝충청",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE9kbkV2S1JBcXpCZWp5SW5RUkozN0FYendvXzg1V2p1NTlZZWRUTDFjNDRSVG93UjEtWE9Edy14UkNBLUdNVDNkblI5cGJ1blpaUzVNcGtPQlA3WHZFTUJ5RWhpeFN6SlNyYlVzcjNoZHB0UQ?oc=5\" target=\"_blank\">정청래 \"당대표 1인 중심 정당이 아닌 당원주권정당으로\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">굿모닝충청</font>",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9kbkV2S1JBcXpCZWp5SW5RUkozN0FYendvXzg1V2p1NTlZZWRUTDFjNDRSVG93UjEtWE9Edy14UkNBLUdNVDNkblI5cGJ1blpaUzVNcGtPQlA3WHZFTUJ5RWhpeFN6SlNyYlVzcjNoZHB0UQ?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 04:11:29 GMT",
+        "source": "굿모닝충청",
         "ageHours": 0.2
       },
       "delivered": [],
@@ -2536,26 +2536,26 @@
     },
     {
       "post": {
-        "id": "062500c04aae672a9c500c71c49a716fe1c64ee106a5e93f63804c54b4a7148e",
-        "targetId": "lee_junseok",
-        "targetName": "이준석",
-        "targetTitle": "개혁신당 의원",
-        "title": "이준석 “인종혐오 행안부 장관 안 돼…李 대통령이 정리해야” - 시사저널",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFBHczc3ZGFoMVZRTU9EcnZmM0RRQlEtWXM1V3BBOFRvSy1pRS1PYUdiLTBRYVFXdFZlQ1pKem54QmdOMlh2QWpRYnF0Qm5ZNk5rNzMwQmtGVlBHZENmbzRGLUQ2akJTT1I0dmRPNzJtc9IBc0FVX3lxTE5DYVB3Rno1WjByV0FBTGtlQWJPU0xJcXlMT05fRHd3QTBoM3hPeEx3WlpUdHBCUHdUemxCZ3VaRTdjM1FMcEd3N3lNN181anQzWFFDY3JtLXRNU211N2paMFQwdHBNQzNxYXlOcnZkaG05S0E?oc=5\" target=\"_blank\">이준석 “인종혐오 행안부 장관 안 돼…李 대통령이 정리해야”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">시사저널</font>",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHczc3ZGFoMVZRTU9EcnZmM0RRQlEtWXM1V3BBOFRvSy1pRS1PYUdiLTBRYVFXdFZlQ1pKem54QmdOMlh2QWpRYnF0Qm5ZNk5rNzMwQmtGVlBHZENmbzRGLUQ2akJTT1I0dmRPNzJtc9IBc0FVX3lxTE5DYVB3Rno1WjByV0FBTGtlQWJPU0xJcXlMT05fRHd3QTBoM3hPeEx3WlpUdHBCUHdUemxCZ3VaRTdjM1FMcEd3N3lNN181anQzWFFDY3JtLXRNU211N2paMFQwdHBNQzNxYXlOcnZkaG05S0E?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 04:04:32 GMT",
-        "source": "시사저널",
-        "ageHours": 0.1
+        "id": "f32b65309bf0433b156fd5ad0cbb332f8064bb95a5e9bb9a0e172634ef583bc2",
+        "targetId": "shin_jangsik",
+        "targetName": "신장식",
+        "targetTitle": "조국혁신당 원내대변인",
+        "title": "신장식, 與에 \"10일 曺탄핵안 의결하자…개혁·민생 입법도 연내 처리\" - 뉴시스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1iXy1Ka2FtWGJqU2JfSlRMaTB4MmY1V2g5WWZJWThCY3JoaHA1SndZMnBwUlc5SHcyNy1mYkFhUEFMdHdxU1ZvUmVER2lpYkhlZVNQak5WS0NCRVV5UmR0Rk93?oc=5\" target=\"_blank\">신장식, 與에 \"10일 曺탄핵안 의결하자…개혁·민생 입법도 연내 처리\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴시스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1iXy1Ka2FtWGJqU2JfSlRMaTB4MmY1V2g5WWZJWThCY3JoaHA1SndZMnBwUlc5SHcyNy1mYkFhUEFMdHdxU1ZvUmVER2lpYkhlZVNQak5WS0NCRVV5UmR0Rk93?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 03:50:55 GMT",
+        "source": "뉴시스",
+        "ageHours": 0.5
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "8392c368e5dcfc2f972633038cd00c49fc0be570781a6ac79d6c2f9b8b122b41",
-    "title": "[전문] “하는 것도, 되는 것도 없다”…정청래, 당 쇄신 10대 과제 제시 - 시사저널",
+    "postId": "8ed16c1de90b86f6c3d42f76ae504b5324b011ec6d9cbb94ffa30ebcc8773926",
+    "title": "[속보]정청래 “반분신 먹구름 해소해야” 김민석 “당내 현안, 원칙대로” - 문화일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47606926375",
-    "sentAt": "2026-12-06T04:11:17.609Z"
+    "runId": "47607770756",
+    "sentAt": "2026-12-06T04:21:15.497Z"
   }
 }

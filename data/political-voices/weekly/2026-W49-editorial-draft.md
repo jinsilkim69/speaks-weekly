@@ -16745,3 +16745,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 당대표 퇴진 집회 두둔한 정청래의 ‘민주당 쇄신’은 무엇이 다를까 - 주간경향
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 당대표 퇴진 집회 두둔한 정청래의 ‘민주당 쇄신’은 무엇이 다를까
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE44SGJEWnR4VjF5RXYteElQQ09RWUdXdmZYN2x1RXFNd0trUUVBRFhEcHp2MG9pcmlHYjB1UzU5WkVSZWpQR2h2Wi1LdFYzdTJ4QXlrUFZ3MUs2N1VTNHc?oc=5)
+
+---
+
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 이준석 “인종혐오 행안부 장관 안 돼…李 대통령이 정리해야” - 시사저널
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이준석 “인종혐오 행안부 장관 안 돼…李 대통령이 정리해야”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTFBHczc3ZGFoMVZRTU9EcnZmM0RRQlEtWXM1V3BBOFRvSy1pRS1PYUdiLTBRYVFXdFZlQ1pKem54QmdOMlh2QWpRYnF0Qm5ZNk5rNzMwQmtGVlBHZENmbzRGLUQ2akJTT1I0dmRPNzJtc9IBc0FVX3lxTE5DYVB3Rno1WjByV0FBTGtlQWJPU0xJcXlMT05fRHd3QTBoM3hPeEx3WlpUdHBCUHdUemxCZ3VaRTdjM1FMcEd3N3lNN181anQzWFFDY3JtLXRNU211N2paMFQwdHBNQzNxYXlOcnZkaG05S0E?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** [속보]정청래 “반분신 먹구름 해소해야” 김민석 “당내 현안, 원칙대로” - 문화일보
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 “반분신 먹구름 해소해야” 김민석 “당내 현안, 원칙대로”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGQ1A4dkNNbWlEaXl0a0x5dHJEZzNYaE9QN3lseFhOQW5aQl9ueWkwM3R3VHo2a0QzYUdDSGVSRU5pNmc0QXNjNFdIZk5hWHA1?oc=5)
+
+---
+
