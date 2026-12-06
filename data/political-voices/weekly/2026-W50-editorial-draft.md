@@ -235,3 +235,16 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** [여론조사on] 이재명 대통령 지지율 40% '8주째 횡보' 고착화…장래 지도자 한동훈 10%·오세훈 8% - ISSUE ON (이슈온)
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 지지율 40% '8주째 횡보' 고착화…장래 지도자 한동훈 10%·오세훈 8%
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTFB3UnZ2R3k1Y083UklWQno5YWNfQzhuZU5yM3Y2QlRBa2phSTcxdGdEUXV6Q0NhVE42VlpmS2xTY19ZY0M4RWU3R0IyT1owb1ZIc0hlUy1qenF1V2RPNjBEU1J6ak13aU9JNWow?oc=5)
+
+---
+
