@@ -17408,3 +17408,42 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump Releases 2016 NSA Email On Obama 'Small Group' Meeting - Kurdistan24
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump Releases 2016 NSA Email On Obama 'Small Group' Meeting
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xNUlyQ1pjaUhRVGNFekpUZHRCZXQwdnNqNTZpeGMzaUdSZWtPZjdZZVUzV3o2UGRmalZ6Mk9mNmJZdlNiZC1Falk2NHdiVzJIU1R0aWRB?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령, ‘주가 누르기 방지법’ 직접 수정 지시…상속세 상한 조항 삭제 - 일간투데이
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령, ‘주가 누르기 방지법’ 직접 수정 지시…상속세 상한 조항 삭제
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE5HcS1HaHNKLTJOWGUwUlU5TTN0Z2NOOWhtbFBsVUdjdlhpdWFjdXQ5RFowYXBiUHBXbk1kdTdmdGtsR1ZzS1B2bjJKNnc4SE8wNFJ4aFRxdlJ2ckZQdzhuMEF6QnNabkMzLXdF?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 부부, 청와대 관저 입주…1천672일만 '완전한 복귀' - 연합뉴스
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 부부, 청와대 관저 입주…1천672일만 '완전한 복귀'
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTE1paWoyN3dSLVlZNF9XNENIWmI5c1FvQzJOdDlSREtaNjBiSFk4djd5clhjM0VVbjVtMUl4SXM0NUI4SzhwTzAxTFoyZTRCY0pYVlNodURoaGlKWHBZTUFxSHl5Ukw0MDJFa1VfZDgtclNnTkVtQVptWg?oc=5)
+
+---
+

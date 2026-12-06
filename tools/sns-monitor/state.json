@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T07:01:17.093Z",
+  "lastCheckedAt": "2026-12-06T07:23:45.566Z",
   "seenPostIds": {
-    "0fa7ea5d63dc591b065ccdc3fcd2c59324e7027dd8df8181c0378042ffe60a7d": {
-      "seenAt": "2026-12-03T13:31:29.066Z",
-      "title": "정청래, 김민석 저격…\"최민희 당원정지 2년이면 '반분신'은 20년\" - 뉴시스",
-      "targetName": "김민석"
-    },
-    "d9819e234a7333ca6c7356c99a4ed9f140fffdd211a7b173ecaff23484203e02": {
-      "seenAt": "2026-12-03T13:41:20.582Z",
-      "title": "정청래, 김민석 저격…\"최민희 당원정지 2년이면 '반분신'은 20년\" - 뉴시스",
-      "targetName": "정청래"
-    },
-    "4af0309a855a0304d0941652fd7559c6f72985c0ac002c91fb85ff72f946cbbb": {
-      "seenAt": "2026-12-03T13:41:21.268Z",
-      "title": "Trump rejects decision to rename California’s John Wayne Airport amid controversy over late actor’s comments - WESH",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "36fe93240a674cd1e498b906d97e8c72065ff2bc6be8c88f6927cd1ed494cb93": {
       "seenAt": "2026-12-03T13:41:21.976Z",
       "title": "Ranting Trump, 80, Unravels Over His Greatest Humiliation - The Daily Beast",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-06T07:01:20.096Z",
       "title": "정청래 \"조국혁신당과 합당 빠르면 빠를수록 좋아\" #shorts #오마이tv - 오마이TV - OhmyNews",
       "targetName": "조국"
+    },
+    "7f18c12edf043ea7d4e8bc494dfbbd392037ade7fef36cd0dd70dc2f8ec12985": {
+      "seenAt": "2026-12-06T07:23:47.018Z",
+      "title": "Trump Releases 2016 NSA Email On Obama 'Small Group' Meeting - Kurdistan24",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "5a172f29a384b6ffd40643a89db374e17c1b55bfe0c579aeeea284c588b6a52d": {
+      "seenAt": "2026-12-06T07:23:47.669Z",
+      "title": "이재명 대통령, ‘주가 누르기 방지법’ 직접 수정 지시…상속세 상한 조항 삭제 - 일간투데이",
+      "targetName": "이재명"
+    },
+    "cd2b1d86c317558b31156d1f0e388dbb9476696f19ee119905fea6f6d1bbdbd9": {
+      "seenAt": "2026-12-06T07:23:48.267Z",
+      "title": "이재명 대통령 부부, 청와대 관저 입주…1천672일만 '완전한 복귀' - 연합뉴스",
+      "targetName": "이재명"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "7f18c12edf043ea7d4e8bc494dfbbd392037ade7fef36cd0dd70dc2f8ec12985",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Trump Releases 2016 NSA Email On Obama 'Small Group' Meeting - Kurdistan24",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xNUlyQ1pjaUhRVGNFekpUZHRCZXQwdnNqNTZpeGMzaUdSZWtPZjdZZVUzV3o2UGRmalZ6Mk9mNmJZdlNiZC1Falk2NHdiVzJIU1R0aWRB?oc=5\" target=\"_blank\">Trump Releases 2016 NSA Email On Obama 'Small Group' Meeting</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kurdistan24</font>",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xNUlyQ1pjaUhRVGNFekpUZHRCZXQwdnNqNTZpeGMzaUdSZWtPZjdZZVUzV3o2UGRmalZ6Mk9mNmJZdlNiZC1Falk2NHdiVzJIU1R0aWRB?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 05:52:53 GMT",
-        "source": "Kurdistan24",
-        "ageHours": 1
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "5a172f29a384b6ffd40643a89db374e17c1b55bfe0c579aeeea284c588b6a52d",
-        "targetId": "lee_jaemyung",
-        "targetName": "이재명",
-        "targetTitle": "대통령",
-        "title": "이재명 대통령, ‘주가 누르기 방지법’ 직접 수정 지시…상속세 상한 조항 삭제 - 일간투데이",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE5HcS1HaHNKLTJOWGUwUlU5TTN0Z2NOOWhtbFBsVUdjdlhpdWFjdXQ5RFowYXBiUHBXbk1kdTdmdGtsR1ZzS1B2bjJKNnc4SE8wNFJ4aFRxdlJ2ckZQdzhuMEF6QnNabkMzLXdF?oc=5\" target=\"_blank\">이재명 대통령, ‘주가 누르기 방지법’ 직접 수정 지시…상속세 상한 조항 삭제</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">일간투데이</font>",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HcS1HaHNKLTJOWGUwUlU5TTN0Z2NOOWhtbFBsVUdjdlhpdWFjdXQ5RFowYXBiUHBXbk1kdTdmdGtsR1ZzS1B2bjJKNnc4SE8wNFJ4aFRxdlJ2ckZQdzhuMEF6QnNabkMzLXdF?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 03:37:17 GMT",
-        "source": "일간투데이",
-        "ageHours": 3.4
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "cd2b1d86c317558b31156d1f0e388dbb9476696f19ee119905fea6f6d1bbdbd9",
-        "targetId": "lee_jaemyung",
-        "targetName": "이재명",
-        "targetTitle": "대통령",
-        "title": "이재명 대통령 부부, 청와대 관저 입주…1천672일만 '완전한 복귀' - 연합뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE1paWoyN3dSLVlZNF9XNENIWmI5c1FvQzJOdDlSREtaNjBiSFk4djd5clhjM0VVbjVtMUl4SXM0NUI4SzhwTzAxTFoyZTRCY0pYVlNodURoaGlKWHBZTUFxSHl5Ukw0MDJFa1VfZDgtclNnTkVtQVptWg?oc=5\" target=\"_blank\">이재명 대통령 부부, 청와대 관저 입주…1천672일만 '완전한 복귀'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1paWoyN3dSLVlZNF9XNENIWmI5c1FvQzJOdDlSREtaNjBiSFk4djd5clhjM0VVbjVtMUl4SXM0NUI4SzhwTzAxTFoyZTRCY0pYVlNodURoaGlKWHBZTUFxSHl5Ukw0MDJFa1VfZDgtclNnTkVtQVptWg?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 06:54:22 GMT",
-        "source": "연합뉴스",
-        "ageHours": 0.1
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "c6a04d54647eda8d65eae5991072bd1ac1153de1821c5690d08bc6bef4af9bac",
@@ -2600,10 +2552,10 @@
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "b6e17c69703d5050ee1c88835b1eba8cfcaa0e3d05247feb2e6f6a99fb74a2c4",
-    "title": "정청래 \"조국혁신당과 합당 빠르면 빠를수록 좋아\" #shorts #오마이tv - 오마이TV - OhmyNews",
+    "postId": "cd2b1d86c317558b31156d1f0e388dbb9476696f19ee119905fea6f6d1bbdbd9",
+    "title": "이재명 대통령 부부, 청와대 관저 입주…1천672일만 '완전한 복귀' - 연합뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "47620731876",
-    "sentAt": "2026-12-06T07:01:19.605Z"
+    "runId": "47622421014",
+    "sentAt": "2026-12-06T07:23:47.958Z"
   }
 }
