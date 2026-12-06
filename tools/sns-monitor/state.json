@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T01:51:17.458Z",
+  "lastCheckedAt": "2026-12-06T02:01:16.879Z",
   "seenPostIds": {
-    "7abafff67947327cd447b6b52ca2c5b7c99a3c625d548fb5e8b08e81dcd90b8b": {
-      "seenAt": "2026-12-03T07:31:28.922Z",
-      "title": "정청래, '최민희의 강 건너라'는 송영길에 \"입도 싸고 다언이 병\" - 뉴시스",
-      "targetName": "정청래"
-    },
-    "511bfd24f5a5ecad20904abd1a424149d0f8c8050f7b274dc2260426550b6a80": {
-      "seenAt": "2026-12-03T07:41:17.945Z",
-      "title": "김승원 의원 \"법무부 자체조사로는 한동훈 수사기밀 유출 의혹 못 찾아\" - 신문고뉴스",
-      "targetName": "한동훈"
-    },
-    "0b34f10f9254dd4971a683a22a3b439d989a5ca5d6faae8beea225f836bbd287": {
-      "seenAt": "2026-12-03T07:41:18.766Z",
-      "title": "“조작 징계 무효“ 행동 나선 한동훈…장동혁과 ’전면전’ - 연합뉴스TV",
-      "targetName": "한동훈"
-    },
     "0c23861ad90e4d5a91b21b3b7a8642154667c009673f6e0bd0cf682e705c1c16": {
       "seenAt": "2026-12-03T07:41:19.543Z",
       "title": "송영길 “‘최민희의 강’ 건너야”…정청래 “무자격자가 나서” - KBS 뉴스",
@@ -2515,31 +2500,46 @@
       "seenAt": "2026-12-06T01:51:20.358Z",
       "title": "[속보] 정청래 “與, 당대표 1인 중심정당 안돼…반분신 먹구름 해소해야” - 중앙일보",
       "targetName": "정청래"
+    },
+    "6c6303aa23dd5ac821f32049e2dac975c0040d3b234e2c03da0fec123a395525": {
+      "seenAt": "2026-12-06T02:01:18.057Z",
+      "title": "[속보] 정청래 \"與, 당대표 1인 중심정당 안돼…반분신 먹구름 해소해야\" - 한국경제",
+      "targetName": "정청래"
+    },
+    "0c695e9e58cb4117e2b3c95f06c37ab518b96d8d0df4c8af6f2a3f4b40af119b": {
+      "seenAt": "2026-12-06T02:01:18.636Z",
+      "title": "청와대 만찬 앞두고 정청래 “현 민주당, 생기 잃은 무능한 정당” - 동아일보",
+      "targetName": "정청래"
+    },
+    "2557604da8e44f80c211d6770a296c9421b56ab380c8a583c434a3da5859f214": {
+      "seenAt": "2026-12-06T02:01:19.217Z",
+      "title": "[속보] 정청래 \"민주당, 국민과 멀어져…당대표 1인 중심정당 안 돼\" - 매일신문",
+      "targetName": "정청래"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "6c6303aa23dd5ac821f32049e2dac975c0040d3b234e2c03da0fec123a395525",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "[속보] 정청래 \"與, 당대표 1인 중심정당 안돼…반분신 먹구름 해소해야\" - 한국경제",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IMi16ZWNSbkVKVmRoSnAzZjIzTjFhRVF5SkFuSU5GNjBpci1qQVIxSS1HY2NSYVBOTFVON2dWRndLd29DMERibDAyODhFQ2lGbi1uR1czd3otUQ?oc=5\" target=\"_blank\">[속보] 정청래 \"與, 당대표 1인 중심정당 안돼…반분신 먹구름 해소해야\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한국경제</font>",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IMi16ZWNSbkVKVmRoSnAzZjIzTjFhRVF5SkFuSU5GNjBpci1qQVIxSS1HY2NSYVBOTFVON2dWRndLd29DMERibDAyODhFQ2lGbi1uR1czd3otUQ?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 01:47:56 GMT",
-        "source": "한국경제",
-        "ageHours": 0.1
+        "id": "3e848f400ff47b4b60d329367da5ae236b82e89d430e60e5ad33497bc9784306",
+        "targetId": "lee_junseok",
+        "targetName": "이준석",
+        "targetTitle": "개혁신당 의원",
+        "title": "싱가포르 간 이준석 \"한준호 '더러운 인종' 혐오 발언, 참담한 마음\" - 한국일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBCMUZLc2IyMk1YOEJoeXFRTGpFR3Q2eHVfSmh0eHJHZXU2T3RRX001YllzVHI2dmgwS0J6MVJMRVdROVNIUzdpMjB5MzcwNjJCWHZhbjZiaUFFZHlVdlFLLWZwUlJvYVZfcWo2ZnIyNUdNS2fSAXNBVV95cUxQQjFGS3NiMjJNWDhCaHlxUUxqRUd0Nnh1X0podHhyR2V1Nk90UV9NNWJZc1RyNnZoMEtCejFSTEVXUTlTSFM3aTIweTM3MDYyQlh2YW42YmlBRWR5VXZRSy1mcFJSb2FWX3FqNmZyMjVHTUtn?oc=5\" target=\"_blank\">싱가포르 간 이준석 \"한준호 '더러운 인종' 혐오 발언, 참담한 마음\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한국일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCMUZLc2IyMk1YOEJoeXFRTGpFR3Q2eHVfSmh0eHJHZXU2T3RRX001YllzVHI2dmgwS0J6MVJMRVdROVNIUzdpMjB5MzcwNjJCWHZhbjZiaUFFZHlVdlFLLWZwUlJvYVZfcWo2ZnIyNUdNS2fSAXNBVV95cUxQQjFGS3NiMjJNWDhCaHlxUUxqRUd0Nnh1X0podHhyR2V1Nk90UV9NNWJZc1RyNnZoMEtCejFSTEVXUTlTSFM3aTIweTM3MDYyQlh2YW42YmlBRWR5VXZRSy1mcFJSb2FWX3FqNmZyMjVHTUtn?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 00:29:00 GMT",
+        "source": "한국일보",
+        "ageHours": 1.5
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "fa603cbc34f2d707a924ba9490350122d041e28c935b06fd01a7d6df5f6259e0",
-    "title": "[속보] 정청래 “與, 당대표 1인 중심정당 안돼…반분신 먹구름 해소해야” - 중앙일보",
+    "postId": "2557604da8e44f80c211d6770a296c9421b56ab380c8a583c434a3da5859f214",
+    "title": "[속보] 정청래 \"민주당, 국민과 멀어져…당대표 1인 중심정당 안 돼\" - 매일신문",
     "bot": "jongsuk_pol_bot",
-    "runId": "47595179323",
-    "sentAt": "2026-12-06T01:51:20.026Z"
+    "runId": "47596003393",
+    "sentAt": "2026-12-06T02:01:18.923Z"
   }
 }
