@@ -300,3 +300,16 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** [출근길 브리핑-12월 7일] 정청래 "與 쇄신 10대 과제 제시"·李대통령 '주가 누르기 방지법' 수정 지시·비트코인 4만달러대 급락·내년 수출 1.4조달러 전망·서귀포 우박 피해 잇따라 - 뉴스웍스
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 "與 쇄신 10대 과제 제시"·李대통령 '주가 누르기 방지법' 수정 지시·비트코인 4만달러대 급락·내년 수출 1.4조달러 전망·서귀포 우박 피해 잇따라
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE51WHI2WEhpRVlpZFlCbTN2RGFGNjdsWDJOZ2hONW9uX3dNZVl5Y01Nc3VHNU9sZkMyZ1NCbG42MmlJMFV4ek5EazlXM1pKSFNMSmk4eW9kYlRSdGo1eEdvaF9YQ0lpOXZNYUVZbk1mQdIBc0FVX3lxTE1UVjhHNGtSdFZQRVBDeTV3YnBlQ2JGRUEzWHNPbDJmbXBPVVh1d21HVVZEMHFlbU1tVVhPWWRhUXlWaTZFaTVnX3cxU2gwNTJxaDlvQUptY0s5emNqM1h3ek9BeDRmaGItZWIteTdNbmZYU0E?oc=5)
+
+---
+
