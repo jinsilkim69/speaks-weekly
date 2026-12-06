@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T10:01:16.341Z",
+  "lastCheckedAt": "2026-12-06T10:11:13.507Z",
   "seenPostIds": {
-    "3c3738bc8d73386b46cd336d439dc598d101a2f76ee961e48aa2819701a66e1e": {
-      "seenAt": "2026-12-03T17:31:23.135Z",
-      "title": "Trump Denies Seeking Potential Replacements for Defense Secretary Pete Hegseth - Time Magazine",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "d84f40b865f924c3c526b2aa21abdef76a7c6e4f10f9cb560789b0bc17bdfe4e": {
       "seenAt": "2026-12-03T18:21:17.510Z",
       "title": "李 만찬 중재 나서는데…정청래 “김민석 20년 징계” - 서울경제",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-06T10:01:17.777Z",
       "title": "이재명 대통령, 청와대 관저 입주에 \"직주일치 돼 기쁘다\" - 한국경제",
       "targetName": "이재명"
+    },
+    "2d2bc3d96f5d5b9aa6ffeda245f1719794e24f0895ac4eac5f8b0bcc24e3828b": {
+      "seenAt": "2026-12-06T10:11:14.630Z",
+      "title": "“갈등의 깃발 내려라”…친명계, 정청래에 직격탄 - 채널A",
+      "targetName": "정청래"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "98cf94a7f923acc96b48d28d99875496bd14dcd0591052aa903da37a8c4d3ba9",
-    "title": "이재명 대통령, 청와대 관저 입주에 \"직주일치 돼 기쁘다\" - 한국경제",
+    "postId": "2d2bc3d96f5d5b9aa6ffeda245f1719794e24f0895ac4eac5f8b0bcc24e3828b",
+    "title": "“갈등의 깃발 내려라”…친명계, 정청래에 직격탄 - 채널A",
     "bot": "jongsuk_pol_bot",
-    "runId": "47636144555",
-    "sentAt": "2026-12-06T10:01:17.094Z"
+    "runId": "47637056574",
+    "sentAt": "2026-12-06T10:11:14.097Z"
   }
 }
