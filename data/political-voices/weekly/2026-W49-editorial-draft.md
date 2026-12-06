@@ -15939,3 +15939,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 퍅트N｜한동훈 겨눈 경찰, '받은 사람 교사범 불가' 판례 넘어야 - OBC 뉴스
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 퍅트N｜한동훈 겨눈 경찰, '받은 사람 교사범 불가' 판례 넘어야
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GbjhScEx5VDF1Y1UwQ2V4OWVpQkRfRlI5VW5XQzhzcHVNcWJ4eUpGUDBFazg4Tk9pRzIxaGJPSlZ6VEtMbC1qS1E5UmxGN0lQOUV3a1lFdXFjTEh3THpkVkdRSmFkeTBfdWc?oc=5)
+
+---
+
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 싱가포르 간 이준석 "한준호 '더러운 인종' 혐오 발언, 참담한 마음" - 한국일보
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 싱가포르 간 이준석 "한준호 '더러운 인종' 혐오 발언, 참담한 마음"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTFBUYzdpSDBFNnNvb2NpR183YzQxSF9VdElHRTdpekxkN0xrbEFmeEk5Z3dQaG1IdUNmaGhFd1RoUWcyRDB2d0tvcTE0VGtNVVBKX0dNd1BGdnNQcXluaDU0dDNFaUFpM0RWaEVwcVZB0gFzQVVfeXFMUEIxRktzYjIyTVg4Qmh5cVFMakVHdDZ4dV9KaHR4ckdldTZPdFFfTTViWXNUcjZ2aDBLQnoxUkxFV1E5U0hTN2kyMHkzNzA2MkJYdmFuNmJpQUVkeVV2UUstZnBSUm9hVl9xajZmcjI1R01LZw?oc=5)
+
+---
+
