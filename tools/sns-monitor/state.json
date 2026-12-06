@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-06T19:11:14.215Z",
+  "lastCheckedAt": "2026-12-06T19:21:14.407Z",
   "seenPostIds": {
     "70f8d9021dda69c16cd1900425a95413ea0c50f2649e2de2119514a3d013ca97": {
       "seenAt": "2026-12-04T02:21:16.300Z",
@@ -2500,33 +2500,46 @@
       "seenAt": "2026-12-06T19:01:17.696Z",
       "title": "'수사기록 SNS 공개' 한동훈 정조준한 경찰…법리 벽 넘을까 - 연합뉴스",
       "targetName": "한동훈"
+    },
+    "08afd5a190aab7d71b888fb6497e672562a064fdbe0d6b959cc9544f334d776a": {
+      "seenAt": "2026-12-06T19:21:15.072Z",
+      "title": "Trump Media’s week-old loans from the president’s crypto allies are already under strain - Citation Needed by Molly White",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "0fceff3e2e17cd6c3dcdbbb7829f9d716290da76048cab4ab980e8a77f66dfb5": {
+      "seenAt": "2026-12-06T19:21:15.955Z",
+      "title": "Trump calls for 'giant' cut to federal interest rate: 'Time is of the essence' - Fox Business",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "7dacacc83494f24ac96ee3ee13504b77533a33b9a07eb09c6e07d401dcb93591": {
+      "seenAt": "2026-12-06T19:21:16.586Z",
+      "title": "Trump lashes out at Federal Reserve over interest rate hike expected this week - The Washington Post",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "08afd5a190aab7d71b888fb6497e672562a064fdbe0d6b959cc9544f334d776a",
+        "id": "2a961c154e103b42268e2268a369ccc5faf499a3740b81acf6594dea2d751305",
         "targetId": "donald_trump",
         "targetName": "도널드 트럼프 (Donald Trump)",
         "targetTitle": "미국 대통령",
-        "title": "Trump Media’s week-old loans from the president’s crypto allies are already under strain - Citation Needed by Molly White",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE51ZHBGWk1PQWJEUW5CdTUtclRzdTZWRHpwcXpjZl9udFZvazZBRXdYY1pJWjkxMXJQdXJmWXhwVVgzR1RxVmI0QnIzcHRuLV9ldU13MzRMc18tV1puT1dORHBILVA0T2cxUU1hMHp6cDEwZzdlMVh4NXNQZw?oc=5\" target=\"_blank\">Trump Media’s week-old loans from the president’s crypto allies are already under strain</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Citation Needed by Molly White</font>",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51ZHBGWk1PQWJEUW5CdTUtclRzdTZWRHpwcXpjZl9udFZvazZBRXdYY1pJWjkxMXJQdXJmWXhwVVgzR1RxVmI0QnIzcHRuLV9ldU13MzRMc18tV1puT1dORHBILVA0T2cxUU1hMHp6cDEwZzdlMVh4NXNQZw?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 16:30:53 GMT",
-        "source": "Citation Needed by Molly White",
-        "ageHours": 2.7
+        "title": "‘We need a giant cut’: Trump steps up pressure on Federal Reserve over interest rates - The Times of India",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMihwJBVV95cUxPXzZyUDJSa2tOeU9MbGhCeWE2dEdPVEZZb0Q1cXptZ0pKWGRSMHc1bjhLTzFFblNEVXJkNnl6T2RTcmxneFVXTzgxMk1zMnpMLVl4M0xsNU1ja09QaXNwc0lXR3RxZ2xFQVpOOTFJR3JkRjQweXhWQTB4OTZyanhwLWpBbnNJZW82TmNOZ1VxMzlyUnpEZzJSUjdtZmxaeUFyQWZTYzAtczY5dEZwakxQV1ZGX1M0a0gtY3ZrcWR0Ml90SXgtZmVOa21jS1UwMk92WHJTblE3THI5VUF1SXFPcUhnZmQ3bjctRjFCTmtFZDFvUlUxcU9EWDJxY0tDQUMxNG10ZE1lVdIBjAJBVV95cUxPaW8yT1BIQ0ZPTGR1c2o1dkJOM3RTMG03c0ZvaFRKcDVEaTA5ekVHSlZiTGJpdDQteElqQ2p4U0xEOXp4YnkzMnppSEFYc3A5bE4tOGJISTNmSGZ3dVBoVnNsR0tnZmcwX0I4T0lScDZpU0VSVmk3WGsxNnpfcGhDQXI3NVRUZXB3NlhLTndRX1cydjc4cURzNDNQd0pzUTItSWNrUHc3MDBCZm1kOVVhdlRtUzlWbU5XNzNOYXV3UU9vVVlZaEx3c2JIUHU1Z0dUR3lfUWhmX3h5eTd5eVNGSFRSZ1J0elJqTU1MQTE4YlVZbjF5SVVHUlBxSFAtdkxHOFJIZU5Ba2p4Wmp3?oc=5\" target=\"_blank\">‘We need a giant cut’: Trump steps up pressure on Federal Reserve over interest rates</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Times of India</font>",
+        "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPXzZyUDJSa2tOeU9MbGhCeWE2dEdPVEZZb0Q1cXptZ0pKWGRSMHc1bjhLTzFFblNEVXJkNnl6T2RTcmxneFVXTzgxMk1zMnpMLVl4M0xsNU1ja09QaXNwc0lXR3RxZ2xFQVpOOTFJR3JkRjQweXhWQTB4OTZyanhwLWpBbnNJZW82TmNOZ1VxMzlyUnpEZzJSUjdtZmxaeUFyQWZTYzAtczY5dEZwakxQV1ZGX1M0a0gtY3ZrcWR0Ml90SXgtZmVOa21jS1UwMk92WHJTblE3THI5VUF1SXFPcUhnZmQ3bjctRjFCTmtFZDFvUlUxcU9EWDJxY0tDQUMxNG10ZE1lVdIBjAJBVV95cUxPaW8yT1BIQ0ZPTGR1c2o1dkJOM3RTMG03c0ZvaFRKcDVEaTA5ekVHSlZiTGJpdDQteElqQ2p4U0xEOXp4YnkzMnppSEFYc3A5bE4tOGJISTNmSGZ3dVBoVnNsR0tnZmcwX0I4T0lScDZpU0VSVmk3WGsxNnpfcGhDQXI3NVRUZXB3NlhLTndRX1cydjc4cURzNDNQd0pzUTItSWNrUHc3MDBCZm1kOVVhdlRtUzlWbU5XNzNOYXV3UU9vVVlZaEx3c2JIUHU1Z0dUR3lfUWhmX3h5eTd5eVNGSFRSZ1J0elJqTU1MQTE4YlVZbjF5SVVHUlBxSFAtdkxHOFJIZU5Ba2p4Wmp3?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 15:42:00 GMT",
+        "source": "The Times of India",
+        "ageHours": 3.7
       },
-      "delivered": [
-        "7feb08519b5a3fb6ed164637254ee2b714d6a2d9ee36ef370074d084638ccc5a"
-      ],
+      "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "08afd5a190aab7d71b888fb6497e672562a064fdbe0d6b959cc9544f334d776a",
-    "title": "Trump Media’s week-old loans from the president’s crypto allies are already under strain - Citation Needed by Molly White",
+    "postId": "7dacacc83494f24ac96ee3ee13504b77533a33b9a07eb09c6e07d401dcb93591",
+    "title": "Trump lashes out at Federal Reserve over interest rate hike expected this week - The Washington Post",
     "bot": "jongsuk_pol_bot",
-    "runId": "47689842091",
-    "sentAt": "2026-12-06T19:11:14.844Z"
+    "runId": "47690893017",
+    "sentAt": "2026-12-06T19:21:16.267Z"
   }
 }
