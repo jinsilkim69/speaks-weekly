@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T05:01:22.002Z",
+  "lastCheckedAt": "2026-12-06T05:11:12.601Z",
   "seenPostIds": {
-    "702e5ab60cc6be691f2fdc45bbac78e438c7e579a4cec46053f46e8382472a18": {
-      "seenAt": "2026-12-03T10:51:17.417Z",
-      "title": "與정청래, 송영길 '최민희 강을 건너야' 발언에…\"입도 싸고 다언이 병\" - 머니투데이",
-      "targetName": "송영길"
-    },
-    "c34e50020f3576f8a8144aa04950ea487539867aca047f54bfbcff605a6de5d0": {
-      "seenAt": "2026-12-03T11:01:20.287Z",
-      "title": "정청래, 김민석 직격 \"최민희가 2년이면 비밀연합 해당행위는 자격정지 20년\" - 뉴스핌",
-      "targetName": "김민석"
-    },
-    "b9730af7be218abf8e76068424217819378c93a657128f287ee33c6c01ff63c1": {
-      "seenAt": "2026-12-03T11:01:21.081Z",
-      "title": "정청래 “입 싼 송영길은 무자격자…반성이나 하시길” - 에너지경제신문",
-      "targetName": "정청래"
-    },
     "dfbd5500b57b5462ecd68a0aa4f257fe278fc33498c1f6c0afd32c073793532d": {
       "seenAt": "2026-12-03T11:11:30.676Z",
       "title": "與정청래, 송영길 '최민희 강을 건너야' 발언에…\"입도 싸고 다언이 병\" - 머니투데이",
@@ -2515,31 +2500,78 @@
       "seenAt": "2026-12-06T05:01:25.997Z",
       "title": "정청래 ‘반석’ 회견 직후…김민석 “당의 단결이 대원칙” - 시사저널",
       "targetName": "김민석"
+    },
+    "6e228f33dc940286e0d475736b7b1dea35d28415501fb2f7332cc8a9d96b0502": {
+      "seenAt": "2026-12-06T05:11:14.093Z",
+      "title": "정청래 '당 쇄신' 요구…김민석 \"李정부 성공·당의 단결이 대원칙\" - 매일일보",
+      "targetName": "김민석"
+    },
+    "b59883bbb4d293091d48408ba0ad8eeb0676d747877f73301cd12b256a2fba95": {
+      "seenAt": "2026-12-06T05:11:14.722Z",
+      "title": "[속보]김민석, 정청래 '반기'에 \"李정부 성공·당 단결이 대원칙\"...직접 반박 자제 - KBC광주방송",
+      "targetName": "정청래"
+    },
+    "1392a512344bb7eb75752a24189fb6624460a32185cc494037498c33389218e5": {
+      "seenAt": "2026-12-06T05:11:15.361Z",
+      "title": "정청래 ‘반석’ 회견 직후…김민석 “당의 단결이 대원칙” - 시사저널",
+      "targetName": "정청래"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "6e228f33dc940286e0d475736b7b1dea35d28415501fb2f7332cc8a9d96b0502",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "정청래 '당 쇄신' 요구…김민석 \"李정부 성공·당의 단결이 대원칙\" - 매일일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Ec2xKeUFYaWE5SU9zeXozRXdQT0ZZLXNMSk5PazlNN3N3Nm8wbXdrTTJ3TGlRUGNOUHMxWGl6T3RCRXpDbF9JSHhmRUVIOHlzR3I3VTYwV2dHWkRKcVh1bUQ5Ujc?oc=5\" target=\"_blank\">정청래 '당 쇄신' 요구…김민석 \"李정부 성공·당의 단결이 대원칙\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Ec2xKeUFYaWE5SU9zeXozRXdQT0ZZLXNMSk5PazlNN3N3Nm8wbXdrTTJ3TGlRUGNOUHMxWGl6T3RCRXpDbF9JSHhmRUVIOHlzR3I3VTYwV2dHWkRKcVh1bUQ5Ujc?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 04:54:24 GMT",
-        "source": "매일일보",
-        "ageHours": 0.1
+        "id": "234defe9af4d0698167d92ce39f000415d8b0645bad989e95bd4aa0e7e4f7aa3",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국혁신당, 민주당에 \"10일 조희대 탄핵안 의결하자\" 제안 - MBC 뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE1qb3hLNy1QUzNYVmd4cVNQdF9qMjV5eE90MW1oMGFPdFZzLUl4MXg4QkVkYmhsUDNPOUQ5d1BOdWdmSVJTRnNySkRadzduMGVmUHNSSUQyMjZvLV80Q3RlV2tsOUt6VkgwNzVsMjNmdUdBQVJiTlZVadIBeEFVX3lxTE5tbGlDalhpNm8tTmVrNktJLWVPbWlpLXNLTXNLS3JoR3N3dUxLeDFReTFiVkJqMTRTUGdJc09BRFNMMzM1TnN0MFlqMkZiTzdRbXJPY0ZKQ2g0OE5UYzg2RVFhTzBrUTFIOUx5YVNpZWZaODdxeWtvNg?oc=5\" target=\"_blank\">조국혁신당, 민주당에 \"10일 조희대 탄핵안 의결하자\" 제안</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MBC 뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1qb3hLNy1QUzNYVmd4cVNQdF9qMjV5eE90MW1oMGFPdFZzLUl4MXg4QkVkYmhsUDNPOUQ5d1BOdWdmSVJTRnNySkRadzduMGVmUHNSSUQyMjZvLV80Q3RlV2tsOUt6VkgwNzVsMjNmdUdBQVJiTlZVadIBeEFVX3lxTE5tbGlDalhpNm8tTmVrNktJLWVPbWlpLXNLTXNLS3JoR3N3dUxLeDFReTFiVkJqMTRTUGdJc09BRFNMMzM1TnN0MFlqMkZiTzdRbXJPY0ZKQ2g0OE5UYzg2RVFhTzBrUTFIOUx5YVNpZWZaODdxeWtvNg?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 04:54:41 GMT",
+        "source": "MBC 뉴스",
+        "ageHours": 0.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "75a610c7c2017dc5253bc880156a40da863b668a8db177594e109a26b903c712",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국혁신당, 김민석 지도부 압박 “조희대 탄핵안 초안도 못 받아…9일 발의·10일 의결 촉구” - 동아일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE9ISjVaSm1rRE9fYk8xbjBSVDV5OEdLekF5cERMczJiNjVmM0dMVHJ0bnprTk5iSno5SEVDbEF2T2ZWN3NvYUQ5bDBDaVlBUUNWYllhV3c5dVZ4RExucVpQRHI5amFMRm1hM192ZGlfVHZNeTlFN3Nj?oc=5\" target=\"_blank\">조국혁신당, 김민석 지도부 압박 “조희대 탄핵안 초안도 못 받아…9일 발의·10일 의결 촉구”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">동아일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ISjVaSm1rRE9fYk8xbjBSVDV5OEdLekF5cERMczJiNjVmM0dMVHJ0bnprTk5iSno5SEVDbEF2T2ZWN3NvYUQ5bDBDaVlBUUNWYllhV3c5dVZ4RExucVpQRHI5amFMRm1hM192ZGlfVHZNeTlFN3Nj?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 04:57:14 GMT",
+        "source": "동아일보",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "b0cf1e237658b7aa4b75030536c6a43e4f8c370a949fed74943920534f7b1977",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump posts pictures that appear to show Kennedy Center post-renovation - NBC4 Washington",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPclZyZExfMGZ4RWJfT0VVM0dzWlVHbEZ4R0dkTWM0bTJBNXRNMFYwc2ZmVkZuX1ZZMkYzTGFVbkVaNWg4a242ZjBOLTdTOW1wZ0VxSUdaNGdrYTFwcktpR0xBcHh2U3pQYWw3U3p4Wl9uUkJkbWVNWjFBdC1BOXFraUFhLWRfb1VfZkl0MGdhV0ZQRFFhQ0pfMDZUMjBOalduci12UnY0cFE2dmtQN0xjRmFHZWpVY2NocEh6TFZ30gHGAUFVX3lxTE1ZWm1BTVRRcWQwYkc2SGtDWTI0T2NDOVVCelJXTEwzRUxSbUZuNktKOEhCSHFjdkxmbENtZTBBZ0wzeFdib1dMY1BSN0t4RVNXc0FGSXJlZjV5ZG04X081eHhRZGNIVEhTOXdvNHcxQXFuSVh0UzB2U25XLTJjU1BkcHpZbFNXMWk0UzN6MUZFcXJlU1A3aHZWSGRnTkpOaEVkWE00aEpuRXhlc1h5ZGJsRjJObGx2YXFOaVoxbVhCSy1uQ0dtZw?oc=5\" target=\"_blank\">Trump posts pictures that appear to show Kennedy Center post-renovation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NBC4 Washington</font>",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPclZyZExfMGZ4RWJfT0VVM0dzWlVHbEZ4R0dkTWM0bTJBNXRNMFYwc2ZmVkZuX1ZZMkYzTGFVbkVaNWg4a242ZjBOLTdTOW1wZ0VxSUdaNGdrYTFwcktpR0xBcHh2U3pQYWw3U3p4Wl9uUkJkbWVNWjFBdC1BOXFraUFhLWRfb1VfZkl0MGdhV0ZQRFFhQ0pfMDZUMjBOalduci12UnY0cFE2dmtQN0xjRmFHZWpVY2NocEh6TFZ30gHGAUFVX3lxTE1ZWm1BTVRRcWQwYkc2SGtDWTI0T2NDOVVCelJXTEwzRUxSbUZuNktKOEhCSHFjdkxmbENtZTBBZ0wzeFdib1dMY1BSN0t4RVNXc0FGSXJlZjV5ZG04X081eHhRZGNIVEhTOXdvNHcxQXFuSVh0UzB2U25XLTJjU1BkcHpZbFNXMWk0UzN6MUZFcXJlU1A3aHZWSGRnTkpOaEVkWE00aEpuRXhlc1h5ZGJsRjJObGx2YXFOaVoxbVhCSy1uQ0dtZw?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 04:16:37 GMT",
+        "source": "NBC4 Washington",
+        "ageHours": 0.9
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "b4520e7f52b2bb7144f06844d0bf790fd882de445f7554fe04dd6aa8d68a5b1b",
+    "postId": "1392a512344bb7eb75752a24189fb6624460a32185cc494037498c33389218e5",
     "title": "정청래 ‘반석’ 회견 직후…김민석 “당의 단결이 대원칙” - 시사저널",
     "bot": "jongsuk_pol_bot",
-    "runId": "47610971737",
-    "sentAt": "2026-12-06T05:01:25.554Z"
+    "runId": "47611803454",
+    "sentAt": "2026-12-06T05:11:15.018Z"
   }
 }
