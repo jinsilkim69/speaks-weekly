@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T09:51:16.279Z",
+  "lastCheckedAt": "2026-12-06T10:01:16.341Z",
   "seenPostIds": {
-    "9a68e0bcb0fa7c26cf2887359007449af4840f0ee549c9c2fd3c37db7853d627": {
-      "seenAt": "2026-12-03T16:31:18.005Z",
-      "title": "문호철 전 MBC 보도국장 \"한동훈식 '내란' 규정은 정치적 계산…조선일보, 이를 지렛대로 장동혁 흔들어\" - 프리진뉴스",
-      "targetName": "한동훈"
-    },
-    "0281b49ba3e89b7098d3a67b47ae4821343320ee66f3279944187d6aa0522872": {
-      "seenAt": "2026-12-03T16:31:38.561Z",
-      "title": "'탄핵 반대 단식' 이기인, 이재명 대통령 만나자…#Shorts - 오마이TV - OhmyNews",
-      "targetName": "이재명"
-    },
     "3c3738bc8d73386b46cd336d439dc598d101a2f76ee961e48aa2819701a66e1e": {
       "seenAt": "2026-12-03T17:31:23.135Z",
       "title": "Trump Denies Seeking Potential Replacements for Defense Secretary Pete Hegseth - Time Magazine",
@@ -2510,14 +2500,19 @@
       "seenAt": "2026-12-06T09:51:18.554Z",
       "title": "신장식 조국혁신당 대표, 261206 기자회견 백블 현장본 - 의정일보",
       "targetName": "신장식"
+    },
+    "98cf94a7f923acc96b48d28d99875496bd14dcd0591052aa903da37a8c4d3ba9": {
+      "seenAt": "2026-12-06T10:01:17.777Z",
+      "title": "이재명 대통령, 청와대 관저 입주에 \"직주일치 돼 기쁘다\" - 한국경제",
+      "targetName": "이재명"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "076770e915787ea7b7789b80c9032569ac5c2c257b60e3f30b67cf4e90b791e1",
-    "title": "신장식 조국혁신당 대표, 261206 기자회견 백블 현장본 - 의정일보",
+    "postId": "98cf94a7f923acc96b48d28d99875496bd14dcd0591052aa903da37a8c4d3ba9",
+    "title": "이재명 대통령, 청와대 관저 입주에 \"직주일치 돼 기쁘다\" - 한국경제",
     "bot": "jongsuk_pol_bot",
-    "runId": "47635284635",
-    "sentAt": "2026-12-06T09:51:18.133Z"
+    "runId": "47636144555",
+    "sentAt": "2026-12-06T10:01:17.094Z"
   }
 }
