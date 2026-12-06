@@ -17447,3 +17447,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** [막전막후] 이재명식 유체이탈(幽體離脫), 암호방송(暗號放送) - 펜앤마이크
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명식 유체이탈(幽體離脫), 암호방송(暗號放送)
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE54S21lbl8zSTQwSWFVNkNBTWl2SW1MOG5aMWFISnlaZ1JQZ2tvTEE3ejdfNGpfaTFQSlB3Qmp3cTZRQVhmQm1ES1pZV25kLU5pdVlTMnZtMS1zcTJQQ1o1NWpHQXdjZUNPbUpHWm9ZVdIBb0FVX3lxTE54S21lbl8zSTQwSWFVNkNBTWl2SW1MOG5aMWFISnlaZ1JQZ2tvTEE3ejdfNGpfaTFQSlB3Qmp3cTZRQVhmQm1ES1pZV25kLU5pdVlTMnZtMS1zcTJQQ1o1NWpHQXdjZUNPbUpHWm9ZVQ?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 장동혁·한동훈 같은 날 영주행…보수 결집 외쳤지만 해법은 엇갈려 - www.kyongbuk.co.kr
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 장동혁·한동훈 같은 날 영주행…보수 결집 외쳤지만 해법은 엇갈려
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE92NVBXWWd2LWFmWFBIcTByVnVPU0xheXNJQzZJOEE1ZFN0VFpZVGIxeVp0aXVId24xLWhLMm5YWUdrUHFTc3ZPMzdERkdhR3kyY0tCZjdGZ1B3RkR4VjFQcnE0S2d0MW9lbmVXdVV0Yw?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 부부, 청와대 관저 입주…1672일 만의 복귀 - OBC 뉴스
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 부부, 청와대 관저 입주…1672일 만의 복귀
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTFBqaFJacGVUY25JcGkyNkpjdW9zSGkzcnFyN041NTZvSlJMZDZGRG5EeEc4dWhtc3RBOFNYYXhWR3hxYXB4VF90bFZqRE5DeUsxM2lFYnZXOXBkd3JDdTZVUlR5STVQQlI2NFE?oc=5)
+
+---
+

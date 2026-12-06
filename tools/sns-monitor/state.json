@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T07:23:45.566Z",
+  "lastCheckedAt": "2026-12-06T07:31:13.925Z",
   "seenPostIds": {
-    "36fe93240a674cd1e498b906d97e8c72065ff2bc6be8c88f6927cd1ed494cb93": {
-      "seenAt": "2026-12-03T13:41:21.976Z",
-      "title": "Ranting Trump, 80, Unravels Over His Greatest Humiliation - The Daily Beast",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "cae3965da961756d9b23ef86dc12a46cbc0ad032ffd9b46bbdf5667d4897ba8e": {
-      "seenAt": "2026-12-03T13:51:17.218Z",
-      "title": "정청래, 김민석 겨냥 “최민희가 당원정지 2년이면 ‘반분신’은 20년” - 미주중앙일보",
-      "targetName": "김민석"
-    },
-    "f11c09150088df2b0029c13f960311889ab6de37abb3b5f590e824cc6bca3979": {
-      "seenAt": "2026-12-03T13:51:17.932Z",
-      "title": "김민석 옆자리 거절한 정청래…당내선 “미래 논할 시간에 정쟁” - 한겨레",
-      "targetName": "정청래"
-    },
     "8551c43748e670f35892baf10b382e81339405f7ce94119970b17cfa3796b78c": {
       "seenAt": "2026-12-03T14:01:27.966Z",
       "title": "[김종석의 왜]김민석 “이리로 오라”…정청래, 끝내 ‘거절’ - 채널A",
@@ -2515,47 +2500,174 @@
       "seenAt": "2026-12-06T07:23:48.267Z",
       "title": "이재명 대통령 부부, 청와대 관저 입주…1천672일만 '완전한 복귀' - 연합뉴스",
       "targetName": "이재명"
+    },
+    "c6a04d54647eda8d65eae5991072bd1ac1153de1821c5690d08bc6bef4af9bac": {
+      "seenAt": "2026-12-06T07:31:15.144Z",
+      "title": "[막전막후] 이재명식 유체이탈(幽體離脫), 암호방송(暗號放送) - 펜앤마이크",
+      "targetName": "이재명"
+    },
+    "c738a6cce353980c7d478c3ce03fbf81ec72239e3268d60abadbfe3c96e433a0": {
+      "seenAt": "2026-12-06T07:31:15.795Z",
+      "title": "장동혁·한동훈 같은 날 영주행…보수 결집 외쳤지만 해법은 엇갈려 - www.kyongbuk.co.kr",
+      "targetName": "한동훈"
+    },
+    "fc6b26ef514f56a9cc7f693c915ae8a0baed253c2ec39978e2866e6f19ee3109": {
+      "seenAt": "2026-12-06T07:31:16.430Z",
+      "title": "이재명 대통령 부부, 청와대 관저 입주…1672일 만의 복귀 - OBC 뉴스",
+      "targetName": "이재명"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "c6a04d54647eda8d65eae5991072bd1ac1153de1821c5690d08bc6bef4af9bac",
+        "id": "b0499a6155ae2ad62c402584563415d083ea4946873b582cc3ea72a999a1cd52",
         "targetId": "lee_jaemyung",
         "targetName": "이재명",
         "targetTitle": "대통령",
-        "title": "[막전막후] 이재명식 유체이탈(幽體離脫), 암호방송(暗號放送) - 펜앤마이크",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE54S21lbl8zSTQwSWFVNkNBTWl2SW1MOG5aMWFISnlaZ1JQZ2tvTEE3ejdfNGpfaTFQSlB3Qmp3cTZRQVhmQm1ES1pZV25kLU5pdVlTMnZtMS1zcTJQQ1o1NWpHQXdjZUNPbUpHWm9ZVdIBb0FVX3lxTE54S21lbl8zSTQwSWFVNkNBTWl2SW1MOG5aMWFISnlaZ1JQZ2tvTEE3ejdfNGpfaTFQSlB3Qmp3cTZRQVhmQm1ES1pZV25kLU5pdVlTMnZtMS1zcTJQQ1o1NWpHQXdjZUNPbUpHWm9ZVQ?oc=5\" target=\"_blank\">[막전막후] 이재명식 유체이탈(幽體離脫), 암호방송(暗號放送)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">펜앤마이크</font>",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54S21lbl8zSTQwSWFVNkNBTWl2SW1MOG5aMWFISnlaZ1JQZ2tvTEE3ejdfNGpfaTFQSlB3Qmp3cTZRQVhmQm1ES1pZV25kLU5pdVlTMnZtMS1zcTJQQ1o1NWpHQXdjZUNPbUpHWm9ZVdIBb0FVX3lxTE54S21lbl8zSTQwSWFVNkNBTWl2SW1MOG5aMWFISnlaZ1JQZ2tvTEE3ejdfNGpfaTFQSlB3Qmp3cTZRQVhmQm1ES1pZV25kLU5pdVlTMnZtMS1zcTJQQ1o1NWpHQXdjZUNPbUpHWm9ZVQ?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 05:52:13 GMT",
-        "source": "펜앤마이크",
-        "ageHours": 1.2
+        "title": "[클로드 분석] 이재명 대통령의 '광인'관련 X 게시물 - 이론경제",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBnRUw5M2c2OEdKMFRrOW92UnlDQXdjYjdycmVOR3pfNnN4czRRbDJzU1dmVF9nOS1iS2tYek80eTVKSlo1MW5fckQyQ1NvWTYxMVl6TEFyV3BwNFFUVjNiQ1hDNnBwZ3dOZEx4VQ?oc=5\" target=\"_blank\">[클로드 분석] 이재명 대통령의 '광인'관련 X 게시물</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">이론경제</font>",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnRUw5M2c2OEdKMFRrOW92UnlDQXdjYjdycmVOR3pfNnN4czRRbDJzU1dmVF9nOS1iS2tYek80eTVKSlo1MW5fckQyQ1NvWTYxMVl6TEFyV3BwNFFUVjNiQ1hDNnBwZ3dOZEx4VQ?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 01:12:32 GMT",
+        "source": "이론경제",
+        "ageHours": 6.3
       },
       "delivered": [],
       "archived": false
     },
     {
       "post": {
-        "id": "c738a6cce353980c7d478c3ce03fbf81ec72239e3268d60abadbfe3c96e433a0",
+        "id": "997a029bb401a1a2a061c6c5fe5518c56c919987d16702c7c4d7de066b30dd7f",
         "targetId": "han_donghoon",
         "targetName": "한동훈",
         "targetTitle": "국민의힘 대표",
-        "title": "장동혁·한동훈 같은 날 영주행…보수 결집 외쳤지만 해법은 엇갈려 - www.kyongbuk.co.kr",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE92NVBXWWd2LWFmWFBIcTByVnVPU0xheXNJQzZJOEE1ZFN0VFpZVGIxeVp0aXVId24xLWhLMm5YWUdrUHFTc3ZPMzdERkdhR3kyY0tCZjdGZ1B3RkR4VjFQcnE0S2d0MW9lbmVXdVV0Yw?oc=5\" target=\"_blank\">장동혁·한동훈 같은 날 영주행…보수 결집 외쳤지만 해법은 엇갈려</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.kyongbuk.co.kr</font>",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92NVBXWWd2LWFmWFBIcTByVnVPU0xheXNJQzZJOEE1ZFN0VFpZVGIxeVp0aXVId24xLWhLMm5YWUdrUHFTc3ZPMzdERkdhR3kyY0tCZjdGZ1B3RkR4VjFQcnE0S2d0MW9lbmVXdVV0Yw?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 06:48:29 GMT",
-        "source": "www.kyongbuk.co.kr",
+        "title": "한동훈, 한준호 겨냥 \"허언증·인종혐오 장관…임명하려면 해보라\" - 뉴스1",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE80SlN5S3JXQ0FFX05aTl93MVpEQ0dka1Ffa3ppN2dNdjFKSlhxTXZoS2plcEtLdlpadVYxVUVlVElnQm1HekM3NTVCdnNULVRtR3NhUXBIOEpNdw?oc=5\" target=\"_blank\">한동훈, 한준호 겨냥 \"허언증·인종혐오 장관…임명하려면 해보라\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스1</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80SlN5S3JXQ0FFX05aTl93MVpEQ0dka1Ffa3ppN2dNdjFKSlhxTXZoS2plcEtLdlpadVYxVUVlVElnQm1HekM3NTVCdnNULVRtR3NhUXBIOEpNdw?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 07:08:55 GMT",
+        "source": "뉴스1",
+        "ageHours": 0.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "5f4ca6fd3898b44e174749529f16cc24923ac19ebcf82063fa4764dfe68ae8af",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "“오죽하면 당원들이 사퇴집회?” 정청래, 김민석에 “어떻게 책임질지 연구하고 발표하라” - 주간경향",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE44SGJEWnR4VjF5RXYteElQQ09RWUdXdmZYN2x1RXFNd0trUUVBRFhEcHp2MG9pcmlHYjB1UzU5WkVSZWpQR2h2Wi1LdFYzdTJ4QXlrUFZ3MUs2N1VTNHc?oc=5\" target=\"_blank\">“오죽하면 당원들이 사퇴집회?” 정청래, 김민석에 “어떻게 책임질지 연구하고 발표하라”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">주간경향</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44SGJEWnR4VjF5RXYteElQQ09RWUdXdmZYN2x1RXFNd0trUUVBRFhEcHp2MG9pcmlHYjB1UzU5WkVSZWpQR2h2Wi1LdFYzdTJ4QXlrUFZ3MUs2N1VTNHc?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 06:48:00 GMT",
+        "source": "주간경향",
+        "ageHours": 0.7
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "ecd15c5eae66d6d5c07d26b64737fa1b9f0453ab5f38158650ad8faf243a9c19",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "정청래 전 대표, 국회서 기자회견…김민석 대표 체제에 반기 - 연합뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE40UzVTajdJclNLME1NX3Z2NE1NYTg5bnhXYWFuZ1VzSl9TZzBNWG1YSnhVVThKS1d3c0NRX0xBeE42RlgxZmU5S2JFTFhZbnM3MEx5SWpfSGhLWGpNQ1VVby1WeDVNajNhSE5iWUVldzRTTEpza2FFZA?oc=5\" target=\"_blank\">정청래 전 대표, 국회서 기자회견…김민석 대표 체제에 반기</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40UzVTajdJclNLME1NX3Z2NE1NYTg5bnhXYWFuZ1VzSl9TZzBNWG1YSnhVVThKS1d3c0NRX0xBeE42RlgxZmU5S2JFTFhZbnM3MEx5SWpfSGhLWGpNQ1VVby1WeDVNajNhSE5iWUVldzRTTEpza2FFZA?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 04:57:45 GMT",
+        "source": "연합뉴스",
+        "ageHours": 2.6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "895538ca916a44b9be61bb39661cb2687b741712c5fc9f3f5a95428ab829b5a1",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "정청래 ‘반기’에 김민석 ‘원칙’ 강조…“정부 성공과 당 단결이 대원칙” - KBS 뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QT2s2OFdldk1wWGRYZGxGRnNvRVJ0U3F0TENoVTJBQ2tXV2ZDNWVqZWFMVjYxRjREdi1GU1pxUzhjU0RLUWl1Y01HT2VhcEVLSk5fcUdpNlFTY2s?oc=5\" target=\"_blank\">정청래 ‘반기’에 김민석 ‘원칙’ 강조…“정부 성공과 당 단결이 대원칙”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBS 뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QT2s2OFdldk1wWGRYZGxGRnNvRVJ0U3F0TENoVTJBQ2tXV2ZDNWVqZWFMVjYxRjREdi1GU1pxUzhjU0RLUWl1Y01HT2VhcEVLSk5fcUdpNlFTY2s?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 05:48:00 GMT",
+        "source": "KBS 뉴스",
+        "ageHours": 1.7
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "c273cb064a9430f22c4c4d1a259ed070ddef80a6e3231d9cb98e8fe54f256d95",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국, 풍랑주의보에 7일 독도 방문 일정 연기 - 한국경제",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ma3VpdG5SNmprTzZrdjMtRnQ4cUNwZFlWcVNsSU5WN3hycm5tRGxrSk4wRG5qZGVsMlBiOEs0NU5rR3hkbmEwMjFkX251eG9ULXRXS05LMkNBZw?oc=5\" target=\"_blank\">조국, 풍랑주의보에 7일 독도 방문 일정 연기</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한국경제</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ma3VpdG5SNmprTzZrdjMtRnQ4cUNwZFlWcVNsSU5WN3hycm5tRGxrSk4wRG5qZGVsMlBiOEs0NU5rR3hkbmEwMjFkX251eG9ULXRXS05LMkNBZw?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 07:09:26 GMT",
+        "source": "한국경제",
+        "ageHours": 0.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "c9f53f871218441a79c4bdf2f009c2f2916b6a043bcfe180205dfcbaf98da534",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국혁신당 \"與, 우물쭈물 말라\"...曺 탄핵소추안 9일 의결 제시 - 조선일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQa1V4dGhLZFNQeU04eXA1YjRFTkw0Ul83OVN3aWUwREhGTVZiVWx0dWlmZmoxV0N1SGt1UFFSbVp1UDdMZG16a1RjdlRXUXZLdmpfNEFGODREdEtaRTE5SDRQSmNjVE4yUVdOUThBX1AycW1CZ0pxUjBTZG01aDVfdS04XzRwQnVyVXVLblpXdFc?oc=5\" target=\"_blank\">조국혁신당 \"與, 우물쭈물 말라\"...曺 탄핵소추안 9일 의결 제시</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">조선일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa1V4dGhLZFNQeU04eXA1YjRFTkw0Ul83OVN3aWUwREhGTVZiVWx0dWlmZmoxV0N1SGt1UFFSbVp1UDdMZG16a1RjdlRXUXZLdmpfNEFGODREdEtaRTE5SDRQSmNjVE4yUVdOUThBX1AycW1CZ0pxUjBTZG01aDVfdS04XzRwQnVyVXVLblpXdFc?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 07:17:00 GMT",
+        "source": "조선일보",
         "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "b5a23e8c803aea178e80d472c71d7f66f7e9513f73089167a863345f0692731d",
+        "targetId": "shin_jangsik",
+        "targetName": "신장식",
+        "targetTitle": "조국혁신당 원내대변인",
+        "title": "[포토] 입법과제 연내 처리 촉구하는 신장식 대표 - 천지일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9EREV3aXNhb3pyaElOSkJOakV0T3pIV3o0VVZ2bjZlekNWMXktM19OaE5OQlZPYm1GdkVWaV9xMlZLV0NpbkY3RVBkVnNfaHF0dlJZU25PYmVOMUVNMjJjN2UzUmR6ZGtyREE?oc=5\" target=\"_blank\">[포토] 입법과제 연내 처리 촉구하는 신장식 대표</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">천지일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EREV3aXNhb3pyaElOSkJOakV0T3pIV3o0VVZ2bjZlekNWMXktM19OaE5OQlZPYm1GdkVWaV9xMlZLV0NpbkY3RVBkVnNfaHF0dlJZU25PYmVOMUVNMjJjN2UzUmR6ZGtyREE?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 07:08:25 GMT",
+        "source": "천지일보",
+        "ageHours": 0.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "b531d8e00dbfb2cdd8df17928954981b54642d3422cbf82a8a69dadce4075373",
+        "targetId": "shin_jangsik",
+        "targetName": "신장식",
+        "targetTitle": "조국혁신당 원내대변인",
+        "title": "신장식-김선민, 개혁 및 민생 8대 입법과제 연내처리 촉구 기자회견 - 뉴스핌",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE40VGU3RGlQRS1TZVdLTU10cUpiek5nQVZ4VWxkSjdiZFhIemhMcXhWZ1pXRUNDcHI1YnZGZTNmdnJLUTJHX2xFZThWeHVYTVdxU0FCZ3Nyek1MdWxR?oc=5\" target=\"_blank\">신장식-김선민, 개혁 및 민생 8대 입법과제 연내처리 촉구 기자회견</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스핌</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE40VGU3RGlQRS1TZVdLTU10cUpiek5nQVZ4VWxkSjdiZFhIemhMcXhWZ1pXRUNDcHI1YnZGZTNmdnJLUTJHX2xFZThWeHVYTVdxU0FCZ3Nyek1MdWxR?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 03:30:00 GMT",
+        "source": "뉴스핌",
+        "ageHours": 4
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "cd2b1d86c317558b31156d1f0e388dbb9476696f19ee119905fea6f6d1bbdbd9",
-    "title": "이재명 대통령 부부, 청와대 관저 입주…1천672일만 '완전한 복귀' - 연합뉴스",
+    "postId": "fc6b26ef514f56a9cc7f693c915ae8a0baed253c2ec39978e2866e6f19ee3109",
+    "title": "이재명 대통령 부부, 청와대 관저 입주…1672일 만의 복귀 - OBC 뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "47622421014",
-    "sentAt": "2026-12-06T07:23:47.958Z"
+    "runId": "47623242059",
+    "sentAt": "2026-12-06T07:31:16.113Z"
   }
 }
