@@ -105,3 +105,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 동명이인 주장은 조선일보 기자 … 이호선 교수 "68년생 한동훈 없다. 또 거짓말하면 법적 조치!" - 뉴데일리
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 동명이인 주장은 조선일보 기자 … 이호선 교수 "68년생 한동훈 없다. 또 거짓말하면 법적 조치!"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMigAFBVV95cUxPT09hZjVOdDlmU0lFTEl6RTFINTNLSW16Mkh3OUpnSkV4SWlJLVVybFFlMVZZWUdEWmlidzgtUTZWT05XbVBjSFpMdGt2cjgzTUVCSUdQVklILXVtWHRsR1dUeEhjOUh0aDM5U0c2azRlWkZuLXBYSFdNV0ZzTDVVX9IBgAFBVV95cUxPT09hZjVOdDlmU0lFTEl6RTFINTNLSW16Mkh3OUpnSkV4SWlJLVVybFFlMVZZWUdEWmlidzgtUTZWT05XbVBjSFpMdGt2cjgzTUVCSUdQVklILXVtWHRsR1dUeEhjOUh0aDM5U0c2azRlWkZuLXBYSFdNV0ZzTDVVXw?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** `무능한 민주당`…정청래, 대놓고 靑·당대표에 `반기` - 매일신문
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] `무능한 민주당`…정청래, 대놓고 靑·당대표에 `반기`
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYkFVX3lxTE85N21wTUR0T3R2Z2pCa0RHT3lzc3ZUUVJJdjFMckFyLXBpQkRIbGZhcDR2VUU1ZnZRSm0xQThfNHZ1cnV5TzVLMzVtS0F5Y1VnWV8zZlJqd3QwV0luSTJscjlR?oc=5)
+
+---
+
