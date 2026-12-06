@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T05:51:13.532Z",
+  "lastCheckedAt": "2026-12-06T06:01:22.284Z",
   "seenPostIds": {
-    "a8209c898384d94362e0c00498f9b341b31dc0c005289625dc4c02b124eb235f": {
-      "seenAt": "2026-12-03T11:51:24.286Z",
-      "title": "2026년 12월 3일…장동혁, 한동훈, 오세훈의 메시지 [이런뉴스] - KBS 뉴스",
-      "targetName": "한동훈"
-    },
-    "8e156dcec10b243bdb23a211ab49a9e75b3b51084561b3cb4feeba202b7bcc4f": {
-      "seenAt": "2026-12-03T11:51:24.971Z",
-      "title": "′계엄의 강′ 못 건넌 장동혁의 국힘…한동훈 복당하면 바뀔까 - KPI뉴스",
-      "targetName": "한동훈"
-    },
-    "a93bcb787a236def17f829cd385c79d9a258f4ba77124445964bd46a6c9d9908": {
-      "seenAt": "2026-12-03T11:51:25.679Z",
-      "title": "장동혁 “지금이 내란” 오세훈·한동훈 “사과”… 엇갈린 보수 - 서울신문",
-      "targetName": "한동훈"
-    },
     "8f1b4633cc2528b72fa3e01205cab0a08c064871423e80ac36b521dc6f9b3a50": {
       "seenAt": "2026-12-03T12:11:20.078Z",
       "title": "李, 與 만찬 중재 나서는데… 정청래 \"김민석 당원권 정지 20년감\" - 조선일보",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-06T05:51:16.327Z",
       "title": "김민석, 정청래 공개 직격에 \"이재명 정부 성공과 당의 단결이 대원칙\" - www.hidomin.com",
       "targetName": "정청래"
+    },
+    "3e12f6905a58790d18248e25e9599fe65f965b51e71e3fe2814d47a1e0a62181": {
+      "seenAt": "2026-12-06T06:01:23.477Z",
+      "title": "신장식 \"김민석, 우물쭈물 그만\"…임시국회 첫날 曺 탄핵안 의결 제안 - 데일리안",
+      "targetName": "신장식"
+    },
+    "93fe27c77b0317a88cce4e777916bea4e282db206f1197e3a751381ee22084fe": {
+      "seenAt": "2026-12-06T06:01:24.125Z",
+      "title": "한동훈 “허언증 장관, 이재명 정권은 몰라도 대한민국엔 안 어울려” - 문화일보",
+      "targetName": "한동훈"
+    },
+    "b1334feeb3229af3e0d03c1097476001489534a220a64b812198a80b7754ad2e": {
+      "seenAt": "2026-12-06T06:01:24.823Z",
+      "title": "장동혁은 TK·한동훈은 PK…불붙은 주도권 경쟁 - 매일일보",
+      "targetName": "한동훈"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "3e12f6905a58790d18248e25e9599fe65f965b51e71e3fe2814d47a1e0a62181",
-        "targetId": "shin_jangsik",
-        "targetName": "신장식",
-        "targetTitle": "조국혁신당 원내대변인",
-        "title": "신장식 \"김민석, 우물쭈물 그만\"…임시국회 첫날 曺 탄핵안 의결 제안 - 데일리안",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTFAyNE1STkt6dUNBZmRMY0VFZ2V5aXFocUQyczlhdV9zb0FRSlpibnRMdTNZT25DZEszTTBMVnBwUDEtemtrRmZaenBYZ040bFhfZllQcEQ1VQ?oc=5\" target=\"_blank\">신장식 \"김민석, 우물쭈물 그만\"…임시국회 첫날 曺 탄핵안 의결 제안</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">데일리안</font>",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAyNE1STkt6dUNBZmRMY0VFZ2V5aXFocUQyczlhdV9zb0FRSlpibnRMdTNZT25DZEszTTBMVnBwUDEtemtrRmZaenBYZ040bFhfZllQcEQ1VQ?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 05:32:00 GMT",
-        "source": "데일리안",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "93fe27c77b0317a88cce4e777916bea4e282db206f1197e3a751381ee22084fe",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "한동훈 “허언증 장관, 이재명 정권은 몰라도 대한민국엔 안 어울려” - 문화일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDMWRwWDJfSy1oNEV3Uk1wYXMzV1g0ZHBxU2VEazJFWHdWbmJZc0F5M0xlTnY2VVFFN1lIMEQtV1JIV2UzWTNPbXhvY24zYXk1?oc=5\" target=\"_blank\">한동훈 “허언증 장관, 이재명 정권은 몰라도 대한민국엔 안 어울려”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">문화일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDMWRwWDJfSy1oNEV3Uk1wYXMzV1g0ZHBxU2VEazJFWHdWbmJZc0F5M0xlTnY2VVFFN1lIMEQtV1JIV2UzWTNPbXhvY24zYXk1?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 05:34:04 GMT",
-        "source": "문화일보",
-        "ageHours": 0.3
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "b1334feeb3229af3e0d03c1097476001489534a220a64b812198a80b7754ad2e",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "장동혁은 TK·한동훈은 PK…불붙은 주도권 경쟁 - 매일일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwMlN3VTlLVU9xSXpKX3ZaZUkyNFpTVDk2OTc3M3VKNUJWWHhsaGhkN0NlNW5vckt4RmpPQXU0QUdZZVBLSjc4SjhLTlB2MFRLcHR4Ry0xb1BLemFacGNpTTVGcm4?oc=5\" target=\"_blank\">장동혁은 TK·한동훈은 PK…불붙은 주도권 경쟁</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwMlN3VTlLVU9xSXpKX3ZaZUkyNFpTVDk2OTc3M3VKNUJWWHhsaGhkN0NlNW5vckt4RmpPQXU0QUdZZVBLSjc4SjhLTlB2MFRLcHR4Ry0xb1BLemFacGNpTTVGcm4?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 04:56:07 GMT",
-        "source": "매일일보",
-        "ageHours": 0.9
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "f9c6364838a072e9c0152944ebe7b4700075e8cb16e9a74584e4fe7e2e44ca27",
@@ -2613,13 +2565,61 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "6c8594ad237a85649d6cf5b4426e6b854c4468b3c342cc1de9b5c97f642e20f5",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "[막전막후] 이재명식 유체이탈(幽體離脫), 암호방송(暗號放送) - 펜앤마이크",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE9aVGlmU1ZwUi1pY3ZRRDZ5V3ZrWnUwQldRZ19PWUdPN0R4QUVXYVlVc05ldzNrTlJDYVplT0s5QmdVeW5oQWZVZlBtRllUdzJTdlpnd3NacWVYeDd5a1BSRUx0X2dvbW1YMjdz0gFvQVVfeXFMTnhLbWVuXzNJNDBJYVU2Q0FNaXZJbUw4bloxYUhKeVpnUlBna29MQTd6N180al9pMVBKUHdCandxNlFBWGZCbURLWllXbmQtTml1WVMydm0xLXNxMlBDWjU1akdBd2NlQ09tSkdab1lV?oc=5\" target=\"_blank\">[막전막후] 이재명식 유체이탈(幽體離脫), 암호방송(暗號放送)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">펜앤마이크</font>",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aVGlmU1ZwUi1pY3ZRRDZ5V3ZrWnUwQldRZ19PWUdPN0R4QUVXYVlVc05ldzNrTlJDYVplT0s5QmdVeW5oQWZVZlBtRllUdzJTdlpnd3NacWVYeDd5a1BSRUx0X2dvbW1YMjdz0gFvQVVfeXFMTnhLbWVuXzNJNDBJYVU2Q0FNaXZJbUw4bloxYUhKeVpnUlBna29MQTd6N180al9pMVBKUHdCandxNlFBWGZCbURLWllXbmQtTml1WVMydm0xLXNxMlBDWjU1akdBd2NlQ09tSkdab1lV?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 05:42:40 GMT",
+        "source": "펜앤마이크",
+        "ageHours": 0.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "a703a2004383f8e0430ca4d85ecb88b3f6a74598b77c9ddf2e28734c8fa539b0",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "정청래 '마이웨이' 선언에 與내분 격화…김민석 \"원칙있게 정리\"(종합) - 연합뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlWWp5dndQMzlsMEdCNk9PWjZhWVdUT2ZFbXlYbmhqSzZVa01JNzEzVnZzd2c3SmtqYTdBTFAzU1lmRkVCYkZOZ1NlRTFZeDhZZTduLVFoRHhVLTjSAWBBVV95cUxNWTVHNEVxb3pPc3lTZHVZRVlyZlBGb182LWhKdkc4N0VFcHVHU0FOSmt0WV94TTlEdjZoVGtMd05OWjN0Yms3RWFfOTRlZUFEZ0pvLXJuR0sxTHE2STgwcHA?oc=5\" target=\"_blank\">정청래 '마이웨이' 선언에 與내분 격화…김민석 \"원칙있게 정리\"(종합)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlWWp5dndQMzlsMEdCNk9PWjZhWVdUT2ZFbXlYbmhqSzZVa01JNzEzVnZzd2c3SmtqYTdBTFAzU1lmRkVCYkZOZ1NlRTFZeDhZZTduLVFoRHhVLTjSAWBBVV95cUxNWTVHNEVxb3pPc3lTZHVZRVlyZlBGb182LWhKdkc4N0VFcHVHU0FOSmt0WV94TTlEdjZoVGtMd05OWjN0Yms3RWFfOTRlZUFEZ0pvLXJuR0sxTHE2STgwcHA?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 05:45:31 GMT",
+        "source": "연합뉴스",
+        "ageHours": 0.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "526349b393819df4607dbdff169bd966253082b29dda7e986269ed0506801d72",
+        "targetId": "shin_jangsik",
+        "targetName": "신장식",
+        "targetTitle": "조국혁신당 원내대변인",
+        "title": "신장식 \"김민석, 우물쭈물 그만\"…임시국회 첫날 曺 탄핵안 의결 제안 - 데일리안",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiogJBVV95cUxNMHcwTTh3MzZpcmM3MTlFVjRrblJ2TUhreU9uRXBCaktRd2NSckdBRm9zNFYzQ2NoVlMyUlFqTnJjZG1Ub2VLX0V1QlMweEhJYWpmOU9SVkx6YzNTRnBIanlMSDJ2RWJHZ0VRT0V4dXRoNnAxdkZCUE56d2wxWV9HaXJNeFdtVjR2VEMxR2ZYNjBFaHBUb1ZVSFpkR1k5Q2VqZk9oSDJYbVV0eXZJRTFxdkdJX2tHeFNMNDVmcGM4b0xBUlNlOTRzdFZiaVRyN1RoaUFxbnota0daWmZZaGhmdlFGZ2xtU0lTbWY2RzFuM205QUJxWF9EcXZvWm1ZWDJtZzkzU0JDbW1KbFFzS2NmeUVuVUwzYWZrOTBCWEJZaHBCdw?oc=5\" target=\"_blank\">신장식 \"김민석, 우물쭈물 그만\"…임시국회 첫날 曺 탄핵안 의결 제안</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">데일리안</font>",
+        "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNMHcwTTh3MzZpcmM3MTlFVjRrblJ2TUhreU9uRXBCaktRd2NSckdBRm9zNFYzQ2NoVlMyUlFqTnJjZG1Ub2VLX0V1QlMweEhJYWpmOU9SVkx6YzNTRnBIanlMSDJ2RWJHZ0VRT0V4dXRoNnAxdkZCUE56d2wxWV9HaXJNeFdtVjR2VEMxR2ZYNjBFaHBUb1ZVSFpkR1k5Q2VqZk9oSDJYbVV0eXZJRTFxdkdJX2tHeFNMNDVmcGM4b0xBUlNlOTRzdFZiaVRyN1RoaUFxbnota0daWmZZaGhmdlFGZ2xtU0lTbWY2RzFuM205QUJxWF9EcXZvWm1ZWDJtZzkzU0JDbW1KbFFzS2NmeUVuVUwzYWZrOTBCWEJZaHBCdw?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 05:32:00 GMT",
+        "source": "데일리안",
+        "ageHours": 0.5
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "3cb791ac7486d5be5da347177b6b4abf264499899c57824e2636fdc96bf119e4",
-    "title": "김민석, 정청래 공개 직격에 \"이재명 정부 성공과 당의 단결이 대원칙\" - www.hidomin.com",
+    "postId": "b1334feeb3229af3e0d03c1097476001489534a220a64b812198a80b7754ad2e",
+    "title": "장동혁은 TK·한동훈은 PK…불붙은 주도권 경쟁 - 매일일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47615027403",
-    "sentAt": "2026-12-06T05:51:15.967Z"
+    "runId": "47615797775",
+    "sentAt": "2026-12-06T06:01:24.453Z"
   }
 }

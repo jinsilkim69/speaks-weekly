@@ -17135,3 +17135,42 @@
 
 ---
 
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** 신장식 "김민석, 우물쭈물 그만"…임시국회 첫날 曺 탄핵안 의결 제안 - 데일리안
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 신장식 "김민석, 우물쭈물 그만"…임시국회 첫날 曺 탄핵안 의결 제안
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiV0FVX3lxTFAyNE1STkt6dUNBZmRMY0VFZ2V5aXFocUQyczlhdV9zb0FRSlpibnRMdTNZT25DZEszTTBMVnBwUDEtemtrRmZaenBYZ040bFhfZllQcEQ1VQ?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 “허언증 장관, 이재명 정권은 몰라도 대한민국엔 안 어울려” - 문화일보
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 “허언증 장관, 이재명 정권은 몰라도 대한민국엔 안 어울려”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDMWRwWDJfSy1oNEV3Uk1wYXMzV1g0ZHBxU2VEazJFWHdWbmJZc0F5M0xlTnY2VVFFN1lIMEQtV1JIV2UzWTNPbXhvY24zYXk1?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 장동혁은 TK·한동훈은 PK…불붙은 주도권 경쟁 - 매일일보
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 장동혁은 TK·한동훈은 PK…불붙은 주도권 경쟁
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwMlN3VTlLVU9xSXpKX3ZaZUkyNFpTVDk2OTc3M3VKNUJWWHhsaGhkN0NlNW5vckt4RmpPQXU0QUdZZVBLSjc4SjhLTlB2MFRLcHR4Ry0xb1BLemFacGNpTTVGcm4?oc=5)
+
+---
+
