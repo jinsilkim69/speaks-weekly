@@ -18006,3 +18006,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래, 김민석 체제에 반기 “무능한 정당 된 민주당 쇄신” - 한겨레
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 김민석 체제에 반기 “무능한 정당 된 민주당 쇄신”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidEFVX3lxTE9jUzVMNWVNcVpHampRNjdoSEdNUE9rN3NsMTRkQkFrQkwwbDBFRXhDWjdnTTdWMG5YZGlESXVrdkpjSTVSakIzVmxkUy1MS2RuQ2ZQakM0NHR1WWNCLXB3V2FydTlHSzhaeERjMDBmNTFLUmVY?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** “갈등의 깃발 내려라”…친명계, 정청래에 직격탄 - 채널A
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] “갈등의 깃발 내려라”…친명계, 정청래에 직격탄
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5iaVNTckNUajVsS0Y3UjktSnBwNXV4UVJrclBOVEttTk9lWmwyNHBxeGRtWXJYZTRHYXlUTXA0VGNHeGdpRjJCSWNJM3d6c3FEa1NWb0lXLU9DeVBhVWpNTlAySdIBY0FVX3lxTE5iaVNTckNUajVsS0Y3UjktSnBwNXV4UVJrclBOVEttTk9lWmwyNHBxeGRtWXJYZTRHYXlUTXA0VGNHeGdpRjJCSWNJM3d6c3FEa1NWb0lXLU9DeVBhVWpNTlAySQ?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 '마이웨이' 선언에 與내분 격화…김민석 "원칙있게 정리"(종합) - 연합뉴스
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 '마이웨이' 선언에 與내분 격화…김민석 "원칙있게 정리"(종합)
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZNUc0RXFvek9zeVNkdVlFWXJmUEZvXzYtaEp2Rzg3RUVwdUdTQU5Ka3RZX3hNOUR2NmhUa0x3Tk5aM3RiazdFYV85NGVlQURnSm8tcm5HSzFMcTZJODBwcNIBYEFVX3lxTE1ZNUc0RXFvek9zeVNkdVlFWXJmUEZvXzYtaEp2Rzg3RUVwdUdTQU5Ka3RZX3hNOUR2NmhUa0x3Tk5aM3RiazdFYV85NGVlQURnSm8tcm5HSzFMcTZJODBwcA?oc=5)
+
+---
+
