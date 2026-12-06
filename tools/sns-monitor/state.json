@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T03:57:44.692Z",
+  "lastCheckedAt": "2026-12-06T04:01:12.222Z",
   "seenPostIds": {
-    "ac453db26d5bcd777382a9f9f49222ecc0754d730aea94e5bd6f3dbfeae959f4": {
-      "seenAt": "2026-12-03T09:41:18.811Z",
-      "title": "이재명 대통령 “국민이 목숨 걸고 지킨 민주주의, 잊지 않겠다” > 뉴스 - 지데일리",
-      "targetName": "이재명"
-    },
-    "2cb02431129949e5334f38039745ee4d1f9b6298021f24e8a92b7fc2d4a06c13": {
-      "seenAt": "2026-12-03T09:51:27.819Z",
-      "title": "2026년 12월 3일…장동혁, 한동훈, 오세훈의 메시지 [이런뉴스] - KBS 뉴스",
-      "targetName": "한동훈"
-    },
-    "305e9f353b7f231f00922cabfd5b6e43e0f7d6f9ef99e9db9036761d5cc6d518": {
-      "seenAt": "2026-12-03T09:51:28.624Z",
-      "title": "한동훈 의원, '비상계엄 2년' 기자간담회 - 연합뉴스",
-      "targetName": "한동훈"
-    },
     "5e24eb89bde6d2bc2f5f668e8e4b1089066f4159b54afb906be89cfc767bb924": {
       "seenAt": "2026-12-03T09:51:29.411Z",
       "title": "한동훈 \"조희대 탄핵 추진이야말로 내란\" - OhmyNews",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-06T03:57:46.743Z",
       "title": "개혁·민생 입법과제 처리 촉구하는 조국혁신당 - 뉴스핌",
       "targetName": "조국"
+    },
+    "41f673d19f0d8fdb1c01c9855f74925e1bbd5f93e7beb0ccaf45f1ff15656a7d": {
+      "seenAt": "2026-12-06T04:01:13.351Z",
+      "title": "[포토] 조국혁신당, 개혁 입법과제 처리 촉구 - 아시아투데이",
+      "targetName": "조국"
+    },
+    "1e1bb48784e234b41ffd46db188b540fa85601fc90032dfe8ed6d319b7aa43a8": {
+      "seenAt": "2026-12-06T04:01:14.051Z",
+      "title": "신장식 대표, '개혁 및 민생 8대 입법과제 연내처리 촉구' - 뉴스핌",
+      "targetName": "신장식"
+    },
+    "3c2698bae23b898fdc969fa3dc174a29f0b80b9763c9fb94f86cea3f9fdb6b4f": {
+      "seenAt": "2026-12-06T04:01:14.733Z",
+      "title": "개혁 및 민생 8대 입법과제 연내처리 촉구하는 신장식-김선민 - 뉴스핌",
+      "targetName": "신장식"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "41f673d19f0d8fdb1c01c9855f74925e1bbd5f93e7beb0ccaf45f1ff15656a7d",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "[포토] 조국혁신당, 개혁 입법과제 처리 촉구 - 아시아투데이",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE1rN1g2aWg1YkY3aGoweHRQRHctZld4UFlqUmVLOHJxUjRvRFp3QllTTDRFNUU2M0p0ak4zaWV0MG5wcl83YlpMQXlXckNmZTlvb3BwbzhHUHVpTVA5T2h1T2ZVc1dYaVFiZzdlY2ZR?oc=5\" target=\"_blank\">[포토] 조국혁신당, 개혁 입법과제 처리 촉구</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">아시아투데이</font>",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rN1g2aWg1YkY3aGoweHRQRHctZld4UFlqUmVLOHJxUjRvRFp3QllTTDRFNUU2M0p0ak4zaWV0MG5wcl83YlpMQXlXckNmZTlvb3BwbzhHUHVpTVA5T2h1T2ZVc1dYaVFiZzdlY2ZR?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 02:53:17 GMT",
-        "source": "아시아투데이",
-        "ageHours": 0.8
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "1e1bb48784e234b41ffd46db188b540fa85601fc90032dfe8ed6d319b7aa43a8",
-        "targetId": "shin_jangsik",
-        "targetName": "신장식",
-        "targetTitle": "조국혁신당 원내대변인",
-        "title": "신장식 대표, '개혁 및 민생 8대 입법과제 연내처리 촉구' - 뉴스핌",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE50ZVJxc19Gci1qcW11WVpvNGNfUnJEemdiSHVXaENwUkF5ck5NeXFSdGtINmVseGJYQU14TWJ1QzF0c04wZ0lsc3lFUXZqRmFjaXJSaTRWQjlCTTVK?oc=5\" target=\"_blank\">신장식 대표, '개혁 및 민생 8대 입법과제 연내처리 촉구'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스핌</font>",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50ZVJxc19Gci1qcW11WVpvNGNfUnJEemdiSHVXaENwUkF5ck5NeXFSdGtINmVseGJYQU14TWJ1QzF0c04wZ0lsc3lFUXZqRmFjaXJSaTRWQjlCTTVK?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 03:30:00 GMT",
-        "source": "뉴스핌",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "3c2698bae23b898fdc969fa3dc174a29f0b80b9763c9fb94f86cea3f9fdb6b4f",
-        "targetId": "shin_jangsik",
-        "targetName": "신장식",
-        "targetTitle": "조국혁신당 원내대변인",
-        "title": "개혁 및 민생 8대 입법과제 연내처리 촉구하는 신장식-김선민 - 뉴스핌",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE1BSDh0N015M0Ffck56RE1LRkVRVU1wajg3MnVqaW5DaGN6aXZxSnlrQXliQkpxdjg0bURoaHVTaDRfQ1N2dElpZTlObnd3dEZxSUxKQWFiUGtwb2No?oc=5\" target=\"_blank\">개혁 및 민생 8대 입법과제 연내처리 촉구하는 신장식-김선민</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스핌</font>",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1BSDh0N015M0Ffck56RE1LRkVRVU1wajg3MnVqaW5DaGN6aXZxSnlrQXliQkpxdjg0bURoaHVTaDRfQ1N2dElpZTlObnd3dEZxSUxKQWFiUGtwb2No?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 03:30:00 GMT",
-        "source": "뉴스핌",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "3351db76cc5ac5be575a1a5f9ee0f41bcfff3107b788ff20dc58582ff22d5e52",
@@ -2597,13 +2549,29 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "8392c368e5dcfc2f972633038cd00c49fc0be570781a6ac79d6c2f9b8b122b41",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "[전문] “하는 것도, 되는 것도 없다”…정청래, 당 쇄신 10대 과제 제시 - 시사저널",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFBTajh2T2paWDFXOUZEOEc1cWtzYUZWbWs3amxyaXhnZVFHWGI1WnZTb1VYMFNJYVVNWTZtYU42Y29mSDJ0dnlCajlzbWpQcjJ1U1ZVSGFla1dndG5KNUNoWUhST1luNHlJSDdaVEZRSdIBc0FVX3lxTE9KTFpUR0VxN010UjRfZ1Q3OE12WmJBS2dfRzFYWXY1N2pkOW0zWnpVMlhLNzU3TC02SHdPY1hXNVZ1UmNfeklRblBZUU1ESkxTLTFEbUlKbjVoWlJCWENUa0RONUR3VGdYRThTMXBDbkFWWDQ?oc=5\" target=\"_blank\">[전문] “하는 것도, 되는 것도 없다”…정청래, 당 쇄신 10대 과제 제시</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">시사저널</font>",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTajh2T2paWDFXOUZEOEc1cWtzYUZWbWs3amxyaXhnZVFHWGI1WnZTb1VYMFNJYVVNWTZtYU42Y29mSDJ0dnlCajlzbWpQcjJ1U1ZVSGFla1dndG5KNUNoWUhST1luNHlJSDdaVEZRSdIBc0FVX3lxTE9KTFpUR0VxN010UjRfZ1Q3OE12WmJBS2dfRzFYWXY1N2pkOW0zWnpVMlhLNzU3TC02SHdPY1hXNVZ1UmNfeklRblBZUU1ESkxTLTFEbUlKbjVoWlJCWENUa0RONUR3VGdYRThTMXBDbkFWWDQ?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 02:51:38 GMT",
+        "source": "시사저널",
+        "ageHours": 1.2
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "d7a2ef1a0e55d3d5ef0a0c51ce02deb058038ee72d9354554c0c586ad9e0aba9",
-    "title": "개혁·민생 입법과제 처리 촉구하는 조국혁신당 - 뉴스핌",
+    "postId": "3c2698bae23b898fdc969fa3dc174a29f0b80b9763c9fb94f86cea3f9fdb6b4f",
+    "title": "개혁 및 민생 8대 입법과제 연내처리 촉구하는 신장식-김선민 - 뉴스핌",
     "bot": "jongsuk_pol_bot",
-    "runId": "47605810656",
-    "sentAt": "2026-12-06T03:57:46.437Z"
+    "runId": "47606088222",
+    "sentAt": "2026-12-06T04:01:14.379Z"
   }
 }

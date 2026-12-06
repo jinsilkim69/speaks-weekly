@@ -16667,3 +16667,42 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** [포토] 조국혁신당, 개혁 입법과제 처리 촉구 - 아시아투데이
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당, 개혁 입법과제 처리 촉구
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE1rN1g2aWg1YkY3aGoweHRQRHctZld4UFlqUmVLOHJxUjRvRFp3QllTTDRFNUU2M0p0ak4zaWV0MG5wcl83YlpMQXlXckNmZTlvb3BwbzhHUHVpTVA5T2h1T2ZVc1dYaVFiZzdlY2ZR?oc=5)
+
+---
+
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** 신장식 대표, '개혁 및 민생 8대 입법과제 연내처리 촉구' - 뉴스핌
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 신장식 대표, '개혁 및 민생 8대 입법과제 연내처리 촉구'
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXEFVX3lxTE50ZVJxc19Gci1qcW11WVpvNGNfUnJEemdiSHVXaENwUkF5ck5NeXFSdGtINmVseGJYQU14TWJ1QzF0c04wZ0lsc3lFUXZqRmFjaXJSaTRWQjlCTTVK?oc=5)
+
+---
+
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** 개혁 및 민생 8대 입법과제 연내처리 촉구하는 신장식-김선민 - 뉴스핌
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 개혁 및 민생 8대 입법과제 연내처리 촉구하는 신장식-김선민
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1BSDh0N015M0Ffck56RE1LRkVRVU1wajg3MnVqaW5DaGN6aXZxSnlrQXliQkpxdjg0bURoaHVTaDRfQ1N2dElpZTlObnd3dEZxSUxKQWFiUGtwb2No?oc=5)
+
+---
+
