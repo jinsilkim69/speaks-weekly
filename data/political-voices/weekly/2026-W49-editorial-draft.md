@@ -18058,3 +18058,16 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump brags about US deaths and rages over ‘trash island’ in latest meltdown - Irish Star
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump brags about US deaths and rages over ‘trash island’ in latest meltdown
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMigwFBVV95cUxOSGFnZ3NFSVYyeHEwdDFvazFFUHMtaHI5VjFtVV9XMUVETldoU2VGNHo2akJyNldxNjJZWDVMY0tyRXU4RDZFNnhnemJTbzhnUno3c2ZXZ09KTUN4UUx3UDR1ZUFDY1dzZnRjUlh4V1JkaTJGbDc3YVVrTDJxY3dULTc2RdIBiAFBVV95cUxOOGtLUWl0NVNidllEU1hQSl93bkpGQTJacGJpYVJKQW95QUpTU2RERS04MjlkQWZhMzdzZkQyS0JuaG1LMWM1UGNWUGhxeGx2SUVFNFRHQ0pkUUJSUHNuQUZjMXFuVEQwektCOW8wVlU1YTFPS2ZQb0JSRTlTVW9sLUZ4dTVBQXVt?oc=5)
+
+---
+
