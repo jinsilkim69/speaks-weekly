@@ -17681,3 +17681,29 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 국민의힘, 이재명 대통령 발언·의사봉 대응에 “민심에 귀 닫았다” 비판 - 한국사회복지저널
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 국민의힘, 이재명 대통령 발언·의사봉 대응에 “민심에 귀 닫았다” 비판
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE92al9fZENCZ2MxRHplTmZSbUZCdjdxY01RWlVfQzdvZ0t4bFNBNURabi1iOWZhUTVNQWJwTl9RQnQtZE9jYnlZRWE4U0xzcjJDM3VTQW5ITFNxVDVFbmRtNmt0OEEwemdRekhRdg?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래 “민주당에 민주주의 사라져”…김민석 “당의 단결이 대원칙” - KBS 뉴스
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 “민주당에 민주주의 사라져”…김민석 “당의 단결이 대원칙”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8ya0ZVUDQwM1ozbXN6S1U1U3pJTlhCUjZaVDR2WjFWbUZvQmJxMXozUUo4ZWRNY3QzdTBnbmdCa202aTB5RzRLUUZadmxWb3hrb0FfTE92SzlYTUlpSmdiWDJDSHI5QQ?oc=5)
+
+---
+
