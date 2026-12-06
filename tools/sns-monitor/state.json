@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T13:21:18.546Z",
+  "lastCheckedAt": "2026-12-06T13:31:13.949Z",
   "seenPostIds": {
-    "7417141c492699752d1721ecc339518da7e3002346b8913928597aaa76635713": {
-      "seenAt": "2026-12-03T23:11:21.240Z",
-      "title": "홍준표 “애초부터 깜이 아니었다”...윤석열·김건희·한동훈 “한국 사회 3년간 농단” - 경기일보",
-      "targetName": "한동훈"
-    },
-    "0010dda3759face98b68e0c69930eaa4a37b73ca60292a10ba4aef92634f5ce5": {
-      "seenAt": "2026-12-03T23:11:21.805Z",
-      "title": "President Trump denies looking for replacement for Defense Secretary Hegseth - Spectrum News",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "2a6ceb1074ee62cdb5a0203bc3b4012c82671dd0dd3a0668b06725c3909305af": {
-      "seenAt": "2026-12-03T23:51:16.834Z",
-      "title": "홍준표, 윤 전 대통령·한동훈 비판…\"한국사회 3년 농단\" - 뉴시스",
-      "targetName": "한동훈"
-    },
     "aee6d19506a38e6f2e954860450f57dfda14583d74f1e15bbf1c510016742ea4": {
       "seenAt": "2026-12-04T00:11:27.962Z",
       "title": "홍준표 \"중진도 한동훈 패거리에 줄 서…국힘 망둥이들 전성시대\" - 뉴스1",
@@ -2515,14 +2500,24 @@
       "seenAt": "2026-12-06T13:21:21.801Z",
       "title": "62 of the most stupid things Donald Trump has ever said - Indy100",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "4210e2d7eab725d70726e4b394c6933eee8f387d3a1e9a35a6e403759339f552": {
+      "seenAt": "2026-12-06T13:31:15.205Z",
+      "title": "[뉴스1번지] 김민석 직격한 정청래 \"반분신 해소…깃발 들겠다\" - 연합뉴스TV",
+      "targetName": "김민석"
+    },
+    "1221d1ac509223d4c8ec4ef5dc71bc4b3d04f90e50ee71d14ae30d5c3b612b9b": {
+      "seenAt": "2026-12-06T13:31:16.051Z",
+      "title": "[뉴스1번지] 김민석 직격한 정청래 \"반분신 해소…깃발 들겠다\" - 연합뉴스TV",
+      "targetName": "정청래"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "9de85078715f85470992c10069af4184ddd20e64a68d3781102822cd1904624e",
-    "title": "62 of the most stupid things Donald Trump has ever said - Indy100",
+    "postId": "1221d1ac509223d4c8ec4ef5dc71bc4b3d04f90e50ee71d14ae30d5c3b612b9b",
+    "title": "[뉴스1번지] 김민석 직격한 정청래 \"반분신 해소…깃발 들겠다\" - 연합뉴스TV",
     "bot": "jongsuk_pol_bot",
-    "runId": "47654452468",
-    "sentAt": "2026-12-06T13:21:21.418Z"
+    "runId": "47655425983",
+    "sentAt": "2026-12-06T13:31:15.587Z"
   }
 }
