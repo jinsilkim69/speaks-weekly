@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T08:41:14.020Z",
+  "lastCheckedAt": "2026-12-06T08:51:21.220Z",
   "seenPostIds": {
-    "5f3e442ee7b707259f7b06ac2af8c7b7be5a9609a05db5faad2f3ea90d6ebbbc": {
-      "seenAt": "2026-12-03T15:11:18.672Z",
-      "title": "Trump has asked allies about who could replace Hegseth at the Pentagon - The Washington Post",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "446b5fadd8776a8687bcebac19f8d5cd938f0263cfc60d6749a055bcf6f47453": {
-      "seenAt": "2026-12-03T15:11:19.395Z",
-      "title": "Trump stands by Hegseth as scrutiny of the Pentagon chief grows - Politico",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "d9bd844c8f40398b7a92520f3d3ba5c63ac433552332dabed9234b45b81ae08b": {
       "seenAt": "2026-12-03T15:21:17.533Z",
       "title": "Trump again stands behind Hegseth, slams 'false' report he's looking to replace him - WTOV",
@@ -2510,14 +2500,19 @@
       "seenAt": "2026-12-06T08:41:15.797Z",
       "title": "정청래 “민주당에 민주주의 사라져”…김민석 “당의 단결이 대원칙” - KBS 뉴스",
       "targetName": "김민석"
+    },
+    "0087c797d442b8c56aeb2a89b2f22f038235d2fa082d661aa476ef073276dce6": {
+      "seenAt": "2026-12-06T08:51:22.914Z",
+      "title": "Trump calls execution of military base shooter ‘act of justice’ - The Times of Israel",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "9f18b89851f33c8d052234b8f21dcdf7dad87a3402fc11b0870cb1ee9921f682",
-    "title": "정청래 “민주당에 민주주의 사라져”…김민석 “당의 단결이 대원칙” - KBS 뉴스",
+    "postId": "0087c797d442b8c56aeb2a89b2f22f038235d2fa082d661aa476ef073276dce6",
+    "title": "Trump calls execution of military base shooter ‘act of justice’ - The Times of Israel",
     "bot": "jongsuk_pol_bot",
-    "runId": "47629140986",
-    "sentAt": "2026-12-06T08:41:15.473Z"
+    "runId": "47629993529",
+    "sentAt": "2026-12-06T08:51:22.173Z"
   }
 }
