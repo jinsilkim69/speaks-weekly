@@ -17252,3 +17252,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 '마이웨이' 선언에 與내분 격화…김민석 "원칙있게 정리"(종합) - 연합뉴스
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 '마이웨이' 선언에 與내분 격화…김민석 "원칙있게 정리"(종합)
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlWWp5dndQMzlsMEdCNk9PWjZhWVdUT2ZFbXlYbmhqSzZVa01JNzEzVnZzd2c3SmtqYTdBTFAzU1lmRkVCYkZOZ1NlRTFZeDhZZTduLVFoRHhVLTjSAWBBVV95cUxNWTVHNEVxb3pPc3lTZHVZRVlyZlBGb182LWhKdkc4N0VFcHVHU0FOSmt0WV94TTlEdjZoVGtMd05OWjN0Yms3RWFfOTRlZUFEZ0pvLXJuR0sxTHE2STgwcHA?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국당, 김민석 저격 “우물쭈물 말라…10일 조희대 탄핵안 의결하자” - 동아일보
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국당, 김민석 저격 “우물쭈물 말라…10일 조희대 탄핵안 의결하자”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTE9ISjVaSm1rRE9fYk8xbjBSVDV5OEdLekF5cERMczJiNjVmM0dMVHJ0bnprTk5iSno5SEVDbEF2T2ZWN3NvYUQ5bDBDaVlBUUNWYllhV3c5dVZ4RExucVpQRHI5amFMRm1hM192ZGlfVHZNeTlFN3Nj0gFmQVVfeXFMUHhvRElXRkVQcWwyV2hMU0xBcEhBQTlqeGR1dkJ6ZGlWWmpncGdNUVJZX01Lc1B0WVhkdHlZLUMzNGJSQXVBNTdSTUdsZ3JCTFpfRkM1c29QSlcxV2hVYUdyVzhrVEtn?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 정청래 "조국혁신당과 합당 빠르면 빠를수록 좋아" #shorts #오마이tv - 오마이TV - OhmyNews
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 "조국혁신당과 합당 빠르면 빠를수록 좋아" #shorts #오마이tv
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMif0FVX3lxTE95RzRVeVB2OS0yMllwYmI3ZmFrOTI5cEplSE15RnlMckhUOXlIcVotTjQwTXhGVm9oMTJac0ZpZDh3YmZkMG5PWFBabDF4MTNkMGI3WUJWVGF4a1ZDZlRTcVVMRWVyclhBT2ZKc2NTQzZOVjN5VlZLX1MxUFlKdUU?oc=5)
+
+---
+
