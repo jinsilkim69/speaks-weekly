@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T21:10:34.042Z",
+  "lastCheckedAt": "2026-12-06T21:11:14.040Z",
   "seenPostIds": {
-    "425d30a7c1cd5be7934a4a80c59eb8f1130eca4bc77bbcada775f1ddc85c5620": {
-      "seenAt": "2026-12-04T02:51:16.700Z",
-      "title": "차기 정치지도자 선호도…한동훈 10%·오세훈 8%·조국 6%[한국갤럽] - 연합뉴스 한민족센터",
-      "targetName": "조국"
-    },
     "0c3351e462fb1955e43e020a2b1cb616673ee440700f467994fe1ce5647d051c": {
       "seenAt": "2026-12-04T03:01:19.158Z",
       "title": "민주당 때린 조국, 왜? - 채널A",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-06T21:10:35.213Z",
       "title": "[출근길 브리핑-12월 7일] 정청래 \"與 쇄신 10대 과제 제시\"·李대통령 '주가 누르기 방지법' 수정 지시·비트코인 4만달러대 급락·내년 수출 1.4조달러 전망·서귀포 우박 피해 잇따라 - 뉴스웍스",
       "targetName": "정청래"
+    },
+    "3c77f4f48da8708f87da86d493aa249ca571bd04cad42801cdf685a965a246be": {
+      "seenAt": "2026-12-06T21:11:15.407Z",
+      "title": "Who Is Mike Waltz? Trump’s Pick for White House Press Secretary - The Profile | Polina Pompliano",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "19eac3ca77e6bc059f0b5c41b9c18ee6a3566623ceb1ba0a7a76bf626fd5c7ed",
-    "title": "[출근길 브리핑-12월 7일] 정청래 \"與 쇄신 10대 과제 제시\"·李대통령 '주가 누르기 방지법' 수정 지시·비트코인 4만달러대 급락·내년 수출 1.4조달러 전망·서귀포 우박 피해 잇따라 - 뉴스웍스",
+    "postId": "3c77f4f48da8708f87da86d493aa249ca571bd04cad42801cdf685a965a246be",
+    "title": "Who Is Mike Waltz? Trump’s Pick for White House Press Secretary - The Profile | Polina Pompliano",
     "bot": "jongsuk_pol_bot",
-    "runId": "47702183642",
-    "sentAt": "2026-12-06T21:10:34.750Z"
+    "runId": "47702269410",
+    "sentAt": "2026-12-06T21:11:14.666Z"
   }
 }
