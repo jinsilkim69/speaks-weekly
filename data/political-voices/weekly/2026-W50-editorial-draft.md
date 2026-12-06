@@ -222,3 +222,16 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** "'반명 가면' 일찍 벗은 정청래... 이 정도로 아파? 정치 때려쳐!" #shorts - 오마이TV - OhmyNews
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] "'반명 가면' 일찍 벗은 정청래... 이 정도로 아파? 정치 때려쳐!" #shorts
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMif0FVX3lxTE1rOG9iVVRaS0VwR0pJS3NvemFsRFpaLXZoeEszUGI3ckZUMEVTN2pSODY3OUViclpUSGotTU15YjV5Wkt5T3JWMmtkTlZzaGhwYlY2MlZoZDZGQ0F6bFAwTUpiaFlUd09SVEVsR1M2OFhxem5yRl80WW9wYXhIUE0?oc=5)
+
+---
+
