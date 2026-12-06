@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T04:31:13.807Z",
+  "lastCheckedAt": "2026-12-06T04:41:20.409Z",
   "seenPostIds": {
-    "063f4fd40c0ed65ba4379867e7a95299577d8f4f14435cbe28fdece0b375e38b": {
-      "seenAt": "2026-12-03T10:21:19.468Z",
-      "title": "송영길 “최민희의 강 건너야”…정청래 “입 싸고 말 많다, 쯧쯧” - 시사저널",
-      "targetName": "정청래"
-    },
-    "9f3494835d8191d70994d00117b346df99a8742462af84ec558ca1d685f1aa80": {
-      "seenAt": "2026-12-03T10:31:18.747Z",
-      "title": "송영길 \"유시민, 긁힌 것 있나?\"...정청래·김민석 합석 불발? [앵커리포트] - YTN",
-      "targetName": "송영길"
-    },
-    "5043be3fd013d672bdc8bbd27f1b791f086e8c2caa94e471890c8ea9bfbb15c9": {
-      "seenAt": "2026-12-03T10:31:19.612Z",
-      "title": "한동훈 의원, '비상계엄 2년' 기자간담회 - 연합뉴스",
-      "targetName": "한동훈"
-    },
     "9a7e3979f089073cc6012602a478fbe6ce6399267efe7a7c8ea855ab0ecd9f4e": {
       "seenAt": "2026-12-03T10:31:20.294Z",
       "title": "송영길 \"유시민, 긁힌 것 있나?\"...정청래·김민석 합석 불발? [앵커리포트] - YTN",
@@ -2515,31 +2500,94 @@
       "seenAt": "2026-12-06T04:31:16.271Z",
       "title": "김민석 \"이재명 정부 성공·당 단결이 대원칙…당 현안도 원칙있게 정리\" - 뉴시스",
       "targetName": "김민석"
+    },
+    "7302e8218d378f2c75ebf1d28f4944c3e3e35e3a809e0ee3c4d3c7a4de5957c7": {
+      "seenAt": "2026-12-06T04:41:21.831Z",
+      "title": "[속보]정청래 “반분신 먹구름 해소해야” 김민석 “당내 현안, 원칙대로” - 문화일보",
+      "targetName": "정청래"
+    },
+    "54e825f3a18a0927cf8711d6ff390a0a0909b38e563f3dba478bf1c80bb04185": {
+      "seenAt": "2026-12-06T04:41:22.416Z",
+      "title": "같은 날 영주 찾은 장동혁 지도부·한동훈… “배신 DNA 단절” vs “복귀해 이길 것” - 서울신문",
+      "targetName": "한동훈"
+    },
+    "36dcd3f217b7b5af47cc86aa59ea98ec96769f404bcd4f980d1b8eac241b76bd": {
+      "seenAt": "2026-12-06T04:41:23.010Z",
+      "title": "김민석 “이재명 정부 성공과 단결이 대원칙...당원 뜻대로 해결” - 경기일보",
+      "targetName": "김민석"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "7302e8218d378f2c75ebf1d28f4944c3e3e35e3a809e0ee3c4d3c7a4de5957c7",
+        "id": "0b313b596c18ae59ea7a392d5a8d718925b9baab1ac9d4fb4a997bea466e7782",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "김민석 “당 단결이 대원칙”…정청래 비판에 결속 강조 - 한겨레",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE9GM0N0ZHB2UmpoVXFwNmdSdW1NSGt4TUp3Z0toZlJTU0d4blRhSmxyOG5DQWVyblk5cW5ZcF9tcjRHRkZ3VjdfYlFTc1ZMUUpkeXZYZnljTXpyNnJDbGM5d3ZPRlFaeUhaSEx2TUdJZUhwUFZf?oc=5\" target=\"_blank\">김민석 “당 단결이 대원칙”…정청래 비판에 결속 강조</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한겨레</font>",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9GM0N0ZHB2UmpoVXFwNmdSdW1NSGt4TUp3Z0toZlJTU0d4blRhSmxyOG5DQWVyblk5cW5ZcF9tcjRHRkZ3VjdfYlFTc1ZMUUpkeXZYZnljTXpyNnJDbGM5d3ZPRlFaeUhaSEx2TUdJZUhwUFZf?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 04:34:00 GMT",
+        "source": "한겨레",
+        "ageHours": 0.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "45bb6c9e5e75b0b3bf9612962af598c58c0f6d6270d20b4931b07ea143e528d7",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "깃발 든 정청래에...김민석 \"당 내외 여러 의견, 단결이 대원칙\" - 머니투데이",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1UMzA1ZzBZMS1CQlVTMTZmZHNBejhfN1p5VDVrQVU1MmpxQ04xUDdqbl9DMnpnSTJLU3NaY0Vfc19keU9UWmFpVzExbnpmVlVSMHZLUXoybHlXTjM3NFhJektpbno3ampFdXdadNIBckFVX3lxTE5PcWhDaGJVRGpUaHBGX29zVHFMcHgteXlSMHMtakZoS0hJUnVLTmRrbzZWMDZyTlF0SWpIMGZIWGVES1JxQ2JFOUlFNTFCS0N6RkhNMG5EMTdCbERfOFkzeE1iMEthdmZLMy1KZWo4VUZndw?oc=5\" target=\"_blank\">깃발 든 정청래에...김민석 \"당 내외 여러 의견, 단결이 대원칙\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">머니투데이</font>",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UMzA1ZzBZMS1CQlVTMTZmZHNBejhfN1p5VDVrQVU1MmpxQ04xUDdqbl9DMnpnSTJLU3NaY0Vfc19keU9UWmFpVzExbnpmVlVSMHZLUXoybHlXTjM3NFhJektpbno3ampFdXdadNIBckFVX3lxTE5PcWhDaGJVRGpUaHBGX29zVHFMcHgteXlSMHMtakZoS0hJUnVLTmRrbzZWMDZyTlF0SWpIMGZIWGVES1JxQ2JFOUlFNTFCS0N6RkhNMG5EMTdCbERfOFkzeE1iMEthdmZLMy1KZWo4VUZndw?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 04:33:45 GMT",
+        "source": "머니투데이",
+        "ageHours": 0.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "4504e7bcbfecad70e7d499adc13d7b849dad47c85dd9ae5389a415d9ff4f6854",
         "targetId": "jung_cheongrae",
         "targetName": "정청래",
         "targetTitle": "국회 법제사법위원장",
-        "title": "[속보]정청래 “반분신 먹구름 해소해야” 김민석 “당내 현안, 원칙대로” - 문화일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGQ1A4dkNNbWlEaXl0a0x5dHJEZzNYaE9QN3lseFhOQW5aQl9ueWkwM3R3VHo2a0QzYUdDSGVSRU5pNmc0QXNjNFdIZk5hWHA1?oc=5\" target=\"_blank\">[속보]정청래 “반분신 먹구름 해소해야” 김민석 “당내 현안, 원칙대로”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">문화일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGQ1A4dkNNbWlEaXl0a0x5dHJEZzNYaE9QN3lseFhOQW5aQl9ueWkwM3R3VHo2a0QzYUdDSGVSRU5pNmc0QXNjNFdIZk5hWHA1?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 04:10:05 GMT",
-        "source": "문화일보",
-        "ageHours": 0.4
+        "title": "김민석 “당 단결이 대원칙”…정청래 비판에 결속 강조 - 한겨레",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE9GM0N0ZHB2UmpoVXFwNmdSdW1NSGt4TUp3Z0toZlJTU0d4blRhSmxyOG5DQWVyblk5cW5ZcF9tcjRHRkZ3VjdfYlFTc1ZMUUpkeXZYZnljTXpyNnJDbGM5d3ZPRlFaeUhaSEx2TUdJZUhwUFZf?oc=5\" target=\"_blank\">김민석 “당 단결이 대원칙”…정청래 비판에 결속 강조</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한겨레</font>",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9GM0N0ZHB2UmpoVXFwNmdSdW1NSGt4TUp3Z0toZlJTU0d4blRhSmxyOG5DQWVyblk5cW5ZcF9tcjRHRkZ3VjdfYlFTc1ZMUUpkeXZYZnljTXpyNnJDbGM5d3ZPRlFaeUhaSEx2TUdJZUhwUFZf?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 04:34:00 GMT",
+        "source": "한겨레",
+        "ageHours": 0.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "166f0c7a79d4a462f9a6806181e6f3b3b2525afa2a2dea0de3e66249cc1deeb4",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "정청래 “반분신 먹구름 해소해야…조국혁신당 합당 빠를수록 좋다” - 미디어오늘",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE40N3VSOWNFYUVvLUZCUkdXRkM2RXotbngxRHFtU19UWXlaeHJOTWRPcTVBbVo1YVlkQllBWFJ1RFFFMGg2Ni13clVLWDRfRDEzTmhMbGcwOXMtbTBwZVB0YW1mMFhRbUdqTThtQ1RpVGs?oc=5\" target=\"_blank\">정청래 “반분신 먹구름 해소해야…조국혁신당 합당 빠를수록 좋다”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">미디어오늘</font>",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40N3VSOWNFYUVvLUZCUkdXRkM2RXotbngxRHFtU19UWXlaeHJOTWRPcTVBbVo1YVlkQllBWFJ1RFFFMGg2Ni13clVLWDRfRDEzTmhMbGcwOXMtbTBwZVB0YW1mMFhRbUdqTThtQ1RpVGs?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 02:53:59 GMT",
+        "source": "미디어오늘",
+        "ageHours": 1.8
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "c96737f5cf55e1f5e15cb85ffb7675f693ba47fe4311a9ddbcffc6e85706c9d9",
-    "title": "김민석 \"이재명 정부 성공·당 단결이 대원칙…당 현안도 원칙있게 정리\" - 뉴시스",
+    "postId": "36dcd3f217b7b5af47cc86aa59ea98ec96769f404bcd4f980d1b8eac241b76bd",
+    "title": "김민석 “이재명 정부 성공과 단결이 대원칙...당원 뜻대로 해결” - 경기일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47608592946",
-    "sentAt": "2026-12-06T04:31:15.964Z"
+    "runId": "47609403926",
+    "sentAt": "2026-12-06T04:41:22.703Z"
   }
 }

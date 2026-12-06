@@ -16823,3 +16823,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** [속보]정청래 “반분신 먹구름 해소해야” 김민석 “당내 현안, 원칙대로” - 문화일보
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 “반분신 먹구름 해소해야” 김민석 “당내 현안, 원칙대로”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGQ1A4dkNNbWlEaXl0a0x5dHJEZzNYaE9QN3lseFhOQW5aQl9ueWkwM3R3VHo2a0QzYUdDSGVSRU5pNmc0QXNjNFdIZk5hWHA1?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 같은 날 영주 찾은 장동혁 지도부·한동훈… “배신 DNA 단절” vs “복귀해 이길 것” - 서울신문
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 같은 날 영주 찾은 장동혁 지도부·한동훈… “배신 DNA 단절” vs “복귀해 이길 것”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMicEFVX3lxTFBsbGRlRVVlYVNyTzBfU29CTUJwNWR4el9QQmRZVWdtQVYzR0k2NDhsS0dxLUh2eGU1WE1XUFZ5RmN4enVMMVFybllBTEJleldiZl9qUnNXMGdJWkV0cmpFamUxRVhNMURhUGxoMGUtQ0k?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 “이재명 정부 성공과 단결이 대원칙...당원 뜻대로 해결” - 경기일보
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 “이재명 정부 성공과 단결이 대원칙...당원 뜻대로 해결”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoUEZMTkx0a3JBMHV1djJpUjhnZnFFaEwyMHhHeklYdWhKbVFMWnJLcW5FQjczS1JHYXY0Qzk2RVdjcmdaZ09xVUtzbkpnYzBGZUdkdm9wZmx6cWs?oc=5)
+
+---
+
