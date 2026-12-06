@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-06T20:21:14.865Z",
+  "lastCheckedAt": "2026-12-06T20:31:13.721Z",
   "seenPostIds": {
     "44ff5fb0e1d5acba1fb80b580801ce846d6148c08712a9401551f0a17cd4d867": {
       "seenAt": "2026-12-04T02:41:16.525Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-06T20:11:15.019Z",
       "title": "[여론조사on] 이재명 대통령 지지율 40% '8주째 횡보' 고착화…장래 지도자 한동훈 10%·오세훈 8% - ISSUE ON (이슈온)",
       "targetName": "이재명"
+    },
+    "df6fa14152030ada5a7f2c3dfbe08d96f19e2e9b7f729217bd47697610c7f029": {
+      "seenAt": "2026-12-06T20:31:14.888Z",
+      "title": "Trump Posts Images of a Transformed Kennedy Center - The New York Times",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "c42c3a0c747d9ff3621efd7015548d29c5db8bc3763605bfb97ccc8aa3aa57f8",
-    "title": "[여론조사on] 이재명 대통령 지지율 40% '8주째 횡보' 고착화…장래 지도자 한동훈 10%·오세훈 8% - ISSUE ON (이슈온)",
+    "postId": "df6fa14152030ada5a7f2c3dfbe08d96f19e2e9b7f729217bd47697610c7f029",
+    "title": "Trump Posts Images of a Transformed Kennedy Center - The New York Times",
     "bot": "jongsuk_pol_bot",
-    "runId": "47696010641",
-    "sentAt": "2026-12-06T20:11:14.548Z"
+    "runId": "47698109829",
+    "sentAt": "2026-12-06T20:31:14.407Z"
   }
 }
