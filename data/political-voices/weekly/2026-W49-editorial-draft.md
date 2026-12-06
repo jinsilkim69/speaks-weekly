@@ -17746,3 +17746,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 같은 날 영주서…장동혁 “배신의 DNA” 한동훈 “당 위해 복당” - 한겨레
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 같은 날 영주서…장동혁 “배신의 DNA” 한동훈 “당 위해 복당”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE4xQjlnUGxodU5pS0hoWE1RNHp1UnRyNFhTc2tGTWNmT0NsSXZ3TmFnemdORjZUNjJkNDBTU2xPRmxQZHVSRjJEZ0ZnNWlGNUFXdm02SW4xem9fbjZWd09wQy02UE12TGRPU3c?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 국힘 당권파 "배신의 DNA"…한동훈 "합쳐야 이긴다" - 한국경제
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 국힘 당권파 "배신의 DNA"…한동훈 "합쳐야 이긴다"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MMWhkQ2dxZXdMTGZHcUFITndjQVBkRThIbFh3ekdBS2cxZnd3N0lMYjZ4WEhWby1LMXktOGMxTkNEN2JBVEphbDdQU1htS1hxVDhtZmw4Zi1oQQ?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 추미애 경기지사 아들 결혼…정청래·조국 등 참석 - 연합뉴스TV
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 추미애 경기지사 아들 결혼…정청래·조국 등 참석
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hNkJ3aFo3TmhxQndScTNQdmR5cE16U0l0NDFLaUNocW5MdkRLMFdnV1BLamQzMDd2bzA5cWhRaHBSX3NxM2h1TXhPd3k4ekVTOVQ5SW0xYzZzZDFrWTZQMnBnUEZYVU0?oc=5)
+
+---
+

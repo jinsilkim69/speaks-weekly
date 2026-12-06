@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T09:01:14.871Z",
+  "lastCheckedAt": "2026-12-06T09:11:20.003Z",
   "seenPostIds": {
-    "bc683bebc769c12b378d77efd4a2a23d551656fb4cecf698244ed5613f667a6c": {
-      "seenAt": "2026-12-03T15:21:18.205Z",
-      "title": "Trump again stands behind Hegseth, slams 'false' report he's looking to replace him - KBAK",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "a67cd6fb0f5ce4bdfc730c1790a79e975ed0a172a4fa0196db7006e516c613ca": {
-      "seenAt": "2026-12-03T15:21:18.875Z",
-      "title": "Trump again stands behind Hegseth, slams 'false' report he's looking to replace him - KFOX",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "73534699e9dc9e9d082b5f70de0b257987ae78b58e296ac3f9981ace51ddb1a9": {
       "seenAt": "2026-12-03T15:31:26.040Z",
       "title": "“2년만 ‘내란 격퇴 연합’ 흩어져…민주당 중심 안돼” 조국의 말 - 문화일보",
@@ -2510,14 +2500,29 @@
       "seenAt": "2026-12-06T09:01:17.097Z",
       "title": "청와대 만찬 하루 전…정청래, '반김민석 깃발' 들었다 - 뉴스토마토",
       "targetName": "정청래"
+    },
+    "9b7e8043c7170e493d28b842fa4875af85d525e046e6e79dfac4a080e9e518fd": {
+      "seenAt": "2026-12-06T09:11:21.617Z",
+      "title": "같은 날 영주서…장동혁 “배신의 DNA” 한동훈 “당 위해 복당” - 한겨레",
+      "targetName": "한동훈"
+    },
+    "c764b4a6d64f4b9040b5712d939ae822c3d706ca19fd2cfaa01620832a5207ba": {
+      "seenAt": "2026-12-06T09:11:22.469Z",
+      "title": "국힘 당권파 \"배신의 DNA\"…한동훈 \"합쳐야 이긴다\" - 한국경제",
+      "targetName": "한동훈"
+    },
+    "5c47fa4f1a75c09bdfd177f562bca77b6437f61b0f6f575622a739e0cfefca2c": {
+      "seenAt": "2026-12-06T09:11:23.288Z",
+      "title": "추미애 경기지사 아들 결혼…정청래·조국 등 참석 - 연합뉴스TV",
+      "targetName": "조국"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "50ca642e87c85bc56cd0afa48392a05a2fa92d10b2f86ed887fa0dae67fad441",
-    "title": "청와대 만찬 하루 전…정청래, '반김민석 깃발' 들었다 - 뉴스토마토",
+    "postId": "5c47fa4f1a75c09bdfd177f562bca77b6437f61b0f6f575622a739e0cfefca2c",
+    "title": "추미애 경기지사 아들 결혼…정청래·조국 등 참석 - 연합뉴스TV",
     "bot": "jongsuk_pol_bot",
-    "runId": "47630845326",
-    "sentAt": "2026-12-06T09:01:16.637Z"
+    "runId": "47631735227",
+    "sentAt": "2026-12-06T09:11:22.861Z"
   }
 }
