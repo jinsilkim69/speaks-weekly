@@ -16290,3 +16290,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래, '反김민석' 깃발 꽂았다…李 만찬 하루 앞두고 파격 회견 - 한국경제
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, '反김민석' 깃발 꽂았다…李 만찬 하루 앞두고 파격 회견
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CUUFJWjFGbWotRmpPc21KN0pDXzFRMmVmaWJBb3IzaV9FZXNQRWNNNlF3YWdKMHJtSmhReWY2bGU3WmlISUx5SWNDazlYd3dKcnV0clJOT25oZw?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래, 反김민석 깃발 들었다…“당대표 1인 중심 안돼” - 동아일보
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 反김민석 깃발 들었다…“당대표 1인 중심 안돼”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTE5JTUNVWTh3STVSRWExVTRuOUlZSUZQajlkTFhJM1ZkanZOTTRhQ0h2cllCQ01jS2ZEZ0xrTzN1WWZCMVpzZ2g4WXhOTzlKYm1NX0RteDA4bE11LWlfOUFhU0lsTkhqOTcyM3A2NzdmRXhMNG45RTlv0gFmQVVfeXFMTmUwRWpBQVEwOFdjNUpUTjF5VVd2WnZ5SzJOQ0paTDJrdkxHMVV4Um5qZVZwcEFxNEdqamJ3VWFVTG1xY2x0c21vdEs1Wll1UGRPRTBhVXl5c2tJdjJQN0c1T3A1c1Bn?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래, '反김민석' 깃발 꽂았다…李 만찬 하루 앞두고 파격 회견 - 한국경제
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, '反김민석' 깃발 꽂았다…李 만찬 하루 앞두고 파격 회견
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CUUFJWjFGbWotRmpPc21KN0pDXzFRMmVmaWJBb3IzaV9FZXNQRWNNNlF3YWdKMHJtSmhReWY2bGU3WmlISUx5SWNDazlYd3dKcnV0clJOT25oZw?oc=5)
+
+---
+
