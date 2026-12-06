@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T19:21:14.407Z",
+  "lastCheckedAt": "2026-12-06T19:31:25.350Z",
   "seenPostIds": {
-    "70f8d9021dda69c16cd1900425a95413ea0c50f2649e2de2119514a3d013ca97": {
-      "seenAt": "2026-12-04T02:21:16.300Z",
-      "title": "이 대통령 지지율 40%, 1%p↓... 장래 지도자, 한동훈·오세훈·조국 순 [한국갤럽] - 여성신문",
-      "targetName": "조국"
-    },
-    "7b1df5e3009dd7a817736e47f6413ff672da89b43bc200753df7717812e867c2": {
-      "seenAt": "2026-12-04T02:21:16.980Z",
-      "title": "장래 정치 지도자 선호도 한동훈 10%, 오세훈 8%, 조국 6% [갤럽] - 동아일보",
-      "targetName": "조국"
-    },
-    "4f26854a13d1faff61ee4cddf17f8eb6d2ee7571fc517744f2bc7c7716165b09": {
-      "seenAt": "2026-12-04T02:21:17.668Z",
-      "title": "차기 정치지도자 선호도…한동훈 10%·오세훈 8%·조국 6%[한국갤럽] - 연합뉴스",
-      "targetName": "조국"
-    },
     "16b4cfda71712de845e85e407ae21d160eed5a84f7e424283a768a122f83af51": {
       "seenAt": "2026-12-04T02:31:25.961Z",
       "title": "차기 대통령 선호도…한동훈 10% 오세훈 8% 조국 6% [한국갤럽] - 중앙일보",
@@ -2531,7 +2516,9 @@
         "source": "The Times of India",
         "ageHours": 3.7
       },
-      "delivered": [],
+      "delivered": [
+        "8fdc3f4b1dbf2dc5122f780054dd64fe1a8a0fcaad00c76ceb9e5b758b49ecc3"
+      ],
       "archived": false
     }
   ],
