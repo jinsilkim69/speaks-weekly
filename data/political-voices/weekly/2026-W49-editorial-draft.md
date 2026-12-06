@@ -15822,3 +15822,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래, 오늘 국회서 기자회견… 反김민석 깃발 주목 - 천지일보
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 오늘 국회서 기자회견… 反김민석 깃발 주목
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTFBrU0NXejhIV2g1LW5DNHhsdUpCWGlfa1IxUlBPMlhzcldXa25kR1pZdVBhWEhDZmJEY002UWsxbVMtSFVGc0lWdENsOHA3Vl96bm1xVkF6Wkl4RmNQclpuSGNSYnhvaTZHR3c?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래, 오늘 국회서 기자회견… 反김민석 깃발 주목 - 천지일보
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 오늘 국회서 기자회견… 反김민석 깃발 주목
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTFBrU0NXejhIV2g1LW5DNHhsdUpCWGlfa1IxUlBPMlhzcldXa25kR1pZdVBhWEhDZmJEY002UWsxbVMtSFVGc0lWdENsOHA3Vl96bm1xVkF6Wkl4RmNQclpuSGNSYnhvaTZHR3c?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump slams James Carville after ‘unhinged lunatic’ Dem strategist predicts his resignation - New York Post
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump slams James Carville after ‘unhinged lunatic’ Dem strategist predicts his resignation
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOExDSlhENUlkd2RXcU9qOVByY2gxeWg5NUxiVHltV1pxaE5qeGpnTDV2UjdBUTQ1dWZRSVNOcjFnY3llOEpOX0NCTm1wekYyVFVQbUNhUFRWQUlaZnZUR1JocnpBRTFZaVFfeWpnc0pjMDZVTnJtT0dwWG1sS2VMSEhyb2twVlVGVWJ5WEk4TXgzeVhiS0FMX1JCbENhUWdYXzRtVFBuaS1INDRNbGR4VnY2V09qd2JkY2c4?oc=5)
+
+---
+

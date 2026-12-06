@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T00:01:16.707Z",
+  "lastCheckedAt": "2026-12-06T00:11:13.622Z",
   "seenPostIds": {
-    "98f78b9a59564fbb6cd72c482c33fa1991138631864e031e22f9f95cfe481631": {
-      "seenAt": "2026-12-03T06:11:19.224Z",
-      "title": "송영길 \"정청래, '최민희의 강' 건너야\"…鄭 \"거 참 말 많네\"(종합) - 뉴스1",
-      "targetName": "송영길"
-    },
-    "405b746c167bdfe8856738ebe43902f401be834e5d029ddbf48c2ea1fbd65394": {
-      "seenAt": "2026-12-03T06:11:20.095Z",
-      "title": "송영길, 최민희 징계 갈등에 \"같이 건너야\"…정청래는 반박 - 스페셜타임스",
-      "targetName": "송영길"
-    },
     "4b6435621dc8c8721507030403ad9e97695bf612cbb6f7b1dcde6bde336d867e": {
       "seenAt": "2026-12-03T06:11:20.762Z",
       "title": "조국 “민주 하루빨리 성찰해야···내홍과 갈라치기로 내란 격퇴 연합 흩어져” - 주간경향",
@@ -2510,14 +2500,29 @@
       "seenAt": "2026-12-06T00:01:18.857Z",
       "title": "풍향계｜김민석 옆자리 사양한 정청래, 깃발은 챙겼다 - OBC 뉴스",
       "targetName": "정청래"
+    },
+    "bc73e40e991e0617aed82be67a202ab144db9f614dabdfe3f61e8666e4a69a13": {
+      "seenAt": "2026-12-06T00:11:14.788Z",
+      "title": "정청래, 오늘 국회서 기자회견… 反김민석 깃발 주목 - 천지일보",
+      "targetName": "김민석"
+    },
+    "fd46ddb5baae4259ef886aab7efb130134b285ee4506a1ca171b54cb51aa575d": {
+      "seenAt": "2026-12-06T00:11:15.424Z",
+      "title": "정청래, 오늘 국회서 기자회견… 反김민석 깃발 주목 - 천지일보",
+      "targetName": "정청래"
+    },
+    "30fad5d1758794dfa9aab86bf672b5af7bd41f325308db62babadd1e646c62da": {
+      "seenAt": "2026-12-06T00:11:16.059Z",
+      "title": "Trump slams James Carville after ‘unhinged lunatic’ Dem strategist predicts his resignation - New York Post",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "b8f0234ab3c552418b5d94ef4f5036c49e93ef7759456c817c758ef3436d93d8",
-    "title": "풍향계｜김민석 옆자리 사양한 정청래, 깃발은 챙겼다 - OBC 뉴스",
+    "postId": "30fad5d1758794dfa9aab86bf672b5af7bd41f325308db62babadd1e646c62da",
+    "title": "Trump slams James Carville after ‘unhinged lunatic’ Dem strategist predicts his resignation - New York Post",
     "bot": "jongsuk_pol_bot",
-    "runId": "47585458262",
-    "sentAt": "2026-12-06T00:01:18.497Z"
+    "runId": "47586376335",
+    "sentAt": "2026-12-06T00:11:15.741Z"
   }
 }
