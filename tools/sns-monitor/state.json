@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T07:51:15.341Z",
+  "lastCheckedAt": "2026-12-06T08:01:14.134Z",
   "seenPostIds": {
-    "908df8561fa85555cf4aed72b97febd7c1e6699e7973ea6737762409a0be81d3": {
-      "seenAt": "2026-12-03T14:21:16.584Z",
-      "title": "Trump again stands behind Hegseth, slams 'false' report he's looking to replace him - WPDE",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "79689c234d455212f2469b53df4c4e58705c5426402ab90e2c211aec4ba1cb0e": {
-      "seenAt": "2026-12-03T14:21:17.361Z",
-      "title": "Trump doubles down on Hegseth support, denies searching for replacement - Fox News",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "6372c97fa2eea4e2eac50dad435b6de4bf08cc6c3b25f61457dc88fe6dbe286d": {
-      "seenAt": "2026-12-03T14:21:18.159Z",
-      "title": "Trump Denies Washington Post Report That He's Looking To Replace Hegseth - Yahoo",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "34185ae73a0006945270d48252201b220cd97c69ded59b7146ff9470a4ce2881": {
       "seenAt": "2026-12-03T14:31:16.844Z",
       "title": "[김종석의 왜]김민석 “이리로 오라”…정청래, 끝내 ‘거절’ - 채널A",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-06T07:51:18.278Z",
       "title": "조국, 풍랑주의보에 7일 독도 방문 일정 연기 - 한국경제",
       "targetName": "조국"
+    },
+    "c9f53f871218441a79c4bdf2f009c2f2916b6a043bcfe180205dfcbaf98da534": {
+      "seenAt": "2026-12-06T08:01:15.304Z",
+      "title": "조국혁신당 \"與, 우물쭈물 말라\"...曺 탄핵소추안 9일 의결 제시 - 조선일보",
+      "targetName": "조국"
+    },
+    "b5a23e8c803aea178e80d472c71d7f66f7e9513f73089167a863345f0692731d": {
+      "seenAt": "2026-12-06T08:01:15.944Z",
+      "title": "[포토] 입법과제 연내 처리 촉구하는 신장식 대표 - 천지일보",
+      "targetName": "신장식"
+    },
+    "b531d8e00dbfb2cdd8df17928954981b54642d3422cbf82a8a69dadce4075373": {
+      "seenAt": "2026-12-06T08:01:16.616Z",
+      "title": "신장식-김선민, 개혁 및 민생 8대 입법과제 연내처리 촉구 기자회견 - 뉴스핌",
+      "targetName": "신장식"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "c9f53f871218441a79c4bdf2f009c2f2916b6a043bcfe180205dfcbaf98da534",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "조국혁신당 \"與, 우물쭈물 말라\"...曺 탄핵소추안 9일 의결 제시 - 조선일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQa1V4dGhLZFNQeU04eXA1YjRFTkw0Ul83OVN3aWUwREhGTVZiVWx0dWlmZmoxV0N1SGt1UFFSbVp1UDdMZG16a1RjdlRXUXZLdmpfNEFGODREdEtaRTE5SDRQSmNjVE4yUVdOUThBX1AycW1CZ0pxUjBTZG01aDVfdS04XzRwQnVyVXVLblpXdFc?oc=5\" target=\"_blank\">조국혁신당 \"與, 우물쭈물 말라\"...曺 탄핵소추안 9일 의결 제시</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">조선일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa1V4dGhLZFNQeU04eXA1YjRFTkw0Ul83OVN3aWUwREhGTVZiVWx0dWlmZmoxV0N1SGt1UFFSbVp1UDdMZG16a1RjdlRXUXZLdmpfNEFGODREdEtaRTE5SDRQSmNjVE4yUVdOUThBX1AycW1CZ0pxUjBTZG01aDVfdS04XzRwQnVyVXVLblpXdFc?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 07:17:00 GMT",
-        "source": "조선일보",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "b5a23e8c803aea178e80d472c71d7f66f7e9513f73089167a863345f0692731d",
-        "targetId": "shin_jangsik",
-        "targetName": "신장식",
-        "targetTitle": "조국혁신당 원내대변인",
-        "title": "[포토] 입법과제 연내 처리 촉구하는 신장식 대표 - 천지일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9EREV3aXNhb3pyaElOSkJOakV0T3pIV3o0VVZ2bjZlekNWMXktM19OaE5OQlZPYm1GdkVWaV9xMlZLV0NpbkY3RVBkVnNfaHF0dlJZU25PYmVOMUVNMjJjN2UzUmR6ZGtyREE?oc=5\" target=\"_blank\">[포토] 입법과제 연내 처리 촉구하는 신장식 대표</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">천지일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EREV3aXNhb3pyaElOSkJOakV0T3pIV3o0VVZ2bjZlekNWMXktM19OaE5OQlZPYm1GdkVWaV9xMlZLV0NpbkY3RVBkVnNfaHF0dlJZU25PYmVOMUVNMjJjN2UzUmR6ZGtyREE?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 07:08:25 GMT",
-        "source": "천지일보",
-        "ageHours": 0.4
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "b531d8e00dbfb2cdd8df17928954981b54642d3422cbf82a8a69dadce4075373",
-        "targetId": "shin_jangsik",
-        "targetName": "신장식",
-        "targetTitle": "조국혁신당 원내대변인",
-        "title": "신장식-김선민, 개혁 및 민생 8대 입법과제 연내처리 촉구 기자회견 - 뉴스핌",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE40VGU3RGlQRS1TZVdLTU10cUpiek5nQVZ4VWxkSjdiZFhIemhMcXhWZ1pXRUNDcHI1YnZGZTNmdnJLUTJHX2xFZThWeHVYTVdxU0FCZ3Nyek1MdWxR?oc=5\" target=\"_blank\">신장식-김선민, 개혁 및 민생 8대 입법과제 연내처리 촉구 기자회견</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스핌</font>",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE40VGU3RGlQRS1TZVdLTU10cUpiek5nQVZ4VWxkSjdiZFhIemhMcXhWZ1pXRUNDcHI1YnZGZTNmdnJLUTJHX2xFZThWeHVYTVdxU0FCZ3Nyek1MdWxR?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 03:30:00 GMT",
-        "source": "뉴스핌",
-        "ageHours": 4
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "868b01f8cd2a81395e2cb156685cc5921d26d0b56e204c033d8739b74bd32412",
@@ -2597,13 +2549,29 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "9e60c723fdb3a89d53670369e6fe8cfb6eb23dc83cb188bdadbf2a2846f4d26d",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈 \"허언증·인종혐오 장관, 한국에 어울리지 않아\" …한준호 직격 - 머니투데이",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5MTW9aUVlld0tyakptVVYtUFRQN2JieE5nT2FoVWVaZTZvUThpVDc0Y2JCa1RtMW9iSDh5RV9vSU1LVGNUQ3dLQjlkeGxZbUlVN0t2SDlORlA2ZTIya000NFcwdEhWcC1PdTYzcNIBckFVX3lxTFA0U0VPaEtpdXZ6bXV2NVBZZFU2UXJzQ0VFWTlqQURjbG5xVjUxNV9RRDd5Tl8weEhiLWtKaVZEdUlDMXBTRm1hTjdUWmk2REdyX1hrWnllbmlwY3V1TGVteHhabUxWT3FHQ1FKMkFWdm5HQQ?oc=5\" target=\"_blank\">한동훈 \"허언증·인종혐오 장관, 한국에 어울리지 않아\" …한준호 직격</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">머니투데이</font>",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MTW9aUVlld0tyakptVVYtUFRQN2JieE5nT2FoVWVaZTZvUThpVDc0Y2JCa1RtMW9iSDh5RV9vSU1LVGNUQ3dLQjlkeGxZbUlVN0t2SDlORlA2ZTIya000NFcwdEhWcC1PdTYzcNIBckFVX3lxTFA0U0VPaEtpdXZ6bXV2NVBZZFU2UXJzQ0VFWTlqQURjbG5xVjUxNV9RRDd5Tl8weEhiLWtKaVZEdUlDMXBTRm1hTjdUWmk2REdyX1hrWnllbmlwY3V1TGVteHhabUxWT3FHQ1FKMkFWdm5HQQ?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 07:56:44 GMT",
+        "source": "머니투데이",
+        "ageHours": 0.1
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "c273cb064a9430f22c4c4d1a259ed070ddef80a6e3231d9cb98e8fe54f256d95",
-    "title": "조국, 풍랑주의보에 7일 독도 방문 일정 연기 - 한국경제",
+    "postId": "b531d8e00dbfb2cdd8df17928954981b54642d3422cbf82a8a69dadce4075373",
+    "title": "신장식-김선민, 개혁 및 민생 8대 입법과제 연내처리 촉구 기자회견 - 뉴스핌",
     "bot": "jongsuk_pol_bot",
-    "runId": "47624869223",
-    "sentAt": "2026-12-06T07:51:17.909Z"
+    "runId": "47625673661",
+    "sentAt": "2026-12-06T08:01:16.272Z"
   }
 }
