@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-06T23:41:17.208Z",
+  "lastCheckedAt": "2026-12-06T23:51:13.907Z",
   "seenPostIds": {
-    "bf489b9e5f11de45eeabeecc9c4a41b64db44c9f24089ccce3946c19f1c2171c": {
-      "seenAt": "2026-12-04T03:41:15.570Z",
-      "title": "송영길 \"최민희의 강 건너야\"…정청래 \"무자격자, 입도 싸고 다언이 병\" - KBC광주방송",
-      "targetName": "정청래"
-    },
     "415a33496bdc3ed50d1253231cae0a0e7a31973fb0b6a11dbc9218398f6cd57c": {
       "seenAt": "2026-12-04T03:41:16.198Z",
       "title": "이재명 대통령 무역의 날 기념식 참석…수출 1조 달러 달성에 \"빛나는 성취\" - 연합뉴스",
@@ -2505,14 +2500,24 @@
       "seenAt": "2026-12-06T23:41:18.666Z",
       "title": "“만찬 하루 전 정청래 기자회견, 대통령 등 뒤서 총 쏜 격” - 주간경향",
       "targetName": "정청래"
+    },
+    "b33e0ff3ecb34b328206ac0fa36d44cd068ffcefa74f49cd8f01b376d70176e4": {
+      "seenAt": "2026-12-06T23:51:14.927Z",
+      "title": "한날 영주 간 장동혁·한동훈… \"배신 DNA\" \"합쳐야 이겨\" - 조선일보",
+      "targetName": "한동훈"
+    },
+    "82edf213fd9d7dfa402ad747bcf412868aab1a12d7acff8eaa0d41d38af8d92e": {
+      "seenAt": "2026-12-06T23:51:15.531Z",
+      "title": "Officials tap $300M TikTok settlement to pay for Trump’s arch - The Washington Post",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "dfd17b2e1ea2dd0f53a88e214e74bc678b1830bae5561df882c61d119e2b949e",
-    "title": "“만찬 하루 전 정청래 기자회견, 대통령 등 뒤서 총 쏜 격” - 주간경향",
+    "postId": "82edf213fd9d7dfa402ad747bcf412868aab1a12d7acff8eaa0d41d38af8d92e",
+    "title": "Officials tap $300M TikTok settlement to pay for Trump’s arch - The Washington Post",
     "bot": "jongsuk_pol_bot",
-    "runId": "47717661568",
-    "sentAt": "2026-12-06T23:41:18.028Z"
+    "runId": "47718638640",
+    "sentAt": "2026-12-06T23:51:15.232Z"
   }
 }

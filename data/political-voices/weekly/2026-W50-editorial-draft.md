@@ -482,3 +482,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한날 영주 간 장동혁·한동훈… "배신 DNA" "합쳐야 이겨" - 조선일보
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한날 영주 간 장동혁·한동훈… "배신 DNA" "합쳐야 이겨"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMihgFBVV95cUxPZ0YwQzJISUg2SVdjSlhSdDk4M2tKY0hwQi1EOFp6OUlLbE81cXBKWE1LUjRCdUxZMzQ3Ny02Rk5ReC1aT1BuVVNHUmVRR1BPa0tPZEZaRHEwMGJhazU4RUFLWVI2eU93LVBiZ0hXZXlqcUl2ZVZkSXcwQVQ5NVkyT3F0S0RQUQ?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Officials tap $300M TikTok settlement to pay for Trump’s arch - The Washington Post
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Officials tap $300M TikTok settlement to pay for Trump’s arch
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMipwFBVV95cUxPQjdnSHY3Qjl2dC1MdEo1RUhjSjJDSzN1eEd1TkQ1NGZVUE5QcjBlN1VFV0tuNkYzdlg0Q2xtM1lkS3pSRmdKOFRFcjY4LURMd2dkZnlWX0M0RjlDVWNjNXJmd0pGLUt6NnMxeUE1QlNMYTBPdlZOeFlVUkpNRFRHdlUwTjRwV0Y1MWZtQUpzSGlmQjdXeDFDUmNxZFd2Y0hQZDRHMDNwcw?oc=5)
+
+---
+
