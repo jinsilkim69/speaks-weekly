@@ -17603,3 +17603,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 칼 뺐다, '주가누르기 독소'도 잘라낸다 > 뉴스 - 지데일리
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 칼 뺐다, '주가누르기 독소'도 잘라낸다 > 뉴스
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE9vbzlxMzN5Z1J4UjVFNk9KNlRYM0dkTUZJdkZQVkxKdmJUanZhczBoVW83Y2ZSTkVGbGdlcndubHlxWjQ5TnlHWG4xZlQzX1JBdU1tUWxGRExoTnItd3NObnZGVGpBSmFhcDdMag?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 추미애 경기지사 아들 결혼…정청래·조국 등 범여권 참석 - 연합뉴스
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 추미애 경기지사 아들 결혼…정청래·조국 등 범여권 참석
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlVWdMR1IwRjl5akIyMC1KdDBLUXpNeWwybFFjWGxaTnZsYl9yRXVnSGJhcFNHQ3FxR0ZGbU9tanJXdXUwM2daS0dnbTZ6cHV1TzV1NmYxM044dnPSAWBBVV95cUxQdm9MdVFQOFNucDhXRzFlZk9VcUhlakZZc1dmcjNSWmdxR0RDM0Ytd2N5RmNmbnFwaGladkZUX1ppMTVXYjlFRU9saVQ5UkFWVVhIQ0kzT29lQXFWT3VIRE8?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 "허언증·인종혐오 장관, 한국에 어울리지 않아" …한준호 직격 - 머니투데이
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 "허언증·인종혐오 장관, 한국에 어울리지 않아" …한준호 직격
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE5MTW9aUVlld0tyakptVVYtUFRQN2JieE5nT2FoVWVaZTZvUThpVDc0Y2JCa1RtMW9iSDh5RV9vSU1LVGNUQ3dLQjlkeGxZbUlVN0t2SDlORlA2ZTIya000NFcwdEhWcC1PdTYzcNIBckFVX3lxTFA0U0VPaEtpdXZ6bXV2NVBZZFU2UXJzQ0VFWTlqQURjbG5xVjUxNV9RRDd5Tl8weEhiLWtKaVZEdUlDMXBTRm1hTjdUWmk2REdyX1hrWnllbmlwY3V1TGVteHhabUxWT3FHQ1FKMkFWdm5HQQ?oc=5)
+
+---
+
