@@ -17213,3 +17213,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** [막전막후] 이재명식 유체이탈(幽體離脫), 암호방송(暗號放送) - 펜앤마이크
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명식 유체이탈(幽體離脫), 암호방송(暗號放送)
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE9aVGlmU1ZwUi1pY3ZRRDZ5V3ZrWnUwQldRZ19PWUdPN0R4QUVXYVlVc05ldzNrTlJDYVplT0s5QmdVeW5oQWZVZlBtRllUdzJTdlpnd3NacWVYeDd5a1BSRUx0X2dvbW1YMjdz0gFvQVVfeXFMTnhLbWVuXzNJNDBJYVU2Q0FNaXZJbUw4bloxYUhKeVpnUlBna29MQTd6N180al9pMVBKUHdCandxNlFBWGZCbURLWllXbmQtTml1WVMydm0xLXNxMlBDWjU1akdBd2NlQ09tSkdab1lV?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래 '마이웨이' 선언에 與내분 격화…김민석 "원칙있게 정리"(종합) - 연합뉴스
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 '마이웨이' 선언에 與내분 격화…김민석 "원칙있게 정리"(종합)
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlWWp5dndQMzlsMEdCNk9PWjZhWVdUT2ZFbXlYbmhqSzZVa01JNzEzVnZzd2c3SmtqYTdBTFAzU1lmRkVCYkZOZ1NlRTFZeDhZZTduLVFoRHhVLTjSAWBBVV95cUxNWTVHNEVxb3pPc3lTZHVZRVlyZlBGb182LWhKdkc4N0VFcHVHU0FOSmt0WV94TTlEdjZoVGtMd05OWjN0Yms3RWFfOTRlZUFEZ0pvLXJuR0sxTHE2STgwcHA?oc=5)
+
+---
+
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** 신장식 "김민석, 우물쭈물 그만"…임시국회 첫날 曺 탄핵안 의결 제안 - 데일리안
+
+- **수집일**: 2026-12-06 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 신장식 "김민석, 우물쭈물 그만"…임시국회 첫날 曺 탄핵안 의결 제안
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiogJBVV95cUxNMHcwTTh3MzZpcmM3MTlFVjRrblJ2TUhreU9uRXBCaktRd2NSckdBRm9zNFYzQ2NoVlMyUlFqTnJjZG1Ub2VLX0V1QlMweEhJYWpmOU9SVkx6YzNTRnBIanlMSDJ2RWJHZ0VRT0V4dXRoNnAxdkZCUE56d2wxWV9HaXJNeFdtVjR2VEMxR2ZYNjBFaHBUb1ZVSFpkR1k5Q2VqZk9oSDJYbVV0eXZJRTFxdkdJX2tHeFNMNDVmcGM4b0xBUlNlOTRzdFZiaVRyN1RoaUFxbnota0daWmZZaGhmdlFGZ2xtU0lTbWY2RzFuM205QUJxWF9EcXZvWm1ZWDJtZzkzU0JDbW1KbFFzS2NmeUVuVUwzYWZrOTBCWEJZaHBCdw?oc=5)
+
+---
+
