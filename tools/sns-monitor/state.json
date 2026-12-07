@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T16:41:15.199Z",
+  "lastCheckedAt": "2026-12-07T16:51:16.416Z",
   "seenPostIds": {
-    "e25b3ff9e1508bd34942f1e067023d6c42c5fda0ce12ec5f01872fd8050b6559": {
-      "seenAt": "2026-12-05T00:41:16.432Z",
-      "title": "홍준표 '한동훈 갈아타기·망둥이' 저격에 윤상현 \"정치에도 품격 있다\" - 조세일보",
-      "targetName": "한동훈"
-    },
-    "455af7f7bed5200ef7c45baf19e5e6cab0214fc82b577eb2255c1306ffbf4c77": {
-      "seenAt": "2026-12-05T01:21:17.875Z",
-      "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan - CNBC",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "90defbe204215e6ddb324cb9ca378cb22ceb54a8464bad8c47e7c23481426202": {
       "seenAt": "2026-12-05T01:41:15.034Z",
       "title": "‘천막 단식’ 이기인…정점식, 한동훈, 민주도 천막 찾았다, 왜 - 중앙일보",
@@ -2510,65 +2500,46 @@
       "seenAt": "2026-12-07T16:41:17.572Z",
       "title": "Tillis on Trump ‘It’s a Wonderful Life’ AI video: ‘Administration doesn’t get it’ - The Hill",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "b5e5d2918c0617655b4c904d63e23d7527b463e0f3b54e82704ecd5fb64c434d": {
+      "seenAt": "2026-12-07T16:51:17.503Z",
+      "title": "GALLERY: Trump shares new renderings for Lincoln Memorial promenade as latest D.C. project - WSYX",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "7ec1d0d5d69fc0e9375560c8d93ad1e211679793f0440f3f29547e4d731e5912": {
+      "seenAt": "2026-12-07T16:51:18.235Z",
+      "title": "GALLERY: Trump shares new renderings for Lincoln Memorial promenade as latest D.C. project - KOKH",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "3650a5c96feb9a52896f77af94dcedde73fbcea0aff38bce72da8127b08f2c37": {
+      "seenAt": "2026-12-07T16:51:18.557Z",
+      "title": "[미디어 비평] 한동훈 SNS 받아쓰는 언론이 키우는 ‘과잉 대표’의 덫 - 파이낸스투데이",
+      "targetName": "한동훈"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "b5e5d2918c0617655b4c904d63e23d7527b463e0f3b54e82704ecd5fb64c434d",
+        "id": "3f3b8d015aee4d683d5d5d303e55d701409d95bff0f7cbb8224a3793ba525177",
         "targetId": "donald_trump",
         "targetName": "도널드 트럼프 (Donald Trump)",
         "targetTitle": "미국 대통령",
-        "title": "GALLERY: Trump shares new renderings for Lincoln Memorial promenade as latest D.C. project - WSYX",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMi_gJBVV95cUxQc3pRYkJRQlhuUTdjeFpxNEhfS0lXRnVCbHN6bkNUQnpuR0EwREpIS2U5dUROS085Y3h0WncxV1ByaUwzZEl3YTJrZkgxUlIwLUNCMkNNVFV1YWtuVlhXSFlpcHVtTzdsYUtib1c2WW8tUGFGSHplOFJFbGhvY1VpTmRPM0dieXpTUllMenZqQ2NPTTRhRnQ3QmoxbU1QYUZzcTNfUzZEeHZ2SlJuQUVZLWVaQzJhUXE4enFPLU1nR0V5eFJQZmx3ek9hOUcyaTdBeTNtNFdsd1J2WkFmcEtERmh0eEVGV0hxWFV1N3dwSnA1RnFGcF83YnBaSEs3QXB2MDdRS0REd1QwZTdjd3V2bDJrMEhFOUxPRkdFYjZ0dk5VOEtYMkxqVy10OFVrdjZtcWRETG5tOFZLX3J1cE5QYnBjUVZZaVFWYUwwQmhSc3VhSGRPbGlPaE9NcGNNT2VXZ29QamFYbVZLcHFPajl2LW1qUjMzYzJrcTc0V2xB?oc=5\" target=\"_blank\">GALLERY: Trump shares new renderings for Lincoln Memorial promenade as latest D.C. project</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSYX</font>",
-        "link": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQc3pRYkJRQlhuUTdjeFpxNEhfS0lXRnVCbHN6bkNUQnpuR0EwREpIS2U5dUROS085Y3h0WncxV1ByaUwzZEl3YTJrZkgxUlIwLUNCMkNNVFV1YWtuVlhXSFlpcHVtTzdsYUtib1c2WW8tUGFGSHplOFJFbGhvY1VpTmRPM0dieXpTUllMenZqQ2NPTTRhRnQ3QmoxbU1QYUZzcTNfUzZEeHZ2SlJuQUVZLWVaQzJhUXE4enFPLU1nR0V5eFJQZmx3ek9hOUcyaTdBeTNtNFdsd1J2WkFmcEtERmh0eEVGV0hxWFV1N3dwSnA1RnFGcF83YnBaSEs3QXB2MDdRS0REd1QwZTdjd3V2bDJrMEhFOUxPRkdFYjZ0dk5VOEtYMkxqVy10OFVrdjZtcWRETG5tOFZLX3J1cE5QYnBjUVZZaVFWYUwwQmhSc3VhSGRPbGlPaE9NcGNNT2VXZ29QamFYbVZLcHFPajl2LW1qUjMzYzJrcTc0V2xB?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 15:54:24 GMT",
-        "source": "WSYX",
-        "ageHours": 0.8
+        "title": "Trump Shares AI Renderings Of Proposed Promenade Near Lincoln Memorial (Photos) - Forbes",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxOMXc5OTQyaC1KWmJNdkZFbWN0ZFpvYlJHS3E1cEcyRjBUZDVNNkl5Wk1VQlFPWG13a0ZVUUZ2MHN1NFo3dDBtUEMwSkcyTE9PMmY3TDhjWG5KZTIyMnFINmNpOEdWR241X3cyTGRodjlJVlZ4VXRPWDVxVU9kNmYwOEh5T2U5UnA4Sm9ZRGxybnkxSmlMZU15R1pBSjR5VUNTSjE5dlNxQ1l5YmxaTktWNktrTTZkcU1oYjQ0bWhtU0M0NVgzS2Q4dnlvNA?oc=5\" target=\"_blank\">Trump Shares AI Renderings Of Proposed Promenade Near Lincoln Memorial (Photos)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Forbes</font>",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMXc5OTQyaC1KWmJNdkZFbWN0ZFpvYlJHS3E1cEcyRjBUZDVNNkl5Wk1VQlFPWG13a0ZVUUZ2MHN1NFo3dDBtUEMwSkcyTE9PMmY3TDhjWG5KZTIyMnFINmNpOEdWR241X3cyTGRodjlJVlZ4VXRPWDVxVU9kNmYwOEh5T2U5UnA4Sm9ZRGxybnkxSmlMZU15R1pBSjR5VUNTSjE5dlNxQ1l5YmxaTktWNktrTTZkcU1oYjQ0bWhtU0M0NVgzS2Q4dnlvNA?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 14:05:33 GMT",
+        "source": "Forbes",
+        "ageHours": 2.8
       },
       "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "7ec1d0d5d69fc0e9375560c8d93ad1e211679793f0440f3f29547e4d731e5912",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "GALLERY: Trump shares new renderings for Lincoln Memorial promenade as latest D.C. project - KOKH",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMi8wJBVV95cUxQMlpqbU56VTlOQ2x2Szc2dVluOGcxUkRuNVlIU0hnWjRZT0o1dVN5WE96Z3h6b3RZWEc5aGxiUW1EMG5qVHpEMzZidzA3Z1JEWV9GZFJZYk1yYk1aY2hCaUM2bHVYc1BUSlhtZ0lSY0RIX3JIcENEMWo4UGR0dm1IZ0k4YXBXVHNhUWRFOFB1aml3UlRBWmhnRHV6M2h3Z1VWSldBMFFKXzhzVmVTOTZIanZ4dGs1STBPNXd2Slp5ZWZCWnd6d011Y1BoeE85OGdDUWVzdXZ6aGFzczJSMGswRnJNLU9ObXFSOWdpRlhQX09kZ1Z3SFlTZ3J4OWtwcXRvWmQ5Q0E2TV9VRmwtMHBPMEdtMWgydlpZdWpJakZtXzZtTDlFbUtoZHhQMVpBMGpLV2ZwMk9pVWRtR2dHREJ6RGVJV1J2SmFuX2VVLWkyMVFERzRJdlVmVmtFZXhqLVBVeHBqU2c1OUJSNkFjcFA1enJpdw?oc=5\" target=\"_blank\">GALLERY: Trump shares new renderings for Lincoln Memorial promenade as latest D.C. project</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KOKH</font>",
-        "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQMlpqbU56VTlOQ2x2Szc2dVluOGcxUkRuNVlIU0hnWjRZT0o1dVN5WE96Z3h6b3RZWEc5aGxiUW1EMG5qVHpEMzZidzA3Z1JEWV9GZFJZYk1yYk1aY2hCaUM2bHVYc1BUSlhtZ0lSY0RIX3JIcENEMWo4UGR0dm1IZ0k4YXBXVHNhUWRFOFB1aml3UlRBWmhnRHV6M2h3Z1VWSldBMFFKXzhzVmVTOTZIanZ4dGs1STBPNXd2Slp5ZWZCWnd6d011Y1BoeE85OGdDUWVzdXZ6aGFzczJSMGswRnJNLU9ObXFSOWdpRlhQX09kZ1Z3SFlTZ3J4OWtwcXRvWmQ5Q0E2TV9VRmwtMHBPMEdtMWgydlpZdWpJakZtXzZtTDlFbUtoZHhQMVpBMGpLV2ZwMk9pVWRtR2dHREJ6RGVJV1J2SmFuX2VVLWkyMVFERzRJdlVmVmtFZXhqLVBVeHBqU2c1OUJSNkFjcFA1enJpdw?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 15:51:34 GMT",
-        "source": "KOKH",
-        "ageHours": 0.8
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "3650a5c96feb9a52896f77af94dcedde73fbcea0aff38bce72da8127b08f2c37",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "[미디어 비평] 한동훈 SNS 받아쓰는 언론이 키우는 ‘과잉 대표’의 덫 - 파이낸스투데이",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JTTdaVEVYWVFpYkZ4a0ViOE5hdTl6YmNmTl85NG9xLTJVdGVhcjVhcWRVUW5aX25yUlF6QUV5WE1ValIwRGxWaFg4QTJLV0lCc3F1WHRNN21mLXM3NjVaTENsNW1SUVU?oc=5\" target=\"_blank\">[미디어 비평] 한동훈 SNS 받아쓰는 언론이 키우는 ‘과잉 대표’의 덫</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">파이낸스투데이</font>",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JTTdaVEVYWVFpYkZ4a0ViOE5hdTl6YmNmTl85NG9xLTJVdGVhcjVhcWRVUW5aX25yUlF6QUV5WE1ValIwRGxWaFg4QTJLV0lCc3F1WHRNN21mLXM3NjVaTENsNW1SUVU?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 13:59:00 GMT",
-        "source": "파이낸스투데이",
-        "ageHours": 2.7
-      },
-      "delivered": [
-        "8fdc3f4b1dbf2dc5122f780054dd64fe1a8a0fcaad00c76ceb9e5b758b49ecc3"
-      ],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "e5e0e1f126e9e25bfa15161399e5bce0c1236e688ef0694983a4c91da9ffaa87",
-    "title": "Tillis on Trump ‘It’s a Wonderful Life’ AI video: ‘Administration doesn’t get it’ - The Hill",
+    "postId": "3650a5c96feb9a52896f77af94dcedde73fbcea0aff38bce72da8127b08f2c37",
+    "title": "[미디어 비평] 한동훈 SNS 받아쓰는 언론이 키우는 ‘과잉 대표’의 덫 - 파이낸스투데이",
     "bot": "jongsuk_pol_bot",
-    "runId": "47869467825",
-    "sentAt": "2026-12-07T16:41:17.248Z"
+    "runId": "47871497275",
+    "sentAt": "2026-12-07T16:51:18.552Z"
   }
 }

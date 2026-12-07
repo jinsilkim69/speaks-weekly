@@ -2419,3 +2419,42 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** GALLERY: Trump shares new renderings for Lincoln Memorial promenade as latest D.C. project - WSYX
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] GALLERY: Trump shares new renderings for Lincoln Memorial promenade as latest D.C. project
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMi_gJBVV95cUxQc3pRYkJRQlhuUTdjeFpxNEhfS0lXRnVCbHN6bkNUQnpuR0EwREpIS2U5dUROS085Y3h0WncxV1ByaUwzZEl3YTJrZkgxUlIwLUNCMkNNVFV1YWtuVlhXSFlpcHVtTzdsYUtib1c2WW8tUGFGSHplOFJFbGhvY1VpTmRPM0dieXpTUllMenZqQ2NPTTRhRnQ3QmoxbU1QYUZzcTNfUzZEeHZ2SlJuQUVZLWVaQzJhUXE4enFPLU1nR0V5eFJQZmx3ek9hOUcyaTdBeTNtNFdsd1J2WkFmcEtERmh0eEVGV0hxWFV1N3dwSnA1RnFGcF83YnBaSEs3QXB2MDdRS0REd1QwZTdjd3V2bDJrMEhFOUxPRkdFYjZ0dk5VOEtYMkxqVy10OFVrdjZtcWRETG5tOFZLX3J1cE5QYnBjUVZZaVFWYUwwQmhSc3VhSGRPbGlPaE9NcGNNT2VXZ29QamFYbVZLcHFPajl2LW1qUjMzYzJrcTc0V2xB?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** GALLERY: Trump shares new renderings for Lincoln Memorial promenade as latest D.C. project - KOKH
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] GALLERY: Trump shares new renderings for Lincoln Memorial promenade as latest D.C. project
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMi8wJBVV95cUxQMlpqbU56VTlOQ2x2Szc2dVluOGcxUkRuNVlIU0hnWjRZT0o1dVN5WE96Z3h6b3RZWEc5aGxiUW1EMG5qVHpEMzZidzA3Z1JEWV9GZFJZYk1yYk1aY2hCaUM2bHVYc1BUSlhtZ0lSY0RIX3JIcENEMWo4UGR0dm1IZ0k4YXBXVHNhUWRFOFB1aml3UlRBWmhnRHV6M2h3Z1VWSldBMFFKXzhzVmVTOTZIanZ4dGs1STBPNXd2Slp5ZWZCWnd6d011Y1BoeE85OGdDUWVzdXZ6aGFzczJSMGswRnJNLU9ObXFSOWdpRlhQX09kZ1Z3SFlTZ3J4OWtwcXRvWmQ5Q0E2TV9VRmwtMHBPMEdtMWgydlpZdWpJakZtXzZtTDlFbUtoZHhQMVpBMGpLV2ZwMk9pVWRtR2dHREJ6RGVJV1J2SmFuX2VVLWkyMVFERzRJdlVmVmtFZXhqLVBVeHBqU2c1OUJSNkFjcFA1enJpdw?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** [미디어 비평] 한동훈 SNS 받아쓰는 언론이 키우는 ‘과잉 대표’의 덫 - 파이낸스투데이
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 SNS 받아쓰는 언론이 키우는 ‘과잉 대표’의 덫
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JTTdaVEVYWVFpYkZ4a0ViOE5hdTl6YmNmTl85NG9xLTJVdGVhcjVhcWRVUW5aX25yUlF6QUV5WE1ValIwRGxWaFg4QTJLV0lCc3F1WHRNN21mLXM3NjVaTENsNW1SUVU?oc=5)
+
+---
+
