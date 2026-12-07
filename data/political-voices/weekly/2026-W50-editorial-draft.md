@@ -1431,3 +1431,29 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령, 인천서 국가관광전략회의 주재…업계 건의사항 청취 - 연합뉴스
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령, 인천서 국가관광전략회의 주재…업계 건의사항 청취
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTE5QQ1d5T2Zfa2RlSnY4SURPY3pXQzgwUVhVbjJkVzkyQ0czTjBORjRIZU4xaW0xZFlFdnQ0UGdRT0RrS0VaZ1hmTmlhZldnODFZeWhDYi1Zcll0dUhIRWpYRzZ0YWYyX21XUzFpUmRlYmc5djRvaHZOTA?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 장동혁·한동훈, 같은 날 경북 영주서 보수 세 대결…'대여 투쟁·단합' 한목소리 속 신경전 펼쳐 - 이로운넷
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 장동혁·한동훈, 같은 날 경북 영주서 보수 세 대결…'대여 투쟁·단합' 한목소리 속 신경전 펼쳐
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hdTlXcl81OEoyd2xhM0U2WVdnTWh5UUtOUTluYmpqRC1fTHJrOWFUbDNEcXU5YUI3T3liRGpDMHhIWUZPM29HTGxkV2F5cUE0ZnRZMk5IdmpUWVltdnYtZTI4bXBrUQ?oc=5)
+
+---
+
