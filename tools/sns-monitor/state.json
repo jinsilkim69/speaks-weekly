@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-07T11:11:14.752Z",
+  "lastCheckedAt": "2026-12-07T11:21:15.035Z",
   "seenPostIds": {
     "8487b9315caf0dee40cb58bf18e5cee7c7e0f5d1d1ab4cbee2b0b2c91bc40638": {
       "seenAt": "2026-12-04T16:31:23.736Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-07T11:01:26.267Z",
       "title": "한동훈 “한준호, 거짓말로 정직한 사람들의 자리 빼앗아” - 이데일리",
       "targetName": "한동훈"
+    },
+    "f7c3565afeb9ec75d13a3c22a6680807af33bb8a6858a3967d731a3366a089f5": {
+      "seenAt": "2026-12-07T11:21:16.192Z",
+      "title": "김민석 “분열적 언어·태도 금물”… 친청계 “결자해지 해야” - 세계일보",
+      "targetName": "김민석"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "a18168f0d1ec18de2332a9e2ba034b7b7489b5386b82ce17b15d841eeb187123",
-    "title": "한동훈 “한준호, 거짓말로 정직한 사람들의 자리 빼앗아” - 이데일리",
+    "postId": "f7c3565afeb9ec75d13a3c22a6680807af33bb8a6858a3967d731a3366a089f5",
+    "title": "김민석 “분열적 언어·태도 금물”… 친청계 “결자해지 해야” - 세계일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47805815971",
-    "sentAt": "2026-12-07T11:01:25.477Z"
+    "runId": "47809200319",
+    "sentAt": "2026-12-07T11:21:15.592Z"
   }
 }
