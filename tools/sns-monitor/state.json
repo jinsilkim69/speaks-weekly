@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T08:31:14.226Z",
+  "lastCheckedAt": "2026-12-07T08:41:17.384Z",
   "seenPostIds": {
-    "58c483d3fa6b1ff3bcfe2a3111838946f21f31dce9e7fae4e6c319186abc4713": {
-      "seenAt": "2026-12-04T12:31:18.334Z",
-      "title": "李대통령 \"尹계엄 확신…김민석 '미친' 예측, 국민에 대비 효과\" - 연합뉴스",
-      "targetName": "김민석"
-    },
     "be4b954b171ae333b0d145c5dec89e029c2ab4c76bafd72ad0ddea37fd2a5a3c": {
       "seenAt": "2026-12-04T12:31:19.028Z",
       "title": "Trump posts surreal AI version of himself starring in It’s a Wonderful Life – and Ronald Reagan’s there too - The Independent",
@@ -2505,14 +2500,29 @@
       "seenAt": "2026-12-07T08:31:15.303Z",
       "title": "[쏙쏙뉴스] 정청래 \"할 말 하겠다\"… '김민석의 민주당' 저격? - OhmyNews",
       "targetName": "정청래"
+    },
+    "0529c81e65d6ae53ef2bc84d4875f75e8cf06a949bd6228aebfc27340d442364": {
+      "seenAt": "2026-12-07T08:41:18.670Z",
+      "title": "[쏙쏙뉴스] 정청래 \"할 말 하겠다\"… '김민석의 민주당' 저격? - OhmyNews",
+      "targetName": "김민석"
+    },
+    "feeafde23d12bc29d4b648545e6d4ab0a7acda7335fb4c98a3fb911fe4e3cb78": {
+      "seenAt": "2026-12-07T08:41:19.368Z",
+      "title": "김민석, 정청래 회견 두고 “특별한 거 없었다…‘잘 해보자’는 뜻 아닌가?” - KBS 뉴스",
+      "targetName": "김민석"
+    },
+    "75f2c80ce81edbc8b936b0aa15690d7507b83330970e5bf8f0b0e8d5ef6e81b3": {
+      "seenAt": "2026-12-07T08:41:20.080Z",
+      "title": "이 대통령, 靑 관저 첫 출근…김민석·정청래 만찬 - 연합뉴스TV",
+      "targetName": "김민석"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "82f9e794de6e3ace0e5fe86d1c23fa0e44ffd21892a2dc97d2f6fa85b2a985f6",
-    "title": "[쏙쏙뉴스] 정청래 \"할 말 하겠다\"… '김민석의 민주당' 저격? - OhmyNews",
+    "postId": "75f2c80ce81edbc8b936b0aa15690d7507b83330970e5bf8f0b0e8d5ef6e81b3",
+    "title": "이 대통령, 靑 관저 첫 출근…김민석·정청래 만찬 - 연합뉴스TV",
     "bot": "jongsuk_pol_bot",
-    "runId": "47781073811",
-    "sentAt": "2026-12-07T08:31:14.811Z"
+    "runId": "47782624152",
+    "sentAt": "2026-12-07T08:41:19.730Z"
   }
 }

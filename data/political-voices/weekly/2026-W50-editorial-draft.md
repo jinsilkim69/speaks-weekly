@@ -1782,3 +1782,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** [쏙쏙뉴스] 정청래 "할 말 하겠다"… '김민석의 민주당' 저격? - OhmyNews
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 "할 말 하겠다"… '김민석의 민주당' 저격?
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTE5uUHMzczhqNkJ1anB4cFlZc0tEUUxBUlNxMjFqVDFlRjdXUTVNb3BzT2R0WGlmV1BYdUU1dG4wSW1TZmw3R0VmQXRaT3pGQWJaZEdNUER3Mm4wcXI0T2pWNVVDZDZSOUtmV0JNc0xJcThUMFo5YkNPMA?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석, 정청래 회견 두고 “특별한 거 없었다…‘잘 해보자’는 뜻 아닌가?” - KBS 뉴스
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석, 정청래 회견 두고 “특별한 거 없었다…‘잘 해보자’는 뜻 아닌가?”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2RlA0Y3ltVDNLdjlIaWdWOFIta0VUcFhpcEx3WGZFcGhXSmx0Wl9ISmt5eHNhMTFGcTV1MEw1dzVVYlBlXzRFMWhaTDVDS3A2UEJPdVdadTVQQW8?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 이 대통령, 靑 관저 첫 출근…김민석·정청래 만찬 - 연합뉴스TV
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이 대통령, 靑 관저 첫 출근…김민석·정청래 만찬
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Qam9BU1dpc1d6WFJzZW5ZQkZiQjlWc0s0N0JhNzR0RmRhQU1LZnVQaXdVUXZRSjlYU29QYzJyM0oxX3JHdWF2MmVXVklnMm9MUTNRRENnaUh1ZnFScVBabmR2MXNPVGc?oc=5)
+
+---
+
