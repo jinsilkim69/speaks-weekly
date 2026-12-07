@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T11:51:14.782Z",
+  "lastCheckedAt": "2026-12-07T11:59:50.421Z",
   "seenPostIds": {
-    "056e7ba2ad9ee19d06de1c81bf6ab8ac7aef61e59a67eb4a2f32d39afd7d46d9": {
-      "seenAt": "2026-12-04T17:11:17.917Z",
-      "title": "[KBS 열린토론] “한동훈, 이준석, 조국…누가 먼저 돌아갈까?” - KBS 뉴스",
-      "targetName": "한동훈"
-    },
     "fb58dd598dcc14ecb80685dd64ebb78fa835c662bb29866bf4e0ce84ac14770b": {
       "seenAt": "2026-12-04T17:31:19.902Z",
       "title": "조국 지지 이호철 징계 안 한 與…\"전략공천이 진영 분열 야기\" 수긍 - 뉴스1",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-07T11:51:15.831Z",
       "title": "부산 북갑 한동훈 \"합쳐야 이긴다\"…장동혁 측 '배신 DNA'에 당내서도 반발 - 프레시안",
       "targetName": "한동훈"
+    },
+    "76d5297edfd6175b6bf00f3978b2ec6f18a0fbd57b323ba9a11b3eb920717be5": {
+      "seenAt": "2026-12-07T11:59:51.889Z",
+      "title": "한동훈 \"한준호 같은 사람이 사회에 많습니까…왜 사회의 잘못인가\" - 주간조선",
+      "targetName": "한동훈"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "33333a23a4d35d1bf53c4d5d2b711ce8abe1871ed1142715469807ecec92fc6c",
-    "title": "부산 북갑 한동훈 \"합쳐야 이긴다\"…장동혁 측 '배신 DNA'에 당내서도 반발 - 프레시안",
+    "postId": "76d5297edfd6175b6bf00f3978b2ec6f18a0fbd57b323ba9a11b3eb920717be5",
+    "title": "한동훈 \"한준호 같은 사람이 사회에 많습니까…왜 사회의 잘못인가\" - 주간조선",
     "bot": "jongsuk_pol_bot",
-    "runId": "47814132530",
-    "sentAt": "2026-12-07T11:51:15.345Z"
+    "runId": "47815481343",
+    "sentAt": "2026-12-07T11:59:51.320Z"
   }
 }
