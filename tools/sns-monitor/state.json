@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-07T06:54:00.917Z",
+  "lastCheckedAt": "2026-12-07T07:01:18.216Z",
   "seenPostIds": {
     "b9705428ab355313b8dff8e44ce8528cdc788eda379ea32f732abd5349ce32ae": {
       "seenAt": "2026-12-04T10:21:15.168Z",
@@ -2500,14 +2500,46 @@
       "seenAt": "2026-12-07T06:41:14.983Z",
       "title": "한동훈 \"한준호, 장관·의원직 모두 사퇴하라\"…김민석 대표에도 직격탄 - 경북도민일보",
       "targetName": "김민석"
+    },
+    "dedc8c5c807ac77cafe83500e3d648eafbb3bf58e0ae9d5d0aa8d2b97c6b3754": {
+      "seenAt": "2026-12-07T07:01:19.439Z",
+      "title": "한동훈, 한준호 ‘학벌사회’ 언급에 “허언증은 사회의 잘못 아니라 개인 잘못” - 주간경향",
+      "targetName": "한동훈"
+    },
+    "892af1855fd77b330cda68762bcc47b90751c85f11609cef1a03851238f8c945": {
+      "seenAt": "2026-12-07T07:01:20.275Z",
+      "title": "한동훈 \"한준호, 장관·의원직 모두 사퇴하라\"…김민석 대표에도 직격탄 - 경북도민일보",
+      "targetName": "한동훈"
+    },
+    "a77c15ace551a8128000f4f2f82dc41e9f8e86bbaf39bb2e795082a5a05c9e5b": {
+      "seenAt": "2026-12-07T07:01:21.014Z",
+      "title": "‘학벌사회’ 언급 한준호에 한동훈 “사회 잘못 아닌 당신 잘못” - 시사저널",
+      "targetName": "한동훈"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "5b67afa599e90a29a7c4b552dba708266dd76447970d177ba2e07d989695a12f",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "‘Didn’t like Aaron’ – NFL fans left split after Donald Trump shouts out Steelers QB Mason Rudolph - Yahoo",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFBrcWtmWUFpb0dOUVhOTVExNm9RazZzS0xES0lycGZnbGxnU2JjVm9EMmJaNkN6SmtjR1pTSWd3Zks2Z2hha3lIeUNoYnUybFJJc3JjenNjUlA4dUFzZkszRjhTV1FXdzY2cVQwT1pXTF9jU21EWlZ0Nw?oc=5\" target=\"_blank\">‘Didn’t like Aaron’ – NFL fans left split after Donald Trump shouts out Steelers QB Mason Rudolph</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo</font>",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBrcWtmWUFpb0dOUVhOTVExNm9RazZzS0xES0lycGZnbGxnU2JjVm9EMmJaNkN6SmtjR1pTSWd3Zks2Z2hha3lIeUNoYnUybFJJc3JjenNjUlA4dUFzZkszRjhTV1FXdzY2cVQwT1pXTF9jU21EWlZ0Nw?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 06:40:00 GMT",
+        "source": "Yahoo",
+        "ageHours": 0.4
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "ff0917fc67b3892ce18af098e7d0e25ab15a38d40e120cbe8e1b9c8354a092ef",
-    "title": "한동훈 \"한준호, 장관·의원직 모두 사퇴하라\"…김민석 대표에도 직격탄 - 경북도민일보",
+    "postId": "a77c15ace551a8128000f4f2f82dc41e9f8e86bbaf39bb2e795082a5a05c9e5b",
+    "title": "‘학벌사회’ 언급 한준호에 한동훈 “사회 잘못 아닌 당신 잘못” - 시사저널",
     "bot": "jongsuk_pol_bot",
-    "runId": "47765704742",
-    "sentAt": "2026-12-07T06:41:14.658Z"
+    "runId": "47768406888",
+    "sentAt": "2026-12-07T07:01:20.613Z"
   }
 }
