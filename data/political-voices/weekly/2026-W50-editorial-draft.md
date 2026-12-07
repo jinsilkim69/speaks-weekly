@@ -1899,3 +1899,16 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 박정현 "정청래, 근거 없는 내부 흔들기 중단해야… 깊은 우려와 유감" - 대전일보
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 박정현 "정청래, 근거 없는 내부 흔들기 중단해야… 깊은 우려와 유감"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTFBNRHdlb1I4UE8zVTdUellVbm0wZ0xuVTVBem1LTTc0LVpNNTBzZnNJN1E3TU9zcTBFdlNxdWRVNUtRbzYxTFFrbWVjNkZhMWkxcGw4SWZzV0hicmg5cHBUSlEyOVdoNEJ2WjdBYV9wUQ?oc=5)
+
+---
+
