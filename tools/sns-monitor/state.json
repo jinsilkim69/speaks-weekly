@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T10:41:14.802Z",
+  "lastCheckedAt": "2026-12-07T10:51:22.030Z",
   "seenPostIds": {
-    "2b56ba506bd796c00fb2891f54a245e4bf91f708d94c8ce050795d80a483876d": {
-      "seenAt": "2026-12-04T15:41:17.560Z",
-      "title": "No, Donald Trump did not post about Warren Buffett death, post is fake - Yahoo",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "fdc5606d6a0448c0d2fb8bc0da0ee24b86b64e8faf84bff1b89a1d193d7e84f9": {
-      "seenAt": "2026-12-04T15:41:18.252Z",
-      "title": "Trump East Potomac golf course plan advances despite opposition - The Hill",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "d28bbbaad53af19bc09b3fd9bd6031b1fe7382542180515c50ff38dea188a0c3": {
-      "seenAt": "2026-12-04T15:51:15.636Z",
-      "title": "장동혁 \"당원게시판 셧다운, 한동훈 비서실이 지시 확인\" - 조선일보",
-      "targetName": "한동훈"
-    },
     "e836303f9c1853573927efc9f7c12e223f391fca7f271f77c27b7acf50536374": {
       "seenAt": "2026-12-04T16:21:17.368Z",
       "title": "이 대통령, 7일 만찬 중재 나서지만...정청래, 여전한 앙금 - YTN",
@@ -2515,14 +2500,19 @@
       "seenAt": "2026-12-07T10:41:17.158Z",
       "title": "송영길 의원, 전북 특별강연서 ‘전북 대전환 5대 비전’ 제시 - 전북도민일보",
       "targetName": "송영길"
+    },
+    "55dbb5c8ade0fe6f27b730cbe0dfb9f2ac90718f622596c3478cd9bfe07fe4c0": {
+      "seenAt": "2026-12-07T10:51:23.731Z",
+      "title": "한동훈 \"한준호, 거짓말로 정직한 사람들 자리 빼앗아\" - 뉴스1",
+      "targetName": "한동훈"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "368e56b41f8c5be1b6696900774c12f46ff227371edfbae7eea74e60fc750ba4",
-    "title": "송영길 의원, 전북 특별강연서 ‘전북 대전환 5대 비전’ 제시 - 전북도민일보",
+    "postId": "55dbb5c8ade0fe6f27b730cbe0dfb9f2ac90718f622596c3478cd9bfe07fe4c0",
+    "title": "한동훈 \"한준호, 거짓말로 정직한 사람들 자리 빼앗아\" - 뉴스1",
     "bot": "jongsuk_pol_bot",
-    "runId": "47802561542",
-    "sentAt": "2026-12-07T10:41:16.841Z"
+    "runId": "47804199924",
+    "sentAt": "2026-12-07T10:51:23.059Z"
   }
 }
