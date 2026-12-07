@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T06:11:15.879Z",
+  "lastCheckedAt": "2026-12-07T06:21:17.560Z",
   "seenPostIds": {
-    "671e335d4200e1cdd67012820dee8ba3042ce0c2ffd474499834c1ffedf9c71d": {
-      "seenAt": "2026-12-04T09:41:23.939Z",
-      "title": "李 “김민석의 ‘미친’ 예측과 경고, 계엄 대비 효과 분명했다” - 아시아투데이",
-      "targetName": "김민석"
-    },
-    "9b92db6f4aa355e5adb493b8b373075b3348205d022d91605dada59978f54ef9": {
-      "seenAt": "2026-12-04T09:41:24.553Z",
-      "title": "Trump Questions Becoming President in AI Video: ‘Maybe I Made a Mistake’ - Newsweek",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "0ead09e7d2d0f1a0fced49ffa54dd28bc9e96e4b63299987dd20ba7cc779ecd6": {
       "seenAt": "2026-12-04T10:01:18.056Z",
       "title": "윤상현 “홍준표 선배, 품격 보여달라”…洪 ‘한동훈 갈아타기’ 반박 - 헤럴드경제",
@@ -2510,14 +2500,19 @@
       "seenAt": "2026-12-07T06:11:18.047Z",
       "title": "장동혁·한동훈, 같은 날 경북 영주서 보수 세 대결…'대여 투쟁·단합' 한목소리 속 신경전 펼쳐 - 이로운넷",
       "targetName": "한동훈"
+    },
+    "c5f552fb31ca8278e7795a47f5a89acc455ed0e2b1d61ef078ae98167fd5a23a": {
+      "seenAt": "2026-12-07T06:21:19.099Z",
+      "title": "이재명 대통령, 청와대 관저서 첫 출근…김혜경 여사 배웅 예정 - 콜뉴스24",
+      "targetName": "이재명"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "a8b49ca5be0137e90999e0f269b4fce4ff004d25ce8700d5815bf5fbf6fb151d",
-    "title": "장동혁·한동훈, 같은 날 경북 영주서 보수 세 대결…'대여 투쟁·단합' 한목소리 속 신경전 펼쳐 - 이로운넷",
+    "postId": "c5f552fb31ca8278e7795a47f5a89acc455ed0e2b1d61ef078ae98167fd5a23a",
+    "title": "이재명 대통령, 청와대 관저서 첫 출근…김혜경 여사 배웅 예정 - 콜뉴스24",
     "bot": "jongsuk_pol_bot",
-    "runId": "47761781132",
-    "sentAt": "2026-12-07T06:11:17.670Z"
+    "runId": "47763048197",
+    "sentAt": "2026-12-07T06:21:18.425Z"
   }
 }
