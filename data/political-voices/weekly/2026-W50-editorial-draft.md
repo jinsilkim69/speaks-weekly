@@ -1847,3 +1847,29 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 “단결” 다음날 ‘민티’에선 정청래 직격 - 미디어오늘
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 “단결” 다음날 ‘민티’에선 정청래 직격
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMicEFVX3lxTFBoemh3SU9WOWFndmRuYnByVEpOQ1BJckVMdktrRUozQlNmS3ZwNURKeFNYRXpKcXdETVJWaUpzbW1zRXFLVlBvTzFmQm1LUG5LV0FUbkt1T0dDRVFDUzZsb296SGFwcU9EdVQwTDJaX1M?oc=5)
+
+---
+
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 이준석, 한준호 `양치기 소년` 저격글 되돌려주며 `진실된 이력 몇 개나 되나, 사퇴하라` - 매일신문
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이준석, 한준호 `양치기 소년` 저격글 되돌려주며 `진실된 이력 몇 개나 되나, 사퇴하라`
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGYW43M0RpUW1lUmx3UE5CVW9KeGhWM1NwRTU1YS1uZlktay1uU0VRaHNGRWtsQXdHOG91MHdRR3VNWEtmaDE1MTd1WkMyYkdWVEstQTZ2aF9GdGVURDkwdXNR?oc=5)
+
+---
+
