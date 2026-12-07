@@ -2965,3 +2965,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석, ‘반분신’ 공개 사과…정청래 지목 부인 - OBC 뉴스
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석, ‘반분신’ 공개 사과…정청래 지목 부인
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE1uQ3JPYzMxWTJCRF9lN2Fjbm9JNmVueExiVDcyTmR3TGhXMmFrWl8wNk9mYWhtelctRlY4ZElFZFdJYXpWZDlIeVhueE43ekRpZDhhY1ZGNU43N3BTSXJ0U2lsLUozcXpBS3c?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래, 김민석 투샷에 "하도 찍자 해서 찍었는데 유출…유감" - JTBC
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 김민석 투샷에 "하도 찍자 해서 찍었는데 유출…유감"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCaWdnTGJBa2h0M1cwbGhPamtDYnBvbUJLTXQ1RlBYMWVLRDdPekViQ2JnV0VnbHBzWlV4VmFlcFc4Q0VGV0gzZjB4WG1sR3FBNnZTQQ?oc=5)
+
+---
+
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 이준석 "비전문가 인사검증이 尹정권 몰락의 시작…李, 검증담당자 문책해야" - 뉴스1
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이준석 "비전문가 인사검증이 尹정권 몰락의 시작…李, 검증담당자 문책해야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xdmZuek9qbjRCT09uXzBRUWQ0UWp6TjZhUEpyVzZFU0ZVZ0ZUTE50OXhYREJpeWpfbjJsQkZFMm84UWpRZTFhRWF6bGhGODVMY3hRRXpUMEJ2Zw?oc=5)
+
+---
+

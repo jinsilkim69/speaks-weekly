@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T23:21:15.902Z",
+  "lastCheckedAt": "2026-12-07T23:31:16.123Z",
   "seenPostIds": {
-    "367c2cf823bfc0a31a3292a9103253c174ea992817881e73ceeccaa6edd8e5a8": {
-      "seenAt": "2026-12-05T07:51:25.137Z",
-      "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan - CNBC",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "cda8c710289780297d58676218d8891bf3105aad877d3d527f13dfe2bc7551f6": {
-      "seenAt": "2026-12-05T08:01:15.086Z",
-      "title": "'한동훈 제명 징계' 효력정지 가처분 심문, 오는 23일 열린다 - 머니투데이",
-      "targetName": "한동훈"
-    },
-    "0a0ee0918232ac68cd226d2b0e192b38bf46559a192164f104c75c43bd833f0f": {
-      "seenAt": "2026-12-05T08:01:15.766Z",
-      "title": "[뉴스 즉설]가처분에 다 걸은 한동훈과 장동혁, 관망파 70명 '이기는 게 우리 편' - 대전일보",
-      "targetName": "한동훈"
-    },
     "bdf9fb36140452c84e16c242e17ea298cc11e09005aa3b3be7fdcb41285f6dd8": {
       "seenAt": "2026-12-05T08:01:16.428Z",
       "title": "“보수의 심장을 잡아라” 장동혁·한동훈, TK 목장의 결투 [오늘의 여의도] - 이데일리",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-07T23:21:18.861Z",
       "title": "[속보] `하도 찍자 해서 찍었는데`…정청래, 김민석과 `활짝` 웃는 사진 유출 `유감` - 부산일보",
       "targetName": "김민석"
+    },
+    "60e2fc5dd8a50b747501b099a9c311a58fc14af757fabc45960dfd157791bb09": {
+      "seenAt": "2026-12-07T23:31:17.447Z",
+      "title": "김민석, ‘반분신’ 공개 사과…정청래 지목 부인 - OBC 뉴스",
+      "targetName": "김민석"
+    },
+    "0683877972d5d084c8f5faae1856c9a6b31cbd7794501808bbf8f04232e8e3c6": {
+      "seenAt": "2026-12-07T23:31:18.184Z",
+      "title": "정청래, 김민석 투샷에 \"하도 찍자 해서 찍었는데 유출…유감\" - JTBC",
+      "targetName": "정청래"
+    },
+    "74297d2f78bcbe70f86dbb95dd48a63c3574c221d3cdab21efbdb588a704b990": {
+      "seenAt": "2026-12-07T23:31:18.881Z",
+      "title": "이준석 \"비전문가 인사검증이 尹정권 몰락의 시작…李, 검증담당자 문책해야\" - 뉴스1",
+      "targetName": "이준석"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "60e2fc5dd8a50b747501b099a9c311a58fc14af757fabc45960dfd157791bb09",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "김민석, ‘반분신’ 공개 사과…정청래 지목 부인 - OBC 뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1uQ3JPYzMxWTJCRF9lN2Fjbm9JNmVueExiVDcyTmR3TGhXMmFrWl8wNk9mYWhtelctRlY4ZElFZFdJYXpWZDlIeVhueE43ekRpZDhhY1ZGNU43N3BTSXJ0U2lsLUozcXpBS3c?oc=5\" target=\"_blank\">김민석, ‘반분신’ 공개 사과…정청래 지목 부인</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OBC 뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uQ3JPYzMxWTJCRF9lN2Fjbm9JNmVueExiVDcyTmR3TGhXMmFrWl8wNk9mYWhtelctRlY4ZElFZFdJYXpWZDlIeVhueE43ekRpZDhhY1ZGNU43N3BTSXJ0U2lsLUozcXpBS3c?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 22:58:27 GMT",
-        "source": "OBC 뉴스",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "0683877972d5d084c8f5faae1856c9a6b31cbd7794501808bbf8f04232e8e3c6",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "정청래, 김민석 투샷에 \"하도 찍자 해서 찍었는데 유출…유감\" - JTBC",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCaWdnTGJBa2h0M1cwbGhPamtDYnBvbUJLTXQ1RlBYMWVLRDdPekViQ2JnV0VnbHBzWlV4VmFlcFc4Q0VGV0gzZjB4WG1sR3FBNnZTQQ?oc=5\" target=\"_blank\">정청래, 김민석 투샷에 \"하도 찍자 해서 찍었는데 유출…유감\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">JTBC</font>",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCaWdnTGJBa2h0M1cwbGhPamtDYnBvbUJLTXQ1RlBYMWVLRDdPekViQ2JnV0VnbHBzWlV4VmFlcFc4Q0VGV0gzZjB4WG1sR3FBNnZTQQ?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 23:00:00 GMT",
-        "source": "JTBC",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "74297d2f78bcbe70f86dbb95dd48a63c3574c221d3cdab21efbdb588a704b990",
-        "targetId": "lee_junseok",
-        "targetName": "이준석",
-        "targetTitle": "개혁신당 의원",
-        "title": "이준석 \"비전문가 인사검증이 尹정권 몰락의 시작…李, 검증담당자 문책해야\" - 뉴스1",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xdmZuek9qbjRCT09uXzBRUWQ0UWp6TjZhUEpyVzZFU0ZVZ0ZUTE50OXhYREJpeWpfbjJsQkZFMm84UWpRZTFhRWF6bGhGODVMY3hRRXpUMEJ2Zw?oc=5\" target=\"_blank\">이준석 \"비전문가 인사검증이 尹정권 몰락의 시작…李, 검증담당자 문책해야\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스1</font>",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xdmZuek9qbjRCT09uXzBRUWQ0UWp6TjZhUEpyVzZFU0ZVZ0ZUTE50OXhYREJpeWpfbjJsQkZFMm84UWpRZTFhRWF6bGhGODVMY3hRRXpUMEJ2Zw?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 22:47:16 GMT",
-        "source": "뉴스1",
-        "ageHours": 0.4
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "f00781f4e532f5b2ca34b8c096615365ce18a8c13cebe89eeb49737b8c4ae2c0",
@@ -2597,13 +2549,61 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "4af97c024f0a02c43e680a41e28530a4304b06cb1ccfcba61721389a33b0a6cd",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "정청래 \"만찬서 할 말 다해, 사진 유출 유감\"…김민석 \"화합\"과 온도차 - 머니투데이",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBSd3JvaFVIRDJmTzBwR09rNkxyT2pqRy1EcnlUSHNLY05YSG9wYXNJTkVVUG9LM280NjdJcXRuYnRhbGZCSWVaMmhqVXI4YjJLeDkwNHJRcndQQzNSN0ZzTEdEUVRIWTRfQmpGa9IBckFVX3lxTFBVRmdXRFhZZUJmX3dZVXIySTNHU01RSkpYc2x3bGJ1YWo3ZDhpZWNYc1dyVFptb2JQVGMxSVdkMDNzSVF3UjlYTFRGZURTbjBfZGNyZFYxWDFNblZfb1I5NC1zNjhtcVB2MHhPeVNYaHRlQQ?oc=5\" target=\"_blank\">정청래 \"만찬서 할 말 다해, 사진 유출 유감\"…김민석 \"화합\"과 온도차</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">머니투데이</font>",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSd3JvaFVIRDJmTzBwR09rNkxyT2pqRy1EcnlUSHNLY05YSG9wYXNJTkVVUG9LM280NjdJcXRuYnRhbGZCSWVaMmhqVXI4YjJLeDkwNHJRcndQQzNSN0ZzTEdEUVRIWTRfQmpGa9IBckFVX3lxTFBVRmdXRFhZZUJmX3dZVXIySTNHU01RSkpYc2x3bGJ1YWo3ZDhpZWNYc1dyVFptb2JQVGMxSVdkMDNzSVF3UjlYTFRGZURTbjBfZGNyZFYxWDFNblZfb1I5NC1zNjhtcVB2MHhPeVNYaHRlQQ?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 23:24:37 GMT",
+        "source": "머니투데이",
+        "ageHours": 0.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "6af752b00f6bbe93bcf306f013c023c921ecf688a6563ecfcb68b5be30963bf1",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "정청래 “만찬서 할 말 다 했다”…김민석과 웃는 사진엔 “유출 유감” - 중앙일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lbExyMHR3YVpUd2wtRnJYMzRyNTFEaEZ3YWEtc2V2ZXpNZlRhNVJHelRsOWQzb3NFS0ZyTWduNEtUaEg2emxZTUVQeEx2cU43ZUVTdmFB?oc=5\" target=\"_blank\">정청래 “만찬서 할 말 다 했다”…김민석과 웃는 사진엔 “유출 유감”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중앙일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lbExyMHR3YVpUd2wtRnJYMzRyNTFEaEZ3YWEtc2V2ZXpNZlRhNVJHelRsOWQzb3NFS0ZyTWduNEtUaEg2emxZTUVQeEx2cU43ZUVTdmFB?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 23:26:03 GMT",
+        "source": "중앙일보",
+        "ageHours": 0.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "a7e22aced391601705ab300b92d026e2f9bb58e31537186de2f0a31d11c589ba",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "정청래 \"만찬서 할 말 다해, 사진 유출 유감\"…김민석 \"화합\"과 온도차 - 머니투데이",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBSd3JvaFVIRDJmTzBwR09rNkxyT2pqRy1EcnlUSHNLY05YSG9wYXNJTkVVUG9LM280NjdJcXRuYnRhbGZCSWVaMmhqVXI4YjJLeDkwNHJRcndQQzNSN0ZzTEdEUVRIWTRfQmpGa9IBckFVX3lxTFBVRmdXRFhZZUJmX3dZVXIySTNHU01RSkpYc2x3bGJ1YWo3ZDhpZWNYc1dyVFptb2JQVGMxSVdkMDNzSVF3UjlYTFRGZURTbjBfZGNyZFYxWDFNblZfb1I5NC1zNjhtcVB2MHhPeVNYaHRlQQ?oc=5\" target=\"_blank\">정청래 \"만찬서 할 말 다해, 사진 유출 유감\"…김민석 \"화합\"과 온도차</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">머니투데이</font>",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSd3JvaFVIRDJmTzBwR09rNkxyT2pqRy1EcnlUSHNLY05YSG9wYXNJTkVVUG9LM280NjdJcXRuYnRhbGZCSWVaMmhqVXI4YjJLeDkwNHJRcndQQzNSN0ZzTEdEUVRIWTRfQmpGa9IBckFVX3lxTFBVRmdXRFhZZUJmX3dZVXIySTNHU01RSkpYc2x3bGJ1YWo3ZDhpZWNYc1dyVFptb2JQVGMxSVdkMDNzSVF3UjlYTFRGZURTbjBfZGNyZFYxWDFNblZfb1I5NC1zNjhtcVB2MHhPeVNYaHRlQQ?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 23:24:37 GMT",
+        "source": "머니투데이",
+        "ageHours": 0.1
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "9226a4732450400d694b6b466f36a1fcde7196c8a7d95760391d55366e9e0bde",
-    "title": "[속보] `하도 찍자 해서 찍었는데`…정청래, 김민석과 `활짝` 웃는 사진 유출 `유감` - 부산일보",
+    "postId": "74297d2f78bcbe70f86dbb95dd48a63c3574c221d3cdab21efbdb588a704b990",
+    "title": "이준석 \"비전문가 인사검증이 尹정권 몰락의 시작…李, 검증담당자 문책해야\" - 뉴스1",
     "bot": "jongsuk_pol_bot",
-    "runId": "47943476302",
-    "sentAt": "2026-12-07T23:21:18.493Z"
+    "runId": "47945102736",
+    "sentAt": "2026-12-07T23:31:18.519Z"
   }
 }
