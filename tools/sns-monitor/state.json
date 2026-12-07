@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T12:11:17.672Z",
+  "lastCheckedAt": "2026-12-07T12:21:21.436Z",
   "seenPostIds": {
-    "45ced22bfdaf195fa5595bf3916e5731e2fa0fae3399cb7e46590c17bd7671f8": {
-      "seenAt": "2026-12-04T17:41:25.231Z",
-      "title": "이 대통령, 7일 만찬 중재 나서지만...정청래, 여전한 앙금 - YTN",
-      "targetName": "정청래"
-    },
-    "83754301dfe62c2cf0dcb90d5eee398a26d7e31d85ba72570c21f53d95e9a7c3": {
-      "seenAt": "2026-12-04T17:51:17.180Z",
-      "title": "이 대통령, 7일 만찬 중재 나서지만...정청래, 여전한 앙금 - YTN",
-      "targetName": "정청래"
-    },
     "d2e732a4cb848c26d8ea244d06bc2675dcfe2e4da01d1cb2c46e35fb6142b5cd": {
       "seenAt": "2026-12-04T19:31:14.495Z",
       "title": "Trump Celebrates John Bolton’s Prison Sentence Over Classified Docs - The New Republic",
@@ -2510,14 +2500,19 @@
       "seenAt": "2026-12-07T12:11:19.898Z",
       "title": "박지원 \"정청래, 만찬 앞두고 대통령 등 등뒤에 총 쏜 격\" - JTBC",
       "targetName": "정청래"
+    },
+    "538f4aa4f327badd0326be7b70af988a5255869dc12159f746b7cfd5226b6d9a": {
+      "seenAt": "2026-12-07T12:21:22.967Z",
+      "title": "Trump shares new Kennedy Center rendering after judge clears way for closure - WSYX",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "81d8e29789a1aa42e68e554c0f30adf23442de525dc442bf0786106d82ab8fc8",
-    "title": "박지원 \"정청래, 만찬 앞두고 대통령 등 등뒤에 총 쏜 격\" - JTBC",
+    "postId": "538f4aa4f327badd0326be7b70af988a5255869dc12159f746b7cfd5226b6d9a",
+    "title": "Trump shares new Kennedy Center rendering after judge clears way for closure - WSYX",
     "bot": "jongsuk_pol_bot",
-    "runId": "47817413150",
-    "sentAt": "2026-12-07T12:11:19.523Z"
+    "runId": "47819149299",
+    "sentAt": "2026-12-07T12:21:22.247Z"
   }
 }

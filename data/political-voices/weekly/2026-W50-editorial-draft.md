@@ -2107,3 +2107,16 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump shares new Kennedy Center rendering after judge clears way for closure - WSYX
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump shares new Kennedy Center rendering after judge clears way for closure
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMijgJBVV95cUxPdHY0Wm1iU1NfdE9Kb1BJN0ZYSzZia3dfVTdhTmxybk9VWUk0VWx0Y29YelR4VGhTZUp5Tkt2NE12LWN2Rkd3OXVpanFEcUhqbXg3MjM5VkdPWEJNUTEtUUY2TUg3TDQ2dlYtNkFybzZhU0NBYy12bkI0bzk3b2FkSXI0ZW1pbjNXSnduTHBPNkJxZnUzVUZGNVBMamhnaDVjY0JxNGNUSEpyTU5tdjBtOWRmdVV4U2dlajM3M0ZTRGk2N3ZyMnpNZEw1MHFtQWNNNzNvcmdDT2hLVktvUTB1clA3Y1dYVURLTUswbU9ab0VOb2JHN2FfcG1zdi02WGdpa09lRy03STRwdklibXc?oc=5)
+
+---
+
