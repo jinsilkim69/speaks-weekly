@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T11:21:15.035Z",
+  "lastCheckedAt": "2026-12-07T11:31:14.763Z",
   "seenPostIds": {
-    "8487b9315caf0dee40cb58bf18e5cee7c7e0f5d1d1ab4cbee2b0b2c91bc40638": {
-      "seenAt": "2026-12-04T16:31:23.736Z",
-      "title": "“최민희 강 건너야” 송영길에 정청래 “거 참 말 많으시다” - 문화일보",
-      "targetName": "송영길"
-    },
     "582ce87c0828adc91237212330c385afd584a31365df07ac8529bfdb22b87023": {
       "seenAt": "2026-12-04T16:41:22.750Z",
       "title": "“최민희 강 건너야” 송영길에 정청래 “거 참 말 많으시다” - 문화일보",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-07T11:21:16.192Z",
       "title": "김민석 “분열적 언어·태도 금물”… 친청계 “결자해지 해야” - 세계일보",
       "targetName": "김민석"
+    },
+    "fef5353dcbbdf1dd0ba70f6a3cf650c8eba9ea43c7b8cae562701cdc7f58c096": {
+      "seenAt": "2026-12-07T11:31:15.864Z",
+      "title": "김민석 “분열적 언어·태도 금물”… 친청계 “결자해지 해야” - 세계일보",
+      "targetName": "김민석"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "f7c3565afeb9ec75d13a3c22a6680807af33bb8a6858a3967d731a3366a089f5",
+    "postId": "fef5353dcbbdf1dd0ba70f6a3cf650c8eba9ea43c7b8cae562701cdc7f58c096",
     "title": "김민석 “분열적 언어·태도 금물”… 친청계 “결자해지 해야” - 세계일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47809200319",
-    "sentAt": "2026-12-07T11:21:15.592Z"
+    "runId": "47810865468",
+    "sentAt": "2026-12-07T11:31:15.335Z"
   }
 }

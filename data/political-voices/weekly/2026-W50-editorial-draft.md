@@ -2029,3 +2029,16 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 “분열적 언어·태도 금물”… 친청계 “결자해지 해야” - 세계일보
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 “분열적 언어·태도 금물”… 친청계 “결자해지 해야”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUEFVX3lxTE94cUtrb0o4QnphQUpyNmZ5TVZTX0k2cURuMUI4T3JzQThMWnNHTXhMQjY2RXg0Y0hnWDlCM25jdi1QNGwwS0V5VFZVRXBJbW1D0gFUQVVfeXFMTlBITkVDd2FCNDg0QVMzU1QtRGdRNnpyMDgyNm1UQ1pWOEgzb1h1d1NxanJoM2d1Z2xTNkFYOVBrbHVCOHZWbHRIc09MQWtUdlh6ZGQ5?oc=5)
+
+---
+
