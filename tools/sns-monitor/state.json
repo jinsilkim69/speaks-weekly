@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-07T00:01:17.774Z",
+  "lastCheckedAt": "2026-12-07T00:11:17.498Z",
   "seenPostIds": {
     "cdc1bde5cbc4f6bf6d465e4927981033ff955e33e86c55a1971ea1ac48cff503": {
       "seenAt": "2026-12-04T04:01:18.163Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-06T23:51:15.531Z",
       "title": "Officials tap $300M TikTok settlement to pay for Trump’s arch - The Washington Post",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "68252cfe83e64b55627eb931f19ed6f20218fc1d7aeacf318da202f729ac473d": {
+      "seenAt": "2026-12-07T00:11:19.251Z",
+      "title": "신장식 “법관들 자중하라”…민주당엔 “10일 조희대 탄핵 의결” - 한국신용신문",
+      "targetName": "신장식"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "82edf213fd9d7dfa402ad747bcf412868aab1a12d7acff8eaa0d41d38af8d92e",
-    "title": "Officials tap $300M TikTok settlement to pay for Trump’s arch - The Washington Post",
+    "postId": "68252cfe83e64b55627eb931f19ed6f20218fc1d7aeacf318da202f729ac473d",
+    "title": "신장식 “법관들 자중하라”…민주당엔 “10일 조희대 탄핵 의결” - 한국신용신문",
     "bot": "jongsuk_pol_bot",
-    "runId": "47718638640",
-    "sentAt": "2026-12-06T23:51:15.232Z"
+    "runId": "47720675981",
+    "sentAt": "2026-12-07T00:11:18.551Z"
   }
 }
