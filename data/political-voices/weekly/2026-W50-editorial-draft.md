@@ -2393,3 +2393,29 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 이 대통령 “당내 갈등 해소”…정청래 신천지 사과 요구에 김민석 수용 - 한겨레
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이 대통령 “당내 갈등 해소”…정청래 신천지 사과 요구에 김민석 수용
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidEFVX3lxTE05Mm1TZnEyQlJFelI2RVNGbzFaZk5qS0tBSUI0OWdHOVZVTXdiVTc1M1o0b1lDQXhIZzgzOHJ6Uk5KbmR5eS1iUmc1Z0lreVh5T1U3U0pqNldtakJuSElGVFRHNnp6ZHE0NGY1ZUl0RnVDbmZG?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Tillis on Trump ‘It’s a Wonderful Life’ AI video: ‘Administration doesn’t get it’ - The Hill
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Tillis on Trump ‘It’s a Wonderful Life’ AI video: ‘Administration doesn’t get it’
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMioAFBVV95cUxQazFDOW1aeTIwc0xYdFQ4OXBnM1ZVOWRGaUVPNi1FcEtWaFRPa0VpdWZXTmpyZXk2Sldpa0VmeGNvLXBOdm93QlFrLVpBdnRERXJhejRaZ2JSbEtzUlE4NTFoeVhtaTBYV1JuZVZMLVFJanREZ2VMRkIwRUE3aDdsdmxSUVVRcUhXbG4zeGtTZG9QRWFTdFBLSVdkSEZCanRn0gGmAUFVX3lxTE5xY042ZFBvSldNbDBBRmhTWFloeTB4RU1mczBKaDg5MWZZSlFXT2hXbTlmLWVBMFlURUVzOXRSZExVSmtnTkZhZThZVkVmbGpxSkpDa1BzbWZWY0Z0bUF0ckhFRHRvMTk1emEtZk1faGxNNWdiVFV5ZFZSY3VwVWU1VGg4bGszRXRvc1VNTUNRb2lIM3FrQnltenFMTGtVRzZCcWdETHc?oc=5)
+
+---
+
