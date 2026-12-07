@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-07T18:31:15.413Z",
+  "lastCheckedAt": "2026-12-07T18:41:19.592Z",
   "seenPostIds": {
     "d6ef1c7392d9bc357497224736623c4f29d9f8bb3b4ec46938f3162f6cdc5eb6": {
       "seenAt": "2026-12-05T04:01:16.517Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-07T18:11:19.972Z",
       "title": "김민석 “정청래와 협력할 마음 나눠…’반명·신천지’ 관련 오해 사과“ - 연합뉴스TV",
       "targetName": "정청래"
+    },
+    "5b65b5488684eba1281866c188ddc325aa4e4618f95e590f833862dc2c0971b8": {
+      "seenAt": "2026-12-07T18:41:21.013Z",
+      "title": "Fact-checking Trump's claims that there 'is no real inflation' - PBS",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "85c7682ce8a6e53ea1a4ed4026bcd7772600d26caa9b38694407309bb6ba18fc",
-    "title": "김민석 “정청래와 협력할 마음 나눠…’반명·신천지’ 관련 오해 사과“ - 연합뉴스TV",
+    "postId": "5b65b5488684eba1281866c188ddc325aa4e4618f95e590f833862dc2c0971b8",
+    "title": "Fact-checking Trump's claims that there 'is no real inflation' - PBS",
     "bot": "jongsuk_pol_bot",
-    "runId": "47887581684",
-    "sentAt": "2026-12-07T18:11:19.340Z"
+    "runId": "47893518982",
+    "sentAt": "2026-12-07T18:41:20.306Z"
   }
 }
