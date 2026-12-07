@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T00:21:16.898Z",
+  "lastCheckedAt": "2026-12-07T00:31:23.428Z",
   "seenPostIds": {
-    "432d8099a5eb854fcb7ce7d7006130f6befe68b5a624ca976410c7eff5b4d74f": {
-      "seenAt": "2026-12-04T04:01:18.964Z",
-      "title": "[속보] ‘차기 대권’ 한동훈 10%·오세훈 8%·조국 6%…김민석·장동혁 각각 4% - www.dt.co.kr",
-      "targetName": "조국"
-    },
-    "28fba4bc5024f9cbb570e37f0ff05afbf8608b06d4e9dfaf984a87f321da3385": {
-      "seenAt": "2026-12-04T04:21:20.207Z",
-      "title": "[속보] '싱가포르에 더러운 인종들 모여'…한준호 15년 전 발언에 이준석 '행안부 장관 후보자 사퇴하라' - 매일신문",
-      "targetName": "이준석"
-    },
-    "90e7b37c803d5c466146d44a255720caf92807fc4991c81e46b485d3d5b3a0c0": {
-      "seenAt": "2026-12-04T04:31:18.244Z",
-      "title": "조국혁신당 전북도당 “경북대 추가 선정 확정 보도 사실과 달라” - 투데이안",
-      "targetName": "조국"
-    },
     "9afc9f3364bc3eb50a0a84631c5b0ffb2e0371acaf5bcb73c5cecc464abffbed": {
       "seenAt": "2026-12-04T04:41:21.224Z",
       "title": "Trump reacts as Jensen Huang faces bipartisan grilling on Capitol Hill - CBS News",
@@ -2515,31 +2500,19 @@
       "seenAt": "2026-12-07T00:21:19.340Z",
       "title": "조국 \"정년연장법 뒷걸음, 정치 무책임…세대연대형 정년연장 추진하자\" - 뉴시스",
       "targetName": "조국"
+    },
+    "e4d5175fa4e5dc064962953b66c58faa9e39a96e6965a427b27698f090f9aa53": {
+      "seenAt": "2026-12-07T00:31:24.690Z",
+      "title": "추미애 아들 어제 결혼...李대통령 화환, 정청래·조국 참석 - YTN",
+      "targetName": "조국"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "e4d5175fa4e5dc064962953b66c58faa9e39a96e6965a427b27698f090f9aa53",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "추미애 아들 어제 결혼...李대통령 화환, 정청래·조국 참석 - YTN",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HR1l0OXB1R1RGZk5aSDR2bDdtS2IyZThlWXJ5RVJGNnVNMVR0RXVKS1dxUnU5b25kSjVzRkR5S1M1cGNrWjIyenFDUzVOam9RZXl3UTRfQlpFSEdzOWc?oc=5\" target=\"_blank\">추미애 아들 어제 결혼...李대통령 화환, 정청래·조국 참석</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">YTN</font>",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HR1l0OXB1R1RGZk5aSDR2bDdtS2IyZThlWXJ5RVJGNnVNMVR0RXVKS1dxUnU5b25kSjVzRkR5S1M1cGNrWjIyenFDUzVOam9RZXl3UTRfQlpFSEdzOWc?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 23:27:00 GMT",
-        "source": "YTN",
-        "ageHours": 0.9
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "c2a16329cd1e8651621679b2312e9fdda30f6c9eec1abecc6e5b73f0c5297ff4",
-    "title": "조국 \"정년연장법 뒷걸음, 정치 무책임…세대연대형 정년연장 추진하자\" - 뉴시스",
+    "postId": "e4d5175fa4e5dc064962953b66c58faa9e39a96e6965a427b27698f090f9aa53",
+    "title": "추미애 아들 어제 결혼...李대통령 화환, 정청래·조국 참석 - YTN",
     "bot": "jongsuk_pol_bot",
-    "runId": "47721798080",
-    "sentAt": "2026-12-07T00:21:19.024Z"
+    "runId": "47722917473",
+    "sentAt": "2026-12-07T00:31:24.203Z"
   }
 }
