@@ -1028,3 +1028,29 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래 ˝민주당 무능·무책임˝ 김민석에 '반기'...李대통령 靑 만찬서 중재 나서나:서울의 소리 - 서울의 소리
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 ˝민주당 무능·무책임˝ 김민석에 '반기'...李대통령 靑 만찬서 중재 나서나:서울의 소리
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBjTUVSTFFad1REdTNQeWIxVlJ4ZXNqOXhIZ2tkTUw4eDdGV0tiU3hDYTZDbEp6SXpPVEZKZTVxUWRLZnh0NVFkZWptZ0RRNHhDbmxXWUdkN0PSAVhBVV95cUxQY01FUkxRWndURHUzUHliMVZSeGVzajl4SGdrZE1MOHg3RldLYlN4Q2E2Q2xKekl6T1RGSmU1cVFkS2Z4dDVRZGVqbWdEUTR4Q25sV1lHZDdD?oc=5)
+
+---
+
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** [포토] 신장식 “민주당, 대법원장 탄핵소추안 10일 본회의서 처리하자” - 일요시사
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 신장식 “민주당, 대법원장 탄핵소추안 10일 본회의서 처리하자”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4MjdKMkVJbndGSVlWRklYQ1lyWGwyQ1NHX3dNa0p4ZkpJc1dUYnJTTC1ZX1luT2VBZDlZR3dKT1VBbUE0MEliTllkdjMzVjQ2YTAxb0ZLT2oxYnRmVk9DV0NVRzA?oc=5)
+
+---
+
