@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T15:51:17.941Z",
+  "lastCheckedAt": "2026-12-07T16:01:22.043Z",
   "seenPostIds": {
-    "3a3e0f863517eb61fb1073a8ac1b6737c3189d3dcbaebe6b4ba30b3f1aa2d840": {
-      "seenAt": "2026-12-04T23:41:22.747Z",
-      "title": "Trump Media transfers $25 million to cover Blockchain.com margin call, source says - Reuters",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "2311c0fe8b798a54aae2ee717f116fc4ad2b2181cee8b4e23cc28166fe96e492": {
       "seenAt": "2026-12-05T00:01:17.588Z",
       "title": "송영길 \"정청래 깃발? 뭔지 모르겠지만 잘 되길 바라\" - 뉴스1",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-07T15:51:19.791Z",
       "title": "민주당 김민석·한병도, “내란청산·민생관철”…최고위 충돌 격화 - 브레이크뉴스",
       "targetName": "김민석"
+    },
+    "f6b4abfb9b235264d09870d4c2ba64042675eee0e5414730d177fe8aaaebe939": {
+      "seenAt": "2026-12-07T16:01:23.484Z",
+      "title": "President Donald Trump Praises Mason Rudolph - Yahoo Sports",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "64deea3f65bb4fe2fc25c9e4a8042422f31cda8b806023e30bb170c8ec834a06",
-    "title": "민주당 김민석·한병도, “내란청산·민생관철”…최고위 충돌 격화 - 브레이크뉴스",
+    "postId": "f6b4abfb9b235264d09870d4c2ba64042675eee0e5414730d177fe8aaaebe939",
+    "title": "President Donald Trump Praises Mason Rudolph - Yahoo Sports",
     "bot": "jongsuk_pol_bot",
-    "runId": "47859092178",
-    "sentAt": "2026-12-07T15:51:19.081Z"
+    "runId": "47861126878",
+    "sentAt": "2026-12-07T16:01:22.777Z"
   }
 }
