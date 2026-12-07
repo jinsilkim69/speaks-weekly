@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T21:31:16.492Z",
+  "lastCheckedAt": "2026-12-07T21:41:17.227Z",
   "seenPostIds": {
-    "babce56d7d8b392aa956fc0631b7210df494ea54b8fcbe4b72c20d2f472b8651": {
-      "seenAt": "2026-12-05T05:31:18.453Z",
-      "title": "[뉴스 즉설]가처분에 다 걸은 한동훈과 장동혁, 관망파 70명 '이기는 게 우리 편' - 대전일보",
-      "targetName": "한동훈"
-    },
-    "e119ee77c26b3b7c25ff48ac8c1fc513e19cc495a68ab7cdaa067a9de8394b97": {
-      "seenAt": "2026-12-05T05:31:19.111Z",
-      "title": "Trump names Mike Waltz as next White House press secretary - KATU",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "e364764e69d80031ba48c93b2572dee5537b2193548eea9488b0c279bdf46c1c": {
       "seenAt": "2026-12-05T05:41:15.934Z",
       "title": "Donald Trump Names Mike Waltz As Next White House Press Secretary - Deadline",
@@ -2510,14 +2500,38 @@
       "seenAt": "2026-12-07T21:31:18.294Z",
       "title": "Trump touts renderings of Lincoln Memorial promenade as next DC project - WJCL",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "9065d4424338bde900773dea24f78741bc92b6f33bd6afa283cf757791afed64": {
+      "seenAt": "2026-12-07T21:41:19.269Z",
+      "title": "`김민석과 활~짝` 사진 공개되자 정청래 뿔났다 `하도 찍자 해서 못 뿌리쳤는데` - 매일신문",
+      "targetName": "정청래"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "8e0f4de19210e8390279f729ddfb324a0ee011977d33c03e2e434a745bc72777",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "`김민석과 활~짝` 사진 공개되자 정청래 뿔났다 `하도 찍자 해서 못 뿌리쳤는데` - 매일신문",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxSEROT3BqQm0wNHJNSmoyN3JoOUNZUWhkRlQtVkxJRW5vZTZpczNhUFNRY1dGOGloNEg0eHhzcUxXcmRVV2pTaFp0MndXS3VxdVhnYzVFbjZPRXhMaHE0RWVn?oc=5\" target=\"_blank\">`김민석과 활~짝` 사진 공개되자 정청래 뿔났다 `하도 찍자 해서 못 뿌리쳤는데`</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxSEROT3BqQm0wNHJNSmoyN3JoOUNZUWhkRlQtVkxJRW5vZTZpczNhUFNRY1dGOGloNEg0eHhzcUxXcmRVV2pTaFp0MndXS3VxdVhnYzVFbjZPRXhMaHE0RWVn?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 21:37:21 GMT",
+        "source": "매일신문",
+        "ageHours": 0.1
+      },
+      "delivered": [
+        "8fdc3f4b1dbf2dc5122f780054dd64fe1a8a0fcaad00c76ceb9e5b758b49ecc3"
+      ],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "b819e708099f0369be5d04cd440de8019bad11ba292f7f434852638ef39e7b37",
-    "title": "Trump touts renderings of Lincoln Memorial promenade as next DC project - WJCL",
+    "postId": "9065d4424338bde900773dea24f78741bc92b6f33bd6afa283cf757791afed64",
+    "title": "`김민석과 활~짝` 사진 공개되자 정청래 뿔났다 `하도 찍자 해서 못 뿌리쳤는데` - 매일신문",
     "bot": "jongsuk_pol_bot",
-    "runId": "47923766741",
-    "sentAt": "2026-12-07T21:31:17.974Z"
+    "runId": "47925641201",
+    "sentAt": "2026-12-07T21:41:18.933Z"
   }
 }
