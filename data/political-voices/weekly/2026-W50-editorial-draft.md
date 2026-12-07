@@ -1392,3 +1392,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 "한준호는 버티고 김민석은 '삶 과정 평가'?…이건 코미디" - 뉴스1
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 "한준호는 버티고 김민석은 '삶 과정 평가'?…이건 코미디"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNQ0Q4MzAteVRhdFFIY3YyelhmMTBZNGZLZkEzLVluVEdUZlhfTWI3a2dKdnZETDFXM21id19USmN3ZG1oejI5T2g4MFJZd1FCQjRZVURka3BoUQ?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 "조희대 탄핵 흔들림 없이 전진"…사법부 맹비난 - 데일리메이커
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "조희대 탄핵 흔들림 없이 전진"…사법부 맹비난
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sdVRrM25OaEhKRDVGZzBaN3VQSGktNGVNZzBvSnRYa2t4Tlc2ZnJXVW5nYjlpSEpCblIyUF9BcWZLajRudnNfVkROb3JfQ2JfSlczS1Y5MVd6NXoxWlBYYWtiMFRXQQ?oc=5)
+
+---
+
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** AG 금메달리스트 이준석, 테크볼 세계선수권 5위 - 중앙일보
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] AG 금메달리스트 이준석, 테크볼 세계선수권 5위
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBOMGpkWGdMMXhJejBTallNalk1MURJMTB1c2NxTkFSdXBnS1hjQXl3WkFUT2o1X0xkWkczcUlBVDFDRC1wQUVOTUFmT2tDZmlVQkVUVEpR?oc=5)
+
+---
+
