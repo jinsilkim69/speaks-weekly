@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T04:41:12.517Z",
+  "lastCheckedAt": "2026-12-07T04:51:26.886Z",
   "seenPostIds": {
-    "f3a9e09f5ce810629ec3460f86f801d1903feeb4e723102cc5e30c5df7e24a10": {
-      "seenAt": "2026-12-04T08:01:19.321Z",
-      "title": "송영길 \"정청래, '최민희의 강' 건너라\"…발끈한 鄭 \"입도 싸다\" - 프레시안",
-      "targetName": "송영길"
-    },
     "d97b8924b85975700b672dbe3315f061d3076677e91f8847d9e52a50ba5ae51c": {
       "seenAt": "2026-12-04T08:11:17.524Z",
       "title": "홍준표, 계엄 비판 이어 ‘한동훈 복당’ 힘 싣는 국힘 인사 겨냥 - 경북매일",
@@ -2505,14 +2500,24 @@
       "seenAt": "2026-12-07T04:41:13.902Z",
       "title": "Donald Trump tells Zohran Mamdani he is ready to fight NYC crime, including on subway system - The Jerusalem Post",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "c93fb2d6d7bb7d0f670a2f92aebf208bbf3944103a1f238eadae35367f17a2b7": {
+      "seenAt": "2026-12-07T04:51:28.662Z",
+      "title": "친청계 \"정청래 회견, 당 위기 극복 위한 것\"…친명계 \"대통령 등 뒤에 총 쏜 격\" - 뉴시스",
+      "targetName": "정청래"
+    },
+    "77d30895b47076b5e8b38fd87e1b63505b55f4d4bdbd651516ee462cfe9f33e6": {
+      "seenAt": "2026-12-07T04:51:29.417Z",
+      "title": "인천 옹진부터 울릉까지…송영길 의원, 섬 주민 이동권 국가 책임 띄운다 - 인천일보",
+      "targetName": "송영길"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "086d5dd6c43e1d331576f3bc6c6e4d4d668eec73f8d742c2dfdc595d3e2dd7f3",
-    "title": "Donald Trump tells Zohran Mamdani he is ready to fight NYC crime, including on subway system - The Jerusalem Post",
+    "postId": "77d30895b47076b5e8b38fd87e1b63505b55f4d4bdbd651516ee462cfe9f33e6",
+    "title": "인천 옹진부터 울릉까지…송영길 의원, 섬 주민 이동권 국가 책임 띄운다 - 인천일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47750983544",
-    "sentAt": "2026-12-07T04:41:13.376Z"
+    "runId": "47752104668",
+    "sentAt": "2026-12-07T04:51:29.049Z"
   }
 }
