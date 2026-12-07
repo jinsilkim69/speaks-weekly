@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T11:31:14.763Z",
+  "lastCheckedAt": "2026-12-07T11:41:18.184Z",
   "seenPostIds": {
-    "582ce87c0828adc91237212330c385afd584a31365df07ac8529bfdb22b87023": {
-      "seenAt": "2026-12-04T16:41:22.750Z",
-      "title": "“최민희 강 건너야” 송영길에 정청래 “거 참 말 많으시다” - 문화일보",
-      "targetName": "정청래"
-    },
     "272587d05f46f8967ae15bb3291ad1245669c0cc08d7b1834a8b58b800e7745c": {
       "seenAt": "2026-12-04T16:51:17.850Z",
       "title": "No, Donald Trump did not post about Warren Buffett death, post is fake - USA Today",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-07T11:31:15.864Z",
       "title": "김민석 “분열적 언어·태도 금물”… 친청계 “결자해지 해야” - 세계일보",
       "targetName": "김민석"
+    },
+    "0d4a45bf284224d9af6dffa113529babc7cfa5a201be89f250f8ca4327761118": {
+      "seenAt": "2026-12-07T11:41:19.509Z",
+      "title": "Trump shares plans for Lincoln Memorial promenade - WUSA9",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "fef5353dcbbdf1dd0ba70f6a3cf650c8eba9ea43c7b8cae562701cdc7f58c096",
-    "title": "김민석 “분열적 언어·태도 금물”… 친청계 “결자해지 해야” - 세계일보",
+    "postId": "0d4a45bf284224d9af6dffa113529babc7cfa5a201be89f250f8ca4327761118",
+    "title": "Trump shares plans for Lincoln Memorial promenade - WUSA9",
     "bot": "jongsuk_pol_bot",
-    "runId": "47810865468",
-    "sentAt": "2026-12-07T11:31:15.335Z"
+    "runId": "47812503922",
+    "sentAt": "2026-12-07T11:41:18.859Z"
   }
 }
