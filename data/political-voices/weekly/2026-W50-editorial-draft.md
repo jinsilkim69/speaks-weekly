@@ -521,3 +521,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 李대통령, 김민석·정청래 한 테이블에…與 내홍 중 靑 나선 까닭 - 데일리안
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 李대통령, 김민석·정청래 한 테이블에…與 내홍 중 靑 나선 까닭
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiogJBVV95cUxNbDlkS3lzdjZUOVVwTjRtR2F0dHo0S1I0eUNCVXV3U1JjVGc0ZzVqZTBDWTJVOTRSWThEelF0dTBmRF9VV21CQkNMRV9zdU0yd2JTQWdFWjR1Q1Z1c1BYUEp5VXRNd1FnUjZ2cTFzZHM3TVNYMXFLSENZVGI3ZDhwdWxTdlZmdkplMWZPMlhlZ1dnYU9CMW55M0E2dk5ldnRUNENiTW9GWXIta0JHcjdfR1pOOUxlYmtoeGVHd1NOb1R2UlNKWXR3cGJSdmhNVlBjZTU0Um1vcjd6RXpPZWcxbTd3OHY4aUMyd0x5NVJsdU5OU1BKME9wVGpvRUtKTkRZZTdKVVBoQ0d1Z1daNXZvcG4zLWRqellXLWpMM2ltaXlkQQ?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 李대통령, 김민석·정청래 한 테이블에…與 내홍 중 靑 나선 까닭 - 데일리안
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 李대통령, 김민석·정청래 한 테이블에…與 내홍 중 靑 나선 까닭
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiogJBVV95cUxNbDlkS3lzdjZUOVVwTjRtR2F0dHo0S1I0eUNCVXV3U1JjVGc0ZzVqZTBDWTJVOTRSWThEelF0dTBmRF9VV21CQkNMRV9zdU0yd2JTQWdFWjR1Q1Z1c1BYUEp5VXRNd1FnUjZ2cTFzZHM3TVNYMXFLSENZVGI3ZDhwdWxTdlZmdkplMWZPMlhlZ1dnYU9CMW55M0E2dk5ldnRUNENiTW9GWXIta0JHcjdfR1pOOUxlYmtoeGVHd1NOb1R2UlNKWXR3cGJSdmhNVlBjZTU0Um1vcjd6RXpPZWcxbTd3OHY4aUMyd0x5NVJsdU5OU1BKME9wVGpvRUtKTkRZZTdKVVBoQ0d1Z1daNXZvcG4zLWRqellXLWpMM2ltaXlkQQ?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국 "정년연장법 뒷걸음, 정치 무책임…세대연대형 정년연장 추진하자" - 뉴시스
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국 "정년연장법 뒷걸음, 정치 무책임…세대연대형 정년연장 추진하자"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJNUJXX3pxaWIwLTZXU1FVSU80S2tTLU9OV0FBbUE5S3M1RnU2NjdzTzhZOVlWa3Vram5tMUlrYXF4U1hkUkdHMkNFcUVfallnTjg3VC1XWWxtSlRzczE3MNIBeEFVX3lxTFBraWFYLWc4bFQyREVjbFVSbUhZd25iRlpYbDUzb2ljY0dtbWJ6SndfNk5sVUtoU19abk4wc3VwdU1mT2t1V295NFhjc0FyNUJleW91am9LVnI4QVEzUzR1ZjFHTl9MN3U3Y1R0b2g1SFdLN3NacFBNeQ?oc=5)
+
+---
+

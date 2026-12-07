@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T00:11:17.498Z",
+  "lastCheckedAt": "2026-12-07T00:21:16.898Z",
   "seenPostIds": {
-    "cdc1bde5cbc4f6bf6d465e4927981033ff955e33e86c55a1971ea1ac48cff503": {
-      "seenAt": "2026-12-04T04:01:18.163Z",
-      "title": "송영길 \"'최민희의 강' 건너야\"... 정청래 \"거 참 말 많네\" - OhmyNews",
-      "targetName": "정청래"
-    },
     "432d8099a5eb854fcb7ce7d7006130f6befe68b5a624ca976410c7eff5b4d74f": {
       "seenAt": "2026-12-04T04:01:18.964Z",
       "title": "[속보] ‘차기 대권’ 한동훈 10%·오세훈 8%·조국 6%…김민석·장동혁 각각 4% - www.dt.co.kr",
@@ -2505,14 +2500,46 @@
       "seenAt": "2026-12-07T00:11:19.251Z",
       "title": "신장식 “법관들 자중하라”…민주당엔 “10일 조희대 탄핵 의결” - 한국신용신문",
       "targetName": "신장식"
+    },
+    "f770c44634d3076ae5b527a6142fa7d83ebc929750b4ee63ec500faff262e941": {
+      "seenAt": "2026-12-07T00:21:18.129Z",
+      "title": "李대통령, 김민석·정청래 한 테이블에…與 내홍 중 靑 나선 까닭 - 데일리안",
+      "targetName": "김민석"
+    },
+    "78a2d771a8575040f02ff2db7955495594c612fd5d16653e19db326ed615ac9e": {
+      "seenAt": "2026-12-07T00:21:18.735Z",
+      "title": "李대통령, 김민석·정청래 한 테이블에…與 내홍 중 靑 나선 까닭 - 데일리안",
+      "targetName": "정청래"
+    },
+    "c2a16329cd1e8651621679b2312e9fdda30f6c9eec1abecc6e5b73f0c5297ff4": {
+      "seenAt": "2026-12-07T00:21:19.340Z",
+      "title": "조국 \"정년연장법 뒷걸음, 정치 무책임…세대연대형 정년연장 추진하자\" - 뉴시스",
+      "targetName": "조국"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "e4d5175fa4e5dc064962953b66c58faa9e39a96e6965a427b27698f090f9aa53",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "추미애 아들 어제 결혼...李대통령 화환, 정청래·조국 참석 - YTN",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HR1l0OXB1R1RGZk5aSDR2bDdtS2IyZThlWXJ5RVJGNnVNMVR0RXVKS1dxUnU5b25kSjVzRkR5S1M1cGNrWjIyenFDUzVOam9RZXl3UTRfQlpFSEdzOWc?oc=5\" target=\"_blank\">추미애 아들 어제 결혼...李대통령 화환, 정청래·조국 참석</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">YTN</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HR1l0OXB1R1RGZk5aSDR2bDdtS2IyZThlWXJ5RVJGNnVNMVR0RXVKS1dxUnU5b25kSjVzRkR5S1M1cGNrWjIyenFDUzVOam9RZXl3UTRfQlpFSEdzOWc?oc=5",
+        "pubDate": "Sun, 06 Dec 2026 23:27:00 GMT",
+        "source": "YTN",
+        "ageHours": 0.9
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "68252cfe83e64b55627eb931f19ed6f20218fc1d7aeacf318da202f729ac473d",
-    "title": "신장식 “법관들 자중하라”…민주당엔 “10일 조희대 탄핵 의결” - 한국신용신문",
+    "postId": "c2a16329cd1e8651621679b2312e9fdda30f6c9eec1abecc6e5b73f0c5297ff4",
+    "title": "조국 \"정년연장법 뒷걸음, 정치 무책임…세대연대형 정년연장 추진하자\" - 뉴시스",
     "bot": "jongsuk_pol_bot",
-    "runId": "47720675981",
-    "sentAt": "2026-12-07T00:11:18.551Z"
+    "runId": "47721798080",
+    "sentAt": "2026-12-07T00:21:19.024Z"
   }
 }
