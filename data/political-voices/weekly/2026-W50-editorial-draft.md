@@ -2081,3 +2081,29 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** “한 번 더 바가지면 재기 불능”…이재명, 관광 신뢰 훼손에 강력 제재 주문 - www.sisaworld.kr
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] “한 번 더 바가지면 재기 불능”…이재명, 관광 신뢰 훼손에 강력 제재 주문
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GeFNaV0g2TUdqYzhkZUEwMW1yTnNua0lhSmVjampka3RuVVRjTWxfMWFMQTBKMnhiQzFlU0d1TGVVYWN3bFlEUkVDaXVGN3NmYm1MMC00T0poaHh1cHNVenZaVkh0eXZJbEE?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 박지원 "정청래, 만찬 앞두고 대통령 등 등뒤에 총 쏜 격" - JTBC
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 박지원 "정청래, 만찬 앞두고 대통령 등 등뒤에 총 쏜 격"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUkFVX3lxTE95djlVVTZzMUVaSHhBc3otbURta3BWcllVVTBFM1JrcGNOX1hLRjVpVUFRTXhGTTlnTWpZWGhUY0RRT2pRNnJ0WmdyX2U5ckRweHc?oc=5)
+
+---
+
