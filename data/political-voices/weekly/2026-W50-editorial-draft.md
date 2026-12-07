@@ -1561,3 +1561,42 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** ‘Didn’t like Aaron’ – NFL fans left split after Donald Trump shouts out Steelers QB Mason Rudolph - Yahoo
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] ‘Didn’t like Aaron’ – NFL fans left split after Donald Trump shouts out Steelers QB Mason Rudolph
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTFBrcWtmWUFpb0dOUVhOTVExNm9RazZzS0xES0lycGZnbGxnU2JjVm9EMmJaNkN6SmtjR1pTSWd3Zks2Z2hha3lIeUNoYnUybFJJc3JjenNjUlA4dUFzZkszRjhTV1FXdzY2cVQwT1pXTF9jU21EWlZ0Nw?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** [SNS 정치 칼럼] 노무현 트라우마와 문재인 반면교사: 유시민과 이재명, 돌아올 수 없는 강을 건넜나? - SNS 타임즈
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 노무현 트라우마와 문재인 반면교사: 유시민과 이재명, 돌아올 수 없는 강을 건넜나?
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQkQxNFhWbDVxTWdMUzNESlA3azVlekFnR3NoQlhhNGFQNzl0X0IzbF92d0xYeF9NSFNBUFFZQW9IUVo2d2gtX2NyRkRqQldrTlpGOTFPRE9wWi1LZHQ1d2FXajdscXpDRG5zMlBQNXJfeEVTaE5TcmJwRWFnZTVFQ1JkU3VLamlLSGNKWVBLSXNKcnZ6aHR0REZfVHB5QVMzSFlnRlFGak5Wb3hjdi1ENnhNN0VtSWxPNWlSV2theExINnNHSHYtVnpyYjZYLW1mWGhDOUNBTlVISjJ2QWZrRC0zanVqWjg?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 "한준호 허언증, 사회가 아닌 본인 잘못…장관 후보·의원직 사퇴해야" - 뉴스핌
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 "한준호 허언증, 사회가 아닌 본인 잘못…장관 후보·의원직 사퇴해야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXEFVX3lxTE81SzRrSnVaMjBmTWFmV0NZOGJsejZOeVY0N2lzUnFkY09lYUh4aGVMcGN3bHduci1FV25hUUZQRjRtcDBpVklSaU95QlFPT1FWeWkwaGtnUXhzLUtr?oc=5)
+
+---
+
