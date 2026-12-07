@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T23:41:23.764Z",
+  "lastCheckedAt": "2026-12-07T23:51:16.921Z",
   "seenPostIds": {
-    "9ec067f408beafe1774a03ca0f52bcf278f5c63818889efd43e062cf0a06e9a8": {
-      "seenAt": "2026-12-05T08:21:16.222Z",
-      "title": "영주서 “이재명” 선창한 장동혁, ‘번영과 안전’ 꺼낸 한동훈 - 영남일보",
-      "targetName": "한동훈"
-    },
-    "85e3549e4bcaa873aff61aa47acbee8d0078a87a350d3b20d95b29ac77540a50": {
-      "seenAt": "2026-12-05T08:21:16.927Z",
-      "title": "[기고] 김민석 리더십이 불안한 이유 - 매일일보",
-      "targetName": "김민석"
-    },
-    "8592939f909ae2c29f36d021049295eb61002b9f5a7c41e984546c8d881841e4": {
-      "seenAt": "2026-12-05T08:41:17.093Z",
-      "title": "[KBS 열린토론] 이용호 “조희대 탄핵 명분 없어…정청래 발언? 어깃장 놓는 것” - KBS 뉴스",
-      "targetName": "정청래"
-    },
     "80378db11bb3d841482573e2a0e50567d7828ad0c0d8d65a44794d9984474bfd": {
       "seenAt": "2026-12-05T08:51:24.319Z",
       "title": "홍준표, 윤석열·김건희·한동훈 싸잡아 비판…\"깜도 아니었다\" - JTBC",
@@ -2515,63 +2500,29 @@
       "seenAt": "2026-12-07T23:41:27.059Z",
       "title": "정청래 \"만찬서 할 말 다해, 사진 유출 유감\"…김민석 \"화합\"과 온도차 - 머니투데이",
       "targetName": "김민석"
+    },
+    "6af752b00f6bbe93bcf306f013c023c921ecf688a6563ecfcb68b5be30963bf1": {
+      "seenAt": "2026-12-07T23:51:18.306Z",
+      "title": "정청래 “만찬서 할 말 다 했다”…김민석과 웃는 사진엔 “유출 유감” - 중앙일보",
+      "targetName": "김민석"
+    },
+    "a7e22aced391601705ab300b92d026e2f9bb58e31537186de2f0a31d11c589ba": {
+      "seenAt": "2026-12-07T23:51:19.068Z",
+      "title": "정청래 \"만찬서 할 말 다해, 사진 유출 유감\"…김민석 \"화합\"과 온도차 - 머니투데이",
+      "targetName": "정청래"
+    },
+    "aebc56592437c1b118a1aeec3edbf8842e44e4ecdc9965f05653f148f1bb53c9": {
+      "seenAt": "2026-12-07T23:51:19.758Z",
+      "title": "김민석 \"李만찬 기점으로 힘 합쳐야\"…정청래는 '손잡은 사진' 유출에 유감(종합) - 뉴시스",
+      "targetName": "김민석"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "6af752b00f6bbe93bcf306f013c023c921ecf688a6563ecfcb68b5be30963bf1",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "정청래 “만찬서 할 말 다 했다”…김민석과 웃는 사진엔 “유출 유감” - 중앙일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lbExyMHR3YVpUd2wtRnJYMzRyNTFEaEZ3YWEtc2V2ZXpNZlRhNVJHelRsOWQzb3NFS0ZyTWduNEtUaEg2emxZTUVQeEx2cU43ZUVTdmFB?oc=5\" target=\"_blank\">정청래 “만찬서 할 말 다 했다”…김민석과 웃는 사진엔 “유출 유감”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중앙일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lbExyMHR3YVpUd2wtRnJYMzRyNTFEaEZ3YWEtc2V2ZXpNZlRhNVJHelRsOWQzb3NFS0ZyTWduNEtUaEg2emxZTUVQeEx2cU43ZUVTdmFB?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 23:26:03 GMT",
-        "source": "중앙일보",
-        "ageHours": 0.1
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "a7e22aced391601705ab300b92d026e2f9bb58e31537186de2f0a31d11c589ba",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "정청래 \"만찬서 할 말 다해, 사진 유출 유감\"…김민석 \"화합\"과 온도차 - 머니투데이",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBSd3JvaFVIRDJmTzBwR09rNkxyT2pqRy1EcnlUSHNLY05YSG9wYXNJTkVVUG9LM280NjdJcXRuYnRhbGZCSWVaMmhqVXI4YjJLeDkwNHJRcndQQzNSN0ZzTEdEUVRIWTRfQmpGa9IBckFVX3lxTFBVRmdXRFhZZUJmX3dZVXIySTNHU01RSkpYc2x3bGJ1YWo3ZDhpZWNYc1dyVFptb2JQVGMxSVdkMDNzSVF3UjlYTFRGZURTbjBfZGNyZFYxWDFNblZfb1I5NC1zNjhtcVB2MHhPeVNYaHRlQQ?oc=5\" target=\"_blank\">정청래 \"만찬서 할 말 다해, 사진 유출 유감\"…김민석 \"화합\"과 온도차</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">머니투데이</font>",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSd3JvaFVIRDJmTzBwR09rNkxyT2pqRy1EcnlUSHNLY05YSG9wYXNJTkVVUG9LM280NjdJcXRuYnRhbGZCSWVaMmhqVXI4YjJLeDkwNHJRcndQQzNSN0ZzTEdEUVRIWTRfQmpGa9IBckFVX3lxTFBVRmdXRFhZZUJmX3dZVXIySTNHU01RSkpYc2x3bGJ1YWo3ZDhpZWNYc1dyVFptb2JQVGMxSVdkMDNzSVF3UjlYTFRGZURTbjBfZGNyZFYxWDFNblZfb1I5NC1zNjhtcVB2MHhPeVNYaHRlQQ?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 23:24:37 GMT",
-        "source": "머니투데이",
-        "ageHours": 0.1
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "aebc56592437c1b118a1aeec3edbf8842e44e4ecdc9965f05653f148f1bb53c9",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "김민석 \"李만찬 기점으로 힘 합쳐야\"…정청래는 '손잡은 사진' 유출에 유감(종합) - 뉴시스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9COWtReVhJV2p3WmxOZTRuWEk3cVBROTFLTjY4ODJ5RDlvQ3VkelBxY18tamp4TWpFMnpmQnJlZUFzT1A5TVdnakw4MWYxZGNlYU9nLVRmQUdBMHlfbXlWV9IBeEFVX3lxTE9ZbUJYdVdQTnRjeEthcm5CZkhHSTZZQm5Qd3FLVm0wU3dJLUVIX3J4LS10RmVHLURZWk9DRGxSRmtWT1FfUVhZTWdPZUF0Y0FldXNEUzhUVElfQkVDNVEtOWxmMVVwX0lfeUNRblRKdTNtVFEwVXNiUQ?oc=5\" target=\"_blank\">김민석 \"李만찬 기점으로 힘 합쳐야\"…정청래는 '손잡은 사진' 유출에 유감(종합)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴시스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9COWtReVhJV2p3WmxOZTRuWEk3cVBROTFLTjY4ODJ5RDlvQ3VkelBxY18tamp4TWpFMnpmQnJlZUFzT1A5TVdnakw4MWYxZGNlYU9nLVRmQUdBMHlfbXlWV9IBeEFVX3lxTE9ZbUJYdVdQTnRjeEthcm5CZkhHSTZZQm5Qd3FLVm0wU3dJLUVIX3J4LS10RmVHLURZWk9DRGxSRmtWT1FfUVhZTWdPZUF0Y0FldXNEUzhUVElfQkVDNVEtOWxmMVVwX0lfeUNRblRKdTNtVFEwVXNiUQ?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 23:28:31 GMT",
-        "source": "뉴시스",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "4af97c024f0a02c43e680a41e28530a4304b06cb1ccfcba61721389a33b0a6cd",
-    "title": "정청래 \"만찬서 할 말 다해, 사진 유출 유감\"…김민석 \"화합\"과 온도차 - 머니투데이",
+    "postId": "aebc56592437c1b118a1aeec3edbf8842e44e4ecdc9965f05653f148f1bb53c9",
+    "title": "김민석 \"李만찬 기점으로 힘 합쳐야\"…정청래는 '손잡은 사진' 유출에 유감(종합) - 뉴시스",
     "bot": "jongsuk_pol_bot",
-    "runId": "47946716435",
-    "sentAt": "2026-12-07T23:41:26.690Z"
+    "runId": "47948281149",
+    "sentAt": "2026-12-07T23:51:19.405Z"
   }
 }

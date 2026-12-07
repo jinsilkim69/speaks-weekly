@@ -3043,3 +3043,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래 “만찬서 할 말 다 했다”…김민석과 웃는 사진엔 “유출 유감” - 중앙일보
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 “만찬서 할 말 다 했다”…김민석과 웃는 사진엔 “유출 유감”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lbExyMHR3YVpUd2wtRnJYMzRyNTFEaEZ3YWEtc2V2ZXpNZlRhNVJHelRsOWQzb3NFS0ZyTWduNEtUaEg2emxZTUVQeEx2cU43ZUVTdmFB?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 "만찬서 할 말 다해, 사진 유출 유감"…김민석 "화합"과 온도차 - 머니투데이
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 "만찬서 할 말 다해, 사진 유출 유감"…김민석 "화합"과 온도차
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTFBSd3JvaFVIRDJmTzBwR09rNkxyT2pqRy1EcnlUSHNLY05YSG9wYXNJTkVVUG9LM280NjdJcXRuYnRhbGZCSWVaMmhqVXI4YjJLeDkwNHJRcndQQzNSN0ZzTEdEUVRIWTRfQmpGa9IBckFVX3lxTFBVRmdXRFhZZUJmX3dZVXIySTNHU01RSkpYc2x3bGJ1YWo3ZDhpZWNYc1dyVFptb2JQVGMxSVdkMDNzSVF3UjlYTFRGZURTbjBfZGNyZFYxWDFNblZfb1I5NC1zNjhtcVB2MHhPeVNYaHRlQQ?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 "李만찬 기점으로 힘 합쳐야"…정청래는 '손잡은 사진' 유출에 유감(종합) - 뉴시스
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "李만찬 기점으로 힘 합쳐야"…정청래는 '손잡은 사진' 유출에 유감(종합)
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9COWtReVhJV2p3WmxOZTRuWEk3cVBROTFLTjY4ODJ5RDlvQ3VkelBxY18tamp4TWpFMnpmQnJlZUFzT1A5TVdnakw4MWYxZGNlYU9nLVRmQUdBMHlfbXlWV9IBeEFVX3lxTE9ZbUJYdVdQTnRjeEthcm5CZkhHSTZZQm5Qd3FLVm0wU3dJLUVIX3J4LS10RmVHLURZWk9DRGxSRmtWT1FfUVhZTWdPZUF0Y0FldXNEUzhUVElfQkVDNVEtOWxmMVVwX0lfeUNRblRKdTNtVFEwVXNiUQ?oc=5)
+
+---
+
