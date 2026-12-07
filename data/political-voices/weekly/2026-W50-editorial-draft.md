@@ -2809,3 +2809,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 이 대통령 `갈등해소 역할해야`…정청래 `반분신 사과요구`에 김민석 수용 - 부산일보
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이 대통령 `갈등해소 역할해야`…정청래 `반분신 사과요구`에 김민석 수용
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMie0FVX3lxTE4zNXo1UFA2Mjd0OUpUY1E4bnJtbmtqRVREZjM1bWNSQk8xbTE0WGVJRTFzUlVhZFJyaHNULUNBa04tclpVdDAtblI1NWlfQmNFUGVCeVUwWWNvY3F0dWF2aDNaS19KNFVrSGN3NC1FZ1U2NllFTGt5d0dGTQ?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당 인천시당 "역대 최대 국비에도 시민 1인당 국비는 최하위" - 인천뉴스
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당 인천시당 "역대 최대 국비에도 시민 1인당 국비는 최하위"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE9DVm43bWVwMjN0ZndmWVZkamNteFR3QmhUN2NQRFNjb0M1RFdvalR4VGNGVDhiMFhubWpMRTk0QTF2TXJGdFY2eVlHcGs5bVhrQzNKenBTMG42bUprV25TMlphX0R2Y3RTOXV5aU8xNA?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 청와대 만찬 3시간 뒤 정청래 “김민석과 찍은 사진 유출 유감” - 에너지경제신문
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 청와대 만찬 3시간 뒤 정청래 “김민석과 찍은 사진 유출 유감”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZaTIxN3VBNXk3cVVIV2VDd2N0b2RldlRyWXRMRWhlSnh6b3hMcnl0aWtabTBySjNyUVRhNzlHc1RQWGc2NDFqMFVFY0V1dkNDY253d0szdUFzbzk0Wl8xVS1n?oc=5)
+
+---
+
