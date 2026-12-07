@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T20:31:16.565Z",
+  "lastCheckedAt": "2026-12-07T20:41:14.829Z",
   "seenPostIds": {
-    "3b3b1bd8c2a7746d9a05a01357cb5e66d972b4b62cdee8d15e8587483a9d850f": {
-      "seenAt": "2026-12-05T04:51:15.438Z",
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material - BBC",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "c1f764d0df91642d11a8f2a2f703ed0c53340fd53a23c3adc74d67bca8362937": {
-      "seenAt": "2026-12-05T04:51:16.044Z",
-      "title": "Trump names Mike Waltz as White House press secretary - CBS News",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "65bb77021dd1f417418f6555a1429cb15c73a3eaa37453f3a22b061df2eda14a": {
       "seenAt": "2026-12-05T05:01:15.579Z",
       "title": "외교부 '조국 日입국거부 요인은 형 선고 이력'…독도 방문과 무관 - 뉴스통",
@@ -2510,14 +2500,19 @@
       "seenAt": "2026-12-07T20:31:18.264Z",
       "title": "Trump Threatens to Pull Troops and Cut Foreign Aid If Government Shuts Down - WSJ",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "5d7f9fc52dc3e24c88f7092768f556e780a82fc416dcd6b181c35da1bbbc2204": {
+      "seenAt": "2026-12-07T20:41:16.210Z",
+      "title": "Trump threatens to cut off Ukraine, pull troops from around world if government shuts down - CNN",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "30f6e0d2c6bd7fd238349a47310c324bf8ad0e93fd04c3c43d8979611b30a151",
-    "title": "Trump Threatens to Pull Troops and Cut Foreign Aid If Government Shuts Down - WSJ",
+    "postId": "5d7f9fc52dc3e24c88f7092768f556e780a82fc416dcd6b181c35da1bbbc2204",
+    "title": "Trump threatens to cut off Ukraine, pull troops from around world if government shuts down - CNN",
     "bot": "jongsuk_pol_bot",
-    "runId": "47912282571",
-    "sentAt": "2026-12-07T20:31:17.970Z"
+    "runId": "47914207161",
+    "sentAt": "2026-12-07T20:41:15.671Z"
   }
 }
