@@ -1665,3 +1665,42 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump shares new Kennedy Center rendering after judge clears way for closure - WJLA
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump shares new Kennedy Center rendering after judge clears way for closure
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUXRKbEZOdk9vWlY2dExhVUZOOFpReU82ampocklkanVMMEN4b2hjU1hlNVAwbjNST1gyVlNCSUJNR0ZaWUEzRUpIdW1IZzN6RGJEOFlpVGJqZWpzbV9hUkNSWHlaRXpUODh6Vk40cVc5QW03R2lXbEJTbUstcE9UX0otOUF0SkI2dlRFcU9lZzB2c2FZcXVxelBfVjlMWXYtenMxSHhhSWMxOGoyaUw3LXRtX3BDSDkzUWlWLWlRM05NNmhFS1QzczRoUmFoVktIV0JfQWRsWG5pUTBRRkVza2RPZnExUW5JQ1ViTmcwTWZLX25Ib093?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** “코미디 합니까”…한동훈, 김민석 ‘한준호 엄호’에 직격탄 - 매일경제
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] “코미디 합니까”…한동훈, 김민석 ‘한준호 엄호’에 직격탄
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE52czRkS1ltZ1hkYzM0QVRTM0NsN3FnYXh1MnB4UWR6R0V5V0JCenEzR0JzTnNNWTFYaXRoQXhnNlplel9sRGc3bzlCb2J4Tkk2UEZaOW9B?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당, 더불어민주당 보란 듯이 싹 바꿨다 - 위키트리
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당, 더불어민주당 보란 듯이 싹 바꿨다
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE13V1dyc243dFBWRERTSWxsN1hWNmhCclNsVmRuMUlPWjZMUV9vd0Mza3VDYVROU2ZaeWxkQTVmamI1bW1maWxGREE1bkZLZGlaenhBa1dR?oc=5)
+
+---
+

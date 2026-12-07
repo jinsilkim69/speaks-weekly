@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T07:41:14.824Z",
+  "lastCheckedAt": "2026-12-07T07:51:13.794Z",
   "seenPostIds": {
-    "8e523477a8a729fa2d7319afcba6f50733f47ba1430f195d5fe7b79a7167f453": {
-      "seenAt": "2026-12-04T11:21:17.556Z",
-      "title": "이 대통령, 7일 만찬 중재 나서지만...정청래, 여전한 앙금 - YTN",
-      "targetName": "정청래"
-    },
-    "3731adebe75c05ea9d2aa5d86254b0140c85e41486530cb49287e446738ed5fe": {
-      "seenAt": "2026-12-04T11:31:17.451Z",
-      "title": "한동훈, 장동혁 '韓 비서실 당게 셧다운 지시'에 '익명성 보호·디도스 점검, 당에서 글삭제 안해' 반박 - 매일신문",
-      "targetName": "한동훈"
-    },
-    "eeb858d406c784cb06c914d81b008f5c3b4c07e30a7dd465bcbd8eb7637b5929": {
-      "seenAt": "2026-12-04T11:31:18.061Z",
-      "title": "조갑제 \"한동훈 배신자론 안 먹혀\"…TK 여론조사 두고 한 말 - 이데일리",
-      "targetName": "한동훈"
-    },
     "ef2ff64d8bcce19beb8fd8ae170dccf827a7117740be1b201a760d312ecc321e": {
       "seenAt": "2026-12-04T11:41:18.708Z",
       "title": "이재명 대통령, 청소년 동원 SNS 마약 유통에 “강력 대응”…53명 구속 - 시선뉴스",
@@ -2515,31 +2500,29 @@
       "seenAt": "2026-12-07T07:41:17.557Z",
       "title": "최고위 발언하는 신장식 조국혁신당 대표 - www.gukjenews.com",
       "targetName": "신장식"
+    },
+    "bd610dfc67011626762e33e6374a57615b596d81ca5946110d99e413f2e63128": {
+      "seenAt": "2026-12-07T07:51:15.018Z",
+      "title": "Trump shares new Kennedy Center rendering after judge clears way for closure - WJLA",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "5a32f617bb2419b69fe7436e7dc4c628fef07b38cccc672aa47b8a43d606987c": {
+      "seenAt": "2026-12-07T07:51:15.677Z",
+      "title": "“코미디 합니까”…한동훈, 김민석 ‘한준호 엄호’에 직격탄 - 매일경제",
+      "targetName": "한동훈"
+    },
+    "7c91c83a0b6c107076ab627c617c1ca7e10c4ec0ca8f16ee32d899c374fe4b4d": {
+      "seenAt": "2026-12-07T07:51:16.350Z",
+      "title": "조국혁신당, 더불어민주당 보란 듯이 싹 바꿨다 - 위키트리",
+      "targetName": "조국"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "bd610dfc67011626762e33e6374a57615b596d81ca5946110d99e413f2e63128",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Trump shares new Kennedy Center rendering after judge clears way for closure - WJLA",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUXRKbEZOdk9vWlY2dExhVUZOOFpReU82ampocklkanVMMEN4b2hjU1hlNVAwbjNST1gyVlNCSUJNR0ZaWUEzRUpIdW1IZzN6RGJEOFlpVGJqZWpzbV9hUkNSWHlaRXpUODh6Vk40cVc5QW03R2lXbEJTbUstcE9UX0otOUF0SkI2dlRFcU9lZzB2c2FZcXVxelBfVjlMWXYtenMxSHhhSWMxOGoyaUw3LXRtX3BDSDkzUWlWLWlRM05NNmhFS1QzczRoUmFoVktIV0JfQWRsWG5pUTBRRkVza2RPZnExUW5JQ1ViTmcwTWZLX25Ib093?oc=5\" target=\"_blank\">Trump shares new Kennedy Center rendering after judge clears way for closure</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WJLA</font>",
-        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUXRKbEZOdk9vWlY2dExhVUZOOFpReU82ampocklkanVMMEN4b2hjU1hlNVAwbjNST1gyVlNCSUJNR0ZaWUEzRUpIdW1IZzN6RGJEOFlpVGJqZWpzbV9hUkNSWHlaRXpUODh6Vk40cVc5QW03R2lXbEJTbUstcE9UX0otOUF0SkI2dlRFcU9lZzB2c2FZcXVxelBfVjlMWXYtenMxSHhhSWMxOGoyaUw3LXRtX3BDSDkzUWlWLWlRM05NNmhFS1QzczRoUmFoVktIV0JfQWRsWG5pUTBRRkVza2RPZnExUW5JQ1ViTmcwTWZLX25Ib093?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 04:40:51 GMT",
-        "source": "WJLA",
-        "ageHours": 3
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "a26ca097e1d9dc24fb621afd87b48ce8b115e7c95d90536b221792e98159bb9b",
-    "title": "최고위 발언하는 신장식 조국혁신당 대표 - www.gukjenews.com",
+    "postId": "7c91c83a0b6c107076ab627c617c1ca7e10c4ec0ca8f16ee32d899c374fe4b4d",
+    "title": "조국혁신당, 더불어민주당 보란 듯이 싹 바꿨다 - 위키트리",
     "bot": "jongsuk_pol_bot",
-    "runId": "47773813683",
-    "sentAt": "2026-12-07T07:41:17.241Z"
+    "runId": "47775197012",
+    "sentAt": "2026-12-07T07:51:16.022Z"
   }
 }
