@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T05:21:16.807Z",
+  "lastCheckedAt": "2026-12-07T05:31:15.099Z",
   "seenPostIds": {
-    "1303a3444b64eca98d25d05f0a162518b0020e25182bab67d63f19e6694a6260": {
-      "seenAt": "2026-12-04T08:41:15.822Z",
-      "title": "계엄 2주기 어색한 만남 김민석·정청래...손 다시 잡을까? [시사정각] - YTN",
-      "targetName": "정청래"
-    },
-    "c3f1f0ef41456afd43b933cc426067f92139b9d05e82ffc0a9c40492d83bb638": {
-      "seenAt": "2026-12-04T08:41:16.454Z",
-      "title": "홍준표, 한동훈 지지하는 국힘 의원들 직격…\"망둥이들 전성시대\" - 뉴시스",
-      "targetName": "한동훈"
-    },
     "4b96c219bd9ffe4f85f7291140bd846551867d67da926daa041eeadf44d357da": {
       "seenAt": "2026-12-04T08:41:17.164Z",
       "title": "차기 대권주자 한동훈 10%·오세훈 8%·조국 6%⋯여권 주자 부각 안 돼 - 경북신문",
@@ -2510,14 +2500,62 @@
       "seenAt": "2026-12-07T05:21:19.088Z",
       "title": "친청 “정청래, 당 쇄신 촉구한 것” 엄호…김민석 “분열적 언행 금물” 경고 - 중앙일보",
       "targetName": "김민석"
+    },
+    "d41c44707111667296163ece90a6c05d45acf8948a83309b52e67a2f3b4e45bf": {
+      "seenAt": "2026-12-07T05:31:16.122Z",
+      "title": "한동훈, 한준호 옹호한 김민석에 \"전국이 난리 났는데… 코미디 하나\" - 대전일보",
+      "targetName": "한동훈"
+    },
+    "dc51d6d10c6d836116ba8218cdb234cc1c303ac078835a766f7bed579b538524": {
+      "seenAt": "2026-12-07T05:31:16.752Z",
+      "title": "한동훈 “한준호, 자기 허언증을 ‘사회 잘못’이라니…말같지 않은 소리” - 문화일보",
+      "targetName": "한동훈"
+    },
+    "b8645771c5ed1336426cea00d36ba7be52a837a507ef2375b12449acb8aad189": {
+      "seenAt": "2026-12-07T05:31:17.385Z",
+      "title": "여야, ‘민주 '명·청 갈등' vs 국힘 '한동훈 복당' 내홍 증폭 - 에브리뉴스 EveryNews",
+      "targetName": "한동훈"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "2bf9b62e3ffab869f71fbfb3015cb75892fb91d0d52ca6eb2869fa1b0279d823",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "한동훈, 한준호 옹호한 김민석에 \"전국이 난리 났는데… 코미디 하나\" - 대전일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZZjVPakNPR2t2VDBhNWlCNUczRkF6ZTFmMkdBMTh1NU8zel9VQVd6OFVVZUFwNTdCM0s3RzNlbUpPVVBmQW1VYUxMZjlXMGJmRWF3VldDWkl4NXJHMjdWeE9PbHQtMVpYOVI5ZlZpdw?oc=5\" target=\"_blank\">한동훈, 한준호 옹호한 김민석에 \"전국이 난리 났는데… 코미디 하나\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">대전일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZZjVPakNPR2t2VDBhNWlCNUczRkF6ZTFmMkdBMTh1NU8zel9VQVd6OFVVZUFwNTdCM0s3RzNlbUpPVVBmQW1VYUxMZjlXMGJmRWF3VldDWkl4NXJHMjdWeE9PbHQtMVpYOVI5ZlZpdw?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 05:23:00 GMT",
+        "source": "대전일보",
+        "ageHours": 0.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "a0ca6c7e729110fdfb0ea68987eeef2b18dfccafe3bfbf145e1257087b44cd97",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "김민석, 정청래에 반격…\"분열적 언어·태도는 금물\" - 프레시안",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFBJR2c4TVVNbzRrTHl1NlEtcXFzXzJQdEhoWVZEdDdBd2lldy0tczlhdnc3VWMzT1otb0JRTXRFRWdBa2dQSGNacE1aM2RrMFdxMFAyNjNURmxobXowUHFYekgzSDhnemxmRW5J?oc=5\" target=\"_blank\">김민석, 정청래에 반격…\"분열적 언어·태도는 금물\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">프레시안</font>",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBJR2c4TVVNbzRrTHl1NlEtcXFzXzJQdEhoWVZEdDdBd2lldy0tczlhdnc3VWMzT1otb0JRTXRFRWdBa2dQSGNacE1aM2RrMFdxMFAyNjNURmxobXowUHFYekgzSDhnemxmRW5J?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 02:59:22 GMT",
+        "source": "프레시안",
+        "ageHours": 2.5
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "5026d2a3b041f76531f3186e7b34b679fd47ce0fe5a24eb18f0068509af6c932",
-    "title": "친청 “정청래, 당 쇄신 촉구한 것” 엄호…김민석 “분열적 언행 금물” 경고 - 중앙일보",
+    "postId": "b8645771c5ed1336426cea00d36ba7be52a837a507ef2375b12449acb8aad189",
+    "title": "여야, ‘민주 '명·청 갈등' vs 국힘 '한동훈 복당' 내홍 증폭 - 에브리뉴스 EveryNews",
     "bot": "jongsuk_pol_bot",
-    "runId": "47755619274",
-    "sentAt": "2026-12-07T05:21:18.717Z"
+    "runId": "47756866796",
+    "sentAt": "2026-12-07T05:31:17.067Z"
   }
 }

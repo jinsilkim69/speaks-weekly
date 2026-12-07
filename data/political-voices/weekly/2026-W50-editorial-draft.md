@@ -1288,3 +1288,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈, 한준호 옹호한 김민석에 "전국이 난리 났는데… 코미디 하나" - 대전일보
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈, 한준호 옹호한 김민석에 "전국이 난리 났는데… 코미디 하나"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZZjVPakNPR2t2VDBhNWlCNUczRkF6ZTFmMkdBMTh1NU8zel9VQVd6OFVVZUFwNTdCM0s3RzNlbUpPVVBmQW1VYUxMZjlXMGJmRWF3VldDWkl4NXJHMjdWeE9PbHQtMVpYOVI5ZlZpdw?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 “한준호, 자기 허언증을 ‘사회 잘못’이라니…말같지 않은 소리” - 문화일보
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 “한준호, 자기 허언증을 ‘사회 잘못’이라니…말같지 않은 소리”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9iY2c4dlh4Yk5NWElnVjdLUnBNQnBVQVkzajE5RTlhQkVuaGRrZE0yR3ptRFdrZmNPdC1KZ3U4bURld09nbno5UHpRUE5faU16?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 여야, ‘민주 '명·청 갈등' vs 국힘 '한동훈 복당' 내홍 증폭 - 에브리뉴스 EveryNews
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 여야, ‘민주 '명·청 갈등' vs 국힘 '한동훈 복당' 내홍 증폭
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE1pTmE5TXFMN0V3UGU4bEd1RThJdFZJSGgtT1Nydlhqa3NfZTZ3V3R5RG9IWG1WaXo5b2g5RDdmX0V4NWsyZzN0QWQzcW0xMFFoYnpydS0xZ0xYeWpETGMzQjZoTWZMWFNfQWJDX3lB?oc=5)
+
+---
+
