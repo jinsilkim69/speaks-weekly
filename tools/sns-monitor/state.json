@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T05:41:14.597Z",
+  "lastCheckedAt": "2026-12-07T05:51:13.342Z",
   "seenPostIds": {
-    "d9c89e6e78257f4f5a10a9f5b65c6a7ce0cacc1042e98903a229494af9acc169": {
-      "seenAt": "2026-12-04T08:51:22.083Z",
-      "title": "이 대통령 “김민석 ‘미친’ 계엄 경고 통해…21세기 최대 위기 이겨내” - KBS 뉴스",
-      "targetName": "김민석"
-    },
-    "f6ae4f335c71de6317be2d8b86ce1e7c047683f91325f05153108d7707caaf9f": {
-      "seenAt": "2026-12-04T08:59:34.023Z",
-      "title": "[단독] 송영길, KTX 특실 공용테이블에 ′발 올리고 취침′...공공의식 논란 - 시사타파NEWS",
-      "targetName": "송영길"
-    },
-    "9e7f0b9eed28de139a48396af522e47aa460f2bc45d11f3705a81a07443a3418": {
-      "seenAt": "2026-12-04T09:01:16.568Z",
-      "title": "윤상현, 홍준표 비판에 \"한동훈에 갈아탄 것 아냐…예의 지켰으면\" - 이데일리",
-      "targetName": "한동훈"
-    },
     "3c7de1ffeaf28b3cebcc98453f925cb55fb14bbddc2df402d4866d004273b255": {
       "seenAt": "2026-12-04T09:11:14.612Z",
       "title": "홍준표, 한동훈 지지하는 국힘 의원들 직격…\"망둥이들 전성시대\" - 뉴시스",
@@ -2515,31 +2500,24 @@
       "seenAt": "2026-12-07T05:41:17.122Z",
       "title": "조국혁신당 최고위 발언하는 신장식 대표 - 연합뉴스",
       "targetName": "신장식"
+    },
+    "558783204ad93b79068aa369927df1e402e914202949ddc0c8dcee872ad0da2d": {
+      "seenAt": "2026-12-07T05:51:14.541Z",
+      "title": "Trump Shares His Twisted Vision for New Kennedy Center - The Daily Beast",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "3c1b09bffdd12c39eca4c7db916a396e645c2458c4843fa2fb5ecfc107dea5fa": {
+      "seenAt": "2026-12-07T05:51:15.195Z",
+      "title": "[속보] 한동훈 “‘한준호 허언증’이 사회 잘못? 말 같지도 않은 소리, 사퇴하라” - 경기일보",
+      "targetName": "한동훈"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "558783204ad93b79068aa369927df1e402e914202949ddc0c8dcee872ad0da2d",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Trump Shares His Twisted Vision for New Kennedy Center - The Daily Beast",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNZURqTEV4ZFZJRFRQaVh4Uk5keE5JbVBTLVo1eGlONXo5dmh5bWJEUHFIeldHbElKYTVDOHF2cVRtTDJacV8tclMwMXBvdFZ6aXY2MVF4QjFreXNxQVozYkl3WnoyYXZaZzlyMEJsbTljb2lhUDRqdUtzZjR1WTdtbnNNUTZfZFFidWtsXw?oc=5\" target=\"_blank\">Trump Shares His Twisted Vision for New Kennedy Center</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Daily Beast</font>",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZURqTEV4ZFZJRFRQaVh4Uk5keE5JbVBTLVo1eGlONXo5dmh5bWJEUHFIeldHbElKYTVDOHF2cVRtTDJacV8tclMwMXBvdFZ6aXY2MVF4QjFreXNxQVozYkl3WnoyYXZaZzlyMEJsbTljb2lhUDRqdUtzZjR1WTdtbnNNUTZfZFFidWtsXw?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 05:38:32 GMT",
-        "source": "The Daily Beast",
-        "ageHours": 0
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "78b8bd3a0bfcbc3f6bcc720de7f71547b72645c53cc939c23a3bb497f29799d7",
-    "title": "조국혁신당 최고위 발언하는 신장식 대표 - 연합뉴스",
+    "postId": "3c1b09bffdd12c39eca4c7db916a396e645c2458c4843fa2fb5ecfc107dea5fa",
+    "title": "[속보] 한동훈 “‘한준호 허언증’이 사회 잘못? 말 같지도 않은 소리, 사퇴하라” - 경기일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47758104297",
-    "sentAt": "2026-12-07T05:41:16.778Z"
+    "runId": "47759324504",
+    "sentAt": "2026-12-07T05:51:14.862Z"
   }
 }

@@ -1366,3 +1366,29 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump Shares His Twisted Vision for New Kennedy Center - The Daily Beast
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump Shares His Twisted Vision for New Kennedy Center
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMijAFBVV95cUxNZURqTEV4ZFZJRFRQaVh4Uk5keE5JbVBTLVo1eGlONXo5dmh5bWJEUHFIeldHbElKYTVDOHF2cVRtTDJacV8tclMwMXBvdFZ6aXY2MVF4QjFreXNxQVozYkl3WnoyYXZaZzlyMEJsbTljb2lhUDRqdUtzZjR1WTdtbnNNUTZfZFFidWtsXw?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** [속보] 한동훈 “‘한준호 허언증’이 사회 잘못? 말 같지도 않은 소리, 사퇴하라” - 경기일보
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 “‘한준호 허언증’이 사회 잘못? 말 같지도 않은 소리, 사퇴하라”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RM29FN0ZyZ0JWNDdnNFFXbEdHbTUyRkVLbkFfaDVYRXd1cUhGVVcxbnBEUU8tR0xwSTBQemQ1Z3Fpc3VVcVRfLUo0VVNRRVd2UmJ0TVlWZ2pqVW8?oc=5)
+
+---
+
