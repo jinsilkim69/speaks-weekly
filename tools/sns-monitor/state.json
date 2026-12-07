@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-07T19:01:15.552Z",
+  "lastCheckedAt": "2026-12-07T19:11:15.029Z",
   "seenPostIds": {
     "937a3261ea99e085127fe3990eee5263aac4c1bdf00262dd9834b0cf6a638dee": {
       "seenAt": "2026-12-05T04:01:17.156Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-07T18:41:21.013Z",
       "title": "Fact-checking Trump's claims that there 'is no real inflation' - PBS",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "919b17bf9acf555af6325309d31d63c185af8eab5be5cfa417b498a0644ce3b8": {
+      "seenAt": "2026-12-07T19:11:16.124Z",
+      "title": "신장식 “민주당, 8대 민생·개혁 입법 처리 입장 밝혀라” - THE NEWS",
+      "targetName": "신장식"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "5b65b5488684eba1281866c188ddc325aa4e4618f95e590f833862dc2c0971b8",
-    "title": "Fact-checking Trump's claims that there 'is no real inflation' - PBS",
+    "postId": "919b17bf9acf555af6325309d31d63c185af8eab5be5cfa417b498a0644ce3b8",
+    "title": "신장식 “민주당, 8대 민생·개혁 입법 처리 입장 밝혀라” - THE NEWS",
     "bot": "jongsuk_pol_bot",
-    "runId": "47893518982",
-    "sentAt": "2026-12-07T18:41:20.306Z"
+    "runId": "47899363147",
+    "sentAt": "2026-12-07T19:11:15.622Z"
   }
 }

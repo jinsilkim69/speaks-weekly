@@ -2536,3 +2536,16 @@
 
 ---
 
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** 신장식 “민주당, 8대 민생·개혁 입법 처리 입장 밝혀라” - THE NEWS
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 신장식 “민주당, 8대 민생·개혁 입법 처리 입장 밝혀라”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE01amNYbnp1aXhEYXpJMEp3U01wc1Z0NWVBWTZyZXQtaV9IclUwMWdXN1IyNG05UUVnSkZtdE5TWEZuWnNNUVdtTGQ2cDFzTzFka0hvQm5ldFcyRWkyblBJekVXOUhDd1EwZzEw0gFvQVVfeXFMT3VxREVWVENlYmsxR1FFUHpJbUR1UmhiSDRHd2VVdDhzVTdybmd0Y1JyRi1NRVlPRjJ2b1k2bWp1c285WU5qOUpLTkY5UEVFc3VrYjlfRW1zbGQxeHl3WTdyOVpxVTdncjVQWkRBXzVF?oc=5)
+
+---
+
