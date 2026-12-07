@@ -2302,3 +2302,16 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump, 80, Forgets the Election Already Happened - The New Republic
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump, 80, Forgets the Election Already Happened
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiigFBVV95cUxOMDJESG1LamxUZkdUcFhqNlVycERlLXU0cWE3R2NuTWtlSWxmS252Tlc1amVEdmZmQzREUXJLbThFb2ZfeF9lVTBmLWtiRWRpdTlzaGI2VTZqMFpocjFra1J5ai1OLTd4Mm9XcGxLTExUbExiSi02WnlHalM4ZzY5YkFjNWhYRXNVeVE?oc=5)
+
+---
+
