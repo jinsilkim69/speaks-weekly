@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T11:41:18.184Z",
+  "lastCheckedAt": "2026-12-07T11:51:14.782Z",
   "seenPostIds": {
-    "272587d05f46f8967ae15bb3291ad1245669c0cc08d7b1834a8b58b800e7745c": {
-      "seenAt": "2026-12-04T16:51:17.850Z",
-      "title": "No, Donald Trump did not post about Warren Buffett death, post is fake - USA Today",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "056e7ba2ad9ee19d06de1c81bf6ab8ac7aef61e59a67eb4a2f32d39afd7d46d9": {
       "seenAt": "2026-12-04T17:11:17.917Z",
       "title": "[KBS 열린토론] “한동훈, 이준석, 조국…누가 먼저 돌아갈까?” - KBS 뉴스",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-07T11:41:19.509Z",
       "title": "Trump shares plans for Lincoln Memorial promenade - WUSA9",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "33333a23a4d35d1bf53c4d5d2b711ce8abe1871ed1142715469807ecec92fc6c": {
+      "seenAt": "2026-12-07T11:51:15.831Z",
+      "title": "부산 북갑 한동훈 \"합쳐야 이긴다\"…장동혁 측 '배신 DNA'에 당내서도 반발 - 프레시안",
+      "targetName": "한동훈"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "0d4a45bf284224d9af6dffa113529babc7cfa5a201be89f250f8ca4327761118",
-    "title": "Trump shares plans for Lincoln Memorial promenade - WUSA9",
+    "postId": "33333a23a4d35d1bf53c4d5d2b711ce8abe1871ed1142715469807ecec92fc6c",
+    "title": "부산 북갑 한동훈 \"합쳐야 이긴다\"…장동혁 측 '배신 DNA'에 당내서도 반발 - 프레시안",
     "bot": "jongsuk_pol_bot",
-    "runId": "47812503922",
-    "sentAt": "2026-12-07T11:41:18.859Z"
+    "runId": "47814132530",
+    "sentAt": "2026-12-07T11:51:15.345Z"
   }
 }
