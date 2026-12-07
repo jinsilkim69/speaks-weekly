@@ -1912,3 +1912,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 이 대통령, 靑 관저 첫 출근…김민석·정청래 만찬 - 연합뉴스
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이 대통령, 靑 관저 첫 출근…김민석·정청래 만찬
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zODZjdk93SEFPSE9rd2g2WnAzU3VfMDJURW9IYTl4d1hkUERmSXJObGZUUE1nVnVsYXMxV3dVdUpVQ3dxbGpvTmROZG1EV3MwSkhtSVhodFBBWHJFU2hKNdIBYEFVX3lxTE9zODZjdk93SEFPSE9rd2g2WnAzU3VfMDJURW9IYTl4d1hkUERmSXJObGZUUE1nVnVsYXMxV3dVdUpVQ3dxbGpvTmROZG1EV3MwSkhtSVhodFBBWHJFU2hKNQ?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길 의원, 신안·울릉·옹진과 섬 발전 정책세미나 개최 - 서울일보
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 의원, 신안·울릉·옹진과 섬 발전 정책세미나 개최
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE00YVdfQnVPWEJoYjdlWmdWMFBiaWhGVWxwZTM0cHZGaWE3Mi1ibmxGX01HbTRPR1gzMXJZMkswQ2M3ZzBWVlY2WmpuSkFXYldJc1NneHFyczY4Z0ZiSjVPYnpoakNtdDBzYXdzadIBb0FVX3lxTE84RElNdGFaTGpEQzd0djJYaldGY213VDBSRW85ekZWZFRKdlZsWU5Md1ZCREJpdk5OYWIwNmUtZmxyNkJzaER6WlhRTTZ1R1c2alh6QXM1WkpqU0FrOXJyc2tKZ2RGZS1QODBvRVFSOA?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Fact check: Trump says economic data was purposely faked before the midterm - Houston Chronicle
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Fact check: Trump says economic data was purposely faked before the midterm
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMirwFBVV95cUxOMVd3M2E2M2o0U0F5REU5dW5BZjNKLTE3V201LVNkUmlQdnZCLThrLURZNC1qdENKZ2VrbEJLLW1JRVRKZkdKWFZvZWZrMWJuTGFtTkEwOEVMWFBkdU9NUWhscUlpUWRyRjFaMkp6YmdlYUFCLWc3OG1VcFpwQzdNdkRZSm5KNlduVXBfRW5RdXk4UE1ublJZeHgteThiX2tMMVhwUjM4amdCV3g4TnhJ?oc=5)
+
+---
+

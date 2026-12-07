@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T10:11:15.749Z",
+  "lastCheckedAt": "2026-12-07T10:21:14.305Z",
   "seenPostIds": {
-    "99093125d2cbc9699815ed5acd132b8a1d19b6a1334dc255f6f679596696b787": {
-      "seenAt": "2026-12-04T15:01:36.820Z",
-      "title": "이재명 대통령 지지율 40%…부정평가 50% [한국갤럽] - CBC뉴스",
-      "targetName": "이재명"
-    },
     "9f9d09fc21daaf011b5aa3187d58a2f1e541623df81d8366f7854c2e57eaab4c": {
       "seenAt": "2026-12-04T15:01:37.498Z",
       "title": "이 대통령 \"윤계엄 확신 김민석 '미친' 예측, 국민에 대비 효과\" - YTN",
@@ -2505,33 +2500,29 @@
       "seenAt": "2026-12-07T10:11:17.739Z",
       "title": "박정현 \"정청래, 근거 없는 내부 흔들기 중단해야… 깊은 우려와 유감\" - 대전일보",
       "targetName": "정청래"
+    },
+    "d6fd0ee54bbfcce169c417cf9eb03fb0d926cb88773a80d45c8c007dc193b91e": {
+      "seenAt": "2026-12-07T10:21:14.894Z",
+      "title": "이 대통령, 靑 관저 첫 출근…김민석·정청래 만찬 - 연합뉴스",
+      "targetName": "김민석"
+    },
+    "d6551ab55a7a1e0cb38c6918ec390802fe6aacc20b9a01524d8e72f80b6066a0": {
+      "seenAt": "2026-12-07T10:21:15.727Z",
+      "title": "송영길 의원, 신안·울릉·옹진과 섬 발전 정책세미나 개최 - 서울일보",
+      "targetName": "송영길"
+    },
+    "46de693ad7a8e717d9454e02e46fa2d48b4a9bc7145c85a0bb8cc21e5f269572": {
+      "seenAt": "2026-12-07T10:21:16.361Z",
+      "title": "Fact check: Trump says economic data was purposely faked before the midterm - Houston Chronicle",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "d6fd0ee54bbfcce169c417cf9eb03fb0d926cb88773a80d45c8c007dc193b91e",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "이 대통령, 靑 관저 첫 출근…김민석·정청래 만찬 - 연합뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zODZjdk93SEFPSE9rd2g2WnAzU3VfMDJURW9IYTl4d1hkUERmSXJObGZUUE1nVnVsYXMxV3dVdUpVQ3dxbGpvTmROZG1EV3MwSkhtSVhodFBBWHJFU2hKNdIBYEFVX3lxTE9zODZjdk93SEFPSE9rd2g2WnAzU3VfMDJURW9IYTl4d1hkUERmSXJObGZUUE1nVnVsYXMxV3dVdUpVQ3dxbGpvTmROZG1EV3MwSkhtSVhodFBBWHJFU2hKNQ?oc=5\" target=\"_blank\">이 대통령, 靑 관저 첫 출근…김민석·정청래 만찬</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zODZjdk93SEFPSE9rd2g2WnAzU3VfMDJURW9IYTl4d1hkUERmSXJObGZUUE1nVnVsYXMxV3dVdUpVQ3dxbGpvTmROZG1EV3MwSkhtSVhodFBBWHJFU2hKNdIBYEFVX3lxTE9zODZjdk93SEFPSE9rd2g2WnAzU3VfMDJURW9IYTl4d1hkUERmSXJObGZUUE1nVnVsYXMxV3dVdUpVQ3dxbGpvTmROZG1EV3MwSkhtSVhodFBBWHJFU2hKNQ?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 05:31:42 GMT",
-        "source": "연합뉴스",
-        "ageHours": 4.7
-      },
-      "delivered": [
-        "8fdc3f4b1dbf2dc5122f780054dd64fe1a8a0fcaad00c76ceb9e5b758b49ecc3"
-      ],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "cf0b51f8f80091b78ed3a1104e031be18d22f0e438aa4179131c4993bdd610b7",
-    "title": "박정현 \"정청래, 근거 없는 내부 흔들기 중단해야… 깊은 우려와 유감\" - 대전일보",
+    "postId": "46de693ad7a8e717d9454e02e46fa2d48b4a9bc7145c85a0bb8cc21e5f269572",
+    "title": "Fact check: Trump says economic data was purposely faked before the midterm - Houston Chronicle",
     "bot": "jongsuk_pol_bot",
-    "runId": "47797533209",
-    "sentAt": "2026-12-07T10:11:17.388Z"
+    "runId": "47799235660",
+    "sentAt": "2026-12-07T10:21:16.025Z"
   }
 }
