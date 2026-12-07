@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T23:31:16.123Z",
+  "lastCheckedAt": "2026-12-07T23:41:23.764Z",
   "seenPostIds": {
-    "bdf9fb36140452c84e16c242e17ea298cc11e09005aa3b3be7fdcb41285f6dd8": {
-      "seenAt": "2026-12-05T08:01:16.428Z",
-      "title": "“보수의 심장을 잡아라” 장동혁·한동훈, TK 목장의 결투 [오늘의 여의도] - 이데일리",
-      "targetName": "한동훈"
-    },
-    "33f1262f520cfebe79ccaea28b6e5f39d164075774b014d3d5cd976609aa22d8": {
-      "seenAt": "2026-12-05T08:02:16.034Z",
-      "title": "조국근대화기념사업회, 삽교천권역 경제발전 비전 선포 - 당진시대",
-      "targetName": "조국"
-    },
-    "48982c0328f1f166e6f747147f599856807a551c234a48d67cdb3e757f3366dc": {
-      "seenAt": "2026-12-05T08:11:17.441Z",
-      "title": "한동훈 “‘조작제명’으로 모욕 겪었지만 복귀할 것...보수, 합쳐야 이긴다” - 조선일보",
-      "targetName": "한동훈"
-    },
     "9ec067f408beafe1774a03ca0f52bcf278f5c63818889efd43e062cf0a06e9a8": {
       "seenAt": "2026-12-05T08:21:16.222Z",
       "title": "영주서 “이재명” 선창한 장동혁, ‘번영과 안전’ 꺼낸 한동훈 - 영남일보",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-07T23:31:18.881Z",
       "title": "이준석 \"비전문가 인사검증이 尹정권 몰락의 시작…李, 검증담당자 문책해야\" - 뉴스1",
       "targetName": "이준석"
+    },
+    "f00781f4e532f5b2ca34b8c096615365ce18a8c13cebe89eeb49737b8c4ae2c0": {
+      "seenAt": "2026-12-07T23:41:25.583Z",
+      "title": "[인터뷰] 국군포로의 딸, 아버지의 조국에서 싸워야 했던 이유 - 천지일보",
+      "targetName": "조국"
+    },
+    "e769e3097783696999a550fa1b17baff4ad01b8510511841dc6b096123d4e62f": {
+      "seenAt": "2026-12-07T23:41:26.317Z",
+      "title": "김민석·정청래, 李 대통령 '6시간 중재'에도…갈등은 계속? - 더팩트",
+      "targetName": "김민석"
+    },
+    "4af97c024f0a02c43e680a41e28530a4304b06cb1ccfcba61721389a33b0a6cd": {
+      "seenAt": "2026-12-07T23:41:27.059Z",
+      "title": "정청래 \"만찬서 할 말 다해, 사진 유출 유감\"…김민석 \"화합\"과 온도차 - 머니투데이",
+      "targetName": "김민석"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "f00781f4e532f5b2ca34b8c096615365ce18a8c13cebe89eeb49737b8c4ae2c0",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "[인터뷰] 국군포로의 딸, 아버지의 조국에서 싸워야 했던 이유 - 천지일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9aSDZtYmFVSjFtRTR6SWhPNXlib2ZiSk1MVHMtTkJCaGdpU1d6SUZMU2VDSjlOS2xRdVFDRk1rbXY2QXNZUklEYzVhRUpHS0UzZ1p2MGM3QWktWWh5czdXZnN1bGVtUXo0cHc?oc=5\" target=\"_blank\">[인터뷰] 국군포로의 딸, 아버지의 조국에서 싸워야 했던 이유</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">천지일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9aSDZtYmFVSjFtRTR6SWhPNXlib2ZiSk1MVHMtTkJCaGdpU1d6SUZMU2VDSjlOS2xRdVFDRk1rbXY2QXNZUklEYzVhRUpHS0UzZ1p2MGM3QWktWWh5czdXZnN1bGVtUXo0cHc?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 22:00:00 GMT",
-        "source": "천지일보",
-        "ageHours": 1.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "e769e3097783696999a550fa1b17baff4ad01b8510511841dc6b096123d4e62f",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "김민석·정청래, 李 대통령 '6시간 중재'에도…갈등은 계속? - 더팩트",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ka1BqOWVGMDJ3dERacDlUSTR5TnZVSC05MEJORTdscFhlYUI2UHNLaWlQQjhOa0xsUHJESG1oVFBpWDhSVVF5Y0xlQ0FsUUJUTk92d3JwU0PSAVNBVV95cUxQOWtQU0x0ZFpqTXpRWVdtaDFyUkdaZmNUYVMwZ2tkOG1nV2hUSldTWnlsSjNkeGRwZEFzWlNySXdjdVRzNTllQWE4MHIxMnMxQ1IzWQ?oc=5\" target=\"_blank\">김민석·정청래, 李 대통령 '6시간 중재'에도…갈등은 계속?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">더팩트</font>",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ka1BqOWVGMDJ3dERacDlUSTR5TnZVSC05MEJORTdscFhlYUI2UHNLaWlQQjhOa0xsUHJESG1oVFBpWDhSVVF5Y0xlQ0FsUUJUTk92d3JwU0PSAVNBVV95cUxQOWtQU0x0ZFpqTXpRWVdtaDFyUkdaZmNUYVMwZ2tkOG1nV2hUSldTWnlsSjNkeGRwZEFzWlNySXdjdVRzNTllQWE4MHIxMnMxQ1IzWQ?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 23:06:52 GMT",
-        "source": "더팩트",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "4af97c024f0a02c43e680a41e28530a4304b06cb1ccfcba61721389a33b0a6cd",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "정청래 \"만찬서 할 말 다해, 사진 유출 유감\"…김민석 \"화합\"과 온도차 - 머니투데이",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBSd3JvaFVIRDJmTzBwR09rNkxyT2pqRy1EcnlUSHNLY05YSG9wYXNJTkVVUG9LM280NjdJcXRuYnRhbGZCSWVaMmhqVXI4YjJLeDkwNHJRcndQQzNSN0ZzTEdEUVRIWTRfQmpGa9IBckFVX3lxTFBVRmdXRFhZZUJmX3dZVXIySTNHU01RSkpYc2x3bGJ1YWo3ZDhpZWNYc1dyVFptb2JQVGMxSVdkMDNzSVF3UjlYTFRGZURTbjBfZGNyZFYxWDFNblZfb1I5NC1zNjhtcVB2MHhPeVNYaHRlQQ?oc=5\" target=\"_blank\">정청래 \"만찬서 할 말 다해, 사진 유출 유감\"…김민석 \"화합\"과 온도차</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">머니투데이</font>",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSd3JvaFVIRDJmTzBwR09rNkxyT2pqRy1EcnlUSHNLY05YSG9wYXNJTkVVUG9LM280NjdJcXRuYnRhbGZCSWVaMmhqVXI4YjJLeDkwNHJRcndQQzNSN0ZzTEdEUVRIWTRfQmpGa9IBckFVX3lxTFBVRmdXRFhZZUJmX3dZVXIySTNHU01RSkpYc2x3bGJ1YWo3ZDhpZWNYc1dyVFptb2JQVGMxSVdkMDNzSVF3UjlYTFRGZURTbjBfZGNyZFYxWDFNblZfb1I5NC1zNjhtcVB2MHhPeVNYaHRlQQ?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 23:24:37 GMT",
-        "source": "머니투데이",
-        "ageHours": 0.1
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "6af752b00f6bbe93bcf306f013c023c921ecf688a6563ecfcb68b5be30963bf1",
@@ -2597,13 +2549,29 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "aebc56592437c1b118a1aeec3edbf8842e44e4ecdc9965f05653f148f1bb53c9",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "김민석 \"李만찬 기점으로 힘 합쳐야\"…정청래는 '손잡은 사진' 유출에 유감(종합) - 뉴시스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9COWtReVhJV2p3WmxOZTRuWEk3cVBROTFLTjY4ODJ5RDlvQ3VkelBxY18tamp4TWpFMnpmQnJlZUFzT1A5TVdnakw4MWYxZGNlYU9nLVRmQUdBMHlfbXlWV9IBeEFVX3lxTE9ZbUJYdVdQTnRjeEthcm5CZkhHSTZZQm5Qd3FLVm0wU3dJLUVIX3J4LS10RmVHLURZWk9DRGxSRmtWT1FfUVhZTWdPZUF0Y0FldXNEUzhUVElfQkVDNVEtOWxmMVVwX0lfeUNRblRKdTNtVFEwVXNiUQ?oc=5\" target=\"_blank\">김민석 \"李만찬 기점으로 힘 합쳐야\"…정청래는 '손잡은 사진' 유출에 유감(종합)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴시스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9COWtReVhJV2p3WmxOZTRuWEk3cVBROTFLTjY4ODJ5RDlvQ3VkelBxY18tamp4TWpFMnpmQnJlZUFzT1A5TVdnakw4MWYxZGNlYU9nLVRmQUdBMHlfbXlWV9IBeEFVX3lxTE9ZbUJYdVdQTnRjeEthcm5CZkhHSTZZQm5Qd3FLVm0wU3dJLUVIX3J4LS10RmVHLURZWk9DRGxSRmtWT1FfUVhZTWdPZUF0Y0FldXNEUzhUVElfQkVDNVEtOWxmMVVwX0lfeUNRblRKdTNtVFEwVXNiUQ?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 23:28:31 GMT",
+        "source": "뉴시스",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "74297d2f78bcbe70f86dbb95dd48a63c3574c221d3cdab21efbdb588a704b990",
-    "title": "이준석 \"비전문가 인사검증이 尹정권 몰락의 시작…李, 검증담당자 문책해야\" - 뉴스1",
+    "postId": "4af97c024f0a02c43e680a41e28530a4304b06cb1ccfcba61721389a33b0a6cd",
+    "title": "정청래 \"만찬서 할 말 다해, 사진 유출 유감\"…김민석 \"화합\"과 온도차 - 머니투데이",
     "bot": "jongsuk_pol_bot",
-    "runId": "47945102736",
-    "sentAt": "2026-12-07T23:31:18.519Z"
+    "runId": "47946716435",
+    "sentAt": "2026-12-07T23:41:26.690Z"
   }
 }

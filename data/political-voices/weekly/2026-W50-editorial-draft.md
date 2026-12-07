@@ -3004,3 +3004,42 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** [인터뷰] 국군포로의 딸, 아버지의 조국에서 싸워야 했던 이유 - 천지일보
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 국군포로의 딸, 아버지의 조국에서 싸워야 했던 이유
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE9aSDZtYmFVSjFtRTR6SWhPNXlib2ZiSk1MVHMtTkJCaGdpU1d6SUZMU2VDSjlOS2xRdVFDRk1rbXY2QXNZUklEYzVhRUpHS0UzZ1p2MGM3QWktWWh5czdXZnN1bGVtUXo0cHc?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석·정청래, 李 대통령 '6시간 중재'에도…갈등은 계속? - 더팩트
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석·정청래, 李 대통령 '6시간 중재'에도…갈등은 계속?
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ka1BqOWVGMDJ3dERacDlUSTR5TnZVSC05MEJORTdscFhlYUI2UHNLaWlQQjhOa0xsUHJESG1oVFBpWDhSVVF5Y0xlQ0FsUUJUTk92d3JwU0PSAVNBVV95cUxQOWtQU0x0ZFpqTXpRWVdtaDFyUkdaZmNUYVMwZ2tkOG1nV2hUSldTWnlsSjNkeGRwZEFzWlNySXdjdVRzNTllQWE4MHIxMnMxQ1IzWQ?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래 "만찬서 할 말 다해, 사진 유출 유감"…김민석 "화합"과 온도차 - 머니투데이
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 "만찬서 할 말 다해, 사진 유출 유감"…김민석 "화합"과 온도차
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTFBSd3JvaFVIRDJmTzBwR09rNkxyT2pqRy1EcnlUSHNLY05YSG9wYXNJTkVVUG9LM280NjdJcXRuYnRhbGZCSWVaMmhqVXI4YjJLeDkwNHJRcndQQzNSN0ZzTEdEUVRIWTRfQmpGa9IBckFVX3lxTFBVRmdXRFhZZUJmX3dZVXIySTNHU01RSkpYc2x3bGJ1YWo3ZDhpZWNYc1dyVFptb2JQVGMxSVdkMDNzSVF3UjlYTFRGZURTbjBfZGNyZFYxWDFNblZfb1I5NC1zNjhtcVB2MHhPeVNYaHRlQQ?oc=5)
+
+---
+
