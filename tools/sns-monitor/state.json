@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T09:11:18.233Z",
+  "lastCheckedAt": "2026-12-07T09:21:22.995Z",
   "seenPostIds": {
-    "a12050a78dbdafbdc5481572095730b077affe686e3707358e305861496676f4": {
-      "seenAt": "2026-12-04T13:31:19.814Z",
-      "title": "이 대통령, 7일 만찬 중재 나서지만...정청래, 여전한 앙금 - YTN",
-      "targetName": "정청래"
-    },
-    "173d79ef9a781c6516e7b54536019284872413cc3972672edbf32c90f086c1f0": {
-      "seenAt": "2026-12-04T13:41:23.342Z",
-      "title": "함명준 고성군수, 송영길·이인영 국회의원 만나 지역 현안 해결·국회 지원 요청 - 뉴데일리",
-      "targetName": "송영길"
-    },
     "a709c482ec314c5d250a6852c94db26a9351f37fd8e93a70ced04cd65947a584": {
       "seenAt": "2026-12-04T13:51:17.009Z",
       "title": "Trump has Nvidia CEO Jensen Huang’s back — for now - The Washington Post",
@@ -2510,14 +2500,24 @@
       "seenAt": "2026-12-07T09:11:20.116Z",
       "title": "이준석, 한준호 `양치기 소년` 저격글 되돌려주며 `진실된 이력 몇 개나 되나, 사퇴하라` - 매일신문",
       "targetName": "이준석"
+    },
+    "c2697957191fadb597adc5654f3447a3019983b5ea3ac1b8bf28e22f2c3fd362": {
+      "seenAt": "2026-12-07T09:21:24.560Z",
+      "title": "한동훈 \"'허언증' 한준호, 장관 후보·국회의원 모두 사퇴해야\" - 뉴시스",
+      "targetName": "한동훈"
+    },
+    "1a7c709c97192b5f2dcb6477191011c2b64a275db7c0ca884cb1458a91d535f9": {
+      "seenAt": "2026-12-07T09:21:25.172Z",
+      "title": "송영길 의원, 전북 특별강연서 ‘전북 대전환 5대 비전’ 제시 - 전북도민일보",
+      "targetName": "송영길"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "ed2b053435a4158f52aea0c80c518ef904447584ead174c1b0bee5c3efcccd2d",
-    "title": "이준석, 한준호 `양치기 소년` 저격글 되돌려주며 `진실된 이력 몇 개나 되나, 사퇴하라` - 매일신문",
+    "postId": "1a7c709c97192b5f2dcb6477191011c2b64a275db7c0ca884cb1458a91d535f9",
+    "title": "송영길 의원, 전북 특별강연서 ‘전북 대전환 5대 비전’ 제시 - 전북도민일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47787362446",
-    "sentAt": "2026-12-07T09:11:19.804Z"
+    "runId": "47789038853",
+    "sentAt": "2026-12-07T09:21:24.856Z"
   }
 }

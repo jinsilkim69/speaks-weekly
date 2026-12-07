@@ -1873,3 +1873,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 "'허언증' 한준호, 장관 후보·국회의원 모두 사퇴해야" - 뉴시스
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 "'허언증' 한준호, 장관 후보·국회의원 모두 사퇴해야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTFBYTHhSM1R2NlR2dTJDc1Z5SjFLbGVhNUxVdlhtc0tDSEtpUDVHSW5TWHYtTzBGb1FJMWx3RkFEXzI3TFVmT0tvZXlKR25tVE0zMDJtWlVXQTduVEYzTlpic1JUcWRPcl9aOHZTc3BXbFdXaFljUG8yX9IBeEFVX3lxTFBYTHhSM1R2NlR2dTJDc1Z5SjFLbGVhNUxVdlhtc0tDSEtpUDVHSW5TWHYtTzBGb1FJMWx3RkFEXzI3TFVmT0tvZXlKR25tVE0zMDJtWlVXQTduVEYzTlpic1JUcWRPcl9aOHZTc3BXbFdXaFljUG8yXw?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길 의원, 전북 특별강연서 ‘전북 대전환 5대 비전’ 제시 - 전북도민일보
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 의원, 전북 특별강연서 ‘전북 대전환 5대 비전’ 제시
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMihwFBVV95cUxQa01oa05OLTR1ZlNZNGc4SGI5bnF5UkdVYS1XMklMb1JybEtNYmp2YzNyZkdQMU5fc1dBaUJBeGpIekpvWTZFeEZUdGpBUFByRTJvUkI2NF9Ub0VTTS1RZV9xVXVxSUdaMWdicW1yNFBnVW9NbG5LdERxbUZOYlVOS1NpaDV6NFk?oc=5)
+
+---
+
