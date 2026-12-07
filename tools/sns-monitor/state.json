@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T04:01:13.985Z",
+  "lastCheckedAt": "2026-12-07T04:11:18.493Z",
   "seenPostIds": {
-    "97b641cf5de6ee800fd7d83b409097776d71b9994d8c070ff6d4d26d60be4b01": {
-      "seenAt": "2026-12-04T07:11:16.754Z",
-      "title": "李대통령 \"김민석·박선원 분석, 계엄 예측·신속 대응에 큰 도움\" - 중앙이코노미뉴스",
-      "targetName": "김민석"
-    },
     "c4d9e71f3f96a9da56b4ea7298d7d3f631ff88b115e562a3e9bdbce02e829f59": {
       "seenAt": "2026-12-04T07:21:16.753Z",
       "title": "정청래 \"최민희가 2년 징계면 김민석은 20년\"…친청계 공세 고삐 - 연합뉴스TV",
@@ -2505,14 +2500,24 @@
       "seenAt": "2026-12-07T04:01:15.145Z",
       "title": "[속보] 조국혁신당, ‘한준호 의혹 유포 배후설’ 일축…“전혀 사실 아냐” - 경기일보",
       "targetName": "조국"
+    },
+    "1448ab6c09cdf027afbba9d9f8e3e0d128ba87db4e709043525c4937bb1c1d2a": {
+      "seenAt": "2026-12-07T04:11:19.660Z",
+      "title": "조국혁신당 최고위 발언하는 신장식 대표 - 연합뉴스",
+      "targetName": "신장식"
+    },
+    "87878153ca1c412c24de5d147e71c89f7db4b5a479abbb6262a3b042710999b3": {
+      "seenAt": "2026-12-07T04:11:20.230Z",
+      "title": "Trump blames Fed for ‘dead’ housing market, demands immediate major rate cut - The Hill",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "2e6fadab3da1a8202ad7f3a49361dfa90d9cb69d9290598eda878d56612b531b",
-    "title": "[속보] 조국혁신당, ‘한준호 의혹 유포 배후설’ 일축…“전혀 사실 아냐” - 경기일보",
+    "postId": "87878153ca1c412c24de5d147e71c89f7db4b5a479abbb6262a3b042710999b3",
+    "title": "Trump blames Fed for ‘dead’ housing market, demands immediate major rate cut - The Hill",
     "bot": "jongsuk_pol_bot",
-    "runId": "47746252952",
-    "sentAt": "2026-12-07T04:01:14.587Z"
+    "runId": "47747429421",
+    "sentAt": "2026-12-07T04:11:19.944Z"
   }
 }
