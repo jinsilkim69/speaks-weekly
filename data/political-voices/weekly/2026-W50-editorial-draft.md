@@ -2328,3 +2328,29 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** [맞수토론] 만찬 앞두고 반기 든 정청래…김민석 "분열적 태도 금물" - JTBC
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 만찬 앞두고 반기 든 정청래…김민석 "분열적 태도 금물"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lNUxsWEhmWVBmY0N1NU13TnBFTXM0bnV2NUxhTEEwZjZLZWg2UGVsS3I4NUtsdWFGQi0yV2Z3SHhQeG1lV2M2Zm4yVzhLa24wV1E?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당, ‘한준호 의혹 유포 배후설’ 일축… “허위사실 유포” - 채널A
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당, ‘한준호 의혹 유포 배후설’ 일축… “허위사실 유포”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5heDlJNjhJTmJTN0x1OG1MSHRFOUhEQkJfYWduSzZfcC1YWUZpOEJQdWpNM3NVOUE1OGVxYmVoWkxoNkJCUnBEcVBEUlhKVWo5V1NiaHBNMW1qYmU0ZnfSAWNBVV95cUxOeWZ3Sm9Ed3Z5ZnFaaVY4MW41NUgwZTFJcVYzQ0lSWUdNZkd4M2FYSHVFc3A5NVRkZjUzV0ZBRUx4QzliRklGZTFVUUxxMF9oeUd1ODBVMFJkR1FZTVNVd2VMTFU?oc=5)
+
+---
+
