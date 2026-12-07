@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T08:41:17.384Z",
+  "lastCheckedAt": "2026-12-07T08:51:18.540Z",
   "seenPostIds": {
-    "be4b954b171ae333b0d145c5dec89e029c2ab4c76bafd72ad0ddea37fd2a5a3c": {
-      "seenAt": "2026-12-04T12:31:19.028Z",
-      "title": "Trump posts surreal AI version of himself starring in It’s a Wonderful Life – and Ronald Reagan’s there too - The Independent",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "782186acfd712876b67fe3e7fed60b396e595d22237ab0c920989198e65312a0": {
-      "seenAt": "2026-12-04T12:41:16.632Z",
-      "title": "이 대통령, 7일 만찬 중재 나서지만...정청래, 여전한 앙금 - YTN",
-      "targetName": "정청래"
-    },
-    "d66faa37ece4dd0d7a057d1287b5582579ad09272d63d2941a04621bc28db3ac": {
-      "seenAt": "2026-12-04T12:41:17.322Z",
-      "title": "정청래 “노무현 전 대통령과 같은 심정···시끄럽다고 계파 갈등 덮고 갈 수 없어” - 경향신문",
-      "targetName": "정청래"
-    },
     "385b9bab95cf0d1ec9819bb05e64bcab2f7ef1d40586ade8fa8899d105d57cf9": {
       "seenAt": "2026-12-04T13:31:18.461Z",
       "title": "이재명 대통령 \"특검 끝났다고 진상규명 끝난 것 아니다\" | - 연합투데이",
@@ -2515,14 +2500,19 @@
       "seenAt": "2026-12-07T08:41:20.080Z",
       "title": "이 대통령, 靑 관저 첫 출근…김민석·정청래 만찬 - 연합뉴스TV",
       "targetName": "김민석"
+    },
+    "28dde4a2cfcb7069d2fc2ae603351df5950012c30006c182cbd6a5635ff78f03": {
+      "seenAt": "2026-12-07T08:51:20.038Z",
+      "title": "자세 낮추나 했더니…김민석 “분열적 언어나 태도는 금물” 정청래 겨냥했나 - 매일경제",
+      "targetName": "김민석"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "75f2c80ce81edbc8b936b0aa15690d7507b83330970e5bf8f0b0e8d5ef6e81b3",
-    "title": "이 대통령, 靑 관저 첫 출근…김민석·정청래 만찬 - 연합뉴스TV",
+    "postId": "28dde4a2cfcb7069d2fc2ae603351df5950012c30006c182cbd6a5635ff78f03",
+    "title": "자세 낮추나 했더니…김민석 “분열적 언어나 태도는 금물” 정청래 겨냥했나 - 매일경제",
     "bot": "jongsuk_pol_bot",
-    "runId": "47782624152",
-    "sentAt": "2026-12-07T08:41:19.730Z"
+    "runId": "47784177436",
+    "sentAt": "2026-12-07T08:51:19.445Z"
   }
 }
