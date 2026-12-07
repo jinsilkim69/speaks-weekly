@@ -2926,3 +2926,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 청와대 만찬 3시간 뒤 정청래 “김민석과 찍은 사진 유출 유감” - 에너지경제신문
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 청와대 만찬 3시간 뒤 정청래 “김민석과 찍은 사진 유출 유감”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LbEpuWDN3UTRzdnBUZWxLY1o3M1BMQkMyTmc2YUdfMDl4U1JJa3p0MHVQU010V29zYlhid2RaMS1SeUQ0VXEtVktZSXpBLTZKZnpjMl9tcnRQNDg?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래, 김민석 투샷에 "하도 찍자 해서 찍었는데 유출…유감" - JTBC
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 김민석 투샷에 "하도 찍자 해서 찍었는데 유출…유감"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCaWdnTGJBa2h0M1cwbGhPamtDYnBvbUJLTXQ1RlBYMWVLRDdPekViQ2JnV0VnbHBzWlV4VmFlcFc4Q0VGV0gzZjB4WG1sR3FBNnZTQQ?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** [속보] `하도 찍자 해서 찍었는데`…정청래, 김민석과 `활짝` 웃는 사진 유출 `유감` - 부산일보
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] `하도 찍자 해서 찍었는데`…정청래, 김민석과 `활짝` 웃는 사진 유출 `유감`
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidEFVX3lxTFAxNUhCZGtXTjE0SVEyQWhYcUVJT2tFZWh6S2pESDVZWnI4eFpZZWJyUmtPUkJMcHlMQjJPSW5hLUNHazdWWUd6QnBySlNRVHN6NW92d3ZRb3dURVhOcVlVYzVzOXc3VDNDV01ocnJ6eE90ZUkx?oc=5)
+
+---
+

@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T23:11:16.868Z",
+  "lastCheckedAt": "2026-12-07T23:21:15.902Z",
   "seenPostIds": {
-    "81c6d362d7f42c9cd1834c430fef399d8f56b50af9f22266b7156520bf8215c8": {
-      "seenAt": "2026-12-05T07:41:22.880Z",
-      "title": "US: Trump appoints UN ambassador Mike Waltz as press secretary - DW.com",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "6e48f204ca67717c3e5f82f2286d7b49b682a31a6f6375d4f6e447bf4d3997af": {
-      "seenAt": "2026-12-05T07:51:23.827Z",
-      "title": "정청래 \"사과는 피해자가 그만하랄 때까지\"…故 노무현 탄핵 정국까지 소환 - 매일신문",
-      "targetName": "정청래"
-    },
-    "e230ab63dd516e885710d4d725c33c6b14bd1b3797febb385b719455542e8c7d": {
-      "seenAt": "2026-12-05T07:51:24.554Z",
-      "title": "외교부 '조국 日입국거부 요인은 형 선고 이력'…독도 방문과 무관 - 뉴스통",
-      "targetName": "조국"
-    },
     "367c2cf823bfc0a31a3292a9103253c174ea992817881e73ceeccaa6edd8e5a8": {
       "seenAt": "2026-12-05T07:51:25.137Z",
       "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan - CNBC",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-07T23:11:19.802Z",
       "title": "“하도 찍자해서” 정청래, 청와대 만찬 사진 공개에 불쾌감 - 헤럴드경제",
       "targetName": "정청래"
+    },
+    "90d4971f22d2f2227f43297a94f4b8442096e95ae55695c40620280b0bdcc482": {
+      "seenAt": "2026-12-07T23:21:17.373Z",
+      "title": "청와대 만찬 3시간 뒤 정청래 “김민석과 찍은 사진 유출 유감” - 에너지경제신문",
+      "targetName": "정청래"
+    },
+    "2fdf83b0458a88be3d11f438f4dc4027727e403bf8612917ad20d7340d267388": {
+      "seenAt": "2026-12-07T23:21:18.134Z",
+      "title": "정청래, 김민석 투샷에 \"하도 찍자 해서 찍었는데 유출…유감\" - JTBC",
+      "targetName": "김민석"
+    },
+    "9226a4732450400d694b6b466f36a1fcde7196c8a7d95760391d55366e9e0bde": {
+      "seenAt": "2026-12-07T23:21:18.861Z",
+      "title": "[속보] `하도 찍자 해서 찍었는데`…정청래, 김민석과 `활짝` 웃는 사진 유출 `유감` - 부산일보",
+      "targetName": "김민석"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "90d4971f22d2f2227f43297a94f4b8442096e95ae55695c40620280b0bdcc482",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "청와대 만찬 3시간 뒤 정청래 “김민석과 찍은 사진 유출 유감” - 에너지경제신문",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LbEpuWDN3UTRzdnBUZWxLY1o3M1BMQkMyTmc2YUdfMDl4U1JJa3p0MHVQU010V29zYlhid2RaMS1SeUQ0VXEtVktZSXpBLTZKZnpjMl9tcnRQNDg?oc=5\" target=\"_blank\">청와대 만찬 3시간 뒤 정청래 “김민석과 찍은 사진 유출 유감”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">에너지경제신문</font>",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LbEpuWDN3UTRzdnBUZWxLY1o3M1BMQkMyTmc2YUdfMDl4U1JJa3p0MHVQU010V29zYlhid2RaMS1SeUQ0VXEtVktZSXpBLTZKZnpjMl9tcnRQNDg?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 22:49:18 GMT",
-        "source": "에너지경제신문",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "2fdf83b0458a88be3d11f438f4dc4027727e403bf8612917ad20d7340d267388",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "정청래, 김민석 투샷에 \"하도 찍자 해서 찍었는데 유출…유감\" - JTBC",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCaWdnTGJBa2h0M1cwbGhPamtDYnBvbUJLTXQ1RlBYMWVLRDdPekViQ2JnV0VnbHBzWlV4VmFlcFc4Q0VGV0gzZjB4WG1sR3FBNnZTQQ?oc=5\" target=\"_blank\">정청래, 김민석 투샷에 \"하도 찍자 해서 찍었는데 유출…유감\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">JTBC</font>",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCaWdnTGJBa2h0M1cwbGhPamtDYnBvbUJLTXQ1RlBYMWVLRDdPekViQ2JnV0VnbHBzWlV4VmFlcFc4Q0VGV0gzZjB4WG1sR3FBNnZTQQ?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 23:00:00 GMT",
-        "source": "JTBC",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "9226a4732450400d694b6b466f36a1fcde7196c8a7d95760391d55366e9e0bde",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "[속보] `하도 찍자 해서 찍었는데`…정청래, 김민석과 `활짝` 웃는 사진 유출 `유감` - 부산일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFAxNUhCZGtXTjE0SVEyQWhYcUVJT2tFZWh6S2pESDVZWnI4eFpZZWJyUmtPUkJMcHlMQjJPSW5hLUNHazdWWUd6QnBySlNRVHN6NW92d3ZRb3dURVhOcVlVYzVzOXc3VDNDV01ocnJ6eE90ZUkx?oc=5\" target=\"_blank\">[속보] `하도 찍자 해서 찍었는데`…정청래, 김민석과 `활짝` 웃는 사진 유출 `유감`</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">부산일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxNUhCZGtXTjE0SVEyQWhYcUVJT2tFZWh6S2pESDVZWnI4eFpZZWJyUmtPUkJMcHlMQjJPSW5hLUNHazdWWUd6QnBySlNRVHN6NW92d3ZRb3dURVhOcVlVYzVzOXc3VDNDV01ocnJ6eE90ZUkx?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 23:06:24 GMT",
-        "source": "부산일보",
-        "ageHours": 0.1
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "60e2fc5dd8a50b747501b099a9c311a58fc14af757fabc45960dfd157791bb09",
@@ -2629,13 +2581,29 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "e769e3097783696999a550fa1b17baff4ad01b8510511841dc6b096123d4e62f",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "김민석·정청래, 李 대통령 '6시간 중재'에도…갈등은 계속? - 더팩트",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ka1BqOWVGMDJ3dERacDlUSTR5TnZVSC05MEJORTdscFhlYUI2UHNLaWlQQjhOa0xsUHJESG1oVFBpWDhSVVF5Y0xlQ0FsUUJUTk92d3JwU0PSAVNBVV95cUxQOWtQU0x0ZFpqTXpRWVdtaDFyUkdaZmNUYVMwZ2tkOG1nV2hUSldTWnlsSjNkeGRwZEFzWlNySXdjdVRzNTllQWE4MHIxMnMxQ1IzWQ?oc=5\" target=\"_blank\">김민석·정청래, 李 대통령 '6시간 중재'에도…갈등은 계속?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">더팩트</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ka1BqOWVGMDJ3dERacDlUSTR5TnZVSC05MEJORTdscFhlYUI2UHNLaWlQQjhOa0xsUHJESG1oVFBpWDhSVVF5Y0xlQ0FsUUJUTk92d3JwU0PSAVNBVV95cUxQOWtQU0x0ZFpqTXpRWVdtaDFyUkdaZmNUYVMwZ2tkOG1nV2hUSldTWnlsSjNkeGRwZEFzWlNySXdjdVRzNTllQWE4MHIxMnMxQ1IzWQ?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 23:06:52 GMT",
+        "source": "더팩트",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "bfadab60a5586a84c50dc74fe1f21c16ca63f3c8ddd0251a925505d9179ecade",
-    "title": "“하도 찍자해서” 정청래, 청와대 만찬 사진 공개에 불쾌감 - 헤럴드경제",
+    "postId": "9226a4732450400d694b6b466f36a1fcde7196c8a7d95760391d55366e9e0bde",
+    "title": "[속보] `하도 찍자 해서 찍었는데`…정청래, 김민석과 `활짝` 웃는 사진 유출 `유감` - 부산일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47941780559",
-    "sentAt": "2026-12-07T23:11:19.425Z"
+    "runId": "47943476302",
+    "sentAt": "2026-12-07T23:21:18.493Z"
   }
 }
