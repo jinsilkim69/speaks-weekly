@@ -1223,3 +1223,42 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump reveals stunning vision for Lincoln Memorial waterfront promenade - Fox News
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump reveals stunning vision for Lincoln Memorial waterfront promenade
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiogFBVV95cUxNRnJDT3dqeG41a3RxMnpRQjdEQXJBNUhnMGcyTFNEeDUzNG9yVkJDYVRoVWl1bjk1Y1F2MG5DTTJ4ZVdRYlhYbTU1YnFiT0poek8yWWlyc29NbFo5U2R2YVFMYWRubTd5cEpyY2V0eG9DRW80bG5IRUstTFUxNDcxemJzSGdiQUVyTXlfRlFaQUtjYU1Ya0ppZWZfSERGZl96bUHSAacBQVVfeXFMUGNsTHBqRWppTWIyWllyenVHTnVlTjcydXhYWi1sYUZmY2hFWGxnUkg4LUsxZzZkR1k2eVJRNmR5Y2hRNmFZM1JrdjJfSnE5R1JpcEZueWtoSHdNcTJpeDJmRVlEWnE1b3NndHVyQTlBT2dYalo2SmJlekotaXc3c3VfRUFwYmRoVTVQdEhwQVA5Zm9jbFJVeFE5Y3ZsY2RlVWI2VVNwWW8?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 김민석 "한준호 삶 객관적 평가"…한동훈 "또다시 명언" - 국제뉴스
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "한준호 삶 객관적 평가"…한동훈 "또다시 명언"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE4zS01JMlZpQzk3X2poSVJvLXkyWWZ5UkhmNE1UcFRUUXZFY0R0ZVlRT1BlWEZ0cC1BLWU5QnhMQlE1bGcxQzZaLWgwcmM1Z2d3eXdTdzB4OTZHTlJVXzkzdDZyX3FfU2VWN2syM09B?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 "한준호 삶 객관적 평가"…한동훈 "또다시 명언" - 국제뉴스
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "한준호 삶 객관적 평가"…한동훈 "또다시 명언"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE4zS01JMlZpQzk3X2poSVJvLXkyWWZ5UkhmNE1UcFRUUXZFY0R0ZVlRT1BlWEZ0cC1BLWU5QnhMQlE1bGcxQzZaLWgwcmM1Z2d3eXdTdzB4OTZHTlJVXzkzdDZyX3FfU2VWN2syM09B?oc=5)
+
+---
+

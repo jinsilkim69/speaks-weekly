@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T05:01:15.651Z",
+  "lastCheckedAt": "2026-12-07T05:11:33.009Z",
   "seenPostIds": {
-    "9a55f0f187a2a33a18519e2a9e9ebf2a5bad0fd8b3dc69d0e605e3a8c411de02": {
-      "seenAt": "2026-12-04T08:21:20.951Z",
-      "title": "'한동훈 가처분 인용' 확신론 경계하는 친한계…\"신중히 지켜봐야\" 등 [12/4(금) 데일리안 퇴근길 뉴스] - 데일리안",
-      "targetName": "한동훈"
-    },
-    "877f51a9fdf09393555f479ede4530c957fb3236b33d23cfd616dbb94137901d": {
-      "seenAt": "2026-12-04T08:21:21.549Z",
-      "title": "李 대통령 \"김민석 尹 계엄 예측, 대응에 큰 도움 됐다\" - 한국경제",
-      "targetName": "김민석"
-    },
-    "b46b226625b95df7ab0aaebb59a45a3e51d8ec93ba737ea93109232fa98f204f": {
-      "seenAt": "2026-12-04T08:21:22.161Z",
-      "title": "李대통령 김민석 미친 계엄 예측, 효과 분명했다 - 아주경제",
-      "targetName": "김민석"
-    },
     "b94d21fc691d648918bc28dbe79ed2d0e32de7a58e1049b423993be056d0466f": {
       "seenAt": "2026-12-04T08:31:16.029Z",
       "title": "이 대통령 `尹계엄 선포 확신했다…김민석 `미친` 예측이 국민들에 대비 효과` - 부산일보",
@@ -2515,31 +2500,46 @@
       "seenAt": "2026-12-07T05:01:18.457Z",
       "title": "김민석 때리며 靑 겨눈 정청래 - 조선일보",
       "targetName": "김민석"
+    },
+    "dba82a2feaeaff7b1882c97c874f3a9aef5acc218d4f47e774bbcec49334a760": {
+      "seenAt": "2026-12-07T05:11:34.803Z",
+      "title": "Trump reveals stunning vision for Lincoln Memorial waterfront promenade - Fox News",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "79cdc31ec490b4ddfd41501931b0ffdb38007f885b2d1d8344ab8e9f79630bf9": {
+      "seenAt": "2026-12-07T05:11:35.563Z",
+      "title": "김민석 \"한준호 삶 객관적 평가\"…한동훈 \"또다시 명언\" - 국제뉴스",
+      "targetName": "한동훈"
+    },
+    "40f26dddb48fcf4f1136f1d4e0dcc4ace24126a4d6f784fa522b9dd52a0f6509": {
+      "seenAt": "2026-12-07T05:11:36.320Z",
+      "title": "김민석 \"한준호 삶 객관적 평가\"…한동훈 \"또다시 명언\" - 국제뉴스",
+      "targetName": "김민석"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "dba82a2feaeaff7b1882c97c874f3a9aef5acc218d4f47e774bbcec49334a760",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Trump reveals stunning vision for Lincoln Memorial waterfront promenade - Fox News",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNRnJDT3dqeG41a3RxMnpRQjdEQXJBNUhnMGcyTFNEeDUzNG9yVkJDYVRoVWl1bjk1Y1F2MG5DTTJ4ZVdRYlhYbTU1YnFiT0poek8yWWlyc29NbFo5U2R2YVFMYWRubTd5cEpyY2V0eG9DRW80bG5IRUstTFUxNDcxemJzSGdiQUVyTXlfRlFaQUtjYU1Ya0ppZWZfSERGZl96bUHSAacBQVVfeXFMUGNsTHBqRWppTWIyWllyenVHTnVlTjcydXhYWi1sYUZmY2hFWGxnUkg4LUsxZzZkR1k2eVJRNmR5Y2hRNmFZM1JrdjJfSnE5R1JpcEZueWtoSHdNcTJpeDJmRVlEWnE1b3NndHVyQTlBT2dYalo2SmJlekotaXc3c3VfRUFwYmRoVTVQdEhwQVA5Zm9jbFJVeFE5Y3ZsY2RlVWI2VVNwWW8?oc=5\" target=\"_blank\">Trump reveals stunning vision for Lincoln Memorial waterfront promenade</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fox News</font>",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRnJDT3dqeG41a3RxMnpRQjdEQXJBNUhnMGcyTFNEeDUzNG9yVkJDYVRoVWl1bjk1Y1F2MG5DTTJ4ZVdRYlhYbTU1YnFiT0poek8yWWlyc29NbFo5U2R2YVFMYWRubTd5cEpyY2V0eG9DRW80bG5IRUstTFUxNDcxemJzSGdiQUVyTXlfRlFaQUtjYU1Ya0ppZWZfSERGZl96bUHSAacBQVVfeXFMUGNsTHBqRWppTWIyWllyenVHTnVlTjcydXhYWi1sYUZmY2hFWGxnUkg4LUsxZzZkR1k2eVJRNmR5Y2hRNmFZM1JrdjJfSnE5R1JpcEZueWtoSHdNcTJpeDJmRVlEWnE1b3NndHVyQTlBT2dYalo2SmJlekotaXc3c3VfRUFwYmRoVTVQdEhwQVA5Zm9jbFJVeFE5Y3ZsY2RlVWI2VVNwWW8?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 03:51:23 GMT",
-        "source": "Fox News",
-        "ageHours": 1.2
+        "id": "f46a6966d52ed2e118729014bfd221d4e88a48479d09479353e36cc933997fd1",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "정년 65세 시대 논쟁 확산…이중근 대한노인회장의 고령사회 구상, 조국 세대연대로 잇다 - 인천일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE8ybGJ0Q0VWbWxTMm5GS3JNRkZ3UHhPTG1NdXJOVWhZcFZIbEZJOTBlcWswVVpiU1l4aVJYeUJGUURWQUc1VU5JMm5GWXh1UjVCY1BoTEJISHVpZFFMSWRxdm9yRl9YV1hnZDZrN3dqSGE?oc=5\" target=\"_blank\">정년 65세 시대 논쟁 확산…이중근 대한노인회장의 고령사회 구상, 조국 세대연대로 잇다</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">인천일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8ybGJ0Q0VWbWxTMm5GS3JNRkZ3UHhPTG1NdXJOVWhZcFZIbEZJOTBlcWswVVpiU1l4aVJYeUJGUURWQUc1VU5JMm5GWXh1UjVCY1BoTEJISHVpZFFMSWRxdm9yRl9YV1hnZDZrN3dqSGE?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 04:56:00 GMT",
+        "source": "인천일보",
+        "ageHours": 0.3
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "ab48687454f88c92502258b64bb25a5402372c796345ca2f785e1cc91bf98cac",
-    "title": "김민석 때리며 靑 겨눈 정청래 - 조선일보",
+    "postId": "40f26dddb48fcf4f1136f1d4e0dcc4ace24126a4d6f784fa522b9dd52a0f6509",
+    "title": "김민석 \"한준호 삶 객관적 평가\"…한동훈 \"또다시 명언\" - 국제뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "47753209708",
-    "sentAt": "2026-12-07T05:01:18.089Z"
+    "runId": "47754377201",
+    "sentAt": "2026-12-07T05:11:35.944Z"
   }
 }
