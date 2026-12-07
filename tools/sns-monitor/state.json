@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T04:11:18.493Z",
+  "lastCheckedAt": "2026-12-07T04:21:18.093Z",
   "seenPostIds": {
-    "c4d9e71f3f96a9da56b4ea7298d7d3f631ff88b115e562a3e9bdbce02e829f59": {
-      "seenAt": "2026-12-04T07:21:16.753Z",
-      "title": "정청래 \"최민희가 2년 징계면 김민석은 20년\"…친청계 공세 고삐 - 연합뉴스TV",
-      "targetName": "정청래"
-    },
-    "17486bc0914773b557919ee1b9a1a9af39f56a4f75b8c2b8ad4ee53f393b01e6": {
-      "seenAt": "2026-12-04T07:21:17.386Z",
-      "title": "차기 정치지도자 선호도 한동훈 10%·오세훈 8%·조국 6% [한국갤럽] - 뉴스핌",
-      "targetName": "조국"
-    },
     "78d49ec3a95342efe96d0b3720f8efceb00bebc0053f73816c341df115a05c1c": {
       "seenAt": "2026-12-04T07:21:18.060Z",
       "title": "이재명 “김민석의 ‘미친’ 계엄 예측, 효과·대비 유효했다” - 경기일보",
@@ -2510,14 +2500,24 @@
       "seenAt": "2026-12-07T04:11:20.230Z",
       "title": "Trump blames Fed for ‘dead’ housing market, demands immediate major rate cut - The Hill",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "e094cd2a625d4f3272c1ef88ffdd8fd6d6080833bb526c3cdaeb2aaad41a364b": {
+      "seenAt": "2026-12-07T04:21:19.791Z",
+      "title": "한동훈 \"김민석, '한준호 감싸기'…전국 난리 났는데 코미디\" - 아이뉴스24",
+      "targetName": "김민석"
+    },
+    "65e90cf83d9de6cbae650745ee20034785463759071713d01248a1976f8b935a": {
+      "seenAt": "2026-12-07T04:21:20.601Z",
+      "title": "정청래 ˝민주당 무능·무책임˝ 김민석에 '반기'...李대통령 靑 만찬서 중재 나서나:서울의 소리 - 서울의 소리",
+      "targetName": "김민석"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "87878153ca1c412c24de5d147e71c89f7db4b5a479abbb6262a3b042710999b3",
-    "title": "Trump blames Fed for ‘dead’ housing market, demands immediate major rate cut - The Hill",
+    "postId": "65e90cf83d9de6cbae650745ee20034785463759071713d01248a1976f8b935a",
+    "title": "정청래 ˝민주당 무능·무책임˝ 김민석에 '반기'...李대통령 靑 만찬서 중재 나서나:서울의 소리 - 서울의 소리",
     "bot": "jongsuk_pol_bot",
-    "runId": "47747429421",
-    "sentAt": "2026-12-07T04:11:19.944Z"
+    "runId": "47748646702",
+    "sentAt": "2026-12-07T04:21:20.190Z"
   }
 }

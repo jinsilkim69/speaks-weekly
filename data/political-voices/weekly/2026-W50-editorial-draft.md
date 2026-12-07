@@ -1093,3 +1093,29 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 한동훈 "김민석, '한준호 감싸기'…전국 난리 났는데 코미디" - 아이뉴스24
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 "김민석, '한준호 감싸기'…전국 난리 났는데 코미디"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBacGhPMXNwZG5jU2JYeENpWWo5NUc5V3QzWGZHaU5VUTVjLXdsTFIyQ1dsMV9Db25jcW5wRnItNllZd2d3UzFucl9yaw?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래 ˝민주당 무능·무책임˝ 김민석에 '반기'...李대통령 靑 만찬서 중재 나서나:서울의 소리 - 서울의 소리
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 ˝민주당 무능·무책임˝ 김민석에 '반기'...李대통령 靑 만찬서 중재 나서나:서울의 소리
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiPEFVX3lxTE4zYXJQVThzekh3SzFwOVcxRkI0dy1CdUFSZWI5ZnJlRkstZHJvaGo0VEZZVmU4SktRXzQwT9IBWEFVX3lxTFBjTUVSTFFad1REdTNQeWIxVlJ4ZXNqOXhIZ2tkTUw4eDdGV0tiU3hDYTZDbEp6SXpPVEZKZTVxUWRLZnh0NVFkZWptZ0RRNHhDbmxXWUdkN0M?oc=5)
+
+---
+
