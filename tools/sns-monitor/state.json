@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T12:21:21.436Z",
+  "lastCheckedAt": "2026-12-07T12:31:15.648Z",
   "seenPostIds": {
-    "d2e732a4cb848c26d8ea244d06bc2675dcfe2e4da01d1cb2c46e35fb6142b5cd": {
-      "seenAt": "2026-12-04T19:31:14.495Z",
-      "title": "Trump Celebrates John Bolton’s Prison Sentence Over Classified Docs - The New Republic",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "c8eabba5ad17bd6fed7b52e25f3a3046ec65221e93a3ff8ba31270e8ef3ea3d2": {
       "seenAt": "2026-12-04T19:41:16.908Z",
       "title": "박정훈 \"한동훈 '제명 효력 정지' 가처분 시작…조용히 지켜볼 시점\" - 머니투데이",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-07T12:21:22.967Z",
       "title": "Trump shares new Kennedy Center rendering after judge clears way for closure - WSYX",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "d7816b7805a775d60042c78c6daf8036e01cdaeaad39a520a6a611afc7634dab": {
+      "seenAt": "2026-12-07T12:31:16.715Z",
+      "title": "61세 조국 “65세 정년연장 찬성…민주당은 책임 회피 말고 법안 완성해야” - 문화일보",
+      "targetName": "조국"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "538f4aa4f327badd0326be7b70af988a5255869dc12159f746b7cfd5226b6d9a",
-    "title": "Trump shares new Kennedy Center rendering after judge clears way for closure - WSYX",
+    "postId": "d7816b7805a775d60042c78c6daf8036e01cdaeaad39a520a6a611afc7634dab",
+    "title": "61세 조국 “65세 정년연장 찬성…민주당은 책임 회피 말고 법안 완성해야” - 문화일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47819149299",
-    "sentAt": "2026-12-07T12:21:22.247Z"
+    "runId": "47820879822",
+    "sentAt": "2026-12-07T12:31:16.222Z"
   }
 }
