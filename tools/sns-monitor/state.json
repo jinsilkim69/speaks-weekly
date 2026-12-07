@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-07T10:31:15.213Z",
+  "lastCheckedAt": "2026-12-07T10:41:14.802Z",
   "seenPostIds": {
     "2b56ba506bd796c00fb2891f54a245e4bf91f708d94c8ce050795d80a483876d": {
       "seenAt": "2026-12-04T15:41:17.560Z",
@@ -2500,14 +2500,29 @@
       "seenAt": "2026-12-07T10:21:16.361Z",
       "title": "Fact check: Trump says economic data was purposely faked before the midterm - Houston Chronicle",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "5cae5d2cc5759596385ca39e2f5ada4c0045a3c2389fa76c6af43ebbaf1cb0f3": {
+      "seenAt": "2026-12-07T10:41:15.906Z",
+      "title": "김민석 “분열적 언어·태도 금물”… 친청계 “결자해지 해야” - 세계일보",
+      "targetName": "김민석"
+    },
+    "1f067e1aa9306ad2667230c26e687b0adc6d2833efe4d9d2aad8aea3adcae99b": {
+      "seenAt": "2026-12-07T10:41:16.531Z",
+      "title": "이 대통령, 靑 관저 첫 출근…김민석·정청래 만찬 - 연합뉴스",
+      "targetName": "정청래"
+    },
+    "368e56b41f8c5be1b6696900774c12f46ff227371edfbae7eea74e60fc750ba4": {
+      "seenAt": "2026-12-07T10:41:17.158Z",
+      "title": "송영길 의원, 전북 특별강연서 ‘전북 대전환 5대 비전’ 제시 - 전북도민일보",
+      "targetName": "송영길"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "46de693ad7a8e717d9454e02e46fa2d48b4a9bc7145c85a0bb8cc21e5f269572",
-    "title": "Fact check: Trump says economic data was purposely faked before the midterm - Houston Chronicle",
+    "postId": "368e56b41f8c5be1b6696900774c12f46ff227371edfbae7eea74e60fc750ba4",
+    "title": "송영길 의원, 전북 특별강연서 ‘전북 대전환 5대 비전’ 제시 - 전북도민일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47799235660",
-    "sentAt": "2026-12-07T10:21:16.025Z"
+    "runId": "47802561542",
+    "sentAt": "2026-12-07T10:41:16.841Z"
   }
 }
