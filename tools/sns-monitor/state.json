@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T22:31:16.901Z",
+  "lastCheckedAt": "2026-12-07T22:41:19.301Z",
   "seenPostIds": {
-    "3558dba00bc45d85c3e0753ad81753804c3a03938d63798622f33b36b805a716": {
-      "seenAt": "2026-12-05T06:31:15.407Z",
-      "title": "[주간政談] 싸늘하다…김민석·정청래 어색한 만남 - 더팩트",
-      "targetName": "정청래"
-    },
-    "d2668f1b463a789fcf75afe0b2372a722e1815591513473fb831ca51fc083c61": {
-      "seenAt": "2026-12-05T06:41:15.576Z",
-      "title": "US: Trump appoints UN ambassador Mike Waltz as press secretary - DW.com",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "ca912441a64421128176e73b8486c987a734c5b87bac537b2682021d2d6fe275": {
-      "seenAt": "2026-12-05T06:41:16.268Z",
-      "title": "Trump picks Mike Waltz as next White House press secretary - The Guardian",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "c8c83ce6398a77e0f7036b8e5ce23632d14239002365474cd1d55f59a8cd0742": {
       "seenAt": "2026-12-05T06:51:15.109Z",
       "title": "정청래 \"시끄러우니 퉁치고 덮을 수 없다...盧와 같은 심정\" - 티제이비",
@@ -2515,63 +2500,62 @@
       "seenAt": "2026-12-07T22:31:19.192Z",
       "title": "“하도 찍자 해서 찍었는데”…정청래, 김민석과의 사진 유출에 “유감” - 경기일보",
       "targetName": "정청래"
+    },
+    "6b66222f46fdad8ec80b9fac4120e4901cf7f46b66852cfe25b547a2a3d1b296": {
+      "seenAt": "2026-12-07T22:41:20.907Z",
+      "title": "金 \"정청래와 많은 얘기, 당 위해 적극 협력\"…鄭 \"할 말 다 했다\" - 뉴시스",
+      "targetName": "정청래"
+    },
+    "dd2ec0de84f92df8f128fb6c06265e050ee65094f81332eb2195888403bae88a": {
+      "seenAt": "2026-12-07T22:41:21.640Z",
+      "title": "곧바로 항의한 정청래 \"하도 찍자고 해서 찍어\" 김민석과 '비공개 사진' 유출 유감 - 파이낸셜뉴스",
+      "targetName": "정청래"
+    },
+    "761fa3975d1b5a67231086bebfcbeb57a184aea52a5671634b54f05c5febecd1": {
+      "seenAt": "2026-12-07T22:41:22.376Z",
+      "title": "Trump gifted Knicks jersey, first NBA championship ring during White House visit - Yahoo Sports",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "6b66222f46fdad8ec80b9fac4120e4901cf7f46b66852cfe25b547a2a3d1b296",
+        "id": "ad3afe96a62872b67bfb03675f9ed8361e01f3316cb18cbe9b7bebcd5c294cf1",
         "targetId": "jung_cheongrae",
         "targetName": "정청래",
         "targetTitle": "국회 법제사법위원장",
-        "title": "金 \"정청래와 많은 얘기, 당 위해 적극 협력\"…鄭 \"할 말 다 했다\" - 뉴시스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zYVEtTHdjMmc3LXhuUjJHSF84ZW15RWx1TW5qUHNYeWlqMEpWOFh2QlZoQ2xoc0xWNjVSeGx5S3c1RVdEd2dkb3pkekV5aVU5d2xaVmlnYVo4NGNIQXpJMNIBeEFVX3lxTFBtRWhxUXpVTGNmMzUyOGIxMi1YbmtuU2RsYm9FN0ZTdzZzTmlwZnBSSTc3ZzQ4Q0lya09idF9hdF9acm5VSkVXbDBwdEQxUHd3QVJYNVQzZzNjOWdZcnlYN2VTMjJWdUxLUDU2N3RCdlpsMlp0c2VEdg?oc=5\" target=\"_blank\">金 \"정청래와 많은 얘기, 당 위해 적극 협력\"…鄭 \"할 말 다 했다\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴시스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zYVEtTHdjMmc3LXhuUjJHSF84ZW15RWx1TW5qUHNYeWlqMEpWOFh2QlZoQ2xoc0xWNjVSeGx5S3c1RVdEd2dkb3pkekV5aVU5d2xaVmlnYVo4NGNIQXpJMNIBeEFVX3lxTFBtRWhxUXpVTGNmMzUyOGIxMi1YbmtuU2RsYm9FN0ZTdzZzTmlwZnBSSTc3ZzQ4Q0lya09idF9hdF9acm5VSkVXbDBwdEQxUHd3QVJYNVQzZzNjOWdZcnlYN2VTMjJWdUxLUDU2N3RCdlpsMlp0c2VEdg?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 22:23:29 GMT",
-        "source": "뉴시스",
-        "ageHours": 0.1
+        "title": "이 대통령 `갈등해소 역할해야`…정청래 `반분신 사과요구`에 김민석 수용 - 부산일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE4zNXo1UFA2Mjd0OUpUY1E4bnJtbmtqRVREZjM1bWNSQk8xbTE0WGVJRTFzUlVhZFJyaHNULUNBa04tclpVdDAtblI1NWlfQmNFUGVCeVUwWWNvY3F0dWF2aDNaS19KNFVrSGN3NC1FZ1U2NllFTGt5d0dGTQ?oc=5\" target=\"_blank\">이 대통령 `갈등해소 역할해야`…정청래 `반분신 사과요구`에 김민석 수용</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">부산일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4zNXo1UFA2Mjd0OUpUY1E4bnJtbmtqRVREZjM1bWNSQk8xbTE0WGVJRTFzUlVhZFJyaHNULUNBa04tclpVdDAtblI1NWlfQmNFUGVCeVUwWWNvY3F0dWF2aDNaS19KNFVrSGN3NC1FZ1U2NllFTGt5d0dGTQ?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 21:42:20 GMT",
+        "source": "부산일보",
+        "ageHours": 1
       },
       "delivered": [],
       "archived": false
     },
     {
       "post": {
-        "id": "dd2ec0de84f92df8f128fb6c06265e050ee65094f81332eb2195888403bae88a",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "곧바로 항의한 정청래 \"하도 찍자고 해서 찍어\" 김민석과 '비공개 사진' 유출 유감 - 파이낸셜뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xV0tnTVE3Z1M0OFBXWXY3VkhRaDVCSV9XQVFMWjdlVVJXdUZ1TVFjaHFiendlS2pxaVpObDcxNXJOajkzbzdKUnlrQzJhWHBBdXJZTjQ3cldUZw?oc=5\" target=\"_blank\">곧바로 항의한 정청래 \"하도 찍자고 해서 찍어\" 김민석과 '비공개 사진' 유출 유감</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">파이낸셜뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xV0tnTVE3Z1M0OFBXWXY3VkhRaDVCSV9XQVFMWjdlVVJXdUZ1TVFjaHFiendlS2pxaVpObDcxNXJOajkzbzdKUnlrQzJhWHBBdXJZTjQ3cldUZw?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 22:20:07 GMT",
-        "source": "파이낸셜뉴스",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "761fa3975d1b5a67231086bebfcbeb57a184aea52a5671634b54f05c5febecd1",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Trump gifted Knicks jersey, first NBA championship ring during White House visit - Yahoo Sports",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYmxBTGZ6LV8tZkh2UTRjLU5iNGxuZ1JJbUZLZVlweVA2Q0tITWMtYnUzRVVrbTRxZi1NM3NnaGpzZkZQT0p4VjNNekVMSkZTYTZJc3RTUjhzOGhIQk5kUkZ3N3AwdVVVbEtJdkV4ZjQxQUstOThQY0hudWdGRVRBNDVQU2JYODFIclRZ?oc=5\" target=\"_blank\">Trump gifted Knicks jersey, first NBA championship ring during White House visit</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Sports</font>",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYmxBTGZ6LV8tZkh2UTRjLU5iNGxuZ1JJbUZLZVlweVA2Q0tITWMtYnUzRVVrbTRxZi1NM3NnaGpzZkZQT0p4VjNNekVMSkZTYTZJc3RTUjhzOGhIQk5kUkZ3N3AwdVVVbEtJdkV4ZjQxQUstOThQY0hudWdGRVRBNDVQU2JYODFIclRZ?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 18:30:00 GMT",
-        "source": "Yahoo Sports",
-        "ageHours": 4
+        "id": "aa711c1952b8ec5a3202203d86b2f34fd791f0378f0fd88a67dad50f7988b3a9",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국혁신당 인천시당 \"역대 최대 국비에도 시민 1인당 국비는 최하위\" - 인천뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE9DVm43bWVwMjN0ZndmWVZkamNteFR3QmhUN2NQRFNjb0M1RFdvalR4VGNGVDhiMFhubWpMRTk0QTF2TXJGdFY2eVlHcGs5bVhrQzNKenBTMG42bUprV25TMlphX0R2Y3RTOXV5aU8xNA?oc=5\" target=\"_blank\">조국혁신당 인천시당 \"역대 최대 국비에도 시민 1인당 국비는 최하위\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">인천뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9DVm43bWVwMjN0ZndmWVZkamNteFR3QmhUN2NQRFNjb0M1RFdvalR4VGNGVDhiMFhubWpMRTk0QTF2TXJGdFY2eVlHcGs5bVhrQzNKenBTMG42bUprV25TMlphX0R2Y3RTOXV5aU8xNA?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 06:43:46 GMT",
+        "source": "인천뉴스",
+        "ageHours": 16
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "2dcdde58cc262b7a063b78605e633228276ee5d77071c856252fd5f817ff6837",
-    "title": "“하도 찍자 해서 찍었는데”…정청래, 김민석과의 사진 유출에 “유감” - 경기일보",
+    "postId": "761fa3975d1b5a67231086bebfcbeb57a184aea52a5671634b54f05c5febecd1",
+    "title": "Trump gifted Knicks jersey, first NBA championship ring during White House visit - Yahoo Sports",
     "bot": "jongsuk_pol_bot",
-    "runId": "47934875660",
-    "sentAt": "2026-12-07T22:31:18.891Z"
+    "runId": "47936643054",
+    "sentAt": "2026-12-07T22:41:22.004Z"
   }
 }
