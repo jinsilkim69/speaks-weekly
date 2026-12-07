@@ -2185,3 +2185,29 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 민주당 쇄신안 제안 그리고 그 이후? - 강릉뉴스
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 민주당 쇄신안 제안 그리고 그 이후?
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE1pT0tyak4zZzd5blY1d3FJb1FxQ3V1V1ZwdF9oRGZmRjhvM29UZ1VCTHZ3ZmlCNkdOMUtLZzJaQTJoM1dHQ0ZGUWxTcV9YZ2V1SWY2dHlhRW03bFVCampLckVGX0ZCem52S2NYNnV5dw?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길 의원, 전주서 전북의 대전환 특강…5대 비전 제시 - 아주경제
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 의원, 전주서 전북의 대전환 특강…5대 비전 제시
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NOURXT2RiOXR5alhBbUVieWdZU0thczJLclNIcnp2NzUzTTBRTjB1VDlYbTVEaFpDaHgyLUFWNHpuaFhMam1aQ00tZVB6MEJNcWgwdUt6SER4QdIBWEFVX3lxTE1FNzJDdjdLRGhoczR2bThKc2V6dEZTZkU0R1JVaVBBVzY1RlNBOXVOYXp2QUdvaTVPeGtrTnI0c2J0OVRyZm9UTndCZDFramRyMDc4VEQ0N1U?oc=5)
+
+---
+
