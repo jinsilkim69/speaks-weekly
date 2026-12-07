@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-07T21:01:20.134Z",
+  "lastCheckedAt": "2026-12-07T21:11:17.907Z",
   "seenPostIds": {
     "b29eb8e8c189d73651b41b387e1ae58f1ba100163d4513f88871b54ed276e91d": {
       "seenAt": "2026-12-05T05:21:15.206Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-07T20:51:20.190Z",
       "title": "Trump says a shutdown would force U.S. troops home. Pentagon guidance says otherwise. - Axios",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "6489df62e38b344b0fe2ed583e49204a2111eeff49babca183755befac7ebcb1": {
+      "seenAt": "2026-12-07T21:11:19.159Z",
+      "title": "곧바로 청와대 저격한 정청래 “하도 찍자고 해서⋯사진 유출 유감” - 국민일보",
+      "targetName": "정청래"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "2e9e2e650e78454e17ca2f4d999e4e6616187037d4c5613decf6299301db80bb",
-    "title": "Trump says a shutdown would force U.S. troops home. Pentagon guidance says otherwise. - Axios",
+    "postId": "6489df62e38b344b0fe2ed583e49204a2111eeff49babca183755befac7ebcb1",
+    "title": "곧바로 청와대 저격한 정청래 “하도 찍자고 해서⋯사진 유출 유감” - 국민일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47916110026",
-    "sentAt": "2026-12-07T20:51:19.897Z"
+    "runId": "47919927664",
+    "sentAt": "2026-12-07T21:11:18.679Z"
   }
 }
