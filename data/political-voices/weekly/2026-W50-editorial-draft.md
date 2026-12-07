@@ -2627,3 +2627,29 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump Abruptly Cut Off Press Pool So He Could Go Nuts Online - The New Republic
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump Abruptly Cut Off Press Pool So He Could Go Nuts Online
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMijAFBVV95cUxNWFl3VGYyM3FLQmR3LXljRUJxUm0zdUt4QXUySHBCbFRfS19uMDdXREsxeTBCVUQxZGRRMGhIRkVRNHprOERjWTBVX0RDbXlTbFl5VjZ3X3g2RktybllENkM5VEMyM3VIT1JscVpuZ2t0NmozZ0hpZ2Q0RjFIQlgwbzRlRzB1dy1XLUZmSw?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump says a shutdown would force U.S. troops home. Pentagon guidance says otherwise. - Axios
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump says a shutdown would force U.S. troops home. Pentagon guidance says otherwise.
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZnVtNzhHRWtRUm53aFJ1SEszS1NmLTdheVpKUmgyOGpQNnpfbS1DVE1GRjBkLUg4UlBTdTlUV3hTazFMdU9lZWVMUXFXQTFreGJIaEV1Rzc3bVNzcGZsRkduWnpFMF81SmJ2NEprby1sWlpOYndFVHA3dUw0Nnk3WG44NktmMWFh?oc=5)
+
+---
+
