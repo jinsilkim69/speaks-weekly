@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T08:21:18.716Z",
+  "lastCheckedAt": "2026-12-07T08:31:14.226Z",
   "seenPostIds": {
-    "2ef437f647ddada186f5ea0739a2c02feec520db6e8f91e819ea9afb7111fe45": {
-      "seenAt": "2026-12-04T12:11:19.380Z",
-      "title": "Trump’s Truth Social Posts Emphasize Policy‑Scoring Criteria, No New Announcements - Forth.News",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "4c83d2b3bdcb90435d001fee8bc11f3b745d1e7a02bcc23e9832232515f93807": {
-      "seenAt": "2026-12-04T12:21:16.781Z",
-      "title": "李대통령 \"저 역시 尹 계엄 확신…김민석 '경고' 효과 분명\" - 프레시안",
-      "targetName": "김민석"
-    },
-    "f3730181e712ab6b9b41bec90b5db2be26bec086d3cbd3a889a5f0f1f11cf789": {
-      "seenAt": "2026-12-04T12:31:17.631Z",
-      "title": "李 \"김민석 '미친' 예측, 박선원 분석으로 계엄 대응\" - MBC 뉴스",
-      "targetName": "김민석"
-    },
     "58c483d3fa6b1ff3bcfe2a3111838946f21f31dce9e7fae4e6c319186abc4713": {
       "seenAt": "2026-12-04T12:31:18.334Z",
       "title": "李대통령 \"尹계엄 확신…김민석 '미친' 예측, 국민에 대비 효과\" - 연합뉴스",
@@ -2515,14 +2500,19 @@
       "seenAt": "2026-12-07T08:21:21.426Z",
       "title": "與, 정청래·추미애·송영길·정세균 등 15인 상임고문단 위촉 - 뉴시스",
       "targetName": "송영길"
+    },
+    "82f9e794de6e3ace0e5fe86d1c23fa0e44ffd21892a2dc97d2f6fa85b2a985f6": {
+      "seenAt": "2026-12-07T08:31:15.303Z",
+      "title": "[쏙쏙뉴스] 정청래 \"할 말 하겠다\"… '김민석의 민주당' 저격? - OhmyNews",
+      "targetName": "정청래"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "a154bfaea7ed4519ca152d9a45cc091899e13967b29aa35a875a83cf1165c5e4",
-    "title": "與, 정청래·추미애·송영길·정세균 등 15인 상임고문단 위촉 - 뉴시스",
+    "postId": "82f9e794de6e3ace0e5fe86d1c23fa0e44ffd21892a2dc97d2f6fa85b2a985f6",
+    "title": "[쏙쏙뉴스] 정청래 \"할 말 하겠다\"… '김민석의 민주당' 저격? - OhmyNews",
     "bot": "jongsuk_pol_bot",
-    "runId": "47779523713",
-    "sentAt": "2026-12-07T08:21:21.107Z"
+    "runId": "47781073811",
+    "sentAt": "2026-12-07T08:31:14.811Z"
   }
 }
