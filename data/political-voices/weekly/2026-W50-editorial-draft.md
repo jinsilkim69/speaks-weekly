@@ -1327,3 +1327,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 한동훈, 한준호 옹호한 김민석에 "전국이 난리 났는데… 코미디 하나" - 대전일보
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈, 한준호 옹호한 김민석에 "전국이 난리 났는데… 코미디 하나"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZZjVPakNPR2t2VDBhNWlCNUczRkF6ZTFmMkdBMTh1NU8zel9VQVd6OFVVZUFwNTdCM0s3RzNlbUpPVVBmQW1VYUxMZjlXMGJmRWF3VldDWkl4NXJHMjdWeE9PbHQtMVpYOVI5ZlZpdw?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 김민석, 정청래에 반격…"분열적 언어·태도는 금물" - 프레시안
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석, 정청래에 반격…"분열적 언어·태도는 금물"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTFBJR2c4TVVNbzRrTHl1NlEtcXFzXzJQdEhoWVZEdDdBd2lldy0tczlhdnc3VWMzT1otb0JRTXRFRWdBa2dQSGNacE1aM2RrMFdxMFAyNjNURmxobXowUHFYekgzSDhnemxmRW5J?oc=5)
+
+---
+
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** 조국혁신당 최고위 발언하는 신장식 대표 - 연합뉴스
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당 최고위 발언하는 신장식 대표
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2d3dpMENvdG02VWVXWEVITlI4dzl2R0xlNEhWM1BHUkZGOVFzTWdiZFl6WGRsN2xLUHdXMG03bXgwRFVQY1hCUi1iMi1ZaGJubENQRGFwOW5FeW5XWENTY9IBYEFVX3lxTFB2d3dpMENvdG02VWVXWEVITlI4dzl2R0xlNEhWM1BHUkZGOVFzTWdiZFl6WGRsN2xLUHdXMG03bXgwRFVQY1hCUi1iMi1ZaGJubENQRGFwOW5FeW5XWENTYw?oc=5)
+
+---
+

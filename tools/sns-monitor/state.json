@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T05:31:15.099Z",
+  "lastCheckedAt": "2026-12-07T05:41:14.597Z",
   "seenPostIds": {
-    "4b96c219bd9ffe4f85f7291140bd846551867d67da926daa041eeadf44d357da": {
-      "seenAt": "2026-12-04T08:41:17.164Z",
-      "title": "차기 대권주자 한동훈 10%·오세훈 8%·조국 6%⋯여권 주자 부각 안 돼 - 경북신문",
-      "targetName": "조국"
-    },
-    "f58638ba3e6f3cd799daaabc42468dfcc69d421faf8d1deaefa1413703d9c7c5": {
-      "seenAt": "2026-12-04T08:51:20.772Z",
-      "title": "이재명 대통령, 7일 민주당 중진 13명 청와대 만찬…김민석·정청래 갈등 속 회동 - 더퍼블릭",
-      "targetName": "정청래"
-    },
-    "e6bea691d27a52888985eb64ecf644a46a595417be98a3a2613729bdd3b37ae1": {
-      "seenAt": "2026-12-04T08:51:21.434Z",
-      "title": "“다음 대통령은?” 한동훈 10%, 오세훈 8%, 조국 6% [한국갤럽] - 시사저널",
-      "targetName": "조국"
-    },
     "d9c89e6e78257f4f5a10a9f5b65c6a7ce0cacc1042e98903a229494af9acc169": {
       "seenAt": "2026-12-04T08:51:22.083Z",
       "title": "이 대통령 “김민석 ‘미친’ 계엄 경고 통해…21세기 최대 위기 이겨내” - KBS 뉴스",
@@ -2515,47 +2500,46 @@
       "seenAt": "2026-12-07T05:31:17.385Z",
       "title": "여야, ‘민주 '명·청 갈등' vs 국힘 '한동훈 복당' 내홍 증폭 - 에브리뉴스 EveryNews",
       "targetName": "한동훈"
+    },
+    "2bf9b62e3ffab869f71fbfb3015cb75892fb91d0d52ca6eb2869fa1b0279d823": {
+      "seenAt": "2026-12-07T05:41:15.783Z",
+      "title": "한동훈, 한준호 옹호한 김민석에 \"전국이 난리 났는데… 코미디 하나\" - 대전일보",
+      "targetName": "김민석"
+    },
+    "a0ca6c7e729110fdfb0ea68987eeef2b18dfccafe3bfbf145e1257087b44cd97": {
+      "seenAt": "2026-12-07T05:41:16.458Z",
+      "title": "김민석, 정청래에 반격…\"분열적 언어·태도는 금물\" - 프레시안",
+      "targetName": "정청래"
+    },
+    "78b8bd3a0bfcbc3f6bcc720de7f71547b72645c53cc939c23a3bb497f29799d7": {
+      "seenAt": "2026-12-07T05:41:17.122Z",
+      "title": "조국혁신당 최고위 발언하는 신장식 대표 - 연합뉴스",
+      "targetName": "신장식"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "2bf9b62e3ffab869f71fbfb3015cb75892fb91d0d52ca6eb2869fa1b0279d823",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "한동훈, 한준호 옹호한 김민석에 \"전국이 난리 났는데… 코미디 하나\" - 대전일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZZjVPakNPR2t2VDBhNWlCNUczRkF6ZTFmMkdBMTh1NU8zel9VQVd6OFVVZUFwNTdCM0s3RzNlbUpPVVBmQW1VYUxMZjlXMGJmRWF3VldDWkl4NXJHMjdWeE9PbHQtMVpYOVI5ZlZpdw?oc=5\" target=\"_blank\">한동훈, 한준호 옹호한 김민석에 \"전국이 난리 났는데… 코미디 하나\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">대전일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZZjVPakNPR2t2VDBhNWlCNUczRkF6ZTFmMkdBMTh1NU8zel9VQVd6OFVVZUFwNTdCM0s3RzNlbUpPVVBmQW1VYUxMZjlXMGJmRWF3VldDWkl4NXJHMjdWeE9PbHQtMVpYOVI5ZlZpdw?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 05:23:00 GMT",
-        "source": "대전일보",
-        "ageHours": 0.1
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "a0ca6c7e729110fdfb0ea68987eeef2b18dfccafe3bfbf145e1257087b44cd97",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "김민석, 정청래에 반격…\"분열적 언어·태도는 금물\" - 프레시안",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFBJR2c4TVVNbzRrTHl1NlEtcXFzXzJQdEhoWVZEdDdBd2lldy0tczlhdnc3VWMzT1otb0JRTXRFRWdBa2dQSGNacE1aM2RrMFdxMFAyNjNURmxobXowUHFYekgzSDhnemxmRW5J?oc=5\" target=\"_blank\">김민석, 정청래에 반격…\"분열적 언어·태도는 금물\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">프레시안</font>",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBJR2c4TVVNbzRrTHl1NlEtcXFzXzJQdEhoWVZEdDdBd2lldy0tczlhdnc3VWMzT1otb0JRTXRFRWdBa2dQSGNacE1aM2RrMFdxMFAyNjNURmxobXowUHFYekgzSDhnemxmRW5J?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 02:59:22 GMT",
-        "source": "프레시안",
-        "ageHours": 2.5
+        "id": "558783204ad93b79068aa369927df1e402e914202949ddc0c8dcee872ad0da2d",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump Shares His Twisted Vision for New Kennedy Center - The Daily Beast",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNZURqTEV4ZFZJRFRQaVh4Uk5keE5JbVBTLVo1eGlONXo5dmh5bWJEUHFIeldHbElKYTVDOHF2cVRtTDJacV8tclMwMXBvdFZ6aXY2MVF4QjFreXNxQVozYkl3WnoyYXZaZzlyMEJsbTljb2lhUDRqdUtzZjR1WTdtbnNNUTZfZFFidWtsXw?oc=5\" target=\"_blank\">Trump Shares His Twisted Vision for New Kennedy Center</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Daily Beast</font>",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZURqTEV4ZFZJRFRQaVh4Uk5keE5JbVBTLVo1eGlONXo5dmh5bWJEUHFIeldHbElKYTVDOHF2cVRtTDJacV8tclMwMXBvdFZ6aXY2MVF4QjFreXNxQVozYkl3WnoyYXZaZzlyMEJsbTljb2lhUDRqdUtzZjR1WTdtbnNNUTZfZFFidWtsXw?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 05:38:32 GMT",
+        "source": "The Daily Beast",
+        "ageHours": 0
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "b8645771c5ed1336426cea00d36ba7be52a837a507ef2375b12449acb8aad189",
-    "title": "여야, ‘민주 '명·청 갈등' vs 국힘 '한동훈 복당' 내홍 증폭 - 에브리뉴스 EveryNews",
+    "postId": "78b8bd3a0bfcbc3f6bcc720de7f71547b72645c53cc939c23a3bb497f29799d7",
+    "title": "조국혁신당 최고위 발언하는 신장식 대표 - 연합뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "47756866796",
-    "sentAt": "2026-12-07T05:31:17.067Z"
+    "runId": "47758104297",
+    "sentAt": "2026-12-07T05:41:16.778Z"
   }
 }
