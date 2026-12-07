@@ -599,3 +599,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 “‘허언증’ 한준호, 동급은 李대통령”…친한계 동시다발 공조 - www.dt.co.kr
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 “‘허언증’ 한준호, 동급은 李대통령”…친한계 동시다발 공조
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9iY0hGMWZaYkZrYkhjQldpWlJ2Vm11a0RjNnJpaWMteUk3QkppTHA0a3lxVHhvT0NTSTJmbTdfZEdaZnlIVmJEZG1aV3JXQQ?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump: 'Ready, willing, and able to help’ NYC clean up crime - New York Post
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump: 'Ready, willing, and able to help’ NYC clean up crime
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMimgFBVV95cUxPWjUzUnFfb21WRVo5ZTNqUm9mZ1lSOEc1SV81M0xrT3RSVWJIU3BOdnZsOFhlZkw2Y25xRTV5dnVVNFRBZ2NBSndIWERVTFJURVFva2RmbWZEY0FfejZmWjhzbVhvNk44anF5WkhPdlRnNDZlUTh6QmRXcXBvY0QtQ1lNOHhiQmFUSGRrNUQ1bUkwTXpRV214eDR3?oc=5)
+
+---
+

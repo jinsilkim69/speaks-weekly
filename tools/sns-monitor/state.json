@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T01:01:15.841Z",
+  "lastCheckedAt": "2026-12-07T01:11:22.652Z",
   "seenPostIds": {
-    "d07b6b64f72bc8db095cd265ace45378faa8574551afcb33e0645b027e882d92": {
-      "seenAt": "2026-12-04T05:01:19.155Z",
-      "title": "이재명 대통령, 7일 민주당 중진 13명 청와대 만찬…김민석·정청래 갈등 속 회동 - 더퍼블릭",
-      "targetName": "이재명"
-    },
     "fd5ea21ab981454af5204fc2db92987b619adf3f2553b078e6c92fb93fc1a63f": {
       "seenAt": "2026-12-04T05:01:19.898Z",
       "title": "[KBS 열린토론] “한동훈, 이준석, 조국…누가 먼저 돌아갈까?” - KBS 뉴스",
@@ -2505,14 +2500,24 @@
       "seenAt": "2026-12-07T01:01:17.187Z",
       "title": "정청래, 청와대 만찬 하루 앞두고 현 지도부 공개 비판… 여권 내 계파 갈등 격화 - AI경기방송",
       "targetName": "정청래"
+    },
+    "c23c0c41a8b8d7a154de58e698922a9a9bd745195f8eddb8d58c03eaae29e526": {
+      "seenAt": "2026-12-07T01:11:25.411Z",
+      "title": "한동훈 “‘허언증’ 한준호, 동급은 李대통령”…친한계 동시다발 공조 - www.dt.co.kr",
+      "targetName": "한동훈"
+    },
+    "9d196a5dbb75e9e9f034a1ff8eb21ac8bf35c5bde2855a0ae52cbaa214bf7538": {
+      "seenAt": "2026-12-07T01:11:26.126Z",
+      "title": "Trump: 'Ready, willing, and able to help’ NYC clean up crime - New York Post",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "ed64519f9d3dc844e97a308a5c3cfb9f2cf7db7359751ba7d90d930c92205318",
-    "title": "정청래, 청와대 만찬 하루 앞두고 현 지도부 공개 비판… 여권 내 계파 갈등 격화 - AI경기방송",
+    "postId": "9d196a5dbb75e9e9f034a1ff8eb21ac8bf35c5bde2855a0ae52cbaa214bf7538",
+    "title": "Trump: 'Ready, willing, and able to help’ NYC clean up crime - New York Post",
     "bot": "jongsuk_pol_bot",
-    "runId": "47726195423",
-    "sentAt": "2026-12-07T01:01:16.549Z"
+    "runId": "47727311780",
+    "sentAt": "2026-12-07T01:11:25.760Z"
   }
 }
