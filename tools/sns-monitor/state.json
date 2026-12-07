@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T01:51:25.083Z",
+  "lastCheckedAt": "2026-12-07T02:01:14.805Z",
   "seenPostIds": {
-    "1fe41697289ffab5abb1cdaf18830a60c06b3195f2c78bf94f5fc5600e1aa9b8": {
-      "seenAt": "2026-12-04T05:41:19.068Z",
-      "title": "이 대통령 \"김민석·박선원의 계엄 예측·분석, 대응에 큰 도움\" - JTBC",
-      "targetName": "김민석"
-    },
-    "402c523bd0567f4f891ba239e446efa5509ee2665028f3cfd4ca9f444a0a2226": {
-      "seenAt": "2026-12-04T05:51:15.942Z",
-      "title": "정청래 “최민희 징계 2년이면 김민석 20년”…민주당 내홍 지속 - 경기일보",
-      "targetName": "김민석"
-    },
-    "ef83de1be9cc305671a172fd8c8dee2d135d93eb7a71e889b33f1278eef55b21": {
-      "seenAt": "2026-12-04T05:51:16.594Z",
-      "title": "李대통령 \"김민석의 '미친' 예측과 경고…계엄 경고·대비 유효했다\" - 뉴스1",
-      "targetName": "김민석"
-    },
     "eaf5a81dd5f9633266ebebee09cbd4c21ec36706f4164dce93bf04503b2f6072": {
       "seenAt": "2026-12-04T05:51:17.295Z",
       "title": "이준석·한동훈, 한준호 동시 저격…\"인종혐오자 사퇴\" \"허언증 안돼\" - 조세일보",
@@ -2515,47 +2500,62 @@
       "seenAt": "2026-12-07T01:51:28.494Z",
       "title": "[포토] 최고위원회의서 발언하는 신장식 조국혁신당 대표 - 파이낸스투데이",
       "targetName": "신장식"
+    },
+    "6dc61bf46c9ed69414324132a56990d5cacea9be0dc267de5d3d077c063f9112": {
+      "seenAt": "2026-12-07T02:01:16.117Z",
+      "title": "Trump shares rendering of transformed, neoclassical Kennedy Center - Howl.Link",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "15f71b6785c2bb4c0f572af30eba95ddbf920e2bdabecc5b88c1851bab821a48": {
+      "seenAt": "2026-12-07T02:01:16.822Z",
+      "title": "[포토] 관저에서 첫 출근하는 이재명 대통령 - 한겨레",
+      "targetName": "이재명"
+    },
+    "26ccf31f6fb6b99d67929f95373679599a735c9791683e6c28461dc68383176c": {
+      "seenAt": "2026-12-07T02:01:17.575Z",
+      "title": "송영길, 광주 출마 선언…소나무당 ＂손혜원·변희재 총선 투입＂ - 시사타파NEWS",
+      "targetName": "송영길"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "6dc61bf46c9ed69414324132a56990d5cacea9be0dc267de5d3d077c063f9112",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Trump shares rendering of transformed, neoclassical Kennedy Center - Howl.Link",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiO0FVX3lxTE5neTZCMzdUWXJ5TXlHU0dESXhVWUhTQ3Zsb2YtVHk1al9fYTBhUWtjRzJmRDh4N3JKc3JJ?oc=5\" target=\"_blank\">Trump shares rendering of transformed, neoclassical Kennedy Center</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Howl.Link</font>",
-        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5neTZCMzdUWXJ5TXlHU0dESXhVWUhTQ3Zsb2YtVHk1al9fYTBhUWtjRzJmRDh4N3JKc3JJ?oc=5",
-        "pubDate": "Sun, 06 Dec 2026 14:30:00 GMT",
-        "source": "Howl.Link",
-        "ageHours": 11.2
+        "id": "fb5269c65a91471f27998a8cdfc93d3731da0f628eb7ab021b5aeb429a86cab4",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "「M포토」 발언하는 신장식 조국혁신당 대표 - M이코노미뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YeDdiM2JKdzBUVmZRS0NodC02RDQyTjdybTFFSWU3MFoyeHRBQUJBa2NuR1BzbFNJbVpvQVdKRXM3MWd6dFhyU3psZ3kzQ25pcXYwLTN3cllyTFBfLVlhZi1jSFg0dG8?oc=5\" target=\"_blank\">「M포토」 발언하는 신장식 조국혁신당 대표</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">M이코노미뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YeDdiM2JKdzBUVmZRS0NodC02RDQyTjdybTFFSWU3MFoyeHRBQUJBa2NuR1BzbFNJbVpvQVdKRXM3MWd6dFhyU3psZ3kzQ25pcXYwLTN3cllyTFBfLVlhZi1jSFg0dG8?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 01:55:58 GMT",
+        "source": "M이코노미뉴스",
+        "ageHours": 0.1
       },
       "delivered": [],
       "archived": false
     },
     {
       "post": {
-        "id": "15f71b6785c2bb4c0f572af30eba95ddbf920e2bdabecc5b88c1851bab821a48",
-        "targetId": "lee_jaemyung",
-        "targetName": "이재명",
-        "targetTitle": "대통령",
-        "title": "[포토] 관저에서 첫 출근하는 이재명 대통령 - 한겨레",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE80b3FqdzVFcElSeVhGcU13YmdUNTBheUVjVFoyTmxDbmhTT3NUTWFERUxvOF85NlRGVTRoZGdJODFSQ09ZT1N5X0hPYi1uem42S01tMGcxMmpZdlotU0JkVEs0NU4wR3VSbTI0?oc=5\" target=\"_blank\">[포토] 관저에서 첫 출근하는 이재명 대통령</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한겨레</font>",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80b3FqdzVFcElSeVhGcU13YmdUNTBheUVjVFoyTmxDbmhTT3NUTWFERUxvOF85NlRGVTRoZGdJODFSQ09ZT1N5X0hPYi1uem42S01tMGcxMmpZdlotU0JkVEs0NU4wR3VSbTI0?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 00:43:00 GMT",
-        "source": "한겨레",
-        "ageHours": 1.1
+        "id": "1f8fa7921bc48434f9bedc0c143ac9b6ca8829c274eb2812e69283575deb00b5",
+        "targetId": "shin_jangsik",
+        "targetName": "신장식",
+        "targetTitle": "조국혁신당 원내대변인",
+        "title": "「M포토」 발언하는 신장식 조국혁신당 대표 - M이코노미뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YeDdiM2JKdzBUVmZRS0NodC02RDQyTjdybTFFSWU3MFoyeHRBQUJBa2NuR1BzbFNJbVpvQVdKRXM3MWd6dFhyU3psZ3kzQ25pcXYwLTN3cllyTFBfLVlhZi1jSFg0dG8?oc=5\" target=\"_blank\">「M포토」 발언하는 신장식 조국혁신당 대표</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">M이코노미뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YeDdiM2JKdzBUVmZRS0NodC02RDQyTjdybTFFSWU3MFoyeHRBQUJBa2NuR1BzbFNJbVpvQVdKRXM3MWd6dFhyU3psZ3kzQ25pcXYwLTN3cllyTFBfLVlhZi1jSFg0dG8?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 01:55:58 GMT",
+        "source": "M이코노미뉴스",
+        "ageHours": 0.1
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "c7daed869684d287d358de612ede26977ea8ba03d2c8a1c272f558e4eb954b37",
-    "title": "[포토] 최고위원회의서 발언하는 신장식 조국혁신당 대표 - 파이낸스투데이",
+    "postId": "26ccf31f6fb6b99d67929f95373679599a735c9791683e6c28461dc68383176c",
+    "title": "송영길, 광주 출마 선언…소나무당 ＂손혜원·변희재 총선 투입＂ - 시사타파NEWS",
     "bot": "jongsuk_pol_bot",
-    "runId": "47731668242",
-    "sentAt": "2026-12-07T01:51:28.132Z"
+    "runId": "47732720726",
+    "sentAt": "2026-12-07T02:01:17.212Z"
   }
 }

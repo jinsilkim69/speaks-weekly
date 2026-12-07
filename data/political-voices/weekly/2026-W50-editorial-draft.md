@@ -755,3 +755,42 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump shares rendering of transformed, neoclassical Kennedy Center - Howl.Link
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump shares rendering of transformed, neoclassical Kennedy Center
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiO0FVX3lxTE5neTZCMzdUWXJ5TXlHU0dESXhVWUhTQ3Zsb2YtVHk1al9fYTBhUWtjRzJmRDh4N3JKc3JJ?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** [포토] 관저에서 첫 출근하는 이재명 대통령 - 한겨레
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 관저에서 첫 출근하는 이재명 대통령
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE80b3FqdzVFcElSeVhGcU13YmdUNTBheUVjVFoyTmxDbmhTT3NUTWFERUxvOF85NlRGVTRoZGdJODFSQ09ZT1N5X0hPYi1uem42S01tMGcxMmpZdlotU0JkVEs0NU4wR3VSbTI0?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길, 광주 출마 선언…소나무당 ＂손혜원·변희재 총선 투입＂ - 시사타파NEWS
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길, 광주 출마 선언…소나무당 ＂손혜원·변희재 총선 투입＂
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBqRmg5bnIzamxUM0xmc014MU05T3ZNb0RWalZxUlFMYlUwbW11UFZmVjh1dlNJdzQzY1VDekxzNnhMOXFZNGVZdVpjZlJqT1EtLWp4MmFlOF9Ndkl3QWVFTUlB?oc=5)
+
+---
+
