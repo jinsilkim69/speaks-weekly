@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T05:11:33.009Z",
+  "lastCheckedAt": "2026-12-07T05:21:16.807Z",
   "seenPostIds": {
-    "b94d21fc691d648918bc28dbe79ed2d0e32de7a58e1049b423993be056d0466f": {
-      "seenAt": "2026-12-04T08:31:16.029Z",
-      "title": "이 대통령 `尹계엄 선포 확신했다…김민석 `미친` 예측이 국민들에 대비 효과` - 부산일보",
-      "targetName": "김민석"
-    },
-    "b8fdf52a42b4ccaf51d4f16a62afb758e146b34943f02f52e0ecff9ed5f6eca1": {
-      "seenAt": "2026-12-04T08:31:16.743Z",
-      "title": "김민석, 영화관서 `이리 오세요` 옆자리 제안하자, 정청래 두 손 들어 `거절`…두 줄 뒤로 - 매일신문",
-      "targetName": "정청래"
-    },
-    "dd92d64f2c6cfdfb7a16abb608f509871c62971856b80f05020040e9bbf7ad9f": {
-      "seenAt": "2026-12-04T08:31:17.387Z",
-      "title": "정청래 “최민희가 2년 징계면 김민석은 20년”…당권파는 ‘무대응’ - www.dt.co.kr",
-      "targetName": "정청래"
-    },
     "1303a3444b64eca98d25d05f0a162518b0020e25182bab67d63f19e6694a6260": {
       "seenAt": "2026-12-04T08:41:15.822Z",
       "title": "계엄 2주기 어색한 만남 김민석·정청래...손 다시 잡을까? [시사정각] - YTN",
@@ -2515,31 +2500,24 @@
       "seenAt": "2026-12-07T05:11:36.320Z",
       "title": "김민석 \"한준호 삶 객관적 평가\"…한동훈 \"또다시 명언\" - 국제뉴스",
       "targetName": "김민석"
+    },
+    "f46a6966d52ed2e118729014bfd221d4e88a48479d09479353e36cc933997fd1": {
+      "seenAt": "2026-12-07T05:21:18.363Z",
+      "title": "정년 65세 시대 논쟁 확산…이중근 대한노인회장의 고령사회 구상, 조국 세대연대로 잇다 - 인천일보",
+      "targetName": "조국"
+    },
+    "5026d2a3b041f76531f3186e7b34b679fd47ce0fe5a24eb18f0068509af6c932": {
+      "seenAt": "2026-12-07T05:21:19.088Z",
+      "title": "친청 “정청래, 당 쇄신 촉구한 것” 엄호…김민석 “분열적 언행 금물” 경고 - 중앙일보",
+      "targetName": "김민석"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "f46a6966d52ed2e118729014bfd221d4e88a48479d09479353e36cc933997fd1",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "정년 65세 시대 논쟁 확산…이중근 대한노인회장의 고령사회 구상, 조국 세대연대로 잇다 - 인천일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE8ybGJ0Q0VWbWxTMm5GS3JNRkZ3UHhPTG1NdXJOVWhZcFZIbEZJOTBlcWswVVpiU1l4aVJYeUJGUURWQUc1VU5JMm5GWXh1UjVCY1BoTEJISHVpZFFMSWRxdm9yRl9YV1hnZDZrN3dqSGE?oc=5\" target=\"_blank\">정년 65세 시대 논쟁 확산…이중근 대한노인회장의 고령사회 구상, 조국 세대연대로 잇다</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">인천일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8ybGJ0Q0VWbWxTMm5GS3JNRkZ3UHhPTG1NdXJOVWhZcFZIbEZJOTBlcWswVVpiU1l4aVJYeUJGUURWQUc1VU5JMm5GWXh1UjVCY1BoTEJISHVpZFFMSWRxdm9yRl9YV1hnZDZrN3dqSGE?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 04:56:00 GMT",
-        "source": "인천일보",
-        "ageHours": 0.3
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "40f26dddb48fcf4f1136f1d4e0dcc4ace24126a4d6f784fa522b9dd52a0f6509",
-    "title": "김민석 \"한준호 삶 객관적 평가\"…한동훈 \"또다시 명언\" - 국제뉴스",
+    "postId": "5026d2a3b041f76531f3186e7b34b679fd47ce0fe5a24eb18f0068509af6c932",
+    "title": "친청 “정청래, 당 쇄신 촉구한 것” 엄호…김민석 “분열적 언행 금물” 경고 - 중앙일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47754377201",
-    "sentAt": "2026-12-07T05:11:35.944Z"
+    "runId": "47755619274",
+    "sentAt": "2026-12-07T05:21:18.717Z"
   }
 }

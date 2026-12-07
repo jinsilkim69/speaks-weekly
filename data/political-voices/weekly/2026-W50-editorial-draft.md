@@ -1262,3 +1262,29 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 정년 65세 시대 논쟁 확산…이중근 대한노인회장의 고령사회 구상, 조국 세대연대로 잇다 - 인천일보
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정년 65세 시대 논쟁 확산…이중근 대한노인회장의 고령사회 구상, 조국 세대연대로 잇다
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMicEFVX3lxTE8ybGJ0Q0VWbWxTMm5GS3JNRkZ3UHhPTG1NdXJOVWhZcFZIbEZJOTBlcWswVVpiU1l4aVJYeUJGUURWQUc1VU5JMm5GWXh1UjVCY1BoTEJISHVpZFFMSWRxdm9yRl9YV1hnZDZrN3dqSGE?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 친청 “정청래, 당 쇄신 촉구한 것” 엄호…김민석 “분열적 언행 금물” 경고 - 중앙일보
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 친청 “정청래, 당 쇄신 촉구한 것” 엄호…김민석 “분열적 언행 금물” 경고
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NSGtlMDBQVmNVRDEwTGQyb1VXQzFFMWNiN3VlSGQ5QUFUbEhKWTJlSDl3TVA5MnVZR1M1ZGZQWmhrcXl1NXdHYkJUTnRPVl9mdlJVQU53?oc=5)
+
+---
+
