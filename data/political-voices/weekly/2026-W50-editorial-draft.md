@@ -924,3 +924,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** [에디터 시선] 한남동 떠난 이재명 대통령, 청와대에서 지켜야 할 약속 - https://www.standingout.kr/
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한남동 떠난 이재명 대통령, 청와대에서 지켜야 할 약속
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE95VUNpTTBnVEJFMkxyanJyNUhna3E3Q1BjMzEyMTl5UndFeEJKV21rWHdRNk13a0N5UWlZWkdqcmJZYWJmejhEd2I4aEFDSjFJa212bXlYVmZVYUMteFpITWF5VTF2TDFtVE5F?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 10개월 만에 칼 빼든 한동훈 - 일요시사
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 10개월 만에 칼 빼든 한동훈
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RcXJSdTNvU2VPZW9uMzJBMlFYay1zbll0STJaOEYwenc3TU0tU2I3c2tMbmVlN3pfTEJ6dzNrOGJXcnlVUE83RDdXQ0NiS25VSEZFYmFsMU1UYm01aGNJVmNn?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Officials plan to tap $300M TikTok settlement to pay for Trump’s arch - Howl.Link
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Officials plan to tap $300M TikTok settlement to pay for Trump’s arch
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiO0FVX3lxTE43NnZqYXZMTGNYOElKbFhRczd5VzM0ME9OaGV6N09abU9DVFhhbHdxc2FJcUNjNndWZy1J?oc=5)
+
+---
+

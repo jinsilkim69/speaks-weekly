@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T02:41:14.291Z",
+  "lastCheckedAt": "2026-12-07T02:51:14.611Z",
   "seenPostIds": {
-    "3cd67f82900d6b23480de7ff21f2e950ff349e9fa4fc170562db8e821991b253": {
-      "seenAt": "2026-12-04T06:31:18.272Z",
-      "title": "정청래 \"최민희가 2년 징계면 김민석은 20년\"… 계파 갈등 다시 수면 위로 - 로이슈",
-      "targetName": "정청래"
-    },
-    "5fab4f8e325860273e2f6a05e2a2935afd1432321125020cc6d8412a7fa0e424": {
-      "seenAt": "2026-12-04T06:31:18.990Z",
-      "title": "정청래 “최민희 징계 2년이면 김민석 20년”…민주당 내홍 지속 - 경기일보",
-      "targetName": "정청래"
-    },
-    "ee4074f9da3cbe499c04ddb03ed63c7a0496ecbc0079ff95b1fcc621ad439d4f": {
-      "seenAt": "2026-12-04T06:41:18.257Z",
-      "title": "Trump says Nobel chair's ouster shows Peace Prize 'politically controlled' - Reuters",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "2217328019eb1a0b4eca162ed709e904a10019a709b6ae34a338fdc60b4ce083": {
       "seenAt": "2026-12-04T06:41:19.034Z",
       "title": "李대통령 \"尹계엄 확신…김민석 '미친' 예측, 효과 분명했다\" - 파이낸셜뉴스",
@@ -2515,14 +2500,29 @@
       "seenAt": "2026-12-07T02:41:16.640Z",
       "title": "최고위 참석하는 신장식 대표 - 국제뉴스",
       "targetName": "신장식"
+    },
+    "3898242baaa4afb192590650a44bff8b20e8b7d6de1e98944ba6801f6f0a02df": {
+      "seenAt": "2026-12-07T02:51:16.021Z",
+      "title": "[에디터 시선] 한남동 떠난 이재명 대통령, 청와대에서 지켜야 할 약속 - https://www.standingout.kr/",
+      "targetName": "이재명"
+    },
+    "bdd82b1defc8a7df7c5ab121857a4889a61c5badd77a1b03b58035ecb3e21ee5": {
+      "seenAt": "2026-12-07T02:51:16.627Z",
+      "title": "10개월 만에 칼 빼든 한동훈 - 일요시사",
+      "targetName": "한동훈"
+    },
+    "a50b11d34ef7c0f3bfc1a4c7dc8deeb5a7b79edba7bea52a8cc74fd39d9d3bcc": {
+      "seenAt": "2026-12-07T02:51:17.238Z",
+      "title": "Officials plan to tap $300M TikTok settlement to pay for Trump’s arch - Howl.Link",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "fbe646477e086005adf2962f4089286e90026fe440a485bd184b652a0717e481",
-    "title": "최고위 참석하는 신장식 대표 - 국제뉴스",
+    "postId": "a50b11d34ef7c0f3bfc1a4c7dc8deeb5a7b79edba7bea52a8cc74fd39d9d3bcc",
+    "title": "Officials plan to tap $300M TikTok settlement to pay for Trump’s arch - Howl.Link",
     "bot": "jongsuk_pol_bot",
-    "runId": "47737247671",
-    "sentAt": "2026-12-07T02:41:16.333Z"
+    "runId": "47738343934",
+    "sentAt": "2026-12-07T02:51:16.926Z"
   }
 }
