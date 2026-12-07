@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-07T14:01:15.137Z",
+  "lastCheckedAt": "2026-12-07T14:11:15.662Z",
   "seenPostIds": {
     "a316226990957aa0ada0029d12f021fa7dc477ce7f9f6727aeb39a6d9c3668d7": {
       "seenAt": "2026-12-04T21:41:28.445Z",
@@ -2500,33 +2500,29 @@
       "seenAt": "2026-12-07T13:51:25.419Z",
       "title": "송영길 의원, 전주서 전북의 대전환 특강…5대 비전 제시 - 아주경제",
       "targetName": "송영길"
+    },
+    "4c15d102aee82b4a92e07fd70304f71e476805dec6d3f47b67ce01455a292f06": {
+      "seenAt": "2026-12-07T14:11:16.374Z",
+      "title": "일촉즉발 김민석·정청래…이 대통령과 ‘이례적 4시간 만찬’ - 중앙일보",
+      "targetName": "김민석"
+    },
+    "cbaf346b243d129069386f69da4f135747672066fad237c34bb5455ebd2722ba": {
+      "seenAt": "2026-12-07T14:11:17.414Z",
+      "title": "[미디어 비평] 한동훈 페이스북 글 하나에 10시간째 ‘복붙’ 보도…SNS 받아쓰기가 키우는 ‘과잉 대표’의 덫 - 파이낸스투데이",
+      "targetName": "한동훈"
+    },
+    "0fcc3b59a0f39d9489464197b8ad7f532089cc1a72fec83294a59248d8962615": {
+      "seenAt": "2026-12-07T14:11:18.201Z",
+      "title": "일촉즉발 김민석·정청래…이 대통령과 ‘이례적 4시간 만찬’ - 중앙일보",
+      "targetName": "정청래"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "4c15d102aee82b4a92e07fd70304f71e476805dec6d3f47b67ce01455a292f06",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "일촉즉발 김민석·정청래…이 대통령과 ‘이례적 4시간 만찬’ - 중앙일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE53TTMxeEhPdXQxRG84SzE3bWJOSnJ3OTFnZjFEYWVVVlZNRlFVQThEUVRYbkNrby1DNVZMZlJfNDNsRW4zZGFNWURIMWVsM0FZaG9aRHNn?oc=5\" target=\"_blank\">일촉즉발 김민석·정청래…이 대통령과 ‘이례적 4시간 만찬’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중앙일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53TTMxeEhPdXQxRG84SzE3bWJOSnJ3OTFnZjFEYWVVVlZNRlFVQThEUVRYbkNrby1DNVZMZlJfNDNsRW4zZGFNWURIMWVsM0FZaG9aRHNn?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 13:53:43 GMT",
-        "source": "중앙일보",
-        "ageHours": 0.1
-      },
-      "delivered": [
-        "7feb08519b5a3fb6ed164637254ee2b714d6a2d9ee36ef370074d084638ccc5a"
-      ],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "4c15d102aee82b4a92e07fd70304f71e476805dec6d3f47b67ce01455a292f06",
+    "postId": "0fcc3b59a0f39d9489464197b8ad7f532089cc1a72fec83294a59248d8962615",
     "title": "일촉즉발 김민석·정청래…이 대통령과 ‘이례적 4시간 만찬’ - 중앙일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47836902060",
-    "sentAt": "2026-12-07T14:01:15.929Z"
+    "runId": "47838825764",
+    "sentAt": "2026-12-07T14:11:17.795Z"
   }
 }

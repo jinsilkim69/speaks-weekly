@@ -2211,3 +2211,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 일촉즉발 김민석·정청래…이 대통령과 ‘이례적 4시간 만찬’ - 중앙일보
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 일촉즉발 김민석·정청래…이 대통령과 ‘이례적 4시간 만찬’
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE53TTMxeEhPdXQxRG84SzE3bWJOSnJ3OTFnZjFEYWVVVlZNRlFVQThEUVRYbkNrby1DNVZMZlJfNDNsRW4zZGFNWURIMWVsM0FZaG9aRHNn?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** [미디어 비평] 한동훈 페이스북 글 하나에 10시간째 ‘복붙’ 보도…SNS 받아쓰기가 키우는 ‘과잉 대표’의 덫 - 파이낸스투데이
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 페이스북 글 하나에 10시간째 ‘복붙’ 보도…SNS 받아쓰기가 키우는 ‘과잉 대표’의 덫
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE9WUC1QanpUM1hYNmtlX1RkUTgyMlcwSU9iVHBLR2lIQXhOdVBFd1FLRzVBWWpaVTY5Ui1IeFBZR09lVE5UaEc5dlozRnBTSTUxdmdneXZCQUpjTnpJd1N6ckV4N3JfSXo5bl80bw?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 일촉즉발 김민석·정청래…이 대통령과 ‘이례적 4시간 만찬’ - 중앙일보
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 일촉즉발 김민석·정청래…이 대통령과 ‘이례적 4시간 만찬’
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE53TTMxeEhPdXQxRG84SzE3bWJOSnJ3OTFnZjFEYWVVVlZNRlFVQThEUVRYbkNrby1DNVZMZlJfNDNsRW4zZGFNWURIMWVsM0FZaG9aRHNn?oc=5)
+
+---
+
