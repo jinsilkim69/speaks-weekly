@@ -1626,3 +1626,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 "'허언증' 한준호, 장관 후보·국회의원 모두 사퇴해야" - 뉴시스
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 "'허언증' 한준호, 장관 후보·국회의원 모두 사퇴해야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Wd2pRT2tyWVpJTjRUZWJJRHE4R002WDdIRDI5NU9hV0VnNjVlMnRIRHp6Z3M5NmplcDJJY1BWaWZMZWgwb1pTOFVaWktXRVFWTTNPRWZPekI4RnhJb3loY9IBeEFVX3lxTFBYTHhSM1R2NlR2dTJDc1Z5SjFLbGVhNUxVdlhtc0tDSEtpUDVHSW5TWHYtTzBGb1FJMWx3RkFEXzI3TFVmT0tvZXlKR25tVE0zMDJtWlVXQTduVEYzTlpic1JUcWRPcl9aOHZTc3BXbFdXaFljUG8yXw?oc=5)
+
+---
+
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** 신장식 "조희대 탄핵소추안, 10일 본회의서 처리하자" - 경인종합일보
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 신장식 "조희대 탄핵소추안, 10일 본회의서 처리하자"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE80ajN2QXZvbkoySzBqdGI1djlKeEU1YlRBOHhMVlRCTDFKcDJTbjNXOWRfdzQxZkkxemhWX1FBTElsMUZPV19GQnRDUUNpZEJicW91TDNFVkJnMkpvVGU0VzJmVl9wV1dibklSY19B?oc=5)
+
+---
+
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** 최고위 발언하는 신장식 조국혁신당 대표 - www.gukjenews.com
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 최고위 발언하는 신장식 조국혁신당 대표
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE44RzBLa0M1S05VWkdkNEQzQm45UXJSWFF1UzdaTF8wb28zQ3FPdWJLeWk3UU1qWWVJdlBkME50bVp4UGJTU1d5RVVmZkhtVVVzMXFZejVUNVdVOFhYbHRSLUFhQXBEOGh0YXFjTE53?oc=5)
+
+---
+
