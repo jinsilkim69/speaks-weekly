@@ -2380,3 +2380,16 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** GALLERY: Trump shares new renderings for Lincoln Memorial promenade as latest D.C. project - KSNV
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] GALLERY: Trump shares new renderings for Lincoln Memorial promenade as latest D.C. project
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMi9AJBVV95cUxNUkk1emJndnVZQUNuR2dLUzZkQTlYZGZkdGdhcHNKOXNqWWZTMVhOeW1sMy1OVTFWX25HMnkzZV96VnI1Y05GR3VMMDdwYS1Fc1dBdTB4NFplQWw5cHZ6c1JoNVZsWkRxR0ZLRVA0SDJwWHNRX2JlNVo3Y0xtOU9wMmV2ZV9ndjRNcERMRjZxTS1rRnMyN0FDYmVPNG9MZkxGVFNDbFNlMEtWbzB1R3ByWHlxeU9TSDU4Y1NkMmZuY2RESkp3UjVPZnJhWGRnS3BWc0xwdWNWNWt1X1ZUZ2dSTDI0eXNMckR2b2VtOGh3YVpQcklDMVY2MFRfOGJsb3FhSjNwXzEwS0NpMWQxSF93d2QtVE5CSDFDOEkwOTl2SW80YWV1Q1c3MG9WQnV6cE5Nb1ZZUV82TGRxbkRFMC1hUlRkb3l2T3BqdUl4UWViN2VWUkpoT25UcmJ0NTc2V1E5SkI3bkpEVmR4VEExMzhCdkN2Q1U?oc=5)
+
+---
+

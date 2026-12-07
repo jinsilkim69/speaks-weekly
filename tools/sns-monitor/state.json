@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T16:01:22.043Z",
+  "lastCheckedAt": "2026-12-07T16:11:19.269Z",
   "seenPostIds": {
-    "2311c0fe8b798a54aae2ee717f116fc4ad2b2181cee8b4e23cc28166fe96e492": {
-      "seenAt": "2026-12-05T00:01:17.588Z",
-      "title": "송영길 \"정청래 깃발? 뭔지 모르겠지만 잘 되길 바라\" - 뉴스1",
-      "targetName": "송영길"
-    },
     "849f92fdb2c240b4f87be7d6bd051c5ad2c2bb726f1555220b7aed29c53a39b6": {
       "seenAt": "2026-12-05T00:01:18.326Z",
       "title": "Did Trump share post calling Warren Buffett's life 'wasted'? - Snopes",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-07T16:01:23.484Z",
       "title": "President Donald Trump Praises Mason Rudolph - Yahoo Sports",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "e0d8d3c042698b28b6041c0f222ebe29fb180f58cd59f4bbc4881795b0f5d621": {
+      "seenAt": "2026-12-07T16:11:20.493Z",
+      "title": "GALLERY: Trump shares new renderings for Lincoln Memorial promenade as latest D.C. project - KSNV",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "f6b4abfb9b235264d09870d4c2ba64042675eee0e5414730d177fe8aaaebe939",
-    "title": "President Donald Trump Praises Mason Rudolph - Yahoo Sports",
+    "postId": "e0d8d3c042698b28b6041c0f222ebe29fb180f58cd59f4bbc4881795b0f5d621",
+    "title": "GALLERY: Trump shares new renderings for Lincoln Memorial promenade as latest D.C. project - KSNV",
     "bot": "jongsuk_pol_bot",
-    "runId": "47861126878",
-    "sentAt": "2026-12-07T16:01:22.777Z"
+    "runId": "47863217769",
+    "sentAt": "2026-12-07T16:11:19.879Z"
   }
 }
