@@ -2562,3 +2562,29 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump threatens troop withdrawals, ending Ukraine aid under shutdown - USA Today
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump threatens troop withdrawals, ending Ukraine aid under shutdown
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeGZQZ1o2bTI4aEN0Vm1iWTRIZXcyZDE1cThXWG5hVDVpOVRpWk14SVRVOERueHBCNE04Nk5vUWJ2NzRhZjgyM2hKMkxsTC11NVlFQmpDRm1sajVkdGZWd28zSDktNDhnRlhudDI4a0hIbkV2alpBYlM0dElvZHpwSkFjZS1tNnBUUUUxLUMtZXFIWkVubXBUcnZpdGxVRUYwN01qMXEzMkNPSkFkM09hNTUwNFBIb3ViRE1WUWFuSEgwZw?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** GALLERY: Trump shares new renderings for Lincoln Memorial promenade as latest D.C. project - KGAN
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] GALLERY: Trump shares new renderings for Lincoln Memorial promenade as latest D.C. project
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMi9gJBVV95cUxPYktCb0Ixb0JsS0xJblB1SG44M0VrbWNKc2VTS1h3T1VXMzYzWlU5dHlkTzd5d1pLaHhkUEN1OXFzZVJwd2xXS3VkNWxqYUFJWlZ1VlNQNFN5ZjFPQ0lIcHFoaGQ1UTZ0RVQwY3Z3QzBtMzZvaXBQR0tSbjJBMkRpYkFEU3B2ME9udXM4WG95d0FoaGdwTFlkdDdlTzhxLW5waFJCSkZaYUVSMGxUdjBmb0d2aUNOYU1vTDZ2MDJXdWtnRWpKSndOb05qOVBHcHZfSFFUeTR3Sllab0NMZDZ0N3Q4VVdBeFd2WGF1YS1ZdkpuM2wwaGZVSHVrQXJPLVpjTUdTa3EtbWU0eXlBY1NLajJhRkdlbExXQkNxa1VZdGVPa0pmdzIwOE1FR0lNeVNBSEtOcjRNSXByWTZMaWR5UTRFOEo1MHR1YzlSZEVjN1BlNTEzTVFGeUdrcXhPZHg4amoyaGlrQmF5X09DTGcxRi1BUmxKQQ?oc=5)
+
+---
+

@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T19:41:17.551Z",
+  "lastCheckedAt": "2026-12-07T19:51:17.797Z",
   "seenPostIds": {
-    "1335bdeccc0624ef82e9be340d9b5940210ae9bb9660b65e28edb6f0361833a3": {
-      "seenAt": "2026-12-05T04:11:20.310Z",
-      "title": "송영길 \"정청래 깃발? 뭔지 모르겠지만 잘 되길 바라\" - 뉴스1",
-      "targetName": "정청래"
-    },
     "38d4fe5b75902f22ee04df27914b4bc1fb6ec03083aa4bf56a150d111d8456bb": {
       "seenAt": "2026-12-05T04:41:24.569Z",
       "title": "Fact Check: Trump Did NOT Write Post Describing Warren Buffett As 'Wasted Life And Supporter Of Crooked Hillary' -- SynthID Detected - Yahoo",
@@ -2505,14 +2500,24 @@
       "seenAt": "2026-12-07T19:41:19.038Z",
       "title": "청와대가 제공한 사진에 ‘유출’이라는 정청래…“이렇게까지 변명해야 하나” - 주간경향",
       "targetName": "정청래"
+    },
+    "2bd137e06c57ba693fd54aaeab71c101f5cd6c154ba7fca7cba7f9e6bc8b958b": {
+      "seenAt": "2026-12-07T19:51:19.147Z",
+      "title": "Trump threatens troop withdrawals, ending Ukraine aid under shutdown - USA Today",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "9fbd4ad6b166f4a1c10c77c01de28eae5e32198dc12f30fbb3f472ce2dfca16f": {
+      "seenAt": "2026-12-07T19:51:19.992Z",
+      "title": "GALLERY: Trump shares new renderings for Lincoln Memorial promenade as latest D.C. project - KGAN",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "5f2a8ed76915f08c7a350c9219eced2246f8ebf9e7a30ed5fd68b5b177b5f28b",
-    "title": "청와대가 제공한 사진에 ‘유출’이라는 정청래…“이렇게까지 변명해야 하나” - 주간경향",
+    "postId": "9fbd4ad6b166f4a1c10c77c01de28eae5e32198dc12f30fbb3f472ce2dfca16f",
+    "title": "GALLERY: Trump shares new renderings for Lincoln Memorial promenade as latest D.C. project - KGAN",
     "bot": "jongsuk_pol_bot",
-    "runId": "47902105500",
-    "sentAt": "2026-12-07T19:41:18.424Z"
+    "runId": "47904225769",
+    "sentAt": "2026-12-07T19:51:19.591Z"
   }
 }
