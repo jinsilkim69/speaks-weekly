@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T02:31:14.192Z",
+  "lastCheckedAt": "2026-12-07T02:32:00.716Z",
   "seenPostIds": {
-    "531c2943182f9b9f07a763d98edf47b534f297303cf8e1c10b1392f1587c0de5": {
-      "seenAt": "2026-12-04T06:21:14.575Z",
-      "title": "李 \"김민석 '미친' 예측, 박선원 분석으로 계엄 대응\" - MBC 뉴스",
-      "targetName": "김민석"
-    },
-    "42c669481c8b91689f2eb65077b034c29173106e63fcb20d77a768a4a180fd9a": {
-      "seenAt": "2026-12-04T06:21:15.201Z",
-      "title": "이 대통령 \"계엄 당시 김민석의 '미친 경고' 큰 도움…대비 효과 분명\" - 뉴시스",
-      "targetName": "김민석"
-    },
-    "12e5f8150f34a8c27ed0a66df1da843f932c4b1404b413ee84b251a84ddfeb2e": {
-      "seenAt": "2026-12-04T06:21:15.850Z",
-      "title": "李대통령, 비상계엄 회고하며 \"김민석 예측…국민에게 대비 효과\" - 뉴스핌",
-      "targetName": "김민석"
-    },
     "6ac3462b3f29ee5046d3116d18f67a433bc30c7da88bfb2ee6c3ebd9ae89f4d1": {
       "seenAt": "2026-12-04T06:31:17.526Z",
       "title": "李대통령 \"김민석 '미친' 예측은 국민에 '계엄' 대비하는 효과\" - 신아일보",
@@ -2515,14 +2500,19 @@
       "seenAt": "2026-12-07T02:31:16.820Z",
       "title": "Trump Reveals Rendering of Transformed Kennedy Center Featuring Neoclassical Design - People.com",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "261ba5036526e4859c7734a320078b2ba427f6de72638d32a35038d8a7f52953": {
+      "seenAt": "2026-12-07T02:32:02.060Z",
+      "title": "발언하는 신장식 조국혁신당 대표 - 국제뉴스",
+      "targetName": "신장식"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "5b37bcd5d79ae03e32602232cbb0da9cb4da1ba63ddf176a6cbfc9202e402558",
-    "title": "Trump Reveals Rendering of Transformed Kennedy Center Featuring Neoclassical Design - People.com",
+    "postId": "261ba5036526e4859c7734a320078b2ba427f6de72638d32a35038d8a7f52953",
+    "title": "발언하는 신장식 조국혁신당 대표 - 국제뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "47736129144",
-    "sentAt": "2026-12-07T02:31:16.347Z"
+    "runId": "47736220850",
+    "sentAt": "2026-12-07T02:32:01.571Z"
   }
 }
