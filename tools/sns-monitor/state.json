@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T15:11:22.187Z",
+  "lastCheckedAt": "2026-12-07T15:21:15.444Z",
   "seenPostIds": {
-    "4f293a9bd0550af1c36100667f3d4886ff6c6c8905d16006484fab027814e36a": {
-      "seenAt": "2026-12-04T23:21:14.951Z",
-      "title": "[정민서의 장군멍군] 이재명·유시민, SNS·유튜브 타고 번진 진보 진영 내홍 - 뉴스웍스",
-      "targetName": "이재명"
-    },
     "e14f141e4a1db2fdb1433f9853f617473aaf609be6df5e0d7f521ee49df29ad3": {
       "seenAt": "2026-12-04T23:21:15.584Z",
       "title": "한동훈 가족 당원게시판 사건, 어느 쪽 말이 맞을까 - 주간경향",
@@ -2505,33 +2500,19 @@
       "seenAt": "2026-12-07T15:11:22.953Z",
       "title": "Trump, 80, Forgets the Election Already Happened - The New Republic",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "8830460c47ad798cc64b8eba18bee0a9105f65a1fa265f2c9380a523738da369": {
+      "seenAt": "2026-12-07T15:21:16.016Z",
+      "title": "Tillis on Trump ‘It’s a Wonderful Life’ AI video: ‘Administration doesn’t get it’ - The Hill",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "8830460c47ad798cc64b8eba18bee0a9105f65a1fa265f2c9380a523738da369",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Tillis on Trump ‘It’s a Wonderful Life’ AI video: ‘Administration doesn’t get it’ - The Hill",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxOcWNONmRQb0pXTWwwQUZoU1hZaHkweEVNZnMwSmg4OTFmWUpRV09oV205Zi1lQTBZVEVFczl0UmRMVUprZ05GYWU4WVZFZmxqcUpKQ2tQc21mVmNGdG1BdHJIRUR0bzE5NXphLWZNX2hsTTVnYlRVeWRWUmN1cFVlNVRoOGxrM0V0b3NVTU1DUW9pSDNxa0J5bXpxTExrVUc2QnFnREx30gGmAUFVX3lxTE5xY042ZFBvSldNbDBBRmhTWFloeTB4RU1mczBKaDg5MWZZSlFXT2hXbTlmLWVBMFlURUVzOXRSZExVSmtnTkZhZThZVkVmbGpxSkpDa1BzbWZWY0Z0bUF0ckhFRHRvMTk1emEtZk1faGxNNWdiVFV5ZFZSY3VwVWU1VGg4bGszRXRvc1VNTUNRb2lIM3FrQnltenFMTGtVRzZCcWdETHc?oc=5\" target=\"_blank\">Tillis on Trump ‘It’s a Wonderful Life’ AI video: ‘Administration doesn’t get it’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Hill</font>",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcWNONmRQb0pXTWwwQUZoU1hZaHkweEVNZnMwSmg4OTFmWUpRV09oV205Zi1lQTBZVEVFczl0UmRMVUprZ05GYWU4WVZFZmxqcUpKQ2tQc21mVmNGdG1BdHJIRUR0bzE5NXphLWZNX2hsTTVnYlRVeWRWUmN1cFVlNVRoOGxrM0V0b3NVTU1DUW9pSDNxa0J5bXpxTExrVUc2QnFnREx30gGmAUFVX3lxTE5xY042ZFBvSldNbDBBRmhTWFloeTB4RU1mczBKaDg5MWZZSlFXT2hXbTlmLWVBMFlURUVzOXRSZExVSmtnTkZhZThZVkVmbGpxSkpDa1BzbWZWY0Z0bUF0ckhFRHRvMTk1emEtZk1faGxNNWdiVFV5ZFZSY3VwVWU1VGg4bGszRXRvc1VNTUNRb2lIM3FrQnltenFMTGtVRzZCcWdETHc?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 13:53:12 GMT",
-        "source": "The Hill",
-        "ageHours": 1.3
-      },
-      "delivered": [
-        "8fdc3f4b1dbf2dc5122f780054dd64fe1a8a0fcaad00c76ceb9e5b758b49ecc3"
-      ],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "ae9a9dbeb87d32a111211c46699c6840ce781029f31ed469eb3d5dc57e1e0c2a",
-    "title": "Trump, 80, Forgets the Election Already Happened - The New Republic",
+    "postId": "8830460c47ad798cc64b8eba18bee0a9105f65a1fa265f2c9380a523738da369",
+    "title": "Tillis on Trump ‘It’s a Wonderful Life’ AI video: ‘Administration doesn’t get it’ - The Hill",
     "bot": "jongsuk_pol_bot",
-    "runId": "47850876615",
-    "sentAt": "2026-12-07T15:11:22.948Z"
+    "runId": "47852960428",
+    "sentAt": "2026-12-07T15:21:16.010Z"
   }
 }
