@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T07:11:14.023Z",
+  "lastCheckedAt": "2026-12-07T07:21:15.996Z",
   "seenPostIds": {
-    "7af3206eae5568b955db95053ecb7acaa4f9e9abcd59b512238279efbfd50a1e": {
-      "seenAt": "2026-12-04T11:11:17.512Z",
-      "title": "이재명 대통령, 청소년 동원 SNS 마약 유통에 “강력 대응”…53명 구속 - 시선뉴스",
-      "targetName": "이재명"
-    },
-    "ee6cebfaa97369d8ea68cd375d0971a7a5ed09115f294be6c8474014eb9fe2a7": {
-      "seenAt": "2026-12-04T11:11:18.265Z",
-      "title": "차기 정치 지도자 선호도 한동훈 10%·오세훈 8%·조국 6%…김민석·장동혁 4% - 연합뉴스TV",
-      "targetName": "조국"
-    },
-    "6c3bfd49983d6a34fe80e6d08cd2364b9d9adea6d99c24b95daf2fdff632a51d": {
-      "seenAt": "2026-12-04T11:11:19.076Z",
-      "title": "야쿠자 심부름꾼이 된 소년, 조국을 꿈꾸다 [핫웹툰] - 서울경제",
-      "targetName": "조국"
-    },
     "e40b9e2b213285ab01009a7b0151fb7d9c1c506db441025a3dd92f44efc507b2": {
       "seenAt": "2026-12-04T11:21:16.239Z",
       "title": "정청래 “나는 깃발을 사랑한다”…전면전 예고 - 채널A",
@@ -2515,31 +2500,24 @@
       "seenAt": "2026-12-07T07:11:16.622Z",
       "title": "한동훈 \"한준호 허언증, 사회가 아닌 본인 잘못…장관 후보·의원직 사퇴해야\" - 뉴스핌",
       "targetName": "한동훈"
+    },
+    "f6ae4f335c71de6317be2d8b86ce1e7c047683f91325f05153108d7707caaf9f": {
+      "seenAt": "2026-12-07T07:21:17.267Z",
+      "title": "[단독] 송영길, KTX 특실 공용테이블에 ′발 올리고 취침′...공공의식 논란 - 시사타파NEWS",
+      "targetName": "송영길"
+    },
+    "9de2404b43f32d15ebe69c8fb72dce02c484fdd6e19a6eadb0763775bcfb9a1d": {
+      "seenAt": "2026-12-07T07:21:17.960Z",
+      "title": "정청래 쇄신 요구 하루 만에…친명 \"독선·분란 삼가야\" vs 친청 \"金 결자해지\" - 경북도민일보",
+      "targetName": "정청래"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "f6ae4f335c71de6317be2d8b86ce1e7c047683f91325f05153108d7707caaf9f",
-        "targetId": "song_younggil",
-        "targetName": "송영길",
-        "targetTitle": "소나무당 대표",
-        "title": "[단독] 송영길, KTX 특실 공용테이블에 ′발 올리고 취침′...공공의식 논란 - 시사타파NEWS",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1THZyYmJLc1RnRXVJZTRGQzEyVEpMMEZRQ3JDX1VjcDJPT2FnUXd6aXVtb3VoajdOTk5wYXJyQkNzSnRzQ3ROSlVkeGMtSUV4RmN1SHdCRHhFVENuSWNiaFZB?oc=5\" target=\"_blank\">[단독] 송영길, KTX 특실 공용테이블에 ′발 올리고 취침′...공공의식 논란</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">시사타파NEWS</font>",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1THZyYmJLc1RnRXVJZTRGQzEyVEpMMEZRQ3JDX1VjcDJPT2FnUXd6aXVtb3VoajdOTk5wYXJyQkNzSnRzQ3ROSlVkeGMtSUV4RmN1SHdCRHhFVENuSWNiaFZB?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 04:24:45 GMT",
-        "source": "시사타파NEWS",
-        "ageHours": 2.8
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "973f995298da9e460a29582a0e97be2670ad648694fa8c2e52da18cb165c1551",
-    "title": "한동훈 \"한준호 허언증, 사회가 아닌 본인 잘못…장관 후보·의원직 사퇴해야\" - 뉴스핌",
+    "postId": "9de2404b43f32d15ebe69c8fb72dce02c484fdd6e19a6eadb0763775bcfb9a1d",
+    "title": "정청래 쇄신 요구 하루 만에…친명 \"독선·분란 삼가야\" vs 친청 \"金 결자해지\" - 경북도민일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47769753009",
-    "sentAt": "2026-12-07T07:11:16.305Z"
+    "runId": "47771080728",
+    "sentAt": "2026-12-07T07:21:17.646Z"
   }
 }
