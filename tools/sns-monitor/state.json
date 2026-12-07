@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T06:31:14.040Z",
+  "lastCheckedAt": "2026-12-07T06:41:13.159Z",
   "seenPostIds": {
-    "79cb6f7a9f8bd0119f1f8ecce9f8983cabb79651fafc227ed53016a7ce4aeb65": {
-      "seenAt": "2026-12-04T10:01:18.757Z",
-      "title": "상식·이성 안 통해 직접 조율?…李, 7일 김민석·정청래와 만찬 - 아시아투데이",
-      "targetName": "정청래"
-    },
-    "a4b40fa75c2443c0f26c3d53c9e6aa73e7f07ff0261a61bf295e2ae3f490671d": {
-      "seenAt": "2026-12-04T10:11:16.304Z",
-      "title": "장동혁 “한동훈 비서실, 셧다운 지시…당게 사건 브리핑할 것” - 중앙일보",
-      "targetName": "한동훈"
-    },
     "5d4e59c3a81b310004bc74c2b3ee5605fafdbcccddf0c29bbe07bb19f80e654c": {
       "seenAt": "2026-12-04T10:11:16.973Z",
       "title": "李 대통령 \"김민석·박선원 계엄 예측, 신속 대응에 큰 도움\" | - 데일리굿뉴스",
@@ -2510,14 +2500,24 @@
       "seenAt": "2026-12-07T06:31:15.856Z",
       "title": "조국혁신당, '한준호 의혹 배후설' 반박…\"전혀 사실 아냐\" - 이데일리",
       "targetName": "조국"
+    },
+    "16fb78cfb3c2145bdcb77574acd5a9a28b624f3acc991787a986ad43c479f429": {
+      "seenAt": "2026-12-07T06:41:14.328Z",
+      "title": "이재명 대통령, 오늘 청와대 관저서 집무실 첫 출근 - https://www.2news.co.kr/",
+      "targetName": "이재명"
+    },
+    "ff0917fc67b3892ce18af098e7d0e25ab15a38d40e120cbe8e1b9c8354a092ef": {
+      "seenAt": "2026-12-07T06:41:14.983Z",
+      "title": "한동훈 \"한준호, 장관·의원직 모두 사퇴하라\"…김민석 대표에도 직격탄 - 경북도민일보",
+      "targetName": "김민석"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "884ab39ada755376b17658d634de5638a951caeea7fdaad5388f26a714217291",
-    "title": "조국혁신당, '한준호 의혹 배후설' 반박…\"전혀 사실 아냐\" - 이데일리",
+    "postId": "ff0917fc67b3892ce18af098e7d0e25ab15a38d40e120cbe8e1b9c8354a092ef",
+    "title": "한동훈 \"한준호, 장관·의원직 모두 사퇴하라\"…김민석 대표에도 직격탄 - 경북도민일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47764370133",
-    "sentAt": "2026-12-07T06:31:15.529Z"
+    "runId": "47765704742",
+    "sentAt": "2026-12-07T06:41:14.658Z"
   }
 }

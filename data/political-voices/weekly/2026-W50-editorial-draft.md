@@ -1496,3 +1496,29 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령, 오늘 청와대 관저서 집무실 첫 출근 - https://www.2news.co.kr/
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령, 오늘 청와대 관저서 집무실 첫 출근
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiaEFVX3lxTE51eGJkV195MHQ1RFFxNGpUQUhKaFV0YUZUekJxSlNGMHdoU0hRR2tUblBpMjBteTFHWWQtYnZkWUNfVU1Wa1ZRNnZLN0RPUVk2VVZxMGw1MWRpVkZRenRsbjBpVkhkVVNp?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 한동훈 "한준호, 장관·의원직 모두 사퇴하라"…김민석 대표에도 직격탄 - 경북도민일보
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 "한준호, 장관·의원직 모두 사퇴하라"…김민석 대표에도 직격탄
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE1Ody1rRkRRckJ5ejNCc3FhSUhZaHp1YVRXbmFNZ2hFa21kaDE2OE12TDhhY2thSVRlOXJmNmR4clZfTVl0NU9vdlgtcmthYWZ5QmUxdkNVeGExU2V0U2dNZzNWbG9NSnNvYWc?oc=5)
+
+---
+
