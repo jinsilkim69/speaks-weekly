@@ -1054,3 +1054,16 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** [속보] 조국혁신당, ‘한준호 의혹 유포 배후설’ 일축…“전혀 사실 아냐” - 경기일보
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당, ‘한준호 의혹 유포 배후설’ 일축…“전혀 사실 아냐”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vMmlNdTBWM1BSS19aQ242Qkl1d21YbHNwYTlLMFBacjB0RXJpNFEzQUM5WnlTV25sNm14NGhxMGhiZ2pHeG9GVXlreVctRWhSYldSQ0pOUnVnNzA?oc=5)
+
+---
+
