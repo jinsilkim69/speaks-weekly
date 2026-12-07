@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T16:51:16.416Z",
+  "lastCheckedAt": "2026-12-07T17:01:15.964Z",
   "seenPostIds": {
-    "90defbe204215e6ddb324cb9ca378cb22ceb54a8464bad8c47e7c23481426202": {
-      "seenAt": "2026-12-05T01:41:15.034Z",
-      "title": "‘천막 단식’ 이기인…정점식, 한동훈, 민주도 천막 찾았다, 왜 - 중앙일보",
-      "targetName": "한동훈"
-    },
-    "e8e69a9eb32e06371768d9f99f8fd7e04c1bd87fb5106eab6d5009b4f315f5a5": {
-      "seenAt": "2026-12-05T02:11:19.992Z",
-      "title": "홍준표 '한동훈 갈아타기·망둥이' 저격에 윤상현 \"정치에도 품격 있다\" - 조세일보",
-      "targetName": "한동훈"
-    },
-    "687af406af9e714e768fba042a6e760889578b41ed2a7f1a6ece07c6ac0082a2": {
-      "seenAt": "2026-12-05T02:21:21.691Z",
-      "title": "김민석 당대표·한병도 원내대표, 825조 예산·확대간부회의서 다뤄 - 브레이크뉴스",
-      "targetName": "김민석"
-    },
     "9a4c027ce21f762d080cebd27d47b6d2e5ae839ed1511d3301ee753386506a82": {
       "seenAt": "2026-12-05T02:31:14.590Z",
       "title": "이재명 대통령, \"국민주권 민주공화정을 지켜내야 한다\" - 대전일보",
@@ -2515,31 +2500,19 @@
       "seenAt": "2026-12-07T16:51:18.557Z",
       "title": "[미디어 비평] 한동훈 SNS 받아쓰는 언론이 키우는 ‘과잉 대표’의 덫 - 파이낸스투데이",
       "targetName": "한동훈"
+    },
+    "3f3b8d015aee4d683d5d5d303e55d701409d95bff0f7cbb8224a3793ba525177": {
+      "seenAt": "2026-12-07T17:01:17.266Z",
+      "title": "Trump Shares AI Renderings Of Proposed Promenade Near Lincoln Memorial (Photos) - Forbes",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "3f3b8d015aee4d683d5d5d303e55d701409d95bff0f7cbb8224a3793ba525177",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Trump Shares AI Renderings Of Proposed Promenade Near Lincoln Memorial (Photos) - Forbes",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxOMXc5OTQyaC1KWmJNdkZFbWN0ZFpvYlJHS3E1cEcyRjBUZDVNNkl5Wk1VQlFPWG13a0ZVUUZ2MHN1NFo3dDBtUEMwSkcyTE9PMmY3TDhjWG5KZTIyMnFINmNpOEdWR241X3cyTGRodjlJVlZ4VXRPWDVxVU9kNmYwOEh5T2U5UnA4Sm9ZRGxybnkxSmlMZU15R1pBSjR5VUNTSjE5dlNxQ1l5YmxaTktWNktrTTZkcU1oYjQ0bWhtU0M0NVgzS2Q4dnlvNA?oc=5\" target=\"_blank\">Trump Shares AI Renderings Of Proposed Promenade Near Lincoln Memorial (Photos)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Forbes</font>",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMXc5OTQyaC1KWmJNdkZFbWN0ZFpvYlJHS3E1cEcyRjBUZDVNNkl5Wk1VQlFPWG13a0ZVUUZ2MHN1NFo3dDBtUEMwSkcyTE9PMmY3TDhjWG5KZTIyMnFINmNpOEdWR241X3cyTGRodjlJVlZ4VXRPWDVxVU9kNmYwOEh5T2U5UnA4Sm9ZRGxybnkxSmlMZU15R1pBSjR5VUNTSjE5dlNxQ1l5YmxaTktWNktrTTZkcU1oYjQ0bWhtU0M0NVgzS2Q4dnlvNA?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 14:05:33 GMT",
-        "source": "Forbes",
-        "ageHours": 2.8
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "3650a5c96feb9a52896f77af94dcedde73fbcea0aff38bce72da8127b08f2c37",
-    "title": "[미디어 비평] 한동훈 SNS 받아쓰는 언론이 키우는 ‘과잉 대표’의 덫 - 파이낸스투데이",
+    "postId": "3f3b8d015aee4d683d5d5d303e55d701409d95bff0f7cbb8224a3793ba525177",
+    "title": "Trump Shares AI Renderings Of Proposed Promenade Near Lincoln Memorial (Photos) - Forbes",
     "bot": "jongsuk_pol_bot",
-    "runId": "47871497275",
-    "sentAt": "2026-12-07T16:51:18.552Z"
+    "runId": "47873527116",
+    "sentAt": "2026-12-07T17:01:16.607Z"
   }
 }
