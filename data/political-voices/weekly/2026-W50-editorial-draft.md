@@ -1730,3 +1730,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령, 청와대 관저 입주 후 첫 출근…‘직주일치’ 체제 가동 - 전민일보
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령, 청와대 관저 입주 후 첫 출근…‘직주일치’ 체제 가동
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1wQURnT1JrUkQ2RFJYUTBrVnN0aGZraHYtUFdyS1h0SkRRSjlRUDVEVllOVlZXLU1zWm92VGtXNGY3VGh1a090UUdEVTIyYW5oR0l0d0FJeUN6MUsxWkJKSzJFeTlUdw?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** “책임·쇄신 필요” “시기 부적절”… 정청래 ‘깃발’에 계파 갈등 재점화 - 부산일보
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] “책임·쇄신 필요” “시기 부적절”… 정청래 ‘깃발’에 계파 갈등 재점화
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidEFVX3lxTE5CNkFJcTJ6cG0zNExLN0w1X0UwYS1yT3FFVVdwZ2JKYjZSVkxlUUhOU1ZXdXdpMWk5LTJSd0ZCSVd1RC1ZbjJyZXF4MTlGaEQtdWVmUmFsLThWQkJIWnlkaXVxa0UxUFp6ZDhaajhYRGxOcVAt?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 與, 정청래·추미애·송영길·정세균 등 15인 상임고문단 위촉 - 뉴시스
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 與, 정청래·추미애·송영길·정세균 등 15인 상임고문단 위촉
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYkFVX3lxTE14WEhQcW1iZFhLd0VVWTM2eGVzYzF4LTNtLTloZ3V0aUZHSUxBOGN0aUQwX2RUdnBEcmFnTXcwOVhldnhPMEY5NFc4SHViZ1VMY2R6aE43bFIzQm1JU2FTS3pB?oc=5)
+
+---
+
