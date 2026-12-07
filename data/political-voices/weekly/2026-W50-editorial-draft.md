@@ -833,3 +833,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령, 청와대 관저서 김혜경 여사 배웅으로 첫 출근 - 경기일보
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령, 청와대 관저서 김혜경 여사 배웅으로 첫 출근
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE01aHkzNS1MaVI5bm5DZk9WUzNkSnItaGRDejNlMjdNVmZzdmgxODdTUDk2ekJLSGhCU1FLUVQ5dnZFSTNDZ3NTbS1qalM0Ull5c1JZd2lJUmJqVlU?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국 "정년연장 중재안은 책임 회피, 세대연대형 추진" 제안 - 메트로신문
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국 "정년연장 중재안은 책임 회피, 세대연대형 추진" 제안
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XeXpGYWQ4MkltellHMTFJb3JTUzRhSDN1UlliS0x1aUJSNTF4c3VkMmZBVzlXUkU3NEpUUnkyMkNyV3hyOGY0TGlhWWJvNUpCSElyTTZTX091bTUzV3hETw?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump Reveals Rendering of Transformed Kennedy Center Featuring Neoclassical Design - People.com
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump Reveals Rendering of Transformed Kennedy Center Featuring Neoclassical Design
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSmp2cXFQN2RjeU9MRHliZmV1SVF4bHBlM3U2MThKVXlqZkJ2bHRNU05rLThCdWkzZVZoOVlqQWRCNGpTZDRnZmhwLS15b1FEVFVmeGgyd3B4bjQ3Tjd5c1h0aXdRLUdEUHZWd2J6dXdVLTJsZzlvbS1XN0JfUGNoOWhzVUZCWVhF?oc=5)
+
+---
+
