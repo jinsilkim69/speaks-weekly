@@ -1470,3 +1470,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 김태호 의원 "장동혁, '윤어게인'과 결별하고 한동훈 복당 빗장 풀어야" - 뉴스핌
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김태호 의원 "장동혁, '윤어게인'과 결별하고 한동훈 복당 빗장 풀어야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNWmI1aXB3X2dCM1VzRG8wYU1RdEZiaTRyTlZYZk45WWdHMGt2Q2c3aDNXZmNBdDVoRFVON1BxMkI5NEV1OHFBbjZiTDdJTzRkQ3NwcFg0dUhDaWU5?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당, '한준호 의혹 배후설' 반박…"전혀 사실 아냐" - 이데일리
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당, '한준호 의혹 배후설' 반박…"전혀 사실 아냐"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMigAFBVV95cUxNN2hONnJXXzQtOFUtNFZSZmZPS1lwYlFFLWhTWUl1WkhYQ0RycnBzUWVnTFowV1V5V3k5aHdPem9rNENaQUFkNkhYWUVTWWlXWlYxLUtpUF9uQ2o5MWJIbmp2c3dQVWNJM0lUVnIwdW1oTDJtYUxQNzZWSzUwdnhCTQ?oc=5)
+
+---
+
