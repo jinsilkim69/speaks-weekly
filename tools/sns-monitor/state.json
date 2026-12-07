@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T14:41:22.373Z",
+  "lastCheckedAt": "2026-12-07T14:51:15.463Z",
   "seenPostIds": {
-    "7758d682f0e0508e96e9c3b9adf6dba92e5d02964b7037697e28e1f616487667": {
-      "seenAt": "2026-12-04T22:41:15.422Z",
-      "title": "李 “김민석의 ‘미친’ 예측과 경고, 계엄 대비 효과 분명했다” - 아시아투데이",
-      "targetName": "김민석"
-    },
-    "ff305b9de0bd98efb9ecad539629bd05d0a4917c875dde04e367a494814f1a08": {
-      "seenAt": "2026-12-04T22:51:19.987Z",
-      "title": "이재명 대통령 '내란' 직접 겨냥.. 특검 후속 수사 고삐 > 뉴스 - 지데일리",
-      "targetName": "이재명"
-    },
     "caa39d5e21f248730efd07a282491f3161a65d26269e328d803802062e52ba5c": {
       "seenAt": "2026-12-04T23:01:16.157Z",
       "title": "李대통령, 김민석 콕 찝어 띄우기…\"계엄 경고 예측 효과 분명했다\" - 데일리안",
@@ -2512,7 +2502,26 @@
       "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "70e5843cfef4211a011498ef51bbbfaeef51cb6815a541072910e982aa384280",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "민주당 김민석·한병도, “내란청산·민생관철”…최고위 충돌 격화 - 브레이크뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiQkFVX3lxTE9ndElMWEZMRVVFNktPdUhxczlBMWVyVWlDYU04YUl5WGRxOTk5TWQyTkFQa2cwaUdQeFpKWDhMLVBldw?oc=5\" target=\"_blank\">민주당 김민석·한병도, “내란청산·민생관철”…최고위 충돌 격화</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">브레이크뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9ndElMWEZMRVVFNktPdUhxczlBMWVyVWlDYU04YUl5WGRxOTk5TWQyTkFQa2cwaUdQeFpKWDhMLVBldw?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 12:17:08 GMT",
+        "source": "브레이크뉴스",
+        "ageHours": 2.6
+      },
+      "delivered": [
+        "8fdc3f4b1dbf2dc5122f780054dd64fe1a8a0fcaad00c76ceb9e5b758b49ecc3"
+      ],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
     "postId": "605f7a199a4499852f22e2c6710621e764a6f27397bcd900769d071a1e55f636",
     "title": "Trump shares renderings, vows to build promenade linking Lincoln Memorial to Potomac - Baltimore Sun",
