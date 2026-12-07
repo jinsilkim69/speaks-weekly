@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T04:51:26.886Z",
+  "lastCheckedAt": "2026-12-07T05:01:15.651Z",
   "seenPostIds": {
-    "d97b8924b85975700b672dbe3315f061d3076677e91f8847d9e52a50ba5ae51c": {
-      "seenAt": "2026-12-04T08:11:17.524Z",
-      "title": "홍준표, 계엄 비판 이어 ‘한동훈 복당’ 힘 싣는 국힘 인사 겨냥 - 경북매일",
-      "targetName": "한동훈"
-    },
-    "e4979b7c1caa41644a329d533591ccbc98c6600ff17bd1aad8babd0090ad423f": {
-      "seenAt": "2026-12-04T08:11:18.330Z",
-      "title": "박정훈 \"한동훈 '제명 효력 정지' 가처분 시작…조용히 지켜볼 시점\" - 머니투데이",
-      "targetName": "한동훈"
-    },
     "9a55f0f187a2a33a18519e2a9e9ebf2a5bad0fd8b3dc69d0e605e3a8c411de02": {
       "seenAt": "2026-12-04T08:21:20.951Z",
       "title": "'한동훈 가처분 인용' 확신론 경계하는 친한계…\"신중히 지켜봐야\" 등 [12/4(금) 데일리안 퇴근길 뉴스] - 데일리안",
@@ -2510,14 +2500,46 @@
       "seenAt": "2026-12-07T04:51:29.417Z",
       "title": "인천 옹진부터 울릉까지…송영길 의원, 섬 주민 이동권 국가 책임 띄운다 - 인천일보",
       "targetName": "송영길"
+    },
+    "32933071f40333c31faa5ce7c18bcaf9f27cc8ed1bbed26bf9c42c2cce213026": {
+      "seenAt": "2026-12-07T05:01:16.961Z",
+      "title": "[속보] 한동훈 \"인종차별성 발언과 ‘허위 학력·이력’ 논란 한준호 행안부 장관 후보·국회의원직 모두 사퇴하라 - 강원일보",
+      "targetName": "한동훈"
+    },
+    "98839ecf53047c8f2609f50535bf7b22d45e369979b2c0250b06fd4a9dc8ce52": {
+      "seenAt": "2026-12-07T05:01:17.728Z",
+      "title": "한동훈, 한준호 감싼 김민석에 \"김승원 때도 그러더니…코미디 하나\" - 데일리안",
+      "targetName": "김민석"
+    },
+    "ab48687454f88c92502258b64bb25a5402372c796345ca2f785e1cc91bf98cac": {
+      "seenAt": "2026-12-07T05:01:18.457Z",
+      "title": "김민석 때리며 靑 겨눈 정청래 - 조선일보",
+      "targetName": "김민석"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "dba82a2feaeaff7b1882c97c874f3a9aef5acc218d4f47e774bbcec49334a760",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump reveals stunning vision for Lincoln Memorial waterfront promenade - Fox News",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNRnJDT3dqeG41a3RxMnpRQjdEQXJBNUhnMGcyTFNEeDUzNG9yVkJDYVRoVWl1bjk1Y1F2MG5DTTJ4ZVdRYlhYbTU1YnFiT0poek8yWWlyc29NbFo5U2R2YVFMYWRubTd5cEpyY2V0eG9DRW80bG5IRUstTFUxNDcxemJzSGdiQUVyTXlfRlFaQUtjYU1Ya0ppZWZfSERGZl96bUHSAacBQVVfeXFMUGNsTHBqRWppTWIyWllyenVHTnVlTjcydXhYWi1sYUZmY2hFWGxnUkg4LUsxZzZkR1k2eVJRNmR5Y2hRNmFZM1JrdjJfSnE5R1JpcEZueWtoSHdNcTJpeDJmRVlEWnE1b3NndHVyQTlBT2dYalo2SmJlekotaXc3c3VfRUFwYmRoVTVQdEhwQVA5Zm9jbFJVeFE5Y3ZsY2RlVWI2VVNwWW8?oc=5\" target=\"_blank\">Trump reveals stunning vision for Lincoln Memorial waterfront promenade</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fox News</font>",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRnJDT3dqeG41a3RxMnpRQjdEQXJBNUhnMGcyTFNEeDUzNG9yVkJDYVRoVWl1bjk1Y1F2MG5DTTJ4ZVdRYlhYbTU1YnFiT0poek8yWWlyc29NbFo5U2R2YVFMYWRubTd5cEpyY2V0eG9DRW80bG5IRUstTFUxNDcxemJzSGdiQUVyTXlfRlFaQUtjYU1Ya0ppZWZfSERGZl96bUHSAacBQVVfeXFMUGNsTHBqRWppTWIyWllyenVHTnVlTjcydXhYWi1sYUZmY2hFWGxnUkg4LUsxZzZkR1k2eVJRNmR5Y2hRNmFZM1JrdjJfSnE5R1JpcEZueWtoSHdNcTJpeDJmRVlEWnE1b3NndHVyQTlBT2dYalo2SmJlekotaXc3c3VfRUFwYmRoVTVQdEhwQVA5Zm9jbFJVeFE5Y3ZsY2RlVWI2VVNwWW8?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 03:51:23 GMT",
+        "source": "Fox News",
+        "ageHours": 1.2
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "77d30895b47076b5e8b38fd87e1b63505b55f4d4bdbd651516ee462cfe9f33e6",
-    "title": "인천 옹진부터 울릉까지…송영길 의원, 섬 주민 이동권 국가 책임 띄운다 - 인천일보",
+    "postId": "ab48687454f88c92502258b64bb25a5402372c796345ca2f785e1cc91bf98cac",
+    "title": "김민석 때리며 靑 겨눈 정청래 - 조선일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47752104668",
-    "sentAt": "2026-12-07T04:51:29.049Z"
+    "runId": "47753209708",
+    "sentAt": "2026-12-07T05:01:18.089Z"
   }
 }

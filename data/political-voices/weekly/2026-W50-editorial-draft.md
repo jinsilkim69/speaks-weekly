@@ -1184,3 +1184,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** [속보] 한동훈 "인종차별성 발언과 ‘허위 학력·이력’ 논란 한준호 행안부 장관 후보·국회의원직 모두 사퇴하라 - 강원일보
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 "인종차별성 발언과 ‘허위 학력·이력’ 논란 한준호 행안부 장관 후보·국회의원직 모두 사퇴하라
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CYjFhUHRvN1NWUE13Z3ladGNXX1NxZUgxY2E1dlA2a2RwLWtRUFo4VmdqVDJIT1otLXhSODNCTXV3OWxGeWJjWW9GRkQ4U2FxQkdvNHBhVkNIbTA?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 한동훈, 한준호 감싼 김민석에 "김승원 때도 그러더니…코미디 하나" - 데일리안
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈, 한준호 감싼 김민석에 "김승원 때도 그러더니…코미디 하나"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMimAJBVV95cUxQT2NPVjQzVFFpT0NFTmxJV1RoN3gzVk9EN3ZUcHZHRVhqV3QwVXJhdGZDSXNjVTZqc3p1NjdtakZHb09wZFZLM0Fkd196azJRX09JY05sZ29ZNF85bTBBRWVmLTJ6ejkwWE5hcC1ONUNzRjYzQ1JTRzNvWk1QcDB4Q1R4QzQybExxRTFGV0wydXdId0RrTlBNc0JwLXk1VmNHdVpXaTUyWlZZRzktMWZQRU1DdlBnMGpXUU95Um5aeFdhMF9jbThCTzFCcmp0TEtKN2Q3dkZNdVpYbkhOOG1xdDduUHp3SDdyMS1NcEtIaEZfTDBYRTJhZEdhQjFocGtvTXZOV2NydnhQYWRvSXpSblNieUlwUmg2?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 때리며 靑 겨눈 정청래 - 조선일보
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 때리며 靑 겨눈 정청래
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMihgFBVV95cUxQdjdxUGFoRnZhOEhoeWVDc01nRm5Nb3dyOHdhTkU4S281N0s0QUdxaHNvb2RrVkZRRGJGcnA2bE9jN0p0WmNhWjNFN1JaVm9aa3lYN3RkbDZ3M1ZxcEVzNUk1YjFoOFo3aXFXT1lLX1B5eGtrYTgyNFFZU05FcElxWFBINTRCdw?oc=5)
+
+---
+
