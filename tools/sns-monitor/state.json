@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T12:31:15.648Z",
+  "lastCheckedAt": "2026-12-07T12:41:14.795Z",
   "seenPostIds": {
-    "c8eabba5ad17bd6fed7b52e25f3a3046ec65221e93a3ff8ba31270e8ef3ea3d2": {
-      "seenAt": "2026-12-04T19:41:16.908Z",
-      "title": "박정훈 \"한동훈 '제명 효력 정지' 가처분 시작…조용히 지켜볼 시점\" - 머니투데이",
-      "targetName": "한동훈"
-    },
     "22b94835011310984fb0392a2d6932dc0b472476467747b85e3ede413e3612e8": {
       "seenAt": "2026-12-04T20:11:17.625Z",
       "title": "Trump reacts to ‘sleazebag’ Bolton’s sentence: ‘This is what should happen’ - The Hill",
@@ -2505,14 +2500,29 @@
       "seenAt": "2026-12-07T12:31:16.715Z",
       "title": "61세 조국 “65세 정년연장 찬성…민주당은 책임 회피 말고 법안 완성해야” - 문화일보",
       "targetName": "조국"
+    },
+    "80877fd29edb230d9179f03c80990a626e0fd50833cbd238ffe925df64d80b8c": {
+      "seenAt": "2026-12-07T12:41:15.874Z",
+      "title": "만찬 전날 \"할 말 하겠다\"…반기 든 정청래, ‘마이웨이’ 예고 - JTBC",
+      "targetName": "정청래"
+    },
+    "de60ca2b7a6c8c6b90fc6223193a9506ca2af164335c9069e76d3294b94c7eae": {
+      "seenAt": "2026-12-07T12:41:16.523Z",
+      "title": "인천 옹진부터 울릉까지…송영길 의원, 섬 주민 이동권 국가 책임 띄운다 - 인천일보",
+      "targetName": "송영길"
+    },
+    "bbff93b3195f9d6e9fce57bde0bf9dc6466f55eb3fcfc76b0f6a67e16f84dd96": {
+      "seenAt": "2026-12-07T12:41:17.145Z",
+      "title": "Trump Takes Aim at Lincoln With Glitchy Vanity Project - The Daily Beast",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "d7816b7805a775d60042c78c6daf8036e01cdaeaad39a520a6a611afc7634dab",
-    "title": "61세 조국 “65세 정년연장 찬성…민주당은 책임 회피 말고 법안 완성해야” - 문화일보",
+    "postId": "bbff93b3195f9d6e9fce57bde0bf9dc6466f55eb3fcfc76b0f6a67e16f84dd96",
+    "title": "Trump Takes Aim at Lincoln With Glitchy Vanity Project - The Daily Beast",
     "bot": "jongsuk_pol_bot",
-    "runId": "47820879822",
-    "sentAt": "2026-12-07T12:31:16.222Z"
+    "runId": "47822584889",
+    "sentAt": "2026-12-07T12:41:16.827Z"
   }
 }

@@ -2133,3 +2133,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 만찬 전날 "할 말 하겠다"…반기 든 정청래, ‘마이웨이’ 예고 - JTBC
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 만찬 전날 "할 말 하겠다"…반기 든 정청래, ‘마이웨이’ 예고
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SUnZpWkZKOW9zZkw1ak9ocXdKQjIwRkxwS2QtS3k5NW15MEkwTWNDaWExR1hQcGNobTlvTGZ6Z2lMcW56U3JnNHV3NjNUTmVNM1E?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 인천 옹진부터 울릉까지…송영길 의원, 섬 주민 이동권 국가 책임 띄운다 - 인천일보
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 인천 옹진부터 울릉까지…송영길 의원, 섬 주민 이동권 국가 책임 띄운다
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE55VlZ2a1lBVXBaclpVa0puejJBY21zMTJ1UzZaS09IMGtKQm9sN2k1TDhONUNVOWNkQ2NuelF5RDRudTdlcWJ6Y2dzcm10LURVYnpEZzBZaUs1aVN6bkxwUU10UFA4LTZsN0tOQlkyMA?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump Takes Aim at Lincoln With Glitchy Vanity Project - The Daily Beast
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump Takes Aim at Lincoln With Glitchy Vanity Project
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMingFBVV95cUxObDFMQXpzVG5KQlZCMUdTbWtOaG9GcUlYTkZnNFJaNWJzNVZMLVhHTEFtZGV3OTJDNVlQLU9UOUJITWxOblA2Y3JaX2ZqWU05aGRwa1FON0I2bHpvVHA0N213b0JISkVwZFIzSk1vUTJvbGdNMDRfUk80ZWNjM3pwQVQwM0JDclA1dW5CUHI1aUV6ODRyTDVNbXY3QkxyQQ?oc=5)
+
+---
+
