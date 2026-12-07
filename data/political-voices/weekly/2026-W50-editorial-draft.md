@@ -638,3 +638,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** [이슈분석]이재명 대통령 지지율 35.3%, 부정평가 61.5%…국민의힘 42.7%·민주당 32.2% [리얼미터] - 창업일보
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 지지율 35.3%, 부정평가 61.5%…국민의힘 42.7%·민주당 32.2%
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mV01EZThWN29QN0lFRExOV2l1YnEtWVc2M291c3cyN1F3YUIzMGdvT3Brb0NvQTc4LTY0cGFWcHpGZlhvZFVUTHFYRUxibDZZWDdxaUt3UTJKaFRvZjE3dXAyZ3FVWHRx?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 박충권 "MB '떼 놓고 가야'는 한동훈 겨냥한 것…韓, 분란의 씨앗" - 뉴스1
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 박충권 "MB '떼 놓고 가야'는 한동훈 겨냥한 것…韓, 분란의 씨앗"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE04d3o5MmYxS2xHWExfdmdNMG9zSUZEVmxmN3BEeVNXeFlILXU2bzk3OW94dFNrY1hiMzdvcXV0R0laMUpiNUhKT0lvUnhlYWdQckhVVjl1Q20xdw?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 野, 한동훈 복당 두고 의견차 계속 보수 궤멸 vs 총선 승리 - 아주경제
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 野, 한동훈 복당 두고 의견차 계속 보수 궤멸 vs 총선 승리
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zUWo4MmZ5b3V2VUMyaFlzeEJ5SXJEdmhOOUIwc2ZjZXJLeExNdkZXRFA2ZEsydEt1X1VSUHBBWUo0Y0FiMTBOXzlXajF1X3FuM3lwUFVEZkhMZ9IBWEFVX3lxTE1NWWVlUFVEWk5XbF9SbkV5WEhlRzJvamIzR003Y3FNd2FNVzRoUXpKUzU5MG01SUtSY05EOHk1dXdkeGpHZVV4MEh1Szhob3RVZEo3aWQ0VFM?oc=5)
+
+---
+

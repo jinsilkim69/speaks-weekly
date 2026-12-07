@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T01:21:13.687Z",
+  "lastCheckedAt": "2026-12-07T01:31:18.087Z",
   "seenPostIds": {
-    "b1016b87f0e0a0e2a63b58e31de6573c9aa0f81e3bc1a2eb00a778a075a393c8": {
-      "seenAt": "2026-12-04T05:11:16.173Z",
-      "title": "이재명 대통령, 7일 민주당 중진 13명 청와대 만찬…김민석·정청래 갈등 속 회동 - 더퍼블릭",
-      "targetName": "김민석"
-    },
     "ae71f3a338aebd6a67b1edccab57c2fd0c78c52cd9aedf88f0217db1327f3924": {
       "seenAt": "2026-12-04T05:11:16.835Z",
       "title": "차기 정치지도자 선호도…한동훈 10%·오세훈 8%·조국 6% - 아주경제",
@@ -2505,14 +2500,46 @@
       "seenAt": "2026-12-07T01:21:14.911Z",
       "title": "이재명 대통령 부부, 청와대 관저 입주…1672일 만에 청와대 완전 복귀 - 시사타파NEWS",
       "targetName": "이재명"
+    },
+    "4dd5d5fc299b15f00e01ec5187787d6205799d2f4972dec28d36e437bb869ebe": {
+      "seenAt": "2026-12-07T01:31:19.474Z",
+      "title": "[이슈분석]이재명 대통령 지지율 35.3%, 부정평가 61.5%…국민의힘 42.7%·민주당 32.2% [리얼미터] - 창업일보",
+      "targetName": "이재명"
+    },
+    "39b8b38288b819e0c7420fd81ce4ae6af788169ba503bcfcebc9adecaab9fe8c": {
+      "seenAt": "2026-12-07T01:31:20.193Z",
+      "title": "박충권 \"MB '떼 놓고 가야'는 한동훈 겨냥한 것…韓, 분란의 씨앗\" - 뉴스1",
+      "targetName": "한동훈"
+    },
+    "de494907b2c3eee1d1436da4d0dfdb69bf08d71549ef4aaadd64ce549bc7efdd": {
+      "seenAt": "2026-12-07T01:31:20.939Z",
+      "title": "野, 한동훈 복당 두고 의견차 계속 보수 궤멸 vs 총선 승리 - 아주경제",
+      "targetName": "한동훈"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "4dd833735d14e2cf4dc78e1e88615c169de3adef8e8fd38858bfade75d7dbe4a",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국 \"정년연장 과도기 소득공백, 국가가 '가교 소득' 보장해야\" - 아시아경제",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yXzJwUGRWellZR21pTEpGRmZhYVZQeVNid3AwRm9CSXYtb3pYYnhGZjNSZjd1U19ydVZqRjRlT3dnY2J5bFFzLWt2RjB4SGJnWGZqOENmNXNnYzZWeXpwNw?oc=5\" target=\"_blank\">조국 \"정년연장 과도기 소득공백, 국가가 '가교 소득' 보장해야\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">아시아경제</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yXzJwUGRWellZR21pTEpGRmZhYVZQeVNid3AwRm9CSXYtb3pYYnhGZjNSZjd1U19ydVZqRjRlT3dnY2J5bFFzLWt2RjB4SGJnWGZqOENmNXNnYzZWeXpwNw?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 01:23:46 GMT",
+        "source": "아시아경제",
+        "ageHours": 0.1
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "bb679616cafa879b970b80a6342f428650f21ed13d284e9b2ffe2a4224e93e26",
-    "title": "이재명 대통령 부부, 청와대 관저 입주…1672일 만에 청와대 완전 복귀 - 시사타파NEWS",
+    "postId": "de494907b2c3eee1d1436da4d0dfdb69bf08d71549ef4aaadd64ce549bc7efdd",
+    "title": "野, 한동훈 복당 두고 의견차 계속 보수 궤멸 vs 총선 승리 - 아주경제",
     "bot": "jongsuk_pol_bot",
-    "runId": "47728450118",
-    "sentAt": "2026-12-07T01:21:14.326Z"
+    "runId": "47729527171",
+    "sentAt": "2026-12-07T01:31:20.576Z"
   }
 }
