@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T15:41:20.908Z",
+  "lastCheckedAt": "2026-12-07T15:51:17.941Z",
   "seenPostIds": {
-    "cd040195b0f32af5267213a04ef7fc964243adb0b033c452322315fd11861e87": {
-      "seenAt": "2026-12-04T23:31:16.776Z",
-      "title": "‘조국 지지’ 이호철 징계 안 한 민주 윤리위 “김용남, 당 정체성 부합 의구심” - 주간경향",
-      "targetName": "조국"
-    },
-    "ff49b322786a6d55d05efa0892584d6e72b3c90b2ac5fe18368d76d8d3283551": {
-      "seenAt": "2026-12-04T23:41:22.164Z",
-      "title": "홍준표 \"한동훈으로 갈아타\"…윤상현 \"자신의 정치 여정 돌아보라\" - 뉴스1",
-      "targetName": "한동훈"
-    },
     "3a3e0f863517eb61fb1073a8ac1b6737c3189d3dcbaebe6b4ba30b3f1aa2d840": {
       "seenAt": "2026-12-04T23:41:22.747Z",
       "title": "Trump Media transfers $25 million to cover Blockchain.com margin call, source says - Reuters",
@@ -2510,14 +2500,19 @@
       "seenAt": "2026-12-07T15:41:23.198Z",
       "title": "조국혁신당, ‘한준호 의혹 유포 배후설’ 일축… “허위사실 유포” - 채널A",
       "targetName": "조국"
+    },
+    "64deea3f65bb4fe2fc25c9e4a8042422f31cda8b806023e30bb170c8ec834a06": {
+      "seenAt": "2026-12-07T15:51:19.791Z",
+      "title": "민주당 김민석·한병도, “내란청산·민생관철”…최고위 충돌 격화 - 브레이크뉴스",
+      "targetName": "김민석"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "9b3419f2014a3deba51d3c68d04222b806970cd08655f812f1babf9461346d17",
-    "title": "조국혁신당, ‘한준호 의혹 유포 배후설’ 일축… “허위사실 유포” - 채널A",
+    "postId": "64deea3f65bb4fe2fc25c9e4a8042422f31cda8b806023e30bb170c8ec834a06",
+    "title": "민주당 김민석·한병도, “내란청산·민생관철”…최고위 충돌 격화 - 브레이크뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "47857053973",
-    "sentAt": "2026-12-07T15:41:22.815Z"
+    "runId": "47859092178",
+    "sentAt": "2026-12-07T15:51:19.081Z"
   }
 }
