@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T13:51:23.134Z",
+  "lastCheckedAt": "2026-12-07T14:01:15.137Z",
   "seenPostIds": {
-    "1d0c0cb023b9fce2d73f609e2860e57c299c5039fd9c691a97b352cf5d3a24fb": {
-      "seenAt": "2026-12-04T21:11:21.310Z",
-      "title": "Trump's total backing for Nvidia boss Jensen Huang comes with stark political risk - BBC",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "7ff815187184d6b34983f2ec026d7b01fb448e085935b2caa336b330e59d03eb": {
-      "seenAt": "2026-12-04T21:31:19.012Z",
-      "title": "'한동훈 가처분 인용' 확신론 경계하는 친한계…\"신중히 지켜봐야\" 등 [12/4(금) 데일리안 퇴근길 뉴스] - 데일리안",
-      "targetName": "한동훈"
-    },
     "a316226990957aa0ada0029d12f021fa7dc477ce7f9f6727aeb39a6d9c3668d7": {
       "seenAt": "2026-12-04T21:41:28.445Z",
       "title": "김형연 국회의원(조국혁신당), “차명계좌 밝혀내도 차등과세 못 해”… 금융실명제 사각지대 해소 위한 「금융실명법 일부개정안」 대표발의 - 의정일보",
@@ -2512,12 +2502,31 @@
       "targetName": "송영길"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "4c15d102aee82b4a92e07fd70304f71e476805dec6d3f47b67ce01455a292f06",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "일촉즉발 김민석·정청래…이 대통령과 ‘이례적 4시간 만찬’ - 중앙일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE53TTMxeEhPdXQxRG84SzE3bWJOSnJ3OTFnZjFEYWVVVlZNRlFVQThEUVRYbkNrby1DNVZMZlJfNDNsRW4zZGFNWURIMWVsM0FZaG9aRHNn?oc=5\" target=\"_blank\">일촉즉발 김민석·정청래…이 대통령과 ‘이례적 4시간 만찬’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중앙일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53TTMxeEhPdXQxRG84SzE3bWJOSnJ3OTFnZjFEYWVVVlZNRlFVQThEUVRYbkNrby1DNVZMZlJfNDNsRW4zZGFNWURIMWVsM0FZaG9aRHNn?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 13:53:43 GMT",
+        "source": "중앙일보",
+        "ageHours": 0.1
+      },
+      "delivered": [
+        "7feb08519b5a3fb6ed164637254ee2b714d6a2d9ee36ef370074d084638ccc5a"
+      ],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "3d3dd6b7507e45d87733169952373a1e1e8712621236956945612a830476df44",
-    "title": "송영길 의원, 전주서 전북의 대전환 특강…5대 비전 제시 - 아주경제",
+    "postId": "4c15d102aee82b4a92e07fd70304f71e476805dec6d3f47b67ce01455a292f06",
+    "title": "일촉즉발 김민석·정청래…이 대통령과 ‘이례적 4시간 만찬’ - 중앙일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47835059792",
-    "sentAt": "2026-12-07T13:51:25.121Z"
+    "runId": "47836902060",
+    "sentAt": "2026-12-07T14:01:15.929Z"
   }
 }
