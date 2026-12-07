@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-07T14:51:15.463Z",
+  "lastCheckedAt": "2026-12-07T15:01:16.353Z",
   "seenPostIds": {
     "caa39d5e21f248730efd07a282491f3161a65d26269e328d803802062e52ba5c": {
       "seenAt": "2026-12-04T23:01:16.157Z",
@@ -2500,21 +2500,26 @@
       "seenAt": "2026-12-07T14:41:24.720Z",
       "title": "Trump shares renderings, vows to build promenade linking Lincoln Memorial to Potomac - Baltimore Sun",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "70e5843cfef4211a011498ef51bbbfaeef51cb6815a541072910e982aa384280": {
+      "seenAt": "2026-12-07T15:01:17.116Z",
+      "title": "민주당 김민석·한병도, “내란청산·민생관철”…최고위 충돌 격화 - 브레이크뉴스",
+      "targetName": "김민석"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "70e5843cfef4211a011498ef51bbbfaeef51cb6815a541072910e982aa384280",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "민주당 김민석·한병도, “내란청산·민생관철”…최고위 충돌 격화 - 브레이크뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiQkFVX3lxTE9ndElMWEZMRVVFNktPdUhxczlBMWVyVWlDYU04YUl5WGRxOTk5TWQyTkFQa2cwaUdQeFpKWDhMLVBldw?oc=5\" target=\"_blank\">민주당 김민석·한병도, “내란청산·민생관철”…최고위 충돌 격화</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">브레이크뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9ndElMWEZMRVVFNktPdUhxczlBMWVyVWlDYU04YUl5WGRxOTk5TWQyTkFQa2cwaUdQeFpKWDhMLVBldw?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 12:17:08 GMT",
-        "source": "브레이크뉴스",
-        "ageHours": 2.6
+        "id": "ae9a9dbeb87d32a111211c46699c6840ce781029f31ed469eb3d5dc57e1e0c2a",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump, 80, Forgets the Election Already Happened - The New Republic",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxOMDJESG1LamxUZkdUcFhqNlVycERlLXU0cWE3R2NuTWtlSWxmS252Tlc1amVEdmZmQzREUXJLbThFb2ZfeF9lVTBmLWtiRWRpdTlzaGI2VTZqMFpocjFra1J5ai1OLTd4Mm9XcGxLTExUbExiSi02WnlHalM4ZzY5YkFjNWhYRXNVeVE?oc=5\" target=\"_blank\">Trump, 80, Forgets the Election Already Happened</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New Republic</font>",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMDJESG1LamxUZkdUcFhqNlVycERlLXU0cWE3R2NuTWtlSWxmS252Tlc1amVEdmZmQzREUXJLbThFb2ZfeF9lVTBmLWtiRWRpdTlzaGI2VTZqMFpocjFra1J5ai1OLTd4Mm9XcGxLTExUbExiSi02WnlHalM4ZzY5YkFjNWhYRXNVeVE?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 14:50:49 GMT",
+        "source": "The New Republic",
+        "ageHours": 0.2
       },
       "delivered": [
         "8fdc3f4b1dbf2dc5122f780054dd64fe1a8a0fcaad00c76ceb9e5b758b49ecc3"
@@ -2523,10 +2528,10 @@
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "605f7a199a4499852f22e2c6710621e764a6f27397bcd900769d071a1e55f636",
-    "title": "Trump shares renderings, vows to build promenade linking Lincoln Memorial to Potomac - Baltimore Sun",
+    "postId": "70e5843cfef4211a011498ef51bbbfaeef51cb6815a541072910e982aa384280",
+    "title": "민주당 김민석·한병도, “내란청산·민생관철”…최고위 충돌 격화 - 브레이크뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "47844798906",
-    "sentAt": "2026-12-07T14:41:24.325Z"
+    "runId": "47848792224",
+    "sentAt": "2026-12-07T15:01:17.111Z"
   }
 }
