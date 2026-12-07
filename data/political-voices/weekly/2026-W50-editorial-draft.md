@@ -716,3 +716,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 깃발 든 정청래에...김민석 "당 내외 여러 의견, 단결이 대원칙" - 머니투데이
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 깃발 든 정청래에...김민석 "당 내외 여러 의견, 단결이 대원칙"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE1UMzA1ZzBZMS1CQlVTMTZmZHNBejhfN1p5VDVrQVU1MmpxQ04xUDdqbl9DMnpnSTJLU3NaY0Vfc19keU9UWmFpVzExbnpmVlVSMHZLUXoybHlXTjM3NFhJektpbno3ampFdXdadNIBckFVX3lxTE5PcWhDaGJVRGpUaHBGX29zVHFMcHgteXlSMHMtakZoS0hJUnVLTmRrbzZWMDZyTlF0SWpIMGZIWGVES1JxQ2JFOUlFNTFCS0N6RkhNMG5EMTdCbERfOFkzeE1iMEthdmZLMy1KZWo4VUZndw?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국 “세대연대형 정년연장 추진하자…청년고용·소득공백 함께 해결해야” - 민중의소리
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국 “세대연대형 정년연장 추진하자…청년고용·소득공백 함께 해결해야”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1OQl9BVVM5Ym9MZjk2QUlzSk0tWmJOSjZDaEx6REY5Z2JJS3NwNXBhdjN2ZnlJaFFKYTBhREo5MGFZREtLLXlNdTlwNA?oc=5)
+
+---
+
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** [포토] 최고위원회의서 발언하는 신장식 조국혁신당 대표 - 파이낸스투데이
+
+- **수집일**: 2026-12-07 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 최고위원회의서 발언하는 신장식 조국혁신당 대표
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE11NklxREU5TU42TzZ1VFlCcWtueEJUMXVnWXFvVXZQdzhoeGxfSVJvTlI3WHpSOVN5RDRyeXp2UXItQlNoT0hSS25PTnhGb0ZPeU1sbG8xOFFQWXhlMy13aUNNei1zREdOUlFvdg?oc=5)
+
+---
+
