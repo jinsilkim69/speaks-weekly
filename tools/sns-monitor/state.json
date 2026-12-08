@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-08T01:31:13.463Z",
+  "lastCheckedAt": "2026-12-08T01:41:14.521Z",
   "seenPostIds": {
-    "ed221daf8665343c512647487f79defab6e19b7c49183e3ca505cd605971927d": {
-      "seenAt": "2026-12-05T12:31:16.847Z",
-      "title": "\"덮고 갈 수 없다\"는 정청래…중진들 중재에도 민주당 갈등 '평행선' - 조세일보",
-      "targetName": "정청래"
-    },
-    "15ea693a1b6ad3a891e580a58653d03d60315398600617b9be95d2fd4de4b5f8": {
-      "seenAt": "2026-12-05T12:41:15.054Z",
-      "title": "정청래 “최민희 2년이면 김민석은 20년… 퉁치고 덮고 갈 수 없어” - 세계일보",
-      "targetName": "정청래"
-    },
-    "29016dc59753bd059d82fedc3b96e7d8fea9de99fa9314880c357c586c964d1c": {
-      "seenAt": "2026-12-05T12:41:15.900Z",
-      "title": "정청래 “최민희 2년이면 김민석은 20년… 퉁치고 덮고 갈 수 없어” - 세계일보",
-      "targetName": "김민석"
-    },
     "5b2695ccd245c5e59f43443071144159fb0326a7a9797ce6827a0317eec8eeec": {
       "seenAt": "2026-12-05T12:41:16.621Z",
       "title": "[속보] 싱가포르 찾은 이준석 \"韓 혐오 발언 현지서 확산\" 지명 철회 촉구 - 대전일보",
@@ -2515,14 +2500,46 @@
       "seenAt": "2026-12-08T01:31:15.840Z",
       "title": "송영길, 전북 대전환 5대 비전 제시…새만금 AI·수소 산업 육성 강조 - 더파워",
       "targetName": "송영길"
+    },
+    "c751d667b7074ad8d27d0b5e6b85ee12ce35f6e4383294eae611b23f41c0ebc5": {
+      "seenAt": "2026-12-08T01:41:16.088Z",
+      "title": "[이재명과 부동산] 왜곡과 조작 판치는 부동산 기사...이 정도는 애교?[전문] - 데일리브리프",
+      "targetName": "이재명"
+    },
+    "2b0deafc3f24f334307bc95fbf1552316bbbeb4f4e6beb9fd29f25d98aad5466": {
+      "seenAt": "2026-12-08T01:41:16.747Z",
+      "title": "청와대 ‘봉합 회동’ 직후 드러난 김민석·정청래 SNS 온도차 - 굿모닝충청",
+      "targetName": "김민석"
+    },
+    "5109f6d7e5603f82bad0b687fd0a1fdfc3ddc98d80d253f8298d63265ed5d959": {
+      "seenAt": "2026-12-08T01:41:17.463Z",
+      "title": "청와대 ‘봉합 회동’ 직후 드러난 김민석·정청래 SNS 온도차 - 굿모닝충청",
+      "targetName": "정청래"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "070e972c29bec1c584d2a678d8799d14161e6b5f22757e51eb329dc845c4c467",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Ballroom, arch, golf course: See where Trump’s DC projects stand - Gray TV",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQNWgxVjJCTXZjZzNpeWVrWDdQZkwtRGhFbHh1ZHcybHZRUE41ZmdGNzdZRV9sSWNtWklaNkxSdHR4UDd6RXptaHh4czVJa0pMZDU4aUdtXy0zWTVzTnp5Y1luZ2ZBQloxUEs5d3FEeGJ3a0k4WlNZZnRhaVlybkVsWEhPV3hQNi0xdkNQSXJpX1NJZmt5NGc1MzV4UVRPRzZGYVBTZg?oc=5\" target=\"_blank\">Ballroom, arch, golf course: See where Trump’s DC projects stand</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Gray TV</font>",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNWgxVjJCTXZjZzNpeWVrWDdQZkwtRGhFbHh1ZHcybHZRUE41ZmdGNzdZRV9sSWNtWklaNkxSdHR4UDd6RXptaHh4czVJa0pMZDU4aUdtXy0zWTVzTnp5Y1luZ2ZBQloxUEs5d3FEeGJ3a0k4WlNZZnRhaVlybkVsWEhPV3hQNi0xdkNQSXJpX1NJZmt5NGc1MzV4UVRPRzZGYVBTZg?oc=5",
+        "pubDate": "Tue, 08 Dec 2026 01:17:00 GMT",
+        "source": "Gray TV",
+        "ageHours": 0.4
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "e8e395318ce56c5567a5cad5032351b523514301570042aa83d6865ed48288af",
-    "title": "송영길, 전북 대전환 5대 비전 제시…새만금 AI·수소 산업 육성 강조 - 더파워",
+    "postId": "5109f6d7e5603f82bad0b687fd0a1fdfc3ddc98d80d253f8298d63265ed5d959",
+    "title": "청와대 ‘봉합 회동’ 직후 드러난 김민석·정청래 SNS 온도차 - 굿모닝충청",
     "bot": "jongsuk_pol_bot",
-    "runId": "47963201018",
-    "sentAt": "2026-12-08T01:31:15.545Z"
+    "runId": "47964598503",
+    "sentAt": "2026-12-08T01:41:17.134Z"
   }
 }

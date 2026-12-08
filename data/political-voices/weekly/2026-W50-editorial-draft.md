@@ -3459,3 +3459,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** [이재명과 부동산] 왜곡과 조작 판치는 부동산 기사...이 정도는 애교?[전문] - 데일리브리프
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 왜곡과 조작 판치는 부동산 기사...이 정도는 애교?
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE1RRXpZQkRPVHo1S1VfSlhSX092WEhDeUZMX2lOSml0TEp0STlUbTloU21Md3pQcDk1YjdQcS1tbTlaTnJROXlfN0p1YUlPUnViN0hsRHJYSWdwMzQ2Vno2SzBuTDFFNGdLNGxTYjJB?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 청와대 ‘봉합 회동’ 직후 드러난 김민석·정청래 SNS 온도차 - 굿모닝충청
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 청와대 ‘봉합 회동’ 직후 드러난 김민석·정청래 SNS 온도차
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMickFVX3lxTE9Da0xKdFI3eThHYy1hX1dGcWtUMjRsdnRHbnREYVNYZXpzSjZ6OHlRbGlFc0tFQzdwbjlJU2xacUxIZFM2U3o0c0ZGajhkQUMyR28yS1pKX1hUVjZMRUdEaWR0ZnRjWDJITV95VDcxZ3JDUQ?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 청와대 ‘봉합 회동’ 직후 드러난 김민석·정청래 SNS 온도차 - 굿모닝충청
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 청와대 ‘봉합 회동’ 직후 드러난 김민석·정청래 SNS 온도차
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMickFVX3lxTE9Da0xKdFI3eThHYy1hX1dGcWtUMjRsdnRHbnREYVNYZXpzSjZ6OHlRbGlFc0tFQzdwbjlJU2xacUxIZFM2U3o0c0ZGajhkQUMyR28yS1pKX1hUVjZMRUdEaWR0ZnRjWDJITV95VDcxZ3JDUQ?oc=5)
+
+---
+
