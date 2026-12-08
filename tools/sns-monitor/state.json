@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-08T09:21:14.905Z",
+  "lastCheckedAt": "2026-12-08T09:31:14.702Z",
   "seenPostIds": {
-    "4bac42db02144fe77347df54401feca83e45bf851aed8fba79685ade65e55c58": {
-      "seenAt": "2026-12-06T01:21:18.564Z",
-      "title": "정청래, 오늘 국회서 기자회견…'反김민석 깃발' 꺼내나 - 공감신문",
-      "targetName": "정청래"
-    },
     "4e5155c5d1086d5d92aedbba9fc1e49605daa59496b12d0b7510e6f5f96fd849": {
       "seenAt": "2026-12-06T01:31:15.374Z",
       "title": "한동훈 페이스북 수사기록, 면책특권 안 된다…경찰 '법리 벽' 넘을까 - 공감신문",
@@ -2505,14 +2500,24 @@
       "seenAt": "2026-12-08T09:21:16.414Z",
       "title": "[2026 대한민국 청년공감대상] 천하람 의원, 청년 권익 보호…채용·혼인 제도 개선 힘써 - 투데이신문",
       "targetName": "천하람"
+    },
+    "fe8e497730c7ba520155f5e96b55c8d69d8af628bb13801bc926a2d993d53dec": {
+      "seenAt": "2026-12-08T09:31:15.911Z",
+      "title": "[속보]한동훈“아나운서·국회의원…거짓 한준호가 빼앗은 자리” - 문화일보",
+      "targetName": "한동훈"
+    },
+    "16bc33afca774299de35fbe182b07af7de2312acfd78b020fe7d8b48939d258f": {
+      "seenAt": "2026-12-08T09:31:16.554Z",
+      "title": "Trump to pull out troops from Europe and stop Ukraine aid if US govment shut down - BBC",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "cdca5b00d8c466cdaf90cd5020931cacbb7e5a63b293cd2a776dc37f4abc95d9",
-    "title": "[2026 대한민국 청년공감대상] 천하람 의원, 청년 권익 보호…채용·혼인 제도 개선 힘써 - 투데이신문",
+    "postId": "16bc33afca774299de35fbe182b07af7de2312acfd78b020fe7d8b48939d258f",
+    "title": "Trump to pull out troops from Europe and stop Ukraine aid if US govment shut down - BBC",
     "bot": "jongsuk_pol_bot",
-    "runId": "48028482004",
-    "sentAt": "2026-12-08T09:21:15.780Z"
+    "runId": "48030198882",
+    "sentAt": "2026-12-08T09:31:16.240Z"
   }
 }
