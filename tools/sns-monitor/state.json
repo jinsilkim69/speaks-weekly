@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-08T17:01:20.584Z",
+  "lastCheckedAt": "2026-12-08T17:11:19.447Z",
   "seenPostIds": {
     "3351db76cc5ac5be575a1a5f9ee0f41bcfff3107b788ff20dc58582ff22d5e52": {
       "seenAt": "2026-12-06T04:11:16.638Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-08T16:41:21.357Z",
       "title": "Zelenskyy urges U.S. to pressure Russia after Trump threatens to cut aid to Ukraine - PBS",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "b6e5950ee4d7907e951d59e05c5eba7bb6ce231aef2dc9bae99e02db41069024": {
+      "seenAt": "2026-12-08T17:11:21.196Z",
+      "title": "Trump threatens to halt Ukraine aid and withdraw troops in event of shutdown - The Washington Post",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "aa6a3175a69f4a3ea9ef4ff8d1a0ef575a12bb6b8a9e7e35c279c6a7dbb51b83",
-    "title": "Zelenskyy urges U.S. to pressure Russia after Trump threatens to cut aid to Ukraine - PBS",
+    "postId": "b6e5950ee4d7907e951d59e05c5eba7bb6ce231aef2dc9bae99e02db41069024",
+    "title": "Trump threatens to halt Ukraine aid and withdraw troops in event of shutdown - The Washington Post",
     "bot": "jongsuk_pol_bot",
-    "runId": "48108965038",
-    "sentAt": "2026-12-08T16:41:20.815Z"
+    "runId": "48115140279",
+    "sentAt": "2026-12-08T17:11:20.506Z"
   }
 }
