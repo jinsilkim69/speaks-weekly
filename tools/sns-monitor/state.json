@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-08T14:31:18.108Z",
+  "lastCheckedAt": "2026-12-08T14:41:15.898Z",
   "seenPostIds": {
-    "d7bee2cf2ff0a3015ee854f20aba115d89c2e1db8fb9804d7e66d2c2e0e6e827": {
-      "seenAt": "2026-12-06T03:41:16.936Z",
-      "title": "이재명 대통령 ˝극과 극은 통한다…사익연합 경계해야˝:경찰연합신문 - 경찰연합신문",
-      "targetName": "이재명"
-    },
-    "9977cff65d740a81e27aeb9bbfd56e3ca4229fbf240dc2af1f17488a6b25ae06": {
-      "seenAt": "2026-12-06T03:41:17.606Z",
-      "title": "이재명 대통령 “코리아 디스카운트 넘어 코리아 프리미엄”…기업 저평가 해소에 국가 역량 총동원 - 키즈맘",
-      "targetName": "이재명"
-    },
     "2f6a195f3e692cf408b25573f67ede14a2553989e8dc20f63b70d6d68220711e": {
       "seenAt": "2026-12-06T03:41:18.209Z",
       "title": "정청래 \"與, 당대표 1인 중심 정당 안 돼\"…민주당 쇄신 10대 과제 제시 - 뉴스웍스",
@@ -2510,14 +2500,38 @@
       "seenAt": "2026-12-08T14:31:20.301Z",
       "title": "Trump defends privately funded White House ballroom as a 'gift to America' - WKEF",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "51157e43dc6c4049ef4a5e6cecb9b957b833ea21aa148924d177aca862877b4b": {
+      "seenAt": "2026-12-08T14:41:18.088Z",
+      "title": "US government shutdown: Trump threatens to withdraw troops, foreign aid, as budget limit hits - Fortune",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "73f484e80fb31b5f5f4742db00550fd5488dc3821c776429ab1c967cd7b77996",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "“여러분은 조국의 소중한 자산입니다”…서울에서 만난 카타르의 어제와 내일 - 외교문화뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YSU9oa1I4VHRhUXNTdkZJUjU1Mm1JNHpIVHV5dFNzR0dOYkphMnlGYzkxQ2piV3k0alFScGp4djZEaGQzNTFnUWQ4aVlyT0hzYW5TTGJubVBOeEJxZHpRa1Y3b28?oc=5\" target=\"_blank\">“여러분은 조국의 소중한 자산입니다”…서울에서 만난 카타르의 어제와 내일</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">외교문화뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YSU9oa1I4VHRhUXNTdkZJUjU1Mm1JNHpIVHV5dFNzR0dOYkphMnlGYzkxQ2piV3k0alFScGp4djZEaGQzNTFnUWQ4aVlyT0hzYW5TTGJubVBOeEJxZHpRa1Y3b28?oc=5",
+        "pubDate": "Tue, 08 Dec 2026 14:26:13 GMT",
+        "source": "외교문화뉴스",
+        "ageHours": 0.3
+      },
+      "delivered": [
+        "7feb08519b5a3fb6ed164637254ee2b714d6a2d9ee36ef370074d084638ccc5a"
+      ],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "5850897995bfdc1db141f29013f2008311a74e234113b8c9f790aee2c016434c",
-    "title": "Trump defends privately funded White House ballroom as a 'gift to America' - WKEF",
+    "postId": "51157e43dc6c4049ef4a5e6cecb9b957b833ea21aa148924d177aca862877b4b",
+    "title": "US government shutdown: Trump threatens to withdraw troops, foreign aid, as budget limit hits - Fortune",
     "bot": "jongsuk_pol_bot",
-    "runId": "48082322134",
-    "sentAt": "2026-12-08T14:31:19.957Z"
+    "runId": "48084314421",
+    "sentAt": "2026-12-08T14:41:17.488Z"
   }
 }
