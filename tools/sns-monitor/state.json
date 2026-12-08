@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-08T13:31:20.189Z",
+  "lastCheckedAt": "2026-12-08T13:41:15.926Z",
   "seenPostIds": {
-    "eb25477e305da19837df2187dc0fd30b66e8f17683b41944186f4d3d28598498": {
-      "seenAt": "2026-12-06T03:11:19.530Z",
-      "title": "정치권 강타한 이준석의 ‘SNS 정치’…소통도 대응도 페북으로 - JTBC",
-      "targetName": "이준석"
-    },
     "2bdd164df65a013b65b8ff1b66ab081f61e05e60e3b3a1544392f1f00ea8cf62": {
       "seenAt": "2026-12-06T03:11:20.293Z",
       "title": "“당대표 1인 중심정당 안 돼”…‘반석’ 깃발 든 정청래 - 시사저널",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-08T13:31:21.889Z",
       "title": "Trump defends privately funded White House ballroom as a 'gift to America' - KATU",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "9ae5aa1c4ea1d0117f627b5a20b0abee19f27bc07f315191deaa5fefb88b3886": {
+      "seenAt": "2026-12-08T13:41:17.157Z",
+      "title": "Trump defends privately funded White House ballroom as a 'gift to America' - KABB",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "b03722d6c2a03c778dd713269517838a20c2592d18434256fb8ce0afe0237cc0",
-    "title": "Trump defends privately funded White House ballroom as a 'gift to America' - KATU",
+    "postId": "9ae5aa1c4ea1d0117f627b5a20b0abee19f27bc07f315191deaa5fefb88b3886",
+    "title": "Trump defends privately funded White House ballroom as a 'gift to America' - KABB",
     "bot": "jongsuk_pol_bot",
-    "runId": "48070988857",
-    "sentAt": "2026-12-08T13:31:21.256Z"
+    "runId": "48072809185",
+    "sentAt": "2026-12-08T13:41:16.566Z"
   }
 }

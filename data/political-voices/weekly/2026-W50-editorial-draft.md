@@ -4798,3 +4798,16 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump defends privately funded White House ballroom as a 'gift to America' - KABB
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump defends privately funded White House ballroom as a 'gift to America'
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPM2ZyQ2xuYVlrWE9hclVJN3NZX0lobFlLYzlCdms1cDdiWWdKaFZfejhnc2pFa2xtak9XVm5OX245ZDFEbUdSN0xqS3hqUHVJQmtVRkw4b0NWOW1HMXl0Nzhaek9UNkhlaE1OdWhwaHJiRmx4aDdKRHUwMFhWelNFazBaRUVDN3N0OWJwVE1QVjVqQ3l4aUxaakpkaVVaVzJ0dzQ2NENkOWtUVDdvM01qYXRCUjI1QmRjZWlySER6VnJ1N004dHA1UTNIeEh1bEYxQWFxczIzaw?oc=5)
+
+---
+
