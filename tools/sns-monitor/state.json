@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-08T11:01:20.592Z",
+  "lastCheckedAt": "2026-12-08T11:11:18.926Z",
   "seenPostIds": {
     "0688c6f7c85d792c5217ba013c6d6241594215d26ff281015bebd5072fbe90ad": {
       "seenAt": "2026-12-06T02:11:18.482Z",
@@ -2500,14 +2500,24 @@
       "seenAt": "2026-12-08T10:51:21.259Z",
       "title": "\"거짓말하는 머슴은 절대 안 된다\" 이재명 대통령이 스스로 했던 말 - 위키트리",
       "targetName": "이재명"
+    },
+    "0bca4812bf24dc608b9003208f69212b0ca14740072f02d784b66e4043092441": {
+      "seenAt": "2026-12-08T11:11:20.345Z",
+      "title": "한동훈, 與 탄핵안 공개 실시간 반박‥\"소련 KGB 공소장 같다\" - MBC 뉴스",
+      "targetName": "한동훈"
+    },
+    "93db59831dea07375216e74086dd39f1e4681c6d7f1a3598bd8833116f9544be": {
+      "seenAt": "2026-12-08T11:11:21.088Z",
+      "title": "Donald Trump threatens troop withdrawals as Iran war keeps US focused on Middle East - The Jerusalem Post",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "63cadb80e0984fd14dddc2790bf6c76c5a5fd2c18cd680f8863065e1acae20be",
-    "title": "\"거짓말하는 머슴은 절대 안 된다\" 이재명 대통령이 스스로 했던 말 - 위키트리",
+    "postId": "93db59831dea07375216e74086dd39f1e4681c6d7f1a3598bd8833116f9544be",
+    "title": "Donald Trump threatens troop withdrawals as Iran war keeps US focused on Middle East - The Jerusalem Post",
     "bot": "jongsuk_pol_bot",
-    "runId": "48043883878",
-    "sentAt": "2026-12-08T10:51:20.905Z"
+    "runId": "48047204424",
+    "sentAt": "2026-12-08T11:11:20.710Z"
   }
 }
