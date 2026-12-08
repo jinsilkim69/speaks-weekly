@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-08T02:41:17.512Z",
+  "lastCheckedAt": "2026-12-08T02:51:17.198Z",
   "seenPostIds": {
-    "7370b29be8ae3fc989739bc05cb19a29164a57f23a080a2e44cbd5795a773d5d": {
-      "seenAt": "2026-12-05T14:41:16.561Z",
-      "title": "[긴급토론] 송영길. 양부남 국회의원, '조희대 탄핵 때가 됐다!' - 썬뉴스",
-      "targetName": "송영길"
-    },
     "58f044009c988150208fedead47220b2cde88eafd4352c09ec2d013d00ecc479": {
       "seenAt": "2026-12-05T14:51:14.720Z",
       "title": "[속보] 싱가포르 찾은 이준석 \"韓 혐오 발언 현지서 확산\" 지명 철회 촉구 - 대전일보",
@@ -2505,14 +2500,46 @@
       "seenAt": "2026-12-08T02:41:18.937Z",
       "title": "이준석, 한준호 겨냥 \"아픈 손가락이라도 일벌백계\" 李 지명철회 촉구 - 뉴시스",
       "targetName": "이준석"
+    },
+    "073dd19044902a82567be48e78ce8e4f166c2a1942376558bfc24386f53c21cf": {
+      "seenAt": "2026-12-08T02:51:18.578Z",
+      "title": "이재명 대통령, 민주당 내홍에 직접 중재…김민석·정청래는 온도 차 - 전남일보|진일보",
+      "targetName": "이재명"
+    },
+    "4d881834dca6f1a7f7641b5c2f2d20f343505c15d07172a8e4d11cd8f6f4b489": {
+      "seenAt": "2026-12-08T02:51:19.327Z",
+      "title": "이광희 “‘떠들든지 말든지’ 정청래 무시전략으로 가야” - 이데일리",
+      "targetName": "정청래"
+    },
+    "a75be79fe40ac0d93ee81cb4581116108f1e0eb4f37a65cd5e4e2b8b1650a8a4": {
+      "seenAt": "2026-12-08T02:51:20.069Z",
+      "title": "[포토] 조국혁신당 의원총회 - 천지일보",
+      "targetName": "조국"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "5a45731392b11339b36f6c39d42053d95750cf5cd66dc9e5f683f7d226e2e7f1",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Ballroom, arch, golf course: See where Trump’s DC projects stand - Live 5 News",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQQkk2aE5hejdvak10UC1ySlJVQjNyMmp4UW9WaG0xSlV3ckVKaGVIeHhmMWh4djJVODk0ZEJ0Ni1VdGs2ZjVpdEVpakZNS2tYSGY3UWYyT2o0czdOM24wMjNJbEJUcmFkRlNScV9DQTJNdng4VU1lenNyRWU3RXIzRUxjOUZpb2hEc2pQZ2wxT2lNX3BRQUdsdzVrVEZKc1nSAbMBQVVfeXFMTlRudVRWaDU4bHVjT2JJRExUVmdQbGVnUnI0d0lDM0JyYTNLMG91MVB1ODI5VjU2b0U3LVAwRm0wX2NWRHQxWHlzb3J2YnRXUlVZT3QxSmtwamxBOWhZTGNlUFpfVHM5SV90Qm5IYXJXVXBkeVRlTVItWFlMVkRFRTc2Yld0N2hQN2tINE9KQXp4RWxTMXQ0dXBPTVpUWU04TGY1SVFaRVRXSUVPR2JOVHVTTzg?oc=5\" target=\"_blank\">Ballroom, arch, golf course: See where Trump’s DC projects stand</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Live 5 News</font>",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQkk2aE5hejdvak10UC1ySlJVQjNyMmp4UW9WaG0xSlV3ckVKaGVIeHhmMWh4djJVODk0ZEJ0Ni1VdGs2ZjVpdEVpakZNS2tYSGY3UWYyT2o0czdOM24wMjNJbEJUcmFkRlNScV9DQTJNdng4VU1lenNyRWU3RXIzRUxjOUZpb2hEc2pQZ2wxT2lNX3BRQUdsdzVrVEZKc1nSAbMBQVVfeXFMTlRudVRWaDU4bHVjT2JJRExUVmdQbGVnUnI0d0lDM0JyYTNLMG91MVB1ODI5VjU2b0U3LVAwRm0wX2NWRHQxWHlzb3J2YnRXUlVZT3QxSmtwamxBOWhZTGNlUFpfVHM5SV90Qm5IYXJXVXBkeVRlTVItWFlMVkRFRTc2Yld0N2hQN2tINE9KQXp4RWxTMXQ0dXBPTVpUWU04TGY1SVFaRVRXSUVPR2JOVHVTTzg?oc=5",
+        "pubDate": "Tue, 08 Dec 2026 01:17:00 GMT",
+        "source": "Live 5 News",
+        "ageHours": 1.6
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "941941538f0121680a26dcefb60a46937321dae9b9f477195eb48a09d3942221",
-    "title": "이준석, 한준호 겨냥 \"아픈 손가락이라도 일벌백계\" 李 지명철회 촉구 - 뉴시스",
+    "postId": "a75be79fe40ac0d93ee81cb4581116108f1e0eb4f37a65cd5e4e2b8b1650a8a4",
+    "title": "[포토] 조국혁신당 의원총회 - 천지일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47972799617",
-    "sentAt": "2026-12-08T02:41:18.256Z"
+    "runId": "47974122144",
+    "sentAt": "2026-12-08T02:51:19.692Z"
   }
 }

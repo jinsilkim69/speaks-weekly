@@ -3654,3 +3654,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령, 민주당 내홍에 직접 중재…김민석·정청래는 온도 차 - 전남일보|진일보
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령, 민주당 내홍에 직접 중재…김민석·정청래는 온도 차
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTFBTY2FXSWYxWnRLUHNMMkdQMzFtNThJeDBuQUotbW1Cd1hzaktGSUZkQi1Hd29DWmRPaHp0a2ZTRlptMm4xZU9nbWZMa2lGTVo2V0dGNjdOVlZxODVwRWpHTmxVaEpxM1V0azJLd2lNTQ?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 이광희 “‘떠들든지 말든지’ 정청래 무시전략으로 가야” - 이데일리
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이광희 “‘떠들든지 말든지’ 정청래 무시전략으로 가야”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMigAFBVV95cUxOMzBkanpOZ01heC1yeHVfaHNLdGpucnMtV1BDdGdZcW1sRzJxUzJ1SnI0ZDZKemxWUmdxTGRVS00wZl9Md0FUOVFldkJScTdaaFJrT1JDNmpMaUJyS0F0V1FJVjk4QmFWYlNJZEFFRVBXQkFWLUZEZ3lyYzFTU1ZGVA?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** [포토] 조국혁신당 의원총회 - 천지일보
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당 의원총회
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE9SNkNKemhQeHNqb2U3YTdPeVJJaUMxN1A4enBnWHluOTcxSm1OdTRNNGpSSXJYTEJDSVBQSm8wRmNFRHVFelNvSlYxVjZ0ekFWTHF3a2NyXzdxc2hoRmVldXJzZkxfLUFPdGc?oc=5)
+
+---
+
