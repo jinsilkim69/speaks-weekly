@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-08T02:51:17.198Z",
+  "lastCheckedAt": "2026-12-08T03:01:16.585Z",
   "seenPostIds": {
-    "58f044009c988150208fedead47220b2cde88eafd4352c09ec2d013d00ecc479": {
-      "seenAt": "2026-12-05T14:51:14.720Z",
-      "title": "[속보] 싱가포르 찾은 이준석 \"韓 혐오 발언 현지서 확산\" 지명 철회 촉구 - 대전일보",
-      "targetName": "이준석"
-    },
-    "f6332fba99b106d65a085240c981a13018a27b4f9b3e5941ad9c345050ce1dfd": {
-      "seenAt": "2026-12-05T15:21:17.169Z",
-      "title": "\"덮고 갈 수 없다\"는 정청래…중진들 중재에도 민주당 갈등 '평행선' - 조세일보",
-      "targetName": "정청래"
-    },
-    "0d677d02f63078ecf29e5121274e3bf6d1f47e53a060ff730bb708d301ea8e90": {
-      "seenAt": "2026-12-05T15:21:17.870Z",
-      "title": "Trump Rages Against James Carville In Truly Unhinged Late-Night Social Media Rant - HuffPost",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "f622e858026faf050b1193e7c4ffc653b62a880469e0334b155a539a507e7a47": {
       "seenAt": "2026-12-05T15:31:14.275Z",
       "title": "“뻔뻔한 지도부, 당권은 짧다”…‘정청래 사퇴론’ 광주서도 터져나왔다 - 동아일보",
@@ -2515,31 +2500,29 @@
       "seenAt": "2026-12-08T02:51:20.069Z",
       "title": "[포토] 조국혁신당 의원총회 - 천지일보",
       "targetName": "조국"
+    },
+    "5a45731392b11339b36f6c39d42053d95750cf5cd66dc9e5f683f7d226e2e7f1": {
+      "seenAt": "2026-12-08T03:01:17.880Z",
+      "title": "Ballroom, arch, golf course: See where Trump’s DC projects stand - Live 5 News",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "d409ead68ace71596185a4561ae08fe51e70964f609e73999fd23310091e2a2e": {
+      "seenAt": "2026-12-08T03:01:18.650Z",
+      "title": "정청래, 김민석과 웃는 사진에 “하도 찍자고 해서 찍었는데 유출돼 유감” - KBS 뉴스",
+      "targetName": "정청래"
+    },
+    "882a8c3b8dd8472833ced774bae573328a5a83f1cd4e4d83de24981421cbcc76": {
+      "seenAt": "2026-12-08T03:01:19.313Z",
+      "title": "Donald Trump Insists Now Closed Kennedy Center Was “Dead,” But That His Administration Saved It - Deadline",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "5a45731392b11339b36f6c39d42053d95750cf5cd66dc9e5f683f7d226e2e7f1",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Ballroom, arch, golf course: See where Trump’s DC projects stand - Live 5 News",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQQkk2aE5hejdvak10UC1ySlJVQjNyMmp4UW9WaG0xSlV3ckVKaGVIeHhmMWh4djJVODk0ZEJ0Ni1VdGs2ZjVpdEVpakZNS2tYSGY3UWYyT2o0czdOM24wMjNJbEJUcmFkRlNScV9DQTJNdng4VU1lenNyRWU3RXIzRUxjOUZpb2hEc2pQZ2wxT2lNX3BRQUdsdzVrVEZKc1nSAbMBQVVfeXFMTlRudVRWaDU4bHVjT2JJRExUVmdQbGVnUnI0d0lDM0JyYTNLMG91MVB1ODI5VjU2b0U3LVAwRm0wX2NWRHQxWHlzb3J2YnRXUlVZT3QxSmtwamxBOWhZTGNlUFpfVHM5SV90Qm5IYXJXVXBkeVRlTVItWFlMVkRFRTc2Yld0N2hQN2tINE9KQXp4RWxTMXQ0dXBPTVpUWU04TGY1SVFaRVRXSUVPR2JOVHVTTzg?oc=5\" target=\"_blank\">Ballroom, arch, golf course: See where Trump’s DC projects stand</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Live 5 News</font>",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQkk2aE5hejdvak10UC1ySlJVQjNyMmp4UW9WaG0xSlV3ckVKaGVIeHhmMWh4djJVODk0ZEJ0Ni1VdGs2ZjVpdEVpakZNS2tYSGY3UWYyT2o0czdOM24wMjNJbEJUcmFkRlNScV9DQTJNdng4VU1lenNyRWU3RXIzRUxjOUZpb2hEc2pQZ2wxT2lNX3BRQUdsdzVrVEZKc1nSAbMBQVVfeXFMTlRudVRWaDU4bHVjT2JJRExUVmdQbGVnUnI0d0lDM0JyYTNLMG91MVB1ODI5VjU2b0U3LVAwRm0wX2NWRHQxWHlzb3J2YnRXUlVZT3QxSmtwamxBOWhZTGNlUFpfVHM5SV90Qm5IYXJXVXBkeVRlTVItWFlMVkRFRTc2Yld0N2hQN2tINE9KQXp4RWxTMXQ0dXBPTVpUWU04TGY1SVFaRVRXSUVPR2JOVHVTTzg?oc=5",
-        "pubDate": "Tue, 08 Dec 2026 01:17:00 GMT",
-        "source": "Live 5 News",
-        "ageHours": 1.6
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "a75be79fe40ac0d93ee81cb4581116108f1e0eb4f37a65cd5e4e2b8b1650a8a4",
-    "title": "[포토] 조국혁신당 의원총회 - 천지일보",
+    "postId": "882a8c3b8dd8472833ced774bae573328a5a83f1cd4e4d83de24981421cbcc76",
+    "title": "Donald Trump Insists Now Closed Kennedy Center Was “Dead,” But That His Administration Saved It - Deadline",
     "bot": "jongsuk_pol_bot",
-    "runId": "47974122144",
-    "sentAt": "2026-12-08T02:51:19.692Z"
+    "runId": "47975420867",
+    "sentAt": "2026-12-08T03:01:18.977Z"
   }
 }
