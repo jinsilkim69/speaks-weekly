@@ -3901,3 +3901,29 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** “정청래, 김어준·유시민 등 외부 감시자들 눈치 보는 것 아니냐” - 주간경향
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] “정청래, 김어준·유시민 등 외부 감시자들 눈치 보는 것 아니냐”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WWTAwREVHVEZBdEFMLUllb0hpTUZIM3NyemtlVmVaU2xoc0VoRFJuaGgwM3dRcEwycVMzNG1FOUVoazRPSWd1ekQ3VGRLMURRalZxenNBWS14UzFINFE?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길, KTX 타고 전주행…전북 5대 비전 특별강연 - 시사연합신문
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길, KTX 타고 전주행…전북 5대 비전 특별강연
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMicEFVX3lxTFBwWnA4OXcwMGNKcm5tV05XQ0p4ZEZqU2dmTGpFeWVwOWIxYUVkbm5zY094UUpwTXJ1Tm43dWgyMDJlZ0dwREdsbHByaFVFVWlFTTI1VGlOQU85N0p6OTA5YnBOajdSLUNNU25FeWRPNHTSAXRBVV95cUxNRzZVTHZNdlduRENQMDRvN1MwTDAteVctWmFCQXVlNWU2N09WSFB6eUdUSVZQMnFmbHc2T3RPNkU5cGEwLURnOUNzak1SYWNyZjdfYTVaNnhkbzJsVmpWcEJ3NEY4TEFKM1hwZjFUWHRncW14cg?oc=5)
+
+---
+

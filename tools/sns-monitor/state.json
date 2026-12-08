@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-08T04:51:20.575Z",
+  "lastCheckedAt": "2026-12-08T05:01:17.370Z",
   "seenPostIds": {
     "ebb983d17643bdeaeb4d21b4e0b278ddbc2e01f97cc6e913e0dc7140bd804cca": {
       "seenAt": "2026-12-05T21:11:21.910Z",
@@ -2500,14 +2500,24 @@
       "seenAt": "2026-12-08T04:31:19.320Z",
       "title": "한동훈 \"한준호 이력 논란은 공정 문제…정직한 사람 자리 빼앗아\" - 스페셜타임스",
       "targetName": "한동훈"
+    },
+    "d16966d16171cf27902c121888a0604b873c9e35edcb7aab0891264235b8df61": {
+      "seenAt": "2026-12-08T05:01:18.700Z",
+      "title": "“정청래, 김어준·유시민 등 외부 감시자들 눈치 보는 것 아니냐” - 주간경향",
+      "targetName": "정청래"
+    },
+    "e56ab239bcf7af0544f8366fe66d447440e28ade9885f9f8a2da5f37baab7305": {
+      "seenAt": "2026-12-08T05:01:19.407Z",
+      "title": "송영길, KTX 타고 전주행…전북 5대 비전 특별강연 - 시사연합신문",
+      "targetName": "송영길"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "eed4498282259cc8def0e21354218865da367d1055df7c46fa4ac8bc1a69ed21",
-    "title": "한동훈 \"한준호 이력 논란은 공정 문제…정직한 사람 자리 빼앗아\" - 스페셜타임스",
+    "postId": "e56ab239bcf7af0544f8366fe66d447440e28ade9885f9f8a2da5f37baab7305",
+    "title": "송영길, KTX 타고 전주행…전북 5대 비전 특별강연 - 시사연합신문",
     "bot": "jongsuk_pol_bot",
-    "runId": "47987153340",
-    "sentAt": "2026-12-08T04:31:18.673Z"
+    "runId": "47990923657",
+    "sentAt": "2026-12-08T05:01:19.024Z"
   }
 }
