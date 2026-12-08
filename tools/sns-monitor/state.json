@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-07T23:51:16.921Z",
+  "lastCheckedAt": "2026-12-08T00:01:15.483Z",
   "seenPostIds": {
-    "80378db11bb3d841482573e2a0e50567d7828ad0c0d8d65a44794d9984474bfd": {
-      "seenAt": "2026-12-05T08:51:24.319Z",
-      "title": "홍준표, 윤석열·김건희·한동훈 싸잡아 비판…\"깜도 아니었다\" - JTBC",
-      "targetName": "한동훈"
-    },
-    "89635f2edfae999491836291b139dc428cdc0a9db2d866d210f61f473608b5b2": {
-      "seenAt": "2026-12-05T08:51:24.930Z",
-      "title": "Trump Names Mike Waltz New White House Press Secretary - The Hollywood Reporter",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "be36f713919a7f5835df78e4245f86816d015b20988fe1d40f277a961ae1376b": {
-      "seenAt": "2026-12-05T09:11:15.316Z",
-      "title": "한동훈 \"합쳐야 이긴다…'조작 징계' 바로잡고 국힘 복귀할 것\" - 한국경제",
-      "targetName": "한동훈"
-    },
     "f171a9f0327f9886d95de52399d011fa5bc2fa762a8584059920ba8d30a053ee": {
       "seenAt": "2026-12-05T09:11:16.012Z",
       "title": "정청래, 김민석과 화해 요구 일축…\"밀실에서 해결될 문제 아니다\" - 아시아경제",
@@ -2515,14 +2500,24 @@
       "seenAt": "2026-12-07T23:51:19.758Z",
       "title": "김민석 \"李만찬 기점으로 힘 합쳐야\"…정청래는 '손잡은 사진' 유출에 유감(종합) - 뉴시스",
       "targetName": "김민석"
+    },
+    "68a245a4ef5732512038a197a2a3a08a37730ba07d35716f35620424f40e9e59": {
+      "seenAt": "2026-12-08T00:01:16.751Z",
+      "title": "정청래, 김민석과 웃는 사진에 \"뿌리칠 수 없어 찍었다...유출 유감\" - KBC광주방송",
+      "targetName": "김민석"
+    },
+    "e9b874c7749036b0c860e8f9f654b5e8e2072aa4e366122e9311df94d54bd846": {
+      "seenAt": "2026-12-08T00:01:17.411Z",
+      "title": "정청래, 김민석과 웃는 사진에 \"뿌리칠 수 없어 찍었다...유출 유감\" - KBC광주방송",
+      "targetName": "정청래"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "aebc56592437c1b118a1aeec3edbf8842e44e4ecdc9965f05653f148f1bb53c9",
-    "title": "김민석 \"李만찬 기점으로 힘 합쳐야\"…정청래는 '손잡은 사진' 유출에 유감(종합) - 뉴시스",
+    "postId": "e9b874c7749036b0c860e8f9f654b5e8e2072aa4e366122e9311df94d54bd846",
+    "title": "정청래, 김민석과 웃는 사진에 \"뿌리칠 수 없어 찍었다...유출 유감\" - KBC광주방송",
     "bot": "jongsuk_pol_bot",
-    "runId": "47948281149",
-    "sentAt": "2026-12-07T23:51:19.405Z"
+    "runId": "47949813127",
+    "sentAt": "2026-12-08T00:01:17.077Z"
   }
 }
