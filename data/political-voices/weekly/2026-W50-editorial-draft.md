@@ -3342,3 +3342,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 ‘반.분.신’ 사과…정청래 “할 말은 다 했다” - BBS불교방송
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 ‘반.분.신’ 사과…정청래 “할 말은 다 했다”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE56ZFd6X0l5eGxubkh6UDJPLUJSTUNRYUc2RnoyTG51Sl9CZHpTbThaX2RsZm5RMFR6VDNMYlN1M2dFTmdYdkZIUzJCa1VTVWhyUk1saTA5M3pHeTBmUTF0cjc5dWNGSDVfTEpZ?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** “하도 찍자 해서 찍었는데”…정청래, 김민석과 웃는 사진 공개에 ‘유감’ - 채널A
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] “하도 찍자 해서 찍었는데”…정청래, 김민석과 웃는 사진 공개에 ‘유감’
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xS0RtOEo2NDUtXzRaTVpzeHlqaGtMMmhMc1ZWT29aN3JOWFNZR2U5aHFSQXBvZkVLMmdqaUdpMW5SMFhKUTMwQ3Y5TnpPR0NhMjlXSEkzczJ1cW1teUHSAWNBVV95cUxNLVNwQTlCcGhISF9OM2V4c3E5Z2pkbzdDRGhQaVh0SW1Lei1jdi03VXN1bUlXVURTRmZPdGFDWHZCdGZfSnJKLXdRak54ZlV3TGhmM3N2VndhWVdqSEwyQWRpZlU?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 김민석 ‘반.분.신’ 사과…정청래 “할 말은 다 했다” - BBS불교방송
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 ‘반.분.신’ 사과…정청래 “할 말은 다 했다”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE56ZFd6X0l5eGxubkh6UDJPLUJSTUNRYUc2RnoyTG51Sl9CZHpTbThaX2RsZm5RMFR6VDNMYlN1M2dFTmdYdkZIUzJCa1VTVWhyUk1saTA5M3pHeTBmUTF0cjc5dWNGSDVfTEpZ?oc=5)
+
+---
+
