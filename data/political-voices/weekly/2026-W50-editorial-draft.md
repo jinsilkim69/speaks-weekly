@@ -4850,3 +4850,29 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국 "추미애가 옳았다…윤석열 대선 출마 명분 무너져" - JTBC
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국 "추미애가 옳았다…윤석열 대선 출마 명분 무너져"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqMHQwdlRQT2hvTFhsc3VvRVJna09oVC1wVWJsODZ4YVZUZDNBQkp2ajdVWU9PenViMXNwaWMyM09zX1BXVGpXbkZ4VDR4Y2F5cHo3ZQ?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당 “민주당, 조희대 탄핵 5당 연대 패싱…신뢰 저버려” - 쿠키뉴스
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당 “민주당, 조희대 탄핵 5당 연대 패싱…신뢰 저버려”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1xZG9jX1JhbVRpZkZNVmNMbmlUampjZkpqQXcxMURwRlI2UUhkNDVwLUNWNm9RWWd5cXB3c1BtQWhoaUN2OGVvT09hOFlXTHhqcmFjeFVicUtmMXRuM2dSdENncw?oc=5)
+
+---
+
