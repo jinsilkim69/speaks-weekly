@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-08T02:11:14.593Z",
+  "lastCheckedAt": "2026-12-08T02:21:14.936Z",
   "seenPostIds": {
-    "7115dd35aa8e5e4ab494ee75a9e40c1bfe1f7ac17693950674a9c1e35c5156e1": {
-      "seenAt": "2026-12-05T13:31:17.482Z",
-      "title": "‘Trump loves a bad boy’: why sex scandals fail to topple powerful men in the US - The Guardian",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "88e0c9e2404e3740fd7b07b660f8607fa3ee4c3c7207a305f915d09df77dfca1": {
-      "seenAt": "2026-12-05T13:41:16.184Z",
-      "title": "싱가포르 간 이준석 “한준호 발언 현지서 확산… 이 대통령이 분명하게 정리해야” - 위키트리",
-      "targetName": "이준석"
-    },
-    "4ec95fcef713d49d3f23b2685fa5676dc7109cc6be27a1796ab9c96df3650c09": {
-      "seenAt": "2026-12-05T13:51:22.828Z",
-      "title": "이재명 ˝김민석·박선원 분석이 계엄 대응 큰 도움˝…˝'하느님이 보우하사' 기도문처럼 되뇌어˝:경찰연합신문 - 경찰연합신문",
-      "targetName": "김민석"
-    },
     "4cc826371219ed3983c61e9c728c2f16e5d2897e618ca09c882461590ce29483": {
       "seenAt": "2026-12-05T13:51:23.416Z",
       "title": "광주 찾은 정청래 “호남은 부모님 같아”… 사퇴론에도 본격 당권 행보 - 동아일보",
@@ -2515,31 +2500,24 @@
       "seenAt": "2026-12-08T02:11:17.288Z",
       "title": "이준석, 이 대통령에 \"아픈 손가락이라도 일벌백계\"…한준호 겨냥 - 조세일보",
       "targetName": "이준석"
+    },
+    "c5c202793da73e2fabb3eeffcaf76a20845917b16bbcde366784bcd220ccf743": {
+      "seenAt": "2026-12-08T02:21:16.269Z",
+      "title": "[포토] 조국혁신당 의원총회서 발언하는 김준형 원내대표 - 파이낸스투데이",
+      "targetName": "조국"
+    },
+    "117f2fc3f619b6bf705168f5e1ba85bf7e2df32bc7b1a8ff697cf310e4089a48": {
+      "seenAt": "2026-12-08T02:21:16.966Z",
+      "title": "한준호 '더러운 인종' 발언에 이준석 입 열어...\"인종 혐오 참담한 심정\" - 싱글리스트",
+      "targetName": "이준석"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "c5c202793da73e2fabb3eeffcaf76a20845917b16bbcde366784bcd220ccf743",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "[포토] 조국혁신당 의원총회서 발언하는 김준형 원내대표 - 파이낸스투데이",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE83cXl6UmVCN3pkbU5sSnRrVmdxRFZEZENCUmpsU1hwRzZVWmwtRmlkTGg3QXdDM0tIWVg5ejJaZmpTZWp6NU40dV9BZjk0TEt6bUZXdlRsYjltam1uTXNmUTdUWEFRemtsazgyZg?oc=5\" target=\"_blank\">[포토] 조국혁신당 의원총회서 발언하는 김준형 원내대표</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">파이낸스투데이</font>",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83cXl6UmVCN3pkbU5sSnRrVmdxRFZEZENCUmpsU1hwRzZVWmwtRmlkTGg3QXdDM0tIWVg5ejJaZmpTZWp6NU40dV9BZjk0TEt6bUZXdlRsYjltam1uTXNmUTdUWEFRemtsazgyZg?oc=5",
-        "pubDate": "Tue, 08 Dec 2026 01:57:06 GMT",
-        "source": "파이낸스투데이",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "31ab0b61bd547a33d1cf10bbb986f3e7ee049c901e60caad581a868c0954f211",
-    "title": "이준석, 이 대통령에 \"아픈 손가락이라도 일벌백계\"…한준호 겨냥 - 조세일보",
+    "postId": "117f2fc3f619b6bf705168f5e1ba85bf7e2df32bc7b1a8ff697cf310e4089a48",
+    "title": "한준호 '더러운 인종' 발언에 이준석 입 열어...\"인종 혐오 참담한 심정\" - 싱글리스트",
     "bot": "jongsuk_pol_bot",
-    "runId": "47968712307",
-    "sentAt": "2026-12-08T02:11:16.971Z"
+    "runId": "47970075128",
+    "sentAt": "2026-12-08T02:21:16.609Z"
   }
 }

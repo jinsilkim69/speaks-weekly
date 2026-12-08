@@ -3576,3 +3576,29 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** [포토] 조국혁신당 의원총회서 발언하는 김준형 원내대표 - 파이낸스투데이
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당 의원총회서 발언하는 김준형 원내대표
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE83cXl6UmVCN3pkbU5sSnRrVmdxRFZEZENCUmpsU1hwRzZVWmwtRmlkTGg3QXdDM0tIWVg5ejJaZmpTZWp6NU40dV9BZjk0TEt6bUZXdlRsYjltam1uTXNmUTdUWEFRemtsazgyZg?oc=5)
+
+---
+
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 한준호 '더러운 인종' 발언에 이준석 입 열어..."인종 혐오 참담한 심정" - 싱글리스트
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한준호 '더러운 인종' 발언에 이준석 입 열어..."인종 혐오 참담한 심정"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjQlNSSmhwRldYRE1BVFZJVzlNbnYtUnJweE41ekhXbmRVN3BVZ3hDbkg5MmJRUUlfeC0zN2xlOFo5Rm1PTnNYMzVtc0wtZVFRMkNQMW56Q3VxUDlwMkJXYzBYenR6dw?oc=5)
+
+---
+
