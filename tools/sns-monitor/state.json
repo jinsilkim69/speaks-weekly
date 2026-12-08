@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-08T08:31:15.274Z",
+  "lastCheckedAt": "2026-12-08T08:41:15.064Z",
   "seenPostIds": {
-    "0c73d3d7218a9e6905fd455a5d260c392ff4e12b180595e03145937d4d8cdc30": {
-      "seenAt": "2026-12-06T01:11:18.661Z",
-      "title": "조빠(조국 열성 지지자)들이 심히 두려워하는 한준호 장관 후보자 - 브레이크뉴스",
-      "targetName": "조국"
-    },
-    "e1885f69409c860b59f88bcfc6cf5196cdbf2d3148497cb413a2100115637314": {
-      "seenAt": "2026-12-06T01:11:19.381Z",
-      "title": "US President Donald Trump was among those who shared the video, posting it to his more than 13 million followers on Truth Social - Facebook",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "429858222dab40eef93af1e3c8682741122f7c04e285de401916b8a4e700dd7a": {
       "seenAt": "2026-12-06T01:11:20.080Z",
       "title": "국민의힘, 이재명 대통령 발언·의사봉 대응에 “민심에 귀 닫았다” 비판 - 한국사회복지저널",
@@ -2510,14 +2500,24 @@
       "seenAt": "2026-12-08T08:31:17.268Z",
       "title": "PHOTOS: Column install begins in Trump's latest White House ballroom update - WBFF",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "3470640e2bf7f0cdee9065b43b03509736f9cd6d961739c03dfc5cfbd541d8ea": {
+      "seenAt": "2026-12-08T08:41:16.289Z",
+      "title": "조국, 범여권 차기 대선주자 조사 1위…\"반이재명 기류\" 민주당 분당 가능성도 [박영환의 시사1번지] - KBC광주방송",
+      "targetName": "조국"
+    },
+    "8ff53457aa3da9dc73799fe97ac9ed655985fe770b2a4e6d933368838e6415ea": {
+      "seenAt": "2026-12-08T08:41:16.943Z",
+      "title": "Trump threatens Ukraine aid cuts, Europe troop withdrawal if US government shuts down - DW.com",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "842edd87e1b12aaac0667e21907d26f8a8deaa45bc327e20e31b58c2e866b9bb",
-    "title": "PHOTOS: Column install begins in Trump's latest White House ballroom update - WBFF",
+    "postId": "8ff53457aa3da9dc73799fe97ac9ed655985fe770b2a4e6d933368838e6415ea",
+    "title": "Trump threatens Ukraine aid cuts, Europe troop withdrawal if US government shuts down - DW.com",
     "bot": "jongsuk_pol_bot",
-    "runId": "48020312598",
-    "sentAt": "2026-12-08T08:31:16.857Z"
+    "runId": "48021913063",
+    "sentAt": "2026-12-08T08:41:16.618Z"
   }
 }

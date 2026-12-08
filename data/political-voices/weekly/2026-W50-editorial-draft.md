@@ -4369,3 +4369,29 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국, 범여권 차기 대선주자 조사 1위…"반이재명 기류" 민주당 분당 가능성도 [박영환의 시사1번지] - KBC광주방송
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국, 범여권 차기 대선주자 조사 1위…"반이재명 기류" 민주당 분당 가능성도
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5JZW1SU2hfYTM2dUFtNTZjaUdKOXFxLV81cFNvMWFkMm13T1M0VlJ3QTFYb0ZMRnB3dV9RR29UWTEyc2Vmc1hxRXZieS1XVHVpUWFCRzBkcnkwZE1lWVJWYzhR?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump threatens Ukraine aid cuts, Europe troop withdrawal if US government shuts down - DW.com
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump threatens Ukraine aid cuts, Europe troop withdrawal if US government shuts down
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMimAFBVV95cUxNbzBCdU9rWXRsN2dBUkxzazBhODE2OGhwU3VLUFhGRk1oNHFIT0tTNkd3WWdBLUQxQUtueGctaE9kekd1ZzhhRHVTc0FJNmhjc1FhenJPMGI2bnZ1VmN3aENXSEpzOHhMa0FqTGtlbDZoLWNOTTg0WkhGMzhESTBuVzlwZ3AyRG9KZUVsVm84NHlJTXBKcEU1UNIBmAFBVV95cUxNaWlKYzljYWpDT0ViNHdXZTNkRDkzdHZRcFlQOEh4NDYwN0FZdjZTejFKRlpqeWNKZTZ2NEd3ZkF0UU1UN2c5Y2xxSGlESGM2emZMUWZoQnRBSVY4RGYwMnN5ZF9ocGJFWm41eWpXcmpFMVdEUXBLUzBZTnFTQk1KNnFTOVEwWTd1Z0J5bXd6Njg1bTlxY194aA?oc=5)
+
+---
+
