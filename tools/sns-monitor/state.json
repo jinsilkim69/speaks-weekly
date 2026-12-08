@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-08T01:41:14.521Z",
+  "lastCheckedAt": "2026-12-08T01:46:15.978Z",
   "seenPostIds": {
-    "5b2695ccd245c5e59f43443071144159fb0326a7a9797ce6827a0317eec8eeec": {
-      "seenAt": "2026-12-05T12:41:16.621Z",
-      "title": "[속보] 싱가포르 찾은 이준석 \"韓 혐오 발언 현지서 확산\" 지명 철회 촉구 - 대전일보",
-      "targetName": "이준석"
-    },
-    "ffd2b8f8dfd573918ac2b09c6757dc9880cb9ff13bc339a2f0e1584dc3b6c59e": {
-      "seenAt": "2026-12-05T12:51:17.010Z",
-      "title": "Bill Press: Trump and Nvidia: Follow the money - Hartford Courant",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "f7ede12fa60a9ee44a6d286b69c23d47ba50b865db75eb157244b4b8458134f6": {
-      "seenAt": "2026-12-05T12:51:17.715Z",
-      "title": "한동훈 \"합쳐야 이긴다…국민의힘 복귀해 승리의 맨 앞장 설 것\" - KBC광주방송",
-      "targetName": "한동훈"
-    },
     "cb8f00887502a8fcd06620a848bc15bf5e100f1e76b5247c9cf0789e176f8a00": {
       "seenAt": "2026-12-05T13:01:17.969Z",
       "title": "정청래, 5·18묘지 참배…방명록에 ‘이재명 정부의 성공!’ - 동아일보",
@@ -2515,31 +2500,19 @@
       "seenAt": "2026-12-08T01:41:17.463Z",
       "title": "청와대 ‘봉합 회동’ 직후 드러난 김민석·정청래 SNS 온도차 - 굿모닝충청",
       "targetName": "정청래"
+    },
+    "070e972c29bec1c584d2a678d8799d14161e6b5f22757e51eb329dc845c4c467": {
+      "seenAt": "2026-12-08T01:46:17.211Z",
+      "title": "Ballroom, arch, golf course: See where Trump’s DC projects stand - Gray TV",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "070e972c29bec1c584d2a678d8799d14161e6b5f22757e51eb329dc845c4c467",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Ballroom, arch, golf course: See where Trump’s DC projects stand - Gray TV",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQNWgxVjJCTXZjZzNpeWVrWDdQZkwtRGhFbHh1ZHcybHZRUE41ZmdGNzdZRV9sSWNtWklaNkxSdHR4UDd6RXptaHh4czVJa0pMZDU4aUdtXy0zWTVzTnp5Y1luZ2ZBQloxUEs5d3FEeGJ3a0k4WlNZZnRhaVlybkVsWEhPV3hQNi0xdkNQSXJpX1NJZmt5NGc1MzV4UVRPRzZGYVBTZg?oc=5\" target=\"_blank\">Ballroom, arch, golf course: See where Trump’s DC projects stand</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Gray TV</font>",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNWgxVjJCTXZjZzNpeWVrWDdQZkwtRGhFbHh1ZHcybHZRUE41ZmdGNzdZRV9sSWNtWklaNkxSdHR4UDd6RXptaHh4czVJa0pMZDU4aUdtXy0zWTVzTnp5Y1luZ2ZBQloxUEs5d3FEeGJ3a0k4WlNZZnRhaVlybkVsWEhPV3hQNi0xdkNQSXJpX1NJZmt5NGc1MzV4UVRPRzZGYVBTZg?oc=5",
-        "pubDate": "Tue, 08 Dec 2026 01:17:00 GMT",
-        "source": "Gray TV",
-        "ageHours": 0.4
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "5109f6d7e5603f82bad0b687fd0a1fdfc3ddc98d80d253f8298d63265ed5d959",
-    "title": "청와대 ‘봉합 회동’ 직후 드러난 김민석·정청래 SNS 온도차 - 굿모닝충청",
+    "postId": "070e972c29bec1c584d2a678d8799d14161e6b5f22757e51eb329dc845c4c467",
+    "title": "Ballroom, arch, golf course: See where Trump’s DC projects stand - Gray TV",
     "bot": "jongsuk_pol_bot",
-    "runId": "47964598503",
-    "sentAt": "2026-12-08T01:41:17.134Z"
+    "runId": "47965310668",
+    "sentAt": "2026-12-08T01:46:16.604Z"
   }
 }
