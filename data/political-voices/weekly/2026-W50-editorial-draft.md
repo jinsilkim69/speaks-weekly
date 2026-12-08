@@ -3225,3 +3225,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 김민석 "李만찬 기점으로 힘 합쳐야"…정청래는 '손잡은 사진' 유출에 유감(종합) - 뉴시스
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "李만찬 기점으로 힘 합쳐야"…정청래는 '손잡은 사진' 유출에 유감(종합)
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9COWtReVhJV2p3WmxOZTRuWEk3cVBROTFLTjY4ODJ5RDlvQ3VkelBxY18tamp4TWpFMnpmQnJlZUFzT1A5TVdnakw4MWYxZGNlYU9nLVRmQUdBMHlfbXlWV9IBeEFVX3lxTE9ZbUJYdVdQTnRjeEthcm5CZkhHSTZZQm5Qd3FLVm0wU3dJLUVIX3J4LS10RmVHLURZWk9DRGxSRmtWT1FfUVhZTWdPZUF0Y0FldXNEUzhUVElfQkVDNVEtOWxmMVVwX0lfeUNRblRKdTNtVFEwVXNiUQ?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 차기 대권 진보 주자, 조국 9%, 강훈식5.3%, 김부겸4.8%, 정청래 4.6%, 김민석 4.2%, 송영길2.9%, 추미애2.3% 순 - 정경시사 FOCUS
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 차기 대권 진보 주자, 조국 9%, 강훈식5.3%, 김부겸4.8%, 정청래 4.6%, 김민석 4.2%, 송영길2.9%, 추미애2.3% 순
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZMmdIZUd3b3hmV25aRzZFQk14enoySXg0YmJYUVZxOXFvMmV0Sy0wZ0NrN3dRN1RUSDQxa3JqRWFGcUJPbUVJMjFEaEIyWWFyV0JzUzd2ZTJlUWJYNV83TGVUYUk4d0F6?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump warns of troop removal from around world if government shuts down - WCNC
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump warns of troop removal from around world if government shuts down
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMi2AFBVV95cUxON2ZVaTlGQVpmeXlkWTBCMkRPRFNzQkEtcG9QQkEzOHZ5eXRNUmczeHFwX1VueEdxNVhoN0s5di1NNXV0YkZJcklwVVZVaWJmZGhmbnE0QWJTazl1b1lRU0Ytckt4MHM4RFJPRTRvSHlhS2dQVGo0WFRibHowamNyWnN6V0lJSmpaVnBFLWpRMVYzMGs0dk5CT0YxNHVFRkJvZkpJdC0wUEpOV3J3aVB6TEc5TnRLaV9aaHdBY3F4eEcwMlg1N0NsN0hXSUNBdkpEVUFwTF9ycmU?oc=5)
+
+---
+
