@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-08T01:21:17.554Z",
+  "lastCheckedAt": "2026-12-08T01:31:13.463Z",
   "seenPostIds": {
-    "59be035147a06502c1560da7765b4fb396c395ff2f2df25358369464fef8f77e": {
-      "seenAt": "2026-12-05T12:01:23.139Z",
-      "title": "Trump names UN envoy Mike Waltz as White House press secretary - Al Jazeera",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "a7953697f568035eca20466afc1a9442201cd0609d5aab6480fbfa2e750b58d7": {
-      "seenAt": "2026-12-05T12:11:17.277Z",
-      "title": "[포토뉴스] 한동훈 의원, 영주서 초청강연 - 영남일보",
-      "targetName": "한동훈"
-    },
-    "b8afb8ed8a7e11d543071cd059091705232de9e4d9927415423ac16977d549e9": {
-      "seenAt": "2026-12-05T12:11:17.999Z",
-      "title": "[속보]이준석 “지금 싱가포르 와있는데, 한준호 ‘더러운 인종’ 발언 일파만파” - 문화일보",
-      "targetName": "이준석"
-    },
     "ed221daf8665343c512647487f79defab6e19b7c49183e3ca505cd605971927d": {
       "seenAt": "2026-12-05T12:31:16.847Z",
       "title": "\"덮고 갈 수 없다\"는 정청래…중진들 중재에도 민주당 갈등 '평행선' - 조세일보",
@@ -2515,31 +2500,29 @@
       "seenAt": "2026-12-08T01:21:20.386Z",
       "title": "정청래 조국혁신당 또 뒷통수..기자회견에 천주교 왜 분노하나? - 고발뉴스닷컴",
       "targetName": "조국"
+    },
+    "6e4007c9dbe5068d665b21d5d518ce4cdd42de5b4cf672b1f74a81401016ae09": {
+      "seenAt": "2026-12-08T01:31:14.626Z",
+      "title": "Trump threatens to pull troops from around the world and halt aid to Ukraine if Democrats force government shutdown - EL PAÍS English",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "261a573f2c3eb335b86318af5e3ff748a97b261f59e7eb0c3ca238b70d39edb8": {
+      "seenAt": "2026-12-08T01:31:15.241Z",
+      "title": "“하도 찍자 해서 찍었는데”…정청래, 김민석과 웃는 사진 공개에 ‘유감’ - 채널A",
+      "targetName": "김민석"
+    },
+    "e8e395318ce56c5567a5cad5032351b523514301570042aa83d6865ed48288af": {
+      "seenAt": "2026-12-08T01:31:15.840Z",
+      "title": "송영길, 전북 대전환 5대 비전 제시…새만금 AI·수소 산업 육성 강조 - 더파워",
+      "targetName": "송영길"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "6e4007c9dbe5068d665b21d5d518ce4cdd42de5b4cf672b1f74a81401016ae09",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Trump threatens to pull troops from around the world and halt aid to Ukraine if Democrats force government shutdown - EL PAÍS English",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMi9AFBVV95cUxQZTZNSlBQM2k5UnN3NjQ1UE9PNkJDZGI2SnBLbjE3bzVacnJJQTE0X09aTmxVV19BNGYwd0RMakRZRHFGX2V5MUVQeFhJVndkdmgwR053ZEZJM2U1cTdHa05KbVB5TjFUMXQ5RjdUNWxhZ0NlUkhGa1ZscGE4TmJ0QW1tazRPUmFCMFR2WkxyRHhkT2llMXpSaGhnLXl2Y1BBV0c3T1VqVnZ4THBGeFozUXFQTm5PMUQtMkQ0UzN3RlBqeGs4ZVNXRXdwUFJtSWw2UC15bm5DVXcyS2FXU210Q29sbXFFWlpCZVFaSEtyU0ZaYmxM0gGIAkFVX3lxTE5DVUpCRTdYUkZLRFE4dC1tUUt1Ym1mS0ZRcUN2ZUwwV0Rubm1JQ3hISlU4Z1JOX2I3UE1vVGVWNVUtM01DWTRXYjAtNmViZ0pqZW5SRzRCSGpfUUxXR2VaY3BETUR6LTlQY2hSUVYyWlRtcFNyZXp6R3NwbkJ2WlNVeV9YaGtrS2pkTWhJaGYtR0libXZ2dm1fbWpTZzVJVHlHVU0wVmV6LUg2RWxob2FXLXFVYzhTTzRwMEhVWUVTeHdFbUY2eXZVTXROZlVfNzBkeldibXRGN0t6R3NSNWRVT1RPb3FqWDJzMHZwY0FvdElRUG1GVVRoWHMyNi1oc2VaYjV4bktHMg?oc=5\" target=\"_blank\">Trump threatens to pull troops from around the world and halt aid to Ukraine if Democrats force government shutdown</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EL PAÍS English</font>",
-        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQZTZNSlBQM2k5UnN3NjQ1UE9PNkJDZGI2SnBLbjE3bzVacnJJQTE0X09aTmxVV19BNGYwd0RMakRZRHFGX2V5MUVQeFhJVndkdmgwR053ZEZJM2U1cTdHa05KbVB5TjFUMXQ5RjdUNWxhZ0NlUkhGa1ZscGE4TmJ0QW1tazRPUmFCMFR2WkxyRHhkT2llMXpSaGhnLXl2Y1BBV0c3T1VqVnZ4THBGeFozUXFQTm5PMUQtMkQ0UzN3RlBqeGs4ZVNXRXdwUFJtSWw2UC15bm5DVXcyS2FXU210Q29sbXFFWlpCZVFaSEtyU0ZaYmxM0gGIAkFVX3lxTE5DVUpCRTdYUkZLRFE4dC1tUUt1Ym1mS0ZRcUN2ZUwwV0Rubm1JQ3hISlU4Z1JOX2I3UE1vVGVWNVUtM01DWTRXYjAtNmViZ0pqZW5SRzRCSGpfUUxXR2VaY3BETUR6LTlQY2hSUVYyWlRtcFNyZXp6R3NwbkJ2WlNVeV9YaGtrS2pkTWhJaGYtR0libXZ2dm1fbWpTZzVJVHlHVU0wVmV6LUg2RWxob2FXLXFVYzhTTzRwMEhVWUVTeHdFbUY2eXZVTXROZlVfNzBkeldibXRGN0t6R3NSNWRVT1RPb3FqWDJzMHZwY0FvdElRUG1GVVRoWHMyNi1oc2VaYjV4bktHMg?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 21:12:32 GMT",
-        "source": "EL PAÍS English",
-        "ageHours": 4.1
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "d0de2c746bd34d14f5bf0a2a679fa68eff924aad3841418fec6c8a0899cbc0af",
-    "title": "정청래 조국혁신당 또 뒷통수..기자회견에 천주교 왜 분노하나? - 고발뉴스닷컴",
+    "postId": "e8e395318ce56c5567a5cad5032351b523514301570042aa83d6865ed48288af",
+    "title": "송영길, 전북 대전환 5대 비전 제시…새만금 AI·수소 산업 육성 강조 - 더파워",
     "bot": "jongsuk_pol_bot",
-    "runId": "47961791014",
-    "sentAt": "2026-12-08T01:21:20.052Z"
+    "runId": "47963201018",
+    "sentAt": "2026-12-08T01:31:15.545Z"
   }
 }
