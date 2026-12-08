@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-08T08:21:29.938Z",
+  "lastCheckedAt": "2026-12-08T08:31:15.274Z",
   "seenPostIds": {
-    "e547873b6df312cc4bfaa1979d341f7be12f89cca2983ceb03fc914acdacd76f": {
-      "seenAt": "2026-12-06T01:01:23.899Z",
-      "title": "이준석 \"싱가포르서 한준호 '인종 발언' 일파만파\" - 뉴시스",
-      "targetName": "이준석"
-    },
     "0c73d3d7218a9e6905fd455a5d260c392ff4e12b180595e03145937d4d8cdc30": {
       "seenAt": "2026-12-06T01:11:18.661Z",
       "title": "조빠(조국 열성 지지자)들이 심히 두려워하는 한준호 장관 후보자 - 브레이크뉴스",
@@ -2505,14 +2500,24 @@
       "seenAt": "2026-12-08T08:21:32.100Z",
       "title": "악수 건넨 정청래, 고개 돌린 송영길…단식 9일차 이기인의 40분 [오승혁의 현장] - 더팩트",
       "targetName": "송영길"
+    },
+    "cc9aeddf5c32051481a162267589170f51dd198ef17e8311e379cee29f6b5d73": {
+      "seenAt": "2026-12-08T08:31:16.497Z",
+      "title": "[인터뷰] 신장식 \"김민석, '합당' 마음 없는데 하는 척만…정청래, 공 차 놓고 뛰는 방식 아니었으면\" - SBS 뉴스",
+      "targetName": "신장식"
+    },
+    "842edd87e1b12aaac0667e21907d26f8a8deaa45bc327e20e31b58c2e866b9bb": {
+      "seenAt": "2026-12-08T08:31:17.268Z",
+      "title": "PHOTOS: Column install begins in Trump's latest White House ballroom update - WBFF",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "b0c1f9b275f9680706766534fb52d5201c5ee1c19e47bab8d91a9ec48d3c1568",
-    "title": "악수 건넨 정청래, 고개 돌린 송영길…단식 9일차 이기인의 40분 [오승혁의 현장] - 더팩트",
+    "postId": "842edd87e1b12aaac0667e21907d26f8a8deaa45bc327e20e31b58c2e866b9bb",
+    "title": "PHOTOS: Column install begins in Trump's latest White House ballroom update - WBFF",
     "bot": "jongsuk_pol_bot",
-    "runId": "48018729224",
-    "sentAt": "2026-12-08T08:21:31.328Z"
+    "runId": "48020312598",
+    "sentAt": "2026-12-08T08:31:16.857Z"
   }
 }
