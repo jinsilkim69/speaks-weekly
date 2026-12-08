@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-08T11:21:16.870Z",
+  "lastCheckedAt": "2026-12-08T11:31:13.550Z",
   "seenPostIds": {
     "ab817665d12c7860a5997c7dba5a55cdc149130c8b6cbd870c9019c029d3dbf0": {
       "seenAt": "2026-12-06T02:21:16.369Z",
@@ -2502,12 +2502,31 @@
       "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "bc55c82bf7f0b95a0092486f0cd73c1e3eec9c0b478295c303b10a37af6fdfb2",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈, 與 탄핵 국민 보고에 생중계로 반박 - 국제뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE1DVmczQ2FsazV6cmQ0aWctWDVHRzU5OWZNcG81WVdqODA2c3k5Ymt3YmFVZ2FOaktEUVU5YVNqXzNORjJtUG53NEJlOFJjRXVwQjdMdmpsQXN1LXJXcTBqbUQ1U3dpQWEyVW14aC13?oc=5\" target=\"_blank\">한동훈, 與 탄핵 국민 보고에 생중계로 반박</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">국제뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DVmczQ2FsazV6cmQ0aWctWDVHRzU5OWZNcG81WVdqODA2c3k5Ymt3YmFVZ2FOaktEUVU5YVNqXzNORjJtUG53NEJlOFJjRXVwQjdMdmpsQXN1LXJXcTBqbUQ1U3dpQWEyVW14aC13?oc=5",
+        "pubDate": "Tue, 08 Dec 2026 06:15:23 GMT",
+        "source": "국제뉴스",
+        "ageHours": 5.3
+      },
+      "delivered": [
+        "7feb08519b5a3fb6ed164637254ee2b714d6a2d9ee36ef370074d084638ccc5a"
+      ],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "93db59831dea07375216e74086dd39f1e4681c6d7f1a3598bd8833116f9544be",
-    "title": "Donald Trump threatens troop withdrawals as Iran war keeps US focused on Middle East - The Jerusalem Post",
+    "postId": "bc55c82bf7f0b95a0092486f0cd73c1e3eec9c0b478295c303b10a37af6fdfb2",
+    "title": "한동훈, 與 탄핵 국민 보고에 생중계로 반박 - 국제뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "48047204424",
-    "sentAt": "2026-12-08T11:11:20.710Z"
+    "runId": "48050499839",
+    "sentAt": "2026-12-08T11:31:14.132Z"
   }
 }
