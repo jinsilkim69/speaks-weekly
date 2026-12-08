@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-08T23:31:21.726Z",
+  "lastCheckedAt": "2026-12-08T23:41:14.866Z",
   "seenPostIds": {
-    "b59883bbb4d293091d48408ba0ad8eeb0676d747877f73301cd12b256a2fba95": {
-      "seenAt": "2026-12-06T05:11:14.722Z",
-      "title": "[속보]김민석, 정청래 '반기'에 \"李정부 성공·당 단결이 대원칙\"...직접 반박 자제 - KBC광주방송",
-      "targetName": "정청래"
-    },
-    "1392a512344bb7eb75752a24189fb6624460a32185cc494037498c33389218e5": {
-      "seenAt": "2026-12-06T05:11:15.361Z",
-      "title": "정청래 ‘반석’ 회견 직후…김민석 “당의 단결이 대원칙” - 시사저널",
-      "targetName": "정청래"
-    },
     "234defe9af4d0698167d92ce39f000415d8b0645bad989e95bd4aa0e7e4f7aa3": {
       "seenAt": "2026-12-06T05:21:19.585Z",
       "title": "조국혁신당, 민주당에 \"10일 조희대 탄핵안 의결하자\" 제안 - MBC 뉴스",
@@ -2510,14 +2500,19 @@
       "seenAt": "2026-12-08T23:31:23.633Z",
       "title": "Trump appears to forget midterm elections have already happened - Truth or Fake - France 24",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "fc048dc02447bcc22c9e7ce25e8154c78040aff4d48ec9f0ca54f0f25e4e568f": {
+      "seenAt": "2026-12-08T23:41:15.995Z",
+      "title": "한기호 “한동훈 참석하면 집회 막겠다고 겁박”…박민영 “일정 문제, 사실과 다른 주장” - 프리진뉴스",
+      "targetName": "한동훈"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "57c8ce08e28faaeb253077606ad335d6d4c5a69511fa6bcb64b934692dff00fd",
-    "title": "Trump appears to forget midterm elections have already happened - Truth or Fake - France 24",
+    "postId": "fc048dc02447bcc22c9e7ce25e8154c78040aff4d48ec9f0ca54f0f25e4e568f",
+    "title": "한기호 “한동훈 참석하면 집회 막겠다고 겁박”…박민영 “일정 문제, 사실과 다른 주장” - 프리진뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "48187416071",
-    "sentAt": "2026-12-08T23:31:23.340Z"
+    "runId": "48189010563",
+    "sentAt": "2026-12-08T23:41:15.470Z"
   }
 }
