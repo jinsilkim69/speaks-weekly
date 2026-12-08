@@ -4187,3 +4187,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 與 조희대 탄핵안 260쪽에…장동혁 “李부터 탄핵”·한동훈 “아무 이유 없다” - 시사저널
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 與 조희대 탄핵안 260쪽에…장동혁 “李부터 탄핵”·한동훈 “아무 이유 없다”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE5QY3JwTHJWQUpWcENudGEwNjI3YVJYUTNyVm9uWkUtR3RnX1l4UnlGMkcydGVzcEtpb1czcHZSdkdkVjhjNzA1LWNKd2xKVFhfTDdTenpUVXk3Tm9OcDFpR0ZkdGU0NV8zcFA4OTM5Z9IBc0FVX3lxTE1GdDZhN1JtU184SWE5TmVraUYyaHlLRUxvQUhNaWZfWU1IQm9iTWt1T2NFQUlYV00wd2JPQUtiZ3lpRlZtSFdaZm1BalZtWEhqRVYwN0NjaWdZZjlsRlRQSXB4NUFKV0NXNElFRGhZSlJ4NU0?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 68년생 한동훈의 존재 아무도 확인한 적 없다?ㅣ허민의 정치카페 [문화일보]#shorts - 문화일보
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 68년생 한동훈의 존재 아무도 확인한 적 없다?ㅣ허민의 정치카페 #shorts
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSTS1TTzV5Q1R0QlVsSTZ5a2M4RTJNOGhtSVZ3WXo1TDZ6VGR5Qy15anhPWTVIYWxlMmFYUktOOHduT2Y0NGNxMmctOWpOa0l3NVFHbmpB?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 민주 ‘조희대 탄핵 사유 6가지’에, 한동훈 “여섯 글자로 ‘아무 이유 없다’” - 주간경향
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 민주 ‘조희대 탄핵 사유 6가지’에, 한동훈 “여섯 글자로 ‘아무 이유 없다’”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pTWVJTVBkWmNnUVluR0NneDk1Z1FBcUNUTFdOQWxBanhGdV9LOVRwdHN5Y2dkODhrVlhnVWctWGk2QTFjSmpGYWQ0dS1teTJ3MjNJTGlWUjVjV2t4OGc?oc=5)
+
+---
+

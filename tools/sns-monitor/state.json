@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-08T07:31:14.051Z",
+  "lastCheckedAt": "2026-12-08T07:41:17.997Z",
   "seenPostIds": {
-    "fd46ddb5baae4259ef886aab7efb130134b285ee4506a1ca171b54cb51aa575d": {
-      "seenAt": "2026-12-06T00:11:15.424Z",
-      "title": "정청래, 오늘 국회서 기자회견… 反김민석 깃발 주목 - 천지일보",
-      "targetName": "정청래"
-    },
-    "30fad5d1758794dfa9aab86bf672b5af7bd41f325308db62babadd1e646c62da": {
-      "seenAt": "2026-12-06T00:11:16.059Z",
-      "title": "Trump slams James Carville after ‘unhinged lunatic’ Dem strategist predicts his resignation - New York Post",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "666edeb7b0c340b978251d882f881845d3a472902007cfb5e7773ea2fe8d3655": {
       "seenAt": "2026-12-06T00:21:25.412Z",
       "title": "조갑제 “보수의 심장에서도 ‘한동훈 배신자론’ 안 먹혀” - 문화일보",
@@ -2510,14 +2500,62 @@
       "seenAt": "2026-12-08T07:31:15.858Z",
       "title": "한준호의 '리플리 증후군'? \"민주당, 옹호하면 제2의 조국사태\"ㅣ허민의 정치카페 [문화일보] #shorts - 문화일보",
       "targetName": "조국"
+    },
+    "f4796e30775081c123ca2bdbdf116b848b2d39d7bb9ed32be42712e59f853f17": {
+      "seenAt": "2026-12-08T07:41:19.681Z",
+      "title": "與 조희대 탄핵안 260쪽에…장동혁 “李부터 탄핵”·한동훈 “아무 이유 없다” - 시사저널",
+      "targetName": "한동훈"
+    },
+    "060192f1409a71e0a2542652af1864ba41c26083f1bfa1e876a370da2e792bf5": {
+      "seenAt": "2026-12-08T07:41:20.423Z",
+      "title": "68년생 한동훈의 존재 아무도 확인한 적 없다?ㅣ허민의 정치카페 [문화일보]#shorts - 문화일보",
+      "targetName": "한동훈"
+    },
+    "b6168ebc2a51724aea4ba93a268b526612e06eb0b1e445d4ac2f2bc2cec79f05": {
+      "seenAt": "2026-12-08T07:41:21.130Z",
+      "title": "민주 ‘조희대 탄핵 사유 6가지’에, 한동훈 “여섯 글자로 ‘아무 이유 없다’” - 주간경향",
+      "targetName": "한동훈"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "da62952d6f8c66fabfbb24c1d8065658851f9f8665ff4b29eb85864b4752668e",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국혁신당 황현선 최고위원, 민주당과 합당은 신뢰 회복 선행돼야 - 전북도민일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQUjJ0TjBYcllSenVDVXpTLWpWdy1vNlo5SDFmYno5c0tQelVYUWZkNkNlUjZmWGVxWlFnaTFydWRMVF8xeGpuaC11TEN0QU1fTWNMM2NNOThta01qbkVabHdHblJvMVV0bWhiam5PcFBua0d6Tk14ZlBGbGFVWUNBOUtMQjBJdw?oc=5\" target=\"_blank\">조국혁신당 황현선 최고위원, 민주당과 합당은 신뢰 회복 선행돼야</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">전북도민일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUjJ0TjBYcllSenVDVXpTLWpWdy1vNlo5SDFmYno5c0tQelVYUWZkNkNlUjZmWGVxWlFnaTFydWRMVF8xeGpuaC11TEN0QU1fTWNMM2NNOThta01qbkVabHdHblJvMVV0bWhiam5PcFBua0d6Tk14ZlBGbGFVWUNBOUtMQjBJdw?oc=5",
+        "pubDate": "Tue, 08 Dec 2026 07:05:00 GMT",
+        "source": "전북도민일보",
+        "ageHours": 0.6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "95f27a0c774fd1939398a1545986d9efbb05f06221dec14164c3cee3f8d078a5",
+        "targetId": "shin_jangsik",
+        "targetName": "신장식",
+        "targetTitle": "조국혁신당 원내대변인",
+        "title": "[인터뷰] 신장식 \"김민석, '합당' 마음 없는데 하는 척만…정청래, 공 차 놓고 뛰는 방식 아니었으면\" - SBS 뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9QZzdQWGRaYXlnZk1PVnVOY2JlbHB3d1pjR3lLV3h4TXJNckRpYzRmM1k0cUZLQzNObWMtRmRkcmhlTWF4a1VkQWJOZGd3UFE3bGpSRE5SNktXX2Y4TVc0TktvSFJQSlBrVEHSAWZBVV95cUxQQ1ZwQlRVRjNFNGctdEpBckxvdzNlX0VOWGRUUXVwdGxQNFJaelBFVUxRZUt1OWNwc1phTlN5SkFyWGJGcVk4NzhMZkdxN2M4UW9aRzBFRkk3MEJmRmpCSG0yX1I4Qmc?oc=5\" target=\"_blank\">[인터뷰] 신장식 \"김민석, '합당' 마음 없는데 하는 척만…정청래, 공 차 놓고 뛰는 방식 아니었으면\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SBS 뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QZzdQWGRaYXlnZk1PVnVOY2JlbHB3d1pjR3lLV3h4TXJNckRpYzRmM1k0cUZLQzNObWMtRmRkcmhlTWF4a1VkQWJOZGd3UFE3bGpSRE5SNktXX2Y4TVc0TktvSFJQSlBrVEHSAWZBVV95cUxQQ1ZwQlRVRjNFNGctdEpBckxvdzNlX0VOWGRUUXVwdGxQNFJaelBFVUxRZUt1OWNwc1phTlN5SkFyWGJGcVk4NzhMZkdxN2M4UW9aRzBFRkk3MEJmRmpCSG0yX1I4Qmc?oc=5",
+        "pubDate": "Tue, 08 Dec 2026 07:22:04 GMT",
+        "source": "SBS 뉴스",
+        "ageHours": 0.3
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "ec6839baaacb1477e25771a002e5fdf7c07882fe87978894842b26eabffc923b",
-    "title": "한준호의 '리플리 증후군'? \"민주당, 옹호하면 제2의 조국사태\"ㅣ허민의 정치카페 [문화일보] #shorts - 문화일보",
+    "postId": "b6168ebc2a51724aea4ba93a268b526612e06eb0b1e445d4ac2f2bc2cec79f05",
+    "title": "민주 ‘조희대 탄핵 사유 6가지’에, 한동훈 “여섯 글자로 ‘아무 이유 없다’” - 주간경향",
     "bot": "jongsuk_pol_bot",
-    "runId": "48011288287",
-    "sentAt": "2026-12-08T07:31:15.521Z"
+    "runId": "48012738133",
+    "sentAt": "2026-12-08T07:41:20.762Z"
   }
 }
