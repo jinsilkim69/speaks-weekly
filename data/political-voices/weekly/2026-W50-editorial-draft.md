@@ -3264,3 +3264,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 홍준표 윤통 면회나 가라 vs 윤상현 품격 지켜라…한동훈 복당 두고 SNS 설전 - 아주경제
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 홍준표 윤통 면회나 가라 vs 윤상현 품격 지켜라…한동훈 복당 두고 SNS 설전
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zandSMVRJeWIzVkNKNGJ4bVVGaUhiOG1kMmE4QmlNWjdCXzl5aTQ3d29vNGVKYU82T2VZc0hBTDlJMjB4Vmg3UEFlU0NyVkR4WlNNbjQ1bXlYZ9IBWEFVX3lxTE5ZeGFTeWRsMXZGV3g0dzdfSVp0OVRMekFUamdUaGEtQUEzYjgwUXhJTzJ3Y2FvX1c1SGNKa3RBUjFfM1Y3cHhqc0NHTkZ5Y2JnNW53c2RHOUI?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 김민석·정청래, 손잡고 활짝 웃었는데…鄭 "사진 유출 유감" - 조선일보
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석·정청래, 손잡고 활짝 웃었는데…鄭 "사진 유출 유감"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZjNwUGpha2h6eWhWSTQxMXFiMlJEYkFPNVQ5SHRBUUxOZE5fQWZVMkJzZW4xVl80N1ZVck8tbmdHeUVLLWVlZTlKMkJ1akVWUHREbjE0WDFDY0ZKMkRNcFZ0VUVWS1VBNlZURXlhVUhKQXV1MC1RRnIyVlhMcUFnT0RQbEhBdw?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 "할 말은 다 했다"‥김민석과의 사진에 "유출돼 유감" - MBC 뉴스
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 "할 말은 다 했다"‥김민석과의 사진에 "유출돼 유감"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTE5jMHBSOElTZ2ZLdWFJdWd1UzY0RG40d3dXZlptSTg5TVg0OHM4dmItWFR5MDFwSFFQMWsyZnVKc216S2hIQ1dnSXI5TkhwYTBxcVRnZDNNWW5UdXRYQjgtV2JVQllyMzgxYVdXVUtIdnRCUEFfd2xtWdIBeEFVX3lxTE5HOW9Sam9TalVhZ0loN1d3MXZMeFllaDFOUXZkVElTX3JBbzVTOWZ5b2FnUzVFUUxBU05WaEtiVW5mMmtia3NERFF1VV9KQ2lLNmZtcmlJV1JDOGZxZHpGLUZsN2ZCdS0tVG9DZ01fYTdRYjZtQUwyLQ?oc=5)
+
+---
+
