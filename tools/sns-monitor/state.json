@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-08T08:01:21.574Z",
+  "lastCheckedAt": "2026-12-08T08:11:15.778Z",
   "seenPostIds": {
-    "51412b79ae9a7f717ab945176adbcdf0e03f28bdca37e493f891c0502b47e505": {
-      "seenAt": "2026-12-06T00:41:19.664Z",
-      "title": "퍅트N｜한동훈 겨눈 경찰, '받은 사람 교사범 불가' 판례 넘어야 - OBC 뉴스",
-      "targetName": "한동훈"
-    },
-    "ccc774d90e14b08e06546ae44eb7f4f8e8ef364409626807a8052670d71157b7": {
-      "seenAt": "2026-12-06T00:41:20.333Z",
-      "title": "싱가포르 간 이준석 \"한준호 '더러운 인종' 혐오 발언, 참담한 마음\" - 한국일보",
-      "targetName": "이준석"
-    },
-    "c3b7fedc8db97444086167b7fe8813b95eb70f44da7b840a73f97100a84d9622": {
-      "seenAt": "2026-12-06T00:51:14.302Z",
-      "title": "“뻔뻔한 지도부, 당권은 짧다”…‘정청래 사퇴론’ 광주서도 터져나왔다 - 동아일보",
-      "targetName": "정청래"
-    },
     "88ffd2f8d14fa91297eb8da02d80ff05412aba9a48388cde8c21bec0daf3d3f0": {
       "seenAt": "2026-12-06T01:01:22.326Z",
       "title": "정청래, 反김민석 깃발들고 투쟁 나서나…오늘 국회서 기자회견 - BBS 불교방송",
@@ -2515,31 +2500,24 @@
       "seenAt": "2026-12-08T08:01:24.358Z",
       "title": "조국혁신당 황현선 최고위원, 민주당과 합당은 신뢰 회복 선행돼야 - 전북도민일보",
       "targetName": "조국"
+    },
+    "4dd70bb44e3aa64bb227919dbd1869f5c605af1ebae610f6e778c46f75e44c65": {
+      "seenAt": "2026-12-08T08:11:17.314Z",
+      "title": "조국혁신당 황현선 최고위원, 민주당과 합당은 신뢰 회복 선행돼야 - 전북도민일보",
+      "targetName": "조국"
+    },
+    "a5b557ee0324b10ff0c2c4a82aec4d1b0fc374c63c23c44418b7ab2cc7b5a42a": {
+      "seenAt": "2026-12-08T08:11:18.149Z",
+      "title": "조국혁신당 세종시당, 오는 27일 개편대회 열고 새 시당위원장 선출 - 충청타임즈",
+      "targetName": "조국"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "4dd70bb44e3aa64bb227919dbd1869f5c605af1ebae610f6e778c46f75e44c65",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "조국혁신당 황현선 최고위원, 민주당과 합당은 신뢰 회복 선행돼야 - 전북도민일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBVcDFMUVpyd3pnbTFMQkhTMWtwRkhyMlNzb2JPZDNNeVJiZ292MV8xNmFySWtHYURWMElFZFNEcHFHZ0NKNERnOXhCSFVack1wN2dhNy1xbW5NRDctQy1tbHphMmU5bm93bGc?oc=5\" target=\"_blank\">조국혁신당 황현선 최고위원, 민주당과 합당은 신뢰 회복 선행돼야</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">전북도민일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVcDFMUVpyd3pnbTFMQkhTMWtwRkhyMlNzb2JPZDNNeVJiZ292MV8xNmFySWtHYURWMElFZFNEcHFHZ0NKNERnOXhCSFVack1wN2dhNy1xbW5NRDctQy1tbHphMmU5bm93bGc?oc=5",
-        "pubDate": "Tue, 08 Dec 2026 07:05:00 GMT",
-        "source": "전북도민일보",
-        "ageHours": 0.9
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "fa4aa3fefb1f629a150471156a7b932548a886f18128ae78655f7c06be523863",
-    "title": "조국혁신당 황현선 최고위원, 민주당과 합당은 신뢰 회복 선행돼야 - 전북도민일보",
+    "postId": "a5b557ee0324b10ff0c2c4a82aec4d1b0fc374c63c23c44418b7ab2cc7b5a42a",
+    "title": "조국혁신당 세종시당, 오는 27일 개편대회 열고 새 시당위원장 선출 - 충청타임즈",
     "bot": "jongsuk_pol_bot",
-    "runId": "48015630290",
-    "sentAt": "2026-12-08T08:01:23.997Z"
+    "runId": "48017170527",
+    "sentAt": "2026-12-08T08:11:17.733Z"
   }
 }

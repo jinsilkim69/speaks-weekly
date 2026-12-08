@@ -4304,3 +4304,29 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당 황현선 최고위원, 민주당과 합당은 신뢰 회복 선행돼야 - 전북도민일보
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당 황현선 최고위원, 민주당과 합당은 신뢰 회복 선행돼야
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTFBVcDFMUVpyd3pnbTFMQkhTMWtwRkhyMlNzb2JPZDNNeVJiZ292MV8xNmFySWtHYURWMElFZFNEcHFHZ0NKNERnOXhCSFVack1wN2dhNy1xbW5NRDctQy1tbHphMmU5bm93bGc?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당 세종시당, 오는 27일 개편대회 열고 새 시당위원장 선출 - 충청타임즈
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당 세종시당, 오는 27일 개편대회 열고 새 시당위원장 선출
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGam5CUlRNcTIwX3B2VG50RGwzcU52NnJMa2pydWhiRE83cGlWbFRnaER4MXZnSm51ODZMTnBpTE1YZ3R5WkJMVThVNVlNT2pXSEwxdG8xdGVJRGh0Q1l4eGtJYnJTTEg3?oc=5)
+
+---
+
