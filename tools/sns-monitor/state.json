@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-08T18:51:19.076Z",
+  "lastCheckedAt": "2026-12-08T19:01:17.499Z",
   "seenPostIds": {
     "d3fb55dd18b512b488836d84b27a5317f264ae133dd4b16ba6877c9f501388ff": {
       "seenAt": "2026-12-06T04:11:17.299Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-08T17:11:21.196Z",
       "title": "Trump threatens to halt Ukraine aid and withdraw troops in event of shutdown - The Washington Post",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "f4e23dc343994517d0a33eae8ce4b704af71910256e3dd2ad9be84e0f2a279d0": {
+      "seenAt": "2026-12-08T19:01:18.692Z",
+      "title": "Trump Seemingly Forgets the Midterm Elections Already Happened — And That Democrats Won - Truthout",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "b6e5950ee4d7907e951d59e05c5eba7bb6ce231aef2dc9bae99e02db41069024",
-    "title": "Trump threatens to halt Ukraine aid and withdraw troops in event of shutdown - The Washington Post",
+    "postId": "f4e23dc343994517d0a33eae8ce4b704af71910256e3dd2ad9be84e0f2a279d0",
+    "title": "Trump Seemingly Forgets the Midterm Elections Already Happened — And That Democrats Won - Truthout",
     "bot": "jongsuk_pol_bot",
-    "runId": "48115140279",
-    "sentAt": "2026-12-08T17:11:20.506Z"
+    "runId": "48137031090",
+    "sentAt": "2026-12-08T19:01:18.196Z"
   }
 }
