@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-08T16:01:17.512Z",
+  "lastCheckedAt": "2026-12-08T16:11:14.283Z",
   "seenPostIds": {
     "41f673d19f0d8fdb1c01c9855f74925e1bbd5f93e7beb0ccaf45f1ff15656a7d": {
       "seenAt": "2026-12-06T04:01:13.351Z",
@@ -2500,14 +2500,24 @@
       "seenAt": "2026-12-08T15:31:17.087Z",
       "title": "이준석 “비전문가 인사검증이 尹정권 몰락의 시작” - 문화일보",
       "targetName": "이준석"
+    },
+    "148c2129d73a9df998cd02472d07ce240ddca3533a9f4e8aec44b7acaaa3719e": {
+      "seenAt": "2026-12-08T16:11:15.815Z",
+      "title": "정청래, 김민석과 웃는 사진에 “하도 찍자고 해서 찍었는데 유출돼 유감” [이런뉴스] - KBS 뉴스",
+      "targetName": "김민석"
+    },
+    "be221a9040688f4bd857fb57e7c04c6ec1b37e7398f8e6a78fb994c4e92164bc": {
+      "seenAt": "2026-12-08T16:11:16.478Z",
+      "title": "Trump defends privately funded White House ballroom as a 'gift to America' - 13WHAM-TV",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "6ef1df41cd79357cb77cde0598ac0a02eb0e82ffa3676eb1226fc7f138b71eaa",
-    "title": "이준석 “비전문가 인사검증이 尹정권 몰락의 시작” - 문화일보",
+    "postId": "be221a9040688f4bd857fb57e7c04c6ec1b37e7398f8e6a78fb994c4e92164bc",
+    "title": "Trump defends privately funded White House ballroom as a 'gift to America' - 13WHAM-TV",
     "bot": "jongsuk_pol_bot",
-    "runId": "48094501238",
-    "sentAt": "2026-12-08T15:31:16.514Z"
+    "runId": "48102714307",
+    "sentAt": "2026-12-08T16:11:16.151Z"
   }
 }
