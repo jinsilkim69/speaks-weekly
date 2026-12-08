@@ -4824,3 +4824,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** [미디어 비평] 한동훈 SNS 받아쓰는 언론이 키우는 ‘과잉 대표’의 덫 - 인터넷타임즈
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 SNS 받아쓰는 언론이 키우는 ‘과잉 대표’의 덫
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE4yYWFhZ3h2Zy1ucVZOMWx0NTNYVi1rY1A4ZV9IaEZCTjFwLUtWY0dLel9uQ0xvbWxqMFZsVV8tLTJJYVd2NkY5QWdrU3Z0cTYwVUtjTHVKZEttSjN5U0otTl9rajRDejduMnNlWg?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump’s Latest Kennedy Center Vision? So Many Columns. - The New York Times
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump’s Latest Kennedy Center Vision? So Many Columns.
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMinAFBVV95cUxNR05tNXVYN01nNXlFNDZQdG9BdEpJdmYtSTk0NkF6VGo2S2l5bFpDeFFuNW44eGs0X2h1SGs4R1hpZXFSZFFRNXVZdks3aW5admFwellYUm9PQUtETlRfNUl1SFJyYmxoTXF4RC15bHB0RlNkQTZXbFplWmVta0hDVE5VYnppUWZRUHg2bndpMHF2NUxoSjZaZ3pzZDc?oc=5)
+
+---
+

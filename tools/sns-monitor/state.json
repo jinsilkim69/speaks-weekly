@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-08T13:51:16.832Z",
+  "lastCheckedAt": "2026-12-08T14:01:14.755Z",
   "seenPostIds": {
-    "756e40875852f8bf22c1e5e29ce8e48c409cb6a5d3e5bc5de009f85573a131bd": {
-      "seenAt": "2026-12-06T03:21:15.962Z",
-      "title": "이준석 \"인종혐오 장관 안 돼\"…외신도 한준호 발언 대서특필 - 한국경제",
-      "targetName": "이준석"
-    },
     "fd9e6bc8dede58bb44fcba1b589aaa02cd658915e5ed96ff9d5eb52ebef094cb": {
       "seenAt": "2026-12-06T03:21:16.587Z",
       "title": "Donald Trump Appears Confused by Midterm Results as He Calls Democrats' Sweep 'Our Great Election' - Yahoo Lifestyle Canada",
@@ -2505,14 +2500,24 @@
       "seenAt": "2026-12-08T13:51:18.003Z",
       "title": "Trump defends privately funded White House ballroom as a 'gift to America' - WSYX",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "30e5de248fa1abc0c0aa7dd9a47e72eadc65eefbc9fcdb0271b9360a1f988133": {
+      "seenAt": "2026-12-08T14:01:15.871Z",
+      "title": "[미디어 비평] 한동훈 SNS 받아쓰는 언론이 키우는 ‘과잉 대표’의 덫 - 인터넷타임즈",
+      "targetName": "한동훈"
+    },
+    "e18949b1265692724b3f6943eaf45f5db4d19ea914418ed2a939727499e3e6e8": {
+      "seenAt": "2026-12-08T14:01:16.563Z",
+      "title": "Trump’s Latest Kennedy Center Vision? So Many Columns. - The New York Times",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "0e98637617c9f85ee653eb066d2eb5151f3653365b7be0d3b78c6a30af7cc5aa",
-    "title": "Trump defends privately funded White House ballroom as a 'gift to America' - WSYX",
+    "postId": "e18949b1265692724b3f6943eaf45f5db4d19ea914418ed2a939727499e3e6e8",
+    "title": "Trump’s Latest Kennedy Center Vision? So Many Columns. - The New York Times",
     "bot": "jongsuk_pol_bot",
-    "runId": "48074639087",
-    "sentAt": "2026-12-08T13:51:17.450Z"
+    "runId": "48076471618",
+    "sentAt": "2026-12-08T14:01:16.223Z"
   }
 }
