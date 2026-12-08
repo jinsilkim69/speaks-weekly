@@ -3537,3 +3537,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 국민의힘, 이재명 대통령 부동산 발언에 “조롱” 비판 - 한국사회복지저널
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 국민의힘, 이재명 대통령 부동산 발언에 “조롱” 비판
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTFAxay1WNURhQl90aDZMUFhDRkVYdXkzNk1IMHR0a0tRX19FWFhkNVhFajVDcnRqTlRnc1JmbDBfYjU3cXNfQWowbGYwSXdScWJiNUM2OVlTZ0pkZmFGX3YxYlVmMHdiTEZ1bkxsOQ?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길, KTX 타고 전주행…전북 5대 비전 특별강연 - 시사연합신문
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길, KTX 타고 전주행…전북 5대 비전 특별강연
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMicEFVX3lxTFBwWnA4OXcwMGNKcm5tV05XQ0p4ZEZqU2dmTGpFeWVwOWIxYUVkbm5zY094UUpwTXJ1Tm43dWgyMDJlZ0dwREdsbHByaFVFVWlFTTI1VGlOQU85N0p6OTA5YnBOajdSLUNNU25FeWRPNHQ?oc=5)
+
+---
+
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 이준석, 이 대통령에 "아픈 손가락이라도 일벌백계"…한준호 겨냥 - 조세일보
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이준석, 이 대통령에 "아픈 손가락이라도 일벌백계"…한준호 겨냥
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE41QUx4U2hVRGZXblpvU0VxMWh0Vl92dkhOdkNhZnoxRW04aDNCUXl3c2VWakxlcy1LbVRhQXNiYV82Q3NxcVlqNnpBVVd2eHY0MTFSWTNnMjhFWmNLS0F0WTBPYlU5SC0yMFBxMnlURQ?oc=5)
+
+---
+

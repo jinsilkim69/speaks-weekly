@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-08T02:01:16.463Z",
+  "lastCheckedAt": "2026-12-08T02:11:14.593Z",
   "seenPostIds": {
-    "3b6d18666566ea2ae3824e82462b271c11a046b9d2e71c96204e9a6bcae6e75c": {
-      "seenAt": "2026-12-05T13:11:19.478Z",
-      "title": "이준석, 한준호 지명 철회 촉구…“인종혐오 발언 현지 확산” - 경기일보",
-      "targetName": "이준석"
-    },
-    "f45cab29be04124152abf6bbfd0bf89c6693c76641a0395064721a3c55072ceb": {
-      "seenAt": "2026-12-05T13:11:20.156Z",
-      "title": "Trump Names Michael Waltz as Next White House Press Secretary - Time Magazine",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "7115dd35aa8e5e4ab494ee75a9e40c1bfe1f7ac17693950674a9c1e35c5156e1": {
       "seenAt": "2026-12-05T13:31:17.482Z",
       "title": "‘Trump loves a bad boy’: why sex scandals fail to topple powerful men in the US - The Guardian",
@@ -2510,14 +2500,46 @@
       "seenAt": "2026-12-08T02:01:18.202Z",
       "title": "GALLERY: Trump shares new renderings for Lincoln Memorial promenade as latest D.C. project - WBMA",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "1f023cc49975264c8ec9c10125b1ad2cc72e3bc526d8f7f8cd84f7c91b729b9b": {
+      "seenAt": "2026-12-08T02:11:16.007Z",
+      "title": "국민의힘, 이재명 대통령 부동산 발언에 “조롱” 비판 - 한국사회복지저널",
+      "targetName": "이재명"
+    },
+    "cf32c58f4d5bd7d9981494a164dc0598ecdceda0311f210a4b054d1220dcfd61": {
+      "seenAt": "2026-12-08T02:11:16.644Z",
+      "title": "송영길, KTX 타고 전주행…전북 5대 비전 특별강연 - 시사연합신문",
+      "targetName": "송영길"
+    },
+    "31ab0b61bd547a33d1cf10bbb986f3e7ee049c901e60caad581a868c0954f211": {
+      "seenAt": "2026-12-08T02:11:17.288Z",
+      "title": "이준석, 이 대통령에 \"아픈 손가락이라도 일벌백계\"…한준호 겨냥 - 조세일보",
+      "targetName": "이준석"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "c5c202793da73e2fabb3eeffcaf76a20845917b16bbcde366784bcd220ccf743",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "[포토] 조국혁신당 의원총회서 발언하는 김준형 원내대표 - 파이낸스투데이",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE83cXl6UmVCN3pkbU5sSnRrVmdxRFZEZENCUmpsU1hwRzZVWmwtRmlkTGg3QXdDM0tIWVg5ejJaZmpTZWp6NU40dV9BZjk0TEt6bUZXdlRsYjltam1uTXNmUTdUWEFRemtsazgyZg?oc=5\" target=\"_blank\">[포토] 조국혁신당 의원총회서 발언하는 김준형 원내대표</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">파이낸스투데이</font>",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83cXl6UmVCN3pkbU5sSnRrVmdxRFZEZENCUmpsU1hwRzZVWmwtRmlkTGg3QXdDM0tIWVg5ejJaZmpTZWp6NU40dV9BZjk0TEt6bUZXdlRsYjltam1uTXNmUTdUWEFRemtsazgyZg?oc=5",
+        "pubDate": "Tue, 08 Dec 2026 01:57:06 GMT",
+        "source": "파이낸스투데이",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "c4a116ade3637226a1a7df4f500cb225b90001b659072fd72bfafb7db6232d31",
-    "title": "GALLERY: Trump shares new renderings for Lincoln Memorial promenade as latest D.C. project - WBMA",
+    "postId": "31ab0b61bd547a33d1cf10bbb986f3e7ee049c901e60caad581a868c0954f211",
+    "title": "이준석, 이 대통령에 \"아픈 손가락이라도 일벌백계\"…한준호 겨냥 - 조세일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47967340142",
-    "sentAt": "2026-12-08T02:01:17.884Z"
+    "runId": "47968712307",
+    "sentAt": "2026-12-08T02:11:16.971Z"
   }
 }
