@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-08T15:21:17.088Z",
+  "lastCheckedAt": "2026-12-08T15:31:15.927Z",
   "seenPostIds": {
-    "64d1d994190b2b147dd76f282417d27fe5fc6f90911a0a906668061e928f02c8": {
-      "seenAt": "2026-12-06T03:57:46.129Z",
-      "title": "국힘 \"이재명 대통령 '극과 극 통해' 글에…후안무치\" - OBS경인TV",
-      "targetName": "이재명"
-    },
     "d7a2ef1a0e55d3d5ef0a0c51ce02deb058038ee72d9354554c0c586ad9e0aba9": {
       "seenAt": "2026-12-06T03:57:46.743Z",
       "title": "개혁·민생 입법과제 처리 촉구하는 조국혁신당 - 뉴스핌",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-08T15:21:18.290Z",
       "title": "Trump defends privately funded White House ballroom as a 'gift to America' - WJLA",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "6ef1df41cd79357cb77cde0598ac0a02eb0e82ffa3676eb1226fc7f138b71eaa": {
+      "seenAt": "2026-12-08T15:31:17.087Z",
+      "title": "이준석 “비전문가 인사검증이 尹정권 몰락의 시작” - 문화일보",
+      "targetName": "이준석"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "4e9fc9efc4d17ee020faf2b29969fed5ff12fc2135bbcd0969e0ac678bbe13d9",
-    "title": "Trump defends privately funded White House ballroom as a 'gift to America' - WJLA",
+    "postId": "6ef1df41cd79357cb77cde0598ac0a02eb0e82ffa3676eb1226fc7f138b71eaa",
+    "title": "이준석 “비전문가 인사검증이 尹정권 몰락의 시작” - 문화일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "48092445867",
-    "sentAt": "2026-12-08T15:21:17.735Z"
+    "runId": "48094501238",
+    "sentAt": "2026-12-08T15:31:16.514Z"
   }
 }
