@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-08T23:11:15.903Z",
+  "lastCheckedAt": "2026-12-08T23:21:15.161Z",
   "seenPostIds": {
     "b4520e7f52b2bb7144f06844d0bf790fd882de445f7554fe04dd6aa8d68a5b1b": {
       "seenAt": "2026-12-06T05:01:25.997Z",
@@ -2500,14 +2500,24 @@
       "seenAt": "2026-12-08T23:01:28.611Z",
       "title": "이준석, 조희대 탄핵 추진 민주당 겨냥 \"올챙이 적 잊은 개구리\" - 경북도민일보",
       "targetName": "이준석"
+    },
+    "718dd00a111e801f56b3ab58712039bba9e80610826636fbc4d33099a0e2f05a": {
+      "seenAt": "2026-12-08T23:21:16.374Z",
+      "title": "신장식 “혁신당, 민주진영 ‘구명정’ 넘어 ‘구축함’으로 더 커져야” - 서플 뉴스",
+      "targetName": "신장식"
+    },
+    "135bd3fb6ca2468df9dd066adb82021138156f3f408942a00d01f7a5f2e6fd52": {
+      "seenAt": "2026-12-08T23:21:17.025Z",
+      "title": "Did Trump post about 'upcoming' midterm elections in December? - Snopes.com",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "59a73cf37d1d3ae2256fe818db23010465b178fc6031c24719730a15d73fc728",
-    "title": "이준석, 조희대 탄핵 추진 민주당 겨냥 \"올챙이 적 잊은 개구리\" - 경북도민일보",
+    "postId": "135bd3fb6ca2468df9dd066adb82021138156f3f408942a00d01f7a5f2e6fd52",
+    "title": "Did Trump post about 'upcoming' midterm elections in December? - Snopes.com",
     "bot": "jongsuk_pol_bot",
-    "runId": "48182396437",
-    "sentAt": "2026-12-08T23:01:28.222Z"
+    "runId": "48185804028",
+    "sentAt": "2026-12-08T23:21:16.698Z"
   }
 }
