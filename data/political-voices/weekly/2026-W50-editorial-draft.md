@@ -3602,3 +3602,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 한준호 거짓말 논란 일파만파...급기야 이재명 대통령 과거 글까지 소환 - 위키트리
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한준호 거짓말 논란 일파만파...급기야 이재명 대통령 과거 글까지 소환
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SNnljQ09MUnkyUVhqUGJQNGd4dmNRSG9Nb0Ixa2hzeTNtOXJFUVdxTnZEMXJOelVSanBXN0pEQWkxeFhwdlJHcGE0MVYzYVRuZ0llTUt3?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당 의원총회 - 국제뉴스
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당 의원총회
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTFBEYWdvSVB3RkNNWDIzcE9oWnpCYmY3UTMtWnF6Y3RwUE1EVzR2dXIzRmhoMGk5Q3k2SU5iMmxuNzRKZk9zb3lUQVNnUWxYR25ET1BWWl83Qktocm5EQXo5NkRDOVNoUk9XejRrR2JB?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당, 사법부 집단행동 직격… “교황권 지키려는 중세 주교들 같아” - 천지일보
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당, 사법부 집단행동 직격… “교황권 지키려는 중세 주교들 같아”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE5mcDMzaUhrZThjNDZrbHRSOHMyUTJLRktUNlAzQm8wSlhuTmdIZ0JzVFJSaHo3Zk9qQ1NobnVWdkZCSUhzYUZkT1BTVHdBUG0xa0FZWG5saEs4c3Y2WjNpNTV5N2tOM2ltWkE?oc=5)
+
+---
+
