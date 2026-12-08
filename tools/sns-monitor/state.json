@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-08T06:31:23.601Z",
+  "lastCheckedAt": "2026-12-08T06:41:16.902Z",
   "seenPostIds": {
     "28644ffee22e82aebbf4e963e122573b6841ebe8c3f717ecc1ae0fb4d9705146": {
       "seenAt": "2026-12-05T23:21:15.839Z",
@@ -2500,14 +2500,24 @@
       "seenAt": "2026-12-08T06:21:15.323Z",
       "title": "Ballroom, arch, golf course: See where Trump’s DC projects stand - WBTV",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "ac338b3720122578ed9dd0c57bd65d0dc1b9caff32b3a6c04a025962875b43c0": {
+      "seenAt": "2026-12-08T06:41:18.150Z",
+      "title": "윤석열 땐 ‘종부세 축하’, 이재명 땐 ’보유세 절규‘…李대통령이 공유한 같은 기자 두 기사 - 미디어오늘",
+      "targetName": "이재명"
+    },
+    "233c99231ac63d1b8b74d4f59e07b421b1456bf93209b3db280e606cbe514afc": {
+      "seenAt": "2026-12-08T06:41:18.800Z",
+      "title": "장동혁, 與 조희대 탄핵안 보고에 “끝까지 궤변”…한동훈 “창피” - 중앙일보",
+      "targetName": "한동훈"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "4d4e1a543f8c2153a18b73d723abec5a2ac28f7a9012ea1b74df028573f88293",
-    "title": "Ballroom, arch, golf course: See where Trump’s DC projects stand - WBTV",
+    "postId": "233c99231ac63d1b8b74d4f59e07b421b1456bf93209b3db280e606cbe514afc",
+    "title": "장동혁, 與 조희대 탄핵안 보고에 “끝까지 궤변”…한동훈 “창피” - 중앙일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "48001486259",
-    "sentAt": "2026-12-08T06:21:14.827Z"
+    "runId": "48004235071",
+    "sentAt": "2026-12-08T06:41:18.449Z"
   }
 }
