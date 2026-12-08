@@ -3992,3 +3992,29 @@
 
 ---
 
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** '단식 9일째' 이기인에 이재강 "정신 차려"·송영길 '노룩패스' - 아이뉴스24
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '단식 9일째' 이기인에 이재강 "정신 차려"·송영길 '노룩패스'
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5NeXhlNUtQaDU5NUYteWZVSElGNURuZFdVZjhvSEt4Mk02V3ZLZmxJVm5XMWVKZGR3eE5FQ2lsOFgwMldxQVNwY0w1OA?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** '조국당 합당론'에 또 선 그은 김민석 … "질서 있는 연대가 당원 뜻" - 뉴데일리
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '조국당 합당론'에 또 선 그은 김민석 … "질서 있는 연대가 당원 뜻"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMie0FVX3lxTFBsb2hkNVYtdXVBTmV0TzJDeHd6YUVVY1YydU1mdWh4eVJnTEJBbllBd1lUVHByX1RBSnZTZjItVURMRFJlQ1ZUc210YWdya3JTTVltZ05WYWJobDNQVHNHc1IyZWdSaVlVRDNxN3ZMWU90dGpJZmxxVnJCd9IBgAFBVV95cUxQMjgtWTNkNFU5UWo3cEx5cHJYb20wd0I5RjMyamh5N2ZocGdsYzFOM2pTMXRFS2R2SjFHOGNfQUFzaEhHcFdFSDZST3d3OUFCdmNqeHhUdVMxOElISU9mYWoydzM3QTVVLWRWTDFHMzBaYnBiV2Z0UnRiZDZUaGtheQ?oc=5)
+
+---
+
