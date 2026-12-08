@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-08T23:21:15.161Z",
+  "lastCheckedAt": "2026-12-08T23:31:21.726Z",
   "seenPostIds": {
-    "b4520e7f52b2bb7144f06844d0bf790fd882de445f7554fe04dd6aa8d68a5b1b": {
-      "seenAt": "2026-12-06T05:01:25.997Z",
-      "title": "정청래 ‘반석’ 회견 직후…김민석 “당의 단결이 대원칙” - 시사저널",
-      "targetName": "김민석"
-    },
-    "6e228f33dc940286e0d475736b7b1dea35d28415501fb2f7332cc8a9d96b0502": {
-      "seenAt": "2026-12-06T05:11:14.093Z",
-      "title": "정청래 '당 쇄신' 요구…김민석 \"李정부 성공·당의 단결이 대원칙\" - 매일일보",
-      "targetName": "김민석"
-    },
     "b59883bbb4d293091d48408ba0ad8eeb0676d747877f73301cd12b256a2fba95": {
       "seenAt": "2026-12-06T05:11:14.722Z",
       "title": "[속보]김민석, 정청래 '반기'에 \"李정부 성공·당 단결이 대원칙\"...직접 반박 자제 - KBC광주방송",
@@ -2510,14 +2500,24 @@
       "seenAt": "2026-12-08T23:21:17.025Z",
       "title": "Did Trump post about 'upcoming' midterm elections in December? - Snopes.com",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "5762a39e8ce06797451df2688a78e1a2e42b3d6a4e2847d8a435b825f622990f": {
+      "seenAt": "2026-12-08T23:31:23.034Z",
+      "title": "이준석 \"굶고 있는 이기인을 與 탄돌이마저 외면…올챙이 시절 잊었나\" - 뉴스1",
+      "targetName": "이준석"
+    },
+    "57c8ce08e28faaeb253077606ad335d6d4c5a69511fa6bcb64b934692dff00fd": {
+      "seenAt": "2026-12-08T23:31:23.633Z",
+      "title": "Trump appears to forget midterm elections have already happened - Truth or Fake - France 24",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "135bd3fb6ca2468df9dd066adb82021138156f3f408942a00d01f7a5f2e6fd52",
-    "title": "Did Trump post about 'upcoming' midterm elections in December? - Snopes.com",
+    "postId": "57c8ce08e28faaeb253077606ad335d6d4c5a69511fa6bcb64b934692dff00fd",
+    "title": "Trump appears to forget midterm elections have already happened - Truth or Fake - France 24",
     "bot": "jongsuk_pol_bot",
-    "runId": "48185804028",
-    "sentAt": "2026-12-08T23:21:16.698Z"
+    "runId": "48187416071",
+    "sentAt": "2026-12-08T23:31:23.340Z"
   }
 }
