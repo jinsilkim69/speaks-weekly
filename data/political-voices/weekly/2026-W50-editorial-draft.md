@@ -4330,3 +4330,16 @@
 
 ---
 
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 악수 건넨 정청래, 고개 돌린 송영길…단식 9일차 이기인의 40분 [오승혁의 현장] - 더팩트
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 악수 건넨 정청래, 고개 돌린 송영길…단식 9일차 이기인의 40분
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oeWFHT0xWdW1LS0RXQm5kWmZTZXBYZ3dXeXA4cEtaMTRHSk9xVUltV3lLZGtJMkJiV3ZTSldfeTBvUkNDbVVBLXFGQzdQdloxNXfSAVJBVV95cUxPaHlhR09MVnVtS0tEV0JuZFpmU2VwWGd3V3lwOHBLWjE0R0pPcVVJbVd5S2RrSTJCYld2U0pXX3kwb1JDQ21VQS1xRkM3UHZaMTV3?oc=5)
+
+---
+
