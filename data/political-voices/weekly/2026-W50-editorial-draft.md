@@ -3147,3 +3147,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** [朝鮮칼럼] 이재명 대통령은 한준호를 아직도 믿을까? - 조선일보
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령은 한준호를 아직도 믿을까?
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMnJ6UzVXcVpJQkI0Wlp4aXpydW1ORXhCUDQ3c0huWFNZbU9jcVdlUzN0amRHRzNOYnpfeC0yWW5LRnI2ekhYSnE4U3Q4VDdtMWE1dzdDdmtaUHlVcG1NOTlKLXV2MmhMOVZHQ281TGNEeHVGM29CM2NVaUd5TU9mVW9va0hXUTVBallr?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래 “하도 찍자고 해서”…김민석과 ‘활짝’ 만찬 사진 공개에 불쾌감 - 한겨레
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 “하도 찍자고 해서”…김민석과 ‘활짝’ 만찬 사진 공개에 불쾌감
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidEFVX3lxTE9yZEptbThia1MwYlNMVWo0TXFUTW1xS0lXQ1hYMWtoV0VSU3JmX3hZWnRiVExRdlJza09YMWtFRFF0eDVKcFpBenRCUU9KelNTRnZHMUg3MHdRSkRTNDBETmQ2UVlGT0RmWlVLZDVjMDdtNC00?oc=5)
+
+---
+
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 이준석, 한준호·강유정 지명 철회 촉구…"인사 사고가 尹 몰락의 시작이었다" - 뉴스핌
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이준석, 한준호·강유정 지명 철회 촉구…"인사 사고가 尹 몰락의 시작이었다"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ESHc1NnNPRDg4UTMzcWl6V1Q2WHp6VU1ZdlpkNlQ4WlFCYzRUWkRpUVdmMEhrLXNvQjNqUTdQSGsxZGRlMkpDVzhTb1FuNWo0RWJ1c0VKTnh1MHI2?oc=5)
+
+---
+

@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-08T00:11:14.935Z",
+  "lastCheckedAt": "2026-12-08T00:21:15.587Z",
   "seenPostIds": {
-    "179cccb6929ca4ef56e5407941d130a09285ecc4841ca4240bea4c38a3031362": {
-      "seenAt": "2026-12-05T09:31:15.210Z",
-      "title": "Trump Announces New Press Secretary in Late-Night Post - The Daily Beast",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "950d5a5622c0b806444d3d3d18db2b06db9e2279fc9dfb733a8dae3a04990be3": {
-      "seenAt": "2026-12-05T09:31:15.849Z",
-      "title": "Trump Taps UN Envoy Mike Waltz as New White House Press Secretary - Haaretz",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "7c72bc65360de0b3cc9527711ddb38e484d7b1fb88be5a57b2b8d5842ae17f17": {
-      "seenAt": "2026-12-05T09:41:14.062Z",
-      "title": "이재명 ˝김민석·박선원 예측이 계엄 대응 큰 도움…국민과 함께 위기 이겨내˝:경찰연합신문 - 경찰연합신문",
-      "targetName": "김민석"
-    },
     "3cda1c3ca145afa21733d1638563a0f4a94088787625d7a01910de8a30e011bc": {
       "seenAt": "2026-12-05T09:51:14.486Z",
       "title": "같은 적, 다른 깃발…TK로 향한 장동혁·한동훈 - 아이뉴스24",
@@ -2515,14 +2500,29 @@
       "seenAt": "2026-12-08T00:11:17.078Z",
       "title": "Donald Trump’s Wild Military Threat Immediately Backfires With MAGA Base - The Daily Beast",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "b6bbf8c33cf91e1aee4f911a5c4eba19868fe96cdf13236a79a2c47f83ce4fe2": {
+      "seenAt": "2026-12-08T00:21:16.605Z",
+      "title": "[朝鮮칼럼] 이재명 대통령은 한준호를 아직도 믿을까? - 조선일보",
+      "targetName": "이재명"
+    },
+    "76d97bb1cf5e82c77ffad5b4ffe8582e8982307d080ee801b1729d9a665e482a": {
+      "seenAt": "2026-12-08T00:21:17.192Z",
+      "title": "정청래 “하도 찍자고 해서”…김민석과 ‘활짝’ 만찬 사진 공개에 불쾌감 - 한겨레",
+      "targetName": "김민석"
+    },
+    "55a1d7e49946652489bdd2e760e355e27478a2cc26181094e1c3df8bb2b307d1": {
+      "seenAt": "2026-12-08T00:21:17.794Z",
+      "title": "이준석, 한준호·강유정 지명 철회 촉구…\"인사 사고가 尹 몰락의 시작이었다\" - 뉴스핌",
+      "targetName": "이준석"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "85511e0387e5f0b7fe78b4feb3e8cb9c932158a5f9baa30114c75554aa7588ae",
-    "title": "Donald Trump’s Wild Military Threat Immediately Backfires With MAGA Base - The Daily Beast",
+    "postId": "55a1d7e49946652489bdd2e760e355e27478a2cc26181094e1c3df8bb2b307d1",
+    "title": "이준석, 한준호·강유정 지명 철회 촉구…\"인사 사고가 尹 몰락의 시작이었다\" - 뉴스핌",
     "bot": "jongsuk_pol_bot",
-    "runId": "47951385009",
-    "sentAt": "2026-12-08T00:11:16.779Z"
+    "runId": "47952908816",
+    "sentAt": "2026-12-08T00:21:17.492Z"
   }
 }
