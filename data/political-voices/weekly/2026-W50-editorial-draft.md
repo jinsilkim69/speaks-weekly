@@ -5175,3 +5175,16 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 【C1 관광보고서】 2026.12.09 이재명 대통령의 관광대국 구상, 대한민국의 자연은 안녕하십니까? - 씨원뉴스
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 【C1 관광보고서】 2026.12.09 이재명 대통령의 관광대국 구상, 대한민국의 자연은 안녕하십니까?
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKdkJ3aXNfV0ZfdU53WG5hQ2tPblo4NXZJaXhPVHZvU0ZnTUxtTkw0SzI4NkFlUmlmRHMxSWZxNWdOckQweXhUcjBoXy1PTDkybUQzdHFXS1l2THNzUnVWeWFxbzVzM1E?oc=5)
+
+---
+
