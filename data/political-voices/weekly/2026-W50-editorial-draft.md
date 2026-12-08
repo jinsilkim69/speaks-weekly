@@ -5214,3 +5214,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 장동혁 “한동훈 오면 사관학교 집회 못해” VS 한동훈 “안 갈테니 집회 방해 마라” - 주간경향
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 장동혁 “한동훈 오면 사관학교 집회 못해” VS 한동훈 “안 갈테니 집회 방해 마라”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE40Um11MmQxMm1ldG9zY0ZzZkx2cGIxcU4tTHZzRG9QQmltcFRSaUJXWnZER1oyU0Rja2lpUFBVUXhQdmtzdktKSE9ma1lvdGlVNzFsVDQ3M1NTYktISVE?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** "한동훈 옆에 세워달라"던 한준호, 의혹 확산에 대권꿈 흑역사 되나 [정국 기상대] - 데일리안
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] "한동훈 옆에 세워달라"던 한준호, 의혹 확산에 대권꿈 흑역사 되나
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xdGVaQkVKNWFROEp4cXZyOTBGekROVlZHUm5RWkFVSkVLT25rLVhld2w0SldPMjFpRWhmdllhVVpWNmVWU2dZck9rVFVWSHdTQVNV?oc=5)
+
+---
+
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 이준석, 조희대 탄핵 추진 민주당 겨냥 "올챙이 적 잊은 개구리" - 경북도민일보
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이준석, 조희대 탄핵 추진 민주당 겨냥 "올챙이 적 잊은 개구리"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE03cXBONjI3c1lBUGpKTl9uZkg0dThpVk90RGlzaG0ydGxhQ1kyYjBtUmpjNEFrTm5UUmhMT2pqNE9rM3U2Mm9VaDBuWm9zYXdCaDRROXBYQmNmQjlLQUZybHJNaHM4RTFpdnc?oc=5)
+
+---
+
