@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-08T12:01:15.277Z",
+  "lastCheckedAt": "2026-12-08T12:11:16.507Z",
   "seenPostIds": {
-    "6524ea0d9441485ab0d08be77fd32640169507ac1338923383a24cadc2278ce3": {
-      "seenAt": "2026-12-06T02:31:16.099Z",
-      "title": "정청래, '反김민석' 깃발 꽂았다…李 만찬 하루 앞두고 파격 회견 - 한국경제",
-      "targetName": "김민석"
-    },
-    "f404ffc3e9fe6057f37ba458722c06a559fce1789e9816199b8f01bd3e86fcb3": {
-      "seenAt": "2026-12-06T02:31:16.705Z",
-      "title": "정청래, 反김민석 깃발 들었다…“당대표 1인 중심 안돼” - 동아일보",
-      "targetName": "김민석"
-    },
-    "c62d28bd487af1a0c83dbaaaddb736b615aa7045fc11b931a61560d9d1707690": {
-      "seenAt": "2026-12-06T02:31:17.316Z",
-      "title": "정청래, '反김민석' 깃발 꽂았다…李 만찬 하루 앞두고 파격 회견 - 한국경제",
-      "targetName": "정청래"
-    },
     "e1e647975edef38472ab84d9702a94847718b820f0b16a22c5bc3dafe060172b": {
       "seenAt": "2026-12-06T02:41:16.009Z",
       "title": "[속보] '反김민석' 정청래 \"당대표 1인 중심 안 돼...'반분신' 먹구름 해소해야\" - KBC광주방송",
@@ -2515,31 +2500,24 @@
       "seenAt": "2026-12-08T12:01:18.158Z",
       "title": "Panicked Trump Issues ‘Last Chance’ Demand in Morning Meltdown - The Daily Beast",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "e95f15826194eed55dc20e123e51f601af1e91b3de47d36eec31e4750b2a53f3": {
+      "seenAt": "2026-12-08T12:11:17.921Z",
+      "title": "Trump warns shutdown would force troop withdrawals, cuts to foreign aid - The Hill",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "3861e87806dc819aa2e13a2b3ee85ab994745ac737a6a3f52c83f9c0628ac92f": {
+      "seenAt": "2026-12-08T12:11:18.821Z",
+      "title": "장동혁 국힘, 육해공사 총동창회에 “한동훈 부르면 국회 집회 NO”…대여투쟁 먹칠 - www.dt.co.kr",
+      "targetName": "한동훈"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "e95f15826194eed55dc20e123e51f601af1e91b3de47d36eec31e4750b2a53f3",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Trump warns shutdown would force troop withdrawals, cuts to foreign aid - The Hill",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOMGVOSlRROW5JeGo5cjZVY3BjQ1dfUndhN05PYVZqZV83WDZNMnRnN3d3OVJXQXF4djRDeHNTaEpaT2h0amlrTUJxTy1kQWVYOTJrMnBaWEl2ZVcxTzlIaEJIdFZZRmtvbl83c1JGc296OW1mZE4zN01XaC1BT0dhM1ZoUkd2dUQ5Z3NjLVRBVTE1QdIBlwFBVV95cUxOQ1VkNk1FWmpwck1OU09VS1lSaHkyTXp0V0RkeXUyYTdackszMTFDRmtscUZQbEo1bUZSc0NKNjU0VVNoWDJFa1hlejhCVHdmWm9nZ2FxVlBIamd3MFctbFV2QkNldWhEUlF0R3RHWDJoZm5HcXo5X1BmM3pnVjFIZ1RrQ0tiR1ZCbE9xUWtYYjY5bkprNGxn?oc=5\" target=\"_blank\">Trump warns shutdown would force troop withdrawals, cuts to foreign aid</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Hill</font>",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMGVOSlRROW5JeGo5cjZVY3BjQ1dfUndhN05PYVZqZV83WDZNMnRnN3d3OVJXQXF4djRDeHNTaEpaT2h0amlrTUJxTy1kQWVYOTJrMnBaWEl2ZVcxTzlIaEJIdFZZRmtvbl83c1JGc296OW1mZE4zN01XaC1BT0dhM1ZoUkd2dUQ5Z3NjLVRBVTE1QdIBlwFBVV95cUxOQ1VkNk1FWmpwck1OU09VS1lSaHkyTXp0V0RkeXUyYTdackszMTFDRmtscUZQbEo1bUZSc0NKNjU0VVNoWDJFa1hlejhCVHdmWm9nZ2FxVlBIamd3MFctbFV2QkNldWhEUlF0R3RHWDJoZm5HcXo5X1BmM3pnVjFIZ1RrQ0tiR1ZCbE9xUWtYYjY5bkprNGxn?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 19:23:00 GMT",
-        "source": "The Hill",
-        "ageHours": 16.6
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "29a7db862320eec602facff375daf5871b36d15982176c7c22dfd6ca54dbe8d2",
-    "title": "Panicked Trump Issues ‘Last Chance’ Demand in Morning Meltdown - The Daily Beast",
+    "postId": "3861e87806dc819aa2e13a2b3ee85ab994745ac737a6a3f52c83f9c0628ac92f",
+    "title": "장동혁 국힘, 육해공사 총동창회에 “한동훈 부르면 국회 집회 NO”…대여투쟁 먹칠 - www.dt.co.kr",
     "bot": "jongsuk_pol_bot",
-    "runId": "48055333772",
-    "sentAt": "2026-12-08T12:01:17.813Z"
+    "runId": "48057015314",
+    "sentAt": "2026-12-08T12:11:18.338Z"
   }
 }

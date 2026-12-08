@@ -4655,3 +4655,29 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump warns shutdown would force troop withdrawals, cuts to foreign aid - The Hill
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump warns shutdown would force troop withdrawals, cuts to foreign aid
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMikgFBVV95cUxOMGVOSlRROW5JeGo5cjZVY3BjQ1dfUndhN05PYVZqZV83WDZNMnRnN3d3OVJXQXF4djRDeHNTaEpaT2h0amlrTUJxTy1kQWVYOTJrMnBaWEl2ZVcxTzlIaEJIdFZZRmtvbl83c1JGc296OW1mZE4zN01XaC1BT0dhM1ZoUkd2dUQ5Z3NjLVRBVTE1QdIBlwFBVV95cUxOQ1VkNk1FWmpwck1OU09VS1lSaHkyTXp0V0RkeXUyYTdackszMTFDRmtscUZQbEo1bUZSc0NKNjU0VVNoWDJFa1hlejhCVHdmWm9nZ2FxVlBIamd3MFctbFV2QkNldWhEUlF0R3RHWDJoZm5HcXo5X1BmM3pnVjFIZ1RrQ0tiR1ZCbE9xUWtYYjY5bkprNGxn?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 장동혁 국힘, 육해공사 총동창회에 “한동훈 부르면 국회 집회 NO”…대여투쟁 먹칠 - www.dt.co.kr
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 장동혁 국힘, 육해공사 총동창회에 “한동훈 부르면 국회 집회 NO”…대여투쟁 먹칠
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiTkFVX3lxTE4wVWVvOXpfMmlxSUV0ek1YSzRuREVxNW8tT1A0MWFKS1RWRFdGQzVCX2JYNUlLM1dMdFFOODU5cWcxN3M3emE5R2ViNnhsZw?oc=5)
+
+---
+
