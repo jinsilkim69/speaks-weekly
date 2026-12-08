@@ -5123,3 +5123,16 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** ‘버릇없는 한동훈’ 노렸다?…김건희 문자 공개뒤 뜻밖 역풍 - 중앙일보
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] ‘버릇없는 한동훈’ 노렸다?…김건희 문자 공개뒤 뜻밖 역풍
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6SXd2VVhjY2hHOElBYlZZQ19Hczc1NGNwQUtnSFEtcjBINjBaWS13ZHhLX3NjNEFVc0RYOUwyQnd4NmhPM29CU1JmNDFPOEN5OE1GV3dn?oc=5)
+
+---
+
