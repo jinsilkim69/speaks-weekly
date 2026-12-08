@@ -4161,3 +4161,29 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump warns of troop removal from around world if government shuts down - KVUE
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump warns of troop removal from around world if government shuts down
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdU1od1p4YTFYblF2VnE0Y1NqcWdwY2ZTTENQMFBPRTY2RmF2b1hDdklUOUt0RVNtakVzWThMcWlvbFpRR1ZJQmdNTmFiTXgzSnZGelNwbmxjLXZ3V0h1eGlxTW9rT21DdW1ySmpiWFRHak0wakR0dUF2dGE3NzM3aUJtdklLY0E4RXBHLUk0eXI2NENRUHNHY0NnR2QzNG9OcmQtc2hnX0tEeGxmaFhUYy1td2xyMXBGbERPOGQ5Z2VMaDBqREo2SUZDMzlHc05xMktyaUJzTkw?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 한준호의 '리플리 증후군'? "민주당, 옹호하면 제2의 조국사태"ㅣ허민의 정치카페 [문화일보] #shorts - 문화일보
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한준호의 '리플리 증후군'? "민주당, 옹호하면 제2의 조국사태"ㅣ허민의 정치카페  #shorts
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xS0Z0UWRQV0p1b1dzUzgxakJfTU5iYkJmSTNtT3RZaC1ocFVEdGlJYjVWRXk1aHhEVjBCMFIwWGF0azFLZDRBYy14SWtfM2hIRy1Kb2VB?oc=5)
+
+---
+
