@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-08T12:41:18.469Z",
+  "lastCheckedAt": "2026-12-08T12:51:17.647Z",
   "seenPostIds": {
-    "82a0e3c0799ab5bbfd5a8566fb09eb50a901a276359519f010396efe52350be3": {
-      "seenAt": "2026-12-06T02:41:17.420Z",
-      "title": "[속보] 깃발 든 정청래 “민주, 국민과 멀어지고 당원 뜻 외면” - 주간경향",
-      "targetName": "정청래"
-    },
-    "4f51a9012d690ea84ab6cf954edb4eca42c44db2cb7a6e3d3b2c6bb3522927b0": {
-      "seenAt": "2026-12-06T02:51:16.520Z",
-      "title": "[속보] 정청래, 反김민석 깃발…“당대표 1인 중심 정당 안돼” - 중앙일보",
-      "targetName": "김민석"
-    },
     "172898033018852b5013955352cccea116114536df705b80b8e87155d8128ed7": {
       "seenAt": "2026-12-06T02:51:17.308Z",
       "title": "[속보] 정청래 “위헌·범법정당 만든 게 누군가…’반분신’ 먹구름 해소해야“ - 연합뉴스TV",
@@ -2510,14 +2500,19 @@
       "seenAt": "2026-12-08T12:41:20.683Z",
       "title": "Panicked President Trump Issues ‘Last Chance’ Demand in Morning Truth Social Meltdown - NewsBreak: Local News & Alerts",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "a985b4665d6bf1a9885cb1be2459f4e172c060b97fb439377137520f7444ef60": {
+      "seenAt": "2026-12-08T12:51:19.105Z",
+      "title": "\"어디서 이런 사람들만 나오는지\"...이준석 의원, 한준호 행안장관 후보자 '잇단 허언'에 일침 - 사이렌스",
+      "targetName": "이준석"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "e29a57a9c4af27677bd3a83962cfe74de7a87065789379375c77f4985ecbd5ac",
-    "title": "Panicked President Trump Issues ‘Last Chance’ Demand in Morning Truth Social Meltdown - NewsBreak: Local News & Alerts",
+    "postId": "a985b4665d6bf1a9885cb1be2459f4e172c060b97fb439377137520f7444ef60",
+    "title": "\"어디서 이런 사람들만 나오는지\"...이준석 의원, 한준호 행안장관 후보자 '잇단 허언'에 일침 - 사이렌스",
     "bot": "jongsuk_pol_bot",
-    "runId": "48062150993",
-    "sentAt": "2026-12-08T12:41:20.343Z"
+    "runId": "48063871877",
+    "sentAt": "2026-12-08T12:51:18.381Z"
   }
 }
