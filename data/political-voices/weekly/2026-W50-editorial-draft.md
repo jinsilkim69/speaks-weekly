@@ -4746,3 +4746,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈, 與 조희대 탄핵안에 맞불 방송…"기각되면 다 사퇴해야" - 월요신문
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈, 與 조희대 탄핵안에 맞불 방송…"기각되면 다 사퇴해야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE0wM0pTcjktV29KQWVOWHpNMzFPSmFZQmlWSWs2WWdRdEpGLW9EaV9zbjBydzdhV3ctZEdPbEo2R01uaTBRQWI0UGl1c3RuTFBZVDhxWmF2X2JGRXk1ZmxZY05KdnJTSjUycnc?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 제주 일가족 사망에 조국혁신당 "금융·복지 안전망은 어디에" - www.gukjenews.com
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 제주 일가족 사망에 조국혁신당 "금융·복지 안전망은 어디에"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE1JZGh5amdZWl9kcmxkZ20wMzgzd1dROVpkNzU2SF8wanRDSDJ5STZtamNuTHJZblU5VHdXZjhqeXNXYU95czROLVU1ZXV6dDZOc0I2cndXTDhZUk9QWVBWMFJ3ODUxVy1nTm5RUXBn?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump threatens to pull troops, Ukraine aid if Congress doesn’t avoid government shutdown - NBC News
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump threatens to pull troops, Ukraine aid if Congress doesn’t avoid government shutdown
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiowFBVV95cUxPc0FNdEtWQkNJcWJjbEs4OWNTRHU0UmsxMHV4QktCMmNrSDJDN2N2N3k0ZzE2UDl1NVV0ZnVTemhKMzItNll6T2hsUE5Eb3h5ZkZ2Y2xDdFBjd1lCZk1MS0t2eWtQUzZhd21KR0dkeTBrWncxREdkMjBSRTNoeHk2cFlGYk5RY2hGd2JveUd4ZUt4MHphYThmc0IwM3AycFZBWl9r?oc=5)
+
+---
+

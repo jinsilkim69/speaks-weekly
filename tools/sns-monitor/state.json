@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-08T13:11:22.770Z",
+  "lastCheckedAt": "2026-12-08T13:21:15.379Z",
   "seenPostIds": {
-    "31c787555671230145c4256de2b1bba63423e6b78529384308581b5104564d50": {
-      "seenAt": "2026-12-06T02:51:18.028Z",
-      "title": "조국 “‘내란격퇴연합’ 내부 균열…새로운 연합 만들어야” - 한겨레",
-      "targetName": "조국"
-    },
-    "705c91f1702ab42c14ce658d00ffdb2ae63b6916801f34d68433fa49d0fac64f": {
-      "seenAt": "2026-12-06T03:01:16.601Z",
-      "title": "이재명 대통령 \"기업 저평가 요인 신속 제거\"…코리아 프리미엄 추진 - 국제뉴스",
-      "targetName": "이재명"
-    },
     "929904e184951d4092eb3642f15bd7fc54ea5617195409a9ec8cc693809e53f5": {
       "seenAt": "2026-12-06T03:01:17.285Z",
       "title": "정청래 \"무기력 빠진 민주당 개혁 깃발 들겠다\"…김민석 체제 비판 - 연합뉴스TV",
@@ -2510,14 +2500,29 @@
       "seenAt": "2026-12-08T13:11:25.060Z",
       "title": "Panicked President Trump Issues ‘Last Chance’ Demand in Morning Truth Social Meltdown - Yahoo News New Zealand",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "e657b05f654a49cf2a557b3d32badebd91a2a4efe53d21bad462ad085bdc9baf": {
+      "seenAt": "2026-12-08T13:21:16.475Z",
+      "title": "한동훈, 與 조희대 탄핵안에 맞불 방송…\"기각되면 다 사퇴해야\" - 월요신문",
+      "targetName": "한동훈"
+    },
+    "628e65d3190b1f54bc77e4e973cad4e24b0e5dc2416a7211265aca85ef56da07": {
+      "seenAt": "2026-12-08T13:21:17.196Z",
+      "title": "제주 일가족 사망에 조국혁신당 \"금융·복지 안전망은 어디에\" - www.gukjenews.com",
+      "targetName": "조국"
+    },
+    "d6b12c517f88b995b65f55e3dfb879fc5d6ab04d458b9b72884ce0b92a632662": {
+      "seenAt": "2026-12-08T13:21:17.897Z",
+      "title": "Trump threatens to pull troops, Ukraine aid if Congress doesn’t avoid government shutdown - NBC News",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "6bb818f282829cc6256b5d061cbf6dbfbc4c139188831b3f8b9ac6a0649f6418",
-    "title": "Panicked President Trump Issues ‘Last Chance’ Demand in Morning Truth Social Meltdown - Yahoo News New Zealand",
+    "postId": "d6b12c517f88b995b65f55e3dfb879fc5d6ab04d458b9b72884ce0b92a632662",
+    "title": "Trump threatens to pull troops, Ukraine aid if Congress doesn’t avoid government shutdown - NBC News",
     "bot": "jongsuk_pol_bot",
-    "runId": "48067371551",
-    "sentAt": "2026-12-08T13:11:24.744Z"
+    "runId": "48069172171",
+    "sentAt": "2026-12-08T13:21:17.560Z"
   }
 }
