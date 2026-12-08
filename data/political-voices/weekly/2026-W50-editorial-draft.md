@@ -4447,3 +4447,16 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 대통령 만찬 후... '신천지' 사과한 김민석, '사진 공개' 반발한 정청래 - OhmyNews
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 대통령 만찬 후... '신천지' 사과한 김민석, '사진 공개' 반발한 정청래
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTE5UanltcU1Gdzh2TndIYjlMT2JwQ1BiU1Y0a09lODJaLXdodWNQVzNFaFpaZDd6TTdmakNsMFRzMlhpX0F2ZmktM3VPRF9QSnpxVjV6UjRqQ0o5eGNTVy1VanNJNy1tRkZCM0ZzRWliajJIb3JZN2k00gF0QVVfeXFMTlE2b3JzYUxQTEFrR1NEZ0laUHRSSjlrMFdrRUdIX1R3TVU4dVZtNXhINV80SndlTXJLVThDdm04NGU3ZXdPZTlBZnNyNTQ5ekx2OTlsWG5TWm5mMUZtTWhtV3NwSTIwQmZXdl9SOWFKNW1qeUE?oc=5)
+
+---
+
