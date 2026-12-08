@@ -3810,3 +3810,29 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김승원, 李대통령 김민석·정청래 중재에 "사진 한장이 뭐 그리 대수…이제 하나 돼야" - 매일신문
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김승원, 李대통령 김민석·정청래 중재에 "사진 한장이 뭐 그리 대수…이제 하나 돼야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9IZ0gxbl9vMWpVS2JUcGJpaGN0UmhNN0tYMGkxQ29SZHRiMUs4eXl1QXBJVGRCZVdTNDZKUnppY3pwcUVuNzA5ellLUF9DYnpmY0syQW1HUklqSWYwZjNCSUNn?oc=5)
+
+---
+
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** [속보] 홍준표, 한준호에 “가짜 인생 디카프리오”…이준석 “어디서 이런 사람들만 나오는지” - 경기일보
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 홍준표, 한준호에 “가짜 인생 디카프리오”…이준석 “어디서 이런 사람들만 나오는지”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE85WDM0b1FzV0c4cmxHZTNDNHo1R29SQmwyODVGVy1mSUNBamZFb3AyLVBlTFBaclRoZUE1SGZoRFlJaEpNM2xKN052Zm1kSWxCbHhfLUJzUmI0aDA?oc=5)
+
+---
+

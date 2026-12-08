@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-08T03:41:14.562Z",
+  "lastCheckedAt": "2026-12-08T03:51:15.510Z",
   "seenPostIds": {
-    "533b697cee35ba0b33f956b63bdd02d4fa1adbb0702da0b9d4ea67a47d4ff7d3": {
-      "seenAt": "2026-12-05T19:11:16.328Z",
-      "title": "Zacharia congratulates Waltz on press secretary role: ‘Trump chose the right man’ - The Hill",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "5206bafd53016dbd27c5f653191c479af433742cab538e30d5bc2c3ba16347ec": {
-      "seenAt": "2026-12-05T19:41:14.632Z",
-      "title": "의원 152명 화합 성명에도 빠진 김민석·정청래… 7일 이 대통령과 만찬 - JIBS제주방송",
-      "targetName": "정청래"
-    },
     "195a1bf2096df7bf0a487954e1fc1c78738f407b8dc8d33dfae54ba45db536b8": {
       "seenAt": "2026-12-05T20:01:21.502Z",
       "title": "[긴급토론] 송영길. 양부남 국회의원, '조희대 탄핵 때가 됐다!' - 썬뉴스",
@@ -2510,14 +2500,24 @@
       "seenAt": "2026-12-08T03:41:16.143Z",
       "title": "李 6시간 중재에도 앙금 여전 … 민주당, 김민석·정청래 갈등 봉합에 속앓이 - 뉴데일리",
       "targetName": "정청래"
+    },
+    "f07cb9b7e7c452b5d190ad4c293b9de7cde59d47505e4e34f1de377d36e5d22b": {
+      "seenAt": "2026-12-08T03:51:16.708Z",
+      "title": "김승원, 李대통령 김민석·정청래 중재에 \"사진 한장이 뭐 그리 대수…이제 하나 돼야\" - 매일신문",
+      "targetName": "김민석"
+    },
+    "8d7868b01b18b9a31d68b7f582134ac9225993b02f4089193222589a358f921b": {
+      "seenAt": "2026-12-08T03:51:17.373Z",
+      "title": "[속보] 홍준표, 한준호에 “가짜 인생 디카프리오”…이준석 “어디서 이런 사람들만 나오는지” - 경기일보",
+      "targetName": "이준석"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "50b54f25f2aac3898bfa05c32f26884d0b611539c8989aa1b5aa4d9fd6020d51",
-    "title": "李 6시간 중재에도 앙금 여전 … 민주당, 김민석·정청래 갈등 봉합에 속앓이 - 뉴데일리",
+    "postId": "8d7868b01b18b9a31d68b7f582134ac9225993b02f4089193222589a358f921b",
+    "title": "[속보] 홍준표, 한준호에 “가짜 인생 디카프리오”…이준석 “어디서 이런 사람들만 나오는지” - 경기일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "47980717881",
-    "sentAt": "2026-12-08T03:41:15.844Z"
+    "runId": "47981999701",
+    "sentAt": "2026-12-08T03:51:17.035Z"
   }
 }
