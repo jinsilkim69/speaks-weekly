@@ -4577,3 +4577,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈, 與 탄핵 국민 보고에 생중계로 반박 - 국제뉴스
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈, 與 탄핵 국민 보고에 생중계로 반박
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE1DVmczQ2FsazV6cmQ0aWctWDVHRzU5OWZNcG81WVdqODA2c3k5Ymt3YmFVZ2FOaktEUVU5YVNqXzNORjJtUG53NEJlOFJjRXVwQjdMdmpsQXN1LXJXcTBqbUQ1U3dpQWEyVW14aC13?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down - CNBC
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMigAFBVV95cUxOYnhreUlKQU1Nak5MUVlBRGJLYlEzM085aXpTXzVfVmFibHpLRnJNa1c5bEVnUXYxZ2JuQldIWVRoelhIV2VYeVQtUi1KVGx4cTFCd1ZwRUt5QnRoaWItOUI4SlVFM215M2hyM1BQTkFiUnV6c0psenRhU3BPVlFQddIBhgFBVV95cUxNQnZycHE1SGJta295ZmRmTzYtcXp2WWZCaHZoMDU0d00ydnZKc0dlTWVFbTREYk5DMFE1cDAwVWFINEJjS0N6ZXVIVEc1TDlaWm1qZDlmS0Vac1BaOWtuRlZUR1Y3Q3JveUJXRno1UlRkYTNBRk9xemo1MkVRWHJEUzNLaUQ3QQ?oc=5)
+
+---
+
