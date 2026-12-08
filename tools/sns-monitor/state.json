@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-08T14:21:16.699Z",
+  "lastCheckedAt": "2026-12-08T14:31:18.108Z",
   "seenPostIds": {
     "d7bee2cf2ff0a3015ee854f20aba115d89c2e1db8fb9804d7e66d2c2e0e6e827": {
       "seenAt": "2026-12-06T03:41:16.936Z",
@@ -2500,14 +2500,24 @@
       "seenAt": "2026-12-08T14:11:17.926Z",
       "title": "조국혁신당 “민주당, 조희대 탄핵 5당 연대 패싱…신뢰 저버려” - 쿠키뉴스",
       "targetName": "조국"
+    },
+    "ad2ffc2408fb70e8c556ea81b298be7473d27a05aa32a2d8bec177eed035e601": {
+      "seenAt": "2026-12-08T14:31:19.598Z",
+      "title": "US government shutdown: Trump threatens to withdraw troops, foreign aid, as budget limit hits - Fortune",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "5850897995bfdc1db141f29013f2008311a74e234113b8c9f790aee2c016434c": {
+      "seenAt": "2026-12-08T14:31:20.301Z",
+      "title": "Trump defends privately funded White House ballroom as a 'gift to America' - WKEF",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "2e22ed950c7cfa94e792e4efda504383fbad17e987b60e490774dc11ba426f15",
-    "title": "조국혁신당 “민주당, 조희대 탄핵 5당 연대 패싱…신뢰 저버려” - 쿠키뉴스",
+    "postId": "5850897995bfdc1db141f29013f2008311a74e234113b8c9f790aee2c016434c",
+    "title": "Trump defends privately funded White House ballroom as a 'gift to America' - WKEF",
     "bot": "jongsuk_pol_bot",
-    "runId": "48078397134",
-    "sentAt": "2026-12-08T14:11:17.485Z"
+    "runId": "48082322134",
+    "sentAt": "2026-12-08T14:31:19.957Z"
   }
 }

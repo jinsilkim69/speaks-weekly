@@ -4876,3 +4876,29 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** US government shutdown: Trump threatens to withdraw troops, foreign aid, as budget limit hits - Fortune
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] US government shutdown: Trump threatens to withdraw troops, foreign aid, as budget limit hits
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUxwVzZkS2JIVmVtVFJFSDR1QndYTEZ2eEpVam5NUklqNUhYWms0OEJxMXRuREM5YmhBRHNtTTZWRnR1ODVtUnpsY1dnMVR2c2VHRzBRTTdOa1B6S0h2LWxkZE5qZHdneTRFbGVmNmxjdnk1YURaNE5Oekp3T2JVQlVXRWE5R0UzSEMtcEpRN0NONE55U0w4SU5aVQ?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump defends privately funded White House ballroom as a 'gift to America' - WKEF
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump defends privately funded White House ballroom as a 'gift to America'
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMi1gFBVV95cUxORUFkX3Vkc21mcS05WXljLVAwZGYxel91VXQtaWoxRi1qcVJOT25EVk0yYks4eWplWGJFYXRKLUhtX1J6OVoyYUxpeERqWVBDb05iQzQ3SmRQT1dSaEhuZnFEWTNyRmR6czJ6RTlMb0ZYMy1hb2NacmFzb2g1LUozZGlrZ1JJZ19CeWU4UkZpQmtOZW5BY2k3T2dzc2NRU0dNcVM3dnVGamktN09mbHBFRGdEQW1ueGx4NGdPQjdqSW8zZktJOE1oa2x0UzdSajFkQUlCSGZB?oc=5)
+
+---
+
