@@ -4720,3 +4720,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** [김종석의 샷]與 ‘의총 생중계’…한동훈 ‘라방’ 켜고 반박 - 채널A
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 與 ‘의총 생중계’…한동훈 ‘라방’ 켜고 반박
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kWFZaQ2FyZjFLT05UZHNYdWxaRzMydC1nVFJBZTJyeHh1TlpIV0ZRLUpJSXdrTW5paHdOdmh2RmM2ZUJ0REkxQk1ySkN3aGk2a0x1X3FrNUNPYWx0U1HSAWNBVV95cUxOa1M0aGZoUXBmeVBtTmlqNDJLaUNmaWRQU2gya01LS2U0a1oyNEZTb3Z1VDFVbUpQTmgzNWJJTW45VTl4VFM0VV9YOVRhN0xRR0U2elJFMnhxSFc0MGVVVDlLNkk?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Panicked President Trump Issues ‘Last Chance’ Demand in Morning Truth Social Meltdown - Yahoo News New Zealand
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Panicked President Trump Issues ‘Last Chance’ Demand in Morning Truth Social Meltdown
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMigwFBVV95cUxPbXB4dmVBdzFVMGtrQUNSMk45NEtnTTBNb0ZNN28tZUtWU3JaWFhRd3NwVW9sa1ktTm85M3RmS2JDY3dFVDBlMllvQ0oyZWt3M09sMkxpNlI3T2lnRS1qdzhLV21ZejBLYTJ2Q1pwV0hza2JnRWdNLWhKVW1RejFhcDRrMA?oc=5)
+
+---
+
