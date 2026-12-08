@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-08T08:51:14.226Z",
+  "lastCheckedAt": "2026-12-08T09:01:15.434Z",
   "seenPostIds": {
     "bf84425c14d716d718eb12f6ccf38f25248f9866bc02f077b267c67e37b49c47": {
       "seenAt": "2026-12-06T01:21:17.881Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-08T08:41:16.943Z",
       "title": "Trump threatens Ukraine aid cuts, Europe troop withdrawal if US government shuts down - DW.com",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "74ed69516346e3438aeec9d89801eb4422ec3131bcd04ac10dbf0a3062903839": {
+      "seenAt": "2026-12-08T09:01:16.633Z",
+      "title": "與 '曺탄핵 의총' 생중계...장동혁 \"끝까지 궤변\", 한동훈 \"아무 이유 없다\" - 조세일보",
+      "targetName": "한동훈"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "8ff53457aa3da9dc73799fe97ac9ed655985fe770b2a4e6d933368838e6415ea",
-    "title": "Trump threatens Ukraine aid cuts, Europe troop withdrawal if US government shuts down - DW.com",
+    "postId": "74ed69516346e3438aeec9d89801eb4422ec3131bcd04ac10dbf0a3062903839",
+    "title": "與 '曺탄핵 의총' 생중계...장동혁 \"끝까지 궤변\", 한동훈 \"아무 이유 없다\" - 조세일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "48021913063",
-    "sentAt": "2026-12-08T08:41:16.618Z"
+    "runId": "48025083256",
+    "sentAt": "2026-12-08T09:01:16.047Z"
   }
 }
