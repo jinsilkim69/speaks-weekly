@@ -3303,3 +3303,42 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 차기 대권 진보 주자, 조국 9%, 강훈식5.3%, 김부겸4.8%, 정청래 4.6%, 김민석 4.2%, 송영길2.9%, 추미애2.3% 순 - 정경시사 FOCUS
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 차기 대권 진보 주자, 조국 9%, 강훈식5.3%, 김부겸4.8%, 정청래 4.6%, 김민석 4.2%, 송영길2.9%, 추미애2.3% 순
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZMmdIZUd3b3hmV25aRzZFQk14enoySXg0YmJYUVZxOXFvMmV0Sy0wZ0NrN3dRN1RUSDQxa3JqRWFGcUJPbUVJMjFEaEIyWWFyV0JzUzd2ZTJlUWJYNV83TGVUYUk4d0F6?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** '조국혁신당 합당'에 선 그은 김민석 "질서있는 연대가 당원들 뜻" - 데일리안
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '조국혁신당 합당'에 선 그은 김민석 "질서있는 연대가 당원들 뜻"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMimAJBVV95cUxPdmFzV3U1WC1DRF9LQ0tZdF9rbnJtT0JJTGtSLXdobjVNTmdhYlhPZkptOEdBdHdkdGctbVNZZlJRY2VHLUYxUndPYUFwOTNxclRsdUVLYW5HdW55V2owNDFDM1k5QTBRRXNHaUVPR2JKQVQtMEUyb3B2WWJNQ1BOZi1PNmVnbUpEdlRyVm1ydlNlald0SDFXRGc3YzEwSktZVnJfMllRcTNkSF9sSHVYVURXc25PYUUyUzlPQ2h2OGJyb0RabmhfYmxFSGFnV1RzdjJjdzRIdlFWY2s5NkdaSEtNdFg2WmNETTcwODR0VGRkbkl0Q0hVR0VJbHVVQUlqNWwwbUNSMDNBUV82ajR0Z05VN21IdUUt?oc=5)
+
+---
+
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 부메랑 돼 돌아온 ‘양치기 소년’ 저격글…이준석 "한준호, 진실된 이력 몇 개나 되나" - JTBC
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 부메랑 돼 돌아온 ‘양치기 소년’ 저격글…이준석 "한준호, 진실된 이력 몇 개나 되나"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVEFVX3lxTE0xRkE0S3VTV0tQTUpwbUJtTkUtdmdiU3g1VllCVFREVjRQOE51ZWdjYS12NG00NHlXR1J6cDJKNU93MGI2Z2RaWDBEVDZYdVRob2F4Ug?oc=5)
+
+---
+
