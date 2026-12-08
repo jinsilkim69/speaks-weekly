@@ -4122,3 +4122,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** [법위에쩐] 이재명 대통령까지 나선 '주가 누르기 방지법'의 막판 반전 - 저스트 이코노믹스
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령까지 나선 '주가 누르기 방지법'의 막판 반전
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jV1cyclFGQlhLNVQycGNjRnRncFVRRmJJc2k3MG9rODUycThDdXpuLV9oX0V1b2NzVU55eGZrY0FUU25OV1E1N2FqMUZHYXF5NzdOcXFyOTBrMnRRUURR?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** '단식 9일째' 이기인에 이재강 "정신 차려"·송영길 '노룩패스' - 아이뉴스24
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '단식 9일째' 이기인에 이재강 "정신 차려"·송영길 '노룩패스'
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5kUmpuRl9oenZfUXZNakV3LWl6SmJQcUtsN1VlT3ZlVFBNYU1JeU5oZFVpbTByTlhVUGJWUWdycXgzN0dESF9v?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당, 73년 만의 '지방 노동감독관' 출범 환영…소규모 사업장 감독 이양 평가 - 한국사회복지저널
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당, 73년 만의 '지방 노동감독관' 출범 환영…소규모 사업장 감독 이양 평가
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTFBCdC1ua0pVT2ZjUDZzWkJPbUxITkdCZkM4enhxU3NFY1FwY3p3YXo3dmF6UkNSWmNVYTYxMnJyUG1vd2ZMX2tNRXhaUmtaczRqNWdiWnhmV3BWSHRPZXkxZVRnT2hMOUhSODlF?oc=5)
+
+---
+

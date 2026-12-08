@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-08T07:11:15.360Z",
+  "lastCheckedAt": "2026-12-08T07:21:17.463Z",
   "seenPostIds": {
-    "6db56ec0520cec054bc848fa662c2b8ae59fa7090dfa885e49677de949c941ac": {
-      "seenAt": "2026-12-05T23:41:14.684Z",
-      "title": "이재명 ˝김민석·박선원 분석이 계엄 대응 큰 도움˝…˝'하느님이 보우하사' 기도문처럼 되뇌어˝:경찰연합신문 - 경찰연합신문",
-      "targetName": "김민석"
-    },
-    "ad232f2d8becb4f4ec8158a975111df2448174ae21e137fbb879c0595c2ee154": {
-      "seenAt": "2026-12-05T23:41:15.336Z",
-      "title": "정청래 오늘 10시30분 회견…깃발에 '김민석 책임론' 새길까 - OBC 뉴스",
-      "targetName": "정청래"
-    },
     "326d3492085f3d0bc11492d97fe8571ac901df30f34f19ec0f4550d4c2e1d258": {
       "seenAt": "2026-12-06T00:01:18.101Z",
       "title": "풍향계｜김민석 옆자리 사양한 정청래, 깃발은 챙겼다 - OBC 뉴스",
@@ -2510,14 +2500,46 @@
       "seenAt": "2026-12-08T07:11:17.107Z",
       "title": "Trump threatens Ukraine funding cuts if US government shuts down - Le Monde.fr",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "b2bd68e4cd142abd8794c91ccb9f152df4f36c914403f7c1c56d257207597fde": {
+      "seenAt": "2026-12-08T07:21:18.897Z",
+      "title": "[법위에쩐] 이재명 대통령까지 나선 '주가 누르기 방지법'의 막판 반전 - 저스트 이코노믹스",
+      "targetName": "이재명"
+    },
+    "88ed952d83a1a750729e847c2ce5dc3bc95311f0bf721cb49ecfec1f24fac3e1": {
+      "seenAt": "2026-12-08T07:21:19.656Z",
+      "title": "'단식 9일째' 이기인에 이재강 \"정신 차려\"·송영길 '노룩패스' - 아이뉴스24",
+      "targetName": "송영길"
+    },
+    "76f18a154c7a4d96f234a0773de947ce7a35ed11584ca935d15de2301c5a7501": {
+      "seenAt": "2026-12-08T07:21:20.420Z",
+      "title": "조국혁신당, 73년 만의 '지방 노동감독관' 출범 환영…소규모 사업장 감독 이양 평가 - 한국사회복지저널",
+      "targetName": "조국"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "93a974bd70c2ce05d2be54b053901bc75367b362e44809f1e9961099c47387a9",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump warns of troop removal from around world if government shuts down - KVUE",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdU1od1p4YTFYblF2VnE0Y1NqcWdwY2ZTTENQMFBPRTY2RmF2b1hDdklUOUt0RVNtakVzWThMcWlvbFpRR1ZJQmdNTmFiTXgzSnZGelNwbmxjLXZ3V0h1eGlxTW9rT21DdW1ySmpiWFRHak0wakR0dUF2dGE3NzM3aUJtdklLY0E4RXBHLUk0eXI2NENRUHNHY0NnR2QzNG9OcmQtc2hnX0tEeGxmaFhUYy1td2xyMXBGbERPOGQ5Z2VMaDBqREo2SUZDMzlHc05xMktyaUJzTkw?oc=5\" target=\"_blank\">Trump warns of troop removal from around world if government shuts down</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KVUE</font>",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdU1od1p4YTFYblF2VnE0Y1NqcWdwY2ZTTENQMFBPRTY2RmF2b1hDdklUOUt0RVNtakVzWThMcWlvbFpRR1ZJQmdNTmFiTXgzSnZGelNwbmxjLXZ3V0h1eGlxTW9rT21DdW1ySmpiWFRHak0wakR0dUF2dGE3NzM3aUJtdklLY0E4RXBHLUk0eXI2NENRUHNHY0NnR2QzNG9OcmQtc2hnX0tEeGxmaFhUYy1td2xyMXBGbERPOGQ5Z2VMaDBqREo2SUZDMzlHc05xMktyaUJzTkw?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 23:51:31 GMT",
+        "source": "KVUE",
+        "ageHours": 7.5
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "e669cc72dc4b30dd62625fdc72d8006fc2d02fbafd74da11b59326a3a5fc29c8",
-    "title": "Trump threatens Ukraine funding cuts if US government shuts down - Le Monde.fr",
+    "postId": "76f18a154c7a4d96f234a0773de947ce7a35ed11584ca935d15de2301c5a7501",
+    "title": "조국혁신당, 73년 만의 '지방 노동감독관' 출범 환영…소규모 사업장 감독 이양 평가 - 한국사회복지저널",
     "bot": "jongsuk_pol_bot",
-    "runId": "48008420481",
-    "sentAt": "2026-12-08T07:11:16.791Z"
+    "runId": "48009854478",
+    "sentAt": "2026-12-08T07:21:20.023Z"
   }
 }
