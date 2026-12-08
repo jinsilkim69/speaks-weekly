@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-08T11:51:14.725Z",
+  "lastCheckedAt": "2026-12-08T12:01:15.277Z",
   "seenPostIds": {
-    "4c7ffd8caffb0bcf2dec151368266778a811e0031b30cf307086c3d911fdac53": {
-      "seenAt": "2026-12-06T02:21:17.796Z",
-      "title": "민주당 정청래 전 대표 \"무기력하고 민주주의 사라진 민주당 개혁해야\" [현장영상+] - YTN",
-      "targetName": "정청래"
-    },
     "6524ea0d9441485ab0d08be77fd32640169507ac1338923383a24cadc2278ce3": {
       "seenAt": "2026-12-06T02:31:16.099Z",
       "title": "정청래, '反김민석' 깃발 꽂았다…李 만찬 하루 앞두고 파격 회견 - 한국경제",
@@ -2505,14 +2500,46 @@
       "seenAt": "2026-12-08T11:51:16.092Z",
       "title": "US shutdown threat: Can Trump pull troops globally, cut Ukraine aid? - Al Jazeera",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "fefd8e7da570efcd8f709aea52e5a78a011c0bbced8ec1c69f0e21b3803e42d9": {
+      "seenAt": "2026-12-08T12:01:16.692Z",
+      "title": "한동훈 “이게 조희대 탄핵 사유? 민주당 미쳐가” - 위키트리",
+      "targetName": "한동훈"
+    },
+    "8e19fa8eb1e6a21f062af7441dae36af29ad19bcae66fca3b158e3ba39a9924a": {
+      "seenAt": "2026-12-08T12:01:17.398Z",
+      "title": "한동훈, 與의총에 실시간 유튜브로 반박…\"KGB 공소장 같아\" - 연합뉴스",
+      "targetName": "한동훈"
+    },
+    "29a7db862320eec602facff375daf5871b36d15982176c7c22dfd6ca54dbe8d2": {
+      "seenAt": "2026-12-08T12:01:18.158Z",
+      "title": "Panicked Trump Issues ‘Last Chance’ Demand in Morning Meltdown - The Daily Beast",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "e95f15826194eed55dc20e123e51f601af1e91b3de47d36eec31e4750b2a53f3",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump warns shutdown would force troop withdrawals, cuts to foreign aid - The Hill",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOMGVOSlRROW5JeGo5cjZVY3BjQ1dfUndhN05PYVZqZV83WDZNMnRnN3d3OVJXQXF4djRDeHNTaEpaT2h0amlrTUJxTy1kQWVYOTJrMnBaWEl2ZVcxTzlIaEJIdFZZRmtvbl83c1JGc296OW1mZE4zN01XaC1BT0dhM1ZoUkd2dUQ5Z3NjLVRBVTE1QdIBlwFBVV95cUxOQ1VkNk1FWmpwck1OU09VS1lSaHkyTXp0V0RkeXUyYTdackszMTFDRmtscUZQbEo1bUZSc0NKNjU0VVNoWDJFa1hlejhCVHdmWm9nZ2FxVlBIamd3MFctbFV2QkNldWhEUlF0R3RHWDJoZm5HcXo5X1BmM3pnVjFIZ1RrQ0tiR1ZCbE9xUWtYYjY5bkprNGxn?oc=5\" target=\"_blank\">Trump warns shutdown would force troop withdrawals, cuts to foreign aid</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Hill</font>",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMGVOSlRROW5JeGo5cjZVY3BjQ1dfUndhN05PYVZqZV83WDZNMnRnN3d3OVJXQXF4djRDeHNTaEpaT2h0amlrTUJxTy1kQWVYOTJrMnBaWEl2ZVcxTzlIaEJIdFZZRmtvbl83c1JGc296OW1mZE4zN01XaC1BT0dhM1ZoUkd2dUQ5Z3NjLVRBVTE1QdIBlwFBVV95cUxOQ1VkNk1FWmpwck1OU09VS1lSaHkyTXp0V0RkeXUyYTdackszMTFDRmtscUZQbEo1bUZSc0NKNjU0VVNoWDJFa1hlejhCVHdmWm9nZ2FxVlBIamd3MFctbFV2QkNldWhEUlF0R3RHWDJoZm5HcXo5X1BmM3pnVjFIZ1RrQ0tiR1ZCbE9xUWtYYjY5bkprNGxn?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 19:23:00 GMT",
+        "source": "The Hill",
+        "ageHours": 16.6
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "5a15e4d779ef2eb5f5cb4f3d9a2c4f86cfcd647a2a3b20a6c9a99b40835b375e",
-    "title": "US shutdown threat: Can Trump pull troops globally, cut Ukraine aid? - Al Jazeera",
+    "postId": "29a7db862320eec602facff375daf5871b36d15982176c7c22dfd6ca54dbe8d2",
+    "title": "Panicked Trump Issues ‘Last Chance’ Demand in Morning Meltdown - The Daily Beast",
     "bot": "jongsuk_pol_bot",
-    "runId": "48053729448",
-    "sentAt": "2026-12-08T11:51:15.462Z"
+    "runId": "48055333772",
+    "sentAt": "2026-12-08T12:01:17.813Z"
   }
 }
