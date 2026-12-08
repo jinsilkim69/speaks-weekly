@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-08T03:11:14.770Z",
+  "lastCheckedAt": "2026-12-08T03:21:23.713Z",
   "seenPostIds": {
     "346c5f42b876b953b002adf23508186264f026c1344069186767254d0a3ca927": {
       "seenAt": "2026-12-05T17:11:15.505Z",
@@ -2500,33 +2500,29 @@
       "seenAt": "2026-12-08T03:01:19.313Z",
       "title": "Donald Trump Insists Now Closed Kennedy Center Was “Dead,” But That His Administration Saved It - Deadline",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "ff637a91394e7fe3b9842efb272726fe073e0bdcd2c3bd88f791e4987d2793ed": {
+      "seenAt": "2026-12-08T03:21:24.845Z",
+      "title": "정청래, 김민석과 웃는 사진에 “하도 찍자고 해서 찍었는데 유출돼 유감” [이런뉴스] - KBS 뉴스",
+      "targetName": "김민석"
+    },
+    "9841ddf5947cda0708307cd6ea8e1abd96790849d3888c5d265643457f323b9b": {
+      "seenAt": "2026-12-08T03:21:25.908Z",
+      "title": "與 ‘조희대 탄핵’ 의총 생중계에…한동훈 “실시간으로 반박하겠다” - 시사저널",
+      "targetName": "한동훈"
+    },
+    "c88489a147cb061c3a7c532a383aaa77936052af69ce10ac2422759301137c41": {
+      "seenAt": "2026-12-08T03:21:26.648Z",
+      "title": "정청래, 김민석과 웃는 사진에 “하도 찍자고 해서 찍었는데 유출돼 유감” [이런뉴스] - KBS 뉴스",
+      "targetName": "정청래"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "ff637a91394e7fe3b9842efb272726fe073e0bdcd2c3bd88f791e4987d2793ed",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "정청래, 김민석과 웃는 사진에 “하도 찍자고 해서 찍었는데 유출돼 유감” [이런뉴스] - KBS 뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xS0dWRTNtS0VHM3NVM0hralpYdFI2Z25JRWtQMXpfZm01TjBIUk0tWDR3bG5aUVlmWXRxa0xfZE5ISDlGMmU5ajNLU21hbGVDRllFSER2MjF6Nmc3ZVlLSVZ3Wl9idw?oc=5\" target=\"_blank\">정청래, 김민석과 웃는 사진에 “하도 찍자고 해서 찍었는데 유출돼 유감” [이런뉴스]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBS 뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xS0dWRTNtS0VHM3NVM0hralpYdFI2Z25JRWtQMXpfZm01TjBIUk0tWDR3bG5aUVlmWXRxa0xfZE5ISDlGMmU5ajNLU21hbGVDRllFSER2MjF6Nmc3ZVlLSVZ3Wl9idw?oc=5",
-        "pubDate": "Tue, 08 Dec 2026 02:45:00 GMT",
-        "source": "KBS 뉴스",
-        "ageHours": 0.4
-      },
-      "delivered": [
-        "8fdc3f4b1dbf2dc5122f780054dd64fe1a8a0fcaad00c76ceb9e5b758b49ecc3"
-      ],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "882a8c3b8dd8472833ced774bae573328a5a83f1cd4e4d83de24981421cbcc76",
-    "title": "Donald Trump Insists Now Closed Kennedy Center Was “Dead,” But That His Administration Saved It - Deadline",
+    "postId": "c88489a147cb061c3a7c532a383aaa77936052af69ce10ac2422759301137c41",
+    "title": "정청래, 김민석과 웃는 사진에 “하도 찍자고 해서 찍었는데 유출돼 유감” [이런뉴스] - KBS 뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "47975420867",
-    "sentAt": "2026-12-08T03:01:18.977Z"
+    "runId": "47978100163",
+    "sentAt": "2026-12-08T03:21:26.270Z"
   }
 }

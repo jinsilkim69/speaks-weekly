@@ -3732,3 +3732,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래, 김민석과 웃는 사진에 “하도 찍자고 해서 찍었는데 유출돼 유감” [이런뉴스] - KBS 뉴스
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 김민석과 웃는 사진에 “하도 찍자고 해서 찍었는데 유출돼 유감”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xS0dWRTNtS0VHM3NVM0hralpYdFI2Z25JRWtQMXpfZm01TjBIUk0tWDR3bG5aUVlmWXRxa0xfZE5ISDlGMmU5ajNLU21hbGVDRllFSER2MjF6Nmc3ZVlLSVZ3Wl9idw?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 與 ‘조희대 탄핵’ 의총 생중계에…한동훈 “실시간으로 반박하겠다” - 시사저널
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 與 ‘조희대 탄핵’ 의총 생중계에…한동훈 “실시간으로 반박하겠다”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE1CRTAwbV92R1k0Sno0LVN4ZnNpanFoMWVXWk5zZlluM19yV0pfMnNwT2pGOGZkWmtQNGJ5ZlppOXRIVVBIVzh3S29KcTMxMjZHWVQ4Z2JDRUZLcGgtY3F4MFFmcTZmaXpjNUZLa3lGONIBc0FVX3lxTE9pTzd5MmdfemxDamZRb2ZyWHp0LWtobE8tLWVKdGJHNkRSMFR0bURtTnJPSTNIZHRLZ2lwUlhjWEdpX1l1U3hCc0JGTDZBUXJ6Y3pUaHhqZ0RVOW8wNk1HRjJFa3Y2R0pVUUlValloYTY1Nlk?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래, 김민석과 웃는 사진에 “하도 찍자고 해서 찍었는데 유출돼 유감” [이런뉴스] - KBS 뉴스
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 김민석과 웃는 사진에 “하도 찍자고 해서 찍었는데 유출돼 유감”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xS0dWRTNtS0VHM3NVM0hralpYdFI2Z25JRWtQMXpfZm01TjBIUk0tWDR3bG5aUVlmWXRxa0xfZE5ISDlGMmU5ajNLU21hbGVDRllFSER2MjF6Nmc3ZVlLSVZ3Wl9idw?oc=5)
+
+---
+
