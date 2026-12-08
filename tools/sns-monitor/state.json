@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-08T03:01:16.585Z",
+  "lastCheckedAt": "2026-12-08T03:11:14.770Z",
   "seenPostIds": {
-    "f622e858026faf050b1193e7c4ffc653b62a880469e0334b155a539a507e7a47": {
-      "seenAt": "2026-12-05T15:31:14.275Z",
-      "title": "“뻔뻔한 지도부, 당권은 짧다”…‘정청래 사퇴론’ 광주서도 터져나왔다 - 동아일보",
-      "targetName": "정청래"
-    },
-    "bc22394f29c9e33d674f70612c46e914fc1d996fe3623271f5fef1d377ba9aeb": {
-      "seenAt": "2026-12-05T16:31:16.739Z",
-      "title": "점입가경... 정청래가 김민석에게 심술(?) 압박 ㅡ \"사과는 피해자가 그만하라 할 때까지\" : 양영태박사 TV - 인터넷타임즈",
-      "targetName": "김민석"
-    },
-    "383454c462d0870ebef4169cdc618f6bfad43b3ac819f8a11c51975c8749e6e7": {
-      "seenAt": "2026-12-05T16:41:15.051Z",
-      "title": "의원 152명 화합 성명에도 빠진 김민석·정청래… 7일 이 대통령과 만찬 - JIBS제주방송",
-      "targetName": "김민석"
-    },
     "346c5f42b876b953b002adf23508186264f026c1344069186767254d0a3ca927": {
       "seenAt": "2026-12-05T17:11:15.505Z",
       "title": "Donald Trump announced that he has selected Mike Waltz, the U.S. ambassador to the United Nations, to serve as his next White House press secretary. Read more below. - Facebook",
@@ -2517,7 +2502,26 @@
       "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "ff637a91394e7fe3b9842efb272726fe073e0bdcd2c3bd88f791e4987d2793ed",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "정청래, 김민석과 웃는 사진에 “하도 찍자고 해서 찍었는데 유출돼 유감” [이런뉴스] - KBS 뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xS0dWRTNtS0VHM3NVM0hralpYdFI2Z25JRWtQMXpfZm01TjBIUk0tWDR3bG5aUVlmWXRxa0xfZE5ISDlGMmU5ajNLU21hbGVDRllFSER2MjF6Nmc3ZVlLSVZ3Wl9idw?oc=5\" target=\"_blank\">정청래, 김민석과 웃는 사진에 “하도 찍자고 해서 찍었는데 유출돼 유감” [이런뉴스]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBS 뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xS0dWRTNtS0VHM3NVM0hralpYdFI2Z25JRWtQMXpfZm01TjBIUk0tWDR3bG5aUVlmWXRxa0xfZE5ISDlGMmU5ajNLU21hbGVDRllFSER2MjF6Nmc3ZVlLSVZ3Wl9idw?oc=5",
+        "pubDate": "Tue, 08 Dec 2026 02:45:00 GMT",
+        "source": "KBS 뉴스",
+        "ageHours": 0.4
+      },
+      "delivered": [
+        "8fdc3f4b1dbf2dc5122f780054dd64fe1a8a0fcaad00c76ceb9e5b758b49ecc3"
+      ],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
     "postId": "882a8c3b8dd8472833ced774bae573328a5a83f1cd4e4d83de24981421cbcc76",
     "title": "Donald Trump Insists Now Closed Kennedy Center Was “Dead,” But That His Administration Saved It - Deadline",
