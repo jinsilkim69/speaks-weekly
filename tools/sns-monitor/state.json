@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-08T04:21:26.481Z",
+  "lastCheckedAt": "2026-12-08T04:31:17.791Z",
   "seenPostIds": {
-    "2916b2e25bacbd5e05f86334ffd1390af82a3e0a2f32ebe197002b77ac2c8b55": {
-      "seenAt": "2026-12-05T20:51:14.299Z",
-      "title": "정청래, 反김민석 깃발들고 투쟁 나서나…오늘 국회서 기자회견 - 연합뉴스",
-      "targetName": "김민석"
-    },
     "5fd71f150b1303d5747243df9d3cc36761414162d168581efae48a2b665038a0": {
       "seenAt": "2026-12-05T20:51:14.925Z",
       "title": "정청래, 反김민석 깃발들고 투쟁 나서나…오늘 국회서 기자회견 - 연합뉴스",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-08T04:21:28.570Z",
       "title": "Trump says Kennedy Center with neoclassical columns just one concept under consideration - Tri-City Herald",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "eed4498282259cc8def0e21354218865da367d1055df7c46fa4ac8bc1a69ed21": {
+      "seenAt": "2026-12-08T04:31:19.320Z",
+      "title": "한동훈 \"한준호 이력 논란은 공정 문제…정직한 사람 자리 빼앗아\" - 스페셜타임스",
+      "targetName": "한동훈"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "879ef428594953f208287a9e68a9ecbf5f850ab47dedbe46b686f25b2088ac38",
-    "title": "Trump says Kennedy Center with neoclassical columns just one concept under consideration - Tri-City Herald",
+    "postId": "eed4498282259cc8def0e21354218865da367d1055df7c46fa4ac8bc1a69ed21",
+    "title": "한동훈 \"한준호 이력 논란은 공정 문제…정직한 사람 자리 빼앗아\" - 스페셜타임스",
     "bot": "jongsuk_pol_bot",
-    "runId": "47985860655",
-    "sentAt": "2026-12-08T04:21:27.843Z"
+    "runId": "47987153340",
+    "sentAt": "2026-12-08T04:31:18.673Z"
   }
 }
