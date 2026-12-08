@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-08T03:31:15.709Z",
+  "lastCheckedAt": "2026-12-08T03:41:14.562Z",
   "seenPostIds": {
-    "be564336a8cebd7861302df037ad018075d6b1f55439cf35fdccd5eddc863e77": {
-      "seenAt": "2026-12-05T19:11:15.627Z",
-      "title": "US President Donald Trump was among those who shared the video, posting it to his more than 13 million followers on Truth Social - Facebook",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "533b697cee35ba0b33f956b63bdd02d4fa1adbb0702da0b9d4ea67a47d4ff7d3": {
       "seenAt": "2026-12-05T19:11:16.328Z",
       "title": "Zacharia congratulates Waltz on press secretary role: ‘Trump chose the right man’ - The Hill",
@@ -2505,14 +2500,24 @@
       "seenAt": "2026-12-08T03:31:17.131Z",
       "title": "한동훈, 민주당 '曺 탄핵안 생중계'에 \"라방 켜고 실시간 반박할 것\" - 머니투데이",
       "targetName": "한동훈"
+    },
+    "b528cd6eba910920bae3873259b42e811992b44ab20c838e46b70583c0f96469": {
+      "seenAt": "2026-12-08T03:41:15.553Z",
+      "title": "李 6시간 중재에도 앙금 여전 … 민주당, 김민석·정청래 갈등 봉합에 속앓이 - 뉴데일리",
+      "targetName": "김민석"
+    },
+    "50b54f25f2aac3898bfa05c32f26884d0b611539c8989aa1b5aa4d9fd6020d51": {
+      "seenAt": "2026-12-08T03:41:16.143Z",
+      "title": "李 6시간 중재에도 앙금 여전 … 민주당, 김민석·정청래 갈등 봉합에 속앓이 - 뉴데일리",
+      "targetName": "정청래"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "2b5f81d88899354ee16755666cc828b8d0ee9d4205093633d8c9be752f420428",
-    "title": "한동훈, 민주당 '曺 탄핵안 생중계'에 \"라방 켜고 실시간 반박할 것\" - 머니투데이",
+    "postId": "50b54f25f2aac3898bfa05c32f26884d0b611539c8989aa1b5aa4d9fd6020d51",
+    "title": "李 6시간 중재에도 앙금 여전 … 민주당, 김민석·정청래 갈등 봉합에 속앓이 - 뉴데일리",
     "bot": "jongsuk_pol_bot",
-    "runId": "47979413316",
-    "sentAt": "2026-12-08T03:31:16.558Z"
+    "runId": "47980717881",
+    "sentAt": "2026-12-08T03:41:15.844Z"
   }
 }
