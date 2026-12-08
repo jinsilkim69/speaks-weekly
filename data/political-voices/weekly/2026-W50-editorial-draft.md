@@ -4928,3 +4928,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 李 대통령 중재에도…김민석 “사과”·정청래 “유감” 온도차 극명 - 경북매일
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 李 대통령 중재에도…김민석 “사과”·정청래 “유감” 온도차 극명
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WRDEyRUJaaEx1QXBtTkJBaWtUOUpnZDFIdzdUd0N6T2k3RGVRc0lBbDF5aHMtenBwTlVMVXFINlN1SVpQcnBLQ1F5N2pSZFdlZUUyM2hCTU1DUQ?oc=5)
+
+---
+
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 이준석, 이 대통령에 "아픈 손가락이라도 일벌백계"…한준호 겨냥 - 조세일보
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이준석, 이 대통령에 "아픈 손가락이라도 일벌백계"…한준호 겨냥
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiX0FVX3lxTE43X3M5cDBSWDNneS16NVEyTmMyQzlVYm1HRnpJUjhmY3ozRXdNeEgyckEzaHIyOEhTZG4tYlpjZTJCZHJYbUllbnJtMUstamhwTXhsSFRVVjZNZ2pzOTVR?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump Casts Doubt on Iran Talks - Arms Control Association
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump Casts Doubt on Iran Talks
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMifkFVX3lxTFBBLWZTU0JwT1kyelY2NUgxMl8yOGFEVXRjLWEzVkZpdF9hTHQzRS0yWWlfSm5RdFotUVpCWlduWVBlelVfd0dheTU4YW5OWk0zSkFhNkN3SnpDS1dYcGE1VVJKNV9FV3lDZmE5OXBuVlpTcTdNdUtYbWoxaFN3UQ?oc=5)
+
+---
+

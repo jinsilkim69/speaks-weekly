@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-08T15:01:20.300Z",
+  "lastCheckedAt": "2026-12-08T15:11:27.031Z",
   "seenPostIds": {
     "d8e778ab838e494ddd65b210a0067fc189025c4383761eff5f8d93018d24b5a3": {
       "seenAt": "2026-12-06T03:51:19.431Z",
@@ -2500,14 +2500,29 @@
       "seenAt": "2026-12-08T14:51:29.468Z",
       "title": "“여러분은 조국의 소중한 자산입니다”…서울에서 만난 카타르의 어제와 내일 - 외교문화뉴스",
       "targetName": "조국"
+    },
+    "e8384a6273d282171d1873d9af6db0faf409c5e9ae7cf2d07affd92a01572561": {
+      "seenAt": "2026-12-08T15:11:29.492Z",
+      "title": "李 대통령 중재에도…김민석 “사과”·정청래 “유감” 온도차 극명 - 경북매일",
+      "targetName": "김민석"
+    },
+    "0c4bf5ceb148bd506d4275f29aa33b67fd708ecba2b66d205c0ab0568c93d1f0": {
+      "seenAt": "2026-12-08T15:11:30.214Z",
+      "title": "이준석, 이 대통령에 \"아픈 손가락이라도 일벌백계\"…한준호 겨냥 - 조세일보",
+      "targetName": "이준석"
+    },
+    "64c1823df9e184db3904819b456610f7db5bfb96160353d0577063134ec15b8c": {
+      "seenAt": "2026-12-08T15:11:30.889Z",
+      "title": "Trump Casts Doubt on Iran Talks - Arms Control Association",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "51157e43dc6c4049ef4a5e6cecb9b957b833ea21aa148924d177aca862877b4b",
-    "title": "US government shutdown: Trump threatens to withdraw troops, foreign aid, as budget limit hits - Fortune",
+    "postId": "64c1823df9e184db3904819b456610f7db5bfb96160353d0577063134ec15b8c",
+    "title": "Trump Casts Doubt on Iran Talks - Arms Control Association",
     "bot": "jongsuk_pol_bot",
-    "runId": "48084314421",
-    "sentAt": "2026-12-08T14:41:17.488Z"
+    "runId": "48090376920",
+    "sentAt": "2026-12-08T15:11:30.539Z"
   }
 }
