@@ -4070,3 +4070,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 “‘김승원 볼수록 잘된 인사’ 김민석, 한준호 두고 또 명언” - 문화일보
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 “‘김승원 볼수록 잘된 인사’ 김민석, 한준호 두고 또 명언”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mYzJJRG1CYlZhSnpoUWxsS2lVOEk0VFRFcE1mWUo4ZUIyTEZrQVhFRUFSWkduNXVxd21jYUZ1UXZCLV81YlAxUGdQd3hrTUUy?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 청와대 만찬, 명청갈등 봉합 계기 될까…만찬 직후 정청래 반응에 회의론 - 프레시안
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 청와대 만찬, 명청갈등 봉합 계기 될까…만찬 직후 정청래 반응에 회의론
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE1SVkZYdGx5eXRnM3kteFZqRWI2OEJHRFpXbzhWZW01dks4MGJuSlJESlB6bUhPdjlVbVdmYml4ZU5uYWo2ZjVicURBdzQwQXBtQmI4cUVkWUgtbGVBYjc5N0p0alAtSUZuRWRR?oc=5)
+
+---
+
