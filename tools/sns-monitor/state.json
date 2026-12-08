@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-08T07:01:20.122Z",
+  "lastCheckedAt": "2026-12-08T07:11:15.360Z",
   "seenPostIds": {
-    "3335b14ed8c106ecdeff9fcec555b4c9f34efce5c2bec8d67b88808150cf2e8b": {
-      "seenAt": "2026-12-05T23:31:15.901Z",
-      "title": "조국혁신당 '속도전' 압박에도 민주당, '曺 탄핵'에 신중 또 신중…왜? - 데일리안",
-      "targetName": "조국"
-    },
-    "d2015e1193b455140456444e16cb69fe5f1ac7f0be2d7453fb8b60ae9b14933a": {
-      "seenAt": "2026-12-05T23:41:14.023Z",
-      "title": "정청래 오늘 10시30분 회견…깃발에 '김민석 책임론' 새길까 - OBC 뉴스",
-      "targetName": "김민석"
-    },
     "6db56ec0520cec054bc848fa662c2b8ae59fa7090dfa885e49677de949c941ac": {
       "seenAt": "2026-12-05T23:41:14.684Z",
       "title": "이재명 ˝김민석·박선원 분석이 계엄 대응 큰 도움˝…˝'하느님이 보우하사' 기도문처럼 되뇌어˝:경찰연합신문 - 경찰연합신문",
@@ -2510,14 +2500,24 @@
       "seenAt": "2026-12-08T07:01:21.975Z",
       "title": "청와대 만찬, 명청갈등 봉합 계기 될까…만찬 직후 정청래 반응에 회의론 - 프레시안",
       "targetName": "정청래"
+    },
+    "e8e858821908e47dae96de876be39861d1dd2ed78bebcc4995ff6214fa49f5ea": {
+      "seenAt": "2026-12-08T07:11:16.482Z",
+      "title": "악수 건넨 정청래, 고개 돌린 송영길…단식 9일차 이기인의 40분 [오승혁의 현장] - 더팩트",
+      "targetName": "송영길"
+    },
+    "e669cc72dc4b30dd62625fdc72d8006fc2d02fbafd74da11b59326a3a5fc29c8": {
+      "seenAt": "2026-12-08T07:11:17.107Z",
+      "title": "Trump threatens Ukraine funding cuts if US government shuts down - Le Monde.fr",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "45164b7ea4956e91143873ad018068ac6337796406d2bcdafe3e59f1953c0889",
-    "title": "청와대 만찬, 명청갈등 봉합 계기 될까…만찬 직후 정청래 반응에 회의론 - 프레시안",
+    "postId": "e669cc72dc4b30dd62625fdc72d8006fc2d02fbafd74da11b59326a3a5fc29c8",
+    "title": "Trump threatens Ukraine funding cuts if US government shuts down - Le Monde.fr",
     "bot": "jongsuk_pol_bot",
-    "runId": "48006994022",
-    "sentAt": "2026-12-08T07:01:21.656Z"
+    "runId": "48008420481",
+    "sentAt": "2026-12-08T07:11:16.791Z"
   }
 }

@@ -4096,3 +4096,29 @@
 
 ---
 
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 악수 건넨 정청래, 고개 돌린 송영길…단식 9일차 이기인의 40분 [오승혁의 현장] - 더팩트
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 악수 건넨 정청래, 고개 돌린 송영길…단식 9일차 이기인의 40분
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvcWR6SWlDbmNUVFh2OGRrVV9ZYnBJQmY5TlpZcS1xS3Mxb2xnSWNhcjY0dmt5YXFkYS05SkhUdFhvNmJRbW43WERtY1NYU2s4QXdDaS1kQdIBUkFVX3lxTE9oeWFHT0xWdW1LS0RXQm5kWmZTZXBYZ3dXeXA4cEtaMTRHSk9xVUltV3lLZGtJMkJiV3ZTSldfeTBvUkNDbVVBLXFGQzdQdloxNXc?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump threatens Ukraine funding cuts if US government shuts down - Le Monde.fr
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump threatens Ukraine funding cuts if US government shuts down
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRnROZGx4UlN0cGRvWHprQUpqRmNDdTA5ZWJiZkhUamRDaEpyYS1jSmlBaEgzQkp2Wm1zZXFRUVUxU2QwZXBZRmptTGZWX20wcGlNWFFlX0RDQmIySHBlaDlPT05KYmNZb0swWjZKSEh5LXZ1MTAwWkNabzdYSXc0ZktqRVdSRFlyVXQwZHFLbDBnRHlRNWp0czJPUmZDd3p2NThiSVdRU1VyeWxmTGZMcnJERkh5QVhEdlZHOGFKT09rRndKajU0SVhDXzdlbFpuWndDeQ?oc=5)
+
+---
+
