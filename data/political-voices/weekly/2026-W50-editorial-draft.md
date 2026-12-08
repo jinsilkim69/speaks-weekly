@@ -4265,3 +4265,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 유튜브 라이브 켠 한동훈 "與 탄핵안, 6자로 '아무 이유 없다'" - 이데일리
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 유튜브 라이브 켠 한동훈 "與 탄핵안, 6자로 '아무 이유 없다'"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMigAFBVV95cUxQcXF4UkhLQ1hGQTAzQndSWFZrc2w0bDNYYlJzeHZUTFZ1LVFhazNhUFdXRXRaWXpGTDdmR0c3Wl9GbUJjaGgyMm5rMzBMb1lXWmN0cVIxR2tieW5od1BYNmhydFo3cnJrcW1SR2JNWXZjUU9MOVhobEY4QlJOUDlNVg?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** '단식 9일째' 이기인에 이재강 "정신 차려"·송영길 '노룩패스' - 아이뉴스24
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '단식 9일째' 이기인에 이재강 "정신 차려"·송영길 '노룩패스'
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiTEFVX3lxTE50Q25YdHRDMXZYbEZJTmlKeTlZVXVUai1WclRmRC1uNjBoZHFqa0hKb3BnZ3AxNmoxcHYxN0dwRUtLWVgzLW96OXI0SE0?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당 황현선 최고위원, 민주당과 합당은 신뢰 회복 선행돼야 - 전북도민일보
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당 황현선 최고위원, 민주당과 합당은 신뢰 회복 선행돼야
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMihwFBVV95cUxQU2p0VS1RWGlvV3FTQmZDVHZYXzhTNlVWOVFPVVRSa1luX1pXeEstQS0taXA4OFJlMFA4Z3lRYm5KTWhUazNZM1lJWlZlLVk4Wi1wVE1LTTNZQVZqcjJqTTFINHVGMEJaUkFzMDdHNHJpUUhUMWd6c1RQM0xHMHJNR3hfeHVFMGM?oc=5)
+
+---
+
