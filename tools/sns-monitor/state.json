@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-08T00:21:15.587Z",
+  "lastCheckedAt": "2026-12-08T00:31:19.245Z",
   "seenPostIds": {
-    "3cda1c3ca145afa21733d1638563a0f4a94088787625d7a01910de8a30e011bc": {
-      "seenAt": "2026-12-05T09:51:14.486Z",
-      "title": "같은 적, 다른 깃발…TK로 향한 장동혁·한동훈 - 아이뉴스24",
-      "targetName": "한동훈"
-    },
-    "826c476f566fc903b142ba69f40906dc1ebd39e362e0645406bbc1e1c3d749d7": {
-      "seenAt": "2026-12-05T09:51:15.160Z",
-      "title": "“퉁치고 덮고 갈 수 없어”…전면전 예고한 정청래? - 채널A",
-      "targetName": "정청래"
-    },
-    "c7130a37e2ba4d65f2736f75eacfbb26639f254b6510fc0a888c48fe83e6199f": {
-      "seenAt": "2026-12-05T10:01:18.447Z",
-      "title": "Trump Names UN Ambassador Michael Waltz, a Former Fox News Contributor, as Next White House Press Secretary - Variety",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "7498794360cbb2da2e4bf5b955138807bde2f57f61f8653a68843396c322e70b": {
       "seenAt": "2026-12-05T10:11:17.470Z",
       "title": "정청래, 김민석과 화해 요구 일축…\"밀실에서 해결될 문제 아니다\" - 아시아경제",
@@ -2515,14 +2500,78 @@
       "seenAt": "2026-12-08T00:21:17.794Z",
       "title": "이준석, 한준호·강유정 지명 철회 촉구…\"인사 사고가 尹 몰락의 시작이었다\" - 뉴스핌",
       "targetName": "이준석"
+    },
+    "6e8081bb71dcae8c4b0fea71b903cc1d3ada99be99a7ebc815825fb203ac0cfb": {
+      "seenAt": "2026-12-08T00:31:20.795Z",
+      "title": "정청래, 김민석과 웃는 사진에 \"뿌리칠 수 없어 찍었다...유출 유감\" - KBC광주방송",
+      "targetName": "김민석"
+    },
+    "87bf18855536643c0183895d4507ebd386ba1fbf9bbeb0e36c6d9501a454d64f": {
+      "seenAt": "2026-12-08T00:31:21.562Z",
+      "title": "김민석·정청래, 손잡고 활짝 웃었는데…鄭 \"사진 유출 유감\" - 조선일보",
+      "targetName": "김민석"
+    },
+    "3904666160d76b29530ac6fed4c96ecf7355683a5a300374f7e78b085d21b545": {
+      "seenAt": "2026-12-08T00:31:22.310Z",
+      "title": "정청래, 김민석과 웃는 사진에 \"뿌리칠 수 없어 찍었다...유출 유감\" - KBC광주방송",
+      "targetName": "정청래"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "fe459c0ed6753c923bd06ed501d36886257de1fb8d82734a56c9c228bdbd1947",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "김민석 \"李만찬 기점으로 힘 합쳐야\"…정청래는 '손잡은 사진' 유출에 유감(종합) - 뉴시스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9COWtReVhJV2p3WmxOZTRuWEk3cVBROTFLTjY4ODJ5RDlvQ3VkelBxY18tamp4TWpFMnpmQnJlZUFzT1A5TVdnakw4MWYxZGNlYU9nLVRmQUdBMHlfbXlWV9IBeEFVX3lxTE9ZbUJYdVdQTnRjeEthcm5CZkhHSTZZQm5Qd3FLVm0wU3dJLUVIX3J4LS10RmVHLURZWk9DRGxSRmtWT1FfUVhZTWdPZUF0Y0FldXNEUzhUVElfQkVDNVEtOWxmMVVwX0lfeUNRblRKdTNtVFEwVXNiUQ?oc=5\" target=\"_blank\">김민석 \"李만찬 기점으로 힘 합쳐야\"…정청래는 '손잡은 사진' 유출에 유감(종합)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴시스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9COWtReVhJV2p3WmxOZTRuWEk3cVBROTFLTjY4ODJ5RDlvQ3VkelBxY18tamp4TWpFMnpmQnJlZUFzT1A5TVdnakw4MWYxZGNlYU9nLVRmQUdBMHlfbXlWV9IBeEFVX3lxTE9ZbUJYdVdQTnRjeEthcm5CZkhHSTZZQm5Qd3FLVm0wU3dJLUVIX3J4LS10RmVHLURZWk9DRGxSRmtWT1FfUVhZTWdPZUF0Y0FldXNEUzhUVElfQkVDNVEtOWxmMVVwX0lfeUNRblRKdTNtVFEwVXNiUQ?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 23:28:31 GMT",
+        "source": "뉴시스",
+        "ageHours": 1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "6fbaeb24585a7b38b6c75cf98ea665d4fd1ca2e597394deb5401e5660c27bf1d",
+        "targetId": "song_younggil",
+        "targetName": "송영길",
+        "targetTitle": "소나무당 대표",
+        "title": "차기 대권 진보 주자, 조국 9%, 강훈식5.3%, 김부겸4.8%, 정청래 4.6%, 김민석 4.2%, 송영길2.9%, 추미애2.3% 순 - 정경시사 FOCUS",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZMmdIZUd3b3hmV25aRzZFQk14enoySXg0YmJYUVZxOXFvMmV0Sy0wZ0NrN3dRN1RUSDQxa3JqRWFGcUJPbUVJMjFEaEIyWWFyV0JzUzd2ZTJlUWJYNV83TGVUYUk4d0F6?oc=5\" target=\"_blank\">차기 대권 진보 주자, 조국 9%, 강훈식5.3%, 김부겸4.8%, 정청래 4.6%, 김민석 4.2%, 송영길2.9%, 추미애2.3% 순</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">정경시사 FOCUS</font>",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZMmdIZUd3b3hmV25aRzZFQk14enoySXg0YmJYUVZxOXFvMmV0Sy0wZ0NrN3dRN1RUSDQxa3JqRWFGcUJPbUVJMjFEaEIyWWFyV0JzUzd2ZTJlUWJYNV83TGVUYUk4d0F6?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 23:48:29 GMT",
+        "source": "정경시사 FOCUS",
+        "ageHours": 0.7
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "cb20a8c8e77900c12a9bf5906085aec8787f272ba76d395ac11a75959623f0da",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump warns of troop removal from around world if government shuts down - WCNC",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxON2ZVaTlGQVpmeXlkWTBCMkRPRFNzQkEtcG9QQkEzOHZ5eXRNUmczeHFwX1VueEdxNVhoN0s5di1NNXV0YkZJcklwVVZVaWJmZGhmbnE0QWJTazl1b1lRU0Ytckt4MHM4RFJPRTRvSHlhS2dQVGo0WFRibHowamNyWnN6V0lJSmpaVnBFLWpRMVYzMGs0dk5CT0YxNHVFRkJvZkpJdC0wUEpOV3J3aVB6TEc5TnRLaV9aaHdBY3F4eEcwMlg1N0NsN0hXSUNBdkpEVUFwTF9ycmU?oc=5\" target=\"_blank\">Trump warns of troop removal from around world if government shuts down</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WCNC</font>",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxON2ZVaTlGQVpmeXlkWTBCMkRPRFNzQkEtcG9QQkEzOHZ5eXRNUmczeHFwX1VueEdxNVhoN0s5di1NNXV0YkZJcklwVVZVaWJmZGhmbnE0QWJTazl1b1lRU0Ytckt4MHM4RFJPRTRvSHlhS2dQVGo0WFRibHowamNyWnN6V0lJSmpaVnBFLWpRMVYzMGs0dk5CT0YxNHVFRkJvZkpJdC0wUEpOV3J3aVB6TEc5TnRLaV9aaHdBY3F4eEcwMlg1N0NsN0hXSUNBdkpEVUFwTF9ycmU?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 23:45:00 GMT",
+        "source": "WCNC",
+        "ageHours": 0.8
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "55a1d7e49946652489bdd2e760e355e27478a2cc26181094e1c3df8bb2b307d1",
-    "title": "이준석, 한준호·강유정 지명 철회 촉구…\"인사 사고가 尹 몰락의 시작이었다\" - 뉴스핌",
+    "postId": "3904666160d76b29530ac6fed4c96ecf7355683a5a300374f7e78b085d21b545",
+    "title": "정청래, 김민석과 웃는 사진에 \"뿌리칠 수 없어 찍었다...유출 유감\" - KBC광주방송",
     "bot": "jongsuk_pol_bot",
-    "runId": "47952908816",
-    "sentAt": "2026-12-08T00:21:17.492Z"
+    "runId": "47954421970",
+    "sentAt": "2026-12-08T00:31:21.929Z"
   }
 }
