@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-08T09:41:31.533Z",
+  "lastCheckedAt": "2026-12-08T09:51:15.205Z",
   "seenPostIds": {
-    "dddcb32bba08db8feb67b589ddd50f77a61ae1d3bc0d0f24a80974e8763b2611": {
-      "seenAt": "2026-12-06T01:41:16.600Z",
-      "title": "정청래, 오늘 국회서 기자회견…反김민석 공세 본격화하나 - 국제신문",
-      "targetName": "정청래"
-    },
     "729490ac44c1f6b0f0adf798b11c72bc4f2b6da7f8747c7fecdec5279c6d1cb4": {
       "seenAt": "2026-12-06T01:51:18.900Z",
       "title": "정청래, 6일 국회 기자회견…김민석 대표 체제 평가 주목 - 국제뉴스",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-08T09:41:33.575Z",
       "title": "대통령 만찬 후... '신천지' 사과한 김민석, '사진 공개' 반발한 정청래 - OhmyNews",
       "targetName": "김민석"
+    },
+    "efbee26cae27b3049877bccc35a3be8a878d9118e4714c80f2bead3c3a9db736": {
+      "seenAt": "2026-12-08T09:51:16.503Z",
+      "title": "`반분신` 사과에도… 김민석과 웃는 사진 유출에 웃지 못하는 정청래 - 부산일보",
+      "targetName": "김민석"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "51281236219b0f18c014944d19d8eafd1d2523ce5884a604df48ac989de181ee",
-    "title": "대통령 만찬 후... '신천지' 사과한 김민석, '사진 공개' 반발한 정청래 - OhmyNews",
+    "postId": "efbee26cae27b3049877bccc35a3be8a878d9118e4714c80f2bead3c3a9db736",
+    "title": "`반분신` 사과에도… 김민석과 웃는 사진 유출에 웃지 못하는 정청래 - 부산일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "48031902384",
-    "sentAt": "2026-12-08T09:41:32.840Z"
+    "runId": "48033606995",
+    "sentAt": "2026-12-08T09:51:15.899Z"
   }
 }
