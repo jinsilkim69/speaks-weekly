@@ -4018,3 +4018,16 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Ballroom, arch, golf course: See where Trump’s DC projects stand - WBTV
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Ballroom, arch, golf course: See where Trump’s DC projects stand
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMimAFBVV95cUxOd0doeG1oeFpxNDlRb1dIWVd4X2pPeF9ZcGRYLXZBMHJ2bFRvUDZGZ1IzMTlSYW5YQVA5VVZDUXRQRVVHQ1VpX2MzSklhanhEb1dMY2hSU3NIUXE4bUJEMjEyWTZ2VGZVcXF1SXppOGxURUJleGk4Yy1MVExLRHBCSHVWT1pnRGdWZVBIS0FaWC1fRHA5VG5zV9IBrAFBVV95cUxPZnotSHo4RVg1RHJGang1TW1xUXpsNVdtYmVhV0FaZElQVm9JYi1CR0dzamVKdEx1NkxtTF9oeXlELV9MV0UtVzFvRkRDSXozMEtvNFU2dm9iQlFZYWdQNjB2Sml0dHZOM25JSXdqRTgwNE9yMW9oRW8yY2dzWEFlNVMwUzVMaU5WVjFiMWdDc1VjWlZ5RDJfQjljejFibU9lY0FPaTFQR0p2c2Nn?oc=5)
+
+---
+
