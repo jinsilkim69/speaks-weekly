@@ -4915,3 +4915,16 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** “여러분은 조국의 소중한 자산입니다”…서울에서 만난 카타르의 어제와 내일 - 외교문화뉴스
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] “여러분은 조국의 소중한 자산입니다”…서울에서 만난 카타르의 어제와 내일
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YSU9oa1I4VHRhUXNTdkZJUjU1Mm1JNHpIVHV5dFNzR0dOYkphMnlGYzkxQ2piV3k0alFScGp4djZEaGQzNTFnUWQ4aVlyT0hzYW5TTGJubVBOeEJxZHpRa1Y3b28?oc=5)
+
+---
+
