@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-08T23:43:03.769Z",
+  "lastCheckedAt": "2026-12-08T23:51:16.211Z",
   "seenPostIds": {
     "75a610c7c2017dc5253bc880156a40da863b668a8db177594e109a26b903c712": {
       "seenAt": "2026-12-06T05:21:20.306Z",
@@ -2500,14 +2500,38 @@
       "seenAt": "2026-12-08T23:41:15.995Z",
       "title": "한기호 “한동훈 참석하면 집회 막겠다고 겁박”…박민영 “일정 문제, 사실과 다른 주장” - 프리진뉴스",
       "targetName": "한동훈"
+    },
+    "b327241bfefe68aa2413bac9b613869e7023c770fd1cef13db349f54aa19d53f": {
+      "seenAt": "2026-12-08T23:51:18.482Z",
+      "title": "김민석 “‘반분신’ 정청래 아냐, ‘오해와 혼선’에 사과”… 정청래 “비공식 사진 유출 유감” - 부산일보",
+      "targetName": "정청래"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "5d0c9cb4880a484f82132b477e27bce77b4c3f3f646cd700174a61589d8620df",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "6시간 마라톤 만찬‥\"정청래 사과 요구 김민석 수용\" - MBC 뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE9HaHFyY19Sd0dram5kNjZYWGVUTWNpbGd3YlJ5a0JKRnlrWHkwejktZjJ4UWdhNnc3eEhiemNtYkt0dTBPNWtJV044S2pwenNRaWh2Y2pEbTFmVkJMZGNvbDB4M05pbDhzSGtEWG1tWXJ3dXB0UjM5edIBeEFVX3lxTE9HaHFyY19Sd0dram5kNjZYWGVUTWNpbGd3YlJ5a0JKRnlrWHkwejktZjJ4UWdhNnc3eEhiemNtYkt0dTBPNWtJV044S2pwenNRaWh2Y2pEbTFmVkJMZGNvbDB4M05pbDhzSGtEWG1tWXJ3dXB0UjM5eQ?oc=5\" target=\"_blank\">6시간 마라톤 만찬‥\"정청래 사과 요구 김민석 수용\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MBC 뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9HaHFyY19Sd0dram5kNjZYWGVUTWNpbGd3YlJ5a0JKRnlrWHkwejktZjJ4UWdhNnc3eEhiemNtYkt0dTBPNWtJV044S2pwenNRaWh2Y2pEbTFmVkJMZGNvbDB4M05pbDhzSGtEWG1tWXJ3dXB0UjM5edIBeEFVX3lxTE9HaHFyY19Sd0dram5kNjZYWGVUTWNpbGd3YlJ5a0JKRnlrWHkwejktZjJ4UWdhNnc3eEhiemNtYkt0dTBPNWtJV044S2pwenNRaWh2Y2pEbTFmVkJMZGNvbDB4M05pbDhzSGtEWG1tWXJ3dXB0UjM5eQ?oc=5",
+        "pubDate": "Tue, 08 Dec 2026 03:05:14 GMT",
+        "source": "MBC 뉴스",
+        "ageHours": 20.8
+      },
+      "delivered": [
+        "8fdc3f4b1dbf2dc5122f780054dd64fe1a8a0fcaad00c76ceb9e5b758b49ecc3"
+      ],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "fc048dc02447bcc22c9e7ce25e8154c78040aff4d48ec9f0ca54f0f25e4e568f",
-    "title": "한기호 “한동훈 참석하면 집회 막겠다고 겁박”…박민영 “일정 문제, 사실과 다른 주장” - 프리진뉴스",
+    "postId": "b327241bfefe68aa2413bac9b613869e7023c770fd1cef13db349f54aa19d53f",
+    "title": "김민석 “‘반분신’ 정청래 아냐, ‘오해와 혼선’에 사과”… 정청래 “비공식 사진 유출 유감” - 부산일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "48189010563",
-    "sentAt": "2026-12-08T23:41:15.470Z"
+    "runId": "48190579428",
+    "sentAt": "2026-12-08T23:51:18.095Z"
   }
 }
