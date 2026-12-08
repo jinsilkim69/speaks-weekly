@@ -3849,3 +3849,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 "한준호 이력 논란은 공정 문제…정직한 사람 자리 빼앗아" - 스페셜타임스
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 "한준호 이력 논란은 공정 문제…정직한 사람 자리 빼앗아"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMickFVX3lxTE45aFpkQjNQX1hyQVd5WDY0WmYwbzJseVFwbTBFSERSQ0FXNGZNanpVZXBrOFR0VC1vUjVHSnZYQmJXdTM1UU95TmluSnZlOXIxX0RjSy1LTVhsamg2WTZmQy1yV0wtTTVwcHVMcVZuVjFBdw?oc=5)
+
+---
+
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 부메랑 돼 돌아온 ‘양치기 소년’ 저격글…이준석 "한준호, 진실된 이력 몇 개나 되나" - JTBC
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 부메랑 돼 돌아온 ‘양치기 소년’ 저격글…이준석 "한준호, 진실된 이력 몇 개나 되나"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4VzlOV2pLNE5SX3p4NFBXVFFEV2JXWXp0Sklvc3NjSGpkU0QwX3p1cm1kV3lOTTNVY2hVandQX25scmZuZzVuVUVGbUhKMi1TeEE?oc=5)
+
+---
+
