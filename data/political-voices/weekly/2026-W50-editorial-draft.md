@@ -5071,3 +5071,29 @@
 
 ---
 
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 이준석, 단식중인 이기인 외면한 與향해 쓴소리 - www.newszoom.kr
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이준석, 단식중인 이기인 외면한 與향해 쓴소리
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiREFVX3lxTE9lZ0k5QkVhVzQ2UXg2cnVaaE5MWUwwMmh5ZWVFcTdSNS1iQVRWTmNhRTBNc0RlTjdwQ09VUmtsMWszQzZR?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump’s Truth Social Made a Staggeringly Bad Bet on Bitcoin - Futurism
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump’s Truth Social Made a Staggeringly Bad Bet on Bitcoin
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMimgFBVV95cUxOR0cxUzZmSEljYmhwZEZNbkgybVQzVHZKbDZiRjZ3Q19xNFl1dE5RaWhfRkctdmpNcDFuSUtzcV90bmNlbjduZ3VGRGk1M0dPeTFCd044WjFISWR3QmgzMWMxX280My01RzNtVVFhdTlHVFpsVDA0SnhiVGlKM0hvRTlsX19nZ1kxLWtYSDZhcW1IdVNJMWpuSHhn?oc=5)
+
+---
+
