@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-08T21:11:20.697Z",
+  "lastCheckedAt": "2026-12-08T21:21:16.132Z",
   "seenPostIds": {
     "c96737f5cf55e1f5e15cb85ffb7675f693ba47fe4311a9ddbcffc6e85706c9d9": {
       "seenAt": "2026-12-06T04:31:16.271Z",
@@ -2500,14 +2500,24 @@
       "seenAt": "2026-12-08T20:41:27.324Z",
       "title": "‘버릇없는 한동훈’ 노렸다?…김건희 문자 공개뒤 뜻밖 역풍 - 중앙일보",
       "targetName": "한동훈"
+    },
+    "455cb7a0da42a838755b760a13736f92837c2887819a964c5ed1511033b296a4": {
+      "seenAt": "2026-12-08T21:21:17.195Z",
+      "title": "이재명 대통령, 청년층의 주거 안정에 대한 정책적 지원 의지 밝혀 - 정경시사 FOCUS",
+      "targetName": "이재명"
+    },
+    "72c144272e8753e7a3173a94787ee5d7eb46118b3703a74cfe6316ba71cf41e8": {
+      "seenAt": "2026-12-08T21:21:17.807Z",
+      "title": "Senate Republican rips Trump's threat to pull US military support - WPDE",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "eea11ebd31edf55994d4f79d629ec6ecf3b8a78ef49bf25115dfdf5db8fa8430",
-    "title": "‘버릇없는 한동훈’ 노렸다?…김건희 문자 공개뒤 뜻밖 역풍 - 중앙일보",
+    "postId": "72c144272e8753e7a3173a94787ee5d7eb46118b3703a74cfe6316ba71cf41e8",
+    "title": "Senate Republican rips Trump's threat to pull US military support - WPDE",
     "bot": "jongsuk_pol_bot",
-    "runId": "48156546488",
-    "sentAt": "2026-12-08T20:41:26.585Z"
+    "runId": "48164162281",
+    "sentAt": "2026-12-08T21:21:17.490Z"
   }
 }
