@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-08T07:41:17.997Z",
+  "lastCheckedAt": "2026-12-08T07:51:22.947Z",
   "seenPostIds": {
-    "666edeb7b0c340b978251d882f881845d3a472902007cfb5e7773ea2fe8d3655": {
-      "seenAt": "2026-12-06T00:21:25.412Z",
-      "title": "조갑제 “보수의 심장에서도 ‘한동훈 배신자론’ 안 먹혀” - 문화일보",
-      "targetName": "한동훈"
-    },
-    "7b99044b00d1707c7eaa28fd95295e1d2b111c0e4549f7f247585356ac47f328": {
-      "seenAt": "2026-12-06T00:21:26.171Z",
-      "title": "정청래, '反김민석' 공세 본격화? … 오늘 국회서 기자회견 - 뉴데일리",
-      "targetName": "김민석"
-    },
-    "0ecd93c6e7c9730d7a2a0dde0253dba4f662004f2a214a539ad4dd341506cb27": {
-      "seenAt": "2026-12-06T00:21:26.919Z",
-      "title": "정청래, '反김민석' 공세 본격화? … 오늘 국회서 기자회견 - 뉴데일리",
-      "targetName": "정청래"
-    },
     "7c9973d188eddb30e5bc720620f6ebc4551f7c85ed2b517c134ee955638fd2a4": {
       "seenAt": "2026-12-06T00:31:25.982Z",
       "title": "한동훈, 한준호에 “하나둘씩 작은 거짓말 하는 사람들, 안걸리면 거짓에 탑 쌓아” - 주간경향",
@@ -2515,47 +2500,78 @@
       "seenAt": "2026-12-08T07:41:21.130Z",
       "title": "민주 ‘조희대 탄핵 사유 6가지’에, 한동훈 “여섯 글자로 ‘아무 이유 없다’” - 주간경향",
       "targetName": "한동훈"
+    },
+    "da62952d6f8c66fabfbb24c1d8065658851f9f8665ff4b29eb85864b4752668e": {
+      "seenAt": "2026-12-08T07:51:24.469Z",
+      "title": "조국혁신당 황현선 최고위원, 민주당과 합당은 신뢰 회복 선행돼야 - 전북도민일보",
+      "targetName": "조국"
+    },
+    "95f27a0c774fd1939398a1545986d9efbb05f06221dec14164c3cee3f8d078a5": {
+      "seenAt": "2026-12-08T07:51:25.110Z",
+      "title": "[인터뷰] 신장식 \"김민석, '합당' 마음 없는데 하는 척만…정청래, 공 차 놓고 뛰는 방식 아니었으면\" - SBS 뉴스",
+      "targetName": "신장식"
+    },
+    "515bb0284ce29a7a20f528d14039e1a6fbdb3286eca264c0617489681584685a": {
+      "seenAt": "2026-12-08T07:51:25.717Z",
+      "title": "與 '曺탄핵 의총' 생중계...장동혁 \"끝까지 궤변\", 한동훈 \"아무 이유 없다\" - 조세일보",
+      "targetName": "한동훈"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "da62952d6f8c66fabfbb24c1d8065658851f9f8665ff4b29eb85864b4752668e",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "조국혁신당 황현선 최고위원, 민주당과 합당은 신뢰 회복 선행돼야 - 전북도민일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQUjJ0TjBYcllSenVDVXpTLWpWdy1vNlo5SDFmYno5c0tQelVYUWZkNkNlUjZmWGVxWlFnaTFydWRMVF8xeGpuaC11TEN0QU1fTWNMM2NNOThta01qbkVabHdHblJvMVV0bWhiam5PcFBua0d6Tk14ZlBGbGFVWUNBOUtMQjBJdw?oc=5\" target=\"_blank\">조국혁신당 황현선 최고위원, 민주당과 합당은 신뢰 회복 선행돼야</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">전북도민일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUjJ0TjBYcllSenVDVXpTLWpWdy1vNlo5SDFmYno5c0tQelVYUWZkNkNlUjZmWGVxWlFnaTFydWRMVF8xeGpuaC11TEN0QU1fTWNMM2NNOThta01qbkVabHdHblJvMVV0bWhiam5PcFBua0d6Tk14ZlBGbGFVWUNBOUtMQjBJdw?oc=5",
-        "pubDate": "Tue, 08 Dec 2026 07:05:00 GMT",
-        "source": "전북도민일보",
-        "ageHours": 0.6
+        "id": "be84193e26001ad2d4828bcf7fb4db2b64f66ea0073c7b5ab6b55aa14ad45d75",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "유튜브 라이브 켠 한동훈 \"與 탄핵안, 6자로 '아무 이유 없다'\" - 이데일리",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxQcXF4UkhLQ1hGQTAzQndSWFZrc2w0bDNYYlJzeHZUTFZ1LVFhazNhUFdXRXRaWXpGTDdmR0c3Wl9GbUJjaGgyMm5rMzBMb1lXWmN0cVIxR2tieW5od1BYNmhydFo3cnJrcW1SR2JNWXZjUU9MOVhobEY4QlJOUDlNVg?oc=5\" target=\"_blank\">유튜브 라이브 켠 한동훈 \"與 탄핵안, 6자로 '아무 이유 없다'\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">이데일리</font>",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcXF4UkhLQ1hGQTAzQndSWFZrc2w0bDNYYlJzeHZUTFZ1LVFhazNhUFdXRXRaWXpGTDdmR0c3Wl9GbUJjaGgyMm5rMzBMb1lXWmN0cVIxR2tieW5od1BYNmhydFo3cnJrcW1SR2JNWXZjUU9MOVhobEY4QlJOUDlNVg?oc=5",
+        "pubDate": "Tue, 08 Dec 2026 07:46:29 GMT",
+        "source": "이데일리",
+        "ageHours": 0.1
       },
       "delivered": [],
       "archived": false
     },
     {
       "post": {
-        "id": "95f27a0c774fd1939398a1545986d9efbb05f06221dec14164c3cee3f8d078a5",
-        "targetId": "shin_jangsik",
-        "targetName": "신장식",
-        "targetTitle": "조국혁신당 원내대변인",
-        "title": "[인터뷰] 신장식 \"김민석, '합당' 마음 없는데 하는 척만…정청래, 공 차 놓고 뛰는 방식 아니었으면\" - SBS 뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9QZzdQWGRaYXlnZk1PVnVOY2JlbHB3d1pjR3lLV3h4TXJNckRpYzRmM1k0cUZLQzNObWMtRmRkcmhlTWF4a1VkQWJOZGd3UFE3bGpSRE5SNktXX2Y4TVc0TktvSFJQSlBrVEHSAWZBVV95cUxQQ1ZwQlRVRjNFNGctdEpBckxvdzNlX0VOWGRUUXVwdGxQNFJaelBFVUxRZUt1OWNwc1phTlN5SkFyWGJGcVk4NzhMZkdxN2M4UW9aRzBFRkk3MEJmRmpCSG0yX1I4Qmc?oc=5\" target=\"_blank\">[인터뷰] 신장식 \"김민석, '합당' 마음 없는데 하는 척만…정청래, 공 차 놓고 뛰는 방식 아니었으면\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SBS 뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QZzdQWGRaYXlnZk1PVnVOY2JlbHB3d1pjR3lLV3h4TXJNckRpYzRmM1k0cUZLQzNObWMtRmRkcmhlTWF4a1VkQWJOZGd3UFE3bGpSRE5SNktXX2Y4TVc0TktvSFJQSlBrVEHSAWZBVV95cUxQQ1ZwQlRVRjNFNGctdEpBckxvdzNlX0VOWGRUUXVwdGxQNFJaelBFVUxRZUt1OWNwc1phTlN5SkFyWGJGcVk4NzhMZkdxN2M4UW9aRzBFRkk3MEJmRmpCSG0yX1I4Qmc?oc=5",
-        "pubDate": "Tue, 08 Dec 2026 07:22:04 GMT",
-        "source": "SBS 뉴스",
-        "ageHours": 0.3
+        "id": "90b24c7f66e3169daddb64a3a04b7453f865be1c6808d3393960d474c2e60ee8",
+        "targetId": "song_younggil",
+        "targetName": "송영길",
+        "targetTitle": "소나무당 대표",
+        "title": "'단식 9일째' 이기인에 이재강 \"정신 차려\"·송영길 '노룩패스' - 아이뉴스24",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE50Q25YdHRDMXZYbEZJTmlKeTlZVXVUai1WclRmRC1uNjBoZHFqa0hKb3BnZ3AxNmoxcHYxN0dwRUtLWVgzLW96OXI0SE0?oc=5\" target=\"_blank\">'단식 9일째' 이기인에 이재강 \"정신 차려\"·송영길 '노룩패스'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">아이뉴스24</font>",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE50Q25YdHRDMXZYbEZJTmlKeTlZVXVUai1WclRmRC1uNjBoZHFqa0hKb3BnZ3AxNmoxcHYxN0dwRUtLWVgzLW96OXI0SE0?oc=5",
+        "pubDate": "Tue, 08 Dec 2026 05:53:50 GMT",
+        "source": "아이뉴스24",
+        "ageHours": 2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "fa4aa3fefb1f629a150471156a7b932548a886f18128ae78655f7c06be523863",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국혁신당 황현선 최고위원, 민주당과 합당은 신뢰 회복 선행돼야 - 전북도민일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQU2p0VS1RWGlvV3FTQmZDVHZYXzhTNlVWOVFPVVRSa1luX1pXeEstQS0taXA4OFJlMFA4Z3lRYm5KTWhUazNZM1lJWlZlLVk4Wi1wVE1LTTNZQVZqcjJqTTFINHVGMEJaUkFzMDdHNHJpUUhUMWd6c1RQM0xHMHJNR3hfeHVFMGM?oc=5\" target=\"_blank\">조국혁신당 황현선 최고위원, 민주당과 합당은 신뢰 회복 선행돼야</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">전북도민일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQU2p0VS1RWGlvV3FTQmZDVHZYXzhTNlVWOVFPVVRSa1luX1pXeEstQS0taXA4OFJlMFA4Z3lRYm5KTWhUazNZM1lJWlZlLVk4Wi1wVE1LTTNZQVZqcjJqTTFINHVGMEJaUkFzMDdHNHJpUUhUMWd6c1RQM0xHMHJNR3hfeHVFMGM?oc=5",
+        "pubDate": "Tue, 08 Dec 2026 07:05:00 GMT",
+        "source": "전북도민일보",
+        "ageHours": 0.8
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "b6168ebc2a51724aea4ba93a268b526612e06eb0b1e445d4ac2f2bc2cec79f05",
-    "title": "민주 ‘조희대 탄핵 사유 6가지’에, 한동훈 “여섯 글자로 ‘아무 이유 없다’” - 주간경향",
+    "postId": "515bb0284ce29a7a20f528d14039e1a6fbdb3286eca264c0617489681584685a",
+    "title": "與 '曺탄핵 의총' 생중계...장동혁 \"끝까지 궤변\", 한동훈 \"아무 이유 없다\" - 조세일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "48012738133",
-    "sentAt": "2026-12-08T07:41:20.762Z"
+    "runId": "48014187300",
+    "sentAt": "2026-12-08T07:51:25.402Z"
   }
 }

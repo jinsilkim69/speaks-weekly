@@ -4226,3 +4226,42 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당 황현선 최고위원, 민주당과 합당은 신뢰 회복 선행돼야 - 전북도민일보
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당 황현선 최고위원, 민주당과 합당은 신뢰 회복 선행돼야
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMihgFBVV95cUxQUjJ0TjBYcllSenVDVXpTLWpWdy1vNlo5SDFmYno5c0tQelVYUWZkNkNlUjZmWGVxWlFnaTFydWRMVF8xeGpuaC11TEN0QU1fTWNMM2NNOThta01qbkVabHdHblJvMVV0bWhiam5PcFBua0d6Tk14ZlBGbGFVWUNBOUtMQjBJdw?oc=5)
+
+---
+
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** [인터뷰] 신장식 "김민석, '합당' 마음 없는데 하는 척만…정청래, 공 차 놓고 뛰는 방식 아니었으면" - SBS 뉴스
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 신장식 "김민석, '합당' 마음 없는데 하는 척만…정청래, 공 차 놓고 뛰는 방식 아니었으면"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE9QZzdQWGRaYXlnZk1PVnVOY2JlbHB3d1pjR3lLV3h4TXJNckRpYzRmM1k0cUZLQzNObWMtRmRkcmhlTWF4a1VkQWJOZGd3UFE3bGpSRE5SNktXX2Y4TVc0TktvSFJQSlBrVEHSAWZBVV95cUxQQ1ZwQlRVRjNFNGctdEpBckxvdzNlX0VOWGRUUXVwdGxQNFJaelBFVUxRZUt1OWNwc1phTlN5SkFyWGJGcVk4NzhMZkdxN2M4UW9aRzBFRkk3MEJmRmpCSG0yX1I4Qmc?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 與 '曺탄핵 의총' 생중계...장동혁 "끝까지 궤변", 한동훈 "아무 이유 없다" - 조세일보
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 與 '曺탄핵 의총' 생중계...장동혁 "끝까지 궤변", 한동훈 "아무 이유 없다"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE9KcEFzWU85YTFJeHlkT1lNQmQ3OUdqMGctWlNZeGZMZkpJUlZ2VzVoU2U4SDg1T1YzbE5wWlkwV2RRNHk3VGpBQkxEX25QUjl4R0FZczhCZjg1QTZta3BULXRwT1hGSHZ1OVNFLTcwbw?oc=5)
+
+---
+
