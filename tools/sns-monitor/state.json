@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-08T16:31:16.236Z",
+  "lastCheckedAt": "2026-12-08T16:41:20.203Z",
   "seenPostIds": {
     "3c2698bae23b898fdc969fa3dc174a29f0b80b9763c9fb94f86cea3f9fdb6b4f": {
       "seenAt": "2026-12-06T04:01:14.733Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-08T16:11:16.478Z",
       "title": "Trump defends privately funded White House ballroom as a 'gift to America' - 13WHAM-TV",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "aa6a3175a69f4a3ea9ef4ff8d1a0ef575a12bb6b8a9e7e35c279c6a7dbb51b83": {
+      "seenAt": "2026-12-08T16:41:21.357Z",
+      "title": "Zelenskyy urges U.S. to pressure Russia after Trump threatens to cut aid to Ukraine - PBS",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "be221a9040688f4bd857fb57e7c04c6ec1b37e7398f8e6a78fb994c4e92164bc",
-    "title": "Trump defends privately funded White House ballroom as a 'gift to America' - 13WHAM-TV",
+    "postId": "aa6a3175a69f4a3ea9ef4ff8d1a0ef575a12bb6b8a9e7e35c279c6a7dbb51b83",
+    "title": "Zelenskyy urges U.S. to pressure Russia after Trump threatens to cut aid to Ukraine - PBS",
     "bot": "jongsuk_pol_bot",
-    "runId": "48102714307",
-    "sentAt": "2026-12-08T16:11:16.151Z"
+    "runId": "48108965038",
+    "sentAt": "2026-12-08T16:41:20.815Z"
   }
 }

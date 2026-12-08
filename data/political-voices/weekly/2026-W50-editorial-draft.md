@@ -5019,3 +5019,16 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Zelenskyy urges U.S. to pressure Russia after Trump threatens to cut aid to Ukraine - PBS
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Zelenskyy urges U.S. to pressure Russia after Trump threatens to cut aid to Ukraine
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc1ViY0w1eFFKMjhTdy1MTlpURFNjQTRKVXVqTFlFeGdaZVRDRGNpbUdXWGJmUmhRcUNza0V2RV9CVERnV1A2WFlpWW5GQTBYR0JlSkZ2ZjZqanZaUms3YnJHQURjenR4TmF5Um9IRWdWbl9aQU5aUy1BaWtncEZtYUxQYVplT0dTc2gxTjA2ZHRQV29vUzlwLW1jLUhuNUx4S2I1SjQ4N2RYajY0Y2RLZkhNTnByTkVw0gG-AUFVX3lxTE5tbVQ0NmZaRmZnZ2NrRGQxcjNZTURyb0EwV0NLN2tzRk43NDEwQzlfU25lWTZBa1NwN2JqUGZzcVFJWVIzOW16UEpLNlN2UWpMN25sNGxKc0sxUjU2ekZGRnpwWFkyYlhoeno5cTMyaWxYZklNYnNTSDJsVGdzaFdGVDZodXd0Q05nRlZOR3R1TkZ4NFlMY0Y5N0I0Tlp4NVdaUGF2aDV2TDNDQm02eHh0aGJxcEk1eXR2ek1xVEE?oc=5)
+
+---
+
