@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-08T11:41:14.588Z",
+  "lastCheckedAt": "2026-12-08T11:51:14.725Z",
   "seenPostIds": {
-    "ab817665d12c7860a5997c7dba5a55cdc149130c8b6cbd870c9019c029d3dbf0": {
-      "seenAt": "2026-12-06T02:21:16.369Z",
-      "title": "정청래, 김민석 지도부 직격…“민주당 무능·무기력, 하는 것도 되는 것도 없어” - 서울경제",
-      "targetName": "정청래"
-    },
-    "34e6227a1456669739f43efd81d237082275a89a103449f392af526a8fa85ff9": {
-      "seenAt": "2026-12-06T02:21:17.059Z",
-      "title": "[속보] 정청래 \"민주당, 국민과 멀어져…당대표 1인 중심 정당 안 돼\" - 뉴스웍스",
-      "targetName": "정청래"
-    },
     "4c7ffd8caffb0bcf2dec151368266778a811e0031b30cf307086c3d911fdac53": {
       "seenAt": "2026-12-06T02:21:17.796Z",
       "title": "민주당 정청래 전 대표 \"무기력하고 민주주의 사라진 민주당 개혁해야\" [현장영상+] - YTN",
@@ -2510,14 +2500,19 @@
       "seenAt": "2026-12-08T11:41:16.100Z",
       "title": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down - CNBC",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "5a15e4d779ef2eb5f5cb4f3d9a2c4f86cfcd647a2a3b20a6c9a99b40835b375e": {
+      "seenAt": "2026-12-08T11:51:16.092Z",
+      "title": "US shutdown threat: Can Trump pull troops globally, cut Ukraine aid? - Al Jazeera",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "f5f7bccf6887bdac749b82f469d47fc7116f797892a52180f9cd646c95147e7f",
-    "title": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down - CNBC",
+    "postId": "5a15e4d779ef2eb5f5cb4f3d9a2c4f86cfcd647a2a3b20a6c9a99b40835b375e",
+    "title": "US shutdown threat: Can Trump pull troops globally, cut Ukraine aid? - Al Jazeera",
     "bot": "jongsuk_pol_bot",
-    "runId": "48052111617",
-    "sentAt": "2026-12-08T11:41:15.800Z"
+    "runId": "48053729448",
+    "sentAt": "2026-12-08T11:51:15.462Z"
   }
 }
