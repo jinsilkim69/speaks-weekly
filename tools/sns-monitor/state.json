@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-08T15:11:27.031Z",
+  "lastCheckedAt": "2026-12-08T15:21:17.088Z",
   "seenPostIds": {
-    "d8e778ab838e494ddd65b210a0067fc189025c4383761eff5f8d93018d24b5a3": {
-      "seenAt": "2026-12-06T03:51:19.431Z",
-      "title": "Trump Media Covers $25M Margin Call as Bitcoin Sinks Below $44K - Bitbo",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "8b4e2e6015d62480762c7b4422d05ec388ab8f8aa31ed3a931114675844c922b": {
-      "seenAt": "2026-12-06T03:51:20.143Z",
-      "title": "풍향계｜말 안 하겠다던 송영길, 정청래에게 강부터 건너라 했다 - OBC 뉴스",
-      "targetName": "송영길"
-    },
-    "e55c02d240f1dec3ee7b5efc9c7a3ad48be52ca6f61694560a28ff4e6ba414b1": {
-      "seenAt": "2026-12-06T03:57:45.277Z",
-      "title": "정청래, 김민석 체제에 공개 반기 … \"민주당 무결정·무결단·무단결\" - 뉴데일리",
-      "targetName": "김민석"
-    },
     "64d1d994190b2b147dd76f282417d27fe5fc6f90911a0a906668061e928f02c8": {
       "seenAt": "2026-12-06T03:57:46.129Z",
       "title": "국힘 \"이재명 대통령 '극과 극 통해' 글에…후안무치\" - OBS경인TV",
@@ -2515,14 +2500,19 @@
       "seenAt": "2026-12-08T15:11:30.889Z",
       "title": "Trump Casts Doubt on Iran Talks - Arms Control Association",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "4e9fc9efc4d17ee020faf2b29969fed5ff12fc2135bbcd0969e0ac678bbe13d9": {
+      "seenAt": "2026-12-08T15:21:18.290Z",
+      "title": "Trump defends privately funded White House ballroom as a 'gift to America' - WJLA",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "64c1823df9e184db3904819b456610f7db5bfb96160353d0577063134ec15b8c",
-    "title": "Trump Casts Doubt on Iran Talks - Arms Control Association",
+    "postId": "4e9fc9efc4d17ee020faf2b29969fed5ff12fc2135bbcd0969e0ac678bbe13d9",
+    "title": "Trump defends privately funded White House ballroom as a 'gift to America' - WJLA",
     "bot": "jongsuk_pol_bot",
-    "runId": "48090376920",
-    "sentAt": "2026-12-08T15:11:30.539Z"
+    "runId": "48092445867",
+    "sentAt": "2026-12-08T15:21:17.735Z"
   }
 }
