@@ -3953,3 +3953,29 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump warns of troop removal from around world if government shuts down - KGW
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump warns of troop removal from around world if government shuts down
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbUkyUkhYUTBrNjRzSzhOSkhLRHg1SnRJOUM2eWNQZHZDR1kxX280VUdYY2Zhb3BiQ0Ryal85NUJyVE9TR01jUno0b243SDFFQ1A5V0VuTS1yLTR2SjNYbl81cDlCNXNOclc3c2xSNHZQeWZUMGo5anNkVHRpM2FjOWtyOVMwVjhnMFdDaFJYenUtNGgzOVNiaEJFLUJocDZyRDFjdF9pS2JaaURub3BiZUZSTGpQRVVxUjM4V3ZSQVl5X0R4ZjMyaFN1dWxELVhMRzQ2U2xvQQ?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump says Kennedy Center with neoclassical columns just one concept under consideration - The Mighty 790 KFGO
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump says Kennedy Center with neoclassical columns just one concept under consideration
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYk9rVWI5QktPMGM4Z2JqSTJUNkM3UVdmS3RYRi01TV94WTZJemt0MmdLY05hUDc1Qi1EYy10VURhNWJnSzNGTmRaSVZpZGZoenctOEJESWoyNkUwVWZOQlFjOWE5YkNLbHQxSnZvc3FvQVUwVkk4cUl6dFZQamZvOW1SMUlkVEFqUjExUm0tdnRDR3M5dTdocXBVLVFhSFRZUy0wNXNzSFlNSXdHbE85eE9pd21PbVBQ?oc=5)
+
+---
+
