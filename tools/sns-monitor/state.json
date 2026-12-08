@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-08T01:11:17.983Z",
+  "lastCheckedAt": "2026-12-08T01:21:17.554Z",
   "seenPostIds": {
-    "0db24c4b46d4772ff6eaf8803b1b7e1b2c214b886ca33d679b567fb197ad659f": {
-      "seenAt": "2026-12-05T11:51:16.111Z",
-      "title": "US: Trump appoints UN ambassador Mike Waltz as press secretary - DW.com",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "2fffb8e11e2d9d0cfc947bf58bb86516fe98b1d3589de036c46b1f849c255867": {
-      "seenAt": "2026-12-05T12:01:21.893Z",
-      "title": "TK 찾은 한동훈 \"대충하면 與 못이긴다…국힘 복귀해 선봉설 것\" - 부산일보",
-      "targetName": "한동훈"
-    },
-    "5f09bd9b05d345a465842e9b3f1785a80a8bcf1688251a1d20a1f4aee1004871": {
-      "seenAt": "2026-12-05T12:01:22.522Z",
-      "title": "한동훈 \"대충하면 못 이긴다, 합쳐야\"…영주서 국힘 복당 재확인 - 공감신문",
-      "targetName": "한동훈"
-    },
     "59be035147a06502c1560da7765b4fb396c395ff2f2df25358369464fef8f77e": {
       "seenAt": "2026-12-05T12:01:23.139Z",
       "title": "Trump names UN envoy Mike Waltz as White House press secretary - Al Jazeera",
@@ -2515,63 +2500,46 @@
       "seenAt": "2026-12-08T01:11:25.554Z",
       "title": "김민석 ‘반.분.신’ 사과…정청래 “할 말은 다 했다” - BBS불교방송",
       "targetName": "정청래"
+    },
+    "8fc72f8fbeef3728f57cb8b5ca2d3bef841fd4f2719eea776f2fc23cde193a75": {
+      "seenAt": "2026-12-08T01:21:19.075Z",
+      "title": "[시사플랫폼] 천하람, “순천 지역구는 쉽지 않은 선택…호남에 더 노력할 것” - KBS 뉴스",
+      "targetName": "천하람"
+    },
+    "bddf8154fdda68eee37d7197e6c7fea3119384a356f1b9b4328e1b904e74310a": {
+      "seenAt": "2026-12-08T01:21:19.728Z",
+      "title": "조국혁신당 “한준호 관련 의혹 유포한 적 없어” - 국민일보",
+      "targetName": "조국"
+    },
+    "d0de2c746bd34d14f5bf0a2a679fa68eff924aad3841418fec6c8a0899cbc0af": {
+      "seenAt": "2026-12-08T01:21:20.386Z",
+      "title": "정청래 조국혁신당 또 뒷통수..기자회견에 천주교 왜 분노하나? - 고발뉴스닷컴",
+      "targetName": "조국"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "8fc72f8fbeef3728f57cb8b5ca2d3bef841fd4f2719eea776f2fc23cde193a75",
-        "targetId": "cheon_haram",
-        "targetName": "천하람",
-        "targetTitle": "개혁신당 원내대표",
-        "title": "[시사플랫폼] 천하람, “순천 지역구는 쉽지 않은 선택…호남에 더 노력할 것” - KBS 뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYYWdQclIxTDJwRjJrcXV6Wm5vSEFSRWQxWVh0X1diSFZjampJSS1nS1pGeURBbGNUYmMtcGhNb1VPeV9DN1NLYU9leHB2eTlTQVV3UlhBdlZuTEU?oc=5\" target=\"_blank\">[시사플랫폼] 천하람, “순천 지역구는 쉽지 않은 선택…호남에 더 노력할 것”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBS 뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYYWdQclIxTDJwRjJrcXV6Wm5vSEFSRWQxWVh0X1diSFZjampJSS1nS1pGeURBbGNUYmMtcGhNb1VPeV9DN1NLYU9leHB2eTlTQVV3UlhBdlZuTEU?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 19:41:15 GMT",
-        "source": "KBS 뉴스",
-        "ageHours": 5.5
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "bddf8154fdda68eee37d7197e6c7fea3119384a356f1b9b4328e1b904e74310a",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "조국혁신당 “한준호 관련 의혹 유포한 적 없어” - 국민일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE90Nk9lNGRBTmJ2Q2hYdjhyMG0zdXRMU1lhYjNSZnhiQVhPbXNDYVVGSEd4Sk54Y21kTlpjQkxoX3AxZmxfQjdocXJOdnY0eU1jcHQ1MU1vY3Q?oc=5\" target=\"_blank\">조국혁신당 “한준호 관련 의혹 유포한 적 없어”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">국민일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90Nk9lNGRBTmJ2Q2hYdjhyMG0zdXRMU1lhYjNSZnhiQVhPbXNDYVVGSEd4Sk54Y21kTlpjQkxoX3AxZmxfQjdocXJOdnY0eU1jcHQ1MU1vY3Q?oc=5",
-        "pubDate": "Tue, 08 Dec 2026 00:51:29 GMT",
-        "source": "국민일보",
-        "ageHours": 0.3
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "d0de2c746bd34d14f5bf0a2a679fa68eff924aad3841418fec6c8a0899cbc0af",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "정청래 조국혁신당 또 뒷통수..기자회견에 천주교 왜 분노하나? - 고발뉴스닷컴",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9Lc0ttYmo1dFZ6T1FZalJOSmNhd1JidXdQd29kb0Q3TmdQNUZzYUdnZFdwY3JSejhlSGo3WS1SZDRNY21aV0VQN2JhN0FMQUFFTmppeEpLcWhZOUFMSFEzenplOE1NY3VRU0xrcQ?oc=5\" target=\"_blank\">정청래 조국혁신당 또 뒷통수..기자회견에 천주교 왜 분노하나?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">고발뉴스닷컴</font>",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Lc0ttYmo1dFZ6T1FZalJOSmNhd1JidXdQd29kb0Q3TmdQNUZzYUdnZFdwY3JSejhlSGo3WS1SZDRNY21aV0VQN2JhN0FMQUFFTmppeEpLcWhZOUFMSFEzenplOE1NY3VRU0xrcQ?oc=5",
-        "pubDate": "Mon, 07 Dec 2026 12:57:06 GMT",
-        "source": "고발뉴스닷컴",
-        "ageHours": 12.2
+        "id": "6e4007c9dbe5068d665b21d5d518ce4cdd42de5b4cf672b1f74a81401016ae09",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump threatens to pull troops from around the world and halt aid to Ukraine if Democrats force government shutdown - EL PAÍS English",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMi9AFBVV95cUxQZTZNSlBQM2k5UnN3NjQ1UE9PNkJDZGI2SnBLbjE3bzVacnJJQTE0X09aTmxVV19BNGYwd0RMakRZRHFGX2V5MUVQeFhJVndkdmgwR053ZEZJM2U1cTdHa05KbVB5TjFUMXQ5RjdUNWxhZ0NlUkhGa1ZscGE4TmJ0QW1tazRPUmFCMFR2WkxyRHhkT2llMXpSaGhnLXl2Y1BBV0c3T1VqVnZ4THBGeFozUXFQTm5PMUQtMkQ0UzN3RlBqeGs4ZVNXRXdwUFJtSWw2UC15bm5DVXcyS2FXU210Q29sbXFFWlpCZVFaSEtyU0ZaYmxM0gGIAkFVX3lxTE5DVUpCRTdYUkZLRFE4dC1tUUt1Ym1mS0ZRcUN2ZUwwV0Rubm1JQ3hISlU4Z1JOX2I3UE1vVGVWNVUtM01DWTRXYjAtNmViZ0pqZW5SRzRCSGpfUUxXR2VaY3BETUR6LTlQY2hSUVYyWlRtcFNyZXp6R3NwbkJ2WlNVeV9YaGtrS2pkTWhJaGYtR0libXZ2dm1fbWpTZzVJVHlHVU0wVmV6LUg2RWxob2FXLXFVYzhTTzRwMEhVWUVTeHdFbUY2eXZVTXROZlVfNzBkeldibXRGN0t6R3NSNWRVT1RPb3FqWDJzMHZwY0FvdElRUG1GVVRoWHMyNi1oc2VaYjV4bktHMg?oc=5\" target=\"_blank\">Trump threatens to pull troops from around the world and halt aid to Ukraine if Democrats force government shutdown</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EL PAÍS English</font>",
+        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQZTZNSlBQM2k5UnN3NjQ1UE9PNkJDZGI2SnBLbjE3bzVacnJJQTE0X09aTmxVV19BNGYwd0RMakRZRHFGX2V5MUVQeFhJVndkdmgwR053ZEZJM2U1cTdHa05KbVB5TjFUMXQ5RjdUNWxhZ0NlUkhGa1ZscGE4TmJ0QW1tazRPUmFCMFR2WkxyRHhkT2llMXpSaGhnLXl2Y1BBV0c3T1VqVnZ4THBGeFozUXFQTm5PMUQtMkQ0UzN3RlBqeGs4ZVNXRXdwUFJtSWw2UC15bm5DVXcyS2FXU210Q29sbXFFWlpCZVFaSEtyU0ZaYmxM0gGIAkFVX3lxTE5DVUpCRTdYUkZLRFE4dC1tUUt1Ym1mS0ZRcUN2ZUwwV0Rubm1JQ3hISlU4Z1JOX2I3UE1vVGVWNVUtM01DWTRXYjAtNmViZ0pqZW5SRzRCSGpfUUxXR2VaY3BETUR6LTlQY2hSUVYyWlRtcFNyZXp6R3NwbkJ2WlNVeV9YaGtrS2pkTWhJaGYtR0libXZ2dm1fbWpTZzVJVHlHVU0wVmV6LUg2RWxob2FXLXFVYzhTTzRwMEhVWUVTeHdFbUY2eXZVTXROZlVfNzBkeldibXRGN0t6R3NSNWRVT1RPb3FqWDJzMHZwY0FvdElRUG1GVVRoWHMyNi1oc2VaYjV4bktHMg?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 21:12:32 GMT",
+        "source": "EL PAÍS English",
+        "ageHours": 4.1
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "1e09b37edfabdbfa4ceff8e7dd7579c8d6ccf7498455517d5760828c8edb1e60",
-    "title": "김민석 ‘반.분.신’ 사과…정청래 “할 말은 다 했다” - BBS불교방송",
+    "postId": "d0de2c746bd34d14f5bf0a2a679fa68eff924aad3841418fec6c8a0899cbc0af",
+    "title": "정청래 조국혁신당 또 뒷통수..기자회견에 천주교 왜 분노하나? - 고발뉴스닷컴",
     "bot": "jongsuk_pol_bot",
-    "runId": "47960347837",
-    "sentAt": "2026-12-08T01:11:25.154Z"
+    "runId": "47961791014",
+    "sentAt": "2026-12-08T01:21:20.052Z"
   }
 }
