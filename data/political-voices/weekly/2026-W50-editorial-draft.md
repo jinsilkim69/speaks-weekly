@@ -3511,3 +3511,29 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국 "민주당, 책임회피…'세대연대형 정년연장' 논의해야" - 프레시안
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국 "민주당, 책임회피…'세대연대형 정년연장' 논의해야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE1tR0Y4Y0JBU2JuQV9GN1l5WERhRUQzcWN4Z2FsMU5HZm5EUW54LUpmRFB3a0VHUXV3dHhFejNZQjdkMlV1OHI5d2RaVjFRbkZUSXBwelZUMWpuRWdsX2VOSktoN3hHbGF1RUZJ?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** GALLERY: Trump shares new renderings for Lincoln Memorial promenade as latest D.C. project - WBMA
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] GALLERY: Trump shares new renderings for Lincoln Memorial promenade as latest D.C. project
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMi9AJBVV95cUxQTFRROEN0ODZubm14azJwY3RUTFRJeXVpaXY4d09PZnFoZ3FDS09wMHVSeVJrXzdXZkZSUXkyeWh0dGM1elB2alhQTlR0Skx4aWdVODBTWkZYdEZ6YlBCVXBSYWkwOUxuSFZIZHVNQzdmaldVUnlwNUZsUUcwQ0dkbEJ4eGJOVFpCUURIaXpGR3RzbE9Pb3FzVHZOSEtubHExWWI5cThDVV96ckd2T05JaGFpUVdIZEd6UDNLbGg5QTVQS3dWcDNHNXIzUC1YZDBQZDZHempPdk95aU9CSHBZcjEwUWlGNGQ1d0pmZ1RQRVdfQzV5a0s1NmgySmxZTFh3dVBwV0RHNTE0ZngxWTlBWGJPbHdNbHFrVjV5QUZPNVR6OTVMV0dCRlFrNjNjN3JFa1R2NnB5czVGcV9oRzFoQ2lvemZ3enU4RVNrUFduNzRxeWRqMTFHb0V1OGlmSk5MallGdkVRc0syRmVxS3ptSWQ1Ylc?oc=5)
+
+---
+
