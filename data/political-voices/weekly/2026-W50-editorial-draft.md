@@ -4525,3 +4525,29 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 “부동산 투기 비호 보도, 허위 조작 빈번…‘근거 팩트라면 무조건 비난 곤란’” - www.ppss.kr
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 “부동산 투기 비호 보도, 허위 조작 빈번…‘근거 팩트라면 무조건 비난 곤란’”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZEFVX3lxTE42RjBha1NESEI4M2dWeFl5djFmUmVwUVZIeS1QWHhUY0hPWmVvRzgtWGdRTk96UlJidlhaVVNuUEtTREt0Y1JOOWV5SEFtYnl5N3pzY0p2ZkktVXplb0lkQzNvUFg?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** "거짓말하는 머슴은 절대 안 된다" 이재명 대통령이 스스로 했던 말 - 위키트리
+
+- **수집일**: 2026-12-08 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] "거짓말하는 머슴은 절대 안 된다" 이재명 대통령이 스스로 했던 말
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJNGllaWdadXVPWEloX1ZSQ1hkZHhqbXZ5aFdxbG1lRG50S3MxaWFfV2IwX1FlRlY3bHh5WEFhTVdlRjZMVWhzY0tWam9yRjFVTXJqZjNR?oc=5)
+
+---
+
