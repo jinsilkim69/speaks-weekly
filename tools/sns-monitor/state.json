@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T07:01:15.761Z",
+  "lastCheckedAt": "2026-12-09T07:11:13.676Z",
   "seenPostIds": {
-    "ba9d1d546e540292397ad5850c89860b11cef30bab7ec8f384c1b9a6ce21d911": {
-      "seenAt": "2026-12-06T15:11:15.942Z",
-      "title": "“대표 1인 정당 아니다” 정청래, 김민석에 반기 - 중앙일보",
-      "targetName": "정청래"
-    },
-    "38d26b14e17d3b277b4bcc258694dd11ec7ab9dcb07f9198c38d98458ae33b2d": {
-      "seenAt": "2026-12-06T15:51:16.972Z",
-      "title": "동명이인 주장은 조선일보 기자 … 이호선 교수 \"68년생 한동훈 없다. 또 거짓말하면 법적 조치!\" - 뉴데일리",
-      "targetName": "한동훈"
-    },
-    "a4b9a317a9849c692ec46f1117fb5ae9edb113922619432ffaaa3bc4908f4e86": {
-      "seenAt": "2026-12-06T15:51:17.696Z",
-      "title": "신장식 조국혁신당 대표, 261206 기자회견 백블 현장본 - 의정일보",
-      "targetName": "조국"
-    },
     "7e50feecbcc23675f9d3831b0481b5233b973a8a4dfa7069c9cad6bc6e01e132": {
       "seenAt": "2026-12-06T15:51:18.416Z",
       "title": "‘8 wars won’ Trump makes outrageous new claim about Nobel Peace Prize - SILive.com",
@@ -2515,14 +2500,38 @@
       "seenAt": "2026-12-09T07:01:18.359Z",
       "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts - CNBC",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "ab0e7c421aea05b8e8bff59aba3141c015bb5fed7f8e67af43baa3b2a6f7ca69": {
+      "seenAt": "2026-12-09T07:11:15.395Z",
+      "title": "조국혁신당, 국민의힘 '찬성 법안 필리버스터' 비판 \"민생 볼모로 잡지 마십시오\" - 한국사회복지저널",
+      "targetName": "조국"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "05e524ff10cdcd84417c19f3ee3987ef7f79c0050a60ce6538e905f8aefb69da",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈 불참한 집회에서, 장동혁 “사관학교 폐교, 군 주체사상 배울 것” - 주간경향",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oeDJybEFhQ2RZTmh5dHliTVRhSHZZMV8wWDRlUGFDSllaZko5VDZ5WWdHdDJGMy1NanhUOUhVcVM2LTRUU09LNmMzMk41RDEyNEVreGRoZHhEZ1ctTlE?oc=5\" target=\"_blank\">한동훈 불참한 집회에서, 장동혁 “사관학교 폐교, 군 주체사상 배울 것”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">주간경향</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oeDJybEFhQ2RZTmh5dHliTVRhSHZZMV8wWDRlUGFDSllaZko5VDZ5WWdHdDJGMy1NanhUOUhVcVM2LTRUU09LNmMzMk41RDEyNEVreGRoZHhEZ1ctTlE?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 05:57:00 GMT",
+        "source": "주간경향",
+        "ageHours": 1.2
+      },
+      "delivered": [
+        "7feb08519b5a3fb6ed164637254ee2b714d6a2d9ee36ef370074d084638ccc5a"
+      ],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "f7ed6fdf2b876f2840e2890338d76480b80e5f4837048ef13535484177da42da",
-    "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts - CNBC",
+    "postId": "ab0e7c421aea05b8e8bff59aba3141c015bb5fed7f8e67af43baa3b2a6f7ca69",
+    "title": "조국혁신당, 국민의힘 '찬성 법안 필리버스터' 비판 \"민생 볼모로 잡지 마십시오\" - 한국사회복지저널",
     "bot": "jongsuk_pol_bot",
-    "runId": "48248391570",
-    "sentAt": "2026-12-09T07:01:18.011Z"
+    "runId": "48249824600",
+    "sentAt": "2026-12-09T07:11:14.899Z"
   }
 }
