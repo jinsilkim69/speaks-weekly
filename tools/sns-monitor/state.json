@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T00:11:17.530Z",
+  "lastCheckedAt": "2026-12-09T00:21:15.033Z",
   "seenPostIds": {
-    "249ec5ee18ae97e502a4c0c06368a750ed497c37d0d8e5e0fcc94a5849b3ae33": {
-      "seenAt": "2026-12-06T05:31:25.919Z",
-      "title": "조국혁신당 “조국 7일 독도 방문 일정 연기…기상 악화” - 채널A",
-      "targetName": "조국"
-    },
-    "406cae2c14cbf0ddce133929e34c1f1acd0d65926509bbdb6c555b4109e3fed6": {
-      "seenAt": "2026-12-06T05:41:25.229Z",
-      "title": "조국혁신당, 민주당에 8대 개혁·민생 입법 연내 처리 제안 - 굿모닝충청",
-      "targetName": "조국"
-    },
-    "3ececb19ae58794526d4397a397aae3c1b9db37c95bcbb7c0c4f4e391d8adb99": {
-      "seenAt": "2026-12-06T05:41:26.000Z",
-      "title": "조국혁신당, 조희대 탄핵안 9일 공동 발의 제안… “10일 의결하자” - 천지일보",
-      "targetName": "조국"
-    },
     "adac09f39d7b01bf4e55d7606a80748a085ba31e119b218a2b4fcbae445b6b76": {
       "seenAt": "2026-12-06T05:41:26.735Z",
       "title": "정청래 \"반분신 해소\"…김민석 \"원칙있게 정리\" - 연합뉴스TV",
@@ -2515,47 +2500,78 @@
       "seenAt": "2026-12-09T00:11:20.420Z",
       "title": "정청래, 김민석 해명에 “소도 웃을 일…SNS 말고 직접 사과하라” - 헤럴드경제",
       "targetName": "정청래"
+    },
+    "fd13b506c746d2e0f5ea7ba4059de85d82794eeb797b6ab9d6984da8657edd83": {
+      "seenAt": "2026-12-09T00:21:16.112Z",
+      "title": "이준석 “노무현 대통령 탄핵 수혜자들이 조희대 끌어내려 해” - 헤럴드경제",
+      "targetName": "이준석"
+    },
+    "20a6cc20dafb87b81c8e4882ce2d907d48244c429f8f5b296d4e516dc21fa9d0": {
+      "seenAt": "2026-12-09T00:21:16.761Z",
+      "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan? - BBC",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "41f5f77507a0fd3a71111e6b886ca1d01e53d19c8e98948b7ed7d2632b2a9ead": {
+      "seenAt": "2026-12-09T00:21:17.423Z",
+      "title": "정청래, 김민석 해명에 “소도 웃을 일…SNS 말고 직접 사과하라” - 헤럴드경제",
+      "targetName": "김민석"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "fd13b506c746d2e0f5ea7ba4059de85d82794eeb797b6ab9d6984da8657edd83",
-        "targetId": "lee_junseok",
-        "targetName": "이준석",
-        "targetTitle": "개혁신당 의원",
-        "title": "이준석 “노무현 대통령 탄핵 수혜자들이 조희대 끌어내려 해” - 헤럴드경제",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFByczFwZHZnZzUyd2I0RFZvNjlySmZjM3FzT1VPamNqTXFRUEJKYjRJTDdQU3RjTFVlVHZpd2c1cHo5LXVGdjdyYTFTaG9uby1mX2ttclp3?oc=5\" target=\"_blank\">이준석 “노무현 대통령 탄핵 수혜자들이 조희대 끌어내려 해”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">헤럴드경제</font>",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByczFwZHZnZzUyd2I0RFZvNjlySmZjM3FzT1VPamNqTXFRUEJKYjRJTDdQU3RjTFVlVHZpd2c1cHo5LXVGdjdyYTFTaG9uby1mX2ttclp3?oc=5",
-        "pubDate": "Tue, 08 Dec 2026 23:56:05 GMT",
-        "source": "헤럴드경제",
-        "ageHours": 0.3
+        "id": "feabfed094a65eeda2f37d3f7738201a7d64074d7755ef36a6a135550b9bf6d9",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "“김민석과 웃는 사진 유출 유감”…靑만찬 ‘뒤끝’ 드러낸 정청래 - 서울경제",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hazFmYVFQcmlsT3lCdUpXWkhVcy1jU1FXYWxWTGJyZWJYR05xV05LVzMxZmtxcUxfdjBlZnFxZjlwZk52M09WZTIzeUp6Rm5KU1HSAVNBVV95cUxObGFRTDB5NmRqaVZmV3pJWmdxeHg0cHNvQm9yM2Vub1NCRFlGbUtNeE5DY0Q2b2c1aFM3azhRLUJZbld1MEg2SXhBOGdLQjViRVlvbw?oc=5\" target=\"_blank\">“김민석과 웃는 사진 유출 유감”…靑만찬 ‘뒤끝’ 드러낸 정청래</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">서울경제</font>",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hazFmYVFQcmlsT3lCdUpXWkhVcy1jU1FXYWxWTGJyZWJYR05xV05LVzMxZmtxcUxfdjBlZnFxZjlwZk52M09WZTIzeUp6Rm5KU1HSAVNBVV95cUxObGFRTDB5NmRqaVZmV3pJWmdxeHg0cHNvQm9yM2Vub1NCRFlGbUtNeE5DY0Q2b2c1aFM3azhRLUJZbld1MEg2SXhBOGdLQjViRVlvbw?oc=5",
+        "pubDate": "Tue, 08 Dec 2026 08:53:39 GMT",
+        "source": "서울경제",
+        "ageHours": 15.5
       },
       "delivered": [],
       "archived": false
     },
     {
       "post": {
-        "id": "20a6cc20dafb87b81c8e4882ce2d907d48244c429f8f5b296d4e516dc21fa9d0",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan? - BBC",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HR0V5YzQ2cHN5czNLZy1ZcjZTYlNvOFNFRlBkWGZXTmFNSG0zOFVpdGhfdkIwMDJ0VnltUXlldFpIUU9OajZDTlFuUHBaM3lqZkk0Q2xySzE?oc=5\" target=\"_blank\">How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HR0V5YzQ2cHN5czNLZy1ZcjZTYlNvOFNFRlBkWGZXTmFNSG0zOFVpdGhfdkIwMDJ0VnltUXlldFpIUU9OajZDTlFuUHBaM3lqZkk0Q2xySzE?oc=5",
-        "pubDate": "Tue, 08 Dec 2026 22:09:55 GMT",
-        "source": "BBC",
-        "ageHours": 2
+        "id": "f955ec37c6ebe45f4769a963f0f489eda7a40a6f0d64bd15cdadd7555a8bc8a2",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "정청래, 김민석 해명에 “소도 웃을 일…SNS 말고 직접 사과하라” - 헤럴드경제",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FLWF1bzBSVkZGNHRqVzZZNGNwb2czUWZqdGVTYzVnX0FrM3pQWkpsb3BJcjcySTV4UmdWaVFmZ1c4UWk4YVdsSWtQd2JGN1BtYW41cW13?oc=5\" target=\"_blank\">정청래, 김민석 해명에 “소도 웃을 일…SNS 말고 직접 사과하라”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">헤럴드경제</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FLWF1bzBSVkZGNHRqVzZZNGNwb2czUWZqdGVTYzVnX0FrM3pQWkpsb3BJcjcySTV4UmdWaVFmZ1c4UWk4YVdsSWtQd2JGN1BtYW41cW13?oc=5",
+        "pubDate": "Tue, 08 Dec 2026 23:49:47 GMT",
+        "source": "헤럴드경제",
+        "ageHours": 0.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "8fe70abacb232bad2319f98fab02b27993390ad7d34fa589cc9ce6b5ffaadeb8",
+        "targetId": "lee_junseok",
+        "targetName": "이준석",
+        "targetTitle": "개혁신당 의원",
+        "title": "이준석, 이 대통령에 \"아픈 손가락이라도 일벌백계\"…한준호 겨냥 - 조세일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5vS2YwaG9NRzFRTFBOREFXeGJXSGI2bVI5ZVMybFNGZ0QwNjlXU0tMc04yaEYwY3I0V1hNaDZlbXdNT3BDMnc3WVp0cTVDYXJFSHFoWGxVd3BKVXpjNnhkR1Q2UFRuRTUxdlE?oc=5\" target=\"_blank\">이준석, 이 대통령에 \"아픈 손가락이라도 일벌백계\"…한준호 겨냥</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">조세일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vS2YwaG9NRzFRTFBOREFXeGJXSGI2bVI5ZVMybFNGZ0QwNjlXU0tMc04yaEYwY3I0V1hNaDZlbXdNT3BDMnc3WVp0cTVDYXJFSHFoWGxVd3BKVXpjNnhkR1Q2UFRuRTUxdlE?oc=5",
+        "pubDate": "Tue, 08 Dec 2026 01:59:33 GMT",
+        "source": "조세일보",
+        "ageHours": 22.4
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "8a9d207055c5bf4161401936ab212541a7127fb6162d55f59e1a4b958fa8aaf2",
+    "postId": "41f5f77507a0fd3a71111e6b886ca1d01e53d19c8e98948b7ed7d2632b2a9ead",
     "title": "정청래, 김민석 해명에 “소도 웃을 일…SNS 말고 직접 사과하라” - 헤럴드경제",
     "bot": "jongsuk_pol_bot",
-    "runId": "48193669878",
-    "sentAt": "2026-12-09T00:11:20.071Z"
+    "runId": "48195204793",
+    "sentAt": "2026-12-09T00:21:17.067Z"
   }
 }

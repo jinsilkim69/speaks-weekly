@@ -5409,3 +5409,42 @@
 
 ---
 
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 이준석 “노무현 대통령 탄핵 수혜자들이 조희대 끌어내려 해” - 헤럴드경제
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이준석 “노무현 대통령 탄핵 수혜자들이 조희대 끌어내려 해”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTFByczFwZHZnZzUyd2I0RFZvNjlySmZjM3FzT1VPamNqTXFRUEJKYjRJTDdQU3RjTFVlVHZpd2c1cHo5LXVGdjdyYTFTaG9uby1mX2ttclp3?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan? - BBC
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HR0V5YzQ2cHN5czNLZy1ZcjZTYlNvOFNFRlBkWGZXTmFNSG0zOFVpdGhfdkIwMDJ0VnltUXlldFpIUU9OajZDTlFuUHBaM3lqZkk0Q2xySzE?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래, 김민석 해명에 “소도 웃을 일…SNS 말고 직접 사과하라” - 헤럴드경제
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 김민석 해명에 “소도 웃을 일…SNS 말고 직접 사과하라”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FLWF1bzBSVkZGNHRqVzZZNGNwb2czUWZqdGVTYzVnX0FrM3pQWkpsb3BJcjcySTV4UmdWaVFmZ1c4UWk4YVdsSWtQd2JGN1BtYW41cW13?oc=5)
+
+---
+
