@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T03:01:17.928Z",
+  "lastCheckedAt": "2026-12-09T03:11:15.673Z",
   "seenPostIds": {
-    "9f18b89851f33c8d052234b8f21dcdf7dad87a3402fc11b0870cb1ee9921f682": {
-      "seenAt": "2026-12-06T08:41:15.797Z",
-      "title": "정청래 “민주당에 민주주의 사라져”…김민석 “당의 단결이 대원칙” - KBS 뉴스",
-      "targetName": "김민석"
-    },
-    "0087c797d442b8c56aeb2a89b2f22f038235d2fa082d661aa476ef073276dce6": {
-      "seenAt": "2026-12-06T08:51:22.914Z",
-      "title": "Trump calls execution of military base shooter ‘act of justice’ - The Times of Israel",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "c77c3dd9a333d292b000ed22d84f4b31f75607ba84d3dfdab1cc4172768aae0b": {
-      "seenAt": "2026-12-06T09:01:16.258Z",
-      "title": "만찬 전날 깃발 든 정청래…反김민석 불붙은 與내분 - 뉴스경남",
-      "targetName": "김민석"
-    },
     "50ca642e87c85bc56cd0afa48392a05a2fa92d10b2f86ed887fa0dae67fad441": {
       "seenAt": "2026-12-06T09:01:17.097Z",
       "title": "청와대 만찬 하루 전…정청래, '반김민석 깃발' 들었다 - 뉴스토마토",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-09T03:01:20.821Z",
       "title": "신장식 조국혁신당 대표 “농심에 파치가 났다”…제주 우박 피해 특별재난지역 촉구 - BBS불교방송",
       "targetName": "신장식"
+    },
+    "427c6f2ff3c1e57b6d27179e3cfebdbe54daca4221cb3ed182ff598713acc96c": {
+      "seenAt": "2026-12-09T03:11:16.879Z",
+      "title": "신장식 “제주 우박 피해 특별재난지역 선포…실질적 손실 보상해야” - 뉴스제주",
+      "targetName": "신장식"
+    },
+    "65977522a6ec33b16dba5965b44c3e4b2217d1cca723f4ae8a680e46735d1b8f": {
+      "seenAt": "2026-12-09T03:11:17.505Z",
+      "title": "정청래, 김민석에 “사과의 3원칙에 맞게 하시면 될 일”…갈등 여전 - 경기일보",
+      "targetName": "김민석"
+    },
+    "49ee9fbb5acd200e40fa6f4248c614b8af2fea35ce9302c25d8801a497af9a69": {
+      "seenAt": "2026-12-09T03:11:18.135Z",
+      "title": "정청래, 김민석에 “사과의 3원칙에 맞게 하시면 될 일”…갈등 여전 - 경기일보",
+      "targetName": "정청래"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "427c6f2ff3c1e57b6d27179e3cfebdbe54daca4221cb3ed182ff598713acc96c",
-        "targetId": "shin_jangsik",
-        "targetName": "신장식",
-        "targetTitle": "조국혁신당 원내대변인",
-        "title": "신장식 “제주 우박 피해 특별재난지역 선포…실질적 손실 보상해야” - 뉴스제주",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE1OQU1XcUxHS0tkbHBJMXNtanVpbnBzRGVPZDI0a3JPdUVzYzBzLUF0aEpYSmJfQ203aU5zVDRQdkpFcl80OVlGTm5kaFRkRW5aRmsxcmNNTFhOR2xjbUhha1JYekpWUlB2ajNj?oc=5\" target=\"_blank\">신장식 “제주 우박 피해 특별재난지역 선포…실질적 손실 보상해야”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스제주</font>",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1OQU1XcUxHS0tkbHBJMXNtanVpbnBzRGVPZDI0a3JPdUVzYzBzLUF0aEpYSmJfQ203aU5zVDRQdkpFcl80OVlGTm5kaFRkRW5aRmsxcmNNTFhOR2xjbUhha1JYekpWUlB2ajNj?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 02:04:55 GMT",
-        "source": "뉴스제주",
-        "ageHours": 0.3
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "65977522a6ec33b16dba5965b44c3e4b2217d1cca723f4ae8a680e46735d1b8f",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "정청래, 김민석에 “사과의 3원칙에 맞게 하시면 될 일”…갈등 여전 - 경기일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuS0JIM2w1Y3phMDc5R0FRNXBiQkVYV1piSHZiUzdxQUdJQjNaMFNrVGt4Rm9GNk9Kc2REZm9CQ1pUMFRCZ1o1NWdJNEJOX0U5WmdXTHVGbXhCTjg?oc=5\" target=\"_blank\">정청래, 김민석에 “사과의 3원칙에 맞게 하시면 될 일”…갈등 여전</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">경기일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuS0JIM2w1Y3phMDc5R0FRNXBiQkVYV1piSHZiUzdxQUdJQjNaMFNrVGt4Rm9GNk9Kc2REZm9CQ1pUMFRCZ1o1NWdJNEJOX0U5WmdXTHVGbXhCTjg?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 02:25:29 GMT",
-        "source": "경기일보",
-        "ageHours": 0.1
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "49ee9fbb5acd200e40fa6f4248c614b8af2fea35ce9302c25d8801a497af9a69",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "정청래, 김민석에 “사과의 3원칙에 맞게 하시면 될 일”…갈등 여전 - 경기일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuS0JIM2w1Y3phMDc5R0FRNXBiQkVYV1piSHZiUzdxQUdJQjNaMFNrVGt4Rm9GNk9Kc2REZm9CQ1pUMFRCZ1o1NWdJNEJOX0U5WmdXTHVGbXhCTjg?oc=5\" target=\"_blank\">정청래, 김민석에 “사과의 3원칙에 맞게 하시면 될 일”…갈등 여전</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">경기일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuS0JIM2w1Y3phMDc5R0FRNXBiQkVYV1piSHZiUzdxQUdJQjNaMFNrVGt4Rm9GNk9Kc2REZm9CQ1pUMFRCZ1o1NWdJNEJOX0U5WmdXTHVGbXhCTjg?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 02:25:29 GMT",
-        "source": "경기일보",
-        "ageHours": 0.1
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "0fb9bff8d6ca4277e7e343d99b97481c1993ea4396d9c3a12fa3bd2b8fca4d3a",
@@ -2661,13 +2613,45 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "2e3f466405ddfd95003dd6d4ce6a927f24408c4c548bbeed198366788cf1b6b5",
+        "targetId": "lee_junseok",
+        "targetName": "이준석",
+        "targetTitle": "개혁신당 의원",
+        "title": "이준석, 민주 탄돌이 직격…배지 안겨준 탄핵으로 대법원장 끌어내리나 - 세계일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE8wU2gyVXh1THJXQ0xpSmVVczNseHlLX29hWHJkNnVTOFJxd1pfZkQzWmtyVjdFNF82Mzg3OE9vV1lQclVvMnc0MlF1OHdWdU9QQjlpNdIBVEFVX3lxTE8wU2gyVXh1THJXQ0xpSmVVczNseHlLX29hWHJkNnVTOFJxd1pfZkQzWmtyVjdFNF82Mzg3OE9vV1lQclVvMnc0MlF1OHdWdU9QQjlpNQ?oc=5\" target=\"_blank\">이준석, 민주 탄돌이 직격…배지 안겨준 탄핵으로 대법원장 끌어내리나</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">세계일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8wU2gyVXh1THJXQ0xpSmVVczNseHlLX29hWHJkNnVTOFJxd1pfZkQzWmtyVjdFNF82Mzg3OE9vV1lQclVvMnc0MlF1OHdWdU9QQjlpNdIBVEFVX3lxTE8wU2gyVXh1THJXQ0xpSmVVczNseHlLX29hWHJkNnVTOFJxd1pfZkQzWmtyVjdFNF82Mzg3OE9vV1lQclVvMnc0MlF1OHdWdU9QQjlpNQ?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 01:06:23 GMT",
+        "source": "세계일보",
+        "ageHours": 2.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "ca9783619d1b103ffe2e53d19bc2bc9ddb85514c0e069883d308414ccf93eb23",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "황운하 의원, 10일 의정보고회 개최… 조국 원장 초청 특별강연도 - 시사일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE1IMXctbGNjUW1kZUpia0FNZy0zeDRMQ1IzWnFaS1dKWkZnUDh5YzFfU3hXLVRDUUNTWk5UMTNPcVJsb3A5bTdiVHQ3c3Y?oc=5\" target=\"_blank\">황운하 의원, 10일 의정보고회 개최… 조국 원장 초청 특별강연도</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">시사일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1IMXctbGNjUW1kZUpia0FNZy0zeDRMQ1IzWnFaS1dKWkZnUDh5YzFfU3hXLVRDUUNTWk5UMTNPcVJsb3A5bTdiVHQ3c3Y?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 01:21:00 GMT",
+        "source": "시사일보",
+        "ageHours": 1.8
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "127a0757d01910f463e1cae5b7b425e400f5e8fe9f850f1f891c645eecfa6a38",
-    "title": "신장식 조국혁신당 대표 “농심에 파치가 났다”…제주 우박 피해 특별재난지역 촉구 - BBS불교방송",
+    "postId": "49ee9fbb5acd200e40fa6f4248c614b8af2fea35ce9302c25d8801a497af9a69",
+    "title": "정청래, 김민석에 “사과의 3원칙에 맞게 하시면 될 일”…갈등 여전 - 경기일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "48217597691",
-    "sentAt": "2026-12-09T03:01:20.425Z"
+    "runId": "48218914203",
+    "sentAt": "2026-12-09T03:11:17.817Z"
   }
 }
