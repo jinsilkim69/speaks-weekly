@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T07:51:15.996Z",
+  "lastCheckedAt": "2026-12-09T07:58:51.732Z",
   "seenPostIds": {
-    "29f7138e3196dfb0ec5469e6ad281ae79cc13ccf8fbfe4f4813ce22b3f96d9f1": {
-      "seenAt": "2026-12-06T19:01:17.696Z",
-      "title": "'수사기록 SNS 공개' 한동훈 정조준한 경찰…법리 벽 넘을까 - 연합뉴스",
-      "targetName": "한동훈"
-    },
     "08afd5a190aab7d71b888fb6497e672562a064fdbe0d6b959cc9544f334d776a": {
       "seenAt": "2026-12-06T19:21:15.072Z",
       "title": "Trump Media’s week-old loans from the president’s crypto allies are already under strain - Citation Needed by Molly White",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-09T07:51:17.392Z",
       "title": "송영길 의원, 신안 등 섬 지역 교통·정주 여건 개선 ‘앞장’ - 남도일보",
       "targetName": "송영길"
+    },
+    "1abedacc1fbbfa8f10f02b968493736dc579fba368446095ec5fc43aed5416be": {
+      "seenAt": "2026-12-09T07:58:53.161Z",
+      "title": "천하람 “한준호 학력 허위는 당 공천업무방해…공소시효 살아있다” [정치시그널] - 채널A",
+      "targetName": "천하람"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "4618590d354d81047f24a98aa61c88453a478b36307994bfe1f449696fa57333",
-    "title": "송영길 의원, 신안 등 섬 지역 교통·정주 여건 개선 ‘앞장’ - 남도일보",
+    "postId": "1abedacc1fbbfa8f10f02b968493736dc579fba368446095ec5fc43aed5416be",
+    "title": "천하람 “한준호 학력 허위는 당 공천업무방해…공소시효 살아있다” [정치시그널] - 채널A",
     "bot": "jongsuk_pol_bot",
-    "runId": "48255503951",
-    "sentAt": "2026-12-09T07:51:16.721Z"
+    "runId": "48256587911",
+    "sentAt": "2026-12-09T07:58:52.418Z"
   }
 }

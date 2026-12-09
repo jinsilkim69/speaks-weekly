@@ -6670,3 +6670,16 @@
 
 ---
 
+## [검색 후보] 천하람 (직함 확인 필요)
+**기사 제목:** 천하람 “한준호 학력 허위는 당 공천업무방해…공소시효 살아있다” [정치시그널] - 채널A
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 천하람 “한준호 학력 허위는 당 공천업무방해…공소시효 살아있다”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiY0FVX3lxTE85aXl6akdnMjg0dThvNGN1emtpQUVPQjlqbXJLci1Id0VPejBpT01ia1l0eGtTSmlzM1lvRnpIR21Zay1EdmVBNzZsUnhIVzJVeG1LN3ZOOWFiUUd6WEszQy12Y9IBY0FVX3lxTE85aXl6akdnMjg0dThvNGN1emtpQUVPQjlqbXJLci1Id0VPejBpT01ia1l0eGtTSmlzM1lvRnpIR21Zay1EdmVBNzZsUnhIVzJVeG1LN3ZOOWFiUUd6WEszQy12Yw?oc=5)
+
+---
+
