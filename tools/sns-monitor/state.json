@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T01:01:15.202Z",
+  "lastCheckedAt": "2026-12-09T01:11:18.499Z",
   "seenPostIds": {
-    "526349b393819df4607dbdff169bd966253082b29dda7e986269ed0506801d72": {
-      "seenAt": "2026-12-06T06:24:08.004Z",
-      "title": "신장식 \"김민석, 우물쭈물 그만\"…임시국회 첫날 曺 탄핵안 의결 제안 - 데일리안",
-      "targetName": "신장식"
-    },
-    "63be3ee04ef01e24ad134d859572cb5acacee151129e404d3d20774a2a29686b": {
-      "seenAt": "2026-12-06T06:31:17.094Z",
-      "title": "정청래 '마이웨이' 선언에 與내분 격화…김민석 \"원칙있게 정리\"(종합) - 연합뉴스",
-      "targetName": "정청래"
-    },
     "0cdcc644ecb69f44833ae0993dc71e20564c824a173b6e87e048f6ab76820bc4": {
       "seenAt": "2026-12-06T06:31:17.839Z",
       "title": "조국당, 김민석 저격 “우물쭈물 말라…10일 조희대 탄핵안 의결하자” - 동아일보",
@@ -2510,14 +2500,110 @@
       "seenAt": "2026-12-09T01:01:16.859Z",
       "title": "백진숙 조국혁신당 충남도당위원장 \"완성된 곳이 아닌 완성할 곳 간다\" - OhmyNews",
       "targetName": "조국"
+    },
+    "c6bb8704f2ffab6989e091f4fe31ab6055035f4295525f7735d99d4d32ceb0bf": {
+      "seenAt": "2026-12-09T01:11:21.106Z",
+      "title": "이재명 대통령 “결혼·맞벌이가 주거 불안으로 이어져선 안 돼” - 뉴스팟",
+      "targetName": "이재명"
+    },
+    "bccde4ef4195068e6d1614481422de66980e26522cadce560aaab42dfc62404e": {
+      "seenAt": "2026-12-09T01:11:21.906Z",
+      "title": "한동훈, `법관들 자성이 먼저` 주장에 아우슈비츠 소환 `유대인 학살 항거에 자성 요구하는 격` - 매일신문",
+      "targetName": "한동훈"
+    },
+    "e2a1b9ecfc0adf2bd729b52e0cefd62acd867c94a4c6cc98b3e42d7400e879b9": {
+      "seenAt": "2026-12-09T01:11:22.732Z",
+      "title": "영주부터 사관학교 집회까지…장동혁·한동훈 신경전 고조 - 아시아경제",
+      "targetName": "한동훈"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "b66ceacc0353eb177de7f757576cae979ba82b354d2c65c0e124cc91cc927b3e",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "정청래, 김민석 ‘SNS 사과’에 “소도 웃을 일…화끈하게 직접 사과하라” - 서울경제",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XcFF2WlhvRHFDVW1lSWtYMThFTmVOdVQtMjV1X2ZWVVpiVy02cWNOeGVIOTRmN3M4WFI1OXpLZDBBVWRudHlyLTdKTDlUWDBMeGfSAVNBVV95cUxNalNHdE5kVjNVeUpOenJzVldhSW10bFk2Y3AxcTROeExlZlpHZVpwNHdRQ3RnRExKNWtxSlp5bzlwMXowdmI0SHNIN3VQSzI0eUR0VQ?oc=5\" target=\"_blank\">정청래, 김민석 ‘SNS 사과’에 “소도 웃을 일…화끈하게 직접 사과하라”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">서울경제</font>",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XcFF2WlhvRHFDVW1lSWtYMThFTmVOdVQtMjV1X2ZWVVpiVy02cWNOeGVIOTRmN3M4WFI1OXpLZDBBVWRudHlyLTdKTDlUWDBMeGfSAVNBVV95cUxNalNHdE5kVjNVeUpOenJzVldhSW10bFk2Y3AxcTROeExlZlpHZVpwNHdRQ3RnRExKNWtxSlp5bzlwMXowdmI0SHNIN3VQSzI0eUR0VQ?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 00:12:52 GMT",
+        "source": "서울경제",
+        "ageHours": 1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "2f9120935f323e7e20ede21fcd748ccfba033c13c03f9a35cbd10af6d53a73af",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "정청래, 김민석 ‘SNS 사과’에 “소도 웃을 일…화끈하게 직접 사과하라” - 서울경제",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XcFF2WlhvRHFDVW1lSWtYMThFTmVOdVQtMjV1X2ZWVVpiVy02cWNOeGVIOTRmN3M4WFI1OXpLZDBBVWRudHlyLTdKTDlUWDBMeGfSAVNBVV95cUxNalNHdE5kVjNVeUpOenJzVldhSW10bFk2Y3AxcTROeExlZlpHZVpwNHdRQ3RnRExKNWtxSlp5bzlwMXowdmI0SHNIN3VQSzI0eUR0VQ?oc=5\" target=\"_blank\">정청래, 김민석 ‘SNS 사과’에 “소도 웃을 일…화끈하게 직접 사과하라”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">서울경제</font>",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XcFF2WlhvRHFDVW1lSWtYMThFTmVOdVQtMjV1X2ZWVVpiVy02cWNOeGVIOTRmN3M4WFI1OXpLZDBBVWRudHlyLTdKTDlUWDBMeGfSAVNBVV95cUxNalNHdE5kVjNVeUpOenJzVldhSW10bFk2Y3AxcTROeExlZlpHZVpwNHdRQ3RnRExKNWtxSlp5bzlwMXowdmI0SHNIN3VQSzI0eUR0VQ?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 00:12:52 GMT",
+        "source": "서울경제",
+        "ageHours": 1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "0d3dbb527e2f651556fb81b91e68a7981874b70d2e0268c7758d1a7a80b8f4c9",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "정청래, 김민석 해명에 \"소도 웃을 일... 공개 사과해야\" - 조선일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNV0o2OFlKeUVZbVM3TkY2RGhUTG5rdGItei1qWTRGak44RUlCcjJLeVlHYTl6aGdodmJmaGJKc3Q1b2lwbnNqcDhCWEg0T0dld090MXVqWE84bk1nT0FDeHVkOEJhbGEwcDlJOFRjUC1rOGpkcTMwazdBQmFJRExQanZ1MW5vNzZGNVpZa0JUMkM?oc=5\" target=\"_blank\">정청래, 김민석 해명에 \"소도 웃을 일... 공개 사과해야\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">조선일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV0o2OFlKeUVZbVM3TkY2RGhUTG5rdGItei1qWTRGak44RUlCcjJLeVlHYTl6aGdodmJmaGJKc3Q1b2lwbnNqcDhCWEg0T0dld090MXVqWE84bk1nT0FDeHVkOEJhbGEwcDlJOFRjUC1rOGpkcTMwazdBQmFJRExQanZ1MW5vNzZGNVpZa0JUMkM?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 00:09:00 GMT",
+        "source": "조선일보",
+        "ageHours": 1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "4cab643ff729a14b9ac33955b1217ebabb854e0747068052820262fd1fefb204",
+        "targetId": "cheon_haram",
+        "targetName": "천하람",
+        "targetTitle": "개혁신당 원내대표",
+        "title": "인터뷰 전문: 천하람 “260쪽 분량 탄핵안은 시간 끌기용…헌재 심리 지연 노린 것” [정치시그널] - 채널A",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GeGJZVkF4MEQtaVk2TzBOcDJOZ243bEN5dklYNzRxM1ROWWNFNjJtVlh2cDFpajJyMFBmaGY2Q0lhMmZuMTFjN3JOUUtCS2tKV1dsR1l0YV9SdVM4WkHSAWNBVV95cUxNNEVCOGVUWGlnSjByVDJjR2VlNE1SZGp4T0VxdjBkSU8zVFR6NVZVbEx4MEFpQ1UxbGxXbEdaS1laeGFjMmlFUXR1SFJlY3NzV0lrdTE0a1FuaFdhbVhyWXFlZUE?oc=5\" target=\"_blank\">인터뷰 전문: 천하람 “260쪽 분량 탄핵안은 시간 끌기용…헌재 심리 지연 노린 것” [정치시그널]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">채널A</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GeGJZVkF4MEQtaVk2TzBOcDJOZ243bEN5dklYNzRxM1ROWWNFNjJtVlh2cDFpajJyMFBmaGY2Q0lhMmZuMTFjN3JOUUtCS2tKV1dsR1l0YV9SdVM4WkHSAWNBVV95cUxNNEVCOGVUWGlnSjByVDJjR2VlNE1SZGp4T0VxdjBkSU8zVFR6NVZVbEx4MEFpQ1UxbGxXbEdaS1laeGFjMmlFUXR1SFJlY3NzV0lrdTE0a1FuaFdhbVhyWXFlZUE?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 01:05:00 GMT",
+        "source": "채널A",
+        "ageHours": 0.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "91ee014d00ba670375f4e14c32046a28afeed1f4ebb07fae6b3c540a957d5e6e",
+        "targetId": "cheon_haram",
+        "targetName": "천하람",
+        "targetTitle": "개혁신당 원내대표",
+        "title": "윤상현·천하람·정성호의원,\"반복되는 스토킹·교제폭력, 국가 차원의 선제적 대응체계 구축 시급\" - 대한일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFBpQWZLaEJlVjRGRUpEMTZpV1lMbEZONlgyWWZCTzNJWERPQ3VTZmltczA3MVB2Sy1zYXEweTByRXlvenc0M19IcndhWVIteUlSYlhYWHFnS1JMblZXWjRTekd5V2JKbjBYbmhaUm1iYw?oc=5\" target=\"_blank\">윤상현·천하람·정성호의원,\"반복되는 스토킹·교제폭력, 국가 차원의 선제적 대응체계 구축 시급\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">대한일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpQWZLaEJlVjRGRUpEMTZpV1lMbEZONlgyWWZCTzNJWERPQ3VTZmltczA3MVB2Sy1zYXEweTByRXlvenc0M19IcndhWVIteUlSYlhYWHFnS1JMblZXWjRTekd5V2JKbjBYbmhaUm1iYw?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 01:05:05 GMT",
+        "source": "대한일보",
+        "ageHours": 0.1
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "415f7fb2fa5cf69d51055739c1171406f10e708d32515dfe4f8cf57fd7a92963",
-    "title": "백진숙 조국혁신당 충남도당위원장 \"완성된 곳이 아닌 완성할 곳 간다\" - OhmyNews",
+    "postId": "e2a1b9ecfc0adf2bd729b52e0cefd62acd867c94a4c6cc98b3e42d7400e879b9",
+    "title": "영주부터 사관학교 집회까지…장동혁·한동훈 신경전 고조 - 아시아경제",
     "bot": "jongsuk_pol_bot",
-    "runId": "48201137519",
-    "sentAt": "2026-12-09T01:01:16.557Z"
+    "runId": "48202591508",
+    "sentAt": "2026-12-09T01:11:22.320Z"
   }
 }

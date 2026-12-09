@@ -5591,3 +5591,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 “결혼·맞벌이가 주거 불안으로 이어져선 안 돼” - 뉴스팟
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 “결혼·맞벌이가 주거 불안으로 이어져선 안 돼”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBTUS1IV0o1NDBMUUNOLVpXSHlidnJpVU9hbnhLRUpsMk5sMFBBTTNMNGI2azllRVRQdjc4bHZVVXp6aU0?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈, `법관들 자성이 먼저` 주장에 아우슈비츠 소환 `유대인 학살 항거에 자성 요구하는 격` - 매일신문
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈, `법관들 자성이 먼저` 주장에 아우슈비츠 소환 `유대인 학살 항거에 자성 요구하는 격`
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOeGE5bzB4bXZrOUhQb294aWhvSVl4VFBuREhTWlZOMkVrZVhaNHo2RC1DYzBqQVl1dFBEaXRrYTBRREJIb0tULVVfMWswcFpMOUdpc29nd1BVRjJ1SnBVaXhR?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 영주부터 사관학교 집회까지…장동혁·한동훈 신경전 고조 - 아시아경제
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 영주부터 사관학교 집회까지…장동혁·한동훈 신경전 고조
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE44NThlUzBWMVd5SEhpTDFqYW9HQ3FUay0xQnlzbHg2Q2puaktISF9idmlhTGcyYXQ3bEsyZHVTZUZfX0V2UXpvUTExcUg1QjhQQW1Dc0t4MVpTMjl5WmU3Uw?oc=5)
+
+---
+
