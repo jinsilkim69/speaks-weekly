@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T14:01:18.399Z",
+  "lastCheckedAt": "2026-12-09T14:11:16.532Z",
   "seenPostIds": {
-    "5b37bcd5d79ae03e32602232cbb0da9cb4da1ba63ddf176a6cbfc9202e402558": {
-      "seenAt": "2026-12-07T02:31:16.820Z",
-      "title": "Trump Reveals Rendering of Transformed Kennedy Center Featuring Neoclassical Design - People.com",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "261ba5036526e4859c7734a320078b2ba427f6de72638d32a35038d8a7f52953": {
       "seenAt": "2026-12-07T02:32:02.060Z",
       "title": "발언하는 신장식 조국혁신당 대표 - 국제뉴스",
@@ -2505,14 +2500,24 @@
       "seenAt": "2026-12-09T14:01:19.646Z",
       "title": "정청래, 청해부대 파병연장안에 “재검토할 사안” - 한겨레",
       "targetName": "정청래"
+    },
+    "825880ec4054998ee00a80d98858ca00c4906ad9fff2e56261ad0f8353351767": {
+      "seenAt": "2026-12-09T14:11:17.857Z",
+      "title": "한동훈 vs 김형연, 조희대 대법원장 탄핵 두고 TV 토론 대선 '성사' - 아시아경제",
+      "targetName": "한동훈"
+    },
+    "b174d1aa611eaaeaf1ff065f8385d899e59e50ff0208bf9e0ffd32d5d8d9bd64": {
+      "seenAt": "2026-12-09T14:11:18.574Z",
+      "title": "\"국민 피로감 크다\"…조국혁신당 청년위, 한준호에 사퇴 촉구 - 한국경제",
+      "targetName": "조국"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "7007fc5b299df6b00748d6b0d2d87d8cec63bebcbf1d2d7047d6a53c414a7303",
-    "title": "정청래, 청해부대 파병연장안에 “재검토할 사안” - 한겨레",
+    "postId": "b174d1aa611eaaeaf1ff065f8385d899e59e50ff0208bf9e0ffd32d5d8d9bd64",
+    "title": "\"국민 피로감 크다\"…조국혁신당 청년위, 한준호에 사퇴 촉구 - 한국경제",
     "bot": "jongsuk_pol_bot",
-    "runId": "48318785240",
-    "sentAt": "2026-12-09T14:01:18.968Z"
+    "runId": "48320749660",
+    "sentAt": "2026-12-09T14:11:18.211Z"
   }
 }

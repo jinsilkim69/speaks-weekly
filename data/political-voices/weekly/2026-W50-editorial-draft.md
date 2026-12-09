@@ -7372,3 +7372,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 vs 김형연, 조희대 대법원장 탄핵 두고 TV 토론 대선 '성사' - 아시아경제
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 vs 김형연, 조희대 대법원장 탄핵 두고 TV 토론 대선 '성사'
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YM1psT2tZRjR2WXMxSXdfT2tvV3U3RlVWZGRsR1ktbDU4Vkc3TDFmNFUwNnhfRnpldVU2RHpiMmMyTWppVW9Qbm1mX2Z4S3J6Znd0ZnBBZ1lhUXVpczhoWA?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** "국민 피로감 크다"…조국혁신당 청년위, 한준호에 사퇴 촉구 - 한국경제
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] "국민 피로감 크다"…조국혁신당 청년위, 한준호에 사퇴 촉구
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE80N25VX2ZyU2ZyM1NmWldUTC1CbFUxemVmb3lMZkd4Vy1VRXhPS25YWUZSTmpRLTQtN2RWTTIycVlxZy00dU9HcnFHaWs2Y19lREk5MnB5bnY4dw?oc=5)
+
+---
+
