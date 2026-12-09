@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T12:31:29.883Z",
+  "lastCheckedAt": "2026-12-09T12:41:16.853Z",
   "seenPostIds": {
-    "39b8b38288b819e0c7420fd81ce4ae6af788169ba503bcfcebc9adecaab9fe8c": {
-      "seenAt": "2026-12-07T01:31:20.193Z",
-      "title": "박충권 \"MB '떼 놓고 가야'는 한동훈 겨냥한 것…韓, 분란의 씨앗\" - 뉴스1",
-      "targetName": "한동훈"
-    },
     "de494907b2c3eee1d1436da4d0dfdb69bf08d71549ef4aaadd64ce549bc7efdd": {
       "seenAt": "2026-12-07T01:31:20.939Z",
       "title": "野, 한동훈 복당 두고 의견차 계속 보수 궤멸 vs 총선 승리 - 아주경제",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-09T12:31:32.026Z",
       "title": "Exclusive-Trump Media targets news outlets, retail brokerages, AI agents in growth push, CEO says - San Luis Obispo Tribune",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "cba9bbe918dbda2e4648f43c6a4acf92b72e6f917b9964627d79dd10b4aaccc3": {
+      "seenAt": "2026-12-09T12:41:18.307Z",
+      "title": "조국혁신당, 서귀포 기습 우박피해 현장점검… - 서귀포방송",
+      "targetName": "조국"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "69029cc7b1f41504f3e263c3031ae9bf65b128a11a74d42dc66dc034de95b4b5",
-    "title": "Exclusive-Trump Media targets news outlets, retail brokerages, AI agents in growth push, CEO says - San Luis Obispo Tribune",
+    "postId": "cba9bbe918dbda2e4648f43c6a4acf92b72e6f917b9964627d79dd10b4aaccc3",
+    "title": "조국혁신당, 서귀포 기습 우박피해 현장점검… - 서귀포방송",
     "bot": "jongsuk_pol_bot",
-    "runId": "48302389865",
-    "sentAt": "2026-12-09T12:31:31.264Z"
+    "runId": "48304117314",
+    "sentAt": "2026-12-09T12:41:17.739Z"
   }
 }
