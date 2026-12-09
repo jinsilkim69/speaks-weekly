@@ -6176,3 +6176,42 @@
 
 ---
 
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 이준석, 민주 탄돌이 직격…배지 안겨준 탄핵으로 대법원장 끌어내리나 - 세계일보
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이준석, 민주 탄돌이 직격…배지 안겨준 탄핵으로 대법원장 끌어내리나
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVEFVX3lxTE8wU2gyVXh1THJXQ0xpSmVVczNseHlLX29hWHJkNnVTOFJxd1pfZkQzWmtyVjdFNF82Mzg3OE9vV1lQclVvMnc0MlF1OHdWdU9QQjlpNdIBVEFVX3lxTE8wU2gyVXh1THJXQ0xpSmVVczNseHlLX29hWHJkNnVTOFJxd1pfZkQzWmtyVjdFNF82Mzg3OE9vV1lQclVvMnc0MlF1OHdWdU9QQjlpNQ?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 황운하 의원, 10일 의정보고회 개최… 조국 원장 초청 특별강연도 - 시사일보
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 황운하 의원, 10일 의정보고회 개최… 조국 원장 초청 특별강연도
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1IMXctbGNjUW1kZUpia0FNZy0zeDRMQ1IzWnFaS1dKWkZnUDh5YzFfU3hXLVRDUUNTWk5UMTNPcVJsb3A5bTdiVHQ3c3Y?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래 "김민석 ‘반분신’ 해명, 소도 웃을 일…화끈하게 공개 사과하라" - JTBC
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 "김민석 ‘반분신’ 해명, 소도 웃을 일…화끈하게 공개 사과하라"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mT3VxcEpKcjVMZW9RNlhMNnJMOXVlUFEzQk5ES0Y4MXVvLTBpSDFNOF9pS1U2dzkxOUFucmtKVjlsWWtIc1RrV1pwNnUxM2ppMk9lcw?oc=5)
+
+---
+

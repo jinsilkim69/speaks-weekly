@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T03:31:18.746Z",
+  "lastCheckedAt": "2026-12-09T03:41:23.665Z",
   "seenPostIds": {
-    "c783751e899a3b25aff4b22b2a0eefcbbfcdf4a69031c5ef0b680258094e831d": {
-      "seenAt": "2026-12-06T09:41:15.102Z",
-      "title": "조국 \"참여자 안전 최우선\"…독도 방문 프로그램 연기 | - 연합투데이",
-      "targetName": "조국"
-    },
-    "b169e9d7d3fed07d09b5cb7f21b607ae1ee6d43497e5153d164ba0fdffe520c6": {
-      "seenAt": "2026-12-06T09:51:17.742Z",
-      "title": "정청래, 김민석 때리며 ‘마이웨이’ 선언…더 격화되는 與 내분 - 부산일보",
-      "targetName": "김민석"
-    },
-    "076770e915787ea7b7789b80c9032569ac5c2c257b60e3f30b67cf4e90b791e1": {
-      "seenAt": "2026-12-06T09:51:18.554Z",
-      "title": "신장식 조국혁신당 대표, 261206 기자회견 백블 현장본 - 의정일보",
-      "targetName": "신장식"
-    },
     "98cf94a7f923acc96b48d28d99875496bd14dcd0591052aa903da37a8c4d3ba9": {
       "seenAt": "2026-12-06T10:01:17.777Z",
       "title": "이재명 대통령, 청와대 관저 입주에 \"직주일치 돼 기쁘다\" - 한국경제",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-09T03:31:21.824Z",
       "title": "‘거짓말 논란’ 한준호 파동, 제2의 조국사태 우려 [여론 뒤집기] - 이데일리",
       "targetName": "조국"
+    },
+    "2e3f466405ddfd95003dd6d4ce6a927f24408c4c548bbeed198366788cf1b6b5": {
+      "seenAt": "2026-12-09T03:41:25.552Z",
+      "title": "이준석, 민주 탄돌이 직격…배지 안겨준 탄핵으로 대법원장 끌어내리나 - 세계일보",
+      "targetName": "이준석"
+    },
+    "ca9783619d1b103ffe2e53d19bc2bc9ddb85514c0e069883d308414ccf93eb23": {
+      "seenAt": "2026-12-09T03:41:26.288Z",
+      "title": "황운하 의원, 10일 의정보고회 개최… 조국 원장 초청 특별강연도 - 시사일보",
+      "targetName": "조국"
+    },
+    "ad328f55730d5cc92edd8a7886a0c400474ca9a873dad91fe993034075370f2e": {
+      "seenAt": "2026-12-09T03:41:27.015Z",
+      "title": "정청래 \"김민석 ‘반분신’ 해명, 소도 웃을 일…화끈하게 공개 사과하라\" - JTBC",
+      "targetName": "김민석"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "2e3f466405ddfd95003dd6d4ce6a927f24408c4c548bbeed198366788cf1b6b5",
-        "targetId": "lee_junseok",
-        "targetName": "이준석",
-        "targetTitle": "개혁신당 의원",
-        "title": "이준석, 민주 탄돌이 직격…배지 안겨준 탄핵으로 대법원장 끌어내리나 - 세계일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE8wU2gyVXh1THJXQ0xpSmVVczNseHlLX29hWHJkNnVTOFJxd1pfZkQzWmtyVjdFNF82Mzg3OE9vV1lQclVvMnc0MlF1OHdWdU9QQjlpNdIBVEFVX3lxTE8wU2gyVXh1THJXQ0xpSmVVczNseHlLX29hWHJkNnVTOFJxd1pfZkQzWmtyVjdFNF82Mzg3OE9vV1lQclVvMnc0MlF1OHdWdU9QQjlpNQ?oc=5\" target=\"_blank\">이준석, 민주 탄돌이 직격…배지 안겨준 탄핵으로 대법원장 끌어내리나</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">세계일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8wU2gyVXh1THJXQ0xpSmVVczNseHlLX29hWHJkNnVTOFJxd1pfZkQzWmtyVjdFNF82Mzg3OE9vV1lQclVvMnc0MlF1OHdWdU9QQjlpNdIBVEFVX3lxTE8wU2gyVXh1THJXQ0xpSmVVczNseHlLX29hWHJkNnVTOFJxd1pfZkQzWmtyVjdFNF82Mzg3OE9vV1lQclVvMnc0MlF1OHdWdU9QQjlpNQ?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 01:06:23 GMT",
-        "source": "세계일보",
-        "ageHours": 2.1
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "ca9783619d1b103ffe2e53d19bc2bc9ddb85514c0e069883d308414ccf93eb23",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "황운하 의원, 10일 의정보고회 개최… 조국 원장 초청 특별강연도 - 시사일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE1IMXctbGNjUW1kZUpia0FNZy0zeDRMQ1IzWnFaS1dKWkZnUDh5YzFfU3hXLVRDUUNTWk5UMTNPcVJsb3A5bTdiVHQ3c3Y?oc=5\" target=\"_blank\">황운하 의원, 10일 의정보고회 개최… 조국 원장 초청 특별강연도</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">시사일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1IMXctbGNjUW1kZUpia0FNZy0zeDRMQ1IzWnFaS1dKWkZnUDh5YzFfU3hXLVRDUUNTWk5UMTNPcVJsb3A5bTdiVHQ3c3Y?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 01:21:00 GMT",
-        "source": "시사일보",
-        "ageHours": 1.8
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "ad328f55730d5cc92edd8a7886a0c400474ca9a873dad91fe993034075370f2e",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "정청래 \"김민석 ‘반분신’ 해명, 소도 웃을 일…화끈하게 공개 사과하라\" - JTBC",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mT3VxcEpKcjVMZW9RNlhMNnJMOXVlUFEzQk5ES0Y4MXVvLTBpSDFNOF9pS1U2dzkxOUFucmtKVjlsWWtIc1RrV1pwNnUxM2ppMk9lcw?oc=5\" target=\"_blank\">정청래 \"김민석 ‘반분신’ 해명, 소도 웃을 일…화끈하게 공개 사과하라\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">JTBC</font>",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mT3VxcEpKcjVMZW9RNlhMNnJMOXVlUFEzQk5ES0Y4MXVvLTBpSDFNOF9pS1U2dzkxOUFucmtKVjlsWWtIc1RrV1pwNnUxM2ppMk9lcw?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 01:52:00 GMT",
-        "source": "JTBC",
-        "ageHours": 1.7
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "1947f4e3f2d90e02e8341bcb26d9e3d8a12c3217f7932e50a27089de67a1d77b",
@@ -2584,10 +2536,10 @@
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "2a849f0d736bccea006b13de9c631d1a5edc481c979103765bc370e71bf496ce",
-    "title": "‘거짓말 논란’ 한준호 파동, 제2의 조국사태 우려 [여론 뒤집기] - 이데일리",
+    "postId": "ad328f55730d5cc92edd8a7886a0c400474ca9a873dad91fe993034075370f2e",
+    "title": "정청래 \"김민석 ‘반분신’ 해명, 소도 웃을 일…화끈하게 공개 사과하라\" - JTBC",
     "bot": "jongsuk_pol_bot",
-    "runId": "48221467259",
-    "sentAt": "2026-12-09T03:31:21.429Z"
+    "runId": "48222724175",
+    "sentAt": "2026-12-09T03:41:26.658Z"
   }
 }
