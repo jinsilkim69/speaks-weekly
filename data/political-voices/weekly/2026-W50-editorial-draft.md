@@ -7099,3 +7099,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 “가짜 개혁 경계해야”.. 극단주의에 일침 > 뉴스 - 지데일리
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 “가짜 개혁 경계해야”.. 극단주의에 일침 > 뉴스
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE4zZHRwSkJ3a1FoOXczLXFtU2Y1ak5jZzRVVkFDWHJvUWNwdjRQd2hMaFVZbDBDa29Yal9uTVJjNE11YmthcUFObmE0cGFNRkpMSFkzU1VhY1lQTVJHUGxpenJ2M1NiYkpQLUdBQg?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Exclusive-Trump Media targets news outlets, retail brokerages, AI agents in growth push, CEO says - Kansas City Star
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Exclusive-Trump Media targets news outlets, retail brokerages, AI agents in growth push, CEO says
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMifEFVX3lxTE1nZXBUd3hVMnpOZURDT2cxeDZ2dWdaWEN0SUdEczh0YmZid0Y1ZDF0X2R6X1hNaEhtSEU2aml2UzlpSkR6SHM1dzVqTERmeDRWNGdFc2lMWmJyMUNoc3N6QWE5dTVhRlBJMDc0Z2hyMnpvUlYyMzBQNUhSQmQ?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump’s net worth plummets $700 million in a year thanks to Truth Social and crypto slumps - The Independent
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump’s net worth plummets $700 million in a year thanks to Truth Social and crypto slumps
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMirAFBVV95cUxPN2tSM2ZRSXBBM0lvdVE2WmxNZ1djLXhWS3J4NTdNaXV4WXpwM2QxaTJwelhmYVRHejJ2WklNeWg4WmJHbXhKeG4wZkFibUlKMXUwVjVmNXhZczlTcFBhWFBkbGIzR1lhaWVtWGtVUGpqTGZYenRRUDF1OUw1bk1ibm1aTkpaQkItTzlWc3NWdFVDSFd4ZFRwRUJibXdwdTdVRjJramhQUWZWSUdC?oc=5)
+
+---
+
