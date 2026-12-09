@@ -5864,3 +5864,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래 "김민석, SNS 사과 말고 공개적으로 말하라" - OhmyNews
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 "김민석, SNS 사과 말고 공개적으로 말하라"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTE94ejRXQXp3MVVTc3kwZ1JsbVpOc1RKa2JYZjZsbFdSbGt5X2tzeExJT2xmUi1jRHZMVW1nbXBqVmhjZFRfVTBkbTlMU1o2X0twZ2x3QjZ2ZVl2X0JvenVNMmxJSHFOOWFFUzdHLXdLRnREQlZFd3RZ0gF0QVVfeXFMT0ROUmE1NTRyVFFSQUJKbWVPZnpvVjZIOS1kMTg2R3dJd3hDNnYyaVU0TzBMOXRjQ3YwNjBaai1jYXdYWVBHZFRwZ3o1aTdyWGhzcjB3TjNmRENhc3VYU3l1RlAtUC1aeXEwVm93VUZadkl6Z3k?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 "김민석, SNS 사과 말고 공개적으로 말하라" - OhmyNews
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 "김민석, SNS 사과 말고 공개적으로 말하라"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTE94ejRXQXp3MVVTc3kwZ1JsbVpOc1RKa2JYZjZsbFdSbGt5X2tzeExJT2xmUi1jRHZMVW1nbXBqVmhjZFRfVTBkbTlMU1o2X0twZ2x3QjZ2ZVl2X0JvenVNMmxJSHFOOWFFUzdHLXdLRnREQlZFd3RZ0gF0QVVfeXFMT0ROUmE1NTRyVFFSQUJKbWVPZnpvVjZIOS1kMTg2R3dJd3hDNnYyaVU0TzBMOXRjQ3YwNjBaai1jYXdYWVBHZFRwZ3o1aTdyWGhzcjB3TjNmRENhc3VYU3l1RlAtUC1aeXEwVm93VUZadkl6Z3k?oc=5)
+
+---
+
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 이준석 “민주화운동 훈장을 도덕적 특권으로 삼아온 민주당… 한 세대의 타락” - 천지일보
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이준석 “민주화운동 훈장을 도덕적 특권으로 삼아온 민주당… 한 세대의 타락”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRMTd6RTZVM0ZUYzFzODNzSXFuSGpJa3YyMG1acGVkQk0xY2JxcV9ldkpZaFR0TTAwSEx2a01HWWRoU2lVcTgxcHRZU2FoYTJDbjNOQng0V3VmMlhGVEkwdzdBS1BmVVhTQVE?oc=5)
+
+---
+
