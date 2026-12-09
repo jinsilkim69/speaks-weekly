@@ -5487,3 +5487,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 "김민석 'SNS 해명'은 소도 웃을 일…조희대 탄핵될 것" - 연합인포맥스
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 "김민석 'SNS 해명'은 소도 웃을 일…조희대 탄핵될 것"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMicEFVX3lxTE5DSmFqSFk0TjBTNW1CMVBuZnUweVRHY3NEbnlhRFlLVVhBLUJ2V0lZOEdxbTFfUGUxS1dJd293STl3bGdkNllfLXdaQm91MHYwMDRRdnh4clZXYld6SGtJTGEtU2pRdzg5cVVGTDlocnc?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** "한동훈 옆에 세워달라"던 한준호, 의혹 확산에 대권꿈 흑역사 되나 [정국 기상대] - 데일리안
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] "한동훈 옆에 세워달라"던 한준호, 의혹 확산에 대권꿈 흑역사 되나
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMilwJBVV95cUxQY2wyako3ak5uOWlncU5YSUcxbm5sWUE1dDFOSTdWNUFVRk8wZzVCdTNLT3hnQjJBX0lHRFk3RlJKbktSQVdpU3VXRWFGaTR6UFdFTHlXcW54MGc1TU42VFJjZklvRnlIV2ttaE14LWl6TTNFWVl2OFFPOUlzNHpMdmVSVmVFMU1mTXZEZy1rdnlRVldmdG9IZ3E3ME8xMkZlMlliMHk2RDR6OHhoc2ZWTnB0VVN0ZlNrRzNYZmU1OXdKU2tLSGc0UUNmNFpFQ0tNNG5TOGNWVVE3V2R5di0ydlJ1UUN4RzRmNmFiQkY3ci04dDNEZlJyVU4xb3JrZm53YUFSR0xPUjV2Smk1blhFN0hkcmp3Z2s?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈, 조희대 대법원장 탄핵소추안 조목조목 반박…“KGB 공소장 같다” - 강원일보
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈, 조희대 대법원장 탄핵소추안 조목조목 반박…“KGB 공소장 같다”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OOEhHRVRIR2NwT3dpVFZsWkZBMGJrN3NXMFI4bjAwVWFVZDN3Zy13TTZqZ0JTa3dpSmxMWENEX3JFdGZYU0E2VG9xOWhMU1BqdWhLeXVhek14ckE?oc=5)
+
+---
+
