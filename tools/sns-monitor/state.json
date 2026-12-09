@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T12:51:17.914Z",
+  "lastCheckedAt": "2026-12-09T13:01:15.455Z",
   "seenPostIds": {
-    "4dd833735d14e2cf4dc78e1e88615c169de3adef8e8fd38858bfade75d7dbe4a": {
-      "seenAt": "2026-12-07T01:41:19.128Z",
-      "title": "조국 \"정년연장 과도기 소득공백, 국가가 '가교 소득' 보장해야\" - 아시아경제",
-      "targetName": "조국"
-    },
     "d36cbefdcce34d82901f587f19eabd09e2c287e576c97e13af747a714ad309cc": {
       "seenAt": "2026-12-07T01:41:19.843Z",
       "title": "'한동훈 복당' 갈라진 국힘…\"총선 승리 위해 필요\" vs \"분란의 씨앗\" - 이데일리",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-09T12:51:19.631Z",
       "title": "한동훈, 김형연 조국당 의원과 대법원장 탄핵 찬반 토론 - 뉴스1",
       "targetName": "조국"
+    },
+    "e26f6fb3c12581b602c156dd3a774452eaf9b367b5c102976da099e655ab40e6": {
+      "seenAt": "2026-12-09T13:01:16.637Z",
+      "title": "이재명 대통령, 집만 짓는 공급 끝낸다 > 뉴스 - 지데일리",
+      "targetName": "이재명"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "347f4a837b6f58f9f7fbc3147cf8b9f5273016f24f4c8e38f7f2aabc4bc8c1ae",
-    "title": "한동훈, 김형연 조국당 의원과 대법원장 탄핵 찬반 토론 - 뉴스1",
+    "postId": "e26f6fb3c12581b602c156dd3a774452eaf9b367b5c102976da099e655ab40e6",
+    "title": "이재명 대통령, 집만 짓는 공급 끝낸다 > 뉴스 - 지데일리",
     "bot": "jongsuk_pol_bot",
-    "runId": "48305884427",
-    "sentAt": "2026-12-09T12:51:18.907Z"
+    "runId": "48307667654",
+    "sentAt": "2026-12-09T13:01:16.078Z"
   }
 }
