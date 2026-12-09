@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T10:21:15.625Z",
+  "lastCheckedAt": "2026-12-09T10:31:18.030Z",
   "seenPostIds": {
-    "0b9cbd57d1cb553c3c63ad2ac1e7fdc454ea18e1408ecfac6e5f8d01ac49f315": {
-      "seenAt": "2026-12-06T22:51:19.705Z",
-      "title": "정청래 회견 날…조국 \"내란격퇴 연합 와해 중, 새로운 연합 만들어야\" - 뉴스1",
-      "targetName": "정청래"
-    },
-    "0857abf3ee8a04f48758522973c787f5c563bc55c6bdc973f0a5c87032952378": {
-      "seenAt": "2026-12-06T22:51:20.446Z",
-      "title": "정청래 회견 날…조국 \"내란격퇴 연합 와해 중, 새로운 연합 만들어야\" - 뉴스1",
-      "targetName": "조국"
-    },
-    "38608b51bbe47b88fa569b2dcc10ff5cbe8792ee0728a2a84220b51acf28dc64": {
-      "seenAt": "2026-12-06T23:01:15.572Z",
-      "title": "President Trump unveiled a rendering of a reimagined Kennedy Center, replacing the venue’s modernist design with neoclassical columns reminiscent of his proposed White House ballroom. The rendering depicts ornate columns and what appear to be marbl - Facebook",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "001a40ec87fc73ed686fd2d85e8c724c4ff378a64779f2f970ee80b4bbbb0fef": {
       "seenAt": "2026-12-06T23:11:15.427Z",
       "title": "'So Cute': Trump Raves About AI Babies In Bizarre Social Media Dump - Yahoo",
@@ -2515,31 +2500,24 @@
       "seenAt": "2026-12-09T10:21:18.344Z",
       "title": "김민석에 다시 포문 연 정청래… `휴전` 물 건너 간 여당 내분 - 부산일보",
       "targetName": "김민석"
+    },
+    "6497a397fee0630d6e32d5520702b99fb9cc667212f2f19a82d6dd85b40f97f6": {
+      "seenAt": "2026-12-09T10:31:19.316Z",
+      "title": "김민석에 다시 포문 연 정청래… `휴전` 물 건너 간 여당 내분 - 부산일보",
+      "targetName": "정청래"
+    },
+    "554b2c6bb1f400d32e57c40608cd44b05d3bb98b83189c85d25567ceb52cc80f": {
+      "seenAt": "2026-12-09T10:31:20.020Z",
+      "title": "정청래, 김민석에 \"소도 웃을 일\"...갈등의 늪? [앵커리포트] - YTN",
+      "targetName": "정청래"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "6497a397fee0630d6e32d5520702b99fb9cc667212f2f19a82d6dd85b40f97f6",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "김민석에 다시 포문 연 정청래… `휴전` 물 건너 간 여당 내분 - 부산일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE81WlNHRlgtcVJrUlBUVHBleldiUG1hUW1RSGhjdnhNWW55YjVSMjV3bWJmZk0wSG9vdWlpdHI2LVlEdElFSzFUMnNYYkdGSG45TWRkbkFmLVk1dzBlTnNiSHl2S3pzVHRqZnBPZ3ZSNnBIRWRK?oc=5\" target=\"_blank\">김민석에 다시 포문 연 정청래… `휴전` 물 건너 간 여당 내분</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">부산일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81WlNHRlgtcVJrUlBUVHBleldiUG1hUW1RSGhjdnhNWW55YjVSMjV3bWJmZk0wSG9vdWlpdHI2LVlEdElFSzFUMnNYYkdGSG45TWRkbkFmLVk1dzBlTnNiSHl2S3pzVHRqZnBPZ3ZSNnBIRWRK?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 09:28:52 GMT",
-        "source": "부산일보",
-        "ageHours": 0.9
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "7b5d6c26f9df499623552238e02078511e1726941ccda8acd25e2202125f2e7d",
-    "title": "김민석에 다시 포문 연 정청래… `휴전` 물 건너 간 여당 내분 - 부산일보",
+    "postId": "554b2c6bb1f400d32e57c40608cd44b05d3bb98b83189c85d25567ceb52cc80f",
+    "title": "정청래, 김민석에 \"소도 웃을 일\"...갈등의 늪? [앵커리포트] - YTN",
     "bot": "jongsuk_pol_bot",
-    "runId": "48280196022",
-    "sentAt": "2026-12-09T10:21:18.011Z"
+    "runId": "48281917194",
+    "sentAt": "2026-12-09T10:31:19.660Z"
   }
 }
