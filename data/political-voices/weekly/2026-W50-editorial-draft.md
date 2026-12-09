@@ -6761,3 +6761,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래, 김민석에 "소도 웃을 일"...갈등의 늪? [앵커리포트] - YTN
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 김민석에 "소도 웃을 일"...갈등의 늪?
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidkFVX3lxTE9kTGdMT0dmRjRYaXZNd2lZMVp3ZnZrLS1IZ05YandBby1sMlFEVUhCZVIwX3EycjBMclppNC1aV3dRZEV0cUh4aTZ1ZWJsTURfd1lKT2MyT3Y5NnVFeTdLeGxENmYzVkxWRjg1VEZRSnlhQV9WU0E?oc=5)
+
+---
+
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 더불어민주당, 이준석 의원에 "노무현 대통령 탄핵과 비교 사과하라" 촉구 - 한국사회복지저널
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 더불어민주당, 이준석 의원에 "노무현 대통령 탄핵과 비교 사과하라" 촉구
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTFBMQWZWMFFsQlB3U1JyRXFuSDJEa0tzZDNWWl9jMTJrVHRzOWNSLTFLVlBpOVg4ajhvLTZNTVNrUTRobF9mYjNWQ0trclJ2MGNFTDVCMnZvSVVUc2xPclU4ZXhNMlFwVVRBbWln?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** [메아리] 조국의 '공정'과 한준호의 '정직' - 한국일보
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국의 '공정'과 한준호의 '정직'
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE1Ha3NTUzZ6SW9vbUQ3OFRyT0ZzcnJvVVFoS2dvTm0wdVJ2aEptRlRsVld3dmZGWl9fYS0wdjc1MWxhc3Bmc25GUVhvREJQR2FvbEF3NlRCNEhtZm9pdko3OEg2TDAycktNaHVEQktn0gFzQVVfeXFMTkg5aG8xemhvdWJZa0g0amo1a0dMUG1oVkU1ZU9nUGZxc2gwdS1LaTV1WEhXVkNNUWFVMmJIeXBoZWNhbDRlcUNKbmpvWXRQQTJaMVEyOTM1amQ2MDJ2VkZhMFhiUXRlQTBGUjFqNjA3SE9hQQ?oc=5)
+
+---
+
