@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T02:01:29.676Z",
+  "lastCheckedAt": "2026-12-09T02:11:19.663Z",
   "seenPostIds": {
-    "c738a6cce353980c7d478c3ce03fbf81ec72239e3268d60abadbfe3c96e433a0": {
-      "seenAt": "2026-12-06T07:31:15.795Z",
-      "title": "장동혁·한동훈 같은 날 영주행…보수 결집 외쳤지만 해법은 엇갈려 - www.kyongbuk.co.kr",
-      "targetName": "한동훈"
-    },
-    "fc6b26ef514f56a9cc7f693c915ae8a0baed253c2ec39978e2866e6f19ee3109": {
-      "seenAt": "2026-12-06T07:31:16.430Z",
-      "title": "이재명 대통령 부부, 청와대 관저 입주…1672일 만의 복귀 - OBC 뉴스",
-      "targetName": "이재명"
-    },
-    "b0499a6155ae2ad62c402584563415d083ea4946873b582cc3ea72a999a1cd52": {
-      "seenAt": "2026-12-06T07:41:14.229Z",
-      "title": "[클로드 분석] 이재명 대통령의 '광인'관련 X 게시물 - 이론경제",
-      "targetName": "이재명"
-    },
     "997a029bb401a1a2a061c6c5fe5518c56c919987d16702c7c4d7de066b30dd7f": {
       "seenAt": "2026-12-06T07:41:14.929Z",
       "title": "한동훈, 한준호 겨냥 \"허언증·인종혐오 장관…임명하려면 해보라\" - 뉴스1",
@@ -2515,47 +2500,94 @@
       "seenAt": "2026-12-09T02:01:33.237Z",
       "title": "정청래, 김민석 해명에 \"소도 웃을 일…화끈하게 직접 사과해야\" - 이데일리",
       "targetName": "정청래"
+    },
+    "82abaab9c3b26e91aa5607ed3f53f0273fe36d8d8b0e692f24d565d946168670": {
+      "seenAt": "2026-12-09T02:11:21.383Z",
+      "title": "이준석, 민주 탄돌이 직격…배지 안겨준 탄핵으로 대법원장 끌어내리나 - 세계일보",
+      "targetName": "이준석"
+    },
+    "bb41fcd587a0f8366a0e1cb108bf87ae90d0994bbe7a47f54133f5d1cb8e70ed": {
+      "seenAt": "2026-12-09T02:11:22.198Z",
+      "title": "\"한동훈 참석하면 못하게 할 것\"…장동혁-韓 사관학교 집회 초청 충돌 - 신아일보",
+      "targetName": "한동훈"
+    },
+    "0b03f2932a66b3fd7641add3c2665b6dfc2829d2001a92f216f45c3e2e6c83fe": {
+      "seenAt": "2026-12-09T02:11:22.966Z",
+      "title": "‘법관 자성 먼저’ 주장에 한동훈 “6·25 남침 때도 ‘자성 먼저’라 할 사람들” - 시사저널",
+      "targetName": "한동훈"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "82abaab9c3b26e91aa5607ed3f53f0273fe36d8d8b0e692f24d565d946168670",
-        "targetId": "lee_junseok",
-        "targetName": "이준석",
-        "targetTitle": "개혁신당 의원",
-        "title": "이준석, 민주 탄돌이 직격…배지 안겨준 탄핵으로 대법원장 끌어내리나 - 세계일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE95T29ueE9jZi02X0RLV015VW14VC1QcF90TnN0Z1RFWVdBcVdCeGhRNVlwXzlPRU16dEJZZ3p0cTFqM3FMcE4xRHlFSGdWd2p1Si1NT2ZaeWfSAVRBVV95cUxPMFNoMlV4dUxyV0NMaUplVXMzbHh5S19vYVhyZDZ1UzhScXdaX2ZEM1prclY3RTRfNjM4NzhPb1dZUHJVbzJ3NDJRdTh3VnVPUEI5aTU?oc=5\" target=\"_blank\">이준석, 민주 탄돌이 직격…배지 안겨준 탄핵으로 대법원장 끌어내리나</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">세계일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95T29ueE9jZi02X0RLV015VW14VC1QcF90TnN0Z1RFWVdBcVdCeGhRNVlwXzlPRU16dEJZZ3p0cTFqM3FMcE4xRHlFSGdWd2p1Si1NT2ZaeWfSAVRBVV95cUxPMFNoMlV4dUxyV0NMaUplVXMzbHh5S19vYVhyZDZ1UzhScXdaX2ZEM1prclY3RTRfNjM4NzhPb1dZUHJVbzJ3NDJRdTh3VnVPUEI5aTU?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 01:06:23 GMT",
-        "source": "세계일보",
-        "ageHours": 0.6
+        "id": "ae0bad9e252887ca462bb1428804930845173948f60849acdfb55affd3010cf8",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "정청래 \"김민석, SNS 사과 말고 공개적으로 말하라\" - OhmyNews",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE94ejRXQXp3MVVTc3kwZ1JsbVpOc1RKa2JYZjZsbFdSbGt5X2tzeExJT2xmUi1jRHZMVW1nbXBqVmhjZFRfVTBkbTlMU1o2X0twZ2x3QjZ2ZVl2X0JvenVNMmxJSHFOOWFFUzdHLXdLRnREQlZFd3RZ0gF0QVVfeXFMT0ROUmE1NTRyVFFSQUJKbWVPZnpvVjZIOS1kMTg2R3dJd3hDNnYyaVU0TzBMOXRjQ3YwNjBaai1jYXdYWVBHZFRwZ3o1aTdyWGhzcjB3TjNmRENhc3VYU3l1RlAtUC1aeXEwVm93VUZadkl6Z3k?oc=5\" target=\"_blank\">정청래 \"김민석, SNS 사과 말고 공개적으로 말하라\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OhmyNews</font>",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94ejRXQXp3MVVTc3kwZ1JsbVpOc1RKa2JYZjZsbFdSbGt5X2tzeExJT2xmUi1jRHZMVW1nbXBqVmhjZFRfVTBkbTlMU1o2X0twZ2x3QjZ2ZVl2X0JvenVNMmxJSHFOOWFFUzdHLXdLRnREQlZFd3RZ0gF0QVVfeXFMT0ROUmE1NTRyVFFSQUJKbWVPZnpvVjZIOS1kMTg2R3dJd3hDNnYyaVU0TzBMOXRjQ3YwNjBaai1jYXdYWVBHZFRwZ3o1aTdyWGhzcjB3TjNmRENhc3VYU3l1RlAtUC1aeXEwVm93VUZadkl6Z3k?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 01:43:00 GMT",
+        "source": "OhmyNews",
+        "ageHours": 0.5
       },
       "delivered": [],
       "archived": false
     },
     {
       "post": {
-        "id": "bb41fcd587a0f8366a0e1cb108bf87ae90d0994bbe7a47f54133f5d1cb8e70ed",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "\"한동훈 참석하면 못하게 할 것\"…장동혁-韓 사관학교 집회 초청 충돌 - 신아일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBCd2d5UTAxTlNQZGhXUllqVGxuakZhU29fV2FLbjF1M2lPazduOFVEbFJIU3BUdW96Y0JQV1dnRFFOMkx2WkFOeG84NHZqRGVKMmZVaWpmVVlOUnF4cHlSSlRTN2UtenNYN3ltZEw2elU?oc=5\" target=\"_blank\">\"한동훈 참석하면 못하게 할 것\"…장동혁-韓 사관학교 집회 초청 충돌</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">신아일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCd2d5UTAxTlNQZGhXUllqVGxuakZhU29fV2FLbjF1M2lPazduOFVEbFJIU3BUdW96Y0JQV1dnRFFOMkx2WkFOeG84NHZqRGVKMmZVaWpmVVlOUnF4cHlSSlRTN2UtenNYN3ltZEw2elU?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 01:46:52 GMT",
-        "source": "신아일보",
-        "ageHours": 0.2
+        "id": "6c1645deb0ae7ae6b98453b6eba6191845931365c7d420ff3819ebea4e8259fb",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "정청래 \"김민석, SNS 사과 말고 공개적으로 말하라\" - OhmyNews",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE94ejRXQXp3MVVTc3kwZ1JsbVpOc1RKa2JYZjZsbFdSbGt5X2tzeExJT2xmUi1jRHZMVW1nbXBqVmhjZFRfVTBkbTlMU1o2X0twZ2x3QjZ2ZVl2X0JvenVNMmxJSHFOOWFFUzdHLXdLRnREQlZFd3RZ0gF0QVVfeXFMT0ROUmE1NTRyVFFSQUJKbWVPZnpvVjZIOS1kMTg2R3dJd3hDNnYyaVU0TzBMOXRjQ3YwNjBaai1jYXdYWVBHZFRwZ3o1aTdyWGhzcjB3TjNmRENhc3VYU3l1RlAtUC1aeXEwVm93VUZadkl6Z3k?oc=5\" target=\"_blank\">정청래 \"김민석, SNS 사과 말고 공개적으로 말하라\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OhmyNews</font>",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94ejRXQXp3MVVTc3kwZ1JsbVpOc1RKa2JYZjZsbFdSbGt5X2tzeExJT2xmUi1jRHZMVW1nbXBqVmhjZFRfVTBkbTlMU1o2X0twZ2x3QjZ2ZVl2X0JvenVNMmxJSHFOOWFFUzdHLXdLRnREQlZFd3RZ0gF0QVVfeXFMT0ROUmE1NTRyVFFSQUJKbWVPZnpvVjZIOS1kMTg2R3dJd3hDNnYyaVU0TzBMOXRjQ3YwNjBaai1jYXdYWVBHZFRwZ3o1aTdyWGhzcjB3TjNmRENhc3VYU3l1RlAtUC1aeXEwVm93VUZadkl6Z3k?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 01:43:00 GMT",
+        "source": "OhmyNews",
+        "ageHours": 0.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "6c41f7e76326ce6c5e983d07e39c226f62f16c0a29f2e1db1de312e279daf0d6",
+        "targetId": "lee_junseok",
+        "targetName": "이준석",
+        "targetTitle": "개혁신당 의원",
+        "title": "이준석 “민주화운동 훈장을 도덕적 특권으로 삼아온 민주당… 한 세대의 타락” - 천지일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBRMTd6RTZVM0ZUYzFzODNzSXFuSGpJa3YyMG1acGVkQk0xY2JxcV9ldkpZaFR0TTAwSEx2a01HWWRoU2lVcTgxcHRZU2FoYTJDbjNOQng0V3VmMlhGVEkwdzdBS1BmVVhTQVE?oc=5\" target=\"_blank\">이준석 “민주화운동 훈장을 도덕적 특권으로 삼아온 민주당… 한 세대의 타락”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">천지일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRMTd6RTZVM0ZUYzFzODNzSXFuSGpJa3YyMG1acGVkQk0xY2JxcV9ldkpZaFR0TTAwSEx2a01HWWRoU2lVcTgxcHRZU2FoYTJDbjNOQng0V3VmMlhGVEkwdzdBS1BmVVhTQVE?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 01:19:00 GMT",
+        "source": "천지일보",
+        "ageHours": 0.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "2be9b8b7a12039aab4aba9ad10c32dbc841f99041550fdefd3bdbb1ecc67fe54",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "황운하, 10일 대전서 의정보고회…조국 특강 - 굿모닝충청",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE1kQ2xidzV5aHFYUllyQUJGVS1OU21pUUFXcHNRWXRJZGlJbEh2ZjZudGdGUjQwRzNQQjlweGlIUzlpd3I5OHBLNTRVempnUExfOXByb3h2U0JXTHkweV90Q0FsUEFaenlpTndyRFpJZnZlZw?oc=5\" target=\"_blank\">황운하, 10일 대전서 의정보고회…조국 특강</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">굿모닝충청</font>",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kQ2xidzV5aHFYUllyQUJGVS1OU21pUUFXcHNRWXRJZGlJbEh2ZjZudGdGUjQwRzNQQjlweGlIUzlpd3I5OHBLNTRVempnUExfOXByb3h2U0JXTHkweV90Q0FsUEFaenlpTndyRFpJZnZlZw?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 01:51:36 GMT",
+        "source": "굿모닝충청",
+        "ageHours": 0.3
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "73d5e40dadf850f57335b7640dfabb26e8eb27eeb1c7e938108e4c296ac1d64e",
-    "title": "정청래, 김민석 해명에 \"소도 웃을 일…화끈하게 직접 사과해야\" - 이데일리",
+    "postId": "0b03f2932a66b3fd7641add3c2665b6dfc2829d2001a92f216f45c3e2e6c83fe",
+    "title": "‘법관 자성 먼저’ 주장에 한동훈 “6·25 남침 때도 ‘자성 먼저’라 할 사람들” - 시사저널",
     "bot": "jongsuk_pol_bot",
-    "runId": "48209584698",
-    "sentAt": "2026-12-09T02:01:32.868Z"
+    "runId": "48210971316",
+    "sentAt": "2026-12-09T02:11:22.564Z"
   }
 }

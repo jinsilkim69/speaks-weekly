@@ -5825,3 +5825,42 @@
 
 ---
 
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 이준석, 민주 탄돌이 직격…배지 안겨준 탄핵으로 대법원장 끌어내리나 - 세계일보
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이준석, 민주 탄돌이 직격…배지 안겨준 탄핵으로 대법원장 끌어내리나
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWEFVX3lxTE95T29ueE9jZi02X0RLV015VW14VC1QcF90TnN0Z1RFWVdBcVdCeGhRNVlwXzlPRU16dEJZZ3p0cTFqM3FMcE4xRHlFSGdWd2p1Si1NT2ZaeWfSAVRBVV95cUxPMFNoMlV4dUxyV0NMaUplVXMzbHh5S19vYVhyZDZ1UzhScXdaX2ZEM1prclY3RTRfNjM4NzhPb1dZUHJVbzJ3NDJRdTh3VnVPUEI5aTU?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** "한동훈 참석하면 못하게 할 것"…장동혁-韓 사관학교 집회 초청 충돌 - 신아일보
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] "한동훈 참석하면 못하게 할 것"…장동혁-韓 사관학교 집회 초청 충돌
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMicEFVX3lxTFBCd2d5UTAxTlNQZGhXUllqVGxuakZhU29fV2FLbjF1M2lPazduOFVEbFJIU3BUdW96Y0JQV1dnRFFOMkx2WkFOeG84NHZqRGVKMmZVaWpmVVlOUnF4cHlSSlRTN2UtenNYN3ltZEw2elU?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** ‘법관 자성 먼저’ 주장에 한동훈 “6·25 남침 때도 ‘자성 먼저’라 할 사람들” - 시사저널
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] ‘법관 자성 먼저’ 주장에 한동훈 “6·25 남침 때도 ‘자성 먼저’라 할 사람들”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTFBrWUFiODc1dzRXQ2ZIYW1wYVRXY0Rnck94WmVrN1ZQeWZPRjh2cTd4R05iWkV5UWJZU01FZndOeTlTMDZNWGpQcVZIZUdrNS1GX0tIdXZjbF9wRlpPM2txZ3oxb1hDekE5R2pId1hNc9IBc0FVX3lxTE5NNlBRdmo0MWJrSlBRVFVzcmhGSnM5d2lyaHRPQ0RFbXd4Nlg3d1VQTG00YzJENVIyU1dHTl9XR0FNYnpad0laT3dZcVRGbkhhMGJwdkszeGZxbTdUdE1vTFE2R3l4dWZ6TWV2TEgzZld1RlE?oc=5)
+
+---
+
