@@ -6358,3 +6358,29 @@
 
 ---
 
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길, 전북 찾아 ‘대전환 5대 비전’ 제시...새만금·미래산업 구상 밝혀 - 투데이신문
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길, 전북 찾아 ‘대전환 5대 비전’ 제시...새만금·미래산업 구상 밝혀
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE9LRkVpYnZFSVBNYlFUSkh1QUlrcFBWaFNERzJpWVRTSUV3UFpaYTFkMXoyQnVMSml0TnVUUURTZUtFc0NPNzhWdmNjaENlYnp2UmNkaFI3bEE3UWVXNTY2Yi02UV9XaVJTQVdz0gFvQVVfeXFMTWNmZ05RNzJlOE5vaUZYN0tDMURXM1FjMFBTYlZZTldXRGtCWElJVnNjN2QteS1HVm15N2txTVlIenFsVFYwRzVLZE85TGE4SEltTHBSTlpIeUw4T0V5TTlteEFIRjRhME5mUm9wQ2pB?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당, 제주 우박 피해지 특별재난지역 선포 촉구 - 매일경제 마켓
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당, 제주 우박 피해지 특별재난지역 선포 촉구
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmakM5SGMtZGhQVUdoaktsQ3hmNXF2YW5CRTN4bmhBMEFTMVFZS1RidnFqb2lseUdsOXd5RW9CTnFOZ2xHOVZMWnRPNlU4cTUzV3c?oc=5)
+
+---
+
