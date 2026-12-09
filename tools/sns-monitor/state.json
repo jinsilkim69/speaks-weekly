@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-09T13:51:18.298Z",
+  "lastCheckedAt": "2026-12-09T14:01:18.399Z",
   "seenPostIds": {
     "5b37bcd5d79ae03e32602232cbb0da9cb4da1ba63ddf176a6cbfc9202e402558": {
       "seenAt": "2026-12-07T02:31:16.820Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-09T13:41:22.197Z",
       "title": "Trump directly emailed Federal Reserve governors ahead of rate decision - The Hill",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "7007fc5b299df6b00748d6b0d2d87d8cec63bebcbf1d2d7047d6a53c414a7303": {
+      "seenAt": "2026-12-09T14:01:19.646Z",
+      "title": "정청래, 청해부대 파병연장안에 “재검토할 사안” - 한겨레",
+      "targetName": "정청래"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "b85fcc6da2e6113e108d3791cf012fd14b4b42d789640bf831b8809a6d63e317",
-    "title": "Trump directly emailed Federal Reserve governors ahead of rate decision - The Hill",
+    "postId": "7007fc5b299df6b00748d6b0d2d87d8cec63bebcbf1d2d7047d6a53c414a7303",
+    "title": "정청래, 청해부대 파병연장안에 “재검토할 사안” - 한겨레",
     "bot": "jongsuk_pol_bot",
-    "runId": "48315009644",
-    "sentAt": "2026-12-09T13:41:21.810Z"
+    "runId": "48318785240",
+    "sentAt": "2026-12-09T14:01:18.968Z"
   }
 }
