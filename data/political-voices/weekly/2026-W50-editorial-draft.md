@@ -6267,3 +6267,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** “장동혁이 막아” “사실무근”…장동혁, 한동훈 ‘집회 참석’ 놓고 또 충돌 - 중앙일보
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] “장동혁이 막아” “사실무근”…장동혁, 한동훈 ‘집회 참석’ 놓고 또 충돌
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YLUtkSXJVbWR4VGs1SEFjZVd3a2JhXzJWTUpUdy1XVUlRNVpEMDNSdi1ERGdxUDdkZ09taFA2Q3hnSVBkRjZUU09ndE1sUmhHMkdZUGdR?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 황운하 의원, 10일 의정보고회 개최…조국 원장 초청 특별강연도 - 뉴스홈(newshome)
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 황운하 의원, 10일 의정보고회 개최…조국 원장 초청 특별강연도
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE1CYVh1N2lFMWR5MERhd2NEV3kwODhsSFZTLXd0Vk5HbVRLQlJqM0xoN1NkRTVIVjQ5ZzEtRUhWRzRkWEdqNlJhUVJxd2tvRUZqNC15aWhINmFCSUU3RGg1YllzTmJLY0R4WjdsZnZB?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts - CNBC
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMif0FVX3lxTE5BRUstVHctSk5KTGNkMEpFSGZ4c05kSm5KQUNXSU5Fc3B3X3RyNWRkbDZ0N1g0bWZ2NVdmY19DYjNHa0xROWs2eVlZUVA3Z3hadm1PMTRzRHhXQnJPSkN2NHpBRmtRQl90Q2NDSlNVY1FFMjJOZkd1MXpVYUZoM03SAYQBQVVfeXFMTVhDMy1Uck9JQmpjdmhWUXVINGo5d3ZrbFdPQWE3UHAyaXlTcEc2bTRKanlHNWgzemQwQWZtblFGWXhtSmF0emNqcHpzd042d1dlUE5GOVdSS1pzdDRRdUMwRm1Pall5QlNEQ0JQUjdIbnNkMGF6MjQ0cTNRdWxsNVpxX0VG?oc=5)
+
+---
+
