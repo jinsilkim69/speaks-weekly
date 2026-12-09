@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T15:01:20.452Z",
+  "lastCheckedAt": "2026-12-09T15:11:16.426Z",
   "seenPostIds": {
-    "3898242baaa4afb192590650a44bff8b20e8b7d6de1e98944ba6801f6f0a02df": {
-      "seenAt": "2026-12-07T02:51:16.021Z",
-      "title": "[에디터 시선] 한남동 떠난 이재명 대통령, 청와대에서 지켜야 할 약속 - https://www.standingout.kr/",
-      "targetName": "이재명"
-    },
     "bdd82b1defc8a7df7c5ab121857a4889a61c5badd77a1b03b58035ecb3e21ee5": {
       "seenAt": "2026-12-07T02:51:16.627Z",
       "title": "10개월 만에 칼 빼든 한동훈 - 일요시사",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-09T15:01:21.979Z",
       "title": "한동훈, ‘조희대 탄핵’ 추진단장과 붙는다…‘생방송 토론’ 성사 - 시사저널",
       "targetName": "한동훈"
+    },
+    "ee73c7f5e5804aec4064ddb4ee30cc5af4fe13d0a831610fa29c0088e5c47f7a": {
+      "seenAt": "2026-12-09T15:11:17.903Z",
+      "title": "이재명 대통령, 영등포 쪽방촌 일대 방문.....정비사업의 추진 방향과 기존 주민들 주거 안정 방안 논의 - 정경시사 FOCUS",
+      "targetName": "이재명"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "0d0abbc1173601a9274b022ef64992a26521955dac7ca8901ff8a17e32c9ded8",
-    "title": "한동훈, ‘조희대 탄핵’ 추진단장과 붙는다…‘생방송 토론’ 성사 - 시사저널",
+    "postId": "ee73c7f5e5804aec4064ddb4ee30cc5af4fe13d0a831610fa29c0088e5c47f7a",
+    "title": "이재명 대통령, 영등포 쪽방촌 일대 방문.....정비사업의 추진 방향과 기존 주민들 주거 안정 방안 논의 - 정경시사 FOCUS",
     "bot": "jongsuk_pol_bot",
-    "runId": "48330952595",
-    "sentAt": "2026-12-09T15:01:21.240Z"
+    "runId": "48333054688",
+    "sentAt": "2026-12-09T15:11:17.302Z"
   }
 }

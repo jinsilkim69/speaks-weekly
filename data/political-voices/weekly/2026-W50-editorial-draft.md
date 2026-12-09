@@ -7437,3 +7437,16 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령, 영등포 쪽방촌 일대 방문.....정비사업의 추진 방향과 기존 주민들 주거 안정 방안 논의 - 정경시사 FOCUS
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령, 영등포 쪽방촌 일대 방문.....정비사업의 추진 방향과 기존 주민들 주거 안정 방안 논의
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VakF0ZG5peC04V1h4OFc5VjIxSUJGanZmanZNRVZsNjJVSkxxaVhObXFCZEdMUHh5TzBiYjJvTTJqbjFYSF96NHdWRVM3TmJEU0lBUC11OXlKOW1xUzA1OGFTVnYycDhD?oc=5)
+
+---
+
