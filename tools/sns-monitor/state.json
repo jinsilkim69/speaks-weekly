@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T06:11:24.045Z",
+  "lastCheckedAt": "2026-12-09T06:21:19.448Z",
   "seenPostIds": {
-    "a1f0e55301e34b4605b07b8814c2fcfdd273e1d804bd7c9ebbb2b8b1cf2a87e9": {
-      "seenAt": "2026-12-06T13:11:19.856Z",
-      "title": "Trump brags about US deaths and rages over ‘trash island’ in latest meltdown - Irish Star",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "f65577d2f01cc808d6206b71d9159df37c4471f371ed6c3d39238ac004bb6a60": {
       "seenAt": "2026-12-06T13:21:20.239Z",
       "title": "이재명 대통령 부부, 청와대 관저 입주…복귀 마무리 - 경기일보",
@@ -2505,14 +2500,46 @@
       "seenAt": "2026-12-09T06:11:25.855Z",
       "title": "황운하 의원, 10일 의정보고회…조국 원장 특별강연도 - 충청매일",
       "targetName": "조국"
+    },
+    "57ea919007be15988575ee0d20005197558d17be8fabe6e528b84c9665c9f48e": {
+      "seenAt": "2026-12-09T06:21:20.981Z",
+      "title": "이준석 ˝한준호·강유정 후보자 지명 철회해야˝…인사검증 책임론 제기:경찰연합신문 - 경찰연합신문",
+      "targetName": "이준석"
+    },
+    "1d5f12c7953c1bd0b7fbd9971d27197e835a46660b87e3601dc0fc91f9d6d99b": {
+      "seenAt": "2026-12-09T06:21:21.740Z",
+      "title": "조국혁신당 신장식, 제주 우박 피해 현장 찾아… 특별재난지역 선포 촉구 - 천지일보",
+      "targetName": "조국"
+    },
+    "ae886ede0c97e0e8cf6090440d44f42bd5f4843775a8536ec3d335324777549e": {
+      "seenAt": "2026-12-09T06:21:22.498Z",
+      "title": "신장식 의원, 겨울 수급채소 가격안정 정책토론회 개최 - 일간투데이",
+      "targetName": "신장식"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "36d5d22d47660fc9245a071206d26703f00634f3e3a913bd00e4515c23f700ae",
+        "targetId": "shin_jangsik",
+        "targetName": "신장식",
+        "targetTitle": "조국혁신당 원내대변인",
+        "title": "조국혁신당 신장식, 제주 우박 피해 현장 찾아… 특별재난지역 선포 촉구 - 천지일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5Eb3o0UjdNTHRiT2YzTTROLUtiT2FpSk9jTXluUU9RY1BHVXQ1V051QlRnWGpJLVJDNjNDRkhDaFFkMGhMUzAyRE8yRDZETTQyY1RseEc3R29pNzNYY0FjcWFvTGcwdEExUGc?oc=5\" target=\"_blank\">조국혁신당 신장식, 제주 우박 피해 현장 찾아… 특별재난지역 선포 촉구</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">천지일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Eb3o0UjdNTHRiT2YzTTROLUtiT2FpSk9jTXluUU9RY1BHVXQ1V051QlRnWGpJLVJDNjNDRkhDaFFkMGhMUzAyRE8yRDZETTQyY1RseEc3R29pNzNYY0FjcWFvTGcwdEExUGc?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 06:14:32 GMT",
+        "source": "천지일보",
+        "ageHours": 0.1
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "76aebbecb26c26e897591c9f698d77155a2dc1fbb58e28729f71b68123a983ff",
-    "title": "황운하 의원, 10일 의정보고회…조국 원장 특별강연도 - 충청매일",
+    "postId": "ae886ede0c97e0e8cf6090440d44f42bd5f4843775a8536ec3d335324777549e",
+    "title": "신장식 의원, 겨울 수급채소 가격안정 정책토론회 개최 - 일간투데이",
     "bot": "jongsuk_pol_bot",
-    "runId": "48241711733",
-    "sentAt": "2026-12-09T06:11:25.341Z"
+    "runId": "48243038609",
+    "sentAt": "2026-12-09T06:21:22.104Z"
   }
 }

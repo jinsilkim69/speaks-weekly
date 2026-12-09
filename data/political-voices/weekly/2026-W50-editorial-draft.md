@@ -6397,3 +6397,42 @@
 
 ---
 
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 이준석 ˝한준호·강유정 후보자 지명 철회해야˝…인사검증 책임론 제기:경찰연합신문 - 경찰연합신문
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이준석 ˝한준호·강유정 후보자 지명 철회해야˝…인사검증 책임론 제기:경찰연합신문
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVTmhhaXhXcjFMWFJkMENDTndfUHBMRFYxQWtnS3FNWWRzRlkzU0Nqdy1mWVZiVEZLMXJUZjJCd0pENDlpSm9EQnhuRnlMWWF30gFsQVVfeXFMTzdmT1dLaVRyYnliYXRFUG5LZVVUaVR2ZFNQTkQ2RnpqV2pkYXBNLTEyV3c4cGEtc0pYN1hxZzA3dlJSbzI3cWlaSHcxQjg3eEs2R044Zk40ZFpZMWItMTQ3cFdrSlNLaWhMTzhq?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당 신장식, 제주 우박 피해 현장 찾아… 특별재난지역 선포 촉구 - 천지일보
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당 신장식, 제주 우박 피해 현장 찾아… 특별재난지역 선포 촉구
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE5Eb3o0UjdNTHRiT2YzTTROLUtiT2FpSk9jTXluUU9RY1BHVXQ1V051QlRnWGpJLVJDNjNDRkhDaFFkMGhMUzAyRE8yRDZETTQyY1RseEc3R29pNzNYY0FjcWFvTGcwdEExUGc?oc=5)
+
+---
+
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** 신장식 의원, 겨울 수급채소 가격안정 정책토론회 개최 - 일간투데이
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 신장식 의원, 겨울 수급채소 가격안정 정책토론회 개최
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTFBpWnFJSDQwSmt3NGxneXpWaWJNSXoyRVI0WjNFYTBBTzhiR0xpTzdvcTl5eUxFRV93SzBEdEY3R01XMXlNUEVRTXZfVHNrUlhQTXlVbDhYM2hzdzdMc3duc0Y3UDFKYzUxSnVz?oc=5)
+
+---
+
