@@ -7398,3 +7398,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈·김형연, 11일 KBS에서 ‘대법원장 탄핵’ 공개 토론 - Chosunbiz
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈·김형연, 11일 KBS에서 ‘대법원장 탄핵’ 공개 토론
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMigwFBVV95cUxNYTkxVzlKTml2UUFYbG9uQUc4UFBJQWxudVFIYzVJSHROWlB2TnlNMTQ2R09lYWEyQVlWTHRlakZ3WWhQb282aVVKb2VBOEZuV0wtN0lSTDc3djNSTzJuR3laTnIzSHZiTU5SNXk5TzBlUzF2ekZFejQ4SVhaWjJNLW1PWdIBlwFBVV95cUxPRVpUSjVLaDZERHVVS3pSdVJIOWxZU254ek00cW9NUFRSdEZsWXlHOHpxU0d2c21EVUhCSFhveHVDSWpCR3BPaG83cGc5RXVXcmh4YmFzdmtKQlpDYjVVNEJYZ3J6YWFQS0xKQ1VQNFJWa2lJWmN4RWczVmRRWnVpM3l6U1VPN0dBRDBWMGVrUER3dzgyZHZv?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump urges Fed officials to lower borrowing costs amid looming rate hike - CBS News
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump urges Fed officials to lower borrowing costs amid looming rate hike
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiigFBVV95cUxQdmYyZjg3WHIyNnJTbms0N2JxdUZ5cHJxRnBDRU93S1pIQ2t6U3gxd2JTY2pLOVBRUURreDhXTHhjc2V4Q0x2Tl9WaVFhWTlyLVBxRjIxMGt1RG5LODNMVFEwQi01NGFwQm10N2NsdlptdUhXTTh5VjRyWkxnMWR2cjRDdlU2eHhpRXc?oc=5)
+
+---
+

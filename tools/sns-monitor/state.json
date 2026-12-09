@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-09T14:31:20.379Z",
+  "lastCheckedAt": "2026-12-09T14:41:17.810Z",
   "seenPostIds": {
     "1075434d1fcab0283ddba8796eed0bcb123def0dcf622f92f2b616a45574dc01": {
       "seenAt": "2026-12-07T02:41:16.037Z",
@@ -2500,14 +2500,24 @@
       "seenAt": "2026-12-09T14:11:18.574Z",
       "title": "\"국민 피로감 크다\"…조국혁신당 청년위, 한준호에 사퇴 촉구 - 한국경제",
       "targetName": "조국"
+    },
+    "101b74a2f7cae844e9fff95751df30307ec0be704238ca4faaac127b21cf630a": {
+      "seenAt": "2026-12-09T14:41:19.175Z",
+      "title": "한동훈·김형연, 11일 KBS에서 ‘대법원장 탄핵’ 공개 토론 - Chosunbiz",
+      "targetName": "한동훈"
+    },
+    "494694f3646fc33c51f6d607be4ebf2a5ca7d8528527d88cb41dded08ff43a43": {
+      "seenAt": "2026-12-09T14:41:19.883Z",
+      "title": "Trump urges Fed officials to lower borrowing costs amid looming rate hike - CBS News",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "b174d1aa611eaaeaf1ff065f8385d899e59e50ff0208bf9e0ffd32d5d8d9bd64",
-    "title": "\"국민 피로감 크다\"…조국혁신당 청년위, 한준호에 사퇴 촉구 - 한국경제",
+    "postId": "494694f3646fc33c51f6d607be4ebf2a5ca7d8528527d88cb41dded08ff43a43",
+    "title": "Trump urges Fed officials to lower borrowing costs amid looming rate hike - CBS News",
     "bot": "jongsuk_pol_bot",
-    "runId": "48320749660",
-    "sentAt": "2026-12-09T14:11:18.211Z"
+    "runId": "48326832947",
+    "sentAt": "2026-12-09T14:41:19.524Z"
   }
 }
