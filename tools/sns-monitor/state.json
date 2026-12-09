@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T12:21:18.528Z",
+  "lastCheckedAt": "2026-12-09T12:31:29.883Z",
   "seenPostIds": {
-    "4dd5d5fc299b15f00e01ec5187787d6205799d2f4972dec28d36e437bb869ebe": {
-      "seenAt": "2026-12-07T01:31:19.474Z",
-      "title": "[이슈분석]이재명 대통령 지지율 35.3%, 부정평가 61.5%…국민의힘 42.7%·민주당 32.2% [리얼미터] - 창업일보",
-      "targetName": "이재명"
-    },
     "39b8b38288b819e0c7420fd81ce4ae6af788169ba503bcfcebc9adecaab9fe8c": {
       "seenAt": "2026-12-07T01:31:20.193Z",
       "title": "박충권 \"MB '떼 놓고 가야'는 한동훈 겨냥한 것…韓, 분란의 씨앗\" - 뉴스1",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-09T12:21:19.845Z",
       "title": "Exclusive-Trump Media targets news outlets, retail brokerages, AI agents in growth push, CEO says - Sacramento Bee",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "69029cc7b1f41504f3e263c3031ae9bf65b128a11a74d42dc66dc034de95b4b5": {
+      "seenAt": "2026-12-09T12:31:32.026Z",
+      "title": "Exclusive-Trump Media targets news outlets, retail brokerages, AI agents in growth push, CEO says - San Luis Obispo Tribune",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "153933af248a6116f9b7f3515f551171afa3fb100ffb79120ec494fc57b3dc73",
-    "title": "Exclusive-Trump Media targets news outlets, retail brokerages, AI agents in growth push, CEO says - Sacramento Bee",
+    "postId": "69029cc7b1f41504f3e263c3031ae9bf65b128a11a74d42dc66dc034de95b4b5",
+    "title": "Exclusive-Trump Media targets news outlets, retail brokerages, AI agents in growth push, CEO says - San Luis Obispo Tribune",
     "bot": "jongsuk_pol_bot",
-    "runId": "48300651318",
-    "sentAt": "2026-12-09T12:21:19.310Z"
+    "runId": "48302389865",
+    "sentAt": "2026-12-09T12:31:31.264Z"
   }
 }
