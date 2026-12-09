@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T06:41:19.574Z",
+  "lastCheckedAt": "2026-12-09T06:51:15.049Z",
   "seenPostIds": {
-    "1221d1ac509223d4c8ec4ef5dc71bc4b3d04f90e50ee71d14ae30d5c3b612b9b": {
-      "seenAt": "2026-12-06T13:31:16.051Z",
-      "title": "[뉴스1번지] 김민석 직격한 정청래 \"반분신 해소…깃발 들겠다\" - 연합뉴스TV",
-      "targetName": "정청래"
-    },
-    "911de094b33e3d3876833c980496ba1da85d1c50a36ce84a48d8b5d1290cd9f2": {
-      "seenAt": "2026-12-06T14:11:19.705Z",
-      "title": "靑 만찬 하루 전 정청래 기자회견에 박지원 \"등 뒤에 총 쏜 격이라는 지적 있어\" - 프레시안",
-      "targetName": "정청래"
-    },
     "d98d8adc7f4eccd49f6e2096835b77c8dafac6608abf67954d480c9f04f20107": {
       "seenAt": "2026-12-06T14:31:15.296Z",
       "title": "한동훈 난리났다!....'수사기록 SNS 공개' 한동훈 정조준한 경찰...영장엔 '페이스북 게시' 적시...SNS 글은 면책특권 밖이라 판단. : 양영태박사 TV - 인터넷타임즈",
@@ -2510,49 +2500,46 @@
       "seenAt": "2026-12-09T06:41:22.728Z",
       "title": "정청래, 김민석 해명에 \"소도 웃을 일\"...사과 촉구 - YTN",
       "targetName": "정청래"
+    },
+    "ebd76a79d01cca61dfb880dc912d5e0099551d5d98fa13fe3d5b3682466498af": {
+      "seenAt": "2026-12-09T06:51:16.394Z",
+      "title": "Trump doesn't just want lower interest rates. He wants the lowest in the world. - Business Insider",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "b91e0d3f6fd4ea23995ea508fdf3c02017a6e54be7d5c2cf2373fbf15db907ee": {
+      "seenAt": "2026-12-09T06:51:16.760Z",
+      "title": "현대약품, 미프지미소정 먹는 임신중지약 허가에 29.77% 급등…이재명 대통령 “현실과 이상 그 사이” - CBC뉴스",
+      "targetName": "이재명"
+    },
+    "7e0a0b721520f99a7360bcd8a6bba662eef92135482a9cb8de396db0a19816e4": {
+      "seenAt": "2026-12-09T06:51:17.500Z",
+      "title": "한동훈·김형연 `조희대 탄핵` 찬반토론 성사…韓 `TV 생방송으로 하자` - 매일신문",
+      "targetName": "한동훈"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "ebd76a79d01cca61dfb880dc912d5e0099551d5d98fa13fe3d5b3682466498af",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Trump doesn't just want lower interest rates. He wants the lowest in the world. - Business Insider",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPUF9qZHloNVRjaEdCQjhsNTlwMlVKb3UyOUUyQV9vZTFURFNFbThoZDBnX2h1WGhDNHNBWGJSMFJUcUZlYkFKOFh3RHhkMkxXOGtLX2ZUYmRYSnBDZENjU3Y4VHNtemwwOTBCaVdjVzZFSjVEd2F1MmVLckF1QzUzcWtQSlNfMmEyMEJfcGZYZXJrUzdsSWc?oc=5\" target=\"_blank\">Trump doesn't just want lower interest rates. He wants the lowest in the world.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Business Insider</font>",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUF9qZHloNVRjaEdCQjhsNTlwMlVKb3UyOUUyQV9vZTFURFNFbThoZDBnX2h1WGhDNHNBWGJSMFJUcUZlYkFKOFh3RHhkMkxXOGtLX2ZUYmRYSnBDZENjU3Y4VHNtemwwOTBCaVdjVzZFSjVEd2F1MmVLckF1QzUzcWtQSlNfMmEyMEJfcGZYZXJrUzdsSWc?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 06:05:00 GMT",
-        "source": "Business Insider",
-        "ageHours": 0.6
+        "id": "21d55b36716d33b9b2a92ab3847774d211fc3d8bf7b97370143c7878beaab429",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈 “법관들 자성이 먼저? 역대급 뻘소리…민주공화국 지켜야” - 헤럴드경제",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUanp6UTJlSWdubXVqbVBWbklHV2JvU3FvMGFTVzYxQ1c3bHpCbGJpWF9fdlpfdE80NE0zUEVfc3IyVVdETk9EWkg0N3ZUUm9NTmEyU0p3?oc=5\" target=\"_blank\">한동훈 “법관들 자성이 먼저? 역대급 뻘소리…민주공화국 지켜야”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">헤럴드경제</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUanp6UTJlSWdubXVqbVBWbklHV2JvU3FvMGFTVzYxQ1c3bHpCbGJpWF9fdlpfdE80NE0zUEVfc3IyVVdETk9EWkg0N3ZUUm9NTmEyU0p3?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 06:27:25 GMT",
+        "source": "헤럴드경제",
+        "ageHours": 0.4
       },
       "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "b91e0d3f6fd4ea23995ea508fdf3c02017a6e54be7d5c2cf2373fbf15db907ee",
-        "targetId": "lee_jaemyung",
-        "targetName": "이재명",
-        "targetTitle": "대통령",
-        "title": "현대약품, 미프지미소정 먹는 임신중지약 허가에 29.77% 급등…이재명 대통령 “현실과 이상 그 사이” - CBC뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ERWlKVllRRHAxczR2ZDlTbDZUdm1IOTJhb2g0a0FnZTJiYVdUZzlYOVA2dFYzdlVGc3NMekdQN2VDN2FHVjZoMEtYVkR5d3BqZDBTV2lla3E5RHI1Sm1ialhVWUhOd3I1?oc=5\" target=\"_blank\">현대약품, 미프지미소정 먹는 임신중지약 허가에 29.77% 급등…이재명 대통령 “현실과 이상 그 사이”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CBC뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ERWlKVllRRHAxczR2ZDlTbDZUdm1IOTJhb2g0a0FnZTJiYVdUZzlYOVA2dFYzdlVGc3NMekdQN2VDN2FHVjZoMEtYVkR5d3BqZDBTV2lla3E5RHI1Sm1ialhVWUhOd3I1?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 05:55:50 GMT",
-        "source": "CBC뉴스",
-        "ageHours": 0.8
-      },
-      "delivered": [
-        "8fdc3f4b1dbf2dc5122f780054dd64fe1a8a0fcaad00c76ceb9e5b758b49ecc3"
-      ],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "d15846618abccb7a78d6c412da3aa0dd64586730f5d0a2a23140ecc5d1486215",
-    "title": "정청래, 김민석 해명에 \"소도 웃을 일\"...사과 촉구 - YTN",
+    "postId": "7e0a0b721520f99a7360bcd8a6bba662eef92135482a9cb8de396db0a19816e4",
+    "title": "한동훈·김형연 `조희대 탄핵` 찬반토론 성사…韓 `TV 생방송으로 하자` - 매일신문",
     "bot": "jongsuk_pol_bot",
-    "runId": "48245677287",
-    "sentAt": "2026-12-09T06:41:22.358Z"
+    "runId": "48247013979",
+    "sentAt": "2026-12-09T06:51:17.134Z"
   }
 }

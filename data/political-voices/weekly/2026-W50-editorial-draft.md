@@ -6475,3 +6475,42 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump doesn't just want lower interest rates. He wants the lowest in the world. - Business Insider
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump doesn't just want lower interest rates. He wants the lowest in the world.
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMilgFBVV95cUxPUF9qZHloNVRjaEdCQjhsNTlwMlVKb3UyOUUyQV9vZTFURFNFbThoZDBnX2h1WGhDNHNBWGJSMFJUcUZlYkFKOFh3RHhkMkxXOGtLX2ZUYmRYSnBDZENjU3Y4VHNtemwwOTBCaVdjVzZFSjVEd2F1MmVLckF1QzUzcWtQSlNfMmEyMEJfcGZYZXJrUzdsSWc?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 현대약품, 미프지미소정 먹는 임신중지약 허가에 29.77% 급등…이재명 대통령 “현실과 이상 그 사이” - CBC뉴스
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 현대약품, 미프지미소정 먹는 임신중지약 허가에 29.77% 급등…이재명 대통령 “현실과 이상 그 사이”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ERWlKVllRRHAxczR2ZDlTbDZUdm1IOTJhb2g0a0FnZTJiYVdUZzlYOVA2dFYzdlVGc3NMekdQN2VDN2FHVjZoMEtYVkR5d3BqZDBTV2lla3E5RHI1Sm1ialhVWUhOd3I1?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈·김형연 `조희대 탄핵` 찬반토론 성사…韓 `TV 생방송으로 하자` - 매일신문
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈·김형연 `조희대 탄핵` 찬반토론 성사…韓 `TV 생방송으로 하자`
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CcGlEcDZaaE1oVDlHak9ZVms4UzB1eklHdmpQUG5ZYzFMU3J2ak9GWEJfZm93X0NDdzdEbmlYNktOTGRXdVl2Y1BEZ25mR3RhQ0F4dmhXM0VUd1h2Yl80MHJR?oc=5)
+
+---
+
