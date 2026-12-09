@@ -7138,3 +7138,16 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Exclusive-Trump Media targets news outlets, retail brokerages, AI agents in growth push, CEO says - Sacramento Bee
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Exclusive-Trump Media targets news outlets, retail brokerages, AI agents in growth push, CEO says
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTE1vUXFOQ2d1cDZwQmZpUktYZ0lZSzJtZGZmRlRFT05NMUpLZWNOakR5cG9CdUh5SDFOUHRxdE5NQUlZckRUUmZna1dzZkZZWjd4NWZvb0RuOUtJc0s5UlBTRkJYVUF4YklvS0tSNm92cnhPcEc3emk4?oc=5)
+
+---
+
