@@ -5669,3 +5669,42 @@
 
 ---
 
+## [검색 후보] 천하람 (직함 확인 필요)
+**기사 제목:** 인터뷰 전문: 천하람 “260쪽 분량 탄핵안은 시간 끌기용…헌재 심리 지연 노린 것” [정치시그널] - 채널A
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 인터뷰 전문: 천하람 “260쪽 분량 탄핵안은 시간 끌기용…헌재 심리 지연 노린 것”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GeGJZVkF4MEQtaVk2TzBOcDJOZ243bEN5dklYNzRxM1ROWWNFNjJtVlh2cDFpajJyMFBmaGY2Q0lhMmZuMTFjN3JOUUtCS2tKV1dsR1l0YV9SdVM4WkHSAWNBVV95cUxNNEVCOGVUWGlnSjByVDJjR2VlNE1SZGp4T0VxdjBkSU8zVFR6NVZVbEx4MEFpQ1UxbGxXbEdaS1laeGFjMmlFUXR1SFJlY3NzV0lrdTE0a1FuaFdhbVhyWXFlZUE?oc=5)
+
+---
+
+## [검색 후보] 천하람 (직함 확인 필요)
+**기사 제목:** 윤상현·천하람·정성호의원,"반복되는 스토킹·교제폭력, 국가 차원의 선제적 대응체계 구축 시급" - 대한일보
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 윤상현·천하람·정성호의원,"반복되는 스토킹·교제폭력, 국가 차원의 선제적 대응체계 구축 시급"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTFBpQWZLaEJlVjRGRUpEMTZpV1lMbEZONlgyWWZCTzNJWERPQ3VTZmltczA3MVB2Sy1zYXEweTByRXlvenc0M19IcndhWVIteUlSYlhYWHFnS1JMblZXWjRTekd5V2JKbjBYbmhaUm1iYw?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래 "김민석 'SNS 해명'은 소도 웃을 일…조희대 탄핵될 것" | - 연합인포맥스
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 "김민석 'SNS 해명'은 소도 웃을 일…조희대 탄핵될 것" |
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidEFVX3lxTE1wX2RVdGNhRWZDUTJUbE1WOWN4UHFsX1NYY1BDY3dyTkdCZnJ2TDZRbXdSZXJKWGd0dlRyMHNsalNQWmVnb1ZlTkI5SGZNYmFjMnczenJJY2JVdmxKZ01RcDFxRFVHRFotZTdNclFELWwwLWcw?oc=5)
+
+---
+
