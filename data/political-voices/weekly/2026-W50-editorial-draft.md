@@ -5448,3 +5448,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** “김민석과 웃는 사진 유출 유감”…靑만찬 ‘뒤끝’ 드러낸 정청래 - 서울경제
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] “김민석과 웃는 사진 유출 유감”…靑만찬 ‘뒤끝’ 드러낸 정청래
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hazFmYVFQcmlsT3lCdUpXWkhVcy1jU1FXYWxWTGJyZWJYR05xV05LVzMxZmtxcUxfdjBlZnFxZjlwZk52M09WZTIzeUp6Rm5KU1HSAVNBVV95cUxObGFRTDB5NmRqaVZmV3pJWmdxeHg0cHNvQm9yM2Vub1NCRFlGbUtNeE5DY0Q2b2c1aFM3azhRLUJZbld1MEg2SXhBOGdLQjViRVlvbw?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래, 김민석 해명에 “소도 웃을 일…SNS 말고 직접 사과하라” - 헤럴드경제
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 김민석 해명에 “소도 웃을 일…SNS 말고 직접 사과하라”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FLWF1bzBSVkZGNHRqVzZZNGNwb2czUWZqdGVTYzVnX0FrM3pQWkpsb3BJcjcySTV4UmdWaVFmZ1c4UWk4YVdsSWtQd2JGN1BtYW41cW13?oc=5)
+
+---
+
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 이준석, 이 대통령에 "아픈 손가락이라도 일벌백계"…한준호 겨냥 - 조세일보
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이준석, 이 대통령에 "아픈 손가락이라도 일벌백계"…한준호 겨냥
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE5vS2YwaG9NRzFRTFBOREFXeGJXSGI2bVI5ZVMybFNGZ0QwNjlXU0tMc04yaEYwY3I0V1hNaDZlbXdNT3BDMnc3WVp0cTVDYXJFSHFoWGxVd3BKVXpjNnhkR1Q2UFRuRTUxdlE?oc=5)
+
+---
+

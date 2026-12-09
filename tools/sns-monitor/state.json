@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T00:21:15.033Z",
+  "lastCheckedAt": "2026-12-09T00:31:24.785Z",
   "seenPostIds": {
-    "adac09f39d7b01bf4e55d7606a80748a085ba31e119b218a2b4fcbae445b6b76": {
-      "seenAt": "2026-12-06T05:41:26.735Z",
-      "title": "정청래 \"반분신 해소\"…김민석 \"원칙있게 정리\" - 연합뉴스TV",
-      "targetName": "김민석"
-    },
-    "390315a87ad174dce987ed96341e538b616a7a1305e2654076db1256f85f908c": {
-      "seenAt": "2026-12-06T05:51:14.887Z",
-      "title": "김민석 “민주당, 어려움 극복해왔고 이번에도 그럴 것…정부 성공과 당의 단결이 대원칙” - 채널A",
-      "targetName": "김민석"
-    },
-    "a111d0c5195186eb272aebec6a84a9074f26ccb6ea9a704f595f7be7afac892c": {
-      "seenAt": "2026-12-06T05:51:15.584Z",
-      "title": "민주 “정청래, 이젠 멈춰야 할 때”…국힘 “맞는 말 했다” 옹호 - 중앙일보",
-      "targetName": "정청래"
-    },
     "3cb791ac7486d5be5da347177b6b4abf264499899c57824e2636fdc96bf119e4": {
       "seenAt": "2026-12-06T05:51:16.327Z",
       "title": "김민석, 정청래 공개 직격에 \"이재명 정부 성공과 당의 단결이 대원칙\" - www.hidomin.com",
@@ -2515,63 +2500,46 @@
       "seenAt": "2026-12-09T00:21:17.423Z",
       "title": "정청래, 김민석 해명에 “소도 웃을 일…SNS 말고 직접 사과하라” - 헤럴드경제",
       "targetName": "김민석"
+    },
+    "feabfed094a65eeda2f37d3f7738201a7d64074d7755ef36a6a135550b9bf6d9": {
+      "seenAt": "2026-12-09T00:31:26.815Z",
+      "title": "“김민석과 웃는 사진 유출 유감”…靑만찬 ‘뒤끝’ 드러낸 정청래 - 서울경제",
+      "targetName": "김민석"
+    },
+    "f955ec37c6ebe45f4769a963f0f489eda7a40a6f0d64bd15cdadd7555a8bc8a2": {
+      "seenAt": "2026-12-09T00:31:27.579Z",
+      "title": "정청래, 김민석 해명에 “소도 웃을 일…SNS 말고 직접 사과하라” - 헤럴드경제",
+      "targetName": "정청래"
+    },
+    "8fe70abacb232bad2319f98fab02b27993390ad7d34fa589cc9ce6b5ffaadeb8": {
+      "seenAt": "2026-12-09T00:31:28.345Z",
+      "title": "이준석, 이 대통령에 \"아픈 손가락이라도 일벌백계\"…한준호 겨냥 - 조세일보",
+      "targetName": "이준석"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "feabfed094a65eeda2f37d3f7738201a7d64074d7755ef36a6a135550b9bf6d9",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "“김민석과 웃는 사진 유출 유감”…靑만찬 ‘뒤끝’ 드러낸 정청래 - 서울경제",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hazFmYVFQcmlsT3lCdUpXWkhVcy1jU1FXYWxWTGJyZWJYR05xV05LVzMxZmtxcUxfdjBlZnFxZjlwZk52M09WZTIzeUp6Rm5KU1HSAVNBVV95cUxObGFRTDB5NmRqaVZmV3pJWmdxeHg0cHNvQm9yM2Vub1NCRFlGbUtNeE5DY0Q2b2c1aFM3azhRLUJZbld1MEg2SXhBOGdLQjViRVlvbw?oc=5\" target=\"_blank\">“김민석과 웃는 사진 유출 유감”…靑만찬 ‘뒤끝’ 드러낸 정청래</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">서울경제</font>",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hazFmYVFQcmlsT3lCdUpXWkhVcy1jU1FXYWxWTGJyZWJYR05xV05LVzMxZmtxcUxfdjBlZnFxZjlwZk52M09WZTIzeUp6Rm5KU1HSAVNBVV95cUxObGFRTDB5NmRqaVZmV3pJWmdxeHg0cHNvQm9yM2Vub1NCRFlGbUtNeE5DY0Q2b2c1aFM3azhRLUJZbld1MEg2SXhBOGdLQjViRVlvbw?oc=5",
-        "pubDate": "Tue, 08 Dec 2026 08:53:39 GMT",
-        "source": "서울경제",
-        "ageHours": 15.5
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "f955ec37c6ebe45f4769a963f0f489eda7a40a6f0d64bd15cdadd7555a8bc8a2",
+        "id": "291454ab65a19ec9cd98d798f449b4ec2453e44778f0992108d91d3a550c0b01",
         "targetId": "jung_cheongrae",
         "targetName": "정청래",
         "targetTitle": "국회 법제사법위원장",
-        "title": "정청래, 김민석 해명에 “소도 웃을 일…SNS 말고 직접 사과하라” - 헤럴드경제",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FLWF1bzBSVkZGNHRqVzZZNGNwb2czUWZqdGVTYzVnX0FrM3pQWkpsb3BJcjcySTV4UmdWaVFmZ1c4UWk4YVdsSWtQd2JGN1BtYW41cW13?oc=5\" target=\"_blank\">정청래, 김민석 해명에 “소도 웃을 일…SNS 말고 직접 사과하라”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">헤럴드경제</font>",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FLWF1bzBSVkZGNHRqVzZZNGNwb2czUWZqdGVTYzVnX0FrM3pQWkpsb3BJcjcySTV4UmdWaVFmZ1c4UWk4YVdsSWtQd2JGN1BtYW41cW13?oc=5",
-        "pubDate": "Tue, 08 Dec 2026 23:49:47 GMT",
-        "source": "헤럴드경제",
-        "ageHours": 0.5
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "8fe70abacb232bad2319f98fab02b27993390ad7d34fa589cc9ce6b5ffaadeb8",
-        "targetId": "lee_junseok",
-        "targetName": "이준석",
-        "targetTitle": "개혁신당 의원",
-        "title": "이준석, 이 대통령에 \"아픈 손가락이라도 일벌백계\"…한준호 겨냥 - 조세일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5vS2YwaG9NRzFRTFBOREFXeGJXSGI2bVI5ZVMybFNGZ0QwNjlXU0tMc04yaEYwY3I0V1hNaDZlbXdNT3BDMnc3WVp0cTVDYXJFSHFoWGxVd3BKVXpjNnhkR1Q2UFRuRTUxdlE?oc=5\" target=\"_blank\">이준석, 이 대통령에 \"아픈 손가락이라도 일벌백계\"…한준호 겨냥</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">조세일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vS2YwaG9NRzFRTFBOREFXeGJXSGI2bVI5ZVMybFNGZ0QwNjlXU0tMc04yaEYwY3I0V1hNaDZlbXdNT3BDMnc3WVp0cTVDYXJFSHFoWGxVd3BKVXpjNnhkR1Q2UFRuRTUxdlE?oc=5",
-        "pubDate": "Tue, 08 Dec 2026 01:59:33 GMT",
-        "source": "조세일보",
-        "ageHours": 22.4
+        "title": "정청래 \"김민석 'SNS 해명'은 소도 웃을 일…조희대 탄핵될 것\" - 연합인포맥스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5DSmFqSFk0TjBTNW1CMVBuZnUweVRHY3NEbnlhRFlLVVhBLUJ2V0lZOEdxbTFfUGUxS1dJd293STl3bGdkNllfLXdaQm91MHYwMDRRdnh4clZXYld6SGtJTGEtU2pRdzg5cVVGTDlocnc?oc=5\" target=\"_blank\">정청래 \"김민석 'SNS 해명'은 소도 웃을 일…조희대 탄핵될 것\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합인포맥스</font>",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5DSmFqSFk0TjBTNW1CMVBuZnUweVRHY3NEbnlhRFlLVVhBLUJ2V0lZOEdxbTFfUGUxS1dJd293STl3bGdkNllfLXdaQm91MHYwMDRRdnh4clZXYld6SGtJTGEtU2pRdzg5cVVGTDlocnc?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 00:19:49 GMT",
+        "source": "연합인포맥스",
+        "ageHours": 0.2
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "41f5f77507a0fd3a71111e6b886ca1d01e53d19c8e98948b7ed7d2632b2a9ead",
-    "title": "정청래, 김민석 해명에 “소도 웃을 일…SNS 말고 직접 사과하라” - 헤럴드경제",
+    "postId": "8fe70abacb232bad2319f98fab02b27993390ad7d34fa589cc9ce6b5ffaadeb8",
+    "title": "이준석, 이 대통령에 \"아픈 손가락이라도 일벌백계\"…한준호 겨냥 - 조세일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "48195204793",
-    "sentAt": "2026-12-09T00:21:17.067Z"
+    "runId": "48196709051",
+    "sentAt": "2026-12-09T00:31:27.955Z"
   }
 }
