@@ -5747,3 +5747,42 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump demands lowest rates ‘of any Country’ ahead of Fed rate verdict - CNBC
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump demands lowest rates ‘of any Country’ ahead of Fed rate verdict
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidkFVX3lxTE9xLTExUmRTbHVfc28yanpybFFzUnFlLXQteHlzbDVsSVBvZGZpRV9JdzhfbW84a0hPQXdWTkNjTTZrS3VMR1hOM3o5dWU0T0owR2ZRUTVNTlJMNUFCUGM4YW9lMi1sM0ZGdXRCQlRnWW9KcHhKaHfSAXtBVV95cUxPSi12SGxtYTdDVldjR2xUcy1LUzFJVDEydE5DUUNVd2VBR2o2bC1Gc0JWd1Jwb2Ntang0ZFFBWkk2UHIydkM0M25hY2o2U0xuc0xqSE4tc0FTencyVDBpMGdXTExDeW8tNDkxdHNyMC1jMDVxY0xfeTJ4NzA?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 "'법관 자성 먼저'? 역대급 뻘소리…'曺 탄핵' 막아야" - 뉴스1
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 "'법관 자성 먼저'? 역대급 뻘소리…'曺 탄핵' 막아야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUbHJLR01ySGFfOERUZjBSZ1A5RHhOa2ZqbzZHZ1RaaDRDTVJ0RXNCTmo2YmNWa2xwcE5RRkxXZFcwMEUwdXJfR3k2bzFTQWNnMXYyY3FJYTJJUQ?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래, 김민석 해명에 "소도 웃을 일"...사과 촉구 - YTN
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 김민석 해명에 "소도 웃을 일"...사과 촉구
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE9PNm5fVnd1UkhLZkJ4WUxXQWZURi1zOGZDMjdzOUVtOE5TRXVVRWd3Wkp3NTgyNEZzREVpODZSQlNLbEVhRFZONHV2czFKQjFFSmRLaDFyakFFcGlRdkN6MTdwVVdGM0c3Z2xHRjRVUQ?oc=5)
+
+---
+
