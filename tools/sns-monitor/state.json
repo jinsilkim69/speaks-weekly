@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T09:21:15.414Z",
+  "lastCheckedAt": "2026-12-09T09:31:14.753Z",
   "seenPostIds": {
-    "19eac3ca77e6bc059f0b5c41b9c18ee6a3566623ceb1ba0a7a76bf626fd5c7ed": {
-      "seenAt": "2026-12-06T21:10:35.213Z",
-      "title": "[출근길 브리핑-12월 7일] 정청래 \"與 쇄신 10대 과제 제시\"·李대통령 '주가 누르기 방지법' 수정 지시·비트코인 4만달러대 급락·내년 수출 1.4조달러 전망·서귀포 우박 피해 잇따라 - 뉴스웍스",
-      "targetName": "정청래"
-    },
-    "3c77f4f48da8708f87da86d493aa249ca571bd04cad42801cdf685a965a246be": {
-      "seenAt": "2026-12-06T21:11:15.407Z",
-      "title": "Who Is Mike Waltz? Trump’s Pick for White House Press Secretary - The Profile | Polina Pompliano",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "e9443f7e243381dfc956a4e1e2507663159737c70405c2456206a2b1245d99ea": {
-      "seenAt": "2026-12-06T21:31:14.772Z",
-      "title": "장동혁측 “배신 DNA 단절” 한동훈 “복귀해 이길것” - 동아일보",
-      "targetName": "한동훈"
-    },
     "381ce8efa259be37fec3b65c53a5e3edf688d295911ea82e11abb6280f3fc47e": {
       "seenAt": "2026-12-06T22:01:20.469Z",
       "title": "\"무책임·무능·무기력\"…정청래, 공개 '반기' - SBS 뉴스",
@@ -2515,31 +2500,46 @@
       "seenAt": "2026-12-09T09:21:18.272Z",
       "title": "이재명 대통령의 직격, 조선일보 사설이 왜? - 미디어오늘",
       "targetName": "이재명"
+    },
+    "c9cd47899a939cbc78c947037b7957e4798e59c1a388956a0b0de50f79538841": {
+      "seenAt": "2026-12-09T09:31:15.904Z",
+      "title": "조국혁신당 청년위, 한준호 장관 후보자 직격… “대통령 국정에 부담” - 천지일보",
+      "targetName": "조국"
+    },
+    "4d6f826a0124b46e604ce6a2c333586f49bd006d2336b1f2fb2cfed2c78d05e4": {
+      "seenAt": "2026-12-09T09:31:16.631Z",
+      "title": "한동훈과 거리 두고, 개혁신당 손잡은 국민의힘 - OhmyNews",
+      "targetName": "한동훈"
+    },
+    "26c839ae020eedc9363556f3cdecea111cb7d3417f1091cf5e065419a5c55d51": {
+      "seenAt": "2026-12-09T09:31:17.351Z",
+      "title": "“소도 웃을 일” 정청래, 김민석에 재차 사과 요구...與 봉합 멀어지나 - 투데이신문",
+      "targetName": "김민석"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "c9cd47899a939cbc78c947037b7957e4798e59c1a388956a0b0de50f79538841",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "조국혁신당 청년위, 한준호 장관 후보자 직격… “대통령 국정에 부담” - 천지일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1seEctb3BaTzFXX0tlb2o4M195Q0dpSTNvVUUtUkhsbDZtZlQxenNuYVpTVC16dkI0b3RCdXFLbllQc2twaERsYTVwQmQwbTBGLW1hLXBUQUxUY2VkM0ZXNC1sWVc4dENLY2c?oc=5\" target=\"_blank\">조국혁신당 청년위, 한준호 장관 후보자 직격… “대통령 국정에 부담”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">천지일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1seEctb3BaTzFXX0tlb2o4M195Q0dpSTNvVUUtUkhsbDZtZlQxenNuYVpTVC16dkI0b3RCdXFLbllQc2twaERsYTVwQmQwbTBGLW1hLXBUQUxUY2VkM0ZXNC1sWVc4dENLY2c?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 09:04:03 GMT",
-        "source": "천지일보",
-        "ageHours": 0.3
+        "id": "ba8b5d492c2273dc2f38bc763da5a95fe13f571e9650607de7b1b8594862b34e",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "“소도 웃을 일” 정청래, 김민석에 재차 사과 요구...與 봉합 멀어지나 - 투데이신문",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5zY20tYjYtVlhtVXR0Q1BqOEMtd1U4WWhVbWhxS1VXZDNLMWczcmQzU0pySGtmNFZVS1RCTTVCb2RDV2xkSHdjQy1hN01lV2ttcG9BQ1VSUnNJTmxjYlRwbzViYmk5UTVQNlNtMmlITdIBb0FVX3lxTE5zY20tYjYtVlhtVXR0Q1BqOEMtd1U4WWhVbWhxS1VXZDNLMWczcmQzU0pySGtmNFZVS1RCTTVCb2RDV2xkSHdjQy1hN01lV2ttcG9BQ1VSUnNJTmxjYlRwbzViYmk5UTVQNlNtMmlITQ?oc=5\" target=\"_blank\">“소도 웃을 일” 정청래, 김민석에 재차 사과 요구...與 봉합 멀어지나</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">투데이신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5zY20tYjYtVlhtVXR0Q1BqOEMtd1U4WWhVbWhxS1VXZDNLMWczcmQzU0pySGtmNFZVS1RCTTVCb2RDV2xkSHdjQy1hN01lV2ttcG9BQ1VSUnNJTmxjYlRwbzViYmk5UTVQNlNtMmlITdIBb0FVX3lxTE5zY20tYjYtVlhtVXR0Q1BqOEMtd1U4WWhVbWhxS1VXZDNLMWczcmQzU0pySGtmNFZVS1RCTTVCb2RDV2xkSHdjQy1hN01lV2ttcG9BQ1VSUnNJTmxjYlRwbzViYmk5UTVQNlNtMmlITQ?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 08:06:40 GMT",
+        "source": "투데이신문",
+        "ageHours": 1.4
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "6327eea9af3c07fe7d1bacb42d53a6b4d3cfc0517d2d5934c4dc8ce96a663c59",
-    "title": "이재명 대통령의 직격, 조선일보 사설이 왜? - 미디어오늘",
+    "postId": "26c839ae020eedc9363556f3cdecea111cb7d3417f1091cf5e065419a5c55d51",
+    "title": "“소도 웃을 일” 정청래, 김민석에 재차 사과 요구...與 봉합 멀어지나 - 투데이신문",
     "bot": "jongsuk_pol_bot",
-    "runId": "48269811168",
-    "sentAt": "2026-12-09T09:21:17.868Z"
+    "runId": "48271529902",
+    "sentAt": "2026-12-09T09:31:17.007Z"
   }
 }

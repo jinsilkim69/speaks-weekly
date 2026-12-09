@@ -6839,3 +6839,42 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당 청년위, 한준호 장관 후보자 직격… “대통령 국정에 부담” - 천지일보
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당 청년위, 한준호 장관 후보자 직격… “대통령 국정에 부담”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE1seEctb3BaTzFXX0tlb2o4M195Q0dpSTNvVUUtUkhsbDZtZlQxenNuYVpTVC16dkI0b3RCdXFLbllQc2twaERsYTVwQmQwbTBGLW1hLXBUQUxUY2VkM0ZXNC1sWVc4dENLY2c?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈과 거리 두고, 개혁신당 손잡은 국민의힘 - OhmyNews
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈과 거리 두고, 개혁신당 손잡은 국민의힘
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTE8ydnAxaW1LYV9qemVHLVhJdnBVWFRpanpSRzJoXzY4Qm0wcWoyQzdIT2lKUEhMVG55VW0xRUFyaW1Ka0F0elE5X2VNOTFLZVZGcTRjSVI3MWZLYnVJZ1NmdFl2RlJ3UTNUT2piOEF5cmNYNmNST3VR?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** “소도 웃을 일” 정청래, 김민석에 재차 사과 요구...與 봉합 멀어지나 - 투데이신문
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] “소도 웃을 일” 정청래, 김민석에 재차 사과 요구...與 봉합 멀어지나
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE1KMHdveUgxLWZ2YWo1aFhZaTIyUGQtcHMtd1NKSTZYZHpCV0dBVzRObjRHR1Z3cFgzcThIenRNY3YzdTBIckstd3lGUS1QdlI1V1ZiSnV0WnU2NDd4OXNfeVVQaVItclZBcWN30gFvQVVfeXFMTnNjbS1iNi1WWG1VdHRDUGo4Qy13VThZaFVtaHFLVVdkM0sxZzNyZDNTSnJIa2Y0VlVLVEJNNUJvZENXbGRId2NDLWE3TWVXa21wb0FDVVJSc0lObGNiVHBvNWJiaTlRNVA2U20yaUhN?oc=5)
+
+---
+
