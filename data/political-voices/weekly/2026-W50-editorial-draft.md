@@ -6098,3 +6098,42 @@
 
 ---
 
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** ‘박근혜 키즈’ 이준석 "날 끌어내 준 그분께 항상 감사" - JTBC
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] ‘박근혜 키즈’ 이준석 "날 끌어내 준 그분께 항상 감사"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVEFVX3lxTE80bFd0Z3RqclpSZVZpM0xIT2lIcWozOS03a0NuN1gzR0R1LWxUOWNMdnBULU5nM2VhVFJRNGdaNVF5ekdkZmtLWHV1RkltamlKbkt2aQ?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Steven Cheung, Trump's communications director, to leave White House - USA Today
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Steven Cheung, Trump's communications director, to leave White House
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMizwFBVV95cUxOWDNNVlNiSXd3b3JYNHZ5NDBaV05VM1JNQkYzNkRsbXh2LUI5YTNNb0VXMTRYdGhZbzVoa01LOGg2RmRNSWJ2WmtKNnJuZUVoWWZCVk1EWVctRkxyMHdYWXhUbEx4UXhqSWEtVW5jMjAzeTkzekZ0YVh6ek9vYVBLODBrMHFUMHZkT1JvVGpJcy11b0hiZ2tDMm9vYjlqU0k4WGtndl9INkRUMk5zTHJBWUZwdUtIMkEtV1NnTGFqMWFLUDYyNElfejBDaFVsdE0?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래, 김민석 해명에 "소도 웃을 일"...사과 촉구 - YTN
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 김민석 해명에 "소도 웃을 일"...사과 촉구
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE92ZlpQTWdYd0c5SWJ2OHo1eDYxMXQ4QWExeGpla1R0V3pqdlFGaGpwUXhmamlmRmpYVjBNY2pBdnBFOHNka25WUjBBbmF3eTNiTWd6Z1drZDZRUnByOXc?oc=5)
+
+---
+

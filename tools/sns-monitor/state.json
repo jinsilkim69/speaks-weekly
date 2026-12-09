@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T03:11:15.673Z",
+  "lastCheckedAt": "2026-12-09T03:21:25.501Z",
   "seenPostIds": {
-    "50ca642e87c85bc56cd0afa48392a05a2fa92d10b2f86ed887fa0dae67fad441": {
-      "seenAt": "2026-12-06T09:01:17.097Z",
-      "title": "청와대 만찬 하루 전…정청래, '반김민석 깃발' 들었다 - 뉴스토마토",
-      "targetName": "정청래"
-    },
-    "9b7e8043c7170e493d28b842fa4875af85d525e046e6e79dfac4a080e9e518fd": {
-      "seenAt": "2026-12-06T09:11:21.617Z",
-      "title": "같은 날 영주서…장동혁 “배신의 DNA” 한동훈 “당 위해 복당” - 한겨레",
-      "targetName": "한동훈"
-    },
-    "c764b4a6d64f4b9040b5712d939ae822c3d706ca19fd2cfaa01620832a5207ba": {
-      "seenAt": "2026-12-06T09:11:22.469Z",
-      "title": "국힘 당권파 \"배신의 DNA\"…한동훈 \"합쳐야 이긴다\" - 한국경제",
-      "targetName": "한동훈"
-    },
     "5c47fa4f1a75c09bdfd177f562bca77b6437f61b0f6f575622a739e0cfefca2c": {
       "seenAt": "2026-12-06T09:11:23.288Z",
       "title": "추미애 경기지사 아들 결혼…정청래·조국 등 참석 - 연합뉴스TV",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-09T03:11:18.135Z",
       "title": "정청래, 김민석에 “사과의 3원칙에 맞게 하시면 될 일”…갈등 여전 - 경기일보",
       "targetName": "정청래"
+    },
+    "0fb9bff8d6ca4277e7e343d99b97481c1993ea4396d9c3a12fa3bd2b8fca4d3a": {
+      "seenAt": "2026-12-09T03:21:27.223Z",
+      "title": "‘박근혜 키즈’ 이준석 \"날 끌어내 준 그분께 항상 감사\" - JTBC",
+      "targetName": "이준석"
+    },
+    "088e02045e235a5a8b5f6f05d59894a27c47c483935afae57c903577f1c354a5": {
+      "seenAt": "2026-12-09T03:21:27.828Z",
+      "title": "Steven Cheung, Trump's communications director, to leave White House - USA Today",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "3175c6b76b7254bf6741938637e4b06a1b24d74065551470ed023faa3cefa056": {
+      "seenAt": "2026-12-09T03:21:28.423Z",
+      "title": "정청래, 김민석 해명에 \"소도 웃을 일\"...사과 촉구 - YTN",
+      "targetName": "정청래"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "0fb9bff8d6ca4277e7e343d99b97481c1993ea4396d9c3a12fa3bd2b8fca4d3a",
-        "targetId": "lee_junseok",
-        "targetName": "이준석",
-        "targetTitle": "개혁신당 의원",
-        "title": "‘박근혜 키즈’ 이준석 \"날 끌어내 준 그분께 항상 감사\" - JTBC",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE80bFd0Z3RqclpSZVZpM0xIT2lIcWozOS03a0NuN1gzR0R1LWxUOWNMdnBULU5nM2VhVFJRNGdaNVF5ekdkZmtLWHV1RkltamlKbkt2aQ?oc=5\" target=\"_blank\">‘박근혜 키즈’ 이준석 \"날 끌어내 준 그분께 항상 감사\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">JTBC</font>",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80bFd0Z3RqclpSZVZpM0xIT2lIcWozOS03a0NuN1gzR0R1LWxUOWNMdnBULU5nM2VhVFJRNGdaNVF5ekdkZmtLWHV1RkltamlKbkt2aQ?oc=5",
-        "pubDate": "Tue, 08 Dec 2026 18:33:55 GMT",
-        "source": "JTBC",
-        "ageHours": 8
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "088e02045e235a5a8b5f6f05d59894a27c47c483935afae57c903577f1c354a5",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Steven Cheung, Trump's communications director, to leave White House - USA Today",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxOWDNNVlNiSXd3b3JYNHZ5NDBaV05VM1JNQkYzNkRsbXh2LUI5YTNNb0VXMTRYdGhZbzVoa01LOGg2RmRNSWJ2WmtKNnJuZUVoWWZCVk1EWVctRkxyMHdYWXhUbEx4UXhqSWEtVW5jMjAzeTkzekZ0YVh6ek9vYVBLODBrMHFUMHZkT1JvVGpJcy11b0hiZ2tDMm9vYjlqU0k4WGtndl9INkRUMk5zTHJBWUZwdUtIMkEtV1NnTGFqMWFLUDYyNElfejBDaFVsdE0?oc=5\" target=\"_blank\">Steven Cheung, Trump's communications director, to leave White House</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">USA Today</font>",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWDNNVlNiSXd3b3JYNHZ5NDBaV05VM1JNQkYzNkRsbXh2LUI5YTNNb0VXMTRYdGhZbzVoa01LOGg2RmRNSWJ2WmtKNnJuZUVoWWZCVk1EWVctRkxyMHdYWXhUbEx4UXhqSWEtVW5jMjAzeTkzekZ0YVh6ek9vYVBLODBrMHFUMHZkT1JvVGpJcy11b0hiZ2tDMm9vYjlqU0k4WGtndl9INkRUMk5zTHJBWUZwdUtIMkEtV1NnTGFqMWFLUDYyNElfejBDaFVsdE0?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 01:12:00 GMT",
-        "source": "USA Today",
-        "ageHours": 1.3
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "3175c6b76b7254bf6741938637e4b06a1b24d74065551470ed023faa3cefa056",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "정청래, 김민석 해명에 \"소도 웃을 일\"...사과 촉구 - YTN",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE92ZlpQTWdYd0c5SWJ2OHo1eDYxMXQ4QWExeGpla1R0V3pqdlFGaGpwUXhmamlmRmpYVjBNY2pBdnBFOHNka25WUjBBbmF3eTNiTWd6Z1drZDZRUnByOXc?oc=5\" target=\"_blank\">정청래, 김민석 해명에 \"소도 웃을 일\"...사과 촉구</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">YTN</font>",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92ZlpQTWdYd0c5SWJ2OHo1eDYxMXQ4QWExeGpla1R0V3pqdlFGaGpwUXhmamlmRmpYVjBNY2pBdnBFOHNka25WUjBBbmF3eTNiTWd6Z1drZDZRUnByOXc?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 00:30:00 GMT",
-        "source": "YTN",
-        "ageHours": 2.2
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "1884968690dfa805a5a56cb02e61c2c47ec43f5564c137bfed8dc9f412603959",
@@ -2648,10 +2600,10 @@
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "49ee9fbb5acd200e40fa6f4248c614b8af2fea35ce9302c25d8801a497af9a69",
-    "title": "정청래, 김민석에 “사과의 3원칙에 맞게 하시면 될 일”…갈등 여전 - 경기일보",
+    "postId": "3175c6b76b7254bf6741938637e4b06a1b24d74065551470ed023faa3cefa056",
+    "title": "정청래, 김민석 해명에 \"소도 웃을 일\"...사과 촉구 - YTN",
     "bot": "jongsuk_pol_bot",
-    "runId": "48218914203",
-    "sentAt": "2026-12-09T03:11:17.817Z"
+    "runId": "48220195613",
+    "sentAt": "2026-12-09T03:21:28.117Z"
   }
 }
