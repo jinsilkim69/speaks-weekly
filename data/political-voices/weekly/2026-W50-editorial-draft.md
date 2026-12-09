@@ -6306,3 +6306,29 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당, 제주 우박 피해지 특별재난지역 선포 촉구 - 연합뉴스
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당, 제주 우박 피해지 특별재난지역 선포 촉구
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kZVQzY3FUWVpwU1ZmR2lhX0NydThla3UzQ0R1bUZ4SVl3cVB3dVZKMERSb1hnOEFXS1REYl92Wkt6ZmdUX1ZoWHZLWTJ4cjlNam9scklSdVM3OGvSAWBBVV95cUxNYWhnU2VGNUQyaTNoZHVzRjNXQTFIUl81R1plR0Z3REVvTURPcnlkbjA5WU9ZcW9lZlFBYjlOdkV6UUJUeWloZWRmSFpNaHhpbXN2VnY4QXpPM1kwS3JDbmU?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump's communications chief announces he is leaving White House - Le Monde.fr
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump's communications chief announces he is leaving White House
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeG1RMDZIOEdJRVlSTnZHdHRIekFiWllURDdGUVNZNHdUOEJ5eXh4eXpqbXI3UXRGNWVCWVZSMTk0c0s4ZDRNVURxTG5KdkptZzd0elQ3aGF0T0pWTkJ6Q3RjTEp5LXlKR2E0R1hCUEFNVGQ3b1Vjdm9taGtDZndEb0ZocUJNQ1FJT005el9LQzRoN3lVWTJLVTV6OFhlQ1VmN1lFZl9ZMDVGNl9yd2lKRGNOeV9CN1I3OVdqaGJRUnZ6bWRPc0o2MzlCV1Jxd0hFdUdtNQ?oc=5)
+
+---
+

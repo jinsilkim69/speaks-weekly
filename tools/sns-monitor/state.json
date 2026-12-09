@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-09T05:01:14.893Z",
+  "lastCheckedAt": "2026-12-09T05:11:15.569Z",
   "seenPostIds": {
     "53153de9490d90f8ac5b6886d405a854b1d299a829d9c09e3c788a19ee165535": {
       "seenAt": "2026-12-06T12:11:20.669Z",
@@ -2500,14 +2500,24 @@
       "seenAt": "2026-12-09T04:41:18.090Z",
       "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts - CNBC",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "1b66399937f955b688a816585cef6c01b56f90d8e32d6ec1aac3330b37f65ba9": {
+      "seenAt": "2026-12-09T05:11:16.917Z",
+      "title": "조국혁신당, 제주 우박 피해지 특별재난지역 선포 촉구 - 연합뉴스",
+      "targetName": "조국"
+    },
+    "3873966ec6b4abe9f1827f234de7e4b64c405dac4db4a465c4bffeae9fd23ac3": {
+      "seenAt": "2026-12-09T05:11:17.688Z",
+      "title": "Trump's communications chief announces he is leaving White House - Le Monde.fr",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "8fb5b328079cb587577c57a765705ba464f89dcf35e0999936e6dad6660a94e6",
-    "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts - CNBC",
+    "postId": "3873966ec6b4abe9f1827f234de7e4b64c405dac4db4a465c4bffeae9fd23ac3",
+    "title": "Trump's communications chief announces he is leaving White House - Le Monde.fr",
     "bot": "jongsuk_pol_bot",
-    "runId": "48230309627",
-    "sentAt": "2026-12-09T04:41:17.780Z"
+    "runId": "48234048487",
+    "sentAt": "2026-12-09T05:11:17.254Z"
   }
 }
