@@ -7047,3 +7047,29 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당 세종시당 "행정수도특별법 무산, 여야 모두 사죄하라" - 뉴데일리 충청세종
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당 세종시당 "행정수도특별법 무산, 여야 모두 사죄하라"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiekFVX3lxTE1tMVpUZkI0dFkyOGZWUVZxNEJabzRPa19oaEFzWV8yU2JlOUNDWWQ4Z2lCTDI0d3p0WWNXU29YdlFqdS10aHV1WFgzOUVOZGJOYzJfUWt5UXlyWTJ2TkpLc1JZYUVDVG5vV0k3eFR1TmNrMko3ajZWQ0tR0gF_QVVfeXFMTmlRRk9LcVVlUHJzRmZBOGZDWmZxVi1Ta1VOQ2hvZGNjdzhXMlBHNWdMSXpzNkYwOUNHTUQtUnJNQlRSbV9FeVc5amctY1A3NHpTTXJGbmNiWWc4N3pZZGYtcm13cjF1MGQ2a2V3c25OUkJUVmRFZVVJb3FSY1NXcw?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump berates Fed governors ahead of likely interest-rate hike - The Washington Post
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump berates Fed governors ahead of likely interest-rate hike
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMisAFBVV95cUxOaVhYM2RORUxRQXN1SHotZUF0MndpQWZ1bGU5MWtWOE5JaVFpN0VWOF96bmxsOWpzTzBYN2NkTl9IVjJZUnFVc29ZRUNYWXIxczhHdjl4YjBMZkFIVDBuQ2pINmdKSE5QNnNRQXBRVGlQVjdDclg4M2dyc1FuQzdhZ1JyTWNUc25DSno3WUdqWmdwTzJ0QkhUZndQUTY3ODdQWTVSM0p3Q2tLcVR4OWtrQg?oc=5)
+
+---
+

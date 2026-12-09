@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-09T11:31:19.416Z",
+  "lastCheckedAt": "2026-12-09T11:41:15.298Z",
   "seenPostIds": {
     "c2a16329cd1e8651621679b2312e9fdda30f6c9eec1abecc6e5b73f0c5297ff4": {
       "seenAt": "2026-12-07T00:21:19.340Z",
@@ -2500,14 +2500,24 @@
       "seenAt": "2026-12-09T11:21:21.816Z",
       "title": "EXCLUSIVE: Trump Media targets news outlets, retail brokerages, AI agents in growth push, CEO says - Reuters",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "cb2344bb5da65fc638c15d315243311657e1cddeda9b540d391d53b1c10b9569": {
+      "seenAt": "2026-12-09T11:41:16.654Z",
+      "title": "조국혁신당 세종시당 \"행정수도특별법 무산, 여야 모두 사죄하라\" - 뉴데일리 충청세종",
+      "targetName": "조국"
+    },
+    "53faa1888dc20d9960accbdb566a084378632e4533ad1e91a7969a871ab6d4e7": {
+      "seenAt": "2026-12-09T11:41:17.328Z",
+      "title": "Trump berates Fed governors ahead of likely interest-rate hike - The Washington Post",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "f3f46798d97b391574666db62eefcf71340cd88065ba675a98b20d33cbd7f64a",
-    "title": "EXCLUSIVE: Trump Media targets news outlets, retail brokerages, AI agents in growth push, CEO says - Reuters",
+    "postId": "53faa1888dc20d9960accbdb566a084378632e4533ad1e91a7969a871ab6d4e7",
+    "title": "Trump berates Fed governors ahead of likely interest-rate hike - The Washington Post",
     "bot": "jongsuk_pol_bot",
-    "runId": "48290467945",
-    "sentAt": "2026-12-09T11:21:21.095Z"
+    "runId": "48293861842",
+    "sentAt": "2026-12-09T11:41:16.991Z"
   }
 }
