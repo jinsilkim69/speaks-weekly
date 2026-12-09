@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T09:31:14.753Z",
+  "lastCheckedAt": "2026-12-09T09:41:21.532Z",
   "seenPostIds": {
-    "381ce8efa259be37fec3b65c53a5e3edf688d295911ea82e11abb6280f3fc47e": {
-      "seenAt": "2026-12-06T22:01:20.469Z",
-      "title": "\"무책임·무능·무기력\"…정청래, 공개 '반기' - SBS 뉴스",
-      "targetName": "정청래"
-    },
-    "457512d780c9ed01849360e623e2c36ce40da2a55b10fe3f9ba1607b751ddba9": {
-      "seenAt": "2026-12-06T22:21:14.702Z",
-      "title": "靑 만찬 하루 전 정청래 기자회견에 박지원 \"등 뒤에 총 쏜 격이라는 지적 있어\" - 프레시안",
-      "targetName": "정청래"
-    },
-    "a08f1540348ee32af41fef74d280f3cd921d67121c4be67d82998d658c2a0c25": {
-      "seenAt": "2026-12-06T22:21:15.359Z",
-      "title": "Trump, 80, Leaves Reporters Hanging to Post Bunny Video - Yahoo",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "66baf98a5f21e7ca97297217b1c080dd89b1e9c4fce89c7ef72d39f59a9e1cd1": {
       "seenAt": "2026-12-06T22:31:15.198Z",
       "title": "'So Cute': Trump Raves About AI Babies In Bizarre Social Media Dump - HuffPost",
@@ -2515,6 +2500,11 @@
       "seenAt": "2026-12-09T09:31:17.351Z",
       "title": "“소도 웃을 일” 정청래, 김민석에 재차 사과 요구...與 봉합 멀어지나 - 투데이신문",
       "targetName": "김민석"
+    },
+    "774beb5bb7b50b1efe23aeef8bca01b2fa7a251e4bcd1b3f526d25762cfb811e": {
+      "seenAt": "2026-12-09T09:41:23.973Z",
+      "title": "‘Very Unfair!’: Trump Sends Message to Fed Urging Rate Cut Ahead of Expected Hike - Time Magazine",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [
@@ -2531,15 +2521,17 @@
         "source": "투데이신문",
         "ageHours": 1.4
       },
-      "delivered": [],
+      "delivered": [
+        "7feb08519b5a3fb6ed164637254ee2b714d6a2d9ee36ef370074d084638ccc5a"
+      ],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "26c839ae020eedc9363556f3cdecea111cb7d3417f1091cf5e065419a5c55d51",
-    "title": "“소도 웃을 일” 정청래, 김민석에 재차 사과 요구...與 봉합 멀어지나 - 투데이신문",
+    "postId": "774beb5bb7b50b1efe23aeef8bca01b2fa7a251e4bcd1b3f526d25762cfb811e",
+    "title": "‘Very Unfair!’: Trump Sends Message to Fed Urging Rate Cut Ahead of Expected Hike - Time Magazine",
     "bot": "jongsuk_pol_bot",
-    "runId": "48271529902",
-    "sentAt": "2026-12-09T09:31:17.007Z"
+    "runId": "48273255322",
+    "sentAt": "2026-12-09T09:41:23.108Z"
   }
 }
