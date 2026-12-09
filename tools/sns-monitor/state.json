@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T09:51:24.438Z",
+  "lastCheckedAt": "2026-12-09T10:01:17.429Z",
   "seenPostIds": {
-    "197f7876311da5917e8cbb00ecd07289215d5420ec1f3bbd10383f235eb0d1d2": {
-      "seenAt": "2026-12-06T22:41:14.617Z",
-      "title": "'So Cute': Trump Raves About AI Babies In Bizarre Social Media Dump - HuffPost",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "5910558f123a776600564c75e931cc7b47d615b39a74a980004e88aafac834e7": {
       "seenAt": "2026-12-06T22:51:19.009Z",
       "title": "이재명 대통령 부부, 청와대 관저 입주...4년 212일 만에 ‘완전체’ 복귀 - M이코노미뉴스",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-09T09:51:25.401Z",
       "title": "“소도 웃을 일” 정청래, 김민석에 재차 사과 요구...與 봉합 멀어지나 - 투데이신문",
       "targetName": "정청래"
+    },
+    "60b7fa34da1279898078decf97e05c4bdb091fdea8e8dee1867070cda208246d": {
+      "seenAt": "2026-12-09T10:01:19.213Z",
+      "title": "한동훈·김형연 ‘조희대 탄핵’ 찬반 토론 성사…韓 “누구든 상대” - 서울경제",
+      "targetName": "한동훈"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "774beb5bb7b50b1efe23aeef8bca01b2fa7a251e4bcd1b3f526d25762cfb811e",
-    "title": "‘Very Unfair!’: Trump Sends Message to Fed Urging Rate Cut Ahead of Expected Hike - Time Magazine",
+    "postId": "60b7fa34da1279898078decf97e05c4bdb091fdea8e8dee1867070cda208246d",
+    "title": "한동훈·김형연 ‘조희대 탄핵’ 찬반 토론 성사…韓 “누구든 상대” - 서울경제",
     "bot": "jongsuk_pol_bot",
-    "runId": "48273255322",
-    "sentAt": "2026-12-09T09:41:23.108Z"
+    "runId": "48276711553",
+    "sentAt": "2026-12-09T10:01:18.445Z"
   }
 }
