@@ -5565,3 +5565,29 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Tillis: Trump Ukraine post ‘disgusting, dangerous and deadly’ - The Hill
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Tillis: Trump Ukraine post ‘disgusting, dangerous and deadly’
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMihAFBVV95cUxNZEdPTmNOcmJUYWczRkFEaWlDTXdTeXJpcnVKb2d1cG9JWUFsRk1Db1FucjdYbjQ1V2hyeW1uWVNvM2owZy0zdmpyU3FHYzdyQXFsdjhqM1ExX2g4WkgxT1VGcFFRUHo3RERnY1dnLU54cXl3MmIybHdPd0ZHZGF0Q1oxSGnSAYoBQVVfeXFMUDlVWEVrOTM3ZGJDa0dLcTdVcFlRaTJ0Z0hJb3VHLVFtVGJnUmk1MVlEdVhuNWI5aS1acWo1UEIwZDhfMW0xLUV0WE9ualE5S3k3RGdHaXBmR18xbDlCTUZpaTZ3YkwwNVE5QnBwWUlOWmN6ajVRQnRpcm5QMmY0SkpUd3F1Z1RlOHNn?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 백진숙 조국혁신당 충남도당위원장 "완성된 곳이 아닌 완성할 곳 간다" - OhmyNews
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 백진숙 조국혁신당 충남도당위원장 "완성된 곳이 아닌 완성할 곳 간다"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTE9XNVBPR2k0cG0wdWNuV3FrYnVLN09UWTJUWGtXQ1FMTjVxdEEtRm9xaG1pcFFaNFJmVGZ1UDVSd2oydUxyT0JRaDVMUEpTU1ZXRjdVTWstV2FlTUFnNk5zUUhWVFU5UVlMOHFhRnVyUTRzVkZ3LUxv0gF0QVVfeXFMUGdHQ05KZDFvTTd6dC1PVDZNQ01IUjdfQ1d6c2ZkYUV3dGk2eXBWdWtSUmt3RHhQTFd1ZXh5Q0dMdVRXWUo1LVBTQjBmV214WldoVTNuUGw5b3EzT0FteXhpRmhBRlNtbFNVejl6Q2dZWUp3WEg?oc=5)
+
+---
+
