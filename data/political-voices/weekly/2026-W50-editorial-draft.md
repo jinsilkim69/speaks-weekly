@@ -7515,3 +7515,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈·김형연 조희대 탄핵 토론 11일 KBS 생방송 확정… '검사 vs 판사' 정면 대결 - 내외일보
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈·김형연 조희대 탄핵 토론 11일 KBS 생방송 확정… '검사 vs 판사' 정면 대결
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE14bEl3ZDYwMnlCRnNaMVhLNy1CVkdyMHdXQ19ZbFFtc09aa3oxVlI1U1IzWU1TRVJHNVBvUTkzTDBRYWppN0l5N1ZYSzk3MzJHYzFhbmU0dGFEV0Jpc21aYUd0NjAwdm1UcENfMDViVQ?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** [천지일보 여론조사] 범여권 대선후보 적합도, 김민석 13.5%·조국 10.6%… 오차범위 내 - 천지일보
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 범여권 대선후보 적합도, 김민석 13.5%·조국 10.6%… 오차범위 내
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZckZkNVB4bW1JY0hFUXZCaF9sbHdPTkR6VmFEY0FwQ3NvRy1sYjdVV0tnSDlZV3VhOFcxNWNBUTVzZUxQSUZVRmFmbExXNUJZTDBwWERsZENnS3l1SVY1NEFEVUVqam5VQWc?oc=5)
+
+---
+

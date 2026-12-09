@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-09T22:01:18.556Z",
+  "lastCheckedAt": "2026-12-09T22:11:18.885Z",
   "seenPostIds": {
     "28d8d6caaac92d83109d63993675c5fdc1f3f6ee6ae94272c7d931a2f2656025": {
       "seenAt": "2026-12-07T03:31:26.744Z",
@@ -2500,14 +2500,24 @@
       "seenAt": "2026-12-09T18:11:19.492Z",
       "title": "Trump Media Courts Retail Brokers For Truth Social Data Feed - Forbes Middle East",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "f1e01fc2e11432d92398a265c23b19bc1e6c7736720bed62dd8ebdcbeb3c490e": {
+      "seenAt": "2026-12-09T22:11:20.448Z",
+      "title": "한동훈·김형연 조희대 탄핵 토론 11일 KBS 생방송 확정… '검사 vs 판사' 정면 대결 - 내외일보",
+      "targetName": "한동훈"
+    },
+    "e987d533a47ffc156c07a1cae63fd8b79027d0f82b7e31eed87b28d807dfe813": {
+      "seenAt": "2026-12-09T22:11:21.205Z",
+      "title": "[천지일보 여론조사] 범여권 대선후보 적합도, 김민석 13.5%·조국 10.6%… 오차범위 내 - 천지일보",
+      "targetName": "조국"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "f0ddff1b4921c4c1bb9e17516b3c22fdf85fcb734103000528b11f6dc184c578",
-    "title": "Trump Media Courts Retail Brokers For Truth Social Data Feed - Forbes Middle East",
+    "postId": "e987d533a47ffc156c07a1cae63fd8b79027d0f82b7e31eed87b28d807dfe813",
+    "title": "[천지일보 여론조사] 범여권 대선후보 적합도, 김민석 13.5%·조국 10.6%… 오차범위 내 - 천지일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "48370687398",
-    "sentAt": "2026-12-09T18:11:18.739Z"
+    "runId": "48417344965",
+    "sentAt": "2026-12-09T22:11:20.820Z"
   }
 }
