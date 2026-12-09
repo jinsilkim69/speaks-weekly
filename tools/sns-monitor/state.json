@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T03:41:23.665Z",
+  "lastCheckedAt": "2026-12-09T03:51:14.787Z",
   "seenPostIds": {
-    "98cf94a7f923acc96b48d28d99875496bd14dcd0591052aa903da37a8c4d3ba9": {
-      "seenAt": "2026-12-06T10:01:17.777Z",
-      "title": "이재명 대통령, 청와대 관저 입주에 \"직주일치 돼 기쁘다\" - 한국경제",
-      "targetName": "이재명"
-    },
-    "2d2bc3d96f5d5b9aa6ffeda245f1719794e24f0895ac4eac5f8b0bcc24e3828b": {
-      "seenAt": "2026-12-06T10:11:14.630Z",
-      "title": "“갈등의 깃발 내려라”…친명계, 정청래에 직격탄 - 채널A",
-      "targetName": "정청래"
-    },
-    "f19265b5b17db49571d2a58cf12aaf0873a7df061cb4c9dbcaa07f22c571862f": {
-      "seenAt": "2026-12-06T10:31:16.299Z",
-      "title": "김민석, 정청래 지도부 비판에 “이재명 정부 성공과 당의 단결이 대원칙” - 신문고뉴스",
-      "targetName": "김민석"
-    },
     "b7d96da04d96d2a31ae7dca29782d01f293f645f0916528b0225aa6160883a41": {
       "seenAt": "2026-12-06T10:31:17.107Z",
       "title": "Trump Shares Before and ‘After’ Kennedy Center Images - Newsweek",
@@ -2515,31 +2500,19 @@
       "seenAt": "2026-12-09T03:41:27.015Z",
       "title": "정청래 \"김민석 ‘반분신’ 해명, 소도 웃을 일…화끈하게 공개 사과하라\" - JTBC",
       "targetName": "김민석"
+    },
+    "1947f4e3f2d90e02e8341bcb26d9e3d8a12c3217f7932e50a27089de67a1d77b": {
+      "seenAt": "2026-12-09T03:51:15.948Z",
+      "title": "정청래 \"김민석 ‘반분신’ 해명, 소도 웃을 일…화끈하게 공개 사과하라\" - JTBC",
+      "targetName": "정청래"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "1947f4e3f2d90e02e8341bcb26d9e3d8a12c3217f7932e50a27089de67a1d77b",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "정청래 \"김민석 ‘반분신’ 해명, 소도 웃을 일…화끈하게 공개 사과하라\" - JTBC",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mT3VxcEpKcjVMZW9RNlhMNnJMOXVlUFEzQk5ES0Y4MXVvLTBpSDFNOF9pS1U2dzkxOUFucmtKVjlsWWtIc1RrV1pwNnUxM2ppMk9lcw?oc=5\" target=\"_blank\">정청래 \"김민석 ‘반분신’ 해명, 소도 웃을 일…화끈하게 공개 사과하라\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">JTBC</font>",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mT3VxcEpKcjVMZW9RNlhMNnJMOXVlUFEzQk5ES0Y4MXVvLTBpSDFNOF9pS1U2dzkxOUFucmtKVjlsWWtIc1RrV1pwNnUxM2ppMk9lcw?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 01:52:00 GMT",
-        "source": "JTBC",
-        "ageHours": 1.7
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "ad328f55730d5cc92edd8a7886a0c400474ca9a873dad91fe993034075370f2e",
+    "postId": "1947f4e3f2d90e02e8341bcb26d9e3d8a12c3217f7932e50a27089de67a1d77b",
     "title": "정청래 \"김민석 ‘반분신’ 해명, 소도 웃을 일…화끈하게 공개 사과하라\" - JTBC",
     "bot": "jongsuk_pol_bot",
-    "runId": "48222724175",
-    "sentAt": "2026-12-09T03:41:26.658Z"
+    "runId": "48223973793",
+    "sentAt": "2026-12-09T03:51:15.411Z"
   }
 }
