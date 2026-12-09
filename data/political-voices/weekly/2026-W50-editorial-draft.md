@@ -7203,3 +7203,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 혁신당 김형연·한동훈, 11일 KBS서 '조희대 탄핵' 공개 토론하기로 - 연합뉴스
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 혁신당 김형연·한동훈, 11일 KBS서 '조희대 탄핵' 공개 토론하기로
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE05UElPd3RFaE9nZm5WcnhlTjFtTm5Mb3phVTBIMTdkR2xLSG9iOXZxYnZicUZvdFpzRzNlTXZQLVNFanA0amJRd1laMjRud2xoaVhTdWU2R1hGNWfSAWBBVV95cUxPd3hQZGRaS0NjTS1VVWZ1SDZuVmlrcGxmT1Jvc2NLY1Q4eW9za1NCV3haenJFRHFYTGllTWx4ek9ucWhKd1ZuOW95bUFWOXNESk95b1VBVm84Ym1idHhQTEQ?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈·김형연 붙는다…11일 KBS서 '조희대 탄핵' 공개토론 - 한국경제
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈·김형연 붙는다…11일 KBS서 '조희대 탄핵' 공개토론
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXb0JfTm9sY3NRcjRkb3paZVduam1xejc0TlByTzVDV0hXSkp2eW9GbElMZXlXU2h1RXVPUnlvTEFmTEE1d1JsUWI0dXFEU2VLclZTeDJNckV5QQ?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 검사 한동훈 vs 판사 김형연… ‘조희대 탄핵’ 놓고 맞붙는다 - 이데일리
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 검사 한동훈 vs 판사 김형연… ‘조희대 탄핵’ 놓고 맞붙는다
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNXd2VUJCTFlpS0t3WDctRnh2N3RYRWx4TGtQVkRFdG4zeVR1R1JQRFY0dFpzSnAweTY3Zmw2eDRib012SXgyUlpoTHB2M2RSSVJTaHY4QWVsTjJFY3FSVTVpZ0NmZVFiZmg0QlFEMXljeWNwa05yOVcyRHFmeTdnTg?oc=5)
+
+---
+

@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T13:01:15.455Z",
+  "lastCheckedAt": "2026-12-09T13:11:19.809Z",
   "seenPostIds": {
-    "d36cbefdcce34d82901f587f19eabd09e2c287e576c97e13af747a714ad309cc": {
-      "seenAt": "2026-12-07T01:41:19.843Z",
-      "title": "'한동훈 복당' 갈라진 국힘…\"총선 승리 위해 필요\" vs \"분란의 씨앗\" - 이데일리",
-      "targetName": "한동훈"
-    },
     "06f2ae91ffe4f9e9e6323d9450b0b1488a192c9ea01db5882f045e476c83ff17": {
       "seenAt": "2026-12-07T01:41:20.572Z",
       "title": "박원석 \"李 만찬 전 정청래 회견? 선제적 화해 거부 의사\"[뉴스연구소] - 노컷뉴스",
@@ -2505,14 +2500,62 @@
       "seenAt": "2026-12-09T13:01:16.637Z",
       "title": "이재명 대통령, 집만 짓는 공급 끝낸다 > 뉴스 - 지데일리",
       "targetName": "이재명"
+    },
+    "149f3f95f301ca4e4b30a3da3a75013eef3f9d5896092eb156622809f56a0fac": {
+      "seenAt": "2026-12-09T13:11:21.355Z",
+      "title": "혁신당 김형연·한동훈, 11일 KBS서 '조희대 탄핵' 공개 토론하기로 - 연합뉴스",
+      "targetName": "한동훈"
+    },
+    "ef3aa79731e89ad2b151f6a88d11189d0af7ecd61cfa773368722859684418f4": {
+      "seenAt": "2026-12-09T13:11:22.069Z",
+      "title": "한동훈·김형연 붙는다…11일 KBS서 '조희대 탄핵' 공개토론 - 한국경제",
+      "targetName": "한동훈"
+    },
+    "1ebd5b85e5c0b63bd62d67f22d27efe98d0d4097ed5642db149681c85758092d": {
+      "seenAt": "2026-12-09T13:11:22.876Z",
+      "title": "검사 한동훈 vs 판사 김형연… ‘조희대 탄핵’ 놓고 맞붙는다 - 이데일리",
+      "targetName": "한동훈"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "185014e8d574a51c39a6c5d8385e912b9937b92859e25b845ce16e55c378e05a",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈-김형연, 11일 대법원장 탄핵 찬반 맞수 토론 - 데일리중앙",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5faFhtT3dWdHNhYUVUS2FTdHpPSFp1dDRiZ2xxTDdwU0dLYU1MOUdKYnh1T3BfY0xiVDJGVzl1SG1oN2FqZ2lTMGp6ZWtDaG02c2ctVDBMSlpfYmlwT0V3Wm5Zd0poeW1LZkR1SQ?oc=5\" target=\"_blank\">한동훈-김형연, 11일 대법원장 탄핵 찬반 맞수 토론</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">데일리중앙</font>",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5faFhtT3dWdHNhYUVUS2FTdHpPSFp1dDRiZ2xxTDdwU0dLYU1MOUdKYnh1T3BfY0xiVDJGVzl1SG1oN2FqZ2lTMGp6ZWtDaG02c2ctVDBMSlpfYmlwT0V3Wm5Zd0poeW1LZkR1SQ?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 13:04:37 GMT",
+        "source": "데일리중앙",
+        "ageHours": 0.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "612ed8d40b4eb87b8d92f4418943a8df934f03c458f52986cb158f65787e63d8",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "김민석 사과에 “소도 웃을 일”이라는 정청래…대통령 만찬 이후에도 도돌이표인 여당 내홍 - 경향신문",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UR2pNUUNtVURfa0YyaVFBZjd4R18yMm5sWWQ0V3IybGEtQUZaY1paXzdDMnN1LVE0R0dMU053M0hvRW9JTnZmM2VrVHA5WGpUT0poZzA3b2ZyN0NNMjM0?oc=5\" target=\"_blank\">김민석 사과에 “소도 웃을 일”이라는 정청래…대통령 만찬 이후에도 도돌이표인 여당 내홍</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">경향신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UR2pNUUNtVURfa0YyaVFBZjd4R18yMm5sWWQ0V3IybGEtQUZaY1paXzdDMnN1LVE0R0dMU053M0hvRW9JTnZmM2VrVHA5WGpUT0poZzA3b2ZyN0NNMjM0?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 09:24:00 GMT",
+        "source": "경향신문",
+        "ageHours": 3.8
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "e26f6fb3c12581b602c156dd3a774452eaf9b367b5c102976da099e655ab40e6",
-    "title": "이재명 대통령, 집만 짓는 공급 끝낸다 > 뉴스 - 지데일리",
+    "postId": "1ebd5b85e5c0b63bd62d67f22d27efe98d0d4097ed5642db149681c85758092d",
+    "title": "검사 한동훈 vs 판사 김형연… ‘조희대 탄핵’ 놓고 맞붙는다 - 이데일리",
     "bot": "jongsuk_pol_bot",
-    "runId": "48307667654",
-    "sentAt": "2026-12-09T13:01:16.078Z"
+    "runId": "48309465062",
+    "sentAt": "2026-12-09T13:11:22.520Z"
   }
 }
