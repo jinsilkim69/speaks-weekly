@@ -5981,3 +5981,42 @@
 
 ---
 
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** [교통현안] 송영길 "섬 주민에게 바닷길은 국도" … 해상교통 국가 책임 강조 - 인천뉴스
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 "섬 주민에게 바닷길은 국도" … 해상교통 국가 책임 강조
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE9mMVpPbzdYQWZteDZYSy1wb051N0lsMEF2d1dQQjNvc3VJRXo0NGVaUk9HMDd5cTd6TjJucC1nLWljT1pWOG1KRDh0c096NUtKZ0dtSUd6ZHRFdkg2bXI2ZE55TlNYaWxPXzAxZ1VTSQ?oc=5)
+
+---
+
+## [검색 후보] 천하람 (직함 확인 필요)
+**기사 제목:** 천하람 “한준호 학력 허위는 당 공천업무방해…공소시효 살아있다” [정치시그널] - 채널A
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 천하람 “한준호 학력 허위는 당 공천업무방해…공소시효 살아있다”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvck5sVWY4M3VObkFEaDNHd3FUOFc5bl84UTIxT0Y5TUtFRkM1SVBweG85ck1xS1k1RDlHTzZUR19FTU5OQzE5YnFSVnpnaEpCU1NpVnNGbU5CWGMzakHSAWNBVV95cUxPOWl5empHZzI4NHU4bzRjdXpraUFFT0I5am1yS3ItSHdFT3owaU9NYmtZdHhrU0ppczNZb0Z6SEdtWWstRHZlQTc2bFJ4SFcyVXhtSzd2TjlhYlFHelhLM0MtdmM?oc=5)
+
+---
+
+## [검색 후보] 천하람 (직함 확인 필요)
+**기사 제목:** 인터뷰 전문: 천하람 “260쪽 분량 탄핵안은 시간 끌기용…헌재 심리 지연 노린 것” [정치시그널] - 채널A
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 인터뷰 전문: 천하람 “260쪽 분량 탄핵안은 시간 끌기용…헌재 심리 지연 노린 것”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiY0FVX3lxTE00RUI4ZVRYaWdKMHJUMmNHZWU0TVJkanhPRXF2MGRJTzNUVHo1VlVsTHgwQWlDVTFsbFdsR1pLWVp4YWMyaUVRdHVIUmVjc3NXSWt1MTRrUW5oV2FtWHJZcWVlQdIBY0FVX3lxTE00RUI4ZVRYaWdKMHJUMmNHZWU0TVJkanhPRXF2MGRJTzNUVHo1VlVsTHgwQWlDVTFsbFdsR1pLWVp4YWMyaUVRdHVIUmVjc3NXSWt1MTRrUW5oV2FtWHJZcWVlQQ?oc=5)
+
+---
+
