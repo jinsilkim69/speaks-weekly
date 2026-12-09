@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T11:51:16.162Z",
+  "lastCheckedAt": "2026-12-09T12:01:15.863Z",
   "seenPostIds": {
-    "d10db9af54de91c7f57cc697706c4865916ad10e463bbb43312d515a50d1cadf": {
-      "seenAt": "2026-12-07T00:51:22.214Z",
-      "title": "조국 \"정년연장 65세 완성 전 소득공백, '가교 소득'으로 메워야\" - 머니투데이",
-      "targetName": "조국"
-    },
     "ed64519f9d3dc844e97a308a5c3cfb9f2cf7db7359751ba7d90d930c92205318": {
       "seenAt": "2026-12-07T01:01:17.187Z",
       "title": "정청래, 청와대 만찬 하루 앞두고 현 지도부 공개 비판… 여권 내 계파 갈등 격화 - AI경기방송",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-09T11:51:17.377Z",
       "title": "Trump Media courts news outlets to pay up to $100K a month for faster post access - The Independent",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "1710e5ee9307a8d5bb4edd152678602972c8c993918ff11d84b123b925964728": {
+      "seenAt": "2026-12-09T12:01:16.941Z",
+      "title": "조국혁신당 청년위, 도덕성 논란 한준호에 “이제 그만 멈추시길” - www.dt.co.kr",
+      "targetName": "조국"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "c3a48a1b7497db71f93f9ec8662a9ccc11e5b2de5bd3a33ffe2d7a57a025a3e0",
-    "title": "Trump Media courts news outlets to pay up to $100K a month for faster post access - The Independent",
+    "postId": "1710e5ee9307a8d5bb4edd152678602972c8c993918ff11d84b123b925964728",
+    "title": "조국혁신당 청년위, 도덕성 논란 한준호에 “이제 그만 멈추시길” - www.dt.co.kr",
     "bot": "jongsuk_pol_bot",
-    "runId": "48295554479",
-    "sentAt": "2026-12-09T11:51:16.788Z"
+    "runId": "48297228978",
+    "sentAt": "2026-12-09T12:01:16.428Z"
   }
 }
