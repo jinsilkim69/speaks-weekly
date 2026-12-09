@@ -5526,3 +5526,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래 "김민석 'SNS 해명'은 소도 웃을 일…조희대 탄핵될 것" - 연합인포맥스
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 "김민석 'SNS 해명'은 소도 웃을 일…조희대 탄핵될 것"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMicEFVX3lxTE5DSmFqSFk0TjBTNW1CMVBuZnUweVRHY3NEbnlhRFlLVVhBLUJ2V0lZOEdxbTFfUGUxS1dJd293STl3bGdkNllfLXdaQm91MHYwMDRRdnh4clZXYld6SGtJTGEtU2pRdzg5cVVGTDlocnc?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래, 김민석 해명에 "소도 웃을 일... 공개 사과해야" - 조선일보
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 김민석 해명에 "소도 웃을 일... 공개 사과해야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMikAFBVV95cUxNV0o2OFlKeUVZbVM3TkY2RGhUTG5rdGItei1qWTRGak44RUlCcjJLeVlHYTl6aGdodmJmaGJKc3Q1b2lwbnNqcDhCWEg0T0dld090MXVqWE84bk1nT0FDeHVkOEJhbGEwcDlJOFRjUC1rOGpkcTMwazdBQmFJRExQanZ1MW5vNzZGNVpZa0JUMkM?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** [속보] 조갑제 “한동훈 복당해 당권 잡으면 길 열린다”…민주당·장동혁 비판 - 경기일보
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조갑제 “한동훈 복당해 당권 잡으면 길 열린다”…민주당·장동혁 비판
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE83MUdScWdDcl9UUVp0SGJBSVU5V3ljQkVHSjRjUnhfeWo5M21rbEdkS0R1ZDlBZFRvYTNpYXRORGVMcXk4UTFYejJQOTl2UzZKTm02VDAwQjMyU0U?oc=5)
+
+---
+

@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T00:41:15.310Z",
+  "lastCheckedAt": "2026-12-09T00:51:19.531Z",
   "seenPostIds": {
-    "b1334feeb3229af3e0d03c1097476001489534a220a64b812198a80b7754ad2e": {
-      "seenAt": "2026-12-06T06:01:24.823Z",
-      "title": "장동혁은 TK·한동훈은 PK…불붙은 주도권 경쟁 - 매일일보",
-      "targetName": "한동훈"
-    },
-    "f9c6364838a072e9c0152944ebe7b4700075e8cb16e9a74584e4fe7e2e44ca27": {
-      "seenAt": "2026-12-06T06:11:18.204Z",
-      "title": "정청래 \"무책임·무능·무기력\"…'김민석 체제'에 반기 - 프레시안",
-      "targetName": "김민석"
-    },
-    "8d5f5ad4002070f2599a1849bebf7b3757ca836c17355c7f5cd3be1c4d80c790": {
-      "seenAt": "2026-12-06T06:11:18.915Z",
-      "title": "정청래 \"반분신 해소\"…김민석 \"원칙있게 정리\" - 연합뉴스TV",
-      "targetName": "정청래"
-    },
     "7f6a01799b6b6a55a8b937eb4e45bea991c88bc4f029f23c8eed655f264c1510": {
       "seenAt": "2026-12-06T06:11:19.658Z",
       "title": "정청래 \"무책임·무능·무기력\"…'김민석 체제'에 반기 - 프레시안",
@@ -2515,47 +2500,46 @@
       "seenAt": "2026-12-09T00:41:18.032Z",
       "title": "한동훈, 조희대 대법원장 탄핵소추안 조목조목 반박…“KGB 공소장 같다” - 강원일보",
       "targetName": "한동훈"
+    },
+    "ab13e53513054df20b3f58df4f006dbb9cd5abfe6da1981144d27a0fea2c0a16": {
+      "seenAt": "2026-12-09T00:51:20.987Z",
+      "title": "정청래 \"김민석 'SNS 해명'은 소도 웃을 일…조희대 탄핵될 것\" - 연합인포맥스",
+      "targetName": "김민석"
+    },
+    "f43d49db6d6047f4529b4db84caa31e2f63e2a2986b984d30765d895775b419f": {
+      "seenAt": "2026-12-09T00:51:21.825Z",
+      "title": "정청래, 김민석 해명에 \"소도 웃을 일... 공개 사과해야\" - 조선일보",
+      "targetName": "김민석"
+    },
+    "8b3cd8b24d7749ded19d70d64966fbccd03c78b653f3a284f2a58b111bde33f4": {
+      "seenAt": "2026-12-09T00:51:22.652Z",
+      "title": "[속보] 조갑제 “한동훈 복당해 당권 잡으면 길 열린다”…민주당·장동혁 비판 - 경기일보",
+      "targetName": "한동훈"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "ab13e53513054df20b3f58df4f006dbb9cd5abfe6da1981144d27a0fea2c0a16",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "정청래 \"김민석 'SNS 해명'은 소도 웃을 일…조희대 탄핵될 것\" - 연합인포맥스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5DSmFqSFk0TjBTNW1CMVBuZnUweVRHY3NEbnlhRFlLVVhBLUJ2V0lZOEdxbTFfUGUxS1dJd293STl3bGdkNllfLXdaQm91MHYwMDRRdnh4clZXYld6SGtJTGEtU2pRdzg5cVVGTDlocnc?oc=5\" target=\"_blank\">정청래 \"김민석 'SNS 해명'은 소도 웃을 일…조희대 탄핵될 것\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합인포맥스</font>",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5DSmFqSFk0TjBTNW1CMVBuZnUweVRHY3NEbnlhRFlLVVhBLUJ2V0lZOEdxbTFfUGUxS1dJd293STl3bGdkNllfLXdaQm91MHYwMDRRdnh4clZXYld6SGtJTGEtU2pRdzg5cVVGTDlocnc?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 00:19:49 GMT",
-        "source": "연합인포맥스",
-        "ageHours": 0.4
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "f43d49db6d6047f4529b4db84caa31e2f63e2a2986b984d30765d895775b419f",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "정청래, 김민석 해명에 \"소도 웃을 일... 공개 사과해야\" - 조선일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNV0o2OFlKeUVZbVM3TkY2RGhUTG5rdGItei1qWTRGak44RUlCcjJLeVlHYTl6aGdodmJmaGJKc3Q1b2lwbnNqcDhCWEg0T0dld090MXVqWE84bk1nT0FDeHVkOEJhbGEwcDlJOFRjUC1rOGpkcTMwazdBQmFJRExQanZ1MW5vNzZGNVpZa0JUMkM?oc=5\" target=\"_blank\">정청래, 김민석 해명에 \"소도 웃을 일... 공개 사과해야\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">조선일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV0o2OFlKeUVZbVM3TkY2RGhUTG5rdGItei1qWTRGak44RUlCcjJLeVlHYTl6aGdodmJmaGJKc3Q1b2lwbnNqcDhCWEg0T0dld090MXVqWE84bk1nT0FDeHVkOEJhbGEwcDlJOFRjUC1rOGpkcTMwazdBQmFJRExQanZ1MW5vNzZGNVpZa0JUMkM?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 00:09:00 GMT",
-        "source": "조선일보",
-        "ageHours": 0.5
+        "id": "e56d59c2762530d3d50712562389eacba2ed70545944fbd2a840b09209770097",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Tillis: Trump Ukraine post ‘disgusting, dangerous and deadly’ - The Hill",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNZEdPTmNOcmJUYWczRkFEaWlDTXdTeXJpcnVKb2d1cG9JWUFsRk1Db1FucjdYbjQ1V2hyeW1uWVNvM2owZy0zdmpyU3FHYzdyQXFsdjhqM1ExX2g4WkgxT1VGcFFRUHo3RERnY1dnLU54cXl3MmIybHdPd0ZHZGF0Q1oxSGnSAYoBQVVfeXFMUDlVWEVrOTM3ZGJDa0dLcTdVcFlRaTJ0Z0hJb3VHLVFtVGJnUmk1MVlEdVhuNWI5aS1acWo1UEIwZDhfMW0xLUV0WE9ualE5S3k3RGdHaXBmR18xbDlCTUZpaTZ3YkwwNVE5QnBwWUlOWmN6ajVRQnRpcm5QMmY0SkpUd3F1Z1RlOHNn?oc=5\" target=\"_blank\">Tillis: Trump Ukraine post ‘disgusting, dangerous and deadly’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Hill</font>",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZEdPTmNOcmJUYWczRkFEaWlDTXdTeXJpcnVKb2d1cG9JWUFsRk1Db1FucjdYbjQ1V2hyeW1uWVNvM2owZy0zdmpyU3FHYzdyQXFsdjhqM1ExX2g4WkgxT1VGcFFRUHo3RERnY1dnLU54cXl3MmIybHdPd0ZHZGF0Q1oxSGnSAYoBQVVfeXFMUDlVWEVrOTM3ZGJDa0dLcTdVcFlRaTJ0Z0hJb3VHLVFtVGJnUmk1MVlEdVhuNWI5aS1acWo1UEIwZDhfMW0xLUV0WE9ualE5S3k3RGdHaXBmR18xbDlCTUZpaTZ3YkwwNVE5QnBwWUlOWmN6ajVRQnRpcm5QMmY0SkpUd3F1Z1RlOHNn?oc=5",
+        "pubDate": "Tue, 08 Dec 2026 18:51:00 GMT",
+        "source": "The Hill",
+        "ageHours": 6
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "1732c22631f299bd26e2f8ff262039d4468b9d79c118f4568c548836598fb6dc",
-    "title": "한동훈, 조희대 대법원장 탄핵소추안 조목조목 반박…“KGB 공소장 같다” - 강원일보",
+    "postId": "8b3cd8b24d7749ded19d70d64966fbccd03c78b653f3a284f2a58b111bde33f4",
+    "title": "[속보] 조갑제 “한동훈 복당해 당권 잡으면 길 열린다”…민주당·장동혁 비판 - 경기일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "48198194130",
-    "sentAt": "2026-12-09T00:41:17.684Z"
+    "runId": "48199670451",
+    "sentAt": "2026-12-09T00:51:22.281Z"
   }
 }
