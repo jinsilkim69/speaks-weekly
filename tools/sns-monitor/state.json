@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-09T22:54:04.829Z",
+  "lastCheckedAt": "2026-12-09T23:01:19.496Z",
   "seenPostIds": {
     "1448ab6c09cdf027afbba9d9f8e3e0d128ba87db4e709043525c4937bb1c1d2a": {
       "seenAt": "2026-12-07T04:11:19.660Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-09T22:31:19.355Z",
       "title": "Trump Says Fed Has Inflation ‘Yips’ After Defying Him On Interest Rate Hike - Forbes",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "2bafb1b2b2dd0e7f3bf0854883241ef5e91854e941ed0652c4b8e45a7dec4faf": {
+      "seenAt": "2026-12-09T23:01:20.826Z",
+      "title": "Trump blasts Fed for trying to ‘kill’ the economy - The Hill",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "71632860bbbf1633e29e6c4ae0f613a20238f45d2e024abdf9eb5ce666837dcf",
-    "title": "Trump Says Fed Has Inflation ‘Yips’ After Defying Him On Interest Rate Hike - Forbes",
+    "postId": "2bafb1b2b2dd0e7f3bf0854883241ef5e91854e941ed0652c4b8e45a7dec4faf",
+    "title": "Trump blasts Fed for trying to ‘kill’ the economy - The Hill",
     "bot": "jongsuk_pol_bot",
-    "runId": "48421044527",
-    "sentAt": "2026-12-09T22:31:18.862Z"
+    "runId": "48426213965",
+    "sentAt": "2026-12-09T23:01:20.325Z"
   }
 }
