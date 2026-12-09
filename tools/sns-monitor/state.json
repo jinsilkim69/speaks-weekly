@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T06:31:16.052Z",
+  "lastCheckedAt": "2026-12-09T06:41:19.574Z",
   "seenPostIds": {
-    "4210e2d7eab725d70726e4b394c6933eee8f387d3a1e9a35a6e403759339f552": {
-      "seenAt": "2026-12-06T13:31:15.205Z",
-      "title": "[뉴스1번지] 김민석 직격한 정청래 \"반분신 해소…깃발 들겠다\" - 연합뉴스TV",
-      "targetName": "김민석"
-    },
     "1221d1ac509223d4c8ec4ef5dc71bc4b3d04f90e50ee71d14ae30d5c3b612b9b": {
       "seenAt": "2026-12-06T13:31:16.051Z",
       "title": "[뉴스1번지] 김민석 직격한 정청래 \"반분신 해소…깃발 들겠다\" - 연합뉴스TV",
@@ -2505,14 +2500,59 @@
       "seenAt": "2026-12-09T06:31:17.323Z",
       "title": "조국혁신당 신장식, 제주 우박 피해 현장 찾아… 특별재난지역 선포 촉구 - 천지일보",
       "targetName": "신장식"
+    },
+    "e1e2ab74aa7c79455a873c7d7bd5f821dcd84d8cd6e4ddb41ac3d1b10321a7d0": {
+      "seenAt": "2026-12-09T06:41:21.990Z",
+      "title": "한동훈 “법관들 자성이 먼저? 역대급 뻘소리…민주공화국 지켜야” - 헤럴드경제",
+      "targetName": "한동훈"
+    },
+    "d15846618abccb7a78d6c412da3aa0dd64586730f5d0a2a23140ecc5d1486215": {
+      "seenAt": "2026-12-09T06:41:22.728Z",
+      "title": "정청래, 김민석 해명에 \"소도 웃을 일\"...사과 촉구 - YTN",
+      "targetName": "정청래"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "ebd76a79d01cca61dfb880dc912d5e0099551d5d98fa13fe3d5b3682466498af",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump doesn't just want lower interest rates. He wants the lowest in the world. - Business Insider",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPUF9qZHloNVRjaEdCQjhsNTlwMlVKb3UyOUUyQV9vZTFURFNFbThoZDBnX2h1WGhDNHNBWGJSMFJUcUZlYkFKOFh3RHhkMkxXOGtLX2ZUYmRYSnBDZENjU3Y4VHNtemwwOTBCaVdjVzZFSjVEd2F1MmVLckF1QzUzcWtQSlNfMmEyMEJfcGZYZXJrUzdsSWc?oc=5\" target=\"_blank\">Trump doesn't just want lower interest rates. He wants the lowest in the world.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Business Insider</font>",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUF9qZHloNVRjaEdCQjhsNTlwMlVKb3UyOUUyQV9vZTFURFNFbThoZDBnX2h1WGhDNHNBWGJSMFJUcUZlYkFKOFh3RHhkMkxXOGtLX2ZUYmRYSnBDZENjU3Y4VHNtemwwOTBCaVdjVzZFSjVEd2F1MmVLckF1QzUzcWtQSlNfMmEyMEJfcGZYZXJrUzdsSWc?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 06:05:00 GMT",
+        "source": "Business Insider",
+        "ageHours": 0.6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "b91e0d3f6fd4ea23995ea508fdf3c02017a6e54be7d5c2cf2373fbf15db907ee",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "현대약품, 미프지미소정 먹는 임신중지약 허가에 29.77% 급등…이재명 대통령 “현실과 이상 그 사이” - CBC뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ERWlKVllRRHAxczR2ZDlTbDZUdm1IOTJhb2g0a0FnZTJiYVdUZzlYOVA2dFYzdlVGc3NMekdQN2VDN2FHVjZoMEtYVkR5d3BqZDBTV2lla3E5RHI1Sm1ialhVWUhOd3I1?oc=5\" target=\"_blank\">현대약품, 미프지미소정 먹는 임신중지약 허가에 29.77% 급등…이재명 대통령 “현실과 이상 그 사이”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CBC뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ERWlKVllRRHAxczR2ZDlTbDZUdm1IOTJhb2g0a0FnZTJiYVdUZzlYOVA2dFYzdlVGc3NMekdQN2VDN2FHVjZoMEtYVkR5d3BqZDBTV2lla3E5RHI1Sm1ialhVWUhOd3I1?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 05:55:50 GMT",
+        "source": "CBC뉴스",
+        "ageHours": 0.8
+      },
+      "delivered": [
+        "8fdc3f4b1dbf2dc5122f780054dd64fe1a8a0fcaad00c76ceb9e5b758b49ecc3"
+      ],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "36d5d22d47660fc9245a071206d26703f00634f3e3a913bd00e4515c23f700ae",
-    "title": "조국혁신당 신장식, 제주 우박 피해 현장 찾아… 특별재난지역 선포 촉구 - 천지일보",
+    "postId": "d15846618abccb7a78d6c412da3aa0dd64586730f5d0a2a23140ecc5d1486215",
+    "title": "정청래, 김민석 해명에 \"소도 웃을 일\"...사과 촉구 - YTN",
     "bot": "jongsuk_pol_bot",
-    "runId": "48244350498",
-    "sentAt": "2026-12-09T06:31:16.781Z"
+    "runId": "48245677287",
+    "sentAt": "2026-12-09T06:41:22.358Z"
   }
 }
