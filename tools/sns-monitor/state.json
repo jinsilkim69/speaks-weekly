@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T07:31:15.285Z",
+  "lastCheckedAt": "2026-12-09T07:41:22.589Z",
   "seenPostIds": {
-    "4bfc218a117a4709b7eb1f78752407849cefbfd5f72ce251657a05deb864045c": {
-      "seenAt": "2026-12-06T17:41:15.445Z",
-      "title": "동명이인 주장은 조선일보 기자 … 이호선 교수 \"68년생 한동훈 없다. 또 거짓말하면 법적 조치!\" - 뉴데일리",
-      "targetName": "한동훈"
-    },
-    "88655fd5b099309782ce8974a3bdcfac2cdd001c35bde5c5e41d5baddf426fbb": {
-      "seenAt": "2026-12-06T17:41:16.059Z",
-      "title": "`무능한 민주당`…정청래, 대놓고 靑·당대표에 `반기` - 매일신문",
-      "targetName": "정청래"
-    },
     "c3e16db63ee5993fc2281e343fe4263dd767eb509ccec7f3c097a71a3f06db1a": {
       "seenAt": "2026-12-06T18:01:15.721Z",
       "title": "Anchorage Says It Never Held Bitcoin for Trump Media - The Defiant",
@@ -2510,14 +2500,24 @@
       "seenAt": "2026-12-09T07:31:17.421Z",
       "title": "Trump Sent Email To Federal Reserve Board Members Demanding Interest Rate Cuts, Reports Say - Forbes",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "21cdadf6bb9a0f07aa1bf23d1d81d01b5252a079b150bd3cfe3b61bbca717763": {
+      "seenAt": "2026-12-09T07:41:24.099Z",
+      "title": "“섬, 정부가 종합 개발”… 송영길 의원, 섬 정책 국가 지원 확대 정책 세미나 - 세계일보",
+      "targetName": "송영길"
+    },
+    "7a01a5ad8f323f1ed64f59953e7b9fa1680ba7ab3bf3d53d86a85a44aeaa2205": {
+      "seenAt": "2026-12-09T07:41:24.741Z",
+      "title": "조국혁신당 강원도당 “상하수도 요금 줄인상…서민 부담 덜어야” - 강원일보",
+      "targetName": "조국"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "51b5df7dd7ca6fda3aca6c2b5f77a6ec9c39fec4da9451749d84d01da4efdb32",
-    "title": "Trump Sent Email To Federal Reserve Board Members Demanding Interest Rate Cuts, Reports Say - Forbes",
+    "postId": "7a01a5ad8f323f1ed64f59953e7b9fa1680ba7ab3bf3d53d86a85a44aeaa2205",
+    "title": "조국혁신당 강원도당 “상하수도 요금 줄인상…서민 부담 덜어야” - 강원일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "48252656354",
-    "sentAt": "2026-12-09T07:31:17.043Z"
+    "runId": "48254061080",
+    "sentAt": "2026-12-09T07:41:24.418Z"
   }
 }

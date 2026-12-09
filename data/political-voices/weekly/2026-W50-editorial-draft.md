@@ -6631,3 +6631,29 @@
 
 ---
 
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** “섬, 정부가 종합 개발”… 송영길 의원, 섬 정책 국가 지원 확대 정책 세미나 - 세계일보
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] “섬, 정부가 종합 개발”… 송영길 의원, 섬 정책 국가 지원 확대 정책 세미나
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBSZmF6ZGFVbmZKU1c5QTNoSlZyX1JMOWVUYVpwZGU3cl96VHNsYTFBNE1hQjl4T21RUkxFS3J3dV9EZWd3cElNUEYzOHdVVEE20gFUQVVfeXFMTlNObW9OZ2NnN3ZHV2RubURiT2dvbWljTmxPeC1ray1XcmVBTHFyX3Z1aVRRUjJxMDI5OEZSV05PRDFHX0RZNlJkdmxlSlRHUlUyaFJP?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당 강원도당 “상하수도 요금 줄인상…서민 부담 덜어야” - 강원일보
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당 강원도당 “상하수도 요금 줄인상…서민 부담 덜어야”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiSlhTcV9KXzlVMWNFZWFNRmpyR1JQNVRpbFNuNld0OFRtUF9GbWNwY1NFVFc1al95VjNvempqcmc5TVVkX2NHR0tjYkNsNGUtSlVXM0RkZ0lpc2M?oc=5)
+
+---
+
