@@ -6566,3 +6566,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 불참한 집회에서, 장동혁 “사관학교 폐교, 군 주체사상 배울 것” - 주간경향
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 불참한 집회에서, 장동혁 “사관학교 폐교, 군 주체사상 배울 것”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oeDJybEFhQ2RZTmh5dHliTVRhSHZZMV8wWDRlUGFDSllaZko5VDZ5WWdHdDJGMy1NanhUOUhVcVM2LTRUU09LNmMzMk41RDEyNEVreGRoZHhEZ1ctTlE?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령, ‘내란 특수본’ 방문 비판 강력 반박 - 시사위크
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령, ‘내란 특수본’ 방문 비판 강력 반박
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE93ZHZ5YVhXLWE3MENpbk5qdklRZ0ZYZ2ZLTHdfVHZTd2ZWZ0N5LWxkX2F3WmtmS0R2T002QXlJVXFwNzhaZEpvVm1uWjJLekpoc2JDNkFQUV96Q0xLekRWR3BhVFl2WF96NVZsU3Fac9IBb0FVX3lxTE93ZHZ5YVhXLWE3MENpbk5qdklRZ0ZYZ2ZLTHdfVHZTd2ZWZ0N5LWxkX2F3WmtmS0R2T002QXlJVXFwNzhaZEpvVm1uWjJLekpoc2JDNkFQUV96Q0xLekRWR3BhVFl2WF96NVZsU3Facw?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 장동혁vs한동훈, '사관학교 통폐합 반대 집회' 동반 참석 불발…진실공방 - www.everynews.co.kr
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 장동혁vs한동훈, '사관학교 통폐합 반대 집회' 동반 참석 불발…진실공방
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE1lOGs0cFZzazQ1aDdOUDhIMHJEb3A5QkhCd19OUFdEaWZyOTFHNEJwNFZYcUlHZG5YUnZaRlBab2RCeDZiS3VIUUxNaDJTOVFqeVU4aUZlWFBBdTBoNmJTUUZsb091T0M5MHVVNHlB?oc=5)
+
+---
+

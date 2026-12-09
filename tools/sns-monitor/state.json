@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T07:11:13.676Z",
+  "lastCheckedAt": "2026-12-09T07:21:17.386Z",
   "seenPostIds": {
-    "7e50feecbcc23675f9d3831b0481b5233b973a8a4dfa7069c9cad6bc6e01e132": {
-      "seenAt": "2026-12-06T15:51:18.416Z",
-      "title": "‘8 wars won’ Trump makes outrageous new claim about Nobel Peace Prize - SILive.com",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "693ecd576b02e5a08135191fe22e785d92acef3091468994a1c7b3d75386633e": {
       "seenAt": "2026-12-06T16:01:17.445Z",
       "title": "Trump Touts Memo Tying Obama to 2016 Crossfire Hurricane Discussion - Newsweek",
@@ -2505,33 +2500,62 @@
       "seenAt": "2026-12-09T07:11:15.395Z",
       "title": "조국혁신당, 국민의힘 '찬성 법안 필리버스터' 비판 \"민생 볼모로 잡지 마십시오\" - 한국사회복지저널",
       "targetName": "조국"
+    },
+    "05e524ff10cdcd84417c19f3ee3987ef7f79c0050a60ce6538e905f8aefb69da": {
+      "seenAt": "2026-12-09T07:21:18.069Z",
+      "title": "한동훈 불참한 집회에서, 장동혁 “사관학교 폐교, 군 주체사상 배울 것” - 주간경향",
+      "targetName": "한동훈"
+    },
+    "84870b73614f8f7c731399d23248d8febd9a94c1887a797fc2cde19256f35fc7": {
+      "seenAt": "2026-12-09T07:21:19.217Z",
+      "title": "이재명 대통령, ‘내란 특수본’ 방문 비판 강력 반박 - 시사위크",
+      "targetName": "이재명"
+    },
+    "ceb244fe6af3bd1f371a8ca2a52c6fb2e27e89e73b9a2433c5f4e54dbff333c3": {
+      "seenAt": "2026-12-09T07:21:19.957Z",
+      "title": "장동혁vs한동훈, '사관학교 통폐합 반대 집회' 동반 참석 불발…진실공방 - www.everynews.co.kr",
+      "targetName": "한동훈"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "05e524ff10cdcd84417c19f3ee3987ef7f79c0050a60ce6538e905f8aefb69da",
+        "id": "47fb9f95fff1bf5bc1175b4e1bb5c9410e5700d6a363c5fb16e89516f1849e69",
         "targetId": "han_donghoon",
         "targetName": "한동훈",
         "targetTitle": "국민의힘 대표",
-        "title": "한동훈 불참한 집회에서, 장동혁 “사관학교 폐교, 군 주체사상 배울 것” - 주간경향",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oeDJybEFhQ2RZTmh5dHliTVRhSHZZMV8wWDRlUGFDSllaZko5VDZ5WWdHdDJGMy1NanhUOUhVcVM2LTRUU09LNmMzMk41RDEyNEVreGRoZHhEZ1ctTlE?oc=5\" target=\"_blank\">한동훈 불참한 집회에서, 장동혁 “사관학교 폐교, 군 주체사상 배울 것”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">주간경향</font>",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oeDJybEFhQ2RZTmh5dHliTVRhSHZZMV8wWDRlUGFDSllaZko5VDZ5WWdHdDJGMy1NanhUOUhVcVM2LTRUU09LNmMzMk41RDEyNEVreGRoZHhEZ1ctTlE?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 05:57:00 GMT",
-        "source": "주간경향",
-        "ageHours": 1.2
+        "title": "혁신당 김형연·무소속 한동훈, '조희대 탄핵' 생방송 토론 벌인다 - 뉴스1",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZOHdZd3BGbVcxRjdlMVBXNWd4ZWNMMlFQa2g2MmgzZnFpbWs4d2J4dG1Od1kxZEZCMlVNdlU0MlZOeUQxRTJKa1FlU1BIZkFudXBrWWxwM0ZBdw?oc=5\" target=\"_blank\">혁신당 김형연·무소속 한동훈, '조희대 탄핵' 생방송 토론 벌인다</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스1</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZOHdZd3BGbVcxRjdlMVBXNWd4ZWNMMlFQa2g2MmgzZnFpbWs4d2J4dG1Od1kxZEZCMlVNdlU0MlZOeUQxRTJKa1FlU1BIZkFudXBrWWxwM0ZBdw?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 07:13:15 GMT",
+        "source": "뉴스1",
+        "ageHours": 0.1
       },
-      "delivered": [
-        "7feb08519b5a3fb6ed164637254ee2b714d6a2d9ee36ef370074d084638ccc5a"
-      ],
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "51b5df7dd7ca6fda3aca6c2b5f77a6ec9c39fec4da9451749d84d01da4efdb32",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump Sent Email To Federal Reserve Board Members Demanding Interest Rate Cuts, Reports Say - Forbes",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxONzdrYnFVcG51eGxzRzNjenR5MGl1WTlfd0p0cDVib1AyRE4xaGVwUVR2d1g2S3huSkplYmk4WEtuQUVOd2FRSkpKX3h1SklIT25DUkRyaEhOT1YwZDBhZkFXZWRSYVlVMjdvVE9IWFRYQnJMZWVwbDZtYm5PMl8yU01mM1FkMU1oeWk4c2xCS0ZyN0Q2SzNuRW1KX25POWdIdDJZMWVwcXNDRTVXMUZCTWVBaWdYUHVhS2xKRy1HZmY3LXJIMnN4UktmdFRzY3Zxa1VQdDB3ejI?oc=5\" target=\"_blank\">Trump Sent Email To Federal Reserve Board Members Demanding Interest Rate Cuts, Reports Say</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Forbes</font>",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONzdrYnFVcG51eGxzRzNjenR5MGl1WTlfd0p0cDVib1AyRE4xaGVwUVR2d1g2S3huSkplYmk4WEtuQUVOd2FRSkpKX3h1SklIT25DUkRyaEhOT1YwZDBhZkFXZWRSYVlVMjdvVE9IWFRYQnJMZWVwbDZtYm5PMl8yU01mM1FkMU1oeWk4c2xCS0ZyN0Q2SzNuRW1KX25POWdIdDJZMWVwcXNDRTVXMUZCTWVBaWdYUHVhS2xKRy1HZmY3LXJIMnN4UktmdFRzY3Zxa1VQdDB3ejI?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 06:37:35 GMT",
+        "source": "Forbes",
+        "ageHours": 0.7
+      },
+      "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "ab0e7c421aea05b8e8bff59aba3141c015bb5fed7f8e67af43baa3b2a6f7ca69",
-    "title": "조국혁신당, 국민의힘 '찬성 법안 필리버스터' 비판 \"민생 볼모로 잡지 마십시오\" - 한국사회복지저널",
+    "postId": "ceb244fe6af3bd1f371a8ca2a52c6fb2e27e89e73b9a2433c5f4e54dbff333c3",
+    "title": "장동혁vs한동훈, '사관학교 통폐합 반대 집회' 동반 참석 불발…진실공방 - www.everynews.co.kr",
     "bot": "jongsuk_pol_bot",
-    "runId": "48249824600",
-    "sentAt": "2026-12-09T07:11:14.899Z"
+    "runId": "48251245933",
+    "sentAt": "2026-12-09T07:21:19.598Z"
   }
 }
