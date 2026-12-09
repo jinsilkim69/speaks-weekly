@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T15:21:15.274Z",
+  "lastCheckedAt": "2026-12-09T15:31:21.734Z",
   "seenPostIds": {
-    "a50b11d34ef7c0f3bfc1a4c7dc8deeb5a7b79edba7bea52a8cc74fd39d9d3bcc": {
-      "seenAt": "2026-12-07T02:51:17.238Z",
-      "title": "Officials plan to tap $300M TikTok settlement to pay for Trump’s arch - Howl.Link",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "400f36692bcc5a14d461e6243c0db574481da91927e9eb666b1820103ecbb6be": {
       "seenAt": "2026-12-07T03:11:17.653Z",
       "title": "'Ridiculous and profane' | Trump shares images of reimagined Kennedy Center following court ruling allowing closure - WUSA9",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-09T15:21:16.339Z",
       "title": "혁신당 김형연·한동훈, 11일 KBS서 '조희대 탄핵' 공개 토론하기로 - 연합뉴스",
       "targetName": "한동훈"
+    },
+    "c2aead6a1ec9f8048fdc98480706bff8455c68f4d6ce74506f1cd80e2b950cf2": {
+      "seenAt": "2026-12-09T15:31:23.304Z",
+      "title": "한동훈-김형연, 11일 대법원장 탄핵 찬반 맞수 토론 - 데일리중앙",
+      "targetName": "한동훈"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "1780a6c38355f39c8ae5de6ccb6c26fdb11006a450848e883a906190325f424a",
-    "title": "혁신당 김형연·한동훈, 11일 KBS서 '조희대 탄핵' 공개 토론하기로 - 연합뉴스",
+    "postId": "c2aead6a1ec9f8048fdc98480706bff8455c68f4d6ce74506f1cd80e2b950cf2",
+    "title": "한동훈-김형연, 11일 대법원장 탄핵 찬반 맞수 토론 - 데일리중앙",
     "bot": "jongsuk_pol_bot",
-    "runId": "48335156101",
-    "sentAt": "2026-12-09T15:21:15.835Z"
+    "runId": "48337287127",
+    "sentAt": "2026-12-09T15:31:22.667Z"
   }
 }
