@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T07:41:22.589Z",
+  "lastCheckedAt": "2026-12-09T07:51:15.996Z",
   "seenPostIds": {
-    "c3e16db63ee5993fc2281e343fe4263dd767eb509ccec7f3c097a71a3f06db1a": {
-      "seenAt": "2026-12-06T18:01:15.721Z",
-      "title": "Anchorage Says It Never Held Bitcoin for Trump Media - The Defiant",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "8b1b85dbbf3911f34583fdbfad2d9d48ca474e1114f8b2aa81a6b4edff987fb2": {
-      "seenAt": "2026-12-06T18:11:17.187Z",
-      "title": "싱가포르까지 퍼진 한준호 인종 비하 발언…현지 찾은 이준석 \"참담하다\" - 주간조선",
-      "targetName": "이준석"
-    },
     "29f7138e3196dfb0ec5469e6ad281ae79cc13ccf8fbfe4f4813ce22b3f96d9f1": {
       "seenAt": "2026-12-06T19:01:17.696Z",
       "title": "'수사기록 SNS 공개' 한동훈 정조준한 경찰…법리 벽 넘을까 - 연합뉴스",
@@ -2510,14 +2500,19 @@
       "seenAt": "2026-12-09T07:41:24.741Z",
       "title": "조국혁신당 강원도당 “상하수도 요금 줄인상…서민 부담 덜어야” - 강원일보",
       "targetName": "조국"
+    },
+    "4618590d354d81047f24a98aa61c88453a478b36307994bfe1f449696fa57333": {
+      "seenAt": "2026-12-09T07:51:17.392Z",
+      "title": "송영길 의원, 신안 등 섬 지역 교통·정주 여건 개선 ‘앞장’ - 남도일보",
+      "targetName": "송영길"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "7a01a5ad8f323f1ed64f59953e7b9fa1680ba7ab3bf3d53d86a85a44aeaa2205",
-    "title": "조국혁신당 강원도당 “상하수도 요금 줄인상…서민 부담 덜어야” - 강원일보",
+    "postId": "4618590d354d81047f24a98aa61c88453a478b36307994bfe1f449696fa57333",
+    "title": "송영길 의원, 신안 등 섬 지역 교통·정주 여건 개선 ‘앞장’ - 남도일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "48254061080",
-    "sentAt": "2026-12-09T07:41:24.418Z"
+    "runId": "48255503951",
+    "sentAt": "2026-12-09T07:51:16.721Z"
   }
 }
