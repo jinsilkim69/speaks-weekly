@@ -7242,3 +7242,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈-김형연, 11일 대법원장 탄핵 찬반 맞수 토론 - 데일리중앙
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈-김형연, 11일 대법원장 탄핵 찬반 맞수 토론
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE5faFhtT3dWdHNhYUVUS2FTdHpPSFp1dDRiZ2xxTDdwU0dLYU1MOUdKYnh1T3BfY0xiVDJGVzl1SG1oN2FqZ2lTMGp6ZWtDaG02c2ctVDBMSlpfYmlwT0V3Wm5Zd0poeW1LZkR1SQ?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 김민석 사과에 “소도 웃을 일”이라는 정청래…대통령 만찬 이후에도 도돌이표인 여당 내홍 - 경향신문
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 사과에 “소도 웃을 일”이라는 정청래…대통령 만찬 이후에도 도돌이표인 여당 내홍
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UR2pNUUNtVURfa0YyaVFBZjd4R18yMm5sWWQ0V3IybGEtQUZaY1paXzdDMnN1LVE0R0dMU053M0hvRW9JTnZmM2VrVHA5WGpUT0poZzA3b2ZyN0NNMjM0?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** ‘조희대 탄핵’ 찬반 맞대결…한동훈, 혁신당 김형연과 11일 공개 토론 - 헤럴드경제
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] ‘조희대 탄핵’ 찬반 맞대결…한동훈, 혁신당 김형연과 11일 공개 토론
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE56U0x5SE82WkMwZ0x5MGR3Nmk2dUJ1eWZLbW5mREJzRDZJSDdvOHF1YkVieXQ1MFcyOEtITWswcFdvSVdxUmtCZHZ1NE10R1JsMnA5MHhB?oc=5)
+
+---
+

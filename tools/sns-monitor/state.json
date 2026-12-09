@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T13:11:19.809Z",
+  "lastCheckedAt": "2026-12-09T13:21:28.876Z",
   "seenPostIds": {
-    "06f2ae91ffe4f9e9e6323d9450b0b1488a192c9ea01db5882f045e476c83ff17": {
-      "seenAt": "2026-12-07T01:41:20.572Z",
-      "title": "박원석 \"李 만찬 전 정청래 회견? 선제적 화해 거부 의사\"[뉴스연구소] - 노컷뉴스",
-      "targetName": "정청래"
-    },
-    "12942aabeba4dfc8f7fea872c5547dc3c38c24477197fd420e1dc3ec20a6e3da": {
-      "seenAt": "2026-12-07T01:51:27.027Z",
-      "title": "깃발 든 정청래에...김민석 \"당 내외 여러 의견, 단결이 대원칙\" - 머니투데이",
-      "targetName": "정청래"
-    },
-    "1f5f8d14022bb89fda6d082c6b60a0c387c7dcb3c3aa9f8cc7b6060455932cc2": {
-      "seenAt": "2026-12-07T01:51:27.766Z",
-      "title": "조국 “세대연대형 정년연장 추진하자…청년고용·소득공백 함께 해결해야” - 민중의소리",
-      "targetName": "조국"
-    },
     "c7daed869684d287d358de612ede26977ea8ba03d2c8a1c272f558e4eb954b37": {
       "seenAt": "2026-12-07T01:51:28.494Z",
       "title": "[포토] 최고위원회의서 발언하는 신장식 조국혁신당 대표 - 파이낸스투데이",
@@ -2515,47 +2500,62 @@
       "seenAt": "2026-12-09T13:11:22.876Z",
       "title": "검사 한동훈 vs 판사 김형연… ‘조희대 탄핵’ 놓고 맞붙는다 - 이데일리",
       "targetName": "한동훈"
+    },
+    "185014e8d574a51c39a6c5d8385e912b9937b92859e25b845ce16e55c378e05a": {
+      "seenAt": "2026-12-09T13:21:31.394Z",
+      "title": "한동훈-김형연, 11일 대법원장 탄핵 찬반 맞수 토론 - 데일리중앙",
+      "targetName": "한동훈"
+    },
+    "612ed8d40b4eb87b8d92f4418943a8df934f03c458f52986cb158f65787e63d8": {
+      "seenAt": "2026-12-09T13:21:32.062Z",
+      "title": "김민석 사과에 “소도 웃을 일”이라는 정청래…대통령 만찬 이후에도 도돌이표인 여당 내홍 - 경향신문",
+      "targetName": "정청래"
+    },
+    "fd03422f30468b92c1609599e57add0007e23793b5cc695e9a5023395ae2da8c": {
+      "seenAt": "2026-12-09T13:21:32.696Z",
+      "title": "‘조희대 탄핵’ 찬반 맞대결…한동훈, 혁신당 김형연과 11일 공개 토론 - 헤럴드경제",
+      "targetName": "한동훈"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "185014e8d574a51c39a6c5d8385e912b9937b92859e25b845ce16e55c378e05a",
+        "id": "6c938998b315ca73223c6f79c92f4330ba937b7498f82b5d1a2851039b877306",
         "targetId": "han_donghoon",
         "targetName": "한동훈",
         "targetTitle": "국민의힘 대표",
-        "title": "한동훈-김형연, 11일 대법원장 탄핵 찬반 맞수 토론 - 데일리중앙",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5faFhtT3dWdHNhYUVUS2FTdHpPSFp1dDRiZ2xxTDdwU0dLYU1MOUdKYnh1T3BfY0xiVDJGVzl1SG1oN2FqZ2lTMGp6ZWtDaG02c2ctVDBMSlpfYmlwT0V3Wm5Zd0poeW1LZkR1SQ?oc=5\" target=\"_blank\">한동훈-김형연, 11일 대법원장 탄핵 찬반 맞수 토론</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">데일리중앙</font>",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5faFhtT3dWdHNhYUVUS2FTdHpPSFp1dDRiZ2xxTDdwU0dLYU1MOUdKYnh1T3BfY0xiVDJGVzl1SG1oN2FqZ2lTMGp6ZWtDaG02c2ctVDBMSlpfYmlwT0V3Wm5Zd0poeW1LZkR1SQ?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 13:04:37 GMT",
-        "source": "데일리중앙",
-        "ageHours": 0.1
+        "title": "한동훈, 김형연 조국혁신당 의원과 11일 KBS에서 조희대 탄핵 찬반 토론 - 뉴시스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE84dFhiYlpoUnVqS3JxVWcxUzd2Y0VrT3VCX0xXc21VczlsSlpfSnA5QkJ0VjVvbFVIdmU3X0w1NWlXalZuM3N4ZXhtTUFZZjJPQjl4aWp6LVk5UDBseUY1ZtIBeEFVX3lxTFBEbm9hQ1ZyR0RaYmpTS0l6V09VZFlNUzhmcnlXQkZ2TWQ4eDM0TGhGdVJEcEVTenY3ak1TbGZNQThwSXJhX19Ga1FIMXB5R0I2YnVVRWwwamhXeDJFSlo1UVNBVUN5a0FGN0lpMWtNSWNTMjNhNFNmeQ?oc=5\" target=\"_blank\">한동훈, 김형연 조국혁신당 의원과 11일 KBS에서 조희대 탄핵 찬반 토론</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴시스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84dFhiYlpoUnVqS3JxVWcxUzd2Y0VrT3VCX0xXc21VczlsSlpfSnA5QkJ0VjVvbFVIdmU3X0w1NWlXalZuM3N4ZXhtTUFZZjJPQjl4aWp6LVk5UDBseUY1ZtIBeEFVX3lxTFBEbm9hQ1ZyR0RaYmpTS0l6V09VZFlNUzhmcnlXQkZ2TWQ4eDM0TGhGdVJEcEVTenY3ak1TbGZNQThwSXJhX19Ga1FIMXB5R0I2YnVVRWwwamhXeDJFSlo1UVNBVUN5a0FGN0lpMWtNSWNTMjNhNFNmeQ?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 13:10:47 GMT",
+        "source": "뉴시스",
+        "ageHours": 0.2
       },
       "delivered": [],
       "archived": false
     },
     {
       "post": {
-        "id": "612ed8d40b4eb87b8d92f4418943a8df934f03c458f52986cb158f65787e63d8",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "김민석 사과에 “소도 웃을 일”이라는 정청래…대통령 만찬 이후에도 도돌이표인 여당 내홍 - 경향신문",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UR2pNUUNtVURfa0YyaVFBZjd4R18yMm5sWWQ0V3IybGEtQUZaY1paXzdDMnN1LVE0R0dMU053M0hvRW9JTnZmM2VrVHA5WGpUT0poZzA3b2ZyN0NNMjM0?oc=5\" target=\"_blank\">김민석 사과에 “소도 웃을 일”이라는 정청래…대통령 만찬 이후에도 도돌이표인 여당 내홍</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">경향신문</font>",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UR2pNUUNtVURfa0YyaVFBZjd4R18yMm5sWWQ0V3IybGEtQUZaY1paXzdDMnN1LVE0R0dMU053M0hvRW9JTnZmM2VrVHA5WGpUT0poZzA3b2ZyN0NNMjM0?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 09:24:00 GMT",
-        "source": "경향신문",
-        "ageHours": 3.8
+        "id": "9f1932986a9da3ba6926c06b93b1144feb373cc0c0c4ae2c63ae00ebaaa6a20a",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "한동훈, 김형연 조국혁신당 의원과 11일 KBS에서 조희대 탄핵 찬반 토론 - 뉴시스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE84dFhiYlpoUnVqS3JxVWcxUzd2Y0VrT3VCX0xXc21VczlsSlpfSnA5QkJ0VjVvbFVIdmU3X0w1NWlXalZuM3N4ZXhtTUFZZjJPQjl4aWp6LVk5UDBseUY1ZtIBeEFVX3lxTFBEbm9hQ1ZyR0RaYmpTS0l6V09VZFlNUzhmcnlXQkZ2TWQ4eDM0TGhGdVJEcEVTenY3ak1TbGZNQThwSXJhX19Ga1FIMXB5R0I2YnVVRWwwamhXeDJFSlo1UVNBVUN5a0FGN0lpMWtNSWNTMjNhNFNmeQ?oc=5\" target=\"_blank\">한동훈, 김형연 조국혁신당 의원과 11일 KBS에서 조희대 탄핵 찬반 토론</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴시스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84dFhiYlpoUnVqS3JxVWcxUzd2Y0VrT3VCX0xXc21VczlsSlpfSnA5QkJ0VjVvbFVIdmU3X0w1NWlXalZuM3N4ZXhtTUFZZjJPQjl4aWp6LVk5UDBseUY1ZtIBeEFVX3lxTFBEbm9hQ1ZyR0RaYmpTS0l6V09VZFlNUzhmcnlXQkZ2TWQ4eDM0TGhGdVJEcEVTenY3ak1TbGZNQThwSXJhX19Ga1FIMXB5R0I2YnVVRWwwamhXeDJFSlo1UVNBVUN5a0FGN0lpMWtNSWNTMjNhNFNmeQ?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 13:10:47 GMT",
+        "source": "뉴시스",
+        "ageHours": 0.2
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "1ebd5b85e5c0b63bd62d67f22d27efe98d0d4097ed5642db149681c85758092d",
-    "title": "검사 한동훈 vs 판사 김형연… ‘조희대 탄핵’ 놓고 맞붙는다 - 이데일리",
+    "postId": "fd03422f30468b92c1609599e57add0007e23793b5cc695e9a5023395ae2da8c",
+    "title": "‘조희대 탄핵’ 찬반 맞대결…한동훈, 혁신당 김형연과 11일 공개 토론 - 헤럴드경제",
     "bot": "jongsuk_pol_bot",
-    "runId": "48309465062",
-    "sentAt": "2026-12-09T13:11:22.520Z"
+    "runId": "48311291912",
+    "sentAt": "2026-12-09T13:21:32.372Z"
   }
 }
