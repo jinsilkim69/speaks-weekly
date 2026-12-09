@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T00:01:14.131Z",
+  "lastCheckedAt": "2026-12-09T00:11:17.530Z",
   "seenPostIds": {
-    "b0cf1e237658b7aa4b75030536c6a43e4f8c370a949fed74943920534f7b1977": {
-      "seenAt": "2026-12-06T05:21:21.128Z",
-      "title": "Trump posts pictures that appear to show Kennedy Center post-renovation - NBC4 Washington",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "a62a79f44a66441eece0bc220fec38792bc592e4a0110aaecdd91af182498d77": {
-      "seenAt": "2026-12-06T05:31:24.366Z",
-      "title": "[속보]김민석, 정청래 '반기'에 \"李정부 성공·당 단결이 대원칙\"...직접 반박 자제 - KBC광주방송",
-      "targetName": "김민석"
-    },
-    "f77b5d3682238d89a7c1c37c2d529ff8c2f069ef63331b1da04fb1d4634b9d38": {
-      "seenAt": "2026-12-06T05:31:25.140Z",
-      "title": "정청래 \"무책임·무능·무기력\"…'김민석 체제'에 반기 - 프레시안",
-      "targetName": "김민석"
-    },
     "249ec5ee18ae97e502a4c0c06368a750ed497c37d0d8e5e0fcc94a5849b3ae33": {
       "seenAt": "2026-12-06T05:31:25.919Z",
       "title": "조국혁신당 “조국 7일 독도 방문 일정 연기…기상 악화” - 채널A",
@@ -2515,36 +2500,35 @@
       "seenAt": "2026-12-09T00:01:16.470Z",
       "title": "이호선 \"68년생 한동훈은 존재하지 않는다…당원게시판 논란 세 가지 주장 따져봐야\" - 프리진뉴스",
       "targetName": "한동훈"
+    },
+    "8b0dfe0ca52e3bdf16117575ac017a2ff24d7c5a1db6919bf21360e63504464a": {
+      "seenAt": "2026-12-09T00:11:19.050Z",
+      "title": "정청래, 김민석 해명에 “소도 웃을 일…SNS 말고 직접 사과하라” - 헤럴드경제",
+      "targetName": "김민석"
+    },
+    "fb9f4a080d7b43bf4a711c06e3b735d84bc8961b09fdc089e5825b62f99d294f": {
+      "seenAt": "2026-12-09T00:11:19.727Z",
+      "title": "정청래 조희대 즉시 탄핵해야…김민석 해명은 소도 웃을 일 - 아주경제",
+      "targetName": "김민석"
+    },
+    "8a9d207055c5bf4161401936ab212541a7127fb6162d55f59e1a4b958fa8aaf2": {
+      "seenAt": "2026-12-09T00:11:20.420Z",
+      "title": "정청래, 김민석 해명에 “소도 웃을 일…SNS 말고 직접 사과하라” - 헤럴드경제",
+      "targetName": "정청래"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "8b0dfe0ca52e3bdf16117575ac017a2ff24d7c5a1db6919bf21360e63504464a",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "정청래, 김민석 해명에 “소도 웃을 일…SNS 말고 직접 사과하라” - 헤럴드경제",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WbndVT1c0T0pvUFg0SkppNGtQZGprbDZjTjBoVEtPSVdoQWxZOEFlMmJLWU41U3NOdVNhUHpza1pnenVPRlFHSDBndzNlcVo3aTV2SW5LZw?oc=5\" target=\"_blank\">정청래, 김민석 해명에 “소도 웃을 일…SNS 말고 직접 사과하라”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">헤럴드경제</font>",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WbndVT1c0T0pvUFg0SkppNGtQZGprbDZjTjBoVEtPSVdoQWxZOEFlMmJLWU41U3NOdVNhUHpza1pnenVPRlFHSDBndzNlcVo3aTV2SW5LZw?oc=5",
-        "pubDate": "Tue, 08 Dec 2026 23:49:47 GMT",
+        "id": "fd13b506c746d2e0f5ea7ba4059de85d82794eeb797b6ab9d6984da8657edd83",
+        "targetId": "lee_junseok",
+        "targetName": "이준석",
+        "targetTitle": "개혁신당 의원",
+        "title": "이준석 “노무현 대통령 탄핵 수혜자들이 조희대 끌어내려 해” - 헤럴드경제",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFByczFwZHZnZzUyd2I0RFZvNjlySmZjM3FzT1VPamNqTXFRUEJKYjRJTDdQU3RjTFVlVHZpd2c1cHo5LXVGdjdyYTFTaG9uby1mX2ttclp3?oc=5\" target=\"_blank\">이준석 “노무현 대통령 탄핵 수혜자들이 조희대 끌어내려 해”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">헤럴드경제</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByczFwZHZnZzUyd2I0RFZvNjlySmZjM3FzT1VPamNqTXFRUEJKYjRJTDdQU3RjTFVlVHZpd2c1cHo5LXVGdjdyYTFTaG9uby1mX2ttclp3?oc=5",
+        "pubDate": "Tue, 08 Dec 2026 23:56:05 GMT",
         "source": "헤럴드경제",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "fb9f4a080d7b43bf4a711c06e3b735d84bc8961b09fdc089e5825b62f99d294f",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "정청래 조희대 즉시 탄핵해야…김민석 해명은 소도 웃을 일 - 아주경제",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE12WG9SUHY2SkNFWS1kUmZlczNXRGRsX0U5SzJwNFFuWHZaS2MtZllUR2w4aXZXTzJJUVVkWWExUlFZT1dYcTNlSE5CZzdpaWtuMXdsZ1IxWVBiUdIBWEFVX3lxTE9yXzkxVnBEVkpIR1NxVk1CUmQ3RVJRcnkzZmdRWGV0OHJhaFRHajBhYldoMEdUNzNxQW9RZHVMOGgxNE1YYTdmcDgwMkMyVl9renE4MDFHOE0?oc=5\" target=\"_blank\">정청래 조희대 즉시 탄핵해야…김민석 해명은 소도 웃을 일</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">아주경제</font>",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12WG9SUHY2SkNFWS1kUmZlczNXRGRsX0U5SzJwNFFuWHZaS2MtZllUR2w4aXZXTzJJUVVkWWExUlFZT1dYcTNlSE5CZzdpaWtuMXdsZ1IxWVBiUdIBWEFVX3lxTE9yXzkxVnBEVkpIR1NxVk1CUmQ3RVJRcnkzZmdRWGV0OHJhaFRHajBhYldoMEdUNzNxQW9RZHVMOGgxNE1YYTdmcDgwMkMyVl9renE4MDFHOE0?oc=5",
-        "pubDate": "Tue, 08 Dec 2026 23:42:55 GMT",
-        "source": "아주경제",
         "ageHours": 0.3
       },
       "delivered": [],
@@ -2552,26 +2536,26 @@
     },
     {
       "post": {
-        "id": "8a9d207055c5bf4161401936ab212541a7127fb6162d55f59e1a4b958fa8aaf2",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "정청래, 김민석 해명에 “소도 웃을 일…SNS 말고 직접 사과하라” - 헤럴드경제",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WbndVT1c0T0pvUFg0SkppNGtQZGprbDZjTjBoVEtPSVdoQWxZOEFlMmJLWU41U3NOdVNhUHpza1pnenVPRlFHSDBndzNlcVo3aTV2SW5LZw?oc=5\" target=\"_blank\">정청래, 김민석 해명에 “소도 웃을 일…SNS 말고 직접 사과하라”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">헤럴드경제</font>",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WbndVT1c0T0pvUFg0SkppNGtQZGprbDZjTjBoVEtPSVdoQWxZOEFlMmJLWU41U3NOdVNhUHpza1pnenVPRlFHSDBndzNlcVo3aTV2SW5LZw?oc=5",
-        "pubDate": "Tue, 08 Dec 2026 23:49:47 GMT",
-        "source": "헤럴드경제",
-        "ageHours": 0.2
+        "id": "20a6cc20dafb87b81c8e4882ce2d907d48244c429f8f5b296d4e516dc21fa9d0",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan? - BBC",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HR0V5YzQ2cHN5czNLZy1ZcjZTYlNvOFNFRlBkWGZXTmFNSG0zOFVpdGhfdkIwMDJ0VnltUXlldFpIUU9OajZDTlFuUHBaM3lqZkk0Q2xySzE?oc=5\" target=\"_blank\">How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HR0V5YzQ2cHN5czNLZy1ZcjZTYlNvOFNFRlBkWGZXTmFNSG0zOFVpdGhfdkIwMDJ0VnltUXlldFpIUU9OajZDTlFuUHBaM3lqZkk0Q2xySzE?oc=5",
+        "pubDate": "Tue, 08 Dec 2026 22:09:55 GMT",
+        "source": "BBC",
+        "ageHours": 2
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "281a475181fc83b2398b22e79684aaf14ba8e9b2b54e0531dbd5b9a5f0a77258",
-    "title": "이호선 \"68년생 한동훈은 존재하지 않는다…당원게시판 논란 세 가지 주장 따져봐야\" - 프리진뉴스",
+    "postId": "8a9d207055c5bf4161401936ab212541a7127fb6162d55f59e1a4b958fa8aaf2",
+    "title": "정청래, 김민석 해명에 “소도 웃을 일…SNS 말고 직접 사과하라” - 헤럴드경제",
     "bot": "jongsuk_pol_bot",
-    "runId": "48192094647",
-    "sentAt": "2026-12-09T00:01:16.149Z"
+    "runId": "48193669878",
+    "sentAt": "2026-12-09T00:11:20.071Z"
   }
 }
