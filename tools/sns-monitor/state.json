@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T12:41:16.853Z",
+  "lastCheckedAt": "2026-12-09T12:51:17.914Z",
   "seenPostIds": {
-    "de494907b2c3eee1d1436da4d0dfdb69bf08d71549ef4aaadd64ce549bc7efdd": {
-      "seenAt": "2026-12-07T01:31:20.939Z",
-      "title": "野, 한동훈 복당 두고 의견차 계속 보수 궤멸 vs 총선 승리 - 아주경제",
-      "targetName": "한동훈"
-    },
     "4dd833735d14e2cf4dc78e1e88615c169de3adef8e8fd38858bfade75d7dbe4a": {
       "seenAt": "2026-12-07T01:41:19.128Z",
       "title": "조국 \"정년연장 과도기 소득공백, 국가가 '가교 소득' 보장해야\" - 아시아경제",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-09T12:41:18.307Z",
       "title": "조국혁신당, 서귀포 기습 우박피해 현장점검… - 서귀포방송",
       "targetName": "조국"
+    },
+    "347f4a837b6f58f9f7fbc3147cf8b9f5273016f24f4c8e38f7f2aabc4bc8c1ae": {
+      "seenAt": "2026-12-09T12:51:19.631Z",
+      "title": "한동훈, 김형연 조국당 의원과 대법원장 탄핵 찬반 토론 - 뉴스1",
+      "targetName": "조국"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "cba9bbe918dbda2e4648f43c6a4acf92b72e6f917b9964627d79dd10b4aaccc3",
-    "title": "조국혁신당, 서귀포 기습 우박피해 현장점검… - 서귀포방송",
+    "postId": "347f4a837b6f58f9f7fbc3147cf8b9f5273016f24f4c8e38f7f2aabc4bc8c1ae",
+    "title": "한동훈, 김형연 조국당 의원과 대법원장 탄핵 찬반 토론 - 뉴스1",
     "bot": "jongsuk_pol_bot",
-    "runId": "48304117314",
-    "sentAt": "2026-12-09T12:41:17.739Z"
+    "runId": "48305884427",
+    "sentAt": "2026-12-09T12:51:18.907Z"
   }
 }
