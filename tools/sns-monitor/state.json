@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T06:21:19.448Z",
+  "lastCheckedAt": "2026-12-09T06:31:16.052Z",
   "seenPostIds": {
-    "f65577d2f01cc808d6206b71d9159df37c4471f371ed6c3d39238ac004bb6a60": {
-      "seenAt": "2026-12-06T13:21:20.239Z",
-      "title": "이재명 대통령 부부, 청와대 관저 입주…복귀 마무리 - 경기일보",
-      "targetName": "이재명"
-    },
-    "741af93cf27e49275681be59dcdacd24c890773f245241b09484501f211653ee": {
-      "seenAt": "2026-12-06T13:21:21.032Z",
-      "title": "'6무 민주당' 정청래 직격에도... 확전 자제한 김민석 - OhmyNews",
-      "targetName": "김민석"
-    },
-    "9de85078715f85470992c10069af4184ddd20e64a68d3781102822cd1904624e": {
-      "seenAt": "2026-12-06T13:21:21.801Z",
-      "title": "62 of the most stupid things Donald Trump has ever said - Indy100",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "4210e2d7eab725d70726e4b394c6933eee8f387d3a1e9a35a6e403759339f552": {
       "seenAt": "2026-12-06T13:31:15.205Z",
       "title": "[뉴스1번지] 김민석 직격한 정청래 \"반분신 해소…깃발 들겠다\" - 연합뉴스TV",
@@ -2515,31 +2500,19 @@
       "seenAt": "2026-12-09T06:21:22.498Z",
       "title": "신장식 의원, 겨울 수급채소 가격안정 정책토론회 개최 - 일간투데이",
       "targetName": "신장식"
+    },
+    "36d5d22d47660fc9245a071206d26703f00634f3e3a913bd00e4515c23f700ae": {
+      "seenAt": "2026-12-09T06:31:17.323Z",
+      "title": "조국혁신당 신장식, 제주 우박 피해 현장 찾아… 특별재난지역 선포 촉구 - 천지일보",
+      "targetName": "신장식"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "36d5d22d47660fc9245a071206d26703f00634f3e3a913bd00e4515c23f700ae",
-        "targetId": "shin_jangsik",
-        "targetName": "신장식",
-        "targetTitle": "조국혁신당 원내대변인",
-        "title": "조국혁신당 신장식, 제주 우박 피해 현장 찾아… 특별재난지역 선포 촉구 - 천지일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5Eb3o0UjdNTHRiT2YzTTROLUtiT2FpSk9jTXluUU9RY1BHVXQ1V051QlRnWGpJLVJDNjNDRkhDaFFkMGhMUzAyRE8yRDZETTQyY1RseEc3R29pNzNYY0FjcWFvTGcwdEExUGc?oc=5\" target=\"_blank\">조국혁신당 신장식, 제주 우박 피해 현장 찾아… 특별재난지역 선포 촉구</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">천지일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Eb3o0UjdNTHRiT2YzTTROLUtiT2FpSk9jTXluUU9RY1BHVXQ1V051QlRnWGpJLVJDNjNDRkhDaFFkMGhMUzAyRE8yRDZETTQyY1RseEc3R29pNzNYY0FjcWFvTGcwdEExUGc?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 06:14:32 GMT",
-        "source": "천지일보",
-        "ageHours": 0.1
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "ae886ede0c97e0e8cf6090440d44f42bd5f4843775a8536ec3d335324777549e",
-    "title": "신장식 의원, 겨울 수급채소 가격안정 정책토론회 개최 - 일간투데이",
+    "postId": "36d5d22d47660fc9245a071206d26703f00634f3e3a913bd00e4515c23f700ae",
+    "title": "조국혁신당 신장식, 제주 우박 피해 현장 찾아… 특별재난지역 선포 촉구 - 천지일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "48243038609",
-    "sentAt": "2026-12-09T06:21:22.104Z"
+    "runId": "48244350498",
+    "sentAt": "2026-12-09T06:31:16.781Z"
   }
 }
