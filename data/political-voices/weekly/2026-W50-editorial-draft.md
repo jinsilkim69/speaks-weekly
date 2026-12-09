@@ -6514,3 +6514,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 “법관들 자성이 먼저? 역대급 뻘소리…민주공화국 지켜야” - 헤럴드경제
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 “법관들 자성이 먼저? 역대급 뻘소리…민주공화국 지켜야”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUanp6UTJlSWdubXVqbVBWbklHV2JvU3FvMGFTVzYxQ1c3bHpCbGJpWF9fdlpfdE80NE0zUEVfc3IyVVdETk9EWkg0N3ZUUm9NTmEyU0p3?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** “섬, 정부가 종합 개발”… 송영길 의원, 섬 정책 국가 지원 확대 정책 세미나 - 세계일보
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] “섬, 정부가 종합 개발”… 송영길 의원, 섬 정책 국가 지원 확대 정책 세미나
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE1TTlJKNkVfM19CWWdXTWNGS3hLek9ISUdOV0NsN2k4MVljb0luWXowRUpESV9Hb0pMUkNFOXFMaTF2akk1VXNhNXRGQTUya0VPWnItNERCcTRFeVAyXzMzWTRYemZsUTNfWmo00gFUQVVfeXFMTlNObW9OZ2NnN3ZHV2RubURiT2dvbWljTmxPeC1ray1XcmVBTHFyX3Z1aVRRUjJxMDI5OEZSV05PRDFHX0RZNlJkdmxlSlRHUlUyaFJP?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts - CNBC
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMif0FVX3lxTE5BRUstVHctSk5KTGNkMEpFSGZ4c05kSm5KQUNXSU5Fc3B3X3RyNWRkbDZ0N1g0bWZ2NVdmY19DYjNHa0xROWs2eVlZUVA3Z3hadm1PMTRzRHhXQnJPSkN2NHpBRmtRQl90Q2NDSlNVY1FFMjJOZkd1MXpVYUZoM00?oc=5)
+
+---
+
