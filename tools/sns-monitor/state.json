@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T11:41:15.298Z",
+  "lastCheckedAt": "2026-12-09T11:51:16.162Z",
   "seenPostIds": {
-    "c2a16329cd1e8651621679b2312e9fdda30f6c9eec1abecc6e5b73f0c5297ff4": {
-      "seenAt": "2026-12-07T00:21:19.340Z",
-      "title": "조국 \"정년연장법 뒷걸음, 정치 무책임…세대연대형 정년연장 추진하자\" - 뉴시스",
-      "targetName": "조국"
-    },
-    "e4d5175fa4e5dc064962953b66c58faa9e39a96e6965a427b27698f090f9aa53": {
-      "seenAt": "2026-12-07T00:31:24.690Z",
-      "title": "추미애 아들 어제 결혼...李대통령 화환, 정청래·조국 참석 - YTN",
-      "targetName": "조국"
-    },
     "d10db9af54de91c7f57cc697706c4865916ad10e463bbb43312d515a50d1cadf": {
       "seenAt": "2026-12-07T00:51:22.214Z",
       "title": "조국 \"정년연장 65세 완성 전 소득공백, '가교 소득'으로 메워야\" - 머니투데이",
@@ -2510,14 +2500,19 @@
       "seenAt": "2026-12-09T11:41:17.328Z",
       "title": "Trump berates Fed governors ahead of likely interest-rate hike - The Washington Post",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "c3a48a1b7497db71f93f9ec8662a9ccc11e5b2de5bd3a33ffe2d7a57a025a3e0": {
+      "seenAt": "2026-12-09T11:51:17.377Z",
+      "title": "Trump Media courts news outlets to pay up to $100K a month for faster post access - The Independent",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "53faa1888dc20d9960accbdb566a084378632e4533ad1e91a7969a871ab6d4e7",
-    "title": "Trump berates Fed governors ahead of likely interest-rate hike - The Washington Post",
+    "postId": "c3a48a1b7497db71f93f9ec8662a9ccc11e5b2de5bd3a33ffe2d7a57a025a3e0",
+    "title": "Trump Media courts news outlets to pay up to $100K a month for faster post access - The Independent",
     "bot": "jongsuk_pol_bot",
-    "runId": "48293861842",
-    "sentAt": "2026-12-09T11:41:16.991Z"
+    "runId": "48295554479",
+    "sentAt": "2026-12-09T11:51:16.788Z"
   }
 }
