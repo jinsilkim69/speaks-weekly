@@ -6137,3 +6137,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래, 김민석 해명에 "소도 웃을 일"…대통령 중재 이틀 만에 재반박 - JTBC
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 김민석 해명에 "소도 웃을 일"…대통령 중재 이틀 만에 재반박
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Qd1p0VFVyRDlxeHB6V3hjamdBVi11VGhIOEJ3c055OWxOUzRVSE5id3JPSGFUU0pmSEllcXl6MUZuNVhwRnE0b29LVjJDczZMZHRXNA?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래, 김민석 해명에 "소도 웃을 일"…대통령 중재 이틀 만에 재반박 - JTBC
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 김민석 해명에 "소도 웃을 일"…대통령 중재 이틀 만에 재반박
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Qd1p0VFVyRDlxeHB6V3hjamdBVi11VGhIOEJ3c055OWxOUzRVSE5id3JPSGFUU0pmSEllcXl6MUZuNVhwRnE0b29LVjJDczZMZHRXNA?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** ‘거짓말 논란’ 한준호 파동, 제2의 조국사태 우려 [여론 뒤집기] - 이데일리
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] ‘거짓말 논란’ 한준호 파동, 제2의 조국사태 우려
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMigAFBVV95cUxNXzlkTWhFRkpuYmdCSENKMi0xU0JHek9OMmw5UTJkTExJb1FWN0JHaEprWkRDQ19lZGVtdnlyN2V1SnJabEVLVzlTUHY4emhOeHlfUWRrU3NqUFFpR1didzU4ZDVYN0NVcjFYMUlsSGdjdFZGc0M5MWYxMGdEc0xaZg?oc=5)
+
+---
+

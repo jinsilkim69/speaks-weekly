@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T03:21:25.501Z",
+  "lastCheckedAt": "2026-12-09T03:31:18.746Z",
   "seenPostIds": {
-    "5c47fa4f1a75c09bdfd177f562bca77b6437f61b0f6f575622a739e0cfefca2c": {
-      "seenAt": "2026-12-06T09:11:23.288Z",
-      "title": "추미애 경기지사 아들 결혼…정청래·조국 등 참석 - 연합뉴스TV",
-      "targetName": "조국"
-    },
-    "ee5b0b5de2cb96ad158736fa66e4db0d9774f1c98418c4cf79bbcab14c3dfca6": {
-      "seenAt": "2026-12-06T09:21:16.872Z",
-      "title": "김민석, 정청래 회견 직후 “이재명 정부 성공, 당 단결” - 미디어오늘",
-      "targetName": "김민석"
-    },
-    "4cf63d2dc370e721c0c569d11f91f48cf75a77023a90a5c0ba189936ca167b46": {
-      "seenAt": "2026-12-06T09:31:15.757Z",
-      "title": "거듭 복당 의지 강조한 한동훈…‘당게’ 의혹 꺼내 든 장동혁 - 부산일보",
-      "targetName": "한동훈"
-    },
     "c783751e899a3b25aff4b22b2a0eefcbbfcdf4a69031c5ef0b680258094e831d": {
       "seenAt": "2026-12-06T09:41:15.102Z",
       "title": "조국 \"참여자 안전 최우선\"…독도 방문 프로그램 연기 | - 연합투데이",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-09T03:21:28.423Z",
       "title": "정청래, 김민석 해명에 \"소도 웃을 일\"...사과 촉구 - YTN",
       "targetName": "정청래"
+    },
+    "1884968690dfa805a5a56cb02e61c2c47ec43f5564c137bfed8dc9f412603959": {
+      "seenAt": "2026-12-09T03:31:20.284Z",
+      "title": "정청래, 김민석 해명에 \"소도 웃을 일\"…대통령 중재 이틀 만에 재반박 - JTBC",
+      "targetName": "김민석"
+    },
+    "24cf59a3167e3772eb66c4f370ba1bf9fa3378d39d78dd75c3d07aefd6d25933": {
+      "seenAt": "2026-12-09T03:31:21.053Z",
+      "title": "정청래, 김민석 해명에 \"소도 웃을 일\"…대통령 중재 이틀 만에 재반박 - JTBC",
+      "targetName": "정청래"
+    },
+    "2a849f0d736bccea006b13de9c631d1a5edc481c979103765bc370e71bf496ce": {
+      "seenAt": "2026-12-09T03:31:21.824Z",
+      "title": "‘거짓말 논란’ 한준호 파동, 제2의 조국사태 우려 [여론 뒤집기] - 이데일리",
+      "targetName": "조국"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "1884968690dfa805a5a56cb02e61c2c47ec43f5564c137bfed8dc9f412603959",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "정청래, 김민석 해명에 \"소도 웃을 일\"…대통령 중재 이틀 만에 재반박 - JTBC",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Qd1p0VFVyRDlxeHB6V3hjamdBVi11VGhIOEJ3c055OWxOUzRVSE5id3JPSGFUU0pmSEllcXl6MUZuNVhwRnE0b29LVjJDczZMZHRXNA?oc=5\" target=\"_blank\">정청래, 김민석 해명에 \"소도 웃을 일\"…대통령 중재 이틀 만에 재반박</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">JTBC</font>",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Qd1p0VFVyRDlxeHB6V3hjamdBVi11VGhIOEJ3c055OWxOUzRVSE5id3JPSGFUU0pmSEllcXl6MUZuNVhwRnE0b29LVjJDczZMZHRXNA?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 02:13:00 GMT",
-        "source": "JTBC",
-        "ageHours": 0.8
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "24cf59a3167e3772eb66c4f370ba1bf9fa3378d39d78dd75c3d07aefd6d25933",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "정청래, 김민석 해명에 \"소도 웃을 일\"…대통령 중재 이틀 만에 재반박 - JTBC",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Qd1p0VFVyRDlxeHB6V3hjamdBVi11VGhIOEJ3c055OWxOUzRVSE5id3JPSGFUU0pmSEllcXl6MUZuNVhwRnE0b29LVjJDczZMZHRXNA?oc=5\" target=\"_blank\">정청래, 김민석 해명에 \"소도 웃을 일\"…대통령 중재 이틀 만에 재반박</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">JTBC</font>",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Qd1p0VFVyRDlxeHB6V3hjamdBVi11VGhIOEJ3c055OWxOUzRVSE5id3JPSGFUU0pmSEllcXl6MUZuNVhwRnE0b29LVjJDczZMZHRXNA?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 02:13:00 GMT",
-        "source": "JTBC",
-        "ageHours": 0.8
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "2a849f0d736bccea006b13de9c631d1a5edc481c979103765bc370e71bf496ce",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "‘거짓말 논란’ 한준호 파동, 제2의 조국사태 우려 [여론 뒤집기] - 이데일리",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxNXzlkTWhFRkpuYmdCSENKMi0xU0JHek9OMmw5UTJkTExJb1FWN0JHaEprWkRDQ19lZGVtdnlyN2V1SnJabEVLVzlTUHY4emhOeHlfUWRrU3NqUFFpR1didzU4ZDVYN0NVcjFYMUlsSGdjdFZGc0M5MWYxMGdEc0xaZg?oc=5\" target=\"_blank\">‘거짓말 논란’ 한준호 파동, 제2의 조국사태 우려 [여론 뒤집기]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">이데일리</font>",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNXzlkTWhFRkpuYmdCSENKMi0xU0JHek9OMmw5UTJkTExJb1FWN0JHaEprWkRDQ19lZGVtdnlyN2V1SnJabEVLVzlTUHY4emhOeHlfUWRrU3NqUFFpR1didzU4ZDVYN0NVcjFYMUlsSGdjdFZGc0M5MWYxMGdEc0xaZg?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 02:50:47 GMT",
-        "source": "이데일리",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "2e3f466405ddfd95003dd6d4ce6a927f24408c4c548bbeed198366788cf1b6b5",
@@ -2597,13 +2549,45 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "ad328f55730d5cc92edd8a7886a0c400474ca9a873dad91fe993034075370f2e",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "정청래 \"김민석 ‘반분신’ 해명, 소도 웃을 일…화끈하게 공개 사과하라\" - JTBC",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mT3VxcEpKcjVMZW9RNlhMNnJMOXVlUFEzQk5ES0Y4MXVvLTBpSDFNOF9pS1U2dzkxOUFucmtKVjlsWWtIc1RrV1pwNnUxM2ppMk9lcw?oc=5\" target=\"_blank\">정청래 \"김민석 ‘반분신’ 해명, 소도 웃을 일…화끈하게 공개 사과하라\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">JTBC</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mT3VxcEpKcjVMZW9RNlhMNnJMOXVlUFEzQk5ES0Y4MXVvLTBpSDFNOF9pS1U2dzkxOUFucmtKVjlsWWtIc1RrV1pwNnUxM2ppMk9lcw?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 01:52:00 GMT",
+        "source": "JTBC",
+        "ageHours": 1.7
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "1947f4e3f2d90e02e8341bcb26d9e3d8a12c3217f7932e50a27089de67a1d77b",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "정청래 \"김민석 ‘반분신’ 해명, 소도 웃을 일…화끈하게 공개 사과하라\" - JTBC",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mT3VxcEpKcjVMZW9RNlhMNnJMOXVlUFEzQk5ES0Y4MXVvLTBpSDFNOF9pS1U2dzkxOUFucmtKVjlsWWtIc1RrV1pwNnUxM2ppMk9lcw?oc=5\" target=\"_blank\">정청래 \"김민석 ‘반분신’ 해명, 소도 웃을 일…화끈하게 공개 사과하라\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">JTBC</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mT3VxcEpKcjVMZW9RNlhMNnJMOXVlUFEzQk5ES0Y4MXVvLTBpSDFNOF9pS1U2dzkxOUFucmtKVjlsWWtIc1RrV1pwNnUxM2ppMk9lcw?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 01:52:00 GMT",
+        "source": "JTBC",
+        "ageHours": 1.7
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "3175c6b76b7254bf6741938637e4b06a1b24d74065551470ed023faa3cefa056",
-    "title": "정청래, 김민석 해명에 \"소도 웃을 일\"...사과 촉구 - YTN",
+    "postId": "2a849f0d736bccea006b13de9c631d1a5edc481c979103765bc370e71bf496ce",
+    "title": "‘거짓말 논란’ 한준호 파동, 제2의 조국사태 우려 [여론 뒤집기] - 이데일리",
     "bot": "jongsuk_pol_bot",
-    "runId": "48220195613",
-    "sentAt": "2026-12-09T03:21:28.117Z"
+    "runId": "48221467259",
+    "sentAt": "2026-12-09T03:31:21.429Z"
   }
 }
