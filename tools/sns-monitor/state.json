@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T13:21:28.876Z",
+  "lastCheckedAt": "2026-12-09T13:31:17.008Z",
   "seenPostIds": {
-    "c7daed869684d287d358de612ede26977ea8ba03d2c8a1c272f558e4eb954b37": {
-      "seenAt": "2026-12-07T01:51:28.494Z",
-      "title": "[포토] 최고위원회의서 발언하는 신장식 조국혁신당 대표 - 파이낸스투데이",
-      "targetName": "신장식"
-    },
-    "6dc61bf46c9ed69414324132a56990d5cacea9be0dc267de5d3d077c063f9112": {
-      "seenAt": "2026-12-07T02:01:16.117Z",
-      "title": "Trump shares rendering of transformed, neoclassical Kennedy Center - Howl.Link",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "15f71b6785c2bb4c0f572af30eba95ddbf920e2bdabecc5b88c1851bab821a48": {
-      "seenAt": "2026-12-07T02:01:16.822Z",
-      "title": "[포토] 관저에서 첫 출근하는 이재명 대통령 - 한겨레",
-      "targetName": "이재명"
-    },
     "26ccf31f6fb6b99d67929f95373679599a735c9791683e6c28461dc68383176c": {
       "seenAt": "2026-12-07T02:01:17.575Z",
       "title": "송영길, 광주 출마 선언…소나무당 ＂손혜원·변희재 총선 투입＂ - 시사타파NEWS",
@@ -2515,47 +2500,46 @@
       "seenAt": "2026-12-09T13:21:32.696Z",
       "title": "‘조희대 탄핵’ 찬반 맞대결…한동훈, 혁신당 김형연과 11일 공개 토론 - 헤럴드경제",
       "targetName": "한동훈"
+    },
+    "6c938998b315ca73223c6f79c92f4330ba937b7498f82b5d1a2851039b877306": {
+      "seenAt": "2026-12-09T13:31:18.236Z",
+      "title": "한동훈, 김형연 조국혁신당 의원과 11일 KBS에서 조희대 탄핵 찬반 토론 - 뉴시스",
+      "targetName": "한동훈"
+    },
+    "9f1932986a9da3ba6926c06b93b1144feb373cc0c0c4ae2c63ae00ebaaa6a20a": {
+      "seenAt": "2026-12-09T13:31:18.922Z",
+      "title": "한동훈, 김형연 조국혁신당 의원과 11일 KBS에서 조희대 탄핵 찬반 토론 - 뉴시스",
+      "targetName": "조국"
+    },
+    "d588600afaabf73f4a783fc9d1ff77579e3c20ae000900b1e24eb7a24f6fdba6": {
+      "seenAt": "2026-12-09T13:31:19.600Z",
+      "title": "한동훈·김형연, 11일 조희대 탄핵 놓고 TV 공개토론 [대법원장 탄핵안 발의] - 파이낸셜뉴스",
+      "targetName": "한동훈"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "6c938998b315ca73223c6f79c92f4330ba937b7498f82b5d1a2851039b877306",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "한동훈, 김형연 조국혁신당 의원과 11일 KBS에서 조희대 탄핵 찬반 토론 - 뉴시스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE84dFhiYlpoUnVqS3JxVWcxUzd2Y0VrT3VCX0xXc21VczlsSlpfSnA5QkJ0VjVvbFVIdmU3X0w1NWlXalZuM3N4ZXhtTUFZZjJPQjl4aWp6LVk5UDBseUY1ZtIBeEFVX3lxTFBEbm9hQ1ZyR0RaYmpTS0l6V09VZFlNUzhmcnlXQkZ2TWQ4eDM0TGhGdVJEcEVTenY3ak1TbGZNQThwSXJhX19Ga1FIMXB5R0I2YnVVRWwwamhXeDJFSlo1UVNBVUN5a0FGN0lpMWtNSWNTMjNhNFNmeQ?oc=5\" target=\"_blank\">한동훈, 김형연 조국혁신당 의원과 11일 KBS에서 조희대 탄핵 찬반 토론</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴시스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84dFhiYlpoUnVqS3JxVWcxUzd2Y0VrT3VCX0xXc21VczlsSlpfSnA5QkJ0VjVvbFVIdmU3X0w1NWlXalZuM3N4ZXhtTUFZZjJPQjl4aWp6LVk5UDBseUY1ZtIBeEFVX3lxTFBEbm9hQ1ZyR0RaYmpTS0l6V09VZFlNUzhmcnlXQkZ2TWQ4eDM0TGhGdVJEcEVTenY3ak1TbGZNQThwSXJhX19Ga1FIMXB5R0I2YnVVRWwwamhXeDJFSlo1UVNBVUN5a0FGN0lpMWtNSWNTMjNhNFNmeQ?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 13:10:47 GMT",
-        "source": "뉴시스",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "9f1932986a9da3ba6926c06b93b1144feb373cc0c0c4ae2c63ae00ebaaa6a20a",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "한동훈, 김형연 조국혁신당 의원과 11일 KBS에서 조희대 탄핵 찬반 토론 - 뉴시스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE84dFhiYlpoUnVqS3JxVWcxUzd2Y0VrT3VCX0xXc21VczlsSlpfSnA5QkJ0VjVvbFVIdmU3X0w1NWlXalZuM3N4ZXhtTUFZZjJPQjl4aWp6LVk5UDBseUY1ZtIBeEFVX3lxTFBEbm9hQ1ZyR0RaYmpTS0l6V09VZFlNUzhmcnlXQkZ2TWQ4eDM0TGhGdVJEcEVTenY3ak1TbGZNQThwSXJhX19Ga1FIMXB5R0I2YnVVRWwwamhXeDJFSlo1UVNBVUN5a0FGN0lpMWtNSWNTMjNhNFNmeQ?oc=5\" target=\"_blank\">한동훈, 김형연 조국혁신당 의원과 11일 KBS에서 조희대 탄핵 찬반 토론</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴시스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84dFhiYlpoUnVqS3JxVWcxUzd2Y0VrT3VCX0xXc21VczlsSlpfSnA5QkJ0VjVvbFVIdmU3X0w1NWlXalZuM3N4ZXhtTUFZZjJPQjl4aWp6LVk5UDBseUY1ZtIBeEFVX3lxTFBEbm9hQ1ZyR0RaYmpTS0l6V09VZFlNUzhmcnlXQkZ2TWQ4eDM0TGhGdVJEcEVTenY3ak1TbGZNQThwSXJhX19Ga1FIMXB5R0I2YnVVRWwwamhXeDJFSlo1UVNBVUN5a0FGN0lpMWtNSWNTMjNhNFNmeQ?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 13:10:47 GMT",
-        "source": "뉴시스",
-        "ageHours": 0.2
+        "id": "e688035894943d7c22336f218d560fad3a417b0fc1d30816e26763f23a1e3d74",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump Media targets news outlets, retail brokerages, AI agents in growth push, CEO says - The Straits Times",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxPbDh5VG9zRnR2YXdSTVhvTmQ2VWRMSWFtTmRkMktXV01kN3A2d3EyOFBkNGRvZGY0eVVXUXFtZ0tXVTQycEliV2hyWlYzSnhRcmdMMXBpejRIQWItY0hYa1lMZjVwMWVFcXN3ZWhkUS1qVl9TWnoyekdsWV9BRjZuM19iZXl2RmljdDlOVXJoUnFacWFqWWxTazNaYjdhYzk1eTJsYmdfQlVBbGVCc2YyQ0tDQ1VIMldUZVpGbHUwQ0dJeHdKLXlWVVVtcWx1QQ?oc=5\" target=\"_blank\">Trump Media targets news outlets, retail brokerages, AI agents in growth push, CEO says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Straits Times</font>",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbDh5VG9zRnR2YXdSTVhvTmQ2VWRMSWFtTmRkMktXV01kN3A2d3EyOFBkNGRvZGY0eVVXUXFtZ0tXVTQycEliV2hyWlYzSnhRcmdMMXBpejRIQWItY0hYa1lMZjVwMWVFcXN3ZWhkUS1qVl9TWnoyekdsWV9BRjZuM19iZXl2RmljdDlOVXJoUnFacWFqWWxTazNaYjdhYzk1eTJsYmdfQlVBbGVCc2YyQ0tDQ1VIMldUZVpGbHUwQ0dJeHdKLXlWVVVtcWx1QQ?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 11:14:00 GMT",
+        "source": "The Straits Times",
+        "ageHours": 2.3
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "fd03422f30468b92c1609599e57add0007e23793b5cc695e9a5023395ae2da8c",
-    "title": "‘조희대 탄핵’ 찬반 맞대결…한동훈, 혁신당 김형연과 11일 공개 토론 - 헤럴드경제",
+    "postId": "d588600afaabf73f4a783fc9d1ff77579e3c20ae000900b1e24eb7a24f6fdba6",
+    "title": "한동훈·김형연, 11일 조희대 탄핵 놓고 TV 공개토론 [대법원장 탄핵안 발의] - 파이낸셜뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "48311291912",
-    "sentAt": "2026-12-09T13:21:32.372Z"
+    "runId": "48313151223",
+    "sentAt": "2026-12-09T13:31:19.261Z"
   }
 }

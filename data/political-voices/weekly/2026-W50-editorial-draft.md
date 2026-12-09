@@ -7281,3 +7281,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈, 김형연 조국혁신당 의원과 11일 KBS에서 조희대 탄핵 찬반 토론 - 뉴시스
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈, 김형연 조국혁신당 의원과 11일 KBS에서 조희대 탄핵 찬반 토론
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE84dFhiYlpoUnVqS3JxVWcxUzd2Y0VrT3VCX0xXc21VczlsSlpfSnA5QkJ0VjVvbFVIdmU3X0w1NWlXalZuM3N4ZXhtTUFZZjJPQjl4aWp6LVk5UDBseUY1ZtIBeEFVX3lxTFBEbm9hQ1ZyR0RaYmpTS0l6V09VZFlNUzhmcnlXQkZ2TWQ4eDM0TGhGdVJEcEVTenY3ak1TbGZNQThwSXJhX19Ga1FIMXB5R0I2YnVVRWwwamhXeDJFSlo1UVNBVUN5a0FGN0lpMWtNSWNTMjNhNFNmeQ?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 한동훈, 김형연 조국혁신당 의원과 11일 KBS에서 조희대 탄핵 찬반 토론 - 뉴시스
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈, 김형연 조국혁신당 의원과 11일 KBS에서 조희대 탄핵 찬반 토론
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE84dFhiYlpoUnVqS3JxVWcxUzd2Y0VrT3VCX0xXc21VczlsSlpfSnA5QkJ0VjVvbFVIdmU3X0w1NWlXalZuM3N4ZXhtTUFZZjJPQjl4aWp6LVk5UDBseUY1ZtIBeEFVX3lxTFBEbm9hQ1ZyR0RaYmpTS0l6V09VZFlNUzhmcnlXQkZ2TWQ4eDM0TGhGdVJEcEVTenY3ak1TbGZNQThwSXJhX19Ga1FIMXB5R0I2YnVVRWwwamhXeDJFSlo1UVNBVUN5a0FGN0lpMWtNSWNTMjNhNFNmeQ?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈·김형연, 11일 조희대 탄핵 놓고 TV 공개토론 [대법원장 탄핵안 발의] - 파이낸셜뉴스
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈·김형연, 11일 조희대 탄핵 놓고 TV 공개토론
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xTFFXczFadVZQMUpidFJtUEFsdDYyUFVBSGdGM1BWQ2Nwd2g0TlprZFBtaEstSFlwSG9MM0h0RmwxbTJwVkg1aFJ2X0NqbG1wX3Nla1dYNmJEUQ?oc=5)
+
+---
+
