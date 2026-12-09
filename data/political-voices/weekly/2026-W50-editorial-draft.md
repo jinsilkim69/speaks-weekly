@@ -5903,3 +5903,42 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 황운하, 10일 대전서 의정보고회…조국 특강 - 굿모닝충청
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 황운하, 10일 대전서 의정보고회…조국 특강
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMickFVX3lxTE1kQ2xidzV5aHFYUllyQUJGVS1OU21pUUFXcHNRWXRJZGlJbEh2ZjZudGdGUjQwRzNQQjlweGlIUzlpd3I5OHBLNTRVempnUExfOXByb3h2U0JXTHkweV90Q0FsUEFaenlpTndyRFpJZnZlZw?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 국민의힘 "유엔 특별보고관 우려에 법적 구속력 없다는 정부, 이재명 방탄 로펌 전락" - 국제신문
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 국민의힘 "유엔 특별보고관 우려에 법적 구속력 없다는 정부, 이재명 방탄 로펌 전락"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWXNGMkNoM0tOTG0yUFlHS2k1Z3JRZkdjWExvWUxNTTQxT3lFcG5UODU4TFJ4bXVmM0FlQnFqdGM0bDhxbEw1bmM1bWJxYzRIRmgzRUh6UFlUT29OYVhUN3ZNRTAtZ0k1VGZqM2pvV0JxRDk2VlRpNTlQclFpem5hQ0VrXzlTc1MxOFhz?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 "조희대 탄핵 반대 법관에 '자성이 먼저'… 역대급 뻘소리" - 대전일보
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 "조희대 탄핵 반대 법관에 '자성이 먼저'… 역대급 뻘소리"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTFBtQWhVdXNEM3dQRE5uQnFaV0ozRFRHWExCWWpYbUc4V1ExTUlVM0VjMEl0NmRCMS1YaXphZjhrdmpWVmwxRE9sSVo2Y0xQeWowMzZtUkZsUVg4WW9PeVF4NDJnY1JSaG1XTFVZeGpobw?oc=5)
+
+---
+
