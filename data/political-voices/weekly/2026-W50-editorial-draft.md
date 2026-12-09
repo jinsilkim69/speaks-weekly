@@ -6683,3 +6683,16 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** '개혁파' 정청래, 청해부대 파견 연장안에 제동 : 진보층 대변하며 민주당 내 존재감 커진다 - 허프포스트코리아
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '개혁파' 정청래, 청해부대 파견 연장안에 제동 : 진보층 대변하며 민주당 내 존재감 커진다
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9PbldNRXpSZ2hSekxSRTdKNzJiZnREUWNRVDVSS1hUQ3BHbmpaSmhsOVQyRU1ybnBZX1B1WTVvX2FOS0JLdzA2Y002Mnp5UXJzaWRyWTdaMA?oc=5)
+
+---
+
