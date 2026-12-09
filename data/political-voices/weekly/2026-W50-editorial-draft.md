@@ -6332,3 +6332,29 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당 황운하 국회의원, 10일 의정보고회…조국 원장 특별강연 - 전국매일신문
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당 황운하 국회의원, 10일 의정보고회…조국 원장 특별강연
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE5DcmNEZWw2eVhHeUtaWE5ZWWhESERhUUdEZnl6Y1dGNXVWSzJOb1ZLbXNFWDNXM2NXeTc4UVFHcDZSLS00dlVqOFFYc25jdTQ1d3NTMjgwZXN6QW9vcWhnTjRTWFpNNXJwamp5TA?oc=5)
+
+---
+
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** 신장식 “제주 특별재난지역 선포 지원” 약속 - 제주도민일보
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 신장식 “제주 특별재난지역 선포 지원” 약속
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE9QbXUySXRmMWFzOFY3X0RZem5FYzhBRmVsalQ0RU1TU1BIeFp4cEgxaFRwT3JLcXVJX0tER2UxN3Zvdm81aDRrNWkybkNjVnpsOGFEelMzbmIxdEcxZHA5TlZzMjFfbU1mZUtkTmQtaw?oc=5)
+
+---
+

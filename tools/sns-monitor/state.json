@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-09T05:21:16.028Z",
+  "lastCheckedAt": "2026-12-09T05:31:16.407Z",
   "seenPostIds": {
     "5934ced157ecfb394726cdbf00fea600520c85602b108f7287a9cea6967e1892": {
       "seenAt": "2026-12-06T12:41:16.934Z",
@@ -2500,14 +2500,24 @@
       "seenAt": "2026-12-09T05:11:17.688Z",
       "title": "Trump's communications chief announces he is leaving White House - Le Monde.fr",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "869739f898c125b510854529b39d2f19ab4fa3f0ddc0df2e0cecfb5157b95013": {
+      "seenAt": "2026-12-09T05:31:18.353Z",
+      "title": "조국혁신당 황운하 국회의원, 10일 의정보고회…조국 원장 특별강연 - 전국매일신문",
+      "targetName": "조국"
+    },
+    "7c4ad54e79e003a98fbce5af918eab2573653d26ef983e0fc9b47d3b67b8035d": {
+      "seenAt": "2026-12-09T05:31:18.978Z",
+      "title": "신장식 “제주 특별재난지역 선포 지원” 약속 - 제주도민일보",
+      "targetName": "신장식"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "3873966ec6b4abe9f1827f234de7e4b64c405dac4db4a465c4bffeae9fd23ac3",
-    "title": "Trump's communications chief announces he is leaving White House - Le Monde.fr",
+    "postId": "7c4ad54e79e003a98fbce5af918eab2573653d26ef983e0fc9b47d3b67b8035d",
+    "title": "신장식 “제주 특별재난지역 선포 지원” 약속 - 제주도민일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "48234048487",
-    "sentAt": "2026-12-09T05:11:17.254Z"
+    "runId": "48236605870",
+    "sentAt": "2026-12-09T05:31:18.667Z"
   }
 }
