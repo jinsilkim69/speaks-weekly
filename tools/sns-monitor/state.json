@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T01:51:16.137Z",
+  "lastCheckedAt": "2026-12-09T02:01:29.676Z",
   "seenPostIds": {
-    "5a172f29a384b6ffd40643a89db374e17c1b55bfe0c579aeeea284c588b6a52d": {
-      "seenAt": "2026-12-06T07:23:47.669Z",
-      "title": "이재명 대통령, ‘주가 누르기 방지법’ 직접 수정 지시…상속세 상한 조항 삭제 - 일간투데이",
-      "targetName": "이재명"
-    },
-    "cd2b1d86c317558b31156d1f0e388dbb9476696f19ee119905fea6f6d1bbdbd9": {
-      "seenAt": "2026-12-06T07:23:48.267Z",
-      "title": "이재명 대통령 부부, 청와대 관저 입주…1천672일만 '완전한 복귀' - 연합뉴스",
-      "targetName": "이재명"
-    },
-    "c6a04d54647eda8d65eae5991072bd1ac1153de1821c5690d08bc6bef4af9bac": {
-      "seenAt": "2026-12-06T07:31:15.144Z",
-      "title": "[막전막후] 이재명식 유체이탈(幽體離脫), 암호방송(暗號放送) - 펜앤마이크",
-      "targetName": "이재명"
-    },
     "c738a6cce353980c7d478c3ce03fbf81ec72239e3268d60abadbfe3c96e433a0": {
       "seenAt": "2026-12-06T07:31:15.795Z",
       "title": "장동혁·한동훈 같은 날 영주행…보수 결집 외쳤지만 해법은 엇갈려 - www.kyongbuk.co.kr",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-09T01:51:19.476Z",
       "title": "정청래, 김민석 해명에 \"소도 웃을 일\"...사과 촉구 - YTN",
       "targetName": "김민석"
+    },
+    "cbb2883319dbd73d8b7f7faa8fd27b18a702a01167660c2fa51543fa894c9072": {
+      "seenAt": "2026-12-09T02:01:31.767Z",
+      "title": "김어준 만난 정청래…\"사과했다\"는 김민석에 \"소도 웃을 일\" - 머니투데이",
+      "targetName": "김민석"
+    },
+    "2adfe99f3eb9b9d69ecf613fa419ca702186869ed460770eb37267d88c65ff63": {
+      "seenAt": "2026-12-09T02:01:32.512Z",
+      "title": "김어준 만난 정청래…\"사과했다\"는 김민석에 \"소도 웃을 일\" - 머니투데이",
+      "targetName": "정청래"
+    },
+    "73d5e40dadf850f57335b7640dfabb26e8eb27eeb1c7e938108e4c296ac1d64e": {
+      "seenAt": "2026-12-09T02:01:33.237Z",
+      "title": "정청래, 김민석 해명에 \"소도 웃을 일…화끈하게 직접 사과해야\" - 이데일리",
+      "targetName": "정청래"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "cbb2883319dbd73d8b7f7faa8fd27b18a702a01167660c2fa51543fa894c9072",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "김어준 만난 정청래…\"사과했다\"는 김민석에 \"소도 웃을 일\" - 머니투데이",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9LeVo2cER1TVYxVld6OWU1RWFLTnRJTXNxQTM2UWlzbGlkRmo3eTVsNm8tTHBOcFpSV2VOdGN1aVZvU25jX0FvcFhuTFdQdUdPcENCYVh0WWRDaWRxNlNoa01uYm1pbUJoTVMxRdIBckFVX3lxTFBFZUFJZjVlWkx6b2YwLVFJaDh1VTNHMTVkSzZaRUNwaWpJdG43NklqbXdzenA5WW5NeUJrMXlPTGlpTkJyb0lXV3JhcGdHNlltT2dDY1M4YWVsVHlKOHN3NHAteExrVEZJakRhUGZ5UmtBZw?oc=5\" target=\"_blank\">김어준 만난 정청래…\"사과했다\"는 김민석에 \"소도 웃을 일\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">머니투데이</font>",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LeVo2cER1TVYxVld6OWU1RWFLTnRJTXNxQTM2UWlzbGlkRmo3eTVsNm8tTHBOcFpSV2VOdGN1aVZvU25jX0FvcFhuTFdQdUdPcENCYVh0WWRDaWRxNlNoa01uYm1pbUJoTVMxRdIBckFVX3lxTFBFZUFJZjVlWkx6b2YwLVFJaDh1VTNHMTVkSzZaRUNwaWpJdG43NklqbXdzenA5WW5NeUJrMXlPTGlpTkJyb0lXV3JhcGdHNlltT2dDY1M4YWVsVHlKOHN3NHAteExrVEZJakRhUGZ5UmtBZw?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 00:23:08 GMT",
-        "source": "머니투데이",
-        "ageHours": 1.1
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "2adfe99f3eb9b9d69ecf613fa419ca702186869ed460770eb37267d88c65ff63",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "김어준 만난 정청래…\"사과했다\"는 김민석에 \"소도 웃을 일\" - 머니투데이",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9LeVo2cER1TVYxVld6OWU1RWFLTnRJTXNxQTM2UWlzbGlkRmo3eTVsNm8tTHBOcFpSV2VOdGN1aVZvU25jX0FvcFhuTFdQdUdPcENCYVh0WWRDaWRxNlNoa01uYm1pbUJoTVMxRdIBckFVX3lxTFBFZUFJZjVlWkx6b2YwLVFJaDh1VTNHMTVkSzZaRUNwaWpJdG43NklqbXdzenA5WW5NeUJrMXlPTGlpTkJyb0lXV3JhcGdHNlltT2dDY1M4YWVsVHlKOHN3NHAteExrVEZJakRhUGZ5UmtBZw?oc=5\" target=\"_blank\">김어준 만난 정청래…\"사과했다\"는 김민석에 \"소도 웃을 일\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">머니투데이</font>",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LeVo2cER1TVYxVld6OWU1RWFLTnRJTXNxQTM2UWlzbGlkRmo3eTVsNm8tTHBOcFpSV2VOdGN1aVZvU25jX0FvcFhuTFdQdUdPcENCYVh0WWRDaWRxNlNoa01uYm1pbUJoTVMxRdIBckFVX3lxTFBFZUFJZjVlWkx6b2YwLVFJaDh1VTNHMTVkSzZaRUNwaWpJdG43NklqbXdzenA5WW5NeUJrMXlPTGlpTkJyb0lXV3JhcGdHNlltT2dDY1M4YWVsVHlKOHN3NHAteExrVEZJakRhUGZ5UmtBZw?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 00:23:08 GMT",
-        "source": "머니투데이",
-        "ageHours": 1.1
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "73d5e40dadf850f57335b7640dfabb26e8eb27eeb1c7e938108e4c296ac1d64e",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "정청래, 김민석 해명에 \"소도 웃을 일…화끈하게 직접 사과해야\" - 이데일리",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxNTkw2T2ZScG5Yc3JfVlB5M0xvYmczeUM3b214UzVBMGhWekhZbGpfVWhpWUgtUG9sOWcyNHhHbjJnOHJwWS1UQk5LTThma291UzNqV255eDlSVmpVdTZkdy1UM0I3VXNwYlZNZ3ItYm51azMxa3dWMXRJd19JRmg0SA?oc=5\" target=\"_blank\">정청래, 김민석 해명에 \"소도 웃을 일…화끈하게 직접 사과해야\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">이데일리</font>",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTkw2T2ZScG5Yc3JfVlB5M0xvYmczeUM3b214UzVBMGhWekhZbGpfVWhpWUgtUG9sOWcyNHhHbjJnOHJwWS1UQk5LTThma291UzNqV255eDlSVmpVdTZkdy1UM0I3VXNwYlZNZ3ItYm51azMxa3dWMXRJd19JRmg0SA?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 01:02:07 GMT",
-        "source": "이데일리",
-        "ageHours": 0.5
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "82abaab9c3b26e91aa5607ed3f53f0273fe36d8d8b0e692f24d565d946168670",
@@ -2581,13 +2533,29 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "bb41fcd587a0f8366a0e1cb108bf87ae90d0994bbe7a47f54133f5d1cb8e70ed",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "\"한동훈 참석하면 못하게 할 것\"…장동혁-韓 사관학교 집회 초청 충돌 - 신아일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBCd2d5UTAxTlNQZGhXUllqVGxuakZhU29fV2FLbjF1M2lPazduOFVEbFJIU3BUdW96Y0JQV1dnRFFOMkx2WkFOeG84NHZqRGVKMmZVaWpmVVlOUnF4cHlSSlRTN2UtenNYN3ltZEw2elU?oc=5\" target=\"_blank\">\"한동훈 참석하면 못하게 할 것\"…장동혁-韓 사관학교 집회 초청 충돌</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">신아일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCd2d5UTAxTlNQZGhXUllqVGxuakZhU29fV2FLbjF1M2lPazduOFVEbFJIU3BUdW96Y0JQV1dnRFFOMkx2WkFOeG84NHZqRGVKMmZVaWpmVVlOUnF4cHlSSlRTN2UtenNYN3ltZEw2elU?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 01:46:52 GMT",
+        "source": "신아일보",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "24614388a24c8a072b48228a91b8d4ee654e769334c9eb6a78f8470985733a88",
-    "title": "정청래, 김민석 해명에 \"소도 웃을 일\"...사과 촉구 - YTN",
+    "postId": "73d5e40dadf850f57335b7640dfabb26e8eb27eeb1c7e938108e4c296ac1d64e",
+    "title": "정청래, 김민석 해명에 \"소도 웃을 일…화끈하게 직접 사과해야\" - 이데일리",
     "bot": "jongsuk_pol_bot",
-    "runId": "48208260020",
-    "sentAt": "2026-12-09T01:51:19.177Z"
+    "runId": "48209584698",
+    "sentAt": "2026-12-09T02:01:32.868Z"
   }
 }

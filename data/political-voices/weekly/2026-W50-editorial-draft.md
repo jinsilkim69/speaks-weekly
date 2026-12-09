@@ -5786,3 +5786,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김어준 만난 정청래…"사과했다"는 김민석에 "소도 웃을 일" - 머니투데이
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김어준 만난 정청래…"사과했다"는 김민석에 "소도 웃을 일"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE9LeVo2cER1TVYxVld6OWU1RWFLTnRJTXNxQTM2UWlzbGlkRmo3eTVsNm8tTHBOcFpSV2VOdGN1aVZvU25jX0FvcFhuTFdQdUdPcENCYVh0WWRDaWRxNlNoa01uYm1pbUJoTVMxRdIBckFVX3lxTFBFZUFJZjVlWkx6b2YwLVFJaDh1VTNHMTVkSzZaRUNwaWpJdG43NklqbXdzenA5WW5NeUJrMXlPTGlpTkJyb0lXV3JhcGdHNlltT2dDY1M4YWVsVHlKOHN3NHAteExrVEZJakRhUGZ5UmtBZw?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 김어준 만난 정청래…"사과했다"는 김민석에 "소도 웃을 일" - 머니투데이
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김어준 만난 정청래…"사과했다"는 김민석에 "소도 웃을 일"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE9LeVo2cER1TVYxVld6OWU1RWFLTnRJTXNxQTM2UWlzbGlkRmo3eTVsNm8tTHBOcFpSV2VOdGN1aVZvU25jX0FvcFhuTFdQdUdPcENCYVh0WWRDaWRxNlNoa01uYm1pbUJoTVMxRdIBckFVX3lxTFBFZUFJZjVlWkx6b2YwLVFJaDh1VTNHMTVkSzZaRUNwaWpJdG43NklqbXdzenA5WW5NeUJrMXlPTGlpTkJyb0lXV3JhcGdHNlltT2dDY1M4YWVsVHlKOHN3NHAteExrVEZJakRhUGZ5UmtBZw?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래, 김민석 해명에 "소도 웃을 일…화끈하게 직접 사과해야" - 이데일리
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 김민석 해명에 "소도 웃을 일…화끈하게 직접 사과해야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMigAFBVV95cUxNTkw2T2ZScG5Yc3JfVlB5M0xvYmczeUM3b214UzVBMGhWekhZbGpfVWhpWUgtUG9sOWcyNHhHbjJnOHJwWS1UQk5LTThma291UzNqV255eDlSVmpVdTZkdy1UM0I3VXNwYlZNZ3ItYm51azMxa3dWMXRJd19JRmg0SA?oc=5)
+
+---
+
