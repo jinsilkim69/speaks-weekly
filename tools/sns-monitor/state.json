@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-09T08:31:18.699Z",
+  "lastCheckedAt": "2026-12-09T08:41:16.423Z",
   "seenPostIds": {
     "c42c3a0c747d9ff3621efd7015548d29c5db8bc3763605bfb97ccc8aa3aa57f8": {
       "seenAt": "2026-12-06T20:11:15.019Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-09T08:21:20.244Z",
       "title": "‘한준호의 늪’ 청와대에 드리운 ‘조국의 그림자’ - 에너지경제신문",
       "targetName": "조국"
+    },
+    "85ae7cde0659d8e378c3d0b8bf1989f3563722ec70be7fb8beac577e59c70bd7": {
+      "seenAt": "2026-12-09T08:41:17.507Z",
+      "title": "Fact Check: Trump Did NOT Post On Truth Social Predicting Republican Win In Nov. 3 Election After It Happened - Yahoo",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "03cef83789639899bbfd3a30a5372bc2185b81749384be8544003e8aa252f0c5",
-    "title": "‘한준호의 늪’ 청와대에 드리운 ‘조국의 그림자’ - 에너지경제신문",
+    "postId": "85ae7cde0659d8e378c3d0b8bf1989f3563722ec70be7fb8beac577e59c70bd7",
+    "title": "Fact Check: Trump Did NOT Post On Truth Social Predicting Republican Win In Nov. 3 Election After It Happened - Yahoo",
     "bot": "jongsuk_pol_bot",
-    "runId": "48260007921",
-    "sentAt": "2026-12-09T08:21:19.845Z"
+    "runId": "48263174136",
+    "sentAt": "2026-12-09T08:41:17.000Z"
   }
 }
