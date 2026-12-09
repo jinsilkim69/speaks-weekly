@@ -5331,3 +5331,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 6시간 마라톤 만찬‥"정청래 사과 요구 김민석 수용" - MBC 뉴스
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 6시간 마라톤 만찬‥"정청래 사과 요구 김민석 수용"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTE9HaHFyY19Sd0dram5kNjZYWGVUTWNpbGd3YlJ5a0JKRnlrWHkwejktZjJ4UWdhNnc3eEhiemNtYkt0dTBPNWtJV044S2pwenNRaWh2Y2pEbTFmVkJMZGNvbDB4M05pbDhzSGtEWG1tWXJ3dXB0UjM5edIBeEFVX3lxTE9HaHFyY19Sd0dram5kNjZYWGVUTWNpbGd3YlJ5a0JKRnlrWHkwejktZjJ4UWdhNnc3eEhiemNtYkt0dTBPNWtJV044S2pwenNRaWh2Y2pEbTFmVkJMZGNvbDB4M05pbDhzSGtEWG1tWXJ3dXB0UjM5eQ?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 사관학교 통합 반대 집회 두고도 張·韓 갈등…한동훈 "장동혁이 참석 막아" - 뉴스핌
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 사관학교 통합 반대 집회 두고도 張·韓 갈등…한동훈 "장동혁이 참석 막아"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lejRRLURFM2FhMGJ1NFkwWkhEaktQMEpJQjN5Qm1XRXdjWWRCR1FXRVFpQVVuUFNzM0VWdU9CaEpTX1JFbnBnYU14VDdQalh5YzJjYVNGVmJkQlBB?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 이호선 "68년생 한동훈은 존재하지 않는다…당원게시판 논란 세 가지 주장 따져봐야" - 프리진뉴스
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이호선 "68년생 한동훈은 존재하지 않는다…당원게시판 논란 세 가지 주장 따져봐야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE9iMnN5NHM0V2xzOGE0YWFyTE5FdHdLMzlfbUMzcGpNSHZWbkoybHhJRHFzTTM4NWYzOFc0WTNQYnJURG5aUlgwcWxoTGRrbHcyY2Q4M0tNc0UyQ1FZNXE4VWdTWHY4YzQyTnR0SlNNVQ?oc=5)
+
+---
+

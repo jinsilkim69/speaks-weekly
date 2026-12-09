@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-08T23:51:16.211Z",
+  "lastCheckedAt": "2026-12-09T00:01:14.131Z",
   "seenPostIds": {
-    "75a610c7c2017dc5253bc880156a40da863b668a8db177594e109a26b903c712": {
-      "seenAt": "2026-12-06T05:21:20.306Z",
-      "title": "조국혁신당, 김민석 지도부 압박 “조희대 탄핵안 초안도 못 받아…9일 발의·10일 의결 촉구” - 동아일보",
-      "targetName": "조국"
-    },
     "b0cf1e237658b7aa4b75030536c6a43e4f8c370a949fed74943920534f7b1977": {
       "seenAt": "2026-12-06T05:21:21.128Z",
       "title": "Trump posts pictures that appear to show Kennedy Center post-renovation - NBC4 Washington",
@@ -2505,33 +2500,78 @@
       "seenAt": "2026-12-08T23:51:18.482Z",
       "title": "김민석 “‘반분신’ 정청래 아냐, ‘오해와 혼선’에 사과”… 정청래 “비공식 사진 유출 유감” - 부산일보",
       "targetName": "정청래"
+    },
+    "5d0c9cb4880a484f82132b477e27bce77b4c3f3f646cd700174a61589d8620df": {
+      "seenAt": "2026-12-09T00:01:14.957Z",
+      "title": "6시간 마라톤 만찬‥\"정청래 사과 요구 김민석 수용\" - MBC 뉴스",
+      "targetName": "김민석"
+    },
+    "a44505653927b36d8185bfc32ed5705d54527986561f444c0a08c21d08adcb69": {
+      "seenAt": "2026-12-09T00:01:15.826Z",
+      "title": "사관학교 통합 반대 집회 두고도 張·韓 갈등…한동훈 \"장동혁이 참석 막아\" - 뉴스핌",
+      "targetName": "한동훈"
+    },
+    "281a475181fc83b2398b22e79684aaf14ba8e9b2b54e0531dbd5b9a5f0a77258": {
+      "seenAt": "2026-12-09T00:01:16.470Z",
+      "title": "이호선 \"68년생 한동훈은 존재하지 않는다…당원게시판 논란 세 가지 주장 따져봐야\" - 프리진뉴스",
+      "targetName": "한동훈"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "5d0c9cb4880a484f82132b477e27bce77b4c3f3f646cd700174a61589d8620df",
+        "id": "8b0dfe0ca52e3bdf16117575ac017a2ff24d7c5a1db6919bf21360e63504464a",
         "targetId": "kim_minseok",
         "targetName": "김민석",
         "targetTitle": "더불어민주당 최고위원",
-        "title": "6시간 마라톤 만찬‥\"정청래 사과 요구 김민석 수용\" - MBC 뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE9HaHFyY19Sd0dram5kNjZYWGVUTWNpbGd3YlJ5a0JKRnlrWHkwejktZjJ4UWdhNnc3eEhiemNtYkt0dTBPNWtJV044S2pwenNRaWh2Y2pEbTFmVkJMZGNvbDB4M05pbDhzSGtEWG1tWXJ3dXB0UjM5edIBeEFVX3lxTE9HaHFyY19Sd0dram5kNjZYWGVUTWNpbGd3YlJ5a0JKRnlrWHkwejktZjJ4UWdhNnc3eEhiemNtYkt0dTBPNWtJV044S2pwenNRaWh2Y2pEbTFmVkJMZGNvbDB4M05pbDhzSGtEWG1tWXJ3dXB0UjM5eQ?oc=5\" target=\"_blank\">6시간 마라톤 만찬‥\"정청래 사과 요구 김민석 수용\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MBC 뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9HaHFyY19Sd0dram5kNjZYWGVUTWNpbGd3YlJ5a0JKRnlrWHkwejktZjJ4UWdhNnc3eEhiemNtYkt0dTBPNWtJV044S2pwenNRaWh2Y2pEbTFmVkJMZGNvbDB4M05pbDhzSGtEWG1tWXJ3dXB0UjM5edIBeEFVX3lxTE9HaHFyY19Sd0dram5kNjZYWGVUTWNpbGd3YlJ5a0JKRnlrWHkwejktZjJ4UWdhNnc3eEhiemNtYkt0dTBPNWtJV044S2pwenNRaWh2Y2pEbTFmVkJMZGNvbDB4M05pbDhzSGtEWG1tWXJ3dXB0UjM5eQ?oc=5",
-        "pubDate": "Tue, 08 Dec 2026 03:05:14 GMT",
-        "source": "MBC 뉴스",
-        "ageHours": 20.8
+        "title": "정청래, 김민석 해명에 “소도 웃을 일…SNS 말고 직접 사과하라” - 헤럴드경제",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WbndVT1c0T0pvUFg0SkppNGtQZGprbDZjTjBoVEtPSVdoQWxZOEFlMmJLWU41U3NOdVNhUHpza1pnenVPRlFHSDBndzNlcVo3aTV2SW5LZw?oc=5\" target=\"_blank\">정청래, 김민석 해명에 “소도 웃을 일…SNS 말고 직접 사과하라”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">헤럴드경제</font>",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WbndVT1c0T0pvUFg0SkppNGtQZGprbDZjTjBoVEtPSVdoQWxZOEFlMmJLWU41U3NOdVNhUHpza1pnenVPRlFHSDBndzNlcVo3aTV2SW5LZw?oc=5",
+        "pubDate": "Tue, 08 Dec 2026 23:49:47 GMT",
+        "source": "헤럴드경제",
+        "ageHours": 0.2
       },
-      "delivered": [
-        "8fdc3f4b1dbf2dc5122f780054dd64fe1a8a0fcaad00c76ceb9e5b758b49ecc3"
-      ],
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "fb9f4a080d7b43bf4a711c06e3b735d84bc8961b09fdc089e5825b62f99d294f",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "정청래 조희대 즉시 탄핵해야…김민석 해명은 소도 웃을 일 - 아주경제",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE12WG9SUHY2SkNFWS1kUmZlczNXRGRsX0U5SzJwNFFuWHZaS2MtZllUR2w4aXZXTzJJUVVkWWExUlFZT1dYcTNlSE5CZzdpaWtuMXdsZ1IxWVBiUdIBWEFVX3lxTE9yXzkxVnBEVkpIR1NxVk1CUmQ3RVJRcnkzZmdRWGV0OHJhaFRHajBhYldoMEdUNzNxQW9RZHVMOGgxNE1YYTdmcDgwMkMyVl9renE4MDFHOE0?oc=5\" target=\"_blank\">정청래 조희대 즉시 탄핵해야…김민석 해명은 소도 웃을 일</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">아주경제</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12WG9SUHY2SkNFWS1kUmZlczNXRGRsX0U5SzJwNFFuWHZaS2MtZllUR2w4aXZXTzJJUVVkWWExUlFZT1dYcTNlSE5CZzdpaWtuMXdsZ1IxWVBiUdIBWEFVX3lxTE9yXzkxVnBEVkpIR1NxVk1CUmQ3RVJRcnkzZmdRWGV0OHJhaFRHajBhYldoMEdUNzNxQW9RZHVMOGgxNE1YYTdmcDgwMkMyVl9renE4MDFHOE0?oc=5",
+        "pubDate": "Tue, 08 Dec 2026 23:42:55 GMT",
+        "source": "아주경제",
+        "ageHours": 0.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "8a9d207055c5bf4161401936ab212541a7127fb6162d55f59e1a4b958fa8aaf2",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "정청래, 김민석 해명에 “소도 웃을 일…SNS 말고 직접 사과하라” - 헤럴드경제",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WbndVT1c0T0pvUFg0SkppNGtQZGprbDZjTjBoVEtPSVdoQWxZOEFlMmJLWU41U3NOdVNhUHpza1pnenVPRlFHSDBndzNlcVo3aTV2SW5LZw?oc=5\" target=\"_blank\">정청래, 김민석 해명에 “소도 웃을 일…SNS 말고 직접 사과하라”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">헤럴드경제</font>",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WbndVT1c0T0pvUFg0SkppNGtQZGprbDZjTjBoVEtPSVdoQWxZOEFlMmJLWU41U3NOdVNhUHpza1pnenVPRlFHSDBndzNlcVo3aTV2SW5LZw?oc=5",
+        "pubDate": "Tue, 08 Dec 2026 23:49:47 GMT",
+        "source": "헤럴드경제",
+        "ageHours": 0.2
+      },
+      "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "b327241bfefe68aa2413bac9b613869e7023c770fd1cef13db349f54aa19d53f",
-    "title": "김민석 “‘반분신’ 정청래 아냐, ‘오해와 혼선’에 사과”… 정청래 “비공식 사진 유출 유감” - 부산일보",
+    "postId": "281a475181fc83b2398b22e79684aaf14ba8e9b2b54e0531dbd5b9a5f0a77258",
+    "title": "이호선 \"68년생 한동훈은 존재하지 않는다…당원게시판 논란 세 가지 주장 따져봐야\" - 프리진뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "48190579428",
-    "sentAt": "2026-12-08T23:51:18.095Z"
+    "runId": "48192094647",
+    "sentAt": "2026-12-09T00:01:16.149Z"
   }
 }
