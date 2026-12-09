@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T01:31:17.726Z",
+  "lastCheckedAt": "2026-12-09T01:41:27.717Z",
   "seenPostIds": {
-    "7040247cc640ca68a733b0436f34e79294004ee271c70b3a3d19efbad8eb5640": {
-      "seenAt": "2026-12-06T06:51:15.824Z",
-      "title": "신장식 “與, 개혁 우물쭈물 말라”…정기국회 끝날 曺 탄핵안 발의 제안 - 서울신문",
-      "targetName": "신장식"
-    },
-    "9f788ec4f7cf9c9db46f38a85c06bba6ad9bee0bf0852baf2453dbacd9723848": {
-      "seenAt": "2026-12-06T06:51:16.469Z",
-      "title": "李와 만찬 하루 전 “무능·무기력·무책임”…김민석 또 때린 정청래 - 중앙일보",
-      "targetName": "김민석"
-    },
-    "59f1e5d935d875e1f110be9aa6769b58c18162f090261d5ae3b2db7385736c4d": {
-      "seenAt": "2026-12-06T07:01:18.471Z",
-      "title": "정청래 ‘반기’에 김민석 ‘원칙’ 강조…“정부 성공과 당 단결이 대원칙” - KBS 뉴스",
-      "targetName": "정청래"
-    },
     "ceab807d8ab26022bbd74b1161cbe91ede1bc30598c81816074d4e3d33af5813": {
       "seenAt": "2026-12-06T07:01:19.241Z",
       "title": "李와 만찬 하루 전 “무능·무기력·무책임”…김민석 또 때린 정청래 - 중앙일보",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-09T01:31:20.225Z",
       "title": "정청래 \"김민석 'SNS 해명'은 소도 웃을 일…조희대 탄핵될 것\" | - 연합인포맥스",
       "targetName": "김민석"
+    },
+    "d11b4e1bfc25de0ed8ea31a663f7f6dc54b12cc7569a83c08bbab23bb1adf5aa": {
+      "seenAt": "2026-12-09T01:41:29.873Z",
+      "title": "李 대통령 중재 이틀 만에…정청래 \"김민석 해명, 소도 웃을 일\" - 한국경제",
+      "targetName": "김민석"
+    },
+    "138cdd3060de349f81ad882e5ca25033d16f1c8d02169e0352df7b82d54e4fe1": {
+      "seenAt": "2026-12-09T01:41:30.646Z",
+      "title": "정청래 \"김민석 'SNS 해명'은 소도 웃을 일…조희대 탄핵될 것\" | - 연합인포맥스",
+      "targetName": "정청래"
+    },
+    "4d4f53bf1caef31344483146e0606e9f5081d3c6cf32257b7380e0a5a1d9b09d": {
+      "seenAt": "2026-12-09T01:41:31.383Z",
+      "title": "李 대통령 중재 이틀 만에…정청래 \"김민석 해명, 소도 웃을 일\" - 한국경제",
+      "targetName": "정청래"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "d11b4e1bfc25de0ed8ea31a663f7f6dc54b12cc7569a83c08bbab23bb1adf5aa",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "李 대통령 중재 이틀 만에…정청래 \"김민석 해명, 소도 웃을 일\" - 한국경제",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XNVF2eWpfS3N4MVozeEZBUl92NncwMUcxcHphNG8yTllJSzZmZ1NYdlVfX0w3WGlLbTVHbVZBMWVOVGUxTWpMS0NiV3N4anU4bG8yeVFZZFFGdw?oc=5\" target=\"_blank\">李 대통령 중재 이틀 만에…정청래 \"김민석 해명, 소도 웃을 일\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한국경제</font>",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XNVF2eWpfS3N4MVozeEZBUl92NncwMUcxcHphNG8yTllJSzZmZ1NYdlVfX0w3WGlLbTVHbVZBMWVOVGUxTWpMS0NiV3N4anU4bG8yeVFZZFFGdw?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 01:08:38 GMT",
-        "source": "한국경제",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "138cdd3060de349f81ad882e5ca25033d16f1c8d02169e0352df7b82d54e4fe1",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "정청래 \"김민석 'SNS 해명'은 소도 웃을 일…조희대 탄핵될 것\" | - 연합인포맥스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1wX2RVdGNhRWZDUTJUbE1WOWN4UHFsX1NYY1BDY3dyTkdCZnJ2TDZRbXdSZXJKWGd0dlRyMHNsalNQWmVnb1ZlTkI5SGZNYmFjMnczenJJY2JVdmxKZ01RcDFxRFVHRFotZTdNclFELWwwLWcw?oc=5\" target=\"_blank\">정청래 \"김민석 'SNS 해명'은 소도 웃을 일…조희대 탄핵될 것\" |</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합인포맥스</font>",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wX2RVdGNhRWZDUTJUbE1WOWN4UHFsX1NYY1BDY3dyTkdCZnJ2TDZRbXdSZXJKWGd0dlRyMHNsalNQWmVnb1ZlTkI5SGZNYmFjMnczenJJY2JVdmxKZ01RcDFxRFVHRFotZTdNclFELWwwLWcw?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 00:25:28 GMT",
-        "source": "연합인포맥스",
-        "ageHours": 0.9
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "4d4f53bf1caef31344483146e0606e9f5081d3c6cf32257b7380e0a5a1d9b09d",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "李 대통령 중재 이틀 만에…정청래 \"김민석 해명, 소도 웃을 일\" - 한국경제",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XNVF2eWpfS3N4MVozeEZBUl92NncwMUcxcHphNG8yTllJSzZmZ1NYdlVfX0w3WGlLbTVHbVZBMWVOVGUxTWpMS0NiV3N4anU4bG8yeVFZZFFGdw?oc=5\" target=\"_blank\">李 대통령 중재 이틀 만에…정청래 \"김민석 해명, 소도 웃을 일\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한국경제</font>",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XNVF2eWpfS3N4MVozeEZBUl92NncwMUcxcHphNG8yTllJSzZmZ1NYdlVfX0w3WGlLbTVHbVZBMWVOVGUxTWpMS0NiV3N4anU4bG8yeVFZZFFGdw?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 01:08:38 GMT",
-        "source": "한국경제",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "6384ea806f85bdf4e33ebec059a2dda841e5fff6792d2827e490284e261cf9d6",
@@ -2661,13 +2613,29 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "82abaab9c3b26e91aa5607ed3f53f0273fe36d8d8b0e692f24d565d946168670",
+        "targetId": "lee_junseok",
+        "targetName": "이준석",
+        "targetTitle": "개혁신당 의원",
+        "title": "이준석, 민주 탄돌이 직격…배지 안겨준 탄핵으로 대법원장 끌어내리나 - 세계일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE95T29ueE9jZi02X0RLV015VW14VC1QcF90TnN0Z1RFWVdBcVdCeGhRNVlwXzlPRU16dEJZZ3p0cTFqM3FMcE4xRHlFSGdWd2p1Si1NT2ZaeWfSAVRBVV95cUxPMFNoMlV4dUxyV0NMaUplVXMzbHh5S19vYVhyZDZ1UzhScXdaX2ZEM1prclY3RTRfNjM4NzhPb1dZUHJVbzJ3NDJRdTh3VnVPUEI5aTU?oc=5\" target=\"_blank\">이준석, 민주 탄돌이 직격…배지 안겨준 탄핵으로 대법원장 끌어내리나</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">세계일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95T29ueE9jZi02X0RLV015VW14VC1QcF90TnN0Z1RFWVdBcVdCeGhRNVlwXzlPRU16dEJZZ3p0cTFqM3FMcE4xRHlFSGdWd2p1Si1NT2ZaeWfSAVRBVV95cUxPMFNoMlV4dUxyV0NMaUplVXMzbHh5S19vYVhyZDZ1UzhScXdaX2ZEM1prclY3RTRfNjM4NzhPb1dZUHJVbzJ3NDJRdTh3VnVPUEI5aTU?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 01:06:23 GMT",
+        "source": "세계일보",
+        "ageHours": 0.6
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "542bebbace1d16147fdca718cb867d0a0971167791b6e32b221d52d402ed6578",
-    "title": "정청래 \"김민석 'SNS 해명'은 소도 웃을 일…조희대 탄핵될 것\" | - 연합인포맥스",
+    "postId": "4d4f53bf1caef31344483146e0606e9f5081d3c6cf32257b7380e0a5a1d9b09d",
+    "title": "李 대통령 중재 이틀 만에…정청래 \"김민석 해명, 소도 웃을 일\" - 한국경제",
     "bot": "jongsuk_pol_bot",
-    "runId": "48205483547",
-    "sentAt": "2026-12-09T01:31:19.923Z"
+    "runId": "48206895484",
+    "sentAt": "2026-12-09T01:41:31.014Z"
   }
 }
