@@ -7320,3 +7320,42 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump Media targets news outlets, retail brokerages, AI agents in growth push, CEO says - The Straits Times
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump Media targets news outlets, retail brokerages, AI agents in growth push, CEO says
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMizgFBVV95cUxPbDh5VG9zRnR2YXdSTVhvTmQ2VWRMSWFtTmRkMktXV01kN3A2d3EyOFBkNGRvZGY0eVVXUXFtZ0tXVTQycEliV2hyWlYzSnhRcmdMMXBpejRIQWItY0hYa1lMZjVwMWVFcXN3ZWhkUS1qVl9TWnoyekdsWV9BRjZuM19iZXl2RmljdDlOVXJoUnFacWFqWWxTazNaYjdhYzk1eTJsYmdfQlVBbGVCc2YyQ0tDQ1VIMldUZVpGbHUwQ0dJeHdKLXlWVVVtcWx1QQ?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 李대통령 "가짜 개혁·무책임한 극단주의 경계"…정청래 '깃발' 꺾기? - 프레시안
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 李대통령 "가짜 개혁·무책임한 극단주의 경계"…정청래 '깃발' 꺾기?
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTFBQSDN4Q0FqWVV0R2VYVjBsT0c4RHdwUktuUy1JaU4td01VWmE3QlRQMmdGZ1VyV1d5R29Lc1JxNjgxN0RZVGMySWNJT250Ml9aR2VVVVlqZmx3UjhMd1c2d1F2Z3hvMW1kNTc4?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump directly emailed Federal Reserve governors ahead of rate decision - The Hill
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump directly emailed Federal Reserve governors ahead of rate decision
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMizAFBVV95cUxPS092WDgtaDlOaDdBT0xqTFRBX3JsaXpfbUJVb3RzQ2VsWUk2ZThWMmVTRnhzLXRuNFI2S1czdGNNNGoxSUlZMnI0amNub2dUUElGdVMwZW9mdWw2V21lQ3huQi1kWC1lNTYyTkF2OHRPall6N2Nhbjc5elRqNVVLRkdUSDlLaHZpTTBza19lMkYxZXdqa1EtMUpFdVJYemtSZXZ4c1JvNFY5M0ZOWkxTOWdPVFFHMVVXc1NYQkJBdEJSU09TcmFUaHNtQmLSAdIBQVVfeXFMTzYtRk1pWlBhc0V4d1FqT3JFckZ6eFN6VHMyXzZCVnZxd2R3aVdhLWxfQWY1bHl0Y1dZNnZkeEZ2YlFybDlIVWpna1ljN29TcWRmSGtKTC15NUJvQ0lTQm9ISTVucXRXUDhxaXhTQjV2T2FHczZzbnNlNjFLSW9nM0lNRnBSN3dSMm9JWjh0RWVoWklIQUhhWGV1SGlybmVwckFsUG5heU9sZXdUNmwwWkl0LTNVTU1SdzIxdFhXMU53X19KQzRnVXJUQzBtSGtpcVVR?oc=5)
+
+---
+

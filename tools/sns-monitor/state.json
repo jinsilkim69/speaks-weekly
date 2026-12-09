@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T13:31:17.008Z",
+  "lastCheckedAt": "2026-12-09T13:41:18.695Z",
   "seenPostIds": {
-    "26ccf31f6fb6b99d67929f95373679599a735c9791683e6c28461dc68383176c": {
-      "seenAt": "2026-12-07T02:01:17.575Z",
-      "title": "송영길, 광주 출마 선언…소나무당 ＂손혜원·변희재 총선 투입＂ - 시사타파NEWS",
-      "targetName": "송영길"
-    },
-    "fb5269c65a91471f27998a8cdfc93d3731da0f628eb7ab021b5aeb429a86cab4": {
-      "seenAt": "2026-12-07T02:11:16.019Z",
-      "title": "「M포토」 발언하는 신장식 조국혁신당 대표 - M이코노미뉴스",
-      "targetName": "조국"
-    },
-    "1f8fa7921bc48434f9bedc0c143ac9b6ca8829c274eb2812e69283575deb00b5": {
-      "seenAt": "2026-12-07T02:11:16.660Z",
-      "title": "「M포토」 발언하는 신장식 조국혁신당 대표 - M이코노미뉴스",
-      "targetName": "신장식"
-    },
     "ff5f2da37d2b511b772a11d1e218e1a43ab5d8d7a5488610b029bc390cf64786": {
       "seenAt": "2026-12-07T02:11:17.418Z",
       "title": "「M포토」 조국혁신당 최고위원회의 - M이코노미뉴스",
@@ -2515,31 +2500,29 @@
       "seenAt": "2026-12-09T13:31:19.600Z",
       "title": "한동훈·김형연, 11일 조희대 탄핵 놓고 TV 공개토론 [대법원장 탄핵안 발의] - 파이낸셜뉴스",
       "targetName": "한동훈"
+    },
+    "e688035894943d7c22336f218d560fad3a417b0fc1d30816e26763f23a1e3d74": {
+      "seenAt": "2026-12-09T13:41:20.541Z",
+      "title": "Trump Media targets news outlets, retail brokerages, AI agents in growth push, CEO says - The Straits Times",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "7d3e198dfa4680bacd87354728f6cc1e9b73444b0f23b8c66787aba0afaac4b2": {
+      "seenAt": "2026-12-09T13:41:21.408Z",
+      "title": "李대통령 \"가짜 개혁·무책임한 극단주의 경계\"…정청래 '깃발' 꺾기? - 프레시안",
+      "targetName": "정청래"
+    },
+    "b85fcc6da2e6113e108d3791cf012fd14b4b42d789640bf831b8809a6d63e317": {
+      "seenAt": "2026-12-09T13:41:22.197Z",
+      "title": "Trump directly emailed Federal Reserve governors ahead of rate decision - The Hill",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "e688035894943d7c22336f218d560fad3a417b0fc1d30816e26763f23a1e3d74",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Trump Media targets news outlets, retail brokerages, AI agents in growth push, CEO says - The Straits Times",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxPbDh5VG9zRnR2YXdSTVhvTmQ2VWRMSWFtTmRkMktXV01kN3A2d3EyOFBkNGRvZGY0eVVXUXFtZ0tXVTQycEliV2hyWlYzSnhRcmdMMXBpejRIQWItY0hYa1lMZjVwMWVFcXN3ZWhkUS1qVl9TWnoyekdsWV9BRjZuM19iZXl2RmljdDlOVXJoUnFacWFqWWxTazNaYjdhYzk1eTJsYmdfQlVBbGVCc2YyQ0tDQ1VIMldUZVpGbHUwQ0dJeHdKLXlWVVVtcWx1QQ?oc=5\" target=\"_blank\">Trump Media targets news outlets, retail brokerages, AI agents in growth push, CEO says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Straits Times</font>",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbDh5VG9zRnR2YXdSTVhvTmQ2VWRMSWFtTmRkMktXV01kN3A2d3EyOFBkNGRvZGY0eVVXUXFtZ0tXVTQycEliV2hyWlYzSnhRcmdMMXBpejRIQWItY0hYa1lMZjVwMWVFcXN3ZWhkUS1qVl9TWnoyekdsWV9BRjZuM19iZXl2RmljdDlOVXJoUnFacWFqWWxTazNaYjdhYzk1eTJsYmdfQlVBbGVCc2YyQ0tDQ1VIMldUZVpGbHUwQ0dJeHdKLXlWVVVtcWx1QQ?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 11:14:00 GMT",
-        "source": "The Straits Times",
-        "ageHours": 2.3
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "d588600afaabf73f4a783fc9d1ff77579e3c20ae000900b1e24eb7a24f6fdba6",
-    "title": "한동훈·김형연, 11일 조희대 탄핵 놓고 TV 공개토론 [대법원장 탄핵안 발의] - 파이낸셜뉴스",
+    "postId": "b85fcc6da2e6113e108d3791cf012fd14b4b42d789640bf831b8809a6d63e317",
+    "title": "Trump directly emailed Federal Reserve governors ahead of rate decision - The Hill",
     "bot": "jongsuk_pol_bot",
-    "runId": "48313151223",
-    "sentAt": "2026-12-09T13:31:19.261Z"
+    "runId": "48315009644",
+    "sentAt": "2026-12-09T13:41:21.810Z"
   }
 }
