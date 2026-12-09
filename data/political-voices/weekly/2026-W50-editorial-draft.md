@@ -6917,3 +6917,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈, 김형연 ‘조희대 탄핵’ 토론 제안 수락…“TV방송에서 하자” - 조세일보
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈, 김형연 ‘조희대 탄핵’ 토론 제안 수락…“TV방송에서 하자”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidEFVX3lxTFB5eHdvNzJUay05NWlzbUdlZmo3MmlEZHdLT18zUW1raFdxNktUZlk1NTFBYUxZWHNzY2RrM3kzNUZlaFFkUWdfd1F6Mm1kV29NS21KaDc5aTI2UVZZeFgyVXlST2tsYVVxbFhibEpGeHR6aGdh?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 김성회 전 비서관, 한동훈·친한계 직격…“이재명 구원투수 노릇” - 더퍼블릭
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김성회 전 비서관, 한동훈·친한계 직격…“이재명 구원투수 노릇”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTFBfcE5pdmhpM2Iyb2t6Y21jVU9YWnNXZWxENWVRSmxjY3cwX18tZzlGeHl4c3hlMkN2OWllRW9GNXFQaVdFNUt4bGx4LTJPbktrVVBxaTFTcTNpNnZVQ1BCTUVBVXJ0RDZ2V3o40gFvQVVfeXFMTkFOU1h2NWh6aktsdmRhQTlGLUNDRHU5bWdjdVVDWlFvS2R1Y3ZETHFUeWl2eWYwRkJUaVByc2VQTVlPNFF6aEZzaWhLcVAwWjNNcUxsU3VaNHRrdFFULTMxdGU1MHdlQW15czJhemMw?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석에 다시 포문 연 정청래… `휴전` 물 건너 간 여당 내분 - 부산일보
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석에 다시 포문 연 정청래… `휴전` 물 건너 간 여당 내분
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidEFVX3lxTE81WlNHRlgtcVJrUlBUVHBleldiUG1hUW1RSGhjdnhNWW55YjVSMjV3bWJmZk0wSG9vdWlpdHI2LVlEdElFSzFUMnNYYkdGSG45TWRkbkFmLVk1dzBlTnNiSHl2S3pzVHRqZnBPZ3ZSNnBIRWRK?oc=5)
+
+---
+

@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-09T10:11:15.180Z",
+  "lastCheckedAt": "2026-12-09T10:21:15.625Z",
   "seenPostIds": {
     "0b9cbd57d1cb553c3c63ad2ac1e7fdc454ea18e1408ecfac6e5f8d01ac49f315": {
       "seenAt": "2026-12-06T22:51:19.705Z",
@@ -2500,14 +2500,46 @@
       "seenAt": "2026-12-09T10:01:19.213Z",
       "title": "한동훈·김형연 ‘조희대 탄핵’ 찬반 토론 성사…韓 “누구든 상대” - 서울경제",
       "targetName": "한동훈"
+    },
+    "82e886900e84738ed87ee6d29ac1cd04e7478058437d3d5242fc2b77b62b0dc5": {
+      "seenAt": "2026-12-09T10:21:17.009Z",
+      "title": "한동훈, 김형연 ‘조희대 탄핵’ 토론 제안 수락…“TV방송에서 하자” - 조세일보",
+      "targetName": "한동훈"
+    },
+    "f8530d633f94c120cb1e4fac626ef89144c120c98cf0d5bba6b7aeaa4f485420": {
+      "seenAt": "2026-12-09T10:21:17.692Z",
+      "title": "김성회 전 비서관, 한동훈·친한계 직격…“이재명 구원투수 노릇” - 더퍼블릭",
+      "targetName": "한동훈"
+    },
+    "7b5d6c26f9df499623552238e02078511e1726941ccda8acd25e2202125f2e7d": {
+      "seenAt": "2026-12-09T10:21:18.344Z",
+      "title": "김민석에 다시 포문 연 정청래… `휴전` 물 건너 간 여당 내분 - 부산일보",
+      "targetName": "김민석"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "6497a397fee0630d6e32d5520702b99fb9cc667212f2f19a82d6dd85b40f97f6",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "김민석에 다시 포문 연 정청래… `휴전` 물 건너 간 여당 내분 - 부산일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE81WlNHRlgtcVJrUlBUVHBleldiUG1hUW1RSGhjdnhNWW55YjVSMjV3bWJmZk0wSG9vdWlpdHI2LVlEdElFSzFUMnNYYkdGSG45TWRkbkFmLVk1dzBlTnNiSHl2S3pzVHRqZnBPZ3ZSNnBIRWRK?oc=5\" target=\"_blank\">김민석에 다시 포문 연 정청래… `휴전` 물 건너 간 여당 내분</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">부산일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81WlNHRlgtcVJrUlBUVHBleldiUG1hUW1RSGhjdnhNWW55YjVSMjV3bWJmZk0wSG9vdWlpdHI2LVlEdElFSzFUMnNYYkdGSG45TWRkbkFmLVk1dzBlTnNiSHl2S3pzVHRqZnBPZ3ZSNnBIRWRK?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 09:28:52 GMT",
+        "source": "부산일보",
+        "ageHours": 0.9
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "60b7fa34da1279898078decf97e05c4bdb091fdea8e8dee1867070cda208246d",
-    "title": "한동훈·김형연 ‘조희대 탄핵’ 찬반 토론 성사…韓 “누구든 상대” - 서울경제",
+    "postId": "7b5d6c26f9df499623552238e02078511e1726941ccda8acd25e2202125f2e7d",
+    "title": "김민석에 다시 포문 연 정청래… `휴전` 물 건너 간 여당 내분 - 부산일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "48276711553",
-    "sentAt": "2026-12-09T10:01:18.445Z"
+    "runId": "48280196022",
+    "sentAt": "2026-12-09T10:21:18.011Z"
   }
 }
