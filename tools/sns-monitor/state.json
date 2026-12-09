@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T02:31:19.241Z",
+  "lastCheckedAt": "2026-12-09T02:41:16.096Z",
   "seenPostIds": {
-    "b5a23e8c803aea178e80d472c71d7f66f7e9513f73089167a863345f0692731d": {
-      "seenAt": "2026-12-06T08:01:15.944Z",
-      "title": "[포토] 입법과제 연내 처리 촉구하는 신장식 대표 - 천지일보",
-      "targetName": "신장식"
-    },
-    "b531d8e00dbfb2cdd8df17928954981b54642d3422cbf82a8a69dadce4075373": {
-      "seenAt": "2026-12-06T08:01:16.616Z",
-      "title": "신장식-김선민, 개혁 및 민생 8대 입법과제 연내처리 촉구 기자회견 - 뉴스핌",
-      "targetName": "신장식"
-    },
-    "868b01f8cd2a81395e2cb156685cc5921d26d0b56e204c033d8739b74bd32412": {
-      "seenAt": "2026-12-06T08:11:18.550Z",
-      "title": "이재명 대통령 칼 뺐다, '주가누르기 독소'도 잘라낸다 > 뉴스 - 지데일리",
-      "targetName": "이재명"
-    },
     "1da178bba2c140b115c573922dcc9de5c3c194899eb168af9780ee6073a1ad6c": {
       "seenAt": "2026-12-06T08:11:19.321Z",
       "title": "추미애 경기지사 아들 결혼…정청래·조국 등 범여권 참석 - 연합뉴스",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-09T02:31:21.964Z",
       "title": "한동훈 \"조희대 탄핵 반대 법관에 '자성이 먼저'… 역대급 뻘소리\" - 대전일보",
       "targetName": "한동훈"
+    },
+    "cbbddcbad5f611fdb733fa3d3cd9a126b48c2c4013754df638586e6ca3c55691": {
+      "seenAt": "2026-12-09T02:41:17.645Z",
+      "title": "정청래, 김민석 사과에 \"소도 웃을 일\"…李대통령 중재에도 갈등 여전 - 주간조선",
+      "targetName": "김민석"
+    },
+    "23c31b2f55da19f243e08c94154876063172e2b28f8d8ba68bc5129233f0501d": {
+      "seenAt": "2026-12-09T02:41:18.362Z",
+      "title": "정청래, 김민석 사과에 \"소도 웃을 일\"…李대통령 중재에도 갈등 여전 - 주간조선",
+      "targetName": "정청래"
+    },
+    "aee0d2e167eba288e1ddfee9f3e1e14dd5262efbe84ca4daeccbb0e84e8ba73d": {
+      "seenAt": "2026-12-09T02:41:19.189Z",
+      "title": "정청래, 김민석 해명에 \"소도 웃을 일\"...사과 촉구 - YTN",
+      "targetName": "정청래"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "cbbddcbad5f611fdb733fa3d3cd9a126b48c2c4013754df638586e6ca3c55691",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "정청래, 김민석 사과에 \"소도 웃을 일\"…李대통령 중재에도 갈등 여전 - 주간조선",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFAwVXg3ZEJZdzc5dHVpWlVDdHhET3BPUXNFNV9QNDJMVWZvY2E1OGNTOXBJSk5Sck1aRjYtUmttRWg1Nkx6U002SW1FZ2tJYmtwUVExc2lZT19TTENrLVhOcXpfc2JHZkJCQTkw?oc=5\" target=\"_blank\">정청래, 김민석 사과에 \"소도 웃을 일\"…李대통령 중재에도 갈등 여전</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">주간조선</font>",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwVXg3ZEJZdzc5dHVpWlVDdHhET3BPUXNFNV9QNDJMVWZvY2E1OGNTOXBJSk5Sck1aRjYtUmttRWg1Nkx6U002SW1FZ2tJYmtwUVExc2lZT19TTENrLVhOcXpfc2JHZkJCQTkw?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 02:15:00 GMT",
-        "source": "주간조선",
-        "ageHours": 0.1
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "23c31b2f55da19f243e08c94154876063172e2b28f8d8ba68bc5129233f0501d",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "정청래, 김민석 사과에 \"소도 웃을 일\"…李대통령 중재에도 갈등 여전 - 주간조선",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFAwVXg3ZEJZdzc5dHVpWlVDdHhET3BPUXNFNV9QNDJMVWZvY2E1OGNTOXBJSk5Sck1aRjYtUmttRWg1Nkx6U002SW1FZ2tJYmtwUVExc2lZT19TTENrLVhOcXpfc2JHZkJCQTkw?oc=5\" target=\"_blank\">정청래, 김민석 사과에 \"소도 웃을 일\"…李대통령 중재에도 갈등 여전</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">주간조선</font>",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwVXg3ZEJZdzc5dHVpWlVDdHhET3BPUXNFNV9QNDJMVWZvY2E1OGNTOXBJSk5Sck1aRjYtUmttRWg1Nkx6U002SW1FZ2tJYmtwUVExc2lZT19TTENrLVhOcXpfc2JHZkJCQTkw?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 02:15:00 GMT",
-        "source": "주간조선",
-        "ageHours": 0.1
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "aee0d2e167eba288e1ddfee9f3e1e14dd5262efbe84ca4daeccbb0e84e8ba73d",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "정청래, 김민석 해명에 \"소도 웃을 일\"...사과 촉구 - YTN",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE9PNm5fVnd1UkhLZkJ4WUxXQWZURi1zOGZDMjdzOUVtOE5TRXVVRWd3Wkp3NTgyNEZzREVpODZSQlNLbEVhRFZONHV2czFKQjFFSmRLaDFyakFFcGlRdkN6MTdwVVdGM0c3Z2xHRjRVUQ?oc=5\" target=\"_blank\">정청래, 김민석 해명에 \"소도 웃을 일\"...사과 촉구</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">YTN</font>",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PNm5fVnd1UkhLZkJ4WUxXQWZURi1zOGZDMjdzOUVtOE5TRXVVRWd3Wkp3NTgyNEZzREVpODZSQlNLbEVhRFZONHV2czFKQjFFSmRLaDFyakFFcGlRdkN6MTdwVVdGM0c3Z2xHRjRVUQ?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 00:30:00 GMT",
-        "source": "YTN",
-        "ageHours": 1.9
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "a4116923327740ca84a26cfbd125714fa984e5f2c69ed1daeb9a2e11b484092b",
@@ -2741,13 +2693,29 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "3175c6b76b7254bf6741938637e4b06a1b24d74065551470ed023faa3cefa056",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "정청래, 김민석 해명에 \"소도 웃을 일\"...사과 촉구 - YTN",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE92ZlpQTWdYd0c5SWJ2OHo1eDYxMXQ4QWExeGpla1R0V3pqdlFGaGpwUXhmamlmRmpYVjBNY2pBdnBFOHNka25WUjBBbmF3eTNiTWd6Z1drZDZRUnByOXc?oc=5\" target=\"_blank\">정청래, 김민석 해명에 \"소도 웃을 일\"...사과 촉구</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">YTN</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92ZlpQTWdYd0c5SWJ2OHo1eDYxMXQ4QWExeGpla1R0V3pqdlFGaGpwUXhmamlmRmpYVjBNY2pBdnBFOHNka25WUjBBbmF3eTNiTWd6Z1drZDZRUnByOXc?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 00:30:00 GMT",
+        "source": "YTN",
+        "ageHours": 2.2
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "f26ece091849ef2ea37bef23d9091708f71f428e65e3a3119515c326b4feface",
-    "title": "한동훈 \"조희대 탄핵 반대 법관에 '자성이 먼저'… 역대급 뻘소리\" - 대전일보",
+    "postId": "aee0d2e167eba288e1ddfee9f3e1e14dd5262efbe84ca4daeccbb0e84e8ba73d",
+    "title": "정청래, 김민석 해명에 \"소도 웃을 일\"...사과 촉구 - YTN",
     "bot": "jongsuk_pol_bot",
-    "runId": "48213713801",
-    "sentAt": "2026-12-09T02:31:21.632Z"
+    "runId": "48215030176",
+    "sentAt": "2026-12-09T02:41:18.812Z"
   }
 }

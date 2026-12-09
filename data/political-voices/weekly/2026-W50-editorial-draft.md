@@ -5942,3 +5942,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래, 김민석 사과에 "소도 웃을 일"…李대통령 중재에도 갈등 여전 - 주간조선
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 김민석 사과에 "소도 웃을 일"…李대통령 중재에도 갈등 여전
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTFAwVXg3ZEJZdzc5dHVpWlVDdHhET3BPUXNFNV9QNDJMVWZvY2E1OGNTOXBJSk5Sck1aRjYtUmttRWg1Nkx6U002SW1FZ2tJYmtwUVExc2lZT19TTENrLVhOcXpfc2JHZkJCQTkw?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래, 김민석 사과에 "소도 웃을 일"…李대통령 중재에도 갈등 여전 - 주간조선
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 김민석 사과에 "소도 웃을 일"…李대통령 중재에도 갈등 여전
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTFAwVXg3ZEJZdzc5dHVpWlVDdHhET3BPUXNFNV9QNDJMVWZvY2E1OGNTOXBJSk5Sck1aRjYtUmttRWg1Nkx6U002SW1FZ2tJYmtwUVExc2lZT19TTENrLVhOcXpfc2JHZkJCQTkw?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래, 김민석 해명에 "소도 웃을 일"...사과 촉구 - YTN
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 김민석 해명에 "소도 웃을 일"...사과 촉구
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE9PNm5fVnd1UkhLZkJ4WUxXQWZURi1zOGZDMjdzOUVtOE5TRXVVRWd3Wkp3NTgyNEZzREVpODZSQlNLbEVhRFZONHV2czFKQjFFSmRLaDFyakFFcGlRdkN6MTdwVVdGM0c3Z2xHRjRVUQ?oc=5)
+
+---
+
