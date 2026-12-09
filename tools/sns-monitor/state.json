@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T08:11:21.758Z",
+  "lastCheckedAt": "2026-12-09T08:21:17.320Z",
   "seenPostIds": {
-    "0fceff3e2e17cd6c3dcdbbb7829f9d716290da76048cab4ab980e8a77f66dfb5": {
-      "seenAt": "2026-12-06T19:21:15.955Z",
-      "title": "Trump calls for 'giant' cut to federal interest rate: 'Time is of the essence' - Fox Business",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "7dacacc83494f24ac96ee3ee13504b77533a33b9a07eb09c6e07d401dcb93591": {
       "seenAt": "2026-12-06T19:21:16.586Z",
       "title": "Trump lashes out at Federal Reserve over interest rate hike expected this week - The Washington Post",
@@ -2505,14 +2500,29 @@
       "seenAt": "2026-12-09T08:11:23.488Z",
       "title": "'개혁파' 정청래, 청해부대 파견 연장안에 제동 : 진보층 대변하며 민주당 내 존재감 커진다 - 허프포스트코리아",
       "targetName": "정청래"
+    },
+    "8616b9bd8eb760b5481ede0958d8b1f935b249a5fe2207dc71b50faa61fd9919": {
+      "seenAt": "2026-12-09T08:21:18.704Z",
+      "title": "한동훈, 조국당 김형연과 '조희대 탄핵' 토론 맞대결…\"누구든 상대\" - 머니투데이",
+      "targetName": "한동훈"
+    },
+    "9a199222444576a30c25a600f7a0ae6f5193b4f52e51c253d9e5c2bea89929df": {
+      "seenAt": "2026-12-09T08:21:19.463Z",
+      "title": "한동훈, 조국당 김형연과 '조희대 탄핵' 토론 맞대결…\"누구든 상대\" - 머니투데이",
+      "targetName": "조국"
+    },
+    "03cef83789639899bbfd3a30a5372bc2185b81749384be8544003e8aa252f0c5": {
+      "seenAt": "2026-12-09T08:21:20.244Z",
+      "title": "‘한준호의 늪’ 청와대에 드리운 ‘조국의 그림자’ - 에너지경제신문",
+      "targetName": "조국"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "f0ffa9f7768989901d3662fb459db5179fc713d0af503e977df577491fe84769",
-    "title": "'개혁파' 정청래, 청해부대 파견 연장안에 제동 : 진보층 대변하며 민주당 내 존재감 커진다 - 허프포스트코리아",
+    "postId": "03cef83789639899bbfd3a30a5372bc2185b81749384be8544003e8aa252f0c5",
+    "title": "‘한준호의 늪’ 청와대에 드리운 ‘조국의 그림자’ - 에너지경제신문",
     "bot": "jongsuk_pol_bot",
-    "runId": "48258465448",
-    "sentAt": "2026-12-09T08:11:22.781Z"
+    "runId": "48260007921",
+    "sentAt": "2026-12-09T08:21:19.845Z"
   }
 }
