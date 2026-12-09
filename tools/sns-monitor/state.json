@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T15:11:16.426Z",
+  "lastCheckedAt": "2026-12-09T15:21:15.274Z",
   "seenPostIds": {
-    "bdd82b1defc8a7df7c5ab121857a4889a61c5badd77a1b03b58035ecb3e21ee5": {
-      "seenAt": "2026-12-07T02:51:16.627Z",
-      "title": "10개월 만에 칼 빼든 한동훈 - 일요시사",
-      "targetName": "한동훈"
-    },
     "a50b11d34ef7c0f3bfc1a4c7dc8deeb5a7b79edba7bea52a8cc74fd39d9d3bcc": {
       "seenAt": "2026-12-07T02:51:17.238Z",
       "title": "Officials plan to tap $300M TikTok settlement to pay for Trump’s arch - Howl.Link",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-09T15:11:17.903Z",
       "title": "이재명 대통령, 영등포 쪽방촌 일대 방문.....정비사업의 추진 방향과 기존 주민들 주거 안정 방안 논의 - 정경시사 FOCUS",
       "targetName": "이재명"
+    },
+    "1780a6c38355f39c8ae5de6ccb6c26fdb11006a450848e883a906190325f424a": {
+      "seenAt": "2026-12-09T15:21:16.339Z",
+      "title": "혁신당 김형연·한동훈, 11일 KBS서 '조희대 탄핵' 공개 토론하기로 - 연합뉴스",
+      "targetName": "한동훈"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "ee73c7f5e5804aec4064ddb4ee30cc5af4fe13d0a831610fa29c0088e5c47f7a",
-    "title": "이재명 대통령, 영등포 쪽방촌 일대 방문.....정비사업의 추진 방향과 기존 주민들 주거 안정 방안 논의 - 정경시사 FOCUS",
+    "postId": "1780a6c38355f39c8ae5de6ccb6c26fdb11006a450848e883a906190325f424a",
+    "title": "혁신당 김형연·한동훈, 11일 KBS서 '조희대 탄핵' 공개 토론하기로 - 연합뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "48333054688",
-    "sentAt": "2026-12-09T15:11:17.302Z"
+    "runId": "48335156101",
+    "sentAt": "2026-12-09T15:21:15.835Z"
   }
 }
