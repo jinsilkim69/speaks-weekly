@@ -7021,3 +7021,16 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** “소도 웃을 일” 정청래, 김민석에 재차 사과 요구...與 봉합 멀어지나 - 투데이신문
+
+- **수집일**: 2026-12-09 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] “소도 웃을 일” 정청래, 김민석에 재차 사과 요구...與 봉합 멀어지나
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE1KMHdveUgxLWZ2YWo1aFhZaTIyUGQtcHMtd1NKSTZYZHpCV0dBVzRObjRHR1Z3cFgzcThIenRNY3YzdTBIckstd3lGUS1QdlI1V1ZiSnV0WnU2NDd4OXNfeVVQaVItclZBcWN30gFvQVVfeXFMTnNjbS1iNi1WWG1VdHRDUGo4Qy13VThZaFVtaHFLVVdkM0sxZzNyZDNTSnJIa2Y0VlVLVEJNNUJvZENXbGRId2NDLWE3TWVXa21wb0FDVVJSc0lObGNiVHBvNWJiaTlRNVA2U20yaUhN?oc=5)
+
+---
+

@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-09T10:41:21.985Z",
+  "lastCheckedAt": "2026-12-09T10:51:17.401Z",
   "seenPostIds": {
-    "b33e0ff3ecb34b328206ac0fa36d44cd068ffcefa74f49cd8f01b376d70176e4": {
-      "seenAt": "2026-12-06T23:51:14.927Z",
-      "title": "한날 영주 간 장동혁·한동훈… \"배신 DNA\" \"합쳐야 이겨\" - 조선일보",
-      "targetName": "한동훈"
-    },
-    "82edf213fd9d7dfa402ad747bcf412868aab1a12d7acff8eaa0d41d38af8d92e": {
-      "seenAt": "2026-12-06T23:51:15.531Z",
-      "title": "Officials tap $300M TikTok settlement to pay for Trump’s arch - The Washington Post",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "68252cfe83e64b55627eb931f19ed6f20218fc1d7aeacf318da202f729ac473d": {
-      "seenAt": "2026-12-07T00:11:19.251Z",
-      "title": "신장식 “법관들 자중하라”…민주당엔 “10일 조희대 탄핵 의결” - 한국신용신문",
-      "targetName": "신장식"
-    },
     "f770c44634d3076ae5b527a6142fa7d83ebc929750b4ee63ec500faff262e941": {
       "seenAt": "2026-12-07T00:21:18.129Z",
       "title": "李대통령, 김민석·정청래 한 테이블에…與 내홍 중 靑 나선 까닭 - 데일리안",
@@ -2515,14 +2500,19 @@
       "seenAt": "2026-12-09T10:41:25.373Z",
       "title": "김성회 전 비서관, 한동훈·친한계 직격…“이재명 구원투수 노릇” - 더퍼블릭",
       "targetName": "한동훈"
+    },
+    "1923624342f6eac82e57879e3a799914121a992c053ff40f1126ad8d50a71124": {
+      "seenAt": "2026-12-09T10:51:18.869Z",
+      "title": "“소도 웃을 일” 정청래, 김민석에 재차 사과 요구...與 봉합 멀어지나 - 투데이신문",
+      "targetName": "정청래"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "c752a65da9cdbb0e5511d501c0b730b9942eefefbca4e5c3d17d6af205ec59f9",
-    "title": "김성회 전 비서관, 한동훈·친한계 직격…“이재명 구원투수 노릇” - 더퍼블릭",
+    "postId": "1923624342f6eac82e57879e3a799914121a992c053ff40f1126ad8d50a71124",
+    "title": "“소도 웃을 일” 정청래, 김민석에 재차 사과 요구...與 봉합 멀어지나 - 투데이신문",
     "bot": "jongsuk_pol_bot",
-    "runId": "48283634423",
-    "sentAt": "2026-12-09T10:41:24.995Z"
+    "runId": "48285338470",
+    "sentAt": "2026-12-09T10:51:18.186Z"
   }
 }
