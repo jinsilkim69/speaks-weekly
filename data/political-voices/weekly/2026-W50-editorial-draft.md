@@ -8490,3 +8490,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 "DJ 평화 원칙 계승하되 변화한 시대 맞는 해법 모색해야" - 매일일보
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "DJ 평화 원칙 계승하되 변화한 시대 맞는 해법 모색해야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiOUNtak5DNC1JMDBKQUs4bjlLa0wydmItVFpRcnUyWGJRbXJ0MzI4TGIwMFBjX1I3MkdLa2IzZTZ5SUZzX2M0R2xuNE53aml2NjROZUtoalp3WDhZVmtfM1RGNGM?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 “李 대통령·중진 만찬서도 ‘청년 일자리’ 최대 화두” - www.dt.co.kr
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 “李 대통령·중진 만찬서도 ‘청년 일자리’ 최대 화두”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1tUXhYOHlmOU5mMWltSmlNWms0bV9icjE0UFhYTURzTEVFQTBBN2J1bHJCSHZ6Vi1iZmhfdU9meWViSDRueURkdmtXRU5GUQ?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당, 평산마을 집회 추진에 "즉각 중단" 촉구 - 한국사회복지저널
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당, 평산마을 집회 추진에 "즉각 중단" 촉구
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE5tZWo2R0E2ekFZWnRBZ2JQazFkYkxRQndXcEl0S05VMnUxLUZNcExJckVZLTVIcFd1SzNoakZQY1E5VDVxQmtneWYtRW1BX2hmN0pRRDUyaXd1Q0NvWHpSQ0F4WHR6a01WYUFJ?oc=5)
+
+---
+
