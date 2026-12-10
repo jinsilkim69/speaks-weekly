@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-10T21:41:19.705Z",
+  "lastCheckedAt": "2026-12-10T21:51:16.361Z",
   "seenPostIds": {
-    "4af97c024f0a02c43e680a41e28530a4304b06cb1ccfcba61721389a33b0a6cd": {
-      "seenAt": "2026-12-07T23:41:27.059Z",
-      "title": "정청래 \"만찬서 할 말 다해, 사진 유출 유감\"…김민석 \"화합\"과 온도차 - 머니투데이",
-      "targetName": "김민석"
-    },
     "6af752b00f6bbe93bcf306f013c023c921ecf688a6563ecfcb68b5be30963bf1": {
       "seenAt": "2026-12-07T23:51:18.306Z",
       "title": "정청래 “만찬서 할 말 다 했다”…김민석과 웃는 사진엔 “유출 유감” - 중앙일보",
@@ -2505,14 +2500,24 @@
       "seenAt": "2026-12-10T21:41:21.152Z",
       "title": "한동훈 10%, 오세훈 8%, 조국 6%…차기 대통령 선호도는? [민심 전광판] - 시사저널",
       "targetName": "조국"
+    },
+    "41119d456ca426cb80eaa36d79d768cd4a30dfb87ff98c268c903edbe68531c7": {
+      "seenAt": "2026-12-10T21:51:17.457Z",
+      "title": "추미애 지사, 이재명 대통령에게 지방재정 위기 극복 위한 4대 현안 건의 - 경기도뉴스포털",
+      "targetName": "이재명"
+    },
+    "c81a3c57753cfd790eb24a80841b9c4858ebc575810771019e596b1a492af839": {
+      "seenAt": "2026-12-10T21:51:18.125Z",
+      "title": "Trump Media sells early access to Truth Social posts - Audacy",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "44e4d92576ef8edf55084541f8c6f22eabcaf35441547678fc267a22a839a311",
-    "title": "한동훈 10%, 오세훈 8%, 조국 6%…차기 대통령 선호도는? [민심 전광판] - 시사저널",
+    "postId": "c81a3c57753cfd790eb24a80841b9c4858ebc575810771019e596b1a492af839",
+    "title": "Trump Media sells early access to Truth Social posts - Audacy",
     "bot": "jongsuk_pol_bot",
-    "runId": "48654092586",
-    "sentAt": "2026-12-10T21:41:20.460Z"
+    "runId": "48655939627",
+    "sentAt": "2026-12-10T21:51:17.795Z"
   }
 }
