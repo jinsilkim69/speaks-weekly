@@ -9179,3 +9179,29 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 "주택 시장 질서 있게 안정돼야"…시나리오별 대응책 주문 - 프레스뉴스
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 "주택 시장 질서 있게 안정돼야"…시나리오별 대응책 주문
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE9ycE5WQ1hwOXlPRDhncjVuRU41elprb1NhRFViQmtEbGJBWDJJQUgyMjBDc3ZJNExPOTN2ckdKbkRLWWsxYkc4blJQY0pKNWFsbWZCb3RiWU14eHVvdkdqTFFDZ3FoeHNpbnVVddIBUkFVX3lxTE1RNkN6S2tsbEhiRi1YbzVhU3dBMllpb1IxTDlZV3I4bXJieEd2dHczSUthbjIwNk9BaXlYYUZPUXhWR3BjeTI3UnFBZWFmTmRGY0E?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 "북핵 역량 등 상황 변해…시대에 맞는 방법론 고민" - 연합뉴스TV
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "북핵 역량 등 상황 변해…시대에 맞는 방법론 고민"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WeHdHQW1Pb0pZeFlNQlpqX2VqUUttUzFXQURiemlaay1vMjhBZ2xEVC1rWkppUjBMZzJveks3d2VIeW1sbEc1d0RQWjlOWkFzTzNJWHJ1S0dsd0VzY2d1RVdWOHlmTkE?oc=5)
+
+---
+
