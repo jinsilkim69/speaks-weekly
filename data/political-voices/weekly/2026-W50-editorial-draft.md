@@ -9439,3 +9439,29 @@
 
 ---
 
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** 신장식 조국혁신당 대표, 조희대 대법원장 탄핵소추안 가결에 따른 입장발표 기자회견 - 의정일보
+
+- **수집일**: 2026-12-11 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 신장식 조국혁신당 대표, 조희대 대법원장 탄핵소추안 가결에 따른 입장발표 기자회견
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE0yX0hiYzRnSXc0WFlOUnNSWHVENDl2NjRUQ1lIMTZxX2JaNEUySl9KMmZFUnBab18tdEstTUpaVlJlMDRReVF0LXplTm1zdGt2Z2lCVVZadUwzcU1YNEMycnFjRjg5ZzdTUWc?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Dem Legend James Carville Teases Next Chapter of Heated Trump Feud - The Daily Beast
+
+- **수집일**: 2026-12-11 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Dem Legend James Carville Teases Next Chapter of Heated Trump Feud
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcnE3X1NydTBHLWhTMnI3ZjY0b00xenE0S2hVYmNkUy1aaV9sOVdiNWxFaVk2UG5UZW9VazdGdWFTcmFxX3dRT1VLU3VkSFlLd3JZbjRmYjMwNFNXNkdVbmFvaVY0QUtPMnV5azdzUFlBTTlkZFBDdzNhQzJKdVRwbTRDQjVtN0diZTBnd1gyX2V1LVBUSGNhMXhVeUY?oc=5)
+
+---
+
