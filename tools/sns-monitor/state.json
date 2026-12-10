@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-10T06:01:19.955Z",
+  "lastCheckedAt": "2026-12-10T06:11:14.732Z",
   "seenPostIds": {
-    "5a32f617bb2419b69fe7436e7dc4c628fef07b38cccc672aa47b8a43d606987c": {
-      "seenAt": "2026-12-07T07:51:15.677Z",
-      "title": "“코미디 합니까”…한동훈, 김민석 ‘한준호 엄호’에 직격탄 - 매일경제",
-      "targetName": "한동훈"
-    },
-    "7c91c83a0b6c107076ab627c617c1ca7e10c4ec0ca8f16ee32d899c374fe4b4d": {
-      "seenAt": "2026-12-07T07:51:16.350Z",
-      "title": "조국혁신당, 더불어민주당 보란 듯이 싹 바꿨다 - 위키트리",
-      "targetName": "조국"
-    },
     "d8ff3984dc47f3f3cf97cf1283389317a019ce9c5c70d18a3ec5e6e04d2478c3": {
       "seenAt": "2026-12-07T08:01:16.344Z",
       "title": "조국혁신당, ‘한준호 의혹 유포 배후설’ 일축… “허위사실 유포” - 채널A",
@@ -2510,14 +2500,46 @@
       "seenAt": "2026-12-10T06:01:21.687Z",
       "title": "정청래 “청해부대 파병 연장 동의안, 재검토 필요” - 헤럴드경제",
       "targetName": "정청래"
+    },
+    "4e732d1439bf4f1c4cceac9b579901771414a71915177cc69866f3836c3b6641": {
+      "seenAt": "2026-12-10T06:11:15.894Z",
+      "title": "“지금은 이재명 정부…혁신당 힘싣는 文 탈당하라” - 문화일보",
+      "targetName": "이재명"
+    },
+    "adc9b6300f8b1352dadc9a85208b7634863a56ad6d3f2691ef108ba781210201": {
+      "seenAt": "2026-12-10T06:11:16.541Z",
+      "title": "[포토] 개회사 하는 ​​​​​​​한동훈 국회의원 - 아주경제",
+      "targetName": "한동훈"
+    },
+    "1e8b1fac9b991ae13c70935e84e7073daaa3577fac2b823167f7fb48e3ddd284": {
+      "seenAt": "2026-12-10T06:11:17.171Z",
+      "title": "김민석 \"세대교체가 사명…86세대 오래 있었다\" - 국회뉴스",
+      "targetName": "김민석"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "2adea90c66a32e5b4c94cd6977943ded9ca9826ef6752b513b35e52ad5108787",
+        "targetId": "song_younggil",
+        "targetName": "송영길",
+        "targetTitle": "소나무당 대표",
+        "title": "PX서 싸게 사 온라인 되팔이…송영길 의원, ‘부정유통 방지법’ 발의 - 인천일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE11TnR6azNYRlJyaE1kX2FZeFZ0cmdBQzRHQzJkM2U3bjlLcVJKSUFaeWNsUnNpU2Q0WFI2dk93dGczLU1ab3JyV09uMTVtRE5aTm8xSHVCRWJLdENfVHM3Ym5TNmx3cy1tWGc?oc=5\" target=\"_blank\">PX서 싸게 사 온라인 되팔이…송영길 의원, ‘부정유통 방지법’ 발의</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">인천일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11TnR6azNYRlJyaE1kX2FZeFZ0cmdBQzRHQzJkM2U3bjlLcVJKSUFaeWNsUnNpU2Q0WFI2dk93dGczLU1ab3JyV09uMTVtRE5aTm8xSHVCRWJLdENfVHM3Ym5TNmx3cy1tWGc?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 05:58:00 GMT",
+        "source": "인천일보",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "329e587471c1cec69e16db397df4596435bd3508327e285e7c88f02ca9126b37",
-    "title": "정청래 “청해부대 파병 연장 동의안, 재검토 필요” - 헤럴드경제",
+    "postId": "1e8b1fac9b991ae13c70935e84e7073daaa3577fac2b823167f7fb48e3ddd284",
+    "title": "김민석 \"세대교체가 사명…86세대 오래 있었다\" - 국회뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "48483950927",
-    "sentAt": "2026-12-10T06:01:21.358Z"
+    "runId": "48485289460",
+    "sentAt": "2026-12-10T06:11:16.849Z"
   }
 }
