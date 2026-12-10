@@ -8126,3 +8126,29 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래, 파병 연장 재검토 주장 "이란 기뢰 처리 포함이면 심각" - 머니투데이
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 파병 연장 재검토 주장 "이란 기뢰 처리 포함이면 심각"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE15XzBoSGhIT2txRVhoSklieWRhc2I3b1NEU0RRbnFCZ3p4ZWVVMWZKTTh2bGxIbWF6Zzk3cnpNM0JCUm9qNVBoU2hTeEFIR2NoU3hKYmdmRW5WNWpWN1RrbTFLOGJmWUxLU1hMRNIBckFVX3lxTFBHbzNHcm5JVUNCWk9aMV83MWdULXdiOUczOXJwNXFLVHEzV1ExYWsyOXM2TUFMWlZtNlp1WUdRRTcxSGoxVGRXRHIzR0t0c1pVVmhVaHBOUzhyb1c3LWctLTFGY1AwVTVYR1RrMGJnYUFGdw?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** "전북대를 혼자 싸우게 두지 말라"…황현선 조국혁신당 최고위원의 '일침' - 프레시안
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] "전북대를 혼자 싸우게 두지 말라"…황현선 조국혁신당 최고위원의 '일침'
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTFAydm9SaE1SOTJFaUw4LW5UYWVHOGFwejA4TTQyZFprQkVjNGVoUGFseTZpTDE3RTB4ZlkxYXVELWxxZGFtNGFyUTg3ZzBPVS01S1FZa3o3V05zUmFPVm9IYjMwOHFPUEoydWpv?oc=5)
+
+---
+
