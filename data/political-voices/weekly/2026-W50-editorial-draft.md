@@ -7671,3 +7671,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 “목소리만 요란하고 발목 잡는 사람 많지 않으면 더 많은 성과” - 경향신문
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 “목소리만 요란하고 발목 잡는 사람 많지 않으면 더 많은 성과”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwLURFSmh3YW5tWElENWRWRGJNeGdPS0RzQlp5eFItMlMzMGVlMmxfaWt1R3ZaRGt1SjhwVTdGQk91aHd0VzdHMTNsNDNJYlNLN3g3SjNQU1BFWFVFZXhn?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** [이재명과 부동산] 쪽방촌에 간 대통령…“주택공급 기준은 착공이 아닌 입주”[전문] - 데일리브리프
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 쪽방촌에 간 대통령…“주택공급 기준은 착공이 아닌 입주”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE0yVmZKM2pjZ0xKX1J2eU9QUVRQMlZJenpXSzROYlhMdVlIVzBLUGpiQWRxM055VVJ2WjM2YlpBenV3Y0JueFJSWGFjOFlPczlmRUNaLV94SjYwWmVhM1BTczNDQzZxcWpteV80QWJ3?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래, 김민석 사과에 “소도 웃을 일”…靑만찬 이틀만에 또 때렸다 - 중앙일보
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 김민석 사과에 “소도 웃을 일”…靑만찬 이틀만에 또 때렸다
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CLVB1NU9lT1NNN2Z1ZEswMXdXTzQzZ3dydW92bWkyeVNkV3dIM1gtM0hXSWpES3Y4MDN5NmRuRlBpWDNLVS0taTRaSFUySDFQMmRRTVdB?oc=5)
+
+---
+

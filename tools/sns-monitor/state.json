@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-10T01:21:14.769Z",
+  "lastCheckedAt": "2026-12-10T01:31:17.527Z",
   "seenPostIds": {
     "77d30895b47076b5e8b38fd87e1b63505b55f4d4bdbd651516ee462cfe9f33e6": {
       "seenAt": "2026-12-07T04:51:29.417Z",
@@ -2500,14 +2500,29 @@
       "seenAt": "2026-12-10T00:31:32.652Z",
       "title": "Trump fumes after failed pressure campaign on Fed interest rates - NBC News",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "b38c01060511904024f365c1fc2bb8c56b28a628e1bc0f25f0f9beb3f3daa9f1": {
+      "seenAt": "2026-12-10T01:31:19.587Z",
+      "title": "이재명 대통령 “목소리만 요란하고 발목 잡는 사람 많지 않으면 더 많은 성과” - 경향신문",
+      "targetName": "이재명"
+    },
+    "7650340aa60881af925bb9f336338391ebe2334476d428ceb74ae8d3f7c9a7ff": {
+      "seenAt": "2026-12-10T01:31:20.321Z",
+      "title": "[이재명과 부동산] 쪽방촌에 간 대통령…“주택공급 기준은 착공이 아닌 입주”[전문] - 데일리브리프",
+      "targetName": "이재명"
+    },
+    "9ce9c29bfefa07840df7512aa5d7149378899dfc865ad104cc11cec8fa0281db": {
+      "seenAt": "2026-12-10T01:31:21.081Z",
+      "title": "정청래, 김민석 사과에 “소도 웃을 일”…靑만찬 이틀만에 또 때렸다 - 중앙일보",
+      "targetName": "김민석"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "439643f72f72462e0966ba2f160cda93fe3770b4f6a4907d1b2b2f17e53cd588",
-    "title": "Trump fumes after failed pressure campaign on Fed interest rates - NBC News",
+    "postId": "9ce9c29bfefa07840df7512aa5d7149378899dfc865ad104cc11cec8fa0281db",
+    "title": "정청래, 김민석 사과에 “소도 웃을 일”…靑만찬 이틀만에 또 때렸다 - 중앙일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "48440417526",
-    "sentAt": "2026-12-10T00:31:32.311Z"
+    "runId": "48449032494",
+    "sentAt": "2026-12-10T01:31:20.723Z"
   }
 }
