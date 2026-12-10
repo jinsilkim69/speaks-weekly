@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-10T13:41:23.234Z",
+  "lastCheckedAt": "2026-12-10T13:51:15.772Z",
   "seenPostIds": {
     "8e0f4de19210e8390279f729ddfb324a0ee011977d33c03e2e434a745bc72777": {
       "seenAt": "2026-12-07T21:51:17.561Z",
@@ -2502,12 +2502,31 @@
       "targetName": "김민석"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "742e409f2b795677c90192c9a2f45ebeaf22fca7028ef431ac1ffc2df5952d97",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "당원 자격 되찾아도 또 자른다고? 장동혁의 ‘한동훈 복귀 차단’ 시나리오 - 일요신문",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE16R2FpdXVxUFJ4WWhOWjZFUlBGaXJoejZMclY0WjF5U3RMUENQQmhZYlFIZHhzM3pLTUdpTWJ5dUVZUEhzeFVZX1RfenJzZUpTeFl6ejg0M1plUmxxV1ZkdFl0Q1pLdw?oc=5\" target=\"_blank\">당원 자격 되찾아도 또 자른다고? 장동혁의 ‘한동훈 복귀 차단’ 시나리오</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">일요신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16R2FpdXVxUFJ4WWhOWjZFUlBGaXJoejZMclY0WjF5U3RMUENQQmhZYlFIZHhzM3pLTUdpTWJ5dUVZUEhzeFVZX1RfenJzZUpTeFl6ejg0M1plUmxxV1ZkdFl0Q1pLdw?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 08:33:25 GMT",
+        "source": "일요신문",
+        "ageHours": 5.3
+      },
+      "delivered": [
+        "7feb08519b5a3fb6ed164637254ee2b714d6a2d9ee36ef370074d084638ccc5a"
+      ],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "f9def8b80b0ae155a736f4e6b59d7d92ff03a92ff79f265f3714ff1fb9a7afba",
-    "title": "김민석 \"북핵 역량 등 상황 변해…시대에 맞는 방법론 고민\" - 연합뉴스TV",
+    "postId": "742e409f2b795677c90192c9a2f45ebeaf22fca7028ef431ac1ffc2df5952d97",
+    "title": "당원 자격 되찾아도 또 자른다고? 장동혁의 ‘한동훈 복귀 차단’ 시나리오 - 일요신문",
     "bot": "jongsuk_pol_bot",
-    "runId": "48557140348",
-    "sentAt": "2026-12-10T13:31:17.558Z"
+    "runId": "48560863080",
+    "sentAt": "2026-12-10T13:51:16.413Z"
   }
 }
