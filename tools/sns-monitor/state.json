@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-10T05:31:15.862Z",
+  "lastCheckedAt": "2026-12-10T05:41:14.105Z",
   "seenPostIds": {
-    "a26ca097e1d9dc24fb621afd87b48ce8b115e7c95d90536b221792e98159bb9b": {
-      "seenAt": "2026-12-07T07:41:17.557Z",
-      "title": "최고위 발언하는 신장식 조국혁신당 대표 - www.gukjenews.com",
-      "targetName": "신장식"
-    },
     "bd610dfc67011626762e33e6374a57615b596d81ca5946110d99e413f2e63128": {
       "seenAt": "2026-12-07T07:51:15.018Z",
       "title": "Trump shares new Kennedy Center rendering after judge clears way for closure - WJLA",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-10T05:31:17.518Z",
       "title": "정청래 의원 \"국익 위해 주장할 것 충분히 주장하라\" - 데일리메이커",
       "targetName": "정청래"
+    },
+    "f2d67196801b7090ff453d418fdd7b59ec82950719f5aaf19b9eb79594778832": {
+      "seenAt": "2026-12-10T05:41:15.207Z",
+      "title": "조국혁신당·정의당도 '청문회 망신' 한준호 향해 \"국민 신뢰 잃어…사퇴하라\" - 데일리안",
+      "targetName": "조국"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "d8548f24f307d4105df303f666665743217e999709fc091c630555bfe12fd975",
-    "title": "정청래 의원 \"국익 위해 주장할 것 충분히 주장하라\" - 데일리메이커",
+    "postId": "f2d67196801b7090ff453d418fdd7b59ec82950719f5aaf19b9eb79594778832",
+    "title": "조국혁신당·정의당도 '청문회 망신' 한준호 향해 \"국민 신뢰 잃어…사퇴하라\" - 데일리안",
     "bot": "jongsuk_pol_bot",
-    "runId": "48480133411",
-    "sentAt": "2026-12-10T05:31:16.979Z"
+    "runId": "48481392841",
+    "sentAt": "2026-12-10T05:41:14.657Z"
   }
 }
