@@ -9205,3 +9205,16 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 당원 자격 되찾아도 또 자른다고? 장동혁의 ‘한동훈 복귀 차단’ 시나리오 - 일요신문
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 당원 자격 되찾아도 또 자른다고? 장동혁의 ‘한동훈 복귀 차단’ 시나리오
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZkFVX3lxTE16R2FpdXVxUFJ4WWhOWjZFUlBGaXJoejZMclY0WjF5U3RMUENQQmhZYlFIZHhzM3pLTUdpTWJ5dUVZUEhzeFVZX1RfenJzZUpTeFl6ejg0M1plUmxxV1ZkdFl0Q1pLdw?oc=5)
+
+---
+
