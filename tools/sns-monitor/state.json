@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-10T18:01:17.414Z",
+  "lastCheckedAt": "2026-12-10T18:11:16.436Z",
   "seenPostIds": {
     "74d191e6fcbd64a537b06dd6c31af4572f8cdfd531790620f29be43fc5b83221": {
       "seenAt": "2026-12-07T23:01:26.748Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-10T17:51:23.613Z",
       "title": "Trump blasts Fed over rate hike. What it means for mortgage rates - Bergen Record",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "f404fda16e239b83e2153066575592ed25535c1b236123dde42742b538045b62": {
+      "seenAt": "2026-12-10T18:11:17.504Z",
+      "title": "이재명 오늘도 X에 '가짜 개혁' 경고 : 이번엔 누구를 겨냥했나, 그런데 '진짜 개혁'은 무엇일까 - 허프포스트코리아",
+      "targetName": "이재명"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "ca6d6c0cd3542a82c7166095ff6945a9825f1dccd490ebc35d3d0dde6946610b",
-    "title": "Trump blasts Fed over rate hike. What it means for mortgage rates - Bergen Record",
+    "postId": "f404fda16e239b83e2153066575592ed25535c1b236123dde42742b538045b62",
+    "title": "이재명 오늘도 X에 '가짜 개혁' 경고 : 이번엔 누구를 겨냥했나, 그런데 '진짜 개혁'은 무엇일까 - 허프포스트코리아",
     "bot": "jongsuk_pol_bot",
-    "runId": "48609120063",
-    "sentAt": "2026-12-10T17:51:22.986Z"
+    "runId": "48613132506",
+    "sentAt": "2026-12-10T18:11:16.977Z"
   }
 }

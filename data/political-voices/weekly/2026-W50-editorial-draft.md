@@ -9374,3 +9374,16 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 오늘도 X에 '가짜 개혁' 경고 : 이번엔 누구를 겨냥했나, 그런데 '진짜 개혁'은 무엇일까 - 허프포스트코리아
+
+- **수집일**: 2026-12-11 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 오늘도 X에 '가짜 개혁' 경고 : 이번엔 누구를 겨냥했나, 그런데 '진짜 개혁'은 무엇일까
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ZZ3llOE1ST1pMMEttVXBSWldIUnJ2blRJWVg2ZFJCcFZnemZPdVJyY3EybktPeEgzeEtWYW5fZVNIa1M5R1JLaHpBeldZVmhraUtJd2c0aw?oc=5)
+
+---
+
