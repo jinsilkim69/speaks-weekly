@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-10T19:11:20.158Z",
+  "lastCheckedAt": "2026-12-10T19:21:15.700Z",
   "seenPostIds": {
     "5ac87b397b9cabda8a1ca5feb8c718b955c0d743e992b961409ab9993863cfac": {
       "seenAt": "2026-12-07T23:11:19.076Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-10T19:01:18.015Z",
       "title": "한동훈, 조희대 탄핵에 “대한민국 민주당이라는 내부의 적에게 공격받아” - 주간경향",
       "targetName": "한동훈"
+    },
+    "28fa5db2ec5b13d7f7b0edba022a082e109f3661592a7983aabea6f1ec6df362": {
+      "seenAt": "2026-12-10T19:21:17.084Z",
+      "title": "Trump Says the Fed Is Doing “Everything Possible to Kill” the Economy - Yahoo Finance",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "01f91b473592845e12b23276ebb5acc5b1832868c950e85b7ab1bd3209bb9e2a",
-    "title": "한동훈, 조희대 탄핵에 “대한민국 민주당이라는 내부의 적에게 공격받아” - 주간경향",
+    "postId": "28fa5db2ec5b13d7f7b0edba022a082e109f3661592a7983aabea6f1ec6df362",
+    "title": "Trump Says the Fed Is Doing “Everything Possible to Kill” the Economy - Yahoo Finance",
     "bot": "jongsuk_pol_bot",
-    "runId": "48623076261",
-    "sentAt": "2026-12-10T19:01:17.383Z"
+    "runId": "48627050106",
+    "sentAt": "2026-12-10T19:21:16.372Z"
   }
 }

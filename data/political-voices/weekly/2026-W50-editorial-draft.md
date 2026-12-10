@@ -9400,3 +9400,16 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump Says the Fed Is Doing “Everything Possible to Kill” the Economy - Yahoo Finance
+
+- **수집일**: 2026-12-11 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump Says the Fed Is Doing “Everything Possible to Kill” the Economy
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMinAFBVV95cUxQYkxkc2pOeG1Ea1ROTWhuQWlHUndSaVJBa1FmWkU3Q0F2REQtbHZ1a09DNFJocWExUk5ydkd2N0U3QV9oMC1yUXE4eUt4eXRCTTdRckpkMlphRmx4QWQ2akFyQ2FKZzctZk93LV9HWldLTDF5QU50SHJRU05qT0xxN2dDcFhmOUtONjVzNkllMy1LVnBNdTZkTWlubHY?oc=5)
+
+---
+
