@@ -8659,3 +8659,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈, 與언론 대응 예고에 “나치 같은 짓…언론도 탄핵하겠다는 것” - 더퍼블릭
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈, 與언론 대응 예고에 “나치 같은 짓…언론도 탄핵하겠다는 것”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE1tc2huRmNsM0ZIX1VncFVFRTRaVzFlaS02VGFWVWk3TURWWk0wUzE3cXhqMHl6emNXNFdmcXhLdnN6TzVlbXFWVkk5UmpzVlhINmNmYTlXQ2k0YkY2cTBVZXJ3NWdvRTQ0M3Vj0gFvQVVfeXFMT2IyaTQ0WnJlUzZYaEFta0VGMUNhT2Y2MXJWWkQ5czFGSW1CZlFUNFhCSGFWdzN5cFp0cVhYUWs4U1pLRjBxRlgxckpvbHFLb1RFQnBjT2hTbEdMcXNFWkRlVmtPOUkyWHIwcUdNcWp3?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 "86세대 오래 있었다" … 與 세대교체론, '비석횡사'로 이어질까 - 뉴데일리
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "86세대 오래 있었다" … 與 세대교체론, '비석횡사'로 이어질까
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMie0FVX3lxTE9sTnBZMG5PZ0JZZ1B2TkgycVp1UG02MTVJSmluU01Oa3lTUkN2ZTdzQmpPZm5BUC0xczRGbGo4NUhRUl81NzBzYmdMX1FSellibEI2Nl9YdEhZcWVmVXhWNnlfTWhhSEVaYWc2TGxUdFpXRGtuNWpHRzdBb9IBgAFBVV95cUxQYkl4a3FSTXh3Qzh1Wlg5NHdwQzV4ZUE0T1BCc0xQM1duTkN6RnJ6WWlBRkU1bUoyWHdkYVd0N3JIdi1EZVJldlVtX0JyNUNwYjZRU3JaWkhQQ2NnaF9rSDhjNElicHktdm5SSURjdmNybF94MVJKY2M2N2NnMExnYg?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** '조국 사태' 소환한 조희대 탄핵...강성 지지층만 보다 큰코다친 과거 - 자유일보
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '조국 사태' 소환한 조희대 탄핵...강성 지지층만 보다 큰코다친 과거
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE9sdkFjOXZYbWJlUW5vdUZuTWNLRlhFY3lhSmVKZ3dReTNycUdqQjRkZS0xNmtNUTNTWUhrU3ZqN3BadE4zTnRMQ2ZZRFBBaGJKVlAwdGJuZlBSZHhCTC1rUFBraWJqZkpLSU1r0gFvQVVfeXFMTkZlRjYxbHJRekJLZDNwa041N1RMcG1ld2VNRFZidklTRFBfU1RDR0h2Y3hua213MkozREZfbUdyNnNiRWEyNUZwaFVsRWdSeFE2NU9qQmhYRWVxdVAzNjZYbFQ4QWc1MmlzbFZuUU00?oc=5)
+
+---
+
