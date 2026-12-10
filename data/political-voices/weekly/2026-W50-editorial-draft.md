@@ -8932,3 +8932,42 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 김민석·조국 아니다...20대가 범여권 '차기 대통령 후보'로 꼽은 정치인은? - 위키트리
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석·조국 아니다...20대가 범여권 '차기 대통령 후보'로 꼽은 정치인은?
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRd0lhREhWc2kxMnVfQ3ZtMWRXdTZlN1QyRnA3aFdYbTYwTGNmUU1qaDJjRG1rMERVZER3R0MxNDZucXlmbHBCN3Vvc2k4OExobXl1MGpR?oc=5)
+
+---
+
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** 신장식 ‘탄핵 찬성’ 투표용지 인증샷…국회법 위반일까 - 주간경향
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 신장식 ‘탄핵 찬성’ 투표용지 인증샷…국회법 위반일까
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQTm9sM0NJZ0tPT0I5ek9Zb293eGhEd09fZG4xTzRlOFEwS1ZkbEZqbTBIMlFmWmpETHptQUpjZ29keDZBdGJJQmtZOXlUMFZIbk9XMzlja1BsX0ptLUE?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 범여권, '曺 탄핵안' 가결 환영…김민석 "무거운 결단" - 뉴스1
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 범여권, '曺 탄핵안' 가결 환영…김민석 "무거운 결단"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YQUE4Nmdnb0pGN3dCSW5oRUhSZk5nZ2hfVDN5SlpzQjV1TlAxSmllQlVyaXV0bnpKdFg4T042b1g1RWhkd1dhcno5NmZrTENiVzJ3Vy1PZldvdw?oc=5)
+
+---
+

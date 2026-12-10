@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-10T10:21:16.215Z",
+  "lastCheckedAt": "2026-12-10T10:31:16.173Z",
   "seenPostIds": {
-    "f69e7a28fb36660105879439e21a5be292f9cb15dbae6360e532d86979fed2c8": {
-      "seenAt": "2026-12-07T16:41:16.910Z",
-      "title": "이 대통령 “당내 갈등 해소”…정청래 신천지 사과 요구에 김민석 수용 - 한겨레",
-      "targetName": "정청래"
-    },
-    "e5e0e1f126e9e25bfa15161399e5bce0c1236e688ef0694983a4c91da9ffaa87": {
-      "seenAt": "2026-12-07T16:41:17.572Z",
-      "title": "Tillis on Trump ‘It’s a Wonderful Life’ AI video: ‘Administration doesn’t get it’ - The Hill",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "b5e5d2918c0617655b4c904d63e23d7527b463e0f3b54e82704ecd5fb64c434d": {
-      "seenAt": "2026-12-07T16:51:17.503Z",
-      "title": "GALLERY: Trump shares new renderings for Lincoln Memorial promenade as latest D.C. project - WSYX",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "7ec1d0d5d69fc0e9375560c8d93ad1e211679793f0440f3f29547e4d731e5912": {
       "seenAt": "2026-12-07T16:51:18.235Z",
       "title": "GALLERY: Trump shares new renderings for Lincoln Memorial promenade as latest D.C. project - KOKH",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-10T10:21:18.555Z",
       "title": "조국혁신당마저 한준호 사퇴 촉구 “어디까지가 진짜 한준호냐” - 중앙일보",
       "targetName": "조국"
+    },
+    "8c66a829d450dea6e3a2f467ee6e25b239d8a8eed58f1514be3b2c531d8ece08": {
+      "seenAt": "2026-12-10T10:31:18.959Z",
+      "title": "김민석·조국 아니다...20대가 범여권 '차기 대통령 후보'로 꼽은 정치인은? - 위키트리",
+      "targetName": "조국"
+    },
+    "2323b8f4784f6f6c9cf0044f4e0aa0c77ecac4557ca24ea2e40e5848ae82944b": {
+      "seenAt": "2026-12-10T10:31:19.621Z",
+      "title": "신장식 ‘탄핵 찬성’ 투표용지 인증샷…국회법 위반일까 - 주간경향",
+      "targetName": "신장식"
+    },
+    "ed5368cb29d5bf558914a10d9ba7609fc7ddf58f58a2f6dc02d61a051a6c6c78": {
+      "seenAt": "2026-12-10T10:31:20.294Z",
+      "title": "범여권, '曺 탄핵안' 가결 환영…김민석 \"무거운 결단\" - 뉴스1",
+      "targetName": "김민석"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "8c66a829d450dea6e3a2f467ee6e25b239d8a8eed58f1514be3b2c531d8ece08",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "김민석·조국 아니다...20대가 범여권 '차기 대통령 후보'로 꼽은 정치인은? - 위키트리",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRd0lhREhWc2kxMnVfQ3ZtMWRXdTZlN1QyRnA3aFdYbTYwTGNmUU1qaDJjRG1rMERVZER3R0MxNDZucXlmbHBCN3Vvc2k4OExobXl1MGpR?oc=5\" target=\"_blank\">김민석·조국 아니다...20대가 범여권 '차기 대통령 후보'로 꼽은 정치인은?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">위키트리</font>",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRd0lhREhWc2kxMnVfQ3ZtMWRXdTZlN1QyRnA3aFdYbTYwTGNmUU1qaDJjRG1rMERVZER3R0MxNDZucXlmbHBCN3Vvc2k4OExobXl1MGpR?oc=5",
-        "pubDate": "Thu, 10 Dec 2026 09:00:00 GMT",
-        "source": "위키트리",
-        "ageHours": 1.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "2323b8f4784f6f6c9cf0044f4e0aa0c77ecac4557ca24ea2e40e5848ae82944b",
-        "targetId": "shin_jangsik",
-        "targetName": "신장식",
-        "targetTitle": "조국혁신당 원내대변인",
-        "title": "신장식 ‘탄핵 찬성’ 투표용지 인증샷…국회법 위반일까 - 주간경향",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQTm9sM0NJZ0tPT0I5ek9Zb293eGhEd09fZG4xTzRlOFEwS1ZkbEZqbTBIMlFmWmpETHptQUpjZ29keDZBdGJJQmtZOXlUMFZIbk9XMzlja1BsX0ptLUE?oc=5\" target=\"_blank\">신장식 ‘탄핵 찬성’ 투표용지 인증샷…국회법 위반일까</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">주간경향</font>",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQTm9sM0NJZ0tPT0I5ek9Zb293eGhEd09fZG4xTzRlOFEwS1ZkbEZqbTBIMlFmWmpETHptQUpjZ29keDZBdGJJQmtZOXlUMFZIbk9XMzlja1BsX0ptLUE?oc=5",
-        "pubDate": "Thu, 10 Dec 2026 09:52:00 GMT",
-        "source": "주간경향",
-        "ageHours": 0.3
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "ed5368cb29d5bf558914a10d9ba7609fc7ddf58f58a2f6dc02d61a051a6c6c78",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "범여권, '曺 탄핵안' 가결 환영…김민석 \"무거운 결단\" - 뉴스1",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YQUE4Nmdnb0pGN3dCSW5oRUhSZk5nZ2hfVDN5SlpzQjV1TlAxSmllQlVyaXV0bnpKdFg4T042b1g1RWhkd1dhcno5NmZrTENiVzJ3Vy1PZldvdw?oc=5\" target=\"_blank\">범여권, '曺 탄핵안' 가결 환영…김민석 \"무거운 결단\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스1</font>",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YQUE4Nmdnb0pGN3dCSW5oRUhSZk5nZ2hfVDN5SlpzQjV1TlAxSmllQlVyaXV0bnpKdFg4T042b1g1RWhkd1dhcno5NmZrTENiVzJ3Vy1PZldvdw?oc=5",
-        "pubDate": "Thu, 10 Dec 2026 10:04:53 GMT",
-        "source": "뉴스1",
-        "ageHours": 0.3
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "6905c60f049d964c0a565cb181bcf75a035d5686fa8bb9c819fe67099da003d7",
@@ -2597,13 +2549,29 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "037a88e674d73e694b04953a549dd27a8af5723af03a263a251d24949b8c63dd",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국혁신당·진보당·사회민주당, 조희대 탄핵 가결 환영…사법개혁 후속 입법 촉구 - 자치의정브리핑",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLSGhLQ1dJb1U3eEJxRDlUcVZCR3BaUTFqaHE5THQ2NXc5ckRBZWpjZWhVS3NoTzVGMFFIWU1DVXhyQUxmTDgwWmRaLVNyYjIzd0JTSFp5UHB4RUxncXhj?oc=5\" target=\"_blank\">조국혁신당·진보당·사회민주당, 조희대 탄핵 가결 환영…사법개혁 후속 입법 촉구</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">자치의정브리핑</font>",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLSGhLQ1dJb1U3eEJxRDlUcVZCR3BaUTFqaHE5THQ2NXc5ckRBZWpjZWhVS3NoTzVGMFFIWU1DVXhyQUxmTDgwWmRaLVNyYjIzd0JTSFp5UHB4RUxncXhj?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 10:15:00 GMT",
+        "source": "자치의정브리핑",
+        "ageHours": 0.3
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "d2c393b0bcc229094b4d66cc8f2740eea3835488e1e57d93708dcad102da0b60",
-    "title": "조국혁신당마저 한준호 사퇴 촉구 “어디까지가 진짜 한준호냐” - 중앙일보",
+    "postId": "ed5368cb29d5bf558914a10d9ba7609fc7ddf58f58a2f6dc02d61a051a6c6c78",
+    "title": "범여권, '曺 탄핵안' 가결 환영…김민석 \"무거운 결단\" - 뉴스1",
     "bot": "jongsuk_pol_bot",
-    "runId": "48524055051",
-    "sentAt": "2026-12-10T10:21:18.219Z"
+    "runId": "48525798596",
+    "sentAt": "2026-12-10T10:31:19.959Z"
   }
 }
