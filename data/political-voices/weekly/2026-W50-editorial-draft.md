@@ -7866,3 +7866,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 한민수 "김민석 사과와 최민희 징계…당 갈등 해소와 연계" - 뉴스1
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한민수 "김민석 사과와 최민희 징계…당 갈등 해소와 연계"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPSXc2Z0haOW52WmNNMHJmTFFxd3g2akJ4Nkl0bDFzeTFMS1JuU2ZXYmlsWllhZE11OG1kaDZnYkM3N3VaNGZsQU82ZGVBcjdMbkZ4MDE0bE8wQQ?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** [김종석의 왜]정청래, 김민석 해명에 “소도 웃을 일”…왜? - 채널A
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 김민석 해명에 “소도 웃을 일”…왜?
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kdkZiM1NTMXJCcDNZMXNTMXBHOFpwWEkySmdnUkhfSjFMODFEc0dGTjRJVktrLXZpQ3B0SzBEdW5KOGFCczBvd01tbk9nbjJvOFV2Zzl0eW5zX2JPX3JRRTZHWdIBY0FVX3lxTE1kdkZiM1NTMXJCcDNZMXNTMXBHOFpwWEkySmdnUkhfSjFMODFEc0dGTjRJVktrLXZpQ3B0SzBEdW5KOGFCczBvd01tbk9nbjJvOFV2Zzl0eW5zX2JPX3JRRTZHWQ?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** [김종석의 왜]정청래, 김민석 해명에 “소도 웃을 일”…왜? - 채널A
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 김민석 해명에 “소도 웃을 일”…왜?
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kdkZiM1NTMXJCcDNZMXNTMXBHOFpwWEkySmdnUkhfSjFMODFEc0dGTjRJVktrLXZpQ3B0SzBEdW5KOGFCczBvd01tbk9nbjJvOFV2Zzl0eW5zX2JPX3JRRTZHWdIBY0FVX3lxTE1kdkZiM1NTMXJCcDNZMXNTMXBHOFpwWEkySmdnUkhfSjFMODFEc0dGTjRJVktrLXZpQ3B0SzBEdW5KOGFCczBvd01tbk9nbjJvOFV2Zzl0eW5zX2JPX3JRRTZHWQ?oc=5)
+
+---
+
