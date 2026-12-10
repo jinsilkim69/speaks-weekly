@@ -9231,3 +9231,29 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 김민석·정청래 갈등에 웃는 조국혁신당?…친청계 손잡고 '새판' 짜나 - 데일리안
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석·정청래 갈등에 웃는 조국혁신당?…친청계 손잡고 '새판' 짜나
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMirgJBVV95cUxNVDExLUtRTGlPM3BOaUxHaHRjQlpHTkdNM2J1N0RzWld3djgtWDlNYnZUWlMwMGRZem9sdG50NVlVVkVBZGxlazlxODFyaGlLOG1hWE1KckFiVTZPWGpreE5feTB0cjN2N0RWYVJxSG1rU2piTGJBYVdRcWNHc0pxUnk2WFBxTWVpOXNsNEViZ0tDUnppanNEMUpwdDBWRWp2Z3BfZS1XVU5JREs3VFlCNWFZMVJPTEk4b0pPcE5iMHZoRkx6LVhybDlnWl93MHRIUDhrN1M5andvRzNjVGR6b1NXWjBheG1QLWUxd1pQV2l3TUtuTGs0azBGd3ZVdWJTU204dVMxQ2FGeDZZSTBKcGY0NTgwNGRZQVpUc3IyOUJhR1RmT2NnYy1PRUdEZw?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 김민석·정청래 갈등에 웃는 조국혁신당?…친청계 손잡고 '새판' 짜나 - 데일리안
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석·정청래 갈등에 웃는 조국혁신당?…친청계 손잡고 '새판' 짜나
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMirgJBVV95cUxNVDExLUtRTGlPM3BOaUxHaHRjQlpHTkdNM2J1N0RzWld3djgtWDlNYnZUWlMwMGRZem9sdG50NVlVVkVBZGxlazlxODFyaGlLOG1hWE1KckFiVTZPWGpreE5feTB0cjN2N0RWYVJxSG1rU2piTGJBYVdRcWNHc0pxUnk2WFBxTWVpOXNsNEViZ0tDUnppanNEMUpwdDBWRWp2Z3BfZS1XVU5JREs3VFlCNWFZMVJPTEk4b0pPcE5iMHZoRkx6LVhybDlnWl93MHRIUDhrN1M5andvRzNjVGR6b1NXWjBheG1QLWUxd1pQV2l3TUtuTGs0azBGd3ZVdWJTU204dVMxQ2FGeDZZSTBKcGY0NTgwNGRZQVpUc3IyOUJhR1RmT2NnYy1PRUdEZw?oc=5)
+
+---
+
