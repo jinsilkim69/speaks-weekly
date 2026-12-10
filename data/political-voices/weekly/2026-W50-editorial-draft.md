@@ -8386,3 +8386,42 @@
 
 ---
 
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** PX서 싸게 사 온라인 되팔이…송영길 의원, ‘부정유통 방지법’ 발의 - 인천일보
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] PX서 싸게 사 온라인 되팔이…송영길 의원, ‘부정유통 방지법’ 발의
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMicEFVX3lxTE44NDJsa0wwcWVCTEVOM1N2QTl3T0hlOEVHMFNUcTVscjl2ZDc0bFRCU004ZmhjRnVjbUtVWWRFdXU3YWhXTldOYkZleE9lR0RMaXkwMXBualBHQW1mRk5WbkVIcG54N0RTcjlTaWhlc3o?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 文 탈당 요구에 민주 친문 이어 조국혁신당도 반발 "평산마을 집회 즉각 중단하라" - 매일신문
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 文 탈당 요구에 민주 친문 이어 조국혁신당도 반발 "평산마을 집회 즉각 중단하라"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xcGFXOGFENU54YUFxdU5hWk1ZSVNYUXJpMWNkVmk5MjJMODNzLVYtUk5kVV9KWTBZTjJIeVViUE1jc3QtbDljbWF6X1ktT0YtSUpYY0hQVEp6WnR5TVBOMkhn?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당도 한준호 사퇴 요구‥"어디까지 가짜냐" - MBC 뉴스
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당도 한준호 사퇴 요구‥"어디까지 가짜냐"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTE5DWUZBMU9TeGlDcFRkdFpRYTRRTjBZZ1hnZ1ZYbTlMX2VjN3BiRnF1ejZ6U3FGWll1QkIzR19PcGREY01WbzY5bktlcWJFeTB3dTRyS1FoVUFoRDhOSm1OanRFTk5zMnhhNE41cWlGX1lZQ3djazJmddIBeEFVX3lxTE1EVHFwUDhfaEhGVVo1X3ltUy1HNHRzYml4MWRNaVBLekFaU0hObTN3aXozajVsSzVDdUF2Q0RhSFAtTjc4Z05TQ0tJYWs0TFZvRjBsVlBlenl3N1VEYlQ1cURsUFpWYW9IWWNaWG9SdzVfZGJBWHpHaw?oc=5)
+
+---
+
