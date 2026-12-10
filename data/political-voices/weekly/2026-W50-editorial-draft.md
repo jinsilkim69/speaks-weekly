@@ -9257,3 +9257,16 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 "올해, 균형발전의 획기적 분기점…지방정부 자율성 강화" - 프레스뉴스
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 "올해, 균형발전의 획기적 분기점…지방정부 자율성 강화"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTFBYWEpQQWpPRGdBYzVJRU1Mbl91VGw4N2UxT0QxWUlOeUxJUWMzTEpOYU9aUFUtWk1lMGU4QkxhQTI0SndsV08zMXdHR0JPUXpmelJyMnA2STlBNUNNczVWcl82MjRCbG01ajdNc9IBUkFVX3lxTE5fWFJfNUVGSjlLeERNMjFVZVJuS3B6aUF3VWsyTERqNjloVW9fWHZWSmxlZTBHRTREbjhnYWxSRU01WW5QdWpYa0pPNFlNLWl6b2c?oc=5)
+
+---
+
