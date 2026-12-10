@@ -9322,3 +9322,16 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump showers AOC with rare praise after she announces Senate run: ‘I give her a lot of credit’ - New York Post
+
+- **수집일**: 2026-12-11 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump showers AOC with rare praise after she announces Senate run: ‘I give her a lot of credit’
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMigAJBVV95cUxOZF9fUFdEZ2ZuZGlWZ2RodjFjVC1wdU9aalNVZzB6R09pMzNmUFZuYlZkVU1paFpZcWFhXzUyelZxcmIzU052c3JoT0U5RVAycExXVTUzMmR6NnY3N3VXUnFnejlHVGVQRE1zby1tTzduVTI0MnpxaVQ0MlhJWGpjM2JwZXJUMUJteFZFQXBpbi1WVnkzZW1haDR0UHo4cmY0ekZ4N3JRckZfODk0TnU2SDcwS3Jkd1BWZUhUb29LRTdZR19BYVZsLXdjcUlETGxzZVJYREd5SGQwR2pKYmdJSURCaEFWNjcwcTJQSTBWNHVTRXhiQjk3S2lZUWg1ZU9z?oc=5)
+
+---
+
