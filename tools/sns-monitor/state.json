@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-10T10:41:15.874Z",
+  "lastCheckedAt": "2026-12-10T10:51:15.813Z",
   "seenPostIds": {
-    "bb3435fb64b806ce25902621856ef939e879c9c77b7b2352ff77263de34c4999": {
-      "seenAt": "2026-12-07T17:11:17.894Z",
-      "title": "김민석, 정청래 기자회견에 \"강하게 안 느껴져…잘해보자는 걸로 생각\" - 이데일리",
-      "targetName": "정청래"
-    },
-    "353b79955cc648e5c09cb499694e9456f0a1618327dda6a5c71b7b43556e7cd0": {
-      "seenAt": "2026-12-07T17:41:18.294Z",
-      "title": "李, 김민석·정청래 6시간 중재…“작은 차이 넘어 소명의식” 당부 - 중앙일보",
-      "targetName": "정청래"
-    },
-    "e04d376d6ef1a49f4f55388296fe067fb5c7c4cea719953e1529003431fa44fe": {
-      "seenAt": "2026-12-07T17:51:17.048Z",
-      "title": "GALLERY: Trump shares new renderings for Lincoln Memorial promenade as latest D.C. project - myfox28columbus.com",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "85c7682ce8a6e53ea1a4ed4026bcd7772600d26caa9b38694407309bb6ba18fc": {
       "seenAt": "2026-12-07T18:11:19.972Z",
       "title": "김민석 “정청래와 협력할 마음 나눠…’반명·신천지’ 관련 오해 사과“ - 연합뉴스TV",
@@ -2515,31 +2500,24 @@
       "seenAt": "2026-12-10T10:41:18.340Z",
       "title": "조국혁신당·진보당·사회민주당, 조희대 탄핵 가결 환영…사법개혁 후속 입법 촉구 - 자치의정브리핑",
       "targetName": "조국"
+    },
+    "dc45c5b00d5fc6b28d4cb4fead437a4a9fed227a2eacca894cbdbc1a67dce165": {
+      "seenAt": "2026-12-10T10:51:17.182Z",
+      "title": "기자회견하는 조국혁신당 신장식 대표 - www.gukjenews.com",
+      "targetName": "신장식"
+    },
+    "fa7c2b4729bd723452fa82b8925049fd89d1edc952cea8658be550fa8642cd84": {
+      "seenAt": "2026-12-10T10:51:17.911Z",
+      "title": "김민석, 曺탄핵안 가결에 “국회 역사적 사명감으로 결단” - 전국매일신문",
+      "targetName": "김민석"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "dc45c5b00d5fc6b28d4cb4fead437a4a9fed227a2eacca894cbdbc1a67dce165",
-        "targetId": "shin_jangsik",
-        "targetName": "신장식",
-        "targetTitle": "조국혁신당 원내대변인",
-        "title": "기자회견하는 조국혁신당 신장식 대표 - www.gukjenews.com",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFBPTFNaRDZvYnJfUVlseXhuT1BSbDZrdjVva1Q5bjQ4V2VxbEY0WHh5UGo3dnNnbFUybHBXQ242TmtMV21aRExKQ19paGpsRTZRNDVCNzE5VW5nUUhCbDY5UXFvRzR6NG1RdkVPaHlB?oc=5\" target=\"_blank\">기자회견하는 조국혁신당 신장식 대표</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.gukjenews.com</font>",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPTFNaRDZvYnJfUVlseXhuT1BSbDZrdjVva1Q5bjQ4V2VxbEY0WHh5UGo3dnNnbFUybHBXQ242TmtMV21aRExKQ19paGpsRTZRNDVCNzE5VW5nUUhCbDY5UXFvRzR6NG1RdkVPaHlB?oc=5",
-        "pubDate": "Thu, 10 Dec 2026 10:36:10 GMT",
-        "source": "www.gukjenews.com",
-        "ageHours": 0.1
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "037a88e674d73e694b04953a549dd27a8af5723af03a263a251d24949b8c63dd",
-    "title": "조국혁신당·진보당·사회민주당, 조희대 탄핵 가결 환영…사법개혁 후속 입법 촉구 - 자치의정브리핑",
+    "postId": "fa7c2b4729bd723452fa82b8925049fd89d1edc952cea8658be550fa8642cd84",
+    "title": "김민석, 曺탄핵안 가결에 “국회 역사적 사명감으로 결단” - 전국매일신문",
     "bot": "jongsuk_pol_bot",
-    "runId": "48527539068",
-    "sentAt": "2026-12-10T10:41:17.979Z"
+    "runId": "48529283709",
+    "sentAt": "2026-12-10T10:51:17.538Z"
   }
 }

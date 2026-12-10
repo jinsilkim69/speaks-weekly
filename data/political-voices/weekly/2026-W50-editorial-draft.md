@@ -9010,3 +9010,29 @@
 
 ---
 
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** 기자회견하는 조국혁신당 신장식 대표 - www.gukjenews.com
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 기자회견하는 조국혁신당 신장식 대표
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTFBPTFNaRDZvYnJfUVlseXhuT1BSbDZrdjVva1Q5bjQ4V2VxbEY0WHh5UGo3dnNnbFUybHBXQ242TmtMV21aRExKQ19paGpsRTZRNDVCNzE5VW5nUUhCbDY5UXFvRzR6NG1RdkVPaHlB?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석, 曺탄핵안 가결에 “국회 역사적 사명감으로 결단” - 전국매일신문
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석, 曺탄핵안 가결에 “국회 역사적 사명감으로 결단”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmWFpjRWJxeS1WOV9Rd0dZMk9hdDFvVXl3UTJUOW5jWVBTNDNuekdVN2NRU09GYkppOUxCNEFEMnJXbkZGSHJ5TTkxcnR3QlBtTGlEaTF4OHdaSDdSRlY2RURja2RlTEhrejlTc3dR?oc=5)
+
+---
+
