@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-10T06:11:14.732Z",
+  "lastCheckedAt": "2026-12-10T06:21:15.509Z",
   "seenPostIds": {
-    "d8ff3984dc47f3f3cf97cf1283389317a019ce9c5c70d18a3ec5e6e04d2478c3": {
-      "seenAt": "2026-12-07T08:01:16.344Z",
-      "title": "조국혁신당, ‘한준호 의혹 유포 배후설’ 일축… “허위사실 유포” - 채널A",
-      "targetName": "조국"
-    },
-    "f823a7c4be0669a9b477b644eb1830e9d046aa7d17f2034f41780332202d3d87": {
-      "seenAt": "2026-12-07T08:11:16.556Z",
-      "title": "이 대통령, 靑 관저 첫 출근…김민석·정청래 만찬 - 연합뉴스TV",
-      "targetName": "정청래"
-    },
-    "11e463d18aa6008255dac65d7ed54b5fc127563d88fcde7e6bc2ac1a8c7abd6f": {
-      "seenAt": "2026-12-07T08:21:20.166Z",
-      "title": "이재명 대통령, 청와대 관저 입주 후 첫 출근…‘직주일치’ 체제 가동 - 전민일보",
-      "targetName": "이재명"
-    },
     "1c602632f09d195d39ef4ae5a9ca79736fd788fe3026e55dbc26c784d59b49c7": {
       "seenAt": "2026-12-07T08:21:20.798Z",
       "title": "“책임·쇄신 필요” “시기 부적절”… 정청래 ‘깃발’에 계파 갈등 재점화 - 부산일보",
@@ -2515,20 +2500,35 @@
       "seenAt": "2026-12-10T06:11:17.171Z",
       "title": "김민석 \"세대교체가 사명…86세대 오래 있었다\" - 국회뉴스",
       "targetName": "김민석"
+    },
+    "2adea90c66a32e5b4c94cd6977943ded9ca9826ef6752b513b35e52ad5108787": {
+      "seenAt": "2026-12-10T06:21:16.565Z",
+      "title": "PX서 싸게 사 온라인 되팔이…송영길 의원, ‘부정유통 방지법’ 발의 - 인천일보",
+      "targetName": "송영길"
+    },
+    "4ce104ba583993dee6859188d548c53647348af87119ef122559b1e8b0d90deb": {
+      "seenAt": "2026-12-10T06:21:17.184Z",
+      "title": "이재명 대통령, '지방시대 엑스포' 개막식 참석…균형성장 강조 - 연합뉴스",
+      "targetName": "이재명"
+    },
+    "73e2f95894c1137b1860d7efa36a9c272c2cdda5c2d87719bdbcc9945d7080f1": {
+      "seenAt": "2026-12-10T06:21:17.814Z",
+      "title": "김민석 \"86세대 오래 있었다…세대교체가 제 사명\" - 한국경제",
+      "targetName": "김민석"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "2adea90c66a32e5b4c94cd6977943ded9ca9826ef6752b513b35e52ad5108787",
-        "targetId": "song_younggil",
-        "targetName": "송영길",
-        "targetTitle": "소나무당 대표",
-        "title": "PX서 싸게 사 온라인 되팔이…송영길 의원, ‘부정유통 방지법’ 발의 - 인천일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE11TnR6azNYRlJyaE1kX2FZeFZ0cmdBQzRHQzJkM2U3bjlLcVJKSUFaeWNsUnNpU2Q0WFI2dk93dGczLU1ab3JyV09uMTVtRE5aTm8xSHVCRWJLdENfVHM3Ym5TNmx3cy1tWGc?oc=5\" target=\"_blank\">PX서 싸게 사 온라인 되팔이…송영길 의원, ‘부정유통 방지법’ 발의</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">인천일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11TnR6azNYRlJyaE1kX2FZeFZ0cmdBQzRHQzJkM2U3bjlLcVJKSUFaeWNsUnNpU2Q0WFI2dk93dGczLU1ab3JyV09uMTVtRE5aTm8xSHVCRWJLdENfVHM3Ym5TNmx3cy1tWGc?oc=5",
-        "pubDate": "Thu, 10 Dec 2026 05:58:00 GMT",
-        "source": "인천일보",
+        "id": "6131721604a3c6f2727db1de8573a289c05b9ca125e9772d896f58f0d16d9595",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국혁신당서도 한준호 사퇴 요구 … 정춘생 \"상식을 넘어서는 수준\" - 뉴데일리",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE5NZ2xfN0VUcWNLN1FOU25YaVAzRlBUb3VEdVFWLW9mbURXam8zMXNGaVFBejZpRFc4ZjNXTm1VTlRPN3ZVei1sM2lyTHRfUTFkSDRCcVhqWkZXamkzd21GUXFMbDRVMnByMjh1Qjh6WWk4SUN3Q1FPeGVsUdIBgAFBVV95cUxORjBJcWFXLTVYUWtvZXhkWWE3bmZ4dGpQOXJqMzBadnVaUm8zUFFHc1JMVWtVQ0k5U2tITmtFYXVnN2Z4eHZMblgzaTlFR3I3RDdCYWtmOWZEZ1F3MU9XUzJUcGdFTlE2V2ZJWTEzbnh3dUdHVE42dEdiUzJIVUUwVQ?oc=5\" target=\"_blank\">조국혁신당서도 한준호 사퇴 요구 … 정춘생 \"상식을 넘어서는 수준\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴데일리</font>",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5NZ2xfN0VUcWNLN1FOU25YaVAzRlBUb3VEdVFWLW9mbURXam8zMXNGaVFBejZpRFc4ZjNXTm1VTlRPN3ZVei1sM2lyTHRfUTFkSDRCcVhqWkZXamkzd21GUXFMbDRVMnByMjh1Qjh6WWk4SUN3Q1FPeGVsUdIBgAFBVV95cUxORjBJcWFXLTVYUWtvZXhkWWE3bmZ4dGpQOXJqMzBadnVaUm8zUFFHc1JMVWtVQ0k5U2tITmtFYXVnN2Z4eHZMblgzaTlFR3I3RDdCYWtmOWZEZ1F3MU9XUzJUcGdFTlE2V2ZJWTEzbnh3dUdHVE42dEdiUzJIVUUwVQ?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 06:08:26 GMT",
+        "source": "뉴데일리",
         "ageHours": 0.2
       },
       "delivered": [],
@@ -2536,10 +2536,10 @@
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "1e8b1fac9b991ae13c70935e84e7073daaa3577fac2b823167f7fb48e3ddd284",
-    "title": "김민석 \"세대교체가 사명…86세대 오래 있었다\" - 국회뉴스",
+    "postId": "73e2f95894c1137b1860d7efa36a9c272c2cdda5c2d87719bdbcc9945d7080f1",
+    "title": "김민석 \"86세대 오래 있었다…세대교체가 제 사명\" - 한국경제",
     "bot": "jongsuk_pol_bot",
-    "runId": "48485289460",
-    "sentAt": "2026-12-10T06:11:16.849Z"
+    "runId": "48486622079",
+    "sentAt": "2026-12-10T06:21:17.495Z"
   }
 }

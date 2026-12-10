@@ -8243,3 +8243,42 @@
 
 ---
 
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** PX서 싸게 사 온라인 되팔이…송영길 의원, ‘부정유통 방지법’ 발의 - 인천일보
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] PX서 싸게 사 온라인 되팔이…송영길 의원, ‘부정유통 방지법’ 발의
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE11TnR6azNYRlJyaE1kX2FZeFZ0cmdBQzRHQzJkM2U3bjlLcVJKSUFaeWNsUnNpU2Q0WFI2dk93dGczLU1ab3JyV09uMTVtRE5aTm8xSHVCRWJLdENfVHM3Ym5TNmx3cy1tWGc?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령, '지방시대 엑스포' 개막식 참석…균형성장 강조 - 연합뉴스
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령, '지방시대 엑스포' 개막식 참석…균형성장 강조
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTE1peHh3d01yTVU1eWlJVGVoNi1fNmFXZ2dvY0dhM1Vkam1nalExYXlrUGRrMFgySWxSYXktaEhmNWxfLTZzTk1VWE9aal9ZSVJtYUpmb05VN1VmaDZPVWNQa24wNkVWRm5fODVJWHZOSmZYWnZ6ejkyOA?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 "86세대 오래 있었다…세대교체가 제 사명" - 한국경제
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "86세대 오래 있었다…세대교체가 제 사명"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YakhzWU5uYVZ4UndnYjc2b2Ffb3V4Q1VkMGZXMDlhbXVoYjV6VUJVWU43NDBSLTVKOHFzVjZGZENlZWlkM3pZUjZabFlmc0doRlJFcWR1ZmdLUQ?oc=5)
+
+---
+
