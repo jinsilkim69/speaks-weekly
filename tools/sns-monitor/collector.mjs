@@ -43,18 +43,21 @@ export async function collectTargetPosts(target) {
 
   try {
     let res;
-    for (let attempt = 0; attempt < 2; attempt++) {
+    // 429(요청 과다)와 5xx는 간격을 늘려 가며 다시 시도한다.
+    const retryDelays = [2000, 8000];
+    for (let attempt = 0; attempt <= retryDelays.length; attempt++) {
+      const last = attempt === retryDelays.length;
       try {
         res = await fetch(url, {
           signal: AbortSignal.timeout(12000),
           headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36' }
         });
-        if (res.status < 500 || res.ok || attempt === 1) break;
+        if (res.ok || (res.status < 500 && res.status !== 429) || last) break;
         await res.body?.cancel();
       } catch (error) {
-        if (attempt === 1) throw error;
+        if (last) throw error;
       }
-      await delay(1000);
+      await delay(retryDelays[attempt]);
     }
 
     if (!res.ok) {
@@ -133,8 +136,13 @@ export async function collectAllNewPosts(config, state, onTargetError) {
 
   console.log(`📡 [수집 시작] ${config.targets.length}명 정치인 SNS 실시간 발언 스캔 중 (최근 24시간 최신 발언)...`);
 
+  // 검색 서버가 연속 요청을 차단(429)하지 않도록 대상 사이에 간격을 둔다.
+  const pauseMs = config.requestDelayMs ?? 1500;
+  let first = true;
   for (const target of config.targets) {
     if (!target.active) continue;
+    if (!first && pauseMs > 0) await delay(pauseMs);
+    first = false;
     let posts;
     try {
       posts = await collectTargetPosts(target);

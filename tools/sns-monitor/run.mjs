@@ -26,14 +26,30 @@ const save = () => {
 };
 const recipientKey = s => createHash('sha256').update(String(s.chatId)).digest('hex');
 
+// 외부에서 더 자주 호출해도 실제 수집은 이 간격에 한 번만 한다.
+const minIntervalMinutes = Number(process.env.RADAR_MIN_INTERVAL_MINUTES ?? 50);
+const forced = process.env.RADAR_FORCE === 'true';
+
 async function main() {
+  const sinceLast = (Date.now() - Date.parse(state.lastCheckedAt || 0)) / 60000;
+  if (!forced && sinceLast >= 0 && sinceLast < minIntervalMinutes) {
+    console.log(`마지막 수집 후 ${Math.floor(sinceLast)}분 경과: ${minIntervalMinutes}분 간격 미만이라 이번 실행은 건너뜁니다.`);
+    return;
+  }
   let posts = [];
   let failed = false;
+  let collectErrors = 0;
+  const activeTargets = config.targets.filter(t => t.active).length;
   try { posts = await collectAllNewPosts(config, state, error => {
-    failed = true;
-    console.error("::error::" + error.message);
+    collectErrors++;
+    // 일부 대상의 일시적 수집 실패는 다음 실행에서 다시 수집하므로 경고로만 남긴다.
+    console.error("::warning::" + error.message);
   }); }
   catch (err) { failed = true; console.error(err.message); }
+  if (activeTargets && collectErrors === activeTargets) {
+    failed = true;
+    console.error('::error::모든 대상의 수집에 실패했습니다.');
+  }
   const queued = new Set(state.pending.map(item => item.post.id));
   for (const post of posts) {
     if (!queued.has(post.id)) {

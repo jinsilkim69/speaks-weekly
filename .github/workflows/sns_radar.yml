@@ -9,9 +9,14 @@ on:
     branches: [main]
     paths: ['tools/sns-monitor/verify-admin.mjs']
   schedule:
-    # 10분마다 클라우드에서 자동 실행 (내 컴퓨터가 꺼져 있어도 작동)
-    - cron: '3-59/10 * * * *'
+    # 1시간마다 클라우드에서 자동 실행 (내 컴퓨터가 꺼져 있어도 작동)
+    - cron: '17 * * * *'
   workflow_dispatch: # 수동 즉시 실행 지원
+    inputs:
+      force:
+        description: '수집 간격(50분)을 무시하고 지금 바로 수집'
+        type: boolean
+        default: false
 
 jobs:
   monitor:
@@ -34,11 +39,14 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: node tools/sns-monitor/verify-admin.mjs
 
-      - name: 10대 정치인 SNS 실시간 발언 수집 & 텔레그램 발송 & 주간지 아카이빙
+      - name: 10대 정치인 SNS 발언 수집 & 텔레그램 발송 & 주간지 아카이빙
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          # 10분마다 들어오는 외부 호출도 50분 안에는 수집하지 않고 바로 끝낸다.
+          RADAR_MIN_INTERVAL_MINUTES: '50'
+          RADAR_FORCE: ${{ inputs.force == true }}
         run: |
           node tools/sns-monitor/run.mjs
 
