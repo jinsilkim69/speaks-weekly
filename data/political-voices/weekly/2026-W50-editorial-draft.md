@@ -8074,3 +8074,29 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 "내란 청산 문제 아직 지속" - 경인종합일보
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "내란 청산 문제 아직 지속"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE9lYjFMd3BBOTB1enJkdVdwZzJlb1JkMThxcmNIWmw5UWw2SDBRTU5EQ0h3akNXLTJybjQ4enFRVmx5aWJmUzdabk8xT0EzdnVTa29wcC0yQU52VFRwVENfY1BKTDJ2QmtCN2k0TVMtSQ?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석, 총선 앞두고 인적 쇄신 강조…"세대교체가 가장 큰 숙제" - 데일리안
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석, 총선 앞두고 인적 쇄신 강조…"세대교체가 가장 큰 숙제"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMimAJBVV95cUxQdDRSSHZsNmNmOHE5WWZtMFVjUmpKckRGRklGLVpVUktibTJpdkF2RWw4VE5ZWXdyUFljMi1uMTZGS1RYVjlCLXQzdU1yZUlqeXFmVEJoTUhFTVB3emo2aE9JQTVlcW1aZEltSjRPQ0pzVE96UEFlUnFLcTRGaktBSk9NcE5ncUdZbWZzLXZ1TXpvQzZMNjZhS1V5bXFSOEVtOFZTYUVIeXcwTTNLS3Z1WGtIWHM0SEdxaGRRRVlfbjUtVFNwYjlqMmsxZG4xdTlDRTBkbnhvMjhsNkFxVy1FbGpIZjluVFFLQ2Vsa1dqQklrc1d1SXFTaktXWVE2TmVuTkd2c3dPM1FIV2VNSlBMWjlPakZHQWpf?oc=5)
+
+---
+
