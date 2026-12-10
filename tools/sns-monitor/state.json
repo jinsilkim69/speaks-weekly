@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-10T07:01:17.779Z",
+  "lastCheckedAt": "2026-12-10T07:11:17.571Z",
   "seenPostIds": {
-    "1a7c709c97192b5f2dcb6477191011c2b64a275db7c0ca884cb1458a91d535f9": {
-      "seenAt": "2026-12-07T09:21:25.172Z",
-      "title": "송영길 의원, 전북 특별강연서 ‘전북 대전환 5대 비전’ 제시 - 전북도민일보",
-      "targetName": "송영길"
-    },
-    "cf0b51f8f80091b78ed3a1104e031be18d22f0e438aa4179131c4993bdd610b7": {
-      "seenAt": "2026-12-07T10:11:17.739Z",
-      "title": "박정현 \"정청래, 근거 없는 내부 흔들기 중단해야… 깊은 우려와 유감\" - 대전일보",
-      "targetName": "정청래"
-    },
-    "d6fd0ee54bbfcce169c417cf9eb03fb0d926cb88773a80d45c8c007dc193b91e": {
-      "seenAt": "2026-12-07T10:21:14.894Z",
-      "title": "이 대통령, 靑 관저 첫 출근…김민석·정청래 만찬 - 연합뉴스",
-      "targetName": "김민석"
-    },
     "d6551ab55a7a1e0cb38c6918ec390802fe6aacc20b9a01524d8e72f80b6066a0": {
       "seenAt": "2026-12-07T10:21:15.727Z",
       "title": "송영길 의원, 신안·울릉·옹진과 섬 발전 정책세미나 개최 - 서울일보",
@@ -2515,14 +2500,62 @@
       "seenAt": "2026-12-10T07:01:20.336Z",
       "title": "조국혁신당도 한준호 사퇴 요구‥\"어디까지 가짜냐\" - MBC 뉴스",
       "targetName": "조국"
+    },
+    "77668aca43fbed8597ffd3630675878c8493a7c053ea5d3735d9f4b2f574e57b": {
+      "seenAt": "2026-12-10T07:11:19.064Z",
+      "title": "오늘 저녁 7시 2회, 이재명 대통령은 무슨 이야기를 꺼낼까 - 주간경향",
+      "targetName": "이재명"
+    },
+    "07cb33be6f7e1cbcab915168ef4d6c6a53f136d9af67552ba8bb9602294682b5": {
+      "seenAt": "2026-12-10T07:11:19.830Z",
+      "title": "한동훈 '제명 효력정지' 가처분 신청…\"10개월 지난 당원게시판 사건, 가처분 긴급성 의문'[박영환의 시사1번지] - KBC광주방송",
+      "targetName": "한동훈"
+    },
+    "1a016e18a907d20d4b568b69a82e850673f43eb43b7342fac415c88638d6c8cd": {
+      "seenAt": "2026-12-10T07:11:20.573Z",
+      "title": "김민석 \"세대교체가 사명…국회에 새 얼굴 더 많이 참여해야\" - 연합뉴스TV",
+      "targetName": "김민석"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "6b2e98cf6bd95f7b9871ddbc677ea9337bc93eae926af35e72ddd9a97b7a101f",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "국회 차량 폭발 사건, “김민석 당대표가 국민의힘 당원 3천 명의 서명을 높이 평가했다” [국회 풍경] - 경향신문",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vYUt4MXZwTWtXTzZ5QzM3dGpfWllKaWE4THlWN2oySmIwdVZEVG9hUE85YVFlMl9FanBLZEZLSTNaeFNScUUtdVZERE1MQkk0N0NXb0tVNHUxZw?oc=5\" target=\"_blank\">국회 차량 폭발 사건, “김민석 당대표가 국민의힘 당원 3천 명의 서명을 높이 평가했다” [국회 풍경]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">경향신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vYUt4MXZwTWtXTzZ5QzM3dGpfWllKaWE4THlWN2oySmIwdVZEVG9hUE85YVFlMl9FanBLZEZLSTNaeFNScUUtdVZERE1MQkk0N0NXb0tVNHUxZw?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 05:40:00 GMT",
+        "source": "경향신문",
+        "ageHours": 1.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "eede0d65c4d6a1c76b4f6e130c5a502731a74b820869f7e8f3fdacdf64fcbcc4",
+        "targetId": "song_younggil",
+        "targetName": "송영길",
+        "targetTitle": "소나무당 대표",
+        "title": "송영길 “PX 물품 되팔이 안돼...부정유통방지법 대표 발의” - 헤럴드경제 미주판",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CbGRyVUpqVEU1OEFBck9MMzVoaHFNQmtGeWVnejZwNERKaFppcGFLb2VNZDZrOWFSV3JIUmNFTFd2UjQ5d1VYWFE0c1U3aW9kQlNGN1lmak9JWU5VMERKZA?oc=5\" target=\"_blank\">송영길 “PX 물품 되팔이 안돼...부정유통방지법 대표 발의”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">헤럴드경제 미주판</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CbGRyVUpqVEU1OEFBck9MMzVoaHFNQmtGeWVnejZwNERKaFppcGFLb2VNZDZrOWFSV3JIUmNFTFd2UjQ5d1VYWFE0c1U3aW9kQlNGN1lmak9JWU5VMERKZA?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 13:57:00 GMT",
+        "source": "헤럴드경제 미주판",
+        "ageHours": 17.2
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "455cf249ae2349b9b511801f5f335bbb98c08e4b7156e16b312a030eba472298",
-    "title": "조국혁신당도 한준호 사퇴 요구‥\"어디까지 가짜냐\" - MBC 뉴스",
+    "postId": "1a016e18a907d20d4b568b69a82e850673f43eb43b7342fac415c88638d6c8cd",
+    "title": "김민석 \"세대교체가 사명…국회에 새 얼굴 더 많이 참여해야\" - 연합뉴스TV",
     "bot": "jongsuk_pol_bot",
-    "runId": "48492053600",
-    "sentAt": "2026-12-10T07:01:20.036Z"
+    "runId": "48493457957",
+    "sentAt": "2026-12-10T07:11:20.216Z"
   }
 }

@@ -8425,3 +8425,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 오늘 저녁 7시 2회, 이재명 대통령은 무슨 이야기를 꺼낼까 - 주간경향
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 오늘 저녁 7시 2회, 이재명 대통령은 무슨 이야기를 꺼낼까
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHTHBjU19IVUh1M2VpVlNZeHlCZVM2UWtyZWU5YlQ1S2R0MjJEOVhPVHdlTnRGRWpYVzV2U2xFQUxyQVFMTkdjdzNkQTB4Vmk5RDJPRkJvcS1INjV6a2c?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 '제명 효력정지' 가처분 신청…"10개월 지난 당원게시판 사건, 가처분 긴급성 의문'[박영환의 시사1번지] - KBC광주방송
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 '제명 효력정지' 가처분 신청…"10개월 지난 당원게시판 사건, 가처분 긴급성 의문'
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MN1FSOGk3Y0pxOEUyc1hpNWs1R2xLa3JpVm50YWhEaVBRNUNTdzJYdnFTaGFEd0p5VmFoT1FzUWZ3ck9vWV84VzdHU203ajcyVmw0MUwxY3J4SDZKbDdDTA?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 "세대교체가 사명…국회에 새 얼굴 더 많이 참여해야" - 연합뉴스TV
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "세대교체가 사명…국회에 새 얼굴 더 많이 참여해야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xMV9DR1pqSG9MZFMzdVBRR1BJNENBZU5iOUo0VXBBN2hQdDIyczZyVXk2dV9sRXhQSnFKb2dwMm40ZTZJUGJrdmpoejZuQ0FRTFNzNFNqNzd5WHNlMTdYd01fMHUxRkE?oc=5)
+
+---
+
