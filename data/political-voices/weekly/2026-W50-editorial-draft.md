@@ -9504,3 +9504,16 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump says he wants to change ICE's name to 'NICE' - The National News Desk
+
+- **수집일**: 2026-12-11 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump says he wants to change ICE's name to 'NICE'
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMizAFBVV95cUxOZ19JdnhURFA0S09UeXFGUURvSGJjNElfSnktd2Y3Z2xTWUprOEdERVNmRlpmeTk0WVI3ekN1M0V4OWRLSUUzb1RPZjJPU1piRzd1QVN4cEVRLU11OFhCeHZjRlU5dzNlejFEcnM5Sml0NDFtWlVLVkNyaWVLbldGaTBIcS1jdTctbGFrcnR0WHBFUHdKSGVEeVJYdWdqMW1yWDlDTExZV1hFNE1ua1ZidFlUV2dxaTZ1ODJRaFR2X0hVZzBIcndQSUdtUW4?oc=5)
+
+---
+

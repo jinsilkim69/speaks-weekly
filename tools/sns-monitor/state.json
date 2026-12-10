@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-10T20:51:15.045Z",
+  "lastCheckedAt": "2026-12-10T21:01:22.400Z",
   "seenPostIds": {
     "f00781f4e532f5b2ca34b8c096615365ce18a8c13cebe89eeb49737b8c4ae2c0": {
       "seenAt": "2026-12-07T23:41:25.583Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-10T20:11:18.646Z",
       "title": "Trump criticizes Fed's interest rate policy, blames it for stock market decline - Anadolu Ajansı",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "6109618045ff6b680a89f40a9cf77bf5cabeb94cffa55251e4c3bdc9c1218260": {
+      "seenAt": "2026-12-10T21:01:23.745Z",
+      "title": "Trump says he wants to change ICE's name to 'NICE' - The National News Desk",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "0b07ddb5ff6ea857a0e282111be960a8dbbda79dd16b2a4a2acc557e78d1e45a",
-    "title": "Trump criticizes Fed's interest rate policy, blames it for stock market decline - Anadolu Ajansı",
+    "postId": "6109618045ff6b680a89f40a9cf77bf5cabeb94cffa55251e4c3bdc9c1218260",
+    "title": "Trump says he wants to change ICE's name to 'NICE' - The National News Desk",
     "bot": "jongsuk_pol_bot",
-    "runId": "48636909105",
-    "sentAt": "2026-12-10T20:11:18.336Z"
+    "runId": "48646505962",
+    "sentAt": "2026-12-10T21:01:23.129Z"
   }
 }
