@@ -9413,3 +9413,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈-김형연, 대법원장 탄핵 맞짱토론? - 국제뉴스
+
+- **수집일**: 2026-12-11 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈-김형연, 대법원장 탄핵 맞짱토론?
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE1PZ1RXRTFDdFNROVcyQ2tieFNDN3JxbkcxLVdUT2QtVnRmZFFiZmdOTDBIRUhRT2l3Qnl6VG1sUWY4LTFicklQbVRFdnJZRlI3YTRMT1NuMnRKRXk5eEV5LXk3Tno4cEQwY3BzdVNn?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump likes AOC's odds to win Senate race: 'I give her a lot of credit' - USA Today
+
+- **수집일**: 2026-12-11 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump likes AOC's odds to win Senate race: 'I give her a lot of credit'
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWkVwTkl6QTFnRXYzMjRDQ09qLVB2c2hCMDNPUUdpNDJxOXdTOWFWT05ITVJCVlJGMFZhQ00zZzR1R0szWDQ3WnM1eHNPN0FmY0hUM2VYUUlrWnZMR2pCRF90S1R0SVMtLTdBME85NW1UY2wyUklhRmF6ZEJJS2lhQWpEZFlKQ3RFVlNqdWRGLVJZZzdfSmJTWHBKS1VJc1liV2dkd1dYS3BlZTQ?oc=5)
+
+---
+
