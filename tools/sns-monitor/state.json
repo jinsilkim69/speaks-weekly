@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-10T07:51:16.751Z",
+  "lastCheckedAt": "2026-12-10T08:01:21.044Z",
   "seenPostIds": {
-    "0d4a45bf284224d9af6dffa113529babc7cfa5a201be89f250f8ca4327761118": {
-      "seenAt": "2026-12-07T11:41:19.509Z",
-      "title": "Trump shares plans for Lincoln Memorial promenade - WUSA9",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "33333a23a4d35d1bf53c4d5d2b711ce8abe1871ed1142715469807ecec92fc6c": {
-      "seenAt": "2026-12-07T11:51:15.831Z",
-      "title": "부산 북갑 한동훈 \"합쳐야 이긴다\"…장동혁 측 '배신 DNA'에 당내서도 반발 - 프레시안",
-      "targetName": "한동훈"
-    },
     "76d5297edfd6175b6bf00f3978b2ec6f18a0fbd57b323ba9a11b3eb920717be5": {
       "seenAt": "2026-12-07T11:59:51.889Z",
       "title": "한동훈 \"한준호 같은 사람이 사회에 많습니까…왜 사회의 잘못인가\" - 주간조선",
@@ -2510,14 +2500,46 @@
       "seenAt": "2026-12-10T07:51:19.008Z",
       "title": "김재연 \"정청래, 1년 딱 한 번 만나놓고 연대?\" - 평화나무",
       "targetName": "정청래"
+    },
+    "7ac8d8da010bd419f2b45d6b29d81b12f4a103ae918496a410e94346bad4a6fd": {
+      "seenAt": "2026-12-10T08:01:22.525Z",
+      "title": "김민석 \"내란옹호·민생외면 국힘 강력 규탄…차라리 자진 해산해야\" - 뉴스웍스",
+      "targetName": "김민석"
+    },
+    "5783fa93c44e61d3f9d5fbb9d64f4fe7d86a3d291af8a1384221399e7c3cdafb": {
+      "seenAt": "2026-12-10T08:01:23.148Z",
+      "title": "김민석 \"국민의힘, 민생법안 볼모 잡아‥차라리 자진 해산해야\" - MBC 뉴스",
+      "targetName": "김민석"
+    },
+    "06c2fca7f00077216007c6098d75fd277e89c881577047877ed3df35a03edd0c": {
+      "seenAt": "2026-12-10T08:01:23.755Z",
+      "title": "법사위 악연 송석준·정청래, 조희대 탄핵 놓고 외통위서 충돌 - 아주경제",
+      "targetName": "정청래"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "bf939869f2945783dd90c35439d7de7d1961afb919b997dff244872881004272",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국혁신당도 한준호 사퇴 촉구…\"상식 넘는 수준\" \"수사 대상\" - 조세일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE01Qkh5dTMxN1BxS19GdkJ6dmFWVWtpZEw4c0x6RGQ0b2lfYzFwdnpSdzNJeGx6cmNMUTZKN0dOdE1MclFFbVphSTFqZlgwak00YXptMFIwRUR5VkRJUHV3bTRSbGFNOEdDNkE?oc=5\" target=\"_blank\">조국혁신당도 한준호 사퇴 촉구…\"상식 넘는 수준\" \"수사 대상\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">조세일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01Qkh5dTMxN1BxS19GdkJ6dmFWVWtpZEw4c0x6RGQ0b2lfYzFwdnpSdzNJeGx6cmNMUTZKN0dOdE1MclFFbVphSTFqZlgwak00YXptMFIwRUR5VkRJUHV3bTRSbGFNOEdDNkE?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 07:30:30 GMT",
+        "source": "조세일보",
+        "ageHours": 0.5
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "c9aa9bf9d502eee02199ddd673c7e9d60b52c87b4bf9580c0fffd365c7295f20",
-    "title": "김재연 \"정청래, 1년 딱 한 번 만나놓고 연대?\" - 평화나무",
+    "postId": "06c2fca7f00077216007c6098d75fd277e89c881577047877ed3df35a03edd0c",
+    "title": "법사위 악연 송석준·정청래, 조희대 탄핵 놓고 외통위서 충돌 - 아주경제",
     "bot": "jongsuk_pol_bot",
-    "runId": "48499204023",
-    "sentAt": "2026-12-10T07:51:18.609Z"
+    "runId": "48500672432",
+    "sentAt": "2026-12-10T08:01:23.456Z"
   }
 }

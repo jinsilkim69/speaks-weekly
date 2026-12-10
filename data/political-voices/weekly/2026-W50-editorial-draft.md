@@ -8568,3 +8568,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 "내란옹호·민생외면 국힘 강력 규탄…차라리 자진 해산해야" - 뉴스웍스
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "내란옹호·민생외면 국힘 강력 규탄…차라리 자진 해산해야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTFBuYXl4SlMyNGtTZVBfMmJiZ054NVNJcFpRVHVzVmhadHhnTHNDa0RnWHV4MWpuc2EyQkY1bFpNbU9vWU41TXBkWWdRdjVKaUY3NDd3RTJxVnVfaXZzMXNYY0N0MHE2eGhEdmdxQ0x5RdIBc0FVX3lxTE13blVNeDlDQ3RHZ1RDS3RRSEp3NllHNjRtS0JSMFpOOXE3Y2JnZGtFVnZZdEZzeFZYZUNqQ29xMFpwOVd4Q3E0cnhIY0l3MDROZFRYUUpHTGE0cUl3Y1d3RHFtVDBpbHozNXRPVUVFLWxrZGs?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 "국민의힘, 민생법안 볼모 잡아‥차라리 자진 해산해야" - MBC 뉴스
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "국민의힘, 민생법안 볼모 잡아‥차라리 자진 해산해야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTFBiWWFmd0l1cE9vRDhNa3IyeDRXRW5SU2ZNbXRHQWN0Nm1Gck9jTjdVVFJvRVBCN2QwY3BGQnVrWUl2OFBtRTY0TFk0dHJ5MUhwT2FlVU9Ka2xTRksxeG84UXpLX3I2ZlBmTEpCUjJXQVA2cTRld0V4ctIBeEFVX3lxTFBBZmNSZWtSbnVLeFREbmo0b0Vpa3BaVUFlMF90blh2RVBlQWhLYndXZTVQYnlQRE41YllXUjMyUmFWNFBnUXpvTEFKUEo2d2xWR1hfR3JJcnE3TTJjZlNmVUlFTkUtcFhHd1hvOU5TdUpZLVdCTWNLZQ?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 법사위 악연 송석준·정청래, 조희대 탄핵 놓고 외통위서 충돌 - 아주경제
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 법사위 악연 송석준·정청래, 조희대 탄핵 놓고 외통위서 충돌
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rMGFHV0VwZC1tblA4ZW9kcksxOGtQeE1lV2M3dXNqVUhTUzNzcG5ONVhILTd0ZFBHSGQxSlZIaGYxTm1HX3ZaMGVYNVhVQzlSQkxfRU42SkZHQdIBWEFVX3lxTE9zNG4wZ0pIdmJRMWp1Z2ctLTg1My0wZWdOSnBIek9BaDNiNFVuTzBQMURyLTdhNk81MVZzVFpaVVF5aU9LTTd2X0xNaS1OT0Y0S05HNDB0NXE?oc=5)
+
+---
+
