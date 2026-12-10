@@ -8607,3 +8607,29 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당도 한준호 사퇴 촉구…"상식 넘는 수준" "수사 대상" - 조세일보
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당도 한준호 사퇴 촉구…"상식 넘는 수준" "수사 대상"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE01Qkh5dTMxN1BxS19GdkJ6dmFWVWtpZEw4c0x6RGQ0b2lfYzFwdnpSdzNJeGx6cmNMUTZKN0dOdE1MclFFbVphSTFqZlgwak00YXptMFIwRUR5VkRJUHV3bTRSbGFNOEdDNkE?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 의원 "민주당은 '나치'입니까… 사법부 이어 언론도 탄핵하겠다는 것" - 사이렌스
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 의원 "민주당은 '나치'입니까… 사법부 이어 언론도 탄핵하겠다는 것"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ZbnZhdjFkcTY3dzM4TVBtQkd3RGFsUXJIaTQzSXFmLTFKdUxfQ2haME1XQW5ielo1YzRnQWlfWVdhYXNTZ3VjRTdwSVhKV2M?oc=5)
+
+---
+
