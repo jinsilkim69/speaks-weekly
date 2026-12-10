@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-09T23:51:17.146Z",
+  "lastCheckedAt": "2026-12-10T00:01:19.187Z",
   "seenPostIds": {
     "e094cd2a625d4f3272c1ef88ffdd8fd6d6080833bb526c3cdaeb2aaad41a364b": {
       "seenAt": "2026-12-07T04:21:19.791Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-09T23:21:18.288Z",
       "title": "한동훈, 김형연과 11일 ‘조희대 탄핵’ TV 맞토론 - 국민일보",
       "targetName": "한동훈"
+    },
+    "362929a2f9eddde7612ecb34e892264a880fd590d7c20c575431920dcf7c1aac": {
+      "seenAt": "2026-12-10T00:01:20.384Z",
+      "title": "이재명 대통령 “목소리만 요란하고 발목 잡는 사람 많지 않으면 더 많은 성과” - 경향신문",
+      "targetName": "이재명"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "acc0ca07ea16f5cfeb385ccc65efedf6a78148d34c0cfe954b4ffe22ccc84d70",
-    "title": "한동훈, 김형연과 11일 ‘조희대 탄핵’ TV 맞토론 - 국민일보",
+    "postId": "362929a2f9eddde7612ecb34e892264a880fd590d7c20c575431920dcf7c1aac",
+    "title": "이재명 대통령 “목소리만 요란하고 발목 잡는 사람 많지 않으면 더 많은 성과” - 경향신문",
     "bot": "jongsuk_pol_bot",
-    "runId": "48429584968",
-    "sentAt": "2026-12-09T23:21:17.769Z"
+    "runId": "48435839739",
+    "sentAt": "2026-12-10T00:01:19.808Z"
   }
 }
