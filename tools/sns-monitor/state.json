@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-10T12:51:15.395Z",
+  "lastCheckedAt": "2026-12-10T13:01:24.728Z",
   "seenPostIds": {
-    "7b546def0ab5fd7e210f70afeb7c044d34412a11892a8f3d3daab12798511629": {
-      "seenAt": "2026-12-07T20:31:17.675Z",
-      "title": "李, 김민석·정청래 6시간 중재…‘반분신 사과’로 갈등 봉합 국면 - 중앙일보",
-      "targetName": "김민석"
-    },
-    "30f6e0d2c6bd7fd238349a47310c324bf8ad0e93fd04c3c43d8979611b30a151": {
-      "seenAt": "2026-12-07T20:31:18.264Z",
-      "title": "Trump Threatens to Pull Troops and Cut Foreign Aid If Government Shuts Down - WSJ",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "5d7f9fc52dc3e24c88f7092768f556e780a82fc416dcd6b181c35da1bbbc2204": {
-      "seenAt": "2026-12-07T20:41:16.210Z",
-      "title": "Trump threatens to cut off Ukraine, pull troops from around world if government shuts down - CNN",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "c6fe21800ef879a7be4ca36ddcf1a03ca80d0efb479bed92949ddced4e0a8493": {
       "seenAt": "2026-12-07T20:51:19.607Z",
       "title": "Trump Abruptly Cut Off Press Pool So He Could Go Nuts Online - The New Republic",
@@ -2515,31 +2500,24 @@
       "seenAt": "2026-12-10T12:51:18.018Z",
       "title": "김민석 \"역사적 사명감으로 무거운 결단…헌재, 엄중한 판단 기대\" - 연합인포맥스",
       "targetName": "김민석"
+    },
+    "c4288d9d51bad43c7e358f7f02a4c07b5ff1eccad69b2f84a56773dc17ab1285": {
+      "seenAt": "2026-12-10T13:01:26.287Z",
+      "title": "김민석 \"역사적 사명감으로 결단…헌재 엄중 판단 기대\" - OBC 뉴스",
+      "targetName": "김민석"
+    },
+    "f4d69d300859aa63b616091e9aa5d4f12fe34b8f3a1f1602d049f87710fb0ac9": {
+      "seenAt": "2026-12-10T13:01:27.198Z",
+      "title": "한동훈 \"사법부 이어 언론도 탄핵하겠다는 것…민주당은 나치인가\" - 대전일보",
+      "targetName": "한동훈"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "c4288d9d51bad43c7e358f7f02a4c07b5ff1eccad69b2f84a56773dc17ab1285",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "김민석 \"역사적 사명감으로 결단…헌재 엄중 판단 기대\" - OBC 뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9SOFhVTTFLUjlORExWMDdVVEplOVdFOFh2M3dTa0hkY285SnBoaHprZXItSmFQVmN5VktEQnMtZ3l6cXB1Zzk0UXk2UlByRDRTekhqQjk3Rmh1Wkt2NGRPZHFNUG40WHM0Smc?oc=5\" target=\"_blank\">김민석 \"역사적 사명감으로 결단…헌재 엄중 판단 기대\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OBC 뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SOFhVTTFLUjlORExWMDdVVEplOVdFOFh2M3dTa0hkY285SnBoaHprZXItSmFQVmN5VktEQnMtZ3l6cXB1Zzk0UXk2UlByRDRTekhqQjk3Rmh1Wkt2NGRPZHFNUG40WHM0Smc?oc=5",
-        "pubDate": "Thu, 10 Dec 2026 12:25:20 GMT",
-        "source": "OBC 뉴스",
-        "ageHours": 0.4
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "fb7d9492bc7fe2813bb49e30f1a46df8ff650d6bbd9f23ac8393d85b28297663",
-    "title": "김민석 \"역사적 사명감으로 무거운 결단…헌재, 엄중한 판단 기대\" - 연합인포맥스",
+    "postId": "f4d69d300859aa63b616091e9aa5d4f12fe34b8f3a1f1602d049f87710fb0ac9",
+    "title": "한동훈 \"사법부 이어 언론도 탄핵하겠다는 것…민주당은 나치인가\" - 대전일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "48549874506",
-    "sentAt": "2026-12-10T12:51:17.686Z"
+    "runId": "48551637584",
+    "sentAt": "2026-12-10T13:01:26.849Z"
   }
 }
