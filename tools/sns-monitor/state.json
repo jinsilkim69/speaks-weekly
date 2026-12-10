@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-10T07:41:24.275Z",
+  "lastCheckedAt": "2026-12-10T07:51:16.751Z",
   "seenPostIds": {
-    "fef5353dcbbdf1dd0ba70f6a3cf650c8eba9ea43c7b8cae562701cdc7f58c096": {
-      "seenAt": "2026-12-07T11:31:15.864Z",
-      "title": "김민석 “분열적 언어·태도 금물”… 친청계 “결자해지 해야” - 세계일보",
-      "targetName": "김민석"
-    },
     "0d4a45bf284224d9af6dffa113529babc7cfa5a201be89f250f8ca4327761118": {
       "seenAt": "2026-12-07T11:41:19.509Z",
       "title": "Trump shares plans for Lincoln Memorial promenade - WUSA9",
@@ -2505,14 +2500,24 @@
       "seenAt": "2026-12-10T07:41:25.995Z",
       "title": "[핫피플]정청래, 김민석 해명에 “소가 웃을 일” - 채널A",
       "targetName": "정청래"
+    },
+    "739d9cd71e20608ea65dd77749823358120c08683f7bbaa0a625d3e142159801": {
+      "seenAt": "2026-12-10T07:51:18.222Z",
+      "title": "이재명 대통령, '지방시대 엑스포' 개막식 참석…균형성장 강조 - 연합뉴스",
+      "targetName": "이재명"
+    },
+    "c9aa9bf9d502eee02199ddd673c7e9d60b52c87b4bf9580c0fffd365c7295f20": {
+      "seenAt": "2026-12-10T07:51:19.008Z",
+      "title": "김재연 \"정청래, 1년 딱 한 번 만나놓고 연대?\" - 평화나무",
+      "targetName": "정청래"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "64299877a2830c338dc25014337d08490ea831e8aecf2bf1d82472b760e1329b",
-    "title": "[핫피플]정청래, 김민석 해명에 “소가 웃을 일” - 채널A",
+    "postId": "c9aa9bf9d502eee02199ddd673c7e9d60b52c87b4bf9580c0fffd365c7295f20",
+    "title": "김재연 \"정청래, 1년 딱 한 번 만나놓고 연대?\" - 평화나무",
     "bot": "jongsuk_pol_bot",
-    "runId": "48497736525",
-    "sentAt": "2026-12-10T07:41:25.502Z"
+    "runId": "48499204023",
+    "sentAt": "2026-12-10T07:51:18.609Z"
   }
 }

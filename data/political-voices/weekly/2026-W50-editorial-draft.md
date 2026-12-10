@@ -8542,3 +8542,29 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령, '지방시대 엑스포' 개막식 참석…균형성장 강조 - 연합뉴스
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령, '지방시대 엑스포' 개막식 참석…균형성장 강조
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vVHJLMVhRcTRZOXc2dXo4ZEhzaHJBZ1doT3kwU05GT2NTN2h2SUdxZm1McEQ1WE9IMDB5NldzYk1vWktYT3NKQlozYnlZWEhXQ2UyYTNNc0dIVG8?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 김재연 "정청래, 1년 딱 한 번 만나놓고 연대?" - 평화나무
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김재연 "정청래, 1년 딱 한 번 만나놓고 연대?"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTFBPcnk4RTVSWEVLcHcwYXBrdC1IbG9IbWM0NXF6V0pkdU9SWUNPbnR5M1N6TWd6ZnlQZlJwMDNITGlFMzJVeDNNdXJuN1FFWWc0TTllT0dvUlYxRHdOMmgyODJCWE42M2RFNEE?oc=5)
+
+---
+
