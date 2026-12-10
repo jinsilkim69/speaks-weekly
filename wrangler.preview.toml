@@ -1,0 +1,7 @@
+# 검증용 사이트 설정. 운영 사이트(wrangler.toml의 speaks-magazine)와 이름이 달라
+# 이 설정으로 배포해도 운영 사이트는 바뀌지 않는다.
+name = "speaks-weekly-preview"
+compatibility_date = "2026-10-26"
+
+[assets]
+directory = "./dist"
