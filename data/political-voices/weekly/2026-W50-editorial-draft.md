@@ -7632,3 +7632,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 6시간 청와대 화합 만찬에도…김민석·정청래 또 불협화음 - 한겨레
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 6시간 청와대 화합 만찬에도…김민석·정청래 또 불협화음
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidEFVX3lxTE0wQ3I0S1ZrX3d0N2ZkOUdZNDk5bHhaaWZocTFmOFFVT2REcjhocFVkRkEtMk1CUG1URHljZ2dhM29RbmRBQWl4RDB3TUtGbmtfeEc3akRVWGU2Tmc5Wl8wTFYzZGpaRkpmWDZwcm0wSkxHWDhR?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석에 다시 포문 연 정청래… `휴전` 물 건너 간 여당 내분 - 부산일보
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석에 다시 포문 연 정청래… `휴전` 물 건너 간 여당 내분
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMie0FVX3lxTE5UOFBFRXhWaEFQRDQ5Zk1wLU9aZ2NKREtCeklab0pZa2czYWJYLVF0RFlzUDdXZEQtZGZ5bXNSYy1EX3RyMkMzN1BsaDJTM1BWRmI5UDIzNFBoLXY4WlllelZKaHV6RUljTHF3cnZrb1ZkQkNZTjZ1a3VwUQ?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump fumes after failed pressure campaign on Fed interest rates - NBC News
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump fumes after failed pressure campaign on Fed interest rates
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMivwFBVV95cUxQcDBtTWdGOHFDZGVyWkgtTnlxMXc2T2ZWZ2ZGVE5WWlpnajNnODFzTl9XckN0TmQzY25qNzBEVkxOYnRfd1NhTkV2X2R4UUxrOV90RzhTODNuV09GckN5VFR6QnlETklzX3psN2ZzbmFpNUdjWlVMOGV1Vm1lTVJQbzJHOFdYcFo4WDRTX1VZc21CR3QtUm5USHR5bWtKXzFIOEVPQmZ3SHZYNDdjSlVFOGk2X0hEamkwSjE3TVJwYw?oc=5)
+
+---
+

@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-10T00:21:17.269Z",
+  "lastCheckedAt": "2026-12-10T00:31:29.690Z",
   "seenPostIds": {
-    "0fb663f163d9183a377c879e95193d10b4eb8bfb07fb801d6c9d28703d37873f": {
-      "seenAt": "2026-12-07T04:31:22.247Z",
-      "title": "한동훈, 한준호 옹호한 김민석에 \"또 명언 남겨…코미디 하나\" - 이데일리",
-      "targetName": "한동훈"
-    },
     "9034c576f54e98735c4b4f9130e62063a5d3c48c0edc8d5b29dc312d32362831": {
       "seenAt": "2026-12-07T04:31:22.967Z",
       "title": "한동훈, 한준호 옹호한 김민석에 \"또 명언 남겨…코미디 하나\" - 이데일리",
@@ -2505,14 +2500,29 @@
       "seenAt": "2026-12-10T00:21:18.366Z",
       "title": "정청래 “김민석 징계 청원, 기각·경고로 끝나면 납득할 당원 있겠나” - 한겨레",
       "targetName": "김민석"
+    },
+    "61bb40def0aa7e535face3f448daf53045d0b3f5b9fe83444469f768c8df15f2": {
+      "seenAt": "2026-12-10T00:31:31.279Z",
+      "title": "6시간 청와대 화합 만찬에도…김민석·정청래 또 불협화음 - 한겨레",
+      "targetName": "김민석"
+    },
+    "8382edbb7a60411f57fa48c782f2d6dc577bf8cd997bcc72998591f175419b98": {
+      "seenAt": "2026-12-10T00:31:31.967Z",
+      "title": "김민석에 다시 포문 연 정청래… `휴전` 물 건너 간 여당 내분 - 부산일보",
+      "targetName": "김민석"
+    },
+    "439643f72f72462e0966ba2f160cda93fe3770b4f6a4907d1b2b2f17e53cd588": {
+      "seenAt": "2026-12-10T00:31:32.652Z",
+      "title": "Trump fumes after failed pressure campaign on Fed interest rates - NBC News",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "eed062104e6a4941131eb167fc0553bcc6261f55a4c0fdd1ccc926472d271827",
-    "title": "정청래 “김민석 징계 청원, 기각·경고로 끝나면 납득할 당원 있겠나” - 한겨레",
+    "postId": "439643f72f72462e0966ba2f160cda93fe3770b4f6a4907d1b2b2f17e53cd588",
+    "title": "Trump fumes after failed pressure campaign on Fed interest rates - NBC News",
     "bot": "jongsuk_pol_bot",
-    "runId": "48438918560",
-    "sentAt": "2026-12-10T00:21:17.853Z"
+    "runId": "48440417526",
+    "sentAt": "2026-12-10T00:31:32.311Z"
   }
 }
