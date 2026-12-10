@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-10T17:41:15.385Z",
+  "lastCheckedAt": "2026-12-10T17:51:22.080Z",
   "seenPostIds": {
     "c10f94093bad96455aa8e769b40c778ff7f3f4a687d26c7db0b2d91b8f0bf563": {
       "seenAt": "2026-12-07T23:01:26.035Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-10T17:11:17.073Z",
       "title": "우상호, 이재명 대통령 강릉·동해 산업 방문 감사 표시, 산업정책 의지 표명 후, 또 강원 발전 건의 - 헤럴드경제",
       "targetName": "이재명"
+    },
+    "ca6d6c0cd3542a82c7166095ff6945a9825f1dccd490ebc35d3d0dde6946610b": {
+      "seenAt": "2026-12-10T17:51:23.613Z",
+      "title": "Trump blasts Fed over rate hike. What it means for mortgage rates - Bergen Record",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "ae55b2632fdfaaea944c510b29997a3d25191b9c03b3f831166d39a98f081052",
-    "title": "우상호, 이재명 대통령 강릉·동해 산업 방문 감사 표시, 산업정책 의지 표명 후, 또 강원 발전 건의 - 헤럴드경제",
+    "postId": "ca6d6c0cd3542a82c7166095ff6945a9825f1dccd490ebc35d3d0dde6946610b",
+    "title": "Trump blasts Fed over rate hike. What it means for mortgage rates - Bergen Record",
     "bot": "jongsuk_pol_bot",
-    "runId": "48601315401",
-    "sentAt": "2026-12-10T17:11:16.501Z"
+    "runId": "48609120063",
+    "sentAt": "2026-12-10T17:51:22.986Z"
   }
 }
