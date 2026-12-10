@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-10T04:01:15.564Z",
+  "lastCheckedAt": "2026-12-10T04:11:26.565Z",
   "seenPostIds": {
-    "892af1855fd77b330cda68762bcc47b90751c85f11609cef1a03851238f8c945": {
-      "seenAt": "2026-12-07T07:01:20.275Z",
-      "title": "한동훈 \"한준호, 장관·의원직 모두 사퇴하라\"…김민석 대표에도 직격탄 - 경북도민일보",
-      "targetName": "한동훈"
-    },
     "a77c15ace551a8128000f4f2f82dc41e9f8e86bbaf39bb2e795082a5a05c9e5b": {
       "seenAt": "2026-12-07T07:01:21.014Z",
       "title": "‘학벌사회’ 언급 한준호에 한동훈 “사회 잘못 아닌 당신 잘못” - 시사저널",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-10T04:01:16.725Z",
       "title": "송영길 의원, PX부정유통 방지법 대표 발의 - 세계일보",
       "targetName": "송영길"
+    },
+    "fc6b14ff4db6f7a9fac10a6c4252079e819214a2f2aa37488f6e1aee38158249": {
+      "seenAt": "2026-12-10T04:11:28.608Z",
+      "title": "Trump rejects calls to take troops out of Iran conflict - The Hill",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "2ac39413f86607669f03804b1c5d1d94f9637d7d21500b026aa5705708c30255",
-    "title": "송영길 의원, PX부정유통 방지법 대표 발의 - 세계일보",
+    "postId": "fc6b14ff4db6f7a9fac10a6c4252079e819214a2f2aa37488f6e1aee38158249",
+    "title": "Trump rejects calls to take troops out of Iran conflict - The Hill",
     "bot": "jongsuk_pol_bot",
-    "runId": "48468731150",
-    "sentAt": "2026-12-10T04:01:16.147Z"
+    "runId": "48470010565",
+    "sentAt": "2026-12-10T04:11:27.889Z"
   }
 }
