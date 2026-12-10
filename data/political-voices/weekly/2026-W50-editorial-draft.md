@@ -8282,3 +8282,42 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당서도 한준호 사퇴 요구 … 정춘생 "상식을 넘어서는 수준" - 뉴데일리
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당서도 한준호 사퇴 요구 … 정춘생 "상식을 넘어서는 수준"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMie0FVX3lxTE5NZ2xfN0VUcWNLN1FOU25YaVAzRlBUb3VEdVFWLW9mbURXam8zMXNGaVFBejZpRFc4ZjNXTm1VTlRPN3ZVei1sM2lyTHRfUTFkSDRCcVhqWkZXamkzd21GUXFMbDRVMnByMjh1Qjh6WWk4SUN3Q1FPeGVsUdIBgAFBVV95cUxORjBJcWFXLTVYUWtvZXhkWWE3bmZ4dGpQOXJqMzBadnVaUm8zUFFHc1JMVWtVQ0k5U2tITmtFYXVnN2Z4eHZMblgzaTlFR3I3RDdCYWtmOWZEZ1F3MU9XUzJUcGdFTlE2V2ZJWTEzbnh3dUdHVE42dEdiUzJIVUUwVQ?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 이재명 “가짜 개혁 경계해야”…정청래·김민석 갈등 속 당내 파장:중수청일보 - 중수청일보
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 “가짜 개혁 경계해야”…정청래·김민석 갈등 속 당내 파장:중수청일보
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBGS1RLVkhLaVB3N0xZc0tKenZ5aWhsTzNDbFRkRE1FWE1YRW5vR21UcWRPZXBMVWJZUmJ2QzUzQ2RhWWFJVjFZYtIBZEFVX3lxTFBwZXFWbG1CYnVCUFN2VG1nNjJWS1p4T1FLSnFScjljWDhYWVA2Z0M0OHkwRTA4SHRJTTlzZWFRUm0zbVZDcHRZNGtsVVJTVEtST1BkS2JRVFg4ODd5MF9vT3pGU2k?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** [천지일보 여론조사] 범여권 대선후보 적합도, 김민석 13.5%·조국 10.6%… 오차범위 내 - 천지일보
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 범여권 대선후보 적합도, 김민석 13.5%·조국 10.6%… 오차범위 내
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZckZkNVB4bW1JY0hFUXZCaF9sbHdPTkR6VmFEY0FwQ3NvRy1sYjdVV0tnSDlZV3VhOFcxNWNBUTVzZUxQSUZVRmFmbExXNUJZTDBwWERsZENnS3l1SVY1NEFEVUVqam5VQWc?oc=5)
+
+---
+

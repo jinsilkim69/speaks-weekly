@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-10T06:21:15.509Z",
+  "lastCheckedAt": "2026-12-10T06:31:17.493Z",
   "seenPostIds": {
-    "1c602632f09d195d39ef4ae5a9ca79736fd788fe3026e55dbc26c784d59b49c7": {
-      "seenAt": "2026-12-07T08:21:20.798Z",
-      "title": "“책임·쇄신 필요” “시기 부적절”… 정청래 ‘깃발’에 계파 갈등 재점화 - 부산일보",
-      "targetName": "정청래"
-    },
-    "a154bfaea7ed4519ca152d9a45cc091899e13967b29aa35a875a83cf1165c5e4": {
-      "seenAt": "2026-12-07T08:21:21.426Z",
-      "title": "與, 정청래·추미애·송영길·정세균 등 15인 상임고문단 위촉 - 뉴시스",
-      "targetName": "송영길"
-    },
-    "82f9e794de6e3ace0e5fe86d1c23fa0e44ffd21892a2dc97d2f6fa85b2a985f6": {
-      "seenAt": "2026-12-07T08:31:15.303Z",
-      "title": "[쏙쏙뉴스] 정청래 \"할 말 하겠다\"… '김민석의 민주당' 저격? - OhmyNews",
-      "targetName": "정청래"
-    },
     "0529c81e65d6ae53ef2bc84d4875f75e8cf06a949bd6228aebfc27340d442364": {
       "seenAt": "2026-12-07T08:41:18.670Z",
       "title": "[쏙쏙뉴스] 정청래 \"할 말 하겠다\"… '김민석의 민주당' 저격? - OhmyNews",
@@ -2515,31 +2500,29 @@
       "seenAt": "2026-12-10T06:21:17.814Z",
       "title": "김민석 \"86세대 오래 있었다…세대교체가 제 사명\" - 한국경제",
       "targetName": "김민석"
+    },
+    "6131721604a3c6f2727db1de8573a289c05b9ca125e9772d896f58f0d16d9595": {
+      "seenAt": "2026-12-10T06:31:18.894Z",
+      "title": "조국혁신당서도 한준호 사퇴 요구 … 정춘생 \"상식을 넘어서는 수준\" - 뉴데일리",
+      "targetName": "조국"
+    },
+    "39cab9c7b9976cc4fc23a85018fb2dddb110292377419c4ee4912b130a65cee0": {
+      "seenAt": "2026-12-10T06:31:19.577Z",
+      "title": "이재명 “가짜 개혁 경계해야”…정청래·김민석 갈등 속 당내 파장:중수청일보 - 중수청일보",
+      "targetName": "김민석"
+    },
+    "afe970138a474b8778296bc3d72c058f078f59c994708f87d1c30309cfb44dcd": {
+      "seenAt": "2026-12-10T06:31:20.219Z",
+      "title": "[천지일보 여론조사] 범여권 대선후보 적합도, 김민석 13.5%·조국 10.6%… 오차범위 내 - 천지일보",
+      "targetName": "김민석"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "6131721604a3c6f2727db1de8573a289c05b9ca125e9772d896f58f0d16d9595",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "조국혁신당서도 한준호 사퇴 요구 … 정춘생 \"상식을 넘어서는 수준\" - 뉴데일리",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE5NZ2xfN0VUcWNLN1FOU25YaVAzRlBUb3VEdVFWLW9mbURXam8zMXNGaVFBejZpRFc4ZjNXTm1VTlRPN3ZVei1sM2lyTHRfUTFkSDRCcVhqWkZXamkzd21GUXFMbDRVMnByMjh1Qjh6WWk4SUN3Q1FPeGVsUdIBgAFBVV95cUxORjBJcWFXLTVYUWtvZXhkWWE3bmZ4dGpQOXJqMzBadnVaUm8zUFFHc1JMVWtVQ0k5U2tITmtFYXVnN2Z4eHZMblgzaTlFR3I3RDdCYWtmOWZEZ1F3MU9XUzJUcGdFTlE2V2ZJWTEzbnh3dUdHVE42dEdiUzJIVUUwVQ?oc=5\" target=\"_blank\">조국혁신당서도 한준호 사퇴 요구 … 정춘생 \"상식을 넘어서는 수준\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴데일리</font>",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5NZ2xfN0VUcWNLN1FOU25YaVAzRlBUb3VEdVFWLW9mbURXam8zMXNGaVFBejZpRFc4ZjNXTm1VTlRPN3ZVei1sM2lyTHRfUTFkSDRCcVhqWkZXamkzd21GUXFMbDRVMnByMjh1Qjh6WWk4SUN3Q1FPeGVsUdIBgAFBVV95cUxORjBJcWFXLTVYUWtvZXhkWWE3bmZ4dGpQOXJqMzBadnVaUm8zUFFHc1JMVWtVQ0k5U2tITmtFYXVnN2Z4eHZMblgzaTlFR3I3RDdCYWtmOWZEZ1F3MU9XUzJUcGdFTlE2V2ZJWTEzbnh3dUdHVE42dEdiUzJIVUUwVQ?oc=5",
-        "pubDate": "Thu, 10 Dec 2026 06:08:26 GMT",
-        "source": "뉴데일리",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "73e2f95894c1137b1860d7efa36a9c272c2cdda5c2d87719bdbcc9945d7080f1",
-    "title": "김민석 \"86세대 오래 있었다…세대교체가 제 사명\" - 한국경제",
+    "postId": "afe970138a474b8778296bc3d72c058f078f59c994708f87d1c30309cfb44dcd",
+    "title": "[천지일보 여론조사] 범여권 대선후보 적합도, 김민석 13.5%·조국 10.6%… 오차범위 내 - 천지일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "48486622079",
-    "sentAt": "2026-12-10T06:21:17.495Z"
+    "runId": "48487982345",
+    "sentAt": "2026-12-10T06:31:19.912Z"
   }
 }
