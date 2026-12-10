@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-10T10:31:16.173Z",
+  "lastCheckedAt": "2026-12-10T10:41:15.874Z",
   "seenPostIds": {
-    "7ec1d0d5d69fc0e9375560c8d93ad1e211679793f0440f3f29547e4d731e5912": {
-      "seenAt": "2026-12-07T16:51:18.235Z",
-      "title": "GALLERY: Trump shares new renderings for Lincoln Memorial promenade as latest D.C. project - KOKH",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "3650a5c96feb9a52896f77af94dcedde73fbcea0aff38bce72da8127b08f2c37": {
-      "seenAt": "2026-12-07T16:51:18.557Z",
-      "title": "[미디어 비평] 한동훈 SNS 받아쓰는 언론이 키우는 ‘과잉 대표’의 덫 - 파이낸스투데이",
-      "targetName": "한동훈"
-    },
-    "3f3b8d015aee4d683d5d5d303e55d701409d95bff0f7cbb8224a3793ba525177": {
-      "seenAt": "2026-12-07T17:01:17.266Z",
-      "title": "Trump Shares AI Renderings Of Proposed Promenade Near Lincoln Memorial (Photos) - Forbes",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "bb3435fb64b806ce25902621856ef939e879c9c77b7b2352ff77263de34c4999": {
       "seenAt": "2026-12-07T17:11:17.894Z",
       "title": "김민석, 정청래 기자회견에 \"강하게 안 느껴져…잘해보자는 걸로 생각\" - 이데일리",
@@ -2515,63 +2500,46 @@
       "seenAt": "2026-12-10T10:31:20.294Z",
       "title": "범여권, '曺 탄핵안' 가결 환영…김민석 \"무거운 결단\" - 뉴스1",
       "targetName": "김민석"
+    },
+    "6905c60f049d964c0a565cb181bcf75a035d5686fa8bb9c819fe67099da003d7": {
+      "seenAt": "2026-12-10T10:41:16.968Z",
+      "title": "[속보] 靑, 조국 탄핵에 \"헌재 독립적 판단…민생·외교안보 전념\" - 스페셜타임스",
+      "targetName": "조국"
+    },
+    "2c8c6ea341f6850a811cceba97a5261fc13437b557cd3651be1b0e31147f2575": {
+      "seenAt": "2026-12-10T10:41:17.610Z",
+      "title": "[포토] ‘조희대 대법원장 탄핵’ 브리핑하는 신장식 대표 - 천지일보",
+      "targetName": "신장식"
+    },
+    "037a88e674d73e694b04953a549dd27a8af5723af03a263a251d24949b8c63dd": {
+      "seenAt": "2026-12-10T10:41:18.340Z",
+      "title": "조국혁신당·진보당·사회민주당, 조희대 탄핵 가결 환영…사법개혁 후속 입법 촉구 - 자치의정브리핑",
+      "targetName": "조국"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "6905c60f049d964c0a565cb181bcf75a035d5686fa8bb9c819fe67099da003d7",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "[속보] 靑, 조국 탄핵에 \"헌재 독립적 판단…민생·외교안보 전념\" - 스페셜타임스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBKbkNlTWpvM1RUX21NNlpHdjRmWFg2bGtRTDRTU2VyaFNPeFJMZWxSdDJtWTJvYWFLUTdaS180YXpwTXF0U2VFRENPTHhkanZ5aEpOQ3VQenhSU3BPWkloemhtYTJJMkFJZVR4YU13Z1ZHNFE?oc=5\" target=\"_blank\">[속보] 靑, 조국 탄핵에 \"헌재 독립적 판단…민생·외교안보 전념\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">스페셜타임스</font>",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKbkNlTWpvM1RUX21NNlpHdjRmWFg2bGtRTDRTU2VyaFNPeFJMZWxSdDJtWTJvYWFLUTdaS180YXpwTXF0U2VFRENPTHhkanZ5aEpOQ3VQenhSU3BPWkloemhtYTJJMkFJZVR4YU13Z1ZHNFE?oc=5",
-        "pubDate": "Thu, 10 Dec 2026 09:46:53 GMT",
-        "source": "스페셜타임스",
-        "ageHours": 0.6
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "2c8c6ea341f6850a811cceba97a5261fc13437b557cd3651be1b0e31147f2575",
+        "id": "dc45c5b00d5fc6b28d4cb4fead437a4a9fed227a2eacca894cbdbc1a67dce165",
         "targetId": "shin_jangsik",
         "targetName": "신장식",
         "targetTitle": "조국혁신당 원내대변인",
-        "title": "[포토] ‘조희대 대법원장 탄핵’ 브리핑하는 신장식 대표 - 천지일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBwWEZNNG9GWmM1N3pieHpobTltN1FkYXhTUnhJYVV2bkRRc1J2eWlEZnBPeUtlc3BDdDlRdTQ3U3lPdHpNUE5vX09kVnkzaDBac1J6QnVFcFNDamo5dlJYdzhQUjNyQ2QzVlE?oc=5\" target=\"_blank\">[포토] ‘조희대 대법원장 탄핵’ 브리핑하는 신장식 대표</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">천지일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBwWEZNNG9GWmM1N3pieHpobTltN1FkYXhTUnhJYVV2bkRRc1J2eWlEZnBPeUtlc3BDdDlRdTQ3U3lPdHpNUE5vX09kVnkzaDBac1J6QnVFcFNDamo5dlJYdzhQUjNyQ2QzVlE?oc=5",
-        "pubDate": "Thu, 10 Dec 2026 10:05:50 GMT",
-        "source": "천지일보",
-        "ageHours": 0.3
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "037a88e674d73e694b04953a549dd27a8af5723af03a263a251d24949b8c63dd",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "조국혁신당·진보당·사회민주당, 조희대 탄핵 가결 환영…사법개혁 후속 입법 촉구 - 자치의정브리핑",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLSGhLQ1dJb1U3eEJxRDlUcVZCR3BaUTFqaHE5THQ2NXc5ckRBZWpjZWhVS3NoTzVGMFFIWU1DVXhyQUxmTDgwWmRaLVNyYjIzd0JTSFp5UHB4RUxncXhj?oc=5\" target=\"_blank\">조국혁신당·진보당·사회민주당, 조희대 탄핵 가결 환영…사법개혁 후속 입법 촉구</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">자치의정브리핑</font>",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLSGhLQ1dJb1U3eEJxRDlUcVZCR3BaUTFqaHE5THQ2NXc5ckRBZWpjZWhVS3NoTzVGMFFIWU1DVXhyQUxmTDgwWmRaLVNyYjIzd0JTSFp5UHB4RUxncXhj?oc=5",
-        "pubDate": "Thu, 10 Dec 2026 10:15:00 GMT",
-        "source": "자치의정브리핑",
-        "ageHours": 0.3
+        "title": "기자회견하는 조국혁신당 신장식 대표 - www.gukjenews.com",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFBPTFNaRDZvYnJfUVlseXhuT1BSbDZrdjVva1Q5bjQ4V2VxbEY0WHh5UGo3dnNnbFUybHBXQ242TmtMV21aRExKQ19paGpsRTZRNDVCNzE5VW5nUUhCbDY5UXFvRzR6NG1RdkVPaHlB?oc=5\" target=\"_blank\">기자회견하는 조국혁신당 신장식 대표</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.gukjenews.com</font>",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPTFNaRDZvYnJfUVlseXhuT1BSbDZrdjVva1Q5bjQ4V2VxbEY0WHh5UGo3dnNnbFUybHBXQ242TmtMV21aRExKQ19paGpsRTZRNDVCNzE5VW5nUUhCbDY5UXFvRzR6NG1RdkVPaHlB?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 10:36:10 GMT",
+        "source": "www.gukjenews.com",
+        "ageHours": 0.1
       },
       "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "ed5368cb29d5bf558914a10d9ba7609fc7ddf58f58a2f6dc02d61a051a6c6c78",
-    "title": "범여권, '曺 탄핵안' 가결 환영…김민석 \"무거운 결단\" - 뉴스1",
+    "postId": "037a88e674d73e694b04953a549dd27a8af5723af03a263a251d24949b8c63dd",
+    "title": "조국혁신당·진보당·사회민주당, 조희대 탄핵 가결 환영…사법개혁 후속 입법 촉구 - 자치의정브리핑",
     "bot": "jongsuk_pol_bot",
-    "runId": "48525798596",
-    "sentAt": "2026-12-10T10:31:19.959Z"
+    "runId": "48527539068",
+    "sentAt": "2026-12-10T10:41:17.979Z"
   }
 }
