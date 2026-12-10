@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-10T09:41:15.878Z",
+  "lastCheckedAt": "2026-12-10T09:51:17.858Z",
   "seenPostIds": {
-    "605f7a199a4499852f22e2c6710621e764a6f27397bcd900769d071a1e55f636": {
-      "seenAt": "2026-12-07T14:41:24.720Z",
-      "title": "Trump shares renderings, vows to build promenade linking Lincoln Memorial to Potomac - Baltimore Sun",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "70e5843cfef4211a011498ef51bbbfaeef51cb6815a541072910e982aa384280": {
-      "seenAt": "2026-12-07T15:01:17.116Z",
-      "title": "민주당 김민석·한병도, “내란청산·민생관철”…최고위 충돌 격화 - 브레이크뉴스",
-      "targetName": "김민석"
-    },
-    "ae9a9dbeb87d32a111211c46699c6840ce781029f31ed469eb3d5dc57e1e0c2a": {
-      "seenAt": "2026-12-07T15:11:22.953Z",
-      "title": "Trump, 80, Forgets the Election Already Happened - The New Republic",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "8830460c47ad798cc64b8eba18bee0a9105f65a1fa265f2c9380a523738da369": {
       "seenAt": "2026-12-07T15:21:16.016Z",
       "title": "Tillis on Trump ‘It’s a Wonderful Life’ AI video: ‘Administration doesn’t get it’ - The Hill",
@@ -2515,14 +2500,29 @@
       "seenAt": "2026-12-10T09:41:18.637Z",
       "title": "구호 외치는 정청래 의원 - 뉴스핌",
       "targetName": "정청래"
+    },
+    "04ec7114a3b5ab7923d44ff54c6c30e99ab0661449236fc987e844529d92728b": {
+      "seenAt": "2026-12-10T09:51:19.413Z",
+      "title": "김민석, '조희대 탄핵' 가결 후 \"헌재의 엄중한 판단 기대\" - MBC 뉴스",
+      "targetName": "김민석"
+    },
+    "dcea70c6c51917f25a15b43e19df53b369c8f799b70c0c1bdf8c1833067c80ce": {
+      "seenAt": "2026-12-10T09:51:20.241Z",
+      "title": "김민석, 曺탄핵안 가결에 \"엄중한 헌재 판단 기대\" - 연합뉴스",
+      "targetName": "김민석"
+    },
+    "08461e3364551dd6e73327a97ee55f37be03647afd31aef6f1deb11c4112ce23": {
+      "seenAt": "2026-12-10T09:51:21.015Z",
+      "title": "김민석 \"조희대 탄핵, 국회의 무거운 결단…헌재의 엄중한 판단 기대\" - 뉴스핌",
+      "targetName": "김민석"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "075f3814983895c353d17215a90d277b22f007b84d23da7be4d5cd6eeebe0315",
-    "title": "구호 외치는 정청래 의원 - 뉴스핌",
+    "postId": "08461e3364551dd6e73327a97ee55f37be03647afd31aef6f1deb11c4112ce23",
+    "title": "김민석 \"조희대 탄핵, 국회의 무거운 결단…헌재의 엄중한 판단 기대\" - 뉴스핌",
     "bot": "jongsuk_pol_bot",
-    "runId": "48517058186",
-    "sentAt": "2026-12-10T09:41:18.247Z"
+    "runId": "48518808184",
+    "sentAt": "2026-12-10T09:51:20.627Z"
   }
 }
