@@ -8633,3 +8633,29 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 국민의힘 항의 속 본회의장 향하는 김민석 대표 - 뉴스핌
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 국민의힘 항의 속 본회의장 향하는 김민석 대표
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QQXNuQV91dnliOUVXcGhqSGZWZlF6S1NCbGY5Tml5c0xFTHFQOGtMSkR1QnNtT0FuWGRrYmJvT2xSTTZLdkIybmdRem1xaFBRX1lFUjB5YVJtVmJO?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 여권 일각 文 탈당 집회 추진…친문·친청·조국혁신당 반발 - 이데일리
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 여권 일각 文 탈당 집회 추진…친문·친청·조국혁신당 반발
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMigAFBVV95cUxNeVBuY2F3YTlHdlYxclZiZlhMQTFqR1ZVTVpVbUk1Rkk5V1RoN1hhWmR4S2RwQVl2Q0lYN0F6NjJVWnYyV3BpNXlnU1ZncXNSdUd4QlBGSXoxdGFDdXh0ak43YjJGejlhYW1SQ095bkNNT2xmZk9uTk1XZVdIck0wWA?oc=5)
+
+---
+

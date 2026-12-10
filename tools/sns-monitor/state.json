@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-10T08:11:15.940Z",
+  "lastCheckedAt": "2026-12-10T08:21:15.566Z",
   "seenPostIds": {
-    "538f4aa4f327badd0326be7b70af988a5255869dc12159f746b7cfd5226b6d9a": {
-      "seenAt": "2026-12-07T12:21:22.967Z",
-      "title": "Trump shares new Kennedy Center rendering after judge clears way for closure - WSYX",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "d7816b7805a775d60042c78c6daf8036e01cdaeaad39a520a6a611afc7634dab": {
-      "seenAt": "2026-12-07T12:31:16.715Z",
-      "title": "61세 조국 “65세 정년연장 찬성…민주당은 책임 회피 말고 법안 완성해야” - 문화일보",
-      "targetName": "조국"
-    },
     "80877fd29edb230d9179f03c80990a626e0fd50833cbd238ffe925df64d80b8c": {
       "seenAt": "2026-12-07T12:41:15.874Z",
       "title": "만찬 전날 \"할 말 하겠다\"…반기 든 정청래, ‘마이웨이’ 예고 - JTBC",
@@ -2510,14 +2500,24 @@
       "seenAt": "2026-12-10T08:11:17.980Z",
       "title": "한동훈 의원 \"민주당은 '나치'입니까… 사법부 이어 언론도 탄핵하겠다는 것\" - 사이렌스",
       "targetName": "한동훈"
+    },
+    "9d35e70857ae8ce5e4e97fee88f7f5414bca3ab34453f11d1b161efe3b3f4a04": {
+      "seenAt": "2026-12-10T08:21:17.035Z",
+      "title": "국민의힘 항의 속 본회의장 향하는 김민석 대표 - 뉴스핌",
+      "targetName": "김민석"
+    },
+    "a1be07d66fecda48a2033428ed72b8146042232416136cf4d2f5da28ca1092b3": {
+      "seenAt": "2026-12-10T08:21:17.768Z",
+      "title": "여권 일각 文 탈당 집회 추진…친문·친청·조국혁신당 반발 - 이데일리",
+      "targetName": "조국"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "c3003286b77960c4a2650b98645dcbdf0a42968dc6ed395469e96b0e8adbe364",
-    "title": "한동훈 의원 \"민주당은 '나치'입니까… 사법부 이어 언론도 탄핵하겠다는 것\" - 사이렌스",
+    "postId": "a1be07d66fecda48a2033428ed72b8146042232416136cf4d2f5da28ca1092b3",
+    "title": "여권 일각 文 탈당 집회 추진…친문·친청·조국혁신당 반발 - 이데일리",
     "bot": "jongsuk_pol_bot",
-    "runId": "48502208030",
-    "sentAt": "2026-12-10T08:11:17.654Z"
+    "runId": "48503760541",
+    "sentAt": "2026-12-10T08:21:17.397Z"
   }
 }
