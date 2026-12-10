@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-10T04:31:14.383Z",
+  "lastCheckedAt": "2026-12-10T04:41:17.001Z",
   "seenPostIds": {
-    "d781b190f7b2b4856b078799517fab0f527b32e8adad14f33f67fecd034c9e49": {
-      "seenAt": "2026-12-07T07:11:15.976Z",
-      "title": "[SNS 정치 칼럼] 노무현 트라우마와 문재인 반면교사: 유시민과 이재명, 돌아올 수 없는 강을 건넜나? - SNS 타임즈",
-      "targetName": "이재명"
-    },
-    "973f995298da9e460a29582a0e97be2670ad648694fa8c2e52da18cb165c1551": {
-      "seenAt": "2026-12-07T07:11:16.622Z",
-      "title": "한동훈 \"한준호 허언증, 사회가 아닌 본인 잘못…장관 후보·의원직 사퇴해야\" - 뉴스핌",
-      "targetName": "한동훈"
-    },
     "f6ae4f335c71de6317be2d8b86ce1e7c047683f91325f05153108d7707caaf9f": {
       "seenAt": "2026-12-07T07:21:17.267Z",
       "title": "[단독] 송영길, KTX 특실 공용테이블에 ′발 올리고 취침′...공공의식 논란 - 시사타파NEWS",
@@ -2510,33 +2500,19 @@
       "seenAt": "2026-12-10T04:31:16.832Z",
       "title": "김민석, 총선 앞두고 인적 쇄신 강조…\"세대교체가 가장 큰 숙제\" - 데일리안",
       "targetName": "김민석"
+    },
+    "4208acfb62ee2bf82950d652f26e7076dabb76a2d56dd290d03cd09b9b4f71d0": {
+      "seenAt": "2026-12-10T04:41:17.737Z",
+      "title": "김형연 vs 한동훈 ‘조희대 탄핵’ 법리 한판 - 공공뉴스",
+      "targetName": "한동훈"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "4208acfb62ee2bf82950d652f26e7076dabb76a2d56dd290d03cd09b9b4f71d0",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "김형연 vs 한동훈 ‘조희대 탄핵’ 법리 한판 - 공공뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFBWYzFDeHNQTXU5Z1IyZnRsOV9NTTNXVGhPUG91UWQ2dVBmTUk0NkU4akNMUl95NGRqUHV1YnpxRzktcC1MZjFrNkVycjNJTTNjeEZJZ3dEYUI2S2E1UkJuQ0xyaFBLTHR5YmJr0gFuQVVfeXFMUGJQalJHLXl3cW5vdnJBd2VsVnBMNEx1cS1qaEd1U0RMM2VfMHN1eFJHdm1TZndqMVFwM0Z4a21DS3NmVjJhWUdCTi1keHFRb2toQmNpTXNrQmFZajltN3pfeWxONFNuWEc2NGYxN2c?oc=5\" target=\"_blank\">김형연 vs 한동훈 ‘조희대 탄핵’ 법리 한판</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">공공뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWYzFDeHNQTXU5Z1IyZnRsOV9NTTNXVGhPUG91UWQ2dVBmTUk0NkU4akNMUl95NGRqUHV1YnpxRzktcC1MZjFrNkVycjNJTTNjeEZJZ3dEYUI2S2E1UkJuQ0xyaFBLTHR5YmJr0gFuQVVfeXFMUGJQalJHLXl3cW5vdnJBd2VsVnBMNEx1cS1qaEd1U0RMM2VfMHN1eFJHdm1TZndqMVFwM0Z4a21DS3NmVjJhWUdCTi1keHFRb2toQmNpTXNrQmFZajltN3pfeWxONFNuWEc2NGYxN2c?oc=5",
-        "pubDate": "Thu, 10 Dec 2026 02:59:54 GMT",
-        "source": "공공뉴스",
-        "ageHours": 1.5
-      },
-      "delivered": [
-        "8fdc3f4b1dbf2dc5122f780054dd64fe1a8a0fcaad00c76ceb9e5b758b49ecc3"
-      ],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "46f3d5c22d1741df951d70363825c6d35bdb171fc28e21d5ca1c1e69f14e9a19",
-    "title": "김민석, 총선 앞두고 인적 쇄신 강조…\"세대교체가 가장 큰 숙제\" - 데일리안",
+    "postId": "4208acfb62ee2bf82950d652f26e7076dabb76a2d56dd290d03cd09b9b4f71d0",
+    "title": "김형연 vs 한동훈 ‘조희대 탄핵’ 법리 한판 - 공공뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "48472536493",
-    "sentAt": "2026-12-10T04:31:16.513Z"
+    "runId": "48473786095",
+    "sentAt": "2026-12-10T04:41:17.729Z"
   }
 }
