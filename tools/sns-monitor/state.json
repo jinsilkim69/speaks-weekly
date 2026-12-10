@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-10T07:11:17.571Z",
+  "lastCheckedAt": "2026-12-10T07:21:14.597Z",
   "seenPostIds": {
-    "d6551ab55a7a1e0cb38c6918ec390802fe6aacc20b9a01524d8e72f80b6066a0": {
-      "seenAt": "2026-12-07T10:21:15.727Z",
-      "title": "송영길 의원, 신안·울릉·옹진과 섬 발전 정책세미나 개최 - 서울일보",
-      "targetName": "송영길"
-    },
-    "46de693ad7a8e717d9454e02e46fa2d48b4a9bc7145c85a0bb8cc21e5f269572": {
-      "seenAt": "2026-12-07T10:21:16.361Z",
-      "title": "Fact check: Trump says economic data was purposely faked before the midterm - Houston Chronicle",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "5cae5d2cc5759596385ca39e2f5ada4c0045a3c2389fa76c6af43ebbaf1cb0f3": {
-      "seenAt": "2026-12-07T10:41:15.906Z",
-      "title": "김민석 “분열적 언어·태도 금물”… 친청계 “결자해지 해야” - 세계일보",
-      "targetName": "김민석"
-    },
     "1f067e1aa9306ad2667230c26e687b0adc6d2833efe4d9d2aad8aea3adcae99b": {
       "seenAt": "2026-12-07T10:41:16.531Z",
       "title": "이 대통령, 靑 관저 첫 출근…김민석·정청래 만찬 - 연합뉴스",
@@ -2515,47 +2500,24 @@
       "seenAt": "2026-12-10T07:11:20.573Z",
       "title": "김민석 \"세대교체가 사명…국회에 새 얼굴 더 많이 참여해야\" - 연합뉴스TV",
       "targetName": "김민석"
+    },
+    "6b2e98cf6bd95f7b9871ddbc677ea9337bc93eae926af35e72ddd9a97b7a101f": {
+      "seenAt": "2026-12-10T07:21:15.833Z",
+      "title": "국회 차량 폭발 사건, “김민석 당대표가 국민의힘 당원 3천 명의 서명을 높이 평가했다” [국회 풍경] - 경향신문",
+      "targetName": "김민석"
+    },
+    "eede0d65c4d6a1c76b4f6e130c5a502731a74b820869f7e8f3fdacdf64fcbcc4": {
+      "seenAt": "2026-12-10T07:21:16.521Z",
+      "title": "송영길 “PX 물품 되팔이 안돼...부정유통방지법 대표 발의” - 헤럴드경제 미주판",
+      "targetName": "송영길"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "6b2e98cf6bd95f7b9871ddbc677ea9337bc93eae926af35e72ddd9a97b7a101f",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "국회 차량 폭발 사건, “김민석 당대표가 국민의힘 당원 3천 명의 서명을 높이 평가했다” [국회 풍경] - 경향신문",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vYUt4MXZwTWtXTzZ5QzM3dGpfWllKaWE4THlWN2oySmIwdVZEVG9hUE85YVFlMl9FanBLZEZLSTNaeFNScUUtdVZERE1MQkk0N0NXb0tVNHUxZw?oc=5\" target=\"_blank\">국회 차량 폭발 사건, “김민석 당대표가 국민의힘 당원 3천 명의 서명을 높이 평가했다” [국회 풍경]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">경향신문</font>",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vYUt4MXZwTWtXTzZ5QzM3dGpfWllKaWE4THlWN2oySmIwdVZEVG9hUE85YVFlMl9FanBLZEZLSTNaeFNScUUtdVZERE1MQkk0N0NXb0tVNHUxZw?oc=5",
-        "pubDate": "Thu, 10 Dec 2026 05:40:00 GMT",
-        "source": "경향신문",
-        "ageHours": 1.5
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "eede0d65c4d6a1c76b4f6e130c5a502731a74b820869f7e8f3fdacdf64fcbcc4",
-        "targetId": "song_younggil",
-        "targetName": "송영길",
-        "targetTitle": "소나무당 대표",
-        "title": "송영길 “PX 물품 되팔이 안돼...부정유통방지법 대표 발의” - 헤럴드경제 미주판",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CbGRyVUpqVEU1OEFBck9MMzVoaHFNQmtGeWVnejZwNERKaFppcGFLb2VNZDZrOWFSV3JIUmNFTFd2UjQ5d1VYWFE0c1U3aW9kQlNGN1lmak9JWU5VMERKZA?oc=5\" target=\"_blank\">송영길 “PX 물품 되팔이 안돼...부정유통방지법 대표 발의”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">헤럴드경제 미주판</font>",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CbGRyVUpqVEU1OEFBck9MMzVoaHFNQmtGeWVnejZwNERKaFppcGFLb2VNZDZrOWFSV3JIUmNFTFd2UjQ5d1VYWFE0c1U3aW9kQlNGN1lmak9JWU5VMERKZA?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 13:57:00 GMT",
-        "source": "헤럴드경제 미주판",
-        "ageHours": 17.2
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "1a016e18a907d20d4b568b69a82e850673f43eb43b7342fac415c88638d6c8cd",
-    "title": "김민석 \"세대교체가 사명…국회에 새 얼굴 더 많이 참여해야\" - 연합뉴스TV",
+    "postId": "eede0d65c4d6a1c76b4f6e130c5a502731a74b820869f7e8f3fdacdf64fcbcc4",
+    "title": "송영길 “PX 물품 되팔이 안돼...부정유통방지법 대표 발의” - 헤럴드경제 미주판",
     "bot": "jongsuk_pol_bot",
-    "runId": "48493457957",
-    "sentAt": "2026-12-10T07:11:20.216Z"
+    "runId": "48494873360",
+    "sentAt": "2026-12-10T07:21:16.166Z"
   }
 }

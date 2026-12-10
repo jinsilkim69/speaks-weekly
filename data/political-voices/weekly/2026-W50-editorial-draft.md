@@ -8464,3 +8464,29 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 국회 차량 폭발 사건, “김민석 당대표가 국민의힘 당원 3천 명의 서명을 높이 평가했다” [국회 풍경] - 경향신문
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 국회 차량 폭발 사건, “김민석 당대표가 국민의힘 당원 3천 명의 서명을 높이 평가했다”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vYUt4MXZwTWtXTzZ5QzM3dGpfWllKaWE4THlWN2oySmIwdVZEVG9hUE85YVFlMl9FanBLZEZLSTNaeFNScUUtdVZERE1MQkk0N0NXb0tVNHUxZw?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길 “PX 물품 되팔이 안돼...부정유통방지법 대표 발의” - 헤럴드경제 미주판
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 “PX 물품 되팔이 안돼...부정유통방지법 대표 발의”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CbGRyVUpqVEU1OEFBck9MMzVoaHFNQmtGeWVnejZwNERKaFppcGFLb2VNZDZrOWFSV3JIUmNFTFd2UjQ5d1VYWFE0c1U3aW9kQlNGN1lmak9JWU5VMERKZA?oc=5)
+
+---
+
