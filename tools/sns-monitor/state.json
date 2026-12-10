@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-10T04:51:15.181Z",
+  "lastCheckedAt": "2026-12-10T05:01:20.722Z",
   "seenPostIds": {
     "9de2404b43f32d15ebe69c8fb72dce02c484fdd6e19a6eadb0763775bcfb9a1d": {
       "seenAt": "2026-12-07T07:21:17.960Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-10T04:41:17.737Z",
       "title": "김형연 vs 한동훈 ‘조희대 탄핵’ 법리 한판 - 공공뉴스",
       "targetName": "한동훈"
+    },
+    "0e4b16439e87a968ccc73b211bbf51b9d94db4789312c188e3b22502e4a4f9ab": {
+      "seenAt": "2026-12-10T05:01:22.194Z",
+      "title": "김형연 vs 한동훈 ‘조희대 탄핵’ 법리 한판 - 공공뉴스",
+      "targetName": "한동훈"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "4208acfb62ee2bf82950d652f26e7076dabb76a2d56dd290d03cd09b9b4f71d0",
+    "postId": "0e4b16439e87a968ccc73b211bbf51b9d94db4789312c188e3b22502e4a4f9ab",
     "title": "김형연 vs 한동훈 ‘조희대 탄핵’ 법리 한판 - 공공뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "48473786095",
-    "sentAt": "2026-12-10T04:41:17.729Z"
+    "runId": "48476287821",
+    "sentAt": "2026-12-10T05:01:21.593Z"
   }
 }

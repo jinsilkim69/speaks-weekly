@@ -8113,3 +8113,16 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 김형연 vs 한동훈 ‘조희대 탄핵’ 법리 한판 - 공공뉴스
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김형연 vs 한동훈 ‘조희대 탄핵’ 법리 한판
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTFBiUGpSRy15d3Fub3ZyQXdlbFZwTDRMdXEtamhHdVNETDNlXzBzdXhSR3ZtU2Z3ajFRcDNGeGttQ0tzZlYyYVlHQk4tZHhxUW9raEJjaU1za0JhWWo5bTd6X3lsTjRTblhHNjRmMTdn0gFuQVVfeXFMUGJQalJHLXl3cW5vdnJBd2VsVnBMNEx1cS1qaEd1U0RMM2VfMHN1eFJHdm1TZndqMVFwM0Z4a21DS3NmVjJhWUdCTi1keHFRb2toQmNpTXNrQmFZajltN3pfeWxONFNuWEc2NGYxN2c?oc=5)
+
+---
+
