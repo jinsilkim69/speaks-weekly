@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-10T01:41:27.250Z",
+  "lastCheckedAt": "2026-12-10T01:51:16.737Z",
   "seenPostIds": {
-    "ab48687454f88c92502258b64bb25a5402372c796345ca2f785e1cc91bf98cac": {
-      "seenAt": "2026-12-07T05:01:18.457Z",
-      "title": "김민석 때리며 靑 겨눈 정청래 - 조선일보",
-      "targetName": "김민석"
-    },
-    "dba82a2feaeaff7b1882c97c874f3a9aef5acc218d4f47e774bbcec49334a760": {
-      "seenAt": "2026-12-07T05:11:34.803Z",
-      "title": "Trump reveals stunning vision for Lincoln Memorial waterfront promenade - Fox News",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "79cdc31ec490b4ddfd41501931b0ffdb38007f885b2d1d8344ab8e9f79630bf9": {
       "seenAt": "2026-12-07T05:11:35.563Z",
       "title": "김민석 \"한준호 삶 객관적 평가\"…한동훈 \"또다시 명언\" - 국제뉴스",
@@ -2510,14 +2500,46 @@
       "seenAt": "2026-12-10T01:41:30.145Z",
       "title": "김형연 국회의원(조국혁신당), 전자금융사고도 해킹처럼 인지 후 24시간 이내 보고 법제화하는「전자금융거래법 일부개정안」대표발의 - 의정일보",
       "targetName": "조국"
+    },
+    "c680db10db47f744c2b46105669de1041ee045798005c4bd30dac24fd9a5edfb": {
+      "seenAt": "2026-12-10T01:51:17.834Z",
+      "title": "장동혁, 사관학교 통합 반대집회 참석 놓고 한동훈과 신경전? - 프레시안",
+      "targetName": "한동훈"
+    },
+    "001744ff9efe5c5b423a424d1553edb210b7a4ca198692b10c3d1ffe01a385be": {
+      "seenAt": "2026-12-10T01:51:18.455Z",
+      "title": "정청래, 김민석 해명에 “소도 웃을 일…‘3자 비밀연합’은 독백이었나” - 한겨레",
+      "targetName": "김민석"
+    },
+    "1adc94ccc140261d6cf28e05ac71f31a4bdcd357594718d58dc4e398b7564fd4": {
+      "seenAt": "2026-12-10T01:51:19.068Z",
+      "title": "이 대통령 중재 이틀 만에 다시 충돌…정청래 “소도 웃을 일” 김민석 직격 - 중앙일보",
+      "targetName": "정청래"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "a8d904564606d82dc4cf8ea579cae3968fadb8c47bcce72f4cc6de1abbea4640",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "김민석에 다시 포문 연 정청래… `휴전` 물 건너 간 여당 내분 - 부산일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE5UOFBFRXhWaEFQRDQ5Zk1wLU9aZ2NKREtCeklab0pZa2czYWJYLVF0RFlzUDdXZEQtZGZ5bXNSYy1EX3RyMkMzN1BsaDJTM1BWRmI5UDIzNFBoLXY4WlllelZKaHV6RUljTHF3cnZrb1ZkQkNZTjZ1a3VwUQ?oc=5\" target=\"_blank\">김민석에 다시 포문 연 정청래… `휴전` 물 건너 간 여당 내분</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">부산일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UOFBFRXhWaEFQRDQ5Zk1wLU9aZ2NKREtCeklab0pZa2czYWJYLVF0RFlzUDdXZEQtZGZ5bXNSYy1EX3RyMkMzN1BsaDJTM1BWRmI5UDIzNFBoLXY4WlllelZKaHV6RUljTHF3cnZrb1ZkQkNZTjZ1a3VwUQ?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 09:28:52 GMT",
+        "source": "부산일보",
+        "ageHours": 16.4
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "34ab31e3639a30f6db62bdabb8a991ab4a33121b4fd451a36e5b8c31a80e4dd4",
-    "title": "김형연 국회의원(조국혁신당), 전자금융사고도 해킹처럼 인지 후 24시간 이내 보고 법제화하는「전자금융거래법 일부개정안」대표발의 - 의정일보",
+    "postId": "1adc94ccc140261d6cf28e05ac71f31a4bdcd357594718d58dc4e398b7564fd4",
+    "title": "이 대통령 중재 이틀 만에 다시 충돌…정청래 “소도 웃을 일” 김민석 직격 - 중앙일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "48450393196",
-    "sentAt": "2026-12-10T01:41:29.764Z"
+    "runId": "48451739678",
+    "sentAt": "2026-12-10T01:51:18.769Z"
   }
 }

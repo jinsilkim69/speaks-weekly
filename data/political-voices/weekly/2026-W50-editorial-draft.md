@@ -7736,3 +7736,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 장동혁, 사관학교 통합 반대집회 참석 놓고 한동훈과 신경전? - 프레시안
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 장동혁, 사관학교 통합 반대집회 참석 놓고 한동훈과 신경전?
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiekFVX3lxTFBOOHZpcnVxZUN6enNONG1peWYtbWxmek9xc25HTXFucHVmeXVZN1Zkb1JMbFg2b0xvbDhKYkNJZ2JHdGRtbnlTWW9hVzJYSHhqRGtKa2QzYTFJbWVyNUhIRUxoUnFybnlRRU9VMDZaZW1ONWFoY29SdHRB?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 정청래, 김민석 해명에 “소도 웃을 일…‘3자 비밀연합’은 독백이었나” - 한겨레
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 김민석 해명에 “소도 웃을 일…‘3자 비밀연합’은 독백이었나”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidEFVX3lxTE1jUGZDSTVBRWpoRWZwNnBhQ19XSUdFWFZjdUVtbkJvMlpXcjVjbjR3SkhOZFZGNVlhZjVJVG1CcndscjdSaGxGQ0J2YUhCQWxQc05mZXF3ZFozeXdLUTlGeDVlQXhlSE1PcGsyS3FRbXRlNkcz?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 이 대통령 중재 이틀 만에 다시 충돌…정청래 “소도 웃을 일” 김민석 직격 - 중앙일보
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이 대통령 중재 이틀 만에 다시 충돌…정청래 “소도 웃을 일” 김민석 직격
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OVlhpMWsyYl9FYkpWRDJoRk1TdGdrYno3QVlzeENtNzhyT1FTZURnb3J1eDVyX0tNUHNPMFU0MGxON0JHdHU1blJzWlpyOUZoM0gwNXRR?oc=5)
+
+---
+
