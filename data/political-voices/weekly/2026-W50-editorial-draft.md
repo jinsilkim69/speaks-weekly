@@ -8750,3 +8750,16 @@
 
 ---
 
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** '가' 표기 된 투표용지 공개하는 신장식 대표 - 데일리안
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '가' 표기 된 투표용지 공개하는 신장식 대표
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMimAJBVV95cUxOZmhNMFE3VUFhYXF4aXRNeThHWUI2OGw4bTlfMzc4ME92U3VxN2xVY0I0Z1BNa2MwZGcyanFBd0ltaVloX2xfTXhhOGRnWVF5N3d0S21FZzF0ZUw0OE9PbWkwZHdGdlJ5enAtc1lGanRWa25aQXBaZHNSU210UVZ6S2ltOWVub2xCUXMwWDdfZ1RhekNLU3BjdXdhY0gycTJYbGlEd1hGRDBXX3U0cEtnVFE2NU9VX2s5SWNBNE45a3lvNlMyWkg1bldQTTg3Q1VXZTZaWU9ISThiY2swWVNnVHF0YXlHYWh0dmtXSGtvRWJUQnJMeWFVT0JLamdHS2JQRlpZc1lGME9nT0lOTmVsc3Y4OEd6OXdH?oc=5)
+
+---
+
