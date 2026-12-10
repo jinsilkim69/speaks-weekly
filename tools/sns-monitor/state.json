@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-10T21:11:23.896Z",
+  "lastCheckedAt": "2026-12-10T21:21:20.834Z",
   "seenPostIds": {
     "e769e3097783696999a550fa1b17baff4ad01b8510511841dc6b096123d4e62f": {
       "seenAt": "2026-12-07T23:41:26.317Z",
@@ -2500,14 +2500,19 @@
       "seenAt": "2026-12-10T21:01:23.745Z",
       "title": "Trump says he wants to change ICE's name to 'NICE' - The National News Desk",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "40bce707e8590c097c068436fef9024bc420aeea5e742c6f45529472e08d9ec8": {
+      "seenAt": "2026-12-10T21:21:22.632Z",
+      "title": "Trump blames Fed’s ‘INSANE’ rates policy for stock market slide - The Hill",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "6109618045ff6b680a89f40a9cf77bf5cabeb94cffa55251e4c3bdc9c1218260",
-    "title": "Trump says he wants to change ICE's name to 'NICE' - The National News Desk",
+    "postId": "40bce707e8590c097c068436fef9024bc420aeea5e742c6f45529472e08d9ec8",
+    "title": "Trump blames Fed’s ‘INSANE’ rates policy for stock market slide - The Hill",
     "bot": "jongsuk_pol_bot",
-    "runId": "48646505962",
-    "sentAt": "2026-12-10T21:01:23.129Z"
+    "runId": "48650322328",
+    "sentAt": "2026-12-10T21:21:21.992Z"
   }
 }
