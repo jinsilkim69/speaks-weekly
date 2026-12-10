@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-10T13:01:24.728Z",
+  "lastCheckedAt": "2026-12-10T13:11:16.142Z",
   "seenPostIds": {
-    "c6fe21800ef879a7be4ca36ddcf1a03ca80d0efb479bed92949ddced4e0a8493": {
-      "seenAt": "2026-12-07T20:51:19.607Z",
-      "title": "Trump Abruptly Cut Off Press Pool So He Could Go Nuts Online - The New Republic",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "2e9e2e650e78454e17ca2f4d999e4e6616187037d4c5613decf6299301db80bb": {
-      "seenAt": "2026-12-07T20:51:20.190Z",
-      "title": "Trump says a shutdown would force U.S. troops home. Pentagon guidance says otherwise. - Axios",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "6489df62e38b344b0fe2ed583e49204a2111eeff49babca183755befac7ebcb1": {
       "seenAt": "2026-12-07T21:11:19.159Z",
       "title": "곧바로 청와대 저격한 정청래 “하도 찍자고 해서⋯사진 유출 유감” - 국민일보",
@@ -2510,14 +2500,24 @@
       "seenAt": "2026-12-10T13:01:27.198Z",
       "title": "한동훈 \"사법부 이어 언론도 탄핵하겠다는 것…민주당은 나치인가\" - 대전일보",
       "targetName": "한동훈"
+    },
+    "1aa50b3f2458a274240b35a4ba33eec857f0791f9fcaf50c35173d5c96209251": {
+      "seenAt": "2026-12-10T13:11:17.327Z",
+      "title": "[김종석의 샷]“지금도 법사위원장?”…정청래·송석준 또 설전 - 채널A",
+      "targetName": "정청래"
+    },
+    "a48f03fa8fa167662e5413dd5e5fbed688a7c960e179eee10a303667c0d6c858": {
+      "seenAt": "2026-12-10T13:11:18.018Z",
+      "title": "조국혁신당 \"대법원장도 법전 위에 설 수 없어…헌재 판단 끝까지 책임\" - 한국사회복지저널",
+      "targetName": "조국"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "f4d69d300859aa63b616091e9aa5d4f12fe34b8f3a1f1602d049f87710fb0ac9",
-    "title": "한동훈 \"사법부 이어 언론도 탄핵하겠다는 것…민주당은 나치인가\" - 대전일보",
+    "postId": "a48f03fa8fa167662e5413dd5e5fbed688a7c960e179eee10a303667c0d6c858",
+    "title": "조국혁신당 \"대법원장도 법전 위에 설 수 없어…헌재 판단 끝까지 책임\" - 한국사회복지저널",
     "bot": "jongsuk_pol_bot",
-    "runId": "48551637584",
-    "sentAt": "2026-12-10T13:01:26.849Z"
+    "runId": "48553426949",
+    "sentAt": "2026-12-10T13:11:17.681Z"
   }
 }

@@ -9153,3 +9153,29 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** [김종석의 샷]“지금도 법사위원장?”…정청래·송석준 또 설전 - 채널A
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] “지금도 법사위원장?”…정청래·송석준 또 설전
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VSTZDazM1YVBNYWExS1JwdVprYVlXRG1sMGRXaFV2amE4b25EY19INks1ZDNaamU0X2hTOUdjZV9IQUZEeHhMUVQtRWhOMEJBbmhMeVFfemtzSFQ3N0HSAWNBVV95cUxQNEl6NWozX2JmX0JHSkhtLUsxYVo2VkozSXd5QXBiRlUtaVFWYlNOTmd3NzY1X0c2d08xMEpRcWJRUm5pRy1VM1duQWEwZWNBQ2ppMVBubFBRdzNwakppZHVkcmM?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당 "대법원장도 법전 위에 설 수 없어…헌재 판단 끝까지 책임" - 한국사회복지저널
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당 "대법원장도 법전 위에 설 수 없어…헌재 판단 끝까지 책임"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE5nUC13cEZ1ZVgydFlWQXV2Q1VzZ2JfT1g2aFNOOEhPWjVMQUZJRldxNGZ3NnhNQnJvUXk0Mk5MeWxFOVNLQVFQR1hwbzBXZzBqb292dVZWM2xNZ3hCSVNMbXRIelpBaDA1Y2Rv?oc=5)
+
+---
+
