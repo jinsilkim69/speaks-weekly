@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-10T12:31:29.372Z",
+  "lastCheckedAt": "2026-12-10T12:41:15.994Z",
   "seenPostIds": {
-    "5f2a8ed76915f08c7a350c9219eced2246f8ebf9e7a30ed5fd68b5b177b5f28b": {
-      "seenAt": "2026-12-07T19:41:19.038Z",
-      "title": "청와대가 제공한 사진에 ‘유출’이라는 정청래…“이렇게까지 변명해야 하나” - 주간경향",
-      "targetName": "정청래"
-    },
-    "2bd137e06c57ba693fd54aaeab71c101f5cd6c154ba7fca7cba7f9e6bc8b958b": {
-      "seenAt": "2026-12-07T19:51:19.147Z",
-      "title": "Trump threatens troop withdrawals, ending Ukraine aid under shutdown - USA Today",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "9fbd4ad6b166f4a1c10c77c01de28eae5e32198dc12f30fbb3f472ce2dfca16f": {
       "seenAt": "2026-12-07T19:51:19.992Z",
       "title": "GALLERY: Trump shares new renderings for Lincoln Memorial promenade as latest D.C. project - KGAN",
@@ -2510,14 +2500,19 @@
       "seenAt": "2026-12-10T12:31:31.198Z",
       "title": "김민석, 조희대 탄핵안 가결에 “무거운 결단…헌재, 엄중한 판단 기대” - 시사저널",
       "targetName": "김민석"
+    },
+    "b2cc6bfc64fe19225f0b0bd1780f5cdd85b5b56c698a485543f276f4e345bcee": {
+      "seenAt": "2026-12-10T12:41:17.563Z",
+      "title": "민주당의 '조희대 탄핵' 보도 비판에 한동훈 \"나치인가?\" - OhmyNews",
+      "targetName": "한동훈"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "d2397677c69fffd3ba87ac52d1eb040df82e9db9e715bbdaa25881757e0334a6",
-    "title": "김민석, 조희대 탄핵안 가결에 “무거운 결단…헌재, 엄중한 판단 기대” - 시사저널",
+    "postId": "b2cc6bfc64fe19225f0b0bd1780f5cdd85b5b56c698a485543f276f4e345bcee",
+    "title": "민주당의 '조희대 탄핵' 보도 비판에 한동훈 \"나치인가?\" - OhmyNews",
     "bot": "jongsuk_pol_bot",
-    "runId": "48546381553",
-    "sentAt": "2026-12-10T12:31:30.864Z"
+    "runId": "48548117242",
+    "sentAt": "2026-12-10T12:41:16.786Z"
   }
 }

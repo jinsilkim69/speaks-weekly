@@ -9075,3 +9075,16 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 민주당의 '조희대 탄핵' 보도 비판에 한동훈 "나치인가?" - OhmyNews
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 민주당의 '조희대 탄핵' 보도 비판에 한동훈 "나치인가?"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTE95MEJic3Nyc18tcVBwTWFUX0hjcXZIVFpfVmM1ZWZ3Rk9tSWV0QVBHX0pKVjVtbWZQVnZSQ0E2NmNPcktzbUdjaDY2T2JQMUJ0d2VqUnJHY0dFdU1PWXBnclpvRFh1U2R6bWphZ3V2QUVaM09xZ2tz0gF0QVVfeXFMTk1jbS12RUxYRGRIWGRlWGJkUEhFOWx4OVVJOXpvZ0ZSdVhick5TYzY1SmpiR2tOSlJJNXQzVlhTbzdtazExZlNyRFdQX3IyYW5XRjNnMWNycXdPR2NsdlFhUDd6bjBjUHNxdE92N3poZ29RU1Q?oc=5)
+
+---
+
