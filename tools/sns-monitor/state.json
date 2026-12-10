@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-10T15:51:16.209Z",
+  "lastCheckedAt": "2026-12-10T16:01:25.918Z",
   "seenPostIds": {
     "761fa3975d1b5a67231086bebfcbeb57a184aea52a5671634b54f05c5febecd1": {
       "seenAt": "2026-12-07T22:41:22.376Z",
@@ -2502,12 +2502,31 @@
       "targetName": "정청래"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "0deadad3675245b5826f6402e79b84ca06973219e639e815c27bd629ae8fa8a8",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "'조국 배신 논란' 금메달 스타, 막상 '아시아인 폭행 사망사건' 침묵 '도대체 왜'... \"폭력으로 맞서면 안 돼\" 비판 일자 급히 입장문 - 머니투데이",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9SN0Q1dUEzMi1NN2dWSFVPSVRxUVpEZTEzNkRLc3JwYkVTbzJJTzRLNFg2aTFnbVVRRXo4TUFQUDlnbDNjdVlOeTU5azREWEUtQUt4MGRRMEFOMl9LZkpVeG43bEM1eUx6SWfSAW9BVV95cUxNbGZ0d2cwWjNXUUcyVjhPaUl5eEx5am1HRGF6aVV4MnpISXpmUmNoRkowM002SEMzcGszTDU0S3FDYUhpTmt5UjZJNUl5MnlSTkM5WVRULUFQUklBY0F6NV9PTVdmY2VjbWh6TVhpNXM?oc=5\" target=\"_blank\">'조국 배신 논란' 금메달 스타, 막상 '아시아인 폭행 사망사건' 침묵 '도대체 왜'... \"폭력으로 맞서면 안 돼\" 비판 일자 급히 입장문</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">머니투데이</font>",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SN0Q1dUEzMi1NN2dWSFVPSVRxUVpEZTEzNkRLc3JwYkVTbzJJTzRLNFg2aTFnbVVRRXo4TUFQUDlnbDNjdVlOeTU5azREWEUtQUt4MGRRMEFOMl9LZkpVeG43bEM1eUx6SWfSAW9BVV95cUxNbGZ0d2cwWjNXUUcyVjhPaUl5eEx5am1HRGF6aVV4MnpISXpmUmNoRkowM002SEMzcGszTDU0S3FDYUhpTmt5UjZJNUl5MnlSTkM5WVRULUFQUklBY0F6NV9PTVdmY2VjbWh6TVhpNXM?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 15:45:00 GMT",
+        "source": "머니투데이",
+        "ageHours": 0.3
+      },
+      "delivered": [
+        "7feb08519b5a3fb6ed164637254ee2b714d6a2d9ee36ef370074d084638ccc5a"
+      ],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "f15e7ecf39410e5ed299f31ba62d7a94c5231b2477b41d86c7eb3c3970d446f5",
-    "title": "정청래 \"김민석 ‘반분신’ 해명, 소도 웃을 일…화끈하게 공개 사과하라\" - JTBC",
+    "postId": "0deadad3675245b5826f6402e79b84ca06973219e639e815c27bd629ae8fa8a8",
+    "title": "'조국 배신 논란' 금메달 스타, 막상 '아시아인 폭행 사망사건' 침묵 '도대체 왜'... \"폭력으로 맞서면 안 돼\" 비판 일자 급히 입장문 - 머니투데이",
     "bot": "jongsuk_pol_bot",
-    "runId": "48572837286",
-    "sentAt": "2026-12-10T14:51:18.104Z"
+    "runId": "48587350866",
+    "sentAt": "2026-12-10T16:01:26.846Z"
   }
 }
