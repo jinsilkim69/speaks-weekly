@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-10T12:11:16.485Z",
+  "lastCheckedAt": "2026-12-10T12:21:22.238Z",
   "seenPostIds": {
     "5f2a8ed76915f08c7a350c9219eced2246f8ebf9e7a30ed5fd68b5b177b5f28b": {
       "seenAt": "2026-12-07T19:41:19.038Z",
@@ -2502,7 +2502,26 @@
       "targetName": "이재명"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "ff8200c128e290e3869a6fc53610c1d457e2dcc0ff3b3cdf5d61801f3811398d",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "김민석, 曺탄핵안 가결에 \"엄중한 헌재 판단 기대\" - 연합뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yUzFWRF9Sc1dGbnJoQ1lTVXRGcFFSbHd3aWJHSUdQWTRUVGdwc2pZTXhQZEtLZUswM053UWhKM2FoNTRKbGtjU1lka01qVndiYUYtbkpCN2YwLWPSAWBBVV95cUxPVnFiTnVib2E5XzM5SmZRTGpQYVdxM1paOEN5Sk81Y01vVk9kRlVhd1ZxUDZmU1NSQUpweHFGa0s1UXY5ZGtkRzd4V0EzVU9KRlBQOTE4bTJsV2t0c3lObko?oc=5\" target=\"_blank\">김민석, 曺탄핵안 가결에 \"엄중한 헌재 판단 기대\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yUzFWRF9Sc1dGbnJoQ1lTVXRGcFFSbHd3aWJHSUdQWTRUVGdwc2pZTXhQZEtLZUswM053UWhKM2FoNTRKbGtjU1lka01qVndiYUYtbkpCN2YwLWPSAWBBVV95cUxPVnFiTnVib2E5XzM5SmZRTGpQYVdxM1paOEN5Sk81Y01vVk9kRlVhd1ZxUDZmU1NSQUpweHFGa0s1UXY5ZGtkRzd4V0EzVU9KRlBQOTE4bTJsV2t0c3lObko?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 09:42:07 GMT",
+        "source": "연합뉴스",
+        "ageHours": 2.7
+      },
+      "delivered": [
+        "8fdc3f4b1dbf2dc5122f780054dd64fe1a8a0fcaad00c76ceb9e5b758b49ecc3"
+      ],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
     "postId": "c4a8c26f6922026d5afb8189428fbd8594947e967d4341bca6e8e346f96a2657",
     "title": "추미애 지사, 이재명 대통령에게 지방재정 위기 극복 위한 4대 현안 건의 - 경기평화신문",
