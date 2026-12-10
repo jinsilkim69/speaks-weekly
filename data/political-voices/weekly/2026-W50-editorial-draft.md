@@ -8321,3 +8321,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 “86세대 주축 시대 변해…국회·당에 새 세대 더 많이 참여시킬 것” - 서울경제
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 “86세대 주축 시대 변해…국회·당에 새 세대 더 많이 참여시킬 것”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5CaEdOWkFBZ1hWVEM3WFczMzlYV0YwVkw4MjJpb0xad2xzT2dIQVZvblV6dDlfXzJCRzM2TE91WERsSEo4LXpldm9IRzhsZm91cFHSAVNBVV95cUxQRVRBZmVMa0pSUzktQnUyQ3RyVWlLTjhYSlZST3ZHU3dTVjZ0ZUxlNDlhRlpiVDBqYzU4ZU0ta21sV1JUVHpzRkhsa2NucnRPR2tpaw?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 “생활비 대책반 내가 처음”…2년 전부터 있었다 - 주간경향
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 “생활비 대책반 내가 처음”…2년 전부터 있었다
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1VYk5RZktDN0R0bVJZN3hjNXlVS0tZRlh6bnBIdEtzTmZfdmtNMlpMSk9PTE90WTBJUHg0Qm9wSGY5R0ZWRnItOW56X0NqNmV3M3RJNm9YNC1xZkFxaFE?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** [단독] 송영길, KTX 특실 공용테이블에 ′발 올리고 취침′...공공의식 논란 - 시사타파NEWS
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길, KTX 특실 공용테이블에 ′발 올리고 취침′...공공의식 논란
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1THZyYmJLc1RnRXVJZTRGQzEyVEpMMEZRQ3JDX1VjcDJPT2FnUXd6aXVtb3VoajdOTk5wYXJyQkNzSnRzQ3ROSlVkeGMtSUV4RmN1SHdCRHhFVENuSWNiaFZB?oc=5)
+
+---
+
