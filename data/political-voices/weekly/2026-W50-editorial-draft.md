@@ -9088,3 +9088,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 청주에 떴다! 비를 뚫고… 국민 만나러 왔어요~! ☔️ #이재명#대통령#청주#국민#ktv#이매진 - YouTube - Howl.Link
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 청주에 떴다! 비를 뚫고… 국민 만나러 왔어요~! ☔️ #이재명#대통령#청주#국민#ktv#이매진
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBkckw1Zmp0YmhhTk4zQnctVTVmWUZ1U19kdXNYU09FSXRnXzBuT0VpOGVQLXVmZk84c0I4?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** “얕은 법률 실력” vs “누구든 상대”…한동훈·김형연, ‘조희대 탄핵’ 공개토론 가나 - 매일경제
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] “얕은 법률 실력” vs “누구든 상대”…한동훈·김형연, ‘조희대 탄핵’ 공개토론 가나
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1iYUJUNk10ZWQtT2tCQ2V4OUk3VmJXRGczTlBCWTkyM2hnVEduNXVsU3RwcGFXTTBGUDJBWWhQOVBNbmdiZVE?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 "역사적 사명감으로 무거운 결단…헌재, 엄중한 판단 기대" - 연합인포맥스
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "역사적 사명감으로 무거운 결단…헌재, 엄중한 판단 기대"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMicEFVX3lxTE10cmppeXNBUl9qbzlUamJfR1NzUmZFOTFrazF5Mi1NQTZ0akVqWl9uY1g3Mmwwa05NOUZTVElzalctMjdLallZcUNDZ3Uyd0lpOTlBV3pMdGxNREtEbTh4MjZzQ29WWUlNZzBIemkzcmE?oc=5)
+
+---
+

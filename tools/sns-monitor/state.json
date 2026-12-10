@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-10T12:41:15.994Z",
+  "lastCheckedAt": "2026-12-10T12:51:15.395Z",
   "seenPostIds": {
-    "9fbd4ad6b166f4a1c10c77c01de28eae5e32198dc12f30fbb3f472ce2dfca16f": {
-      "seenAt": "2026-12-07T19:51:19.992Z",
-      "title": "GALLERY: Trump shares new renderings for Lincoln Memorial promenade as latest D.C. project - KGAN",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "7b546def0ab5fd7e210f70afeb7c044d34412a11892a8f3d3daab12798511629": {
       "seenAt": "2026-12-07T20:31:17.675Z",
       "title": "李, 김민석·정청래 6시간 중재…‘반분신 사과’로 갈등 봉합 국면 - 중앙일보",
@@ -2505,14 +2500,46 @@
       "seenAt": "2026-12-10T12:41:17.563Z",
       "title": "민주당의 '조희대 탄핵' 보도 비판에 한동훈 \"나치인가?\" - OhmyNews",
       "targetName": "한동훈"
+    },
+    "872e814c1c9d68f80e08b21cdcbc78a264e4da1b0690bf0975b8c8780fcb04b5": {
+      "seenAt": "2026-12-10T12:51:16.713Z",
+      "title": "청주에 떴다! 비를 뚫고… 국민 만나러 왔어요~! ☔️ #이재명#대통령#청주#국민#ktv#이매진 - YouTube - Howl.Link",
+      "targetName": "이재명"
+    },
+    "3407076e71beb475ea76c14083ccea775e4810146b80d911b7c35194b88a7551": {
+      "seenAt": "2026-12-10T12:51:17.364Z",
+      "title": "“얕은 법률 실력” vs “누구든 상대”…한동훈·김형연, ‘조희대 탄핵’ 공개토론 가나 - 매일경제",
+      "targetName": "한동훈"
+    },
+    "fb7d9492bc7fe2813bb49e30f1a46df8ff650d6bbd9f23ac8393d85b28297663": {
+      "seenAt": "2026-12-10T12:51:18.018Z",
+      "title": "김민석 \"역사적 사명감으로 무거운 결단…헌재, 엄중한 판단 기대\" - 연합인포맥스",
+      "targetName": "김민석"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "c4288d9d51bad43c7e358f7f02a4c07b5ff1eccad69b2f84a56773dc17ab1285",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "김민석 \"역사적 사명감으로 결단…헌재 엄중 판단 기대\" - OBC 뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9SOFhVTTFLUjlORExWMDdVVEplOVdFOFh2M3dTa0hkY285SnBoaHprZXItSmFQVmN5VktEQnMtZ3l6cXB1Zzk0UXk2UlByRDRTekhqQjk3Rmh1Wkt2NGRPZHFNUG40WHM0Smc?oc=5\" target=\"_blank\">김민석 \"역사적 사명감으로 결단…헌재 엄중 판단 기대\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OBC 뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SOFhVTTFLUjlORExWMDdVVEplOVdFOFh2M3dTa0hkY285SnBoaHprZXItSmFQVmN5VktEQnMtZ3l6cXB1Zzk0UXk2UlByRDRTekhqQjk3Rmh1Wkt2NGRPZHFNUG40WHM0Smc?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 12:25:20 GMT",
+        "source": "OBC 뉴스",
+        "ageHours": 0.4
+      },
+      "delivered": [],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "b2cc6bfc64fe19225f0b0bd1780f5cdd85b5b56c698a485543f276f4e345bcee",
-    "title": "민주당의 '조희대 탄핵' 보도 비판에 한동훈 \"나치인가?\" - OhmyNews",
+    "postId": "fb7d9492bc7fe2813bb49e30f1a46df8ff650d6bbd9f23ac8393d85b28297663",
+    "title": "김민석 \"역사적 사명감으로 무거운 결단…헌재, 엄중한 판단 기대\" - 연합인포맥스",
     "bot": "jongsuk_pol_bot",
-    "runId": "48548117242",
-    "sentAt": "2026-12-10T12:41:16.786Z"
+    "runId": "48549874506",
+    "sentAt": "2026-12-10T12:51:17.686Z"
   }
 }
