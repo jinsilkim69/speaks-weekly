@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-10T17:01:18.170Z",
+  "lastCheckedAt": "2026-12-10T17:11:15.676Z",
   "seenPostIds": {
-    "8a2360e04f1680079f00a8887d43b23ee0230ba4b1fec7ec6a1c1a1ee4349e5b": {
-      "seenAt": "2026-12-07T22:51:17.154Z",
-      "title": "청와대 만찬 3시간 뒤 정청래 “김민석과 찍은 사진 유출 유감” - 에너지경제신문",
-      "targetName": "김민석"
-    },
     "0d7724117b4f952128d15775ead6a0dc61091f49df5853747a1c06317ef7f52e": {
       "seenAt": "2026-12-07T23:01:25.284Z",
       "title": "정청래 전 대표 “하도 찍자고 해서 찍었는데 유출될 줄 몰랐다… 유감” - 한겨레",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-10T17:01:19.422Z",
       "title": "Trump showers AOC with rare praise after she announces Senate run: ‘I give her a lot of credit’ - New York Post",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "ae55b2632fdfaaea944c510b29997a3d25191b9c03b3f831166d39a98f081052": {
+      "seenAt": "2026-12-10T17:11:17.073Z",
+      "title": "우상호, 이재명 대통령 강릉·동해 산업 방문 감사 표시, 산업정책 의지 표명 후, 또 강원 발전 건의 - 헤럴드경제",
+      "targetName": "이재명"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "d6f313f86aaa9eb8868f35c947cf7ce719259760e1587f92b30341e92a458bba",
-    "title": "Trump showers AOC with rare praise after she announces Senate run: ‘I give her a lot of credit’ - New York Post",
+    "postId": "ae55b2632fdfaaea944c510b29997a3d25191b9c03b3f831166d39a98f081052",
+    "title": "우상호, 이재명 대통령 강릉·동해 산업 방문 감사 표시, 산업정책 의지 표명 후, 또 강원 발전 건의 - 헤럴드경제",
     "bot": "jongsuk_pol_bot",
-    "runId": "48599941797",
-    "sentAt": "2026-12-10T17:01:18.807Z"
+    "runId": "48601315401",
+    "sentAt": "2026-12-10T17:11:16.501Z"
   }
 }

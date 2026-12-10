@@ -9348,3 +9348,16 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 우상호, 이재명 대통령 강릉·동해 산업 방문 감사 표시, 산업정책 의지 표명 후, 또 강원 발전 건의 - 헤럴드경제
+
+- **수집일**: 2026-12-11 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 우상호, 이재명 대통령 강릉·동해 산업 방문 감사 표시, 산업정책 의지 표명 후, 또 강원 발전 건의
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tNUkwazJuTGNIcHJPeHVMM2VYMEJPREVRWHB5SzZjb3l6YUNpNTM3bjgxUzM2REFFSjl2X3lWYlVSQXJJREdhMnljWngwTWw0QmozZm1B?oc=5)
+
+---
+
