@@ -9296,3 +9296,29 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** '조국 배신 논란' 금메달 스타, 막상 '아시아인 폭행 사망사건' 침묵 '도대체 왜'... "폭력으로 맞서면 안 돼" 비판 일자 급히 입장문 - 머니투데이
+
+- **수집일**: 2026-12-11 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '조국 배신 논란' 금메달 스타, 막상 '아시아인 폭행 사망사건' 침묵 '도대체 왜'... "폭력으로 맞서면 안 돼" 비판 일자 급히 입장문
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE9SN0Q1dUEzMi1NN2dWSFVPSVRxUVpEZTEzNkRLc3JwYkVTbzJJTzRLNFg2aTFnbVVRRXo4TUFQUDlnbDNjdVlOeTU5azREWEUtQUt4MGRRMEFOMl9LZkpVeG43bEM1eUx6SWfSAW9BVV95cUxNbGZ0d2cwWjNXUUcyVjhPaUl5eEx5am1HRGF6aVV4MnpISXpmUmNoRkowM002SEMzcGszTDU0S3FDYUhpTmt5UjZJNUl5MnlSTkM5WVRULUFQUklBY0F6NV9PTVdmY2VjbWh6TVhpNXM?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump Says the Fed Is Doing "Everything Possible to Kill" the Economy - 24/7 Wall St.
+
+- **수집일**: 2026-12-11 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump Says the Fed Is Doing "Everything Possible to Kill" the Economy
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMisAFBVV95cUxPMWhkdExhU2tteWxVLVVIMHgyZzEyQmJqb3BMUWFYNzY3NUFTaFpCZDlGeV9rRjY3S0NYNV93bWxCbUN3ZFA1M21MVThFWXB4Vi1YM2V6TTJqRzFnT2t4bzJjUFI2ZmFpd0lUcDNzMG9JcE5OYm9BVDdBanhDU2FIcUhjSHNvbjh4LTRHOFdDNXVZWWV3UUZRM0ZYUnJyMDhiMmNodVItOFhqcjZ0OUZ4WQ?oc=5)
+
+---
+
