@@ -8776,3 +8776,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 “민주당은 ‘나치’입니까”…“언론을 권력으로 공개 겁박” - 경기일보
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 “민주당은 ‘나치’입니까”…“언론을 권력으로 공개 겁박”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nZng2OEE4aXlXYjM5TjVIdEVTVTFOcUZUS3lIaWROMXFtNkhjaXBTaXhDQV9BRE1VZEF5R1lucVBDZTNBNEwyRDhEOHR0alF3Nm5EMDJFODlScEE?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 "북핵 역량 등 상황 변해…시대에 맞는 방법론 고민" - 연합뉴스 한민족센터
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "북핵 역량 등 상황 변해…시대에 맞는 방법론 고민"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidEFVX3lxTE1EazR2TzRKc3NoamdCaXRXQklXSWx0TjhUdGpZYjU0VUNDTG5KNkFnVmRybE1mOVo5enQxRlNkR2h6N1BCVTVUaGk3VlFjZ01FRkNZLVZ5Mk1pYjJ6RnAxdm1hcU5MUEZtQW5WeVZCeUMxVDlo?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 구호 외치는 정청래 의원 - 뉴스핌
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 구호 외치는 정청래 의원
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzRndjMlhRZ3RfaEJkQXB6NVd2c0J1dnMwUVNGTVhjMXpQcnlhaTUwZHFXWU0ySHlyZXFnSmdfNy1NTkdCSk01NXFoSHJBOUV0UEMzSERkVGQweUZl?oc=5)
+
+---
+

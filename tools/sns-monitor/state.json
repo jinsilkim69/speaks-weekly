@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-10T09:31:19.522Z",
+  "lastCheckedAt": "2026-12-10T09:41:15.878Z",
   "seenPostIds": {
-    "cce1a97642eb9d227f62c00ac9242d7d9ff6ed6580bd4321e237623870f44607": {
-      "seenAt": "2026-12-07T14:41:23.875Z",
-      "title": "Trump pushes White House ballroom claims in Truth Social post - The Independent",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "605f7a199a4499852f22e2c6710621e764a6f27397bcd900769d071a1e55f636": {
       "seenAt": "2026-12-07T14:41:24.720Z",
       "title": "Trump shares renderings, vows to build promenade linking Lincoln Memorial to Potomac - Baltimore Sun",
@@ -2505,14 +2500,29 @@
       "seenAt": "2026-12-10T09:31:20.792Z",
       "title": "[오마이포토] '조희대 수호 국민의힘 해산하라' 피켓 든 김민석 - OhmyNews",
       "targetName": "김민석"
+    },
+    "43c259c3979b40e8b4004941efb203bc21c559e1b1b3c478cd65f8a98f5249af": {
+      "seenAt": "2026-12-10T09:41:17.248Z",
+      "title": "한동훈 “민주당은 ‘나치’입니까”…“언론을 권력으로 공개 겁박” - 경기일보",
+      "targetName": "한동훈"
+    },
+    "15d17c0ca2d0bc6cc72230a050cd8310caaa6a2695e264dfbc338e8df8bc4c99": {
+      "seenAt": "2026-12-10T09:41:17.897Z",
+      "title": "김민석 \"북핵 역량 등 상황 변해…시대에 맞는 방법론 고민\" - 연합뉴스 한민족센터",
+      "targetName": "김민석"
+    },
+    "075f3814983895c353d17215a90d277b22f007b84d23da7be4d5cd6eeebe0315": {
+      "seenAt": "2026-12-10T09:41:18.637Z",
+      "title": "구호 외치는 정청래 의원 - 뉴스핌",
+      "targetName": "정청래"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "e06c5e81331b4739b90ef0a30180100dde1ca123bb942a99ed835f61d420defb",
-    "title": "[오마이포토] '조희대 수호 국민의힘 해산하라' 피켓 든 김민석 - OhmyNews",
+    "postId": "075f3814983895c353d17215a90d277b22f007b84d23da7be4d5cd6eeebe0315",
+    "title": "구호 외치는 정청래 의원 - 뉴스핌",
     "bot": "jongsuk_pol_bot",
-    "runId": "48515330525",
-    "sentAt": "2026-12-10T09:31:20.151Z"
+    "runId": "48517058186",
+    "sentAt": "2026-12-10T09:41:18.247Z"
   }
 }
