@@ -9530,3 +9530,16 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 한동훈 10%, 오세훈 8%, 조국 6%…차기 대통령 선호도는? [민심 전광판] - 시사저널
+
+- **수집일**: 2026-12-11 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 10%, 오세훈 8%, 조국 6%…차기 대통령 선호도는?
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE00N3EtaS1URldkV1ZfSXg1QUR4MnEtV1g5cEdkWExQVi1hWS1Gb1RxeFIwNjBDXzFETzFwdlFxNDYzUXBDMU9DazkySllYLWg3R3ZzTlpoTGwzV3JvNzJWdlR4ZVBZRWo0eFgzUWQ0Z9IBc0FVX3lxTFAzVTF2UnlSaVlRXzY4RkhaVDBFdUV4dlJuTDR6X2FtQ2std1I4cmlmRV9RemQydnEwMHdWMHFCaDVtbGp1XzJXaXZQR2R3MnhmdDNyM0VOZGlEZkZlUFdsR2lUa0s4UnFiTGJ3WXdoanVUaEk?oc=5)
+
+---
+
