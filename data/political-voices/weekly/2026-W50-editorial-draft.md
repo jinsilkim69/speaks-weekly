@@ -7814,3 +7814,16 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** "거짓으로 성을 쌓아" 조국당 최고위원, 한준호 사퇴 요구 - 펜앤마이크
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] "거짓으로 성을 쌓아" 조국당 최고위원, 한준호 사퇴 요구
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTFBmazhVWE5DalBGdW03cTJ6UTZ2VUhuaHRieVVyejAtbk1GYm8xZmRwZkpXZVlQdWdRUl9qcTZoMjE1VWpOMWtOTXp3SnFaa0NLSEIyVDBMbkpfOHRmZ1FYU2ZGQy0xSTlsZXJR0gFvQVVfeXFMUDRpSlowaTRGTTh4X1MxR2VpTkw3WnpiMEdUaTZzOE9BRW9zUXBWcDUySkh3U0E5SDhPcEVweXJ6dVE4VEFTYTNxR1E2OWlZaDlBRFh4Z2p2eEJuazRxdU11ZWwyYWNKbU96Q1E0N3Mw?oc=5)
+
+---
+
