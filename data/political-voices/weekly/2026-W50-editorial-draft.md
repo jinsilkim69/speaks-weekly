@@ -9465,3 +9465,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 '마이 웨이'에…"정치 대국적으로 할 때", "어깃장" - 프레시안
+
+- **수집일**: 2026-12-11 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 '마이 웨이'에…"정치 대국적으로 할 때", "어깃장"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMie0FVX3lxTE42YkZuYjI3U2JwVjFJaTg2OWVFckJZaGNaYkJfaW5rVFBGWnV5RXh6Vjhvc3k4WEoyczRCZjR0N2lZMmFlN1loZmYyMXJmZXREaWlwZmo5TV9Da1Q4YUJtZXVHYmM5bUU1ZVZBSUF1QzNjU1VQa3BueG42UQ?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 신장식 조국혁신당 대표, 조희대 대법원장 탄핵소추안 가결에 따른 입장발표 기자회견 - 의정일보
+
+- **수집일**: 2026-12-11 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 신장식 조국혁신당 대표, 조희대 대법원장 탄핵소추안 가결에 따른 입장발표 기자회견
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE0yX0hiYzRnSXc0WFlOUnNSWHVENDl2NjRUQ1lIMTZxX2JaNEUySl9KMmZFUnBab18tdEstTUpaVlJlMDRReVF0LXplTm1zdGt2Z2lCVVZadUwzcU1YNEMycnFjRjg5ZzdTUWc?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump criticizes Fed's interest rate policy, blames it for stock market decline - Anadolu Ajansı
+
+- **수집일**: 2026-12-11 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump criticizes Fed's interest rate policy, blames it for stock market decline
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiugFBVV95cUxOQmp3WkEtbldOX2VDS3EwWnB3d21JakMyOW03aUswYktzVEM3ZGNOdFl3amVtdU1ERlNVRWI2OGVlN0dfSEZITjRKMC16cFMtdGl5MU1pemt2MXlJRUtzeWZxRnZINXVZTGZsaDZGdUp1TWg1a2pzS2FJQU5ReWtmc19oQW4xY09qZkVLdW9MazdWVzdLNDJpR0xQaUdoTkhWLU1ia3JZT1hpZ3B0VUNoSS1HNWlvSmVydnc?oc=5)
+
+---
+

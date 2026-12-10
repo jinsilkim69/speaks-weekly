@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-10T20:01:16.531Z",
+  "lastCheckedAt": "2026-12-10T20:11:15.797Z",
   "seenPostIds": {
-    "2fdf83b0458a88be3d11f438f4dc4027727e403bf8612917ad20d7340d267388": {
-      "seenAt": "2026-12-07T23:21:18.134Z",
-      "title": "정청래, 김민석 투샷에 \"하도 찍자 해서 찍었는데 유출…유감\" - JTBC",
-      "targetName": "김민석"
-    },
-    "9226a4732450400d694b6b466f36a1fcde7196c8a7d95760391d55366e9e0bde": {
-      "seenAt": "2026-12-07T23:21:18.861Z",
-      "title": "[속보] `하도 찍자 해서 찍었는데`…정청래, 김민석과 `활짝` 웃는 사진 유출 `유감` - 부산일보",
-      "targetName": "김민석"
-    },
     "60e2fc5dd8a50b747501b099a9c311a58fc14af757fabc45960dfd157791bb09": {
       "seenAt": "2026-12-07T23:31:17.447Z",
       "title": "김민석, ‘반분신’ 공개 사과…정청래 지목 부인 - OBC 뉴스",
@@ -2510,14 +2500,29 @@
       "seenAt": "2026-12-10T20:01:18.436Z",
       "title": "Dem Legend James Carville Teases Next Chapter of Heated Trump Feud - The Daily Beast",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "b21ce7635f368adfe5de1dcc8f12b568136c213f95bf650c3a86578f12d64092": {
+      "seenAt": "2026-12-10T20:11:16.944Z",
+      "title": "정청래 '마이 웨이'에…\"정치 대국적으로 할 때\", \"어깃장\" - 프레시안",
+      "targetName": "정청래"
+    },
+    "e65398f3ce70295745f423d404454e47f07238fbfb4ebaa5361c28403a46a87e": {
+      "seenAt": "2026-12-10T20:11:17.607Z",
+      "title": "신장식 조국혁신당 대표, 조희대 대법원장 탄핵소추안 가결에 따른 입장발표 기자회견 - 의정일보",
+      "targetName": "조국"
+    },
+    "0b07ddb5ff6ea857a0e282111be960a8dbbda79dd16b2a4a2acc557e78d1e45a": {
+      "seenAt": "2026-12-10T20:11:18.646Z",
+      "title": "Trump criticizes Fed's interest rate policy, blames it for stock market decline - Anadolu Ajansı",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "60db7ae4a29b373346ecb2f3002f26a494b339a7a6db1299cdfb4cf72d33dcf8",
-    "title": "Dem Legend James Carville Teases Next Chapter of Heated Trump Feud - The Daily Beast",
+    "postId": "0b07ddb5ff6ea857a0e282111be960a8dbbda79dd16b2a4a2acc557e78d1e45a",
+    "title": "Trump criticizes Fed's interest rate policy, blames it for stock market decline - Anadolu Ajansı",
     "bot": "jongsuk_pol_bot",
-    "runId": "48634933960",
-    "sentAt": "2026-12-10T20:01:18.074Z"
+    "runId": "48636909105",
+    "sentAt": "2026-12-10T20:11:18.336Z"
   }
 }
