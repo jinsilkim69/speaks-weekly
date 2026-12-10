@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-10T04:11:26.565Z",
+  "lastCheckedAt": "2026-12-10T04:21:16.061Z",
   "seenPostIds": {
-    "a77c15ace551a8128000f4f2f82dc41e9f8e86bbaf39bb2e795082a5a05c9e5b": {
-      "seenAt": "2026-12-07T07:01:21.014Z",
-      "title": "‘학벌사회’ 언급 한준호에 한동훈 “사회 잘못 아닌 당신 잘못” - 시사저널",
-      "targetName": "한동훈"
-    },
     "5b67afa599e90a29a7c4b552dba708266dd76447970d177ba2e07d989695a12f": {
       "seenAt": "2026-12-07T07:11:15.352Z",
       "title": "‘Didn’t like Aaron’ – NFL fans left split after Donald Trump shouts out Steelers QB Mason Rudolph - Yahoo",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-10T04:11:28.608Z",
       "title": "Trump rejects calls to take troops out of Iran conflict - The Hill",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "d72e4992316ddd0fb3ceefbf3442dc365784985a6c4aa9296a64b6dbad07ddb6": {
+      "seenAt": "2026-12-10T04:21:17.200Z",
+      "title": "[심층분석]이재명 대통령 지지율 43%·부정평가 48%…민주당 35%·국민의힘 26% [NBS 여론조사] - 창업일보",
+      "targetName": "이재명"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "fc6b14ff4db6f7a9fac10a6c4252079e819214a2f2aa37488f6e1aee38158249",
-    "title": "Trump rejects calls to take troops out of Iran conflict - The Hill",
+    "postId": "d72e4992316ddd0fb3ceefbf3442dc365784985a6c4aa9296a64b6dbad07ddb6",
+    "title": "[심층분석]이재명 대통령 지지율 43%·부정평가 48%…민주당 35%·국민의힘 26% [NBS 여론조사] - 창업일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "48470010565",
-    "sentAt": "2026-12-10T04:11:27.889Z"
+    "runId": "48471276859",
+    "sentAt": "2026-12-10T04:21:16.665Z"
   }
 }
