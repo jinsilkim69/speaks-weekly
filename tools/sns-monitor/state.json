@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-10T02:31:25.407Z",
+  "lastCheckedAt": "2026-12-10T02:41:15.464Z",
   "seenPostIds": {
-    "558783204ad93b79068aa369927df1e402e914202949ddc0c8dcee872ad0da2d": {
-      "seenAt": "2026-12-07T05:51:14.541Z",
-      "title": "Trump Shares His Twisted Vision for New Kennedy Center - The Daily Beast",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "3c1b09bffdd12c39eca4c7db916a396e645c2458c4843fa2fb5ecfc107dea5fa": {
-      "seenAt": "2026-12-07T05:51:15.195Z",
-      "title": "[속보] 한동훈 “‘한준호 허언증’이 사회 잘못? 말 같지도 않은 소리, 사퇴하라” - 경기일보",
-      "targetName": "한동훈"
-    },
-    "b552102ca6cfe0b0ead286ca867b39cb645ea5a9e6711c5607457d6638f82933": {
-      "seenAt": "2026-12-07T06:01:13.740Z",
-      "title": "한동훈 \"한준호는 버티고 김민석은 '삶 과정 평가'?…이건 코미디\" - 뉴스1",
-      "targetName": "한동훈"
-    },
     "7f00baa7f91c0ba6f8cbbbbcab355311ad7938cd02ddbc431ec63096c597dbe4": {
       "seenAt": "2026-12-07T06:01:14.425Z",
       "title": "김민석 \"조희대 탄핵 흔들림 없이 전진\"…사법부 맹비난 - 데일리메이커",
@@ -2515,14 +2500,24 @@
       "seenAt": "2026-12-10T02:31:28.195Z",
       "title": "[김종석의 왜]정청래, 김민석 해명에 “소도 웃을 일”…왜? - 채널A",
       "targetName": "정청래"
+    },
+    "417613beda116227deb7dc0f3328302692c9f7423bc853151637dfaad793c971": {
+      "seenAt": "2026-12-10T02:41:17.212Z",
+      "title": "김민석 \"조희대 대법원장, K-민주주의의 치욕‥탄핵 개시\" - MBC 뉴스",
+      "targetName": "김민석"
+    },
+    "f1d2a21783df46ae9f4b054501c92b545f18cd3244b0d086edb66546073693c7": {
+      "seenAt": "2026-12-10T02:41:17.810Z",
+      "title": "범여권도 불가 판정...조국혁신당 청년위 \"한준호 스스로 거취 판단해야\" - 뉴스핌",
+      "targetName": "조국"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "6a1818b9c39a7803a5e1716a4e5d10ed6575ebb2e4ba8767e8d29838799032a3",
-    "title": "[김종석의 왜]정청래, 김민석 해명에 “소도 웃을 일”…왜? - 채널A",
+    "postId": "f1d2a21783df46ae9f4b054501c92b545f18cd3244b0d086edb66546073693c7",
+    "title": "범여권도 불가 판정...조국혁신당 청년위 \"한준호 스스로 거취 판단해야\" - 뉴스핌",
     "bot": "jongsuk_pol_bot",
-    "runId": "48457085982",
-    "sentAt": "2026-12-10T02:31:27.891Z"
+    "runId": "48458436549",
+    "sentAt": "2026-12-10T02:41:17.508Z"
   }
 }
