@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-10T10:01:17.432Z",
+  "lastCheckedAt": "2026-12-10T10:11:14.626Z",
   "seenPostIds": {
     "64deea3f65bb4fe2fc25c9e4a8042422f31cda8b806023e30bb170c8ec834a06": {
       "seenAt": "2026-12-07T15:51:19.791Z",
@@ -2500,33 +2500,110 @@
       "seenAt": "2026-12-10T09:51:21.015Z",
       "title": "김민석 \"조희대 탄핵, 국회의 무거운 결단…헌재의 엄중한 판단 기대\" - 뉴스핌",
       "targetName": "김민석"
+    },
+    "e60df60761ab1d995f4933f8fb1c98678c01cb5b76dc7bf94061f62e31c40bda": {
+      "seenAt": "2026-12-10T10:11:15.181Z",
+      "title": "[포토] 항의받는 더불어민주당 김민석 대표 - 일요시사",
+      "targetName": "김민석"
+    },
+    "d57765e9fb9869771b2587269fc31dbcd6a96fa3b033f428b0b470d43861f186": {
+      "seenAt": "2026-12-10T10:11:16.017Z",
+      "title": "한동훈, 與언론 대응 예고에 “나치 같은 짓…언론도 탄핵하겠다는 것” - 더퍼블릭",
+      "targetName": "한동훈"
+    },
+    "3a532d2385e92391472662b9e2a2498ca3a6f0b22389667fd610fbc4350f35af": {
+      "seenAt": "2026-12-10T10:11:16.704Z",
+      "title": "김민석 \"국회, 역사적 사명감으로 무거운 결단\" - 국제뉴스",
+      "targetName": "김민석"
     }
   },
   "pending": [
     {
       "post": {
-        "id": "e60df60761ab1d995f4933f8fb1c98678c01cb5b76dc7bf94061f62e31c40bda",
+        "id": "98cd2dd8e91002b9f204d63d9ff5fd0a2da79ed5ef631f61106eaace4d26d74f",
         "targetId": "kim_minseok",
         "targetName": "김민석",
         "targetTitle": "더불어민주당 최고위원",
-        "title": "[포토] 항의받는 더불어민주당 김민석 대표 - 일요시사",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNclhnVVYxUmhWWC1WV2NxMjJIRkFET2kyNW15NU5nSUNUdjlDM2I3X1V6cmpLSy1oYVU0aXlMUUJjcHRtZjF0SHE0bFpiTXlUM2xMMlJLWVBtTU9ndWFoc1FB?oc=5\" target=\"_blank\">[포토] 항의받는 더불어민주당 김민석 대표</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">일요시사</font>",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNclhnVVYxUmhWWC1WV2NxMjJIRkFET2kyNW15NU5nSUNUdjlDM2I3X1V6cmpLSy1oYVU0aXlMUUJjcHRtZjF0SHE0bFpiTXlUM2xMMlJLWVBtTU9ndWFoc1FB?oc=5",
-        "pubDate": "Thu, 10 Dec 2026 09:57:57 GMT",
-        "source": "일요시사",
-        "ageHours": 0.1
+        "title": "[포토] ‘조희대 대법원장 탄핵’ 질의 답하는 김민석 대표 - 천지일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9MSXZFSFVZVWNPX2ZRRFlFalBqbjBEVC05OE5PM3FwWHl0WDdCMm8zVldLdzBPT3o1RXNTdWxIYnI5dVBvUDVacW5WRnN0R1ZqdWs1eWVLN2tJU21tczh2WGNzdC1TWFR6Mmc?oc=5\" target=\"_blank\">[포토] ‘조희대 대법원장 탄핵’ 질의 답하는 김민석 대표</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">천지일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MSXZFSFVZVWNPX2ZRRFlFalBqbjBEVC05OE5PM3FwWHl0WDdCMm8zVldLdzBPT3o1RXNTdWxIYnI5dVBvUDVacW5WRnN0R1ZqdWs1eWVLN2tJU21tczh2WGNzdC1TWFR6Mmc?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 10:01:26 GMT",
+        "source": "천지일보",
+        "ageHours": 0.2
       },
-      "delivered": [
-        "7feb08519b5a3fb6ed164637254ee2b714d6a2d9ee36ef370074d084638ccc5a"
-      ],
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "1d44e292570a9b24a6edb28a0e451b647ae297f55ff9c57685fd2862be0ffea7",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "[칼럼] 물러선 김민석, 달려드는 정청래…대통령 ‘통합’ 중재도 안 먹히는 여당 계파 ‘갈등’ - 인사이더뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE8xWFhTVTZpTGRxVGJZNTJ1LVl2MUZGaGVVbldRS1dZYk9RME1hOVJucUYwZF8zZGVnUnlZNXJ1TnVySDJ2WWRJd1drQlY1V21ETnA5UlhhTXBwaG5mdklUekV0Nk5fQ0Z5ZzBYMDYyNVQ?oc=5\" target=\"_blank\">[칼럼] 물러선 김민석, 달려드는 정청래…대통령 ‘통합’ 중재도 안 먹히는 여당 계파 ‘갈등’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">인사이더뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xWFhTVTZpTGRxVGJZNTJ1LVl2MUZGaGVVbldRS1dZYk9RME1hOVJucUYwZF8zZGVnUnlZNXJ1TnVySDJ2WWRJd1drQlY1V21ETnA5UlhhTXBwaG5mdklUekV0Nk5fQ0Z5ZzBYMDYyNVQ?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 06:31:12 GMT",
+        "source": "인사이더뉴스",
+        "ageHours": 3.7
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "d2c393b0bcc229094b4d66cc8f2740eea3835488e1e57d93708dcad102da0b60",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국혁신당마저 한준호 사퇴 촉구 “어디까지가 진짜 한준호냐” - 중앙일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KcTVNdTNaVmVSeGpCUDNDaGN6UVNuOHZHTXdxMURBbEdHbWhyRmNrZUptWGFOeG5tRURjdHFDVXdrUzdXaTF1RTJDM0NkUVB1ajl1ak13?oc=5\" target=\"_blank\">조국혁신당마저 한준호 사퇴 촉구 “어디까지가 진짜 한준호냐”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중앙일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KcTVNdTNaVmVSeGpCUDNDaGN6UVNuOHZHTXdxMURBbEdHbWhyRmNrZUptWGFOeG5tRURjdHFDVXdrUzdXaTF1RTJDM0NkUVB1ajl1ak13?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 09:47:47 GMT",
+        "source": "중앙일보",
+        "ageHours": 0.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "8c66a829d450dea6e3a2f467ee6e25b239d8a8eed58f1514be3b2c531d8ece08",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "김민석·조국 아니다...20대가 범여권 '차기 대통령 후보'로 꼽은 정치인은? - 위키트리",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRd0lhREhWc2kxMnVfQ3ZtMWRXdTZlN1QyRnA3aFdYbTYwTGNmUU1qaDJjRG1rMERVZER3R0MxNDZucXlmbHBCN3Vvc2k4OExobXl1MGpR?oc=5\" target=\"_blank\">김민석·조국 아니다...20대가 범여권 '차기 대통령 후보'로 꼽은 정치인은?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">위키트리</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRd0lhREhWc2kxMnVfQ3ZtMWRXdTZlN1QyRnA3aFdYbTYwTGNmUU1qaDJjRG1rMERVZER3R0MxNDZucXlmbHBCN3Vvc2k4OExobXl1MGpR?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 09:00:00 GMT",
+        "source": "위키트리",
+        "ageHours": 1.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "2323b8f4784f6f6c9cf0044f4e0aa0c77ecac4557ca24ea2e40e5848ae82944b",
+        "targetId": "shin_jangsik",
+        "targetName": "신장식",
+        "targetTitle": "조국혁신당 원내대변인",
+        "title": "신장식 ‘탄핵 찬성’ 투표용지 인증샷…국회법 위반일까 - 주간경향",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQTm9sM0NJZ0tPT0I5ek9Zb293eGhEd09fZG4xTzRlOFEwS1ZkbEZqbTBIMlFmWmpETHptQUpjZ29keDZBdGJJQmtZOXlUMFZIbk9XMzlja1BsX0ptLUE?oc=5\" target=\"_blank\">신장식 ‘탄핵 찬성’ 투표용지 인증샷…국회법 위반일까</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">주간경향</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQTm9sM0NJZ0tPT0I5ek9Zb293eGhEd09fZG4xTzRlOFEwS1ZkbEZqbTBIMlFmWmpETHptQUpjZ29keDZBdGJJQmtZOXlUMFZIbk9XMzlja1BsX0ptLUE?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 09:52:00 GMT",
+        "source": "주간경향",
+        "ageHours": 0.3
+      },
+      "delivered": [],
       "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "e60df60761ab1d995f4933f8fb1c98678c01cb5b76dc7bf94061f62e31c40bda",
-    "title": "[포토] 항의받는 더불어민주당 김민석 대표 - 일요시사",
+    "postId": "3a532d2385e92391472662b9e2a2498ca3a6f0b22389667fd610fbc4350f35af",
+    "title": "김민석 \"국회, 역사적 사명감으로 무거운 결단\" - 국제뉴스",
     "bot": "jongsuk_pol_bot",
-    "runId": "48520546437",
-    "sentAt": "2026-12-10T10:01:18.273Z"
+    "runId": "48522304239",
+    "sentAt": "2026-12-10T10:11:16.325Z"
   }
 }

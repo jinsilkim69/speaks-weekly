@@ -8854,3 +8854,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** [포토] 항의받는 더불어민주당 김민석 대표 - 일요시사
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 항의받는 더불어민주당 김민석 대표
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNclhnVVYxUmhWWC1WV2NxMjJIRkFET2kyNW15NU5nSUNUdjlDM2I3X1V6cmpLSy1oYVU0aXlMUUJjcHRtZjF0SHE0bFpiTXlUM2xMMlJLWVBtTU9ndWFoc1FB?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈, 與언론 대응 예고에 “나치 같은 짓…언론도 탄핵하겠다는 것” - 더퍼블릭
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈, 與언론 대응 예고에 “나치 같은 짓…언론도 탄핵하겠다는 것”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE9iMmk0NFpyZVM2WGhBbWtFRjFDYU9mNjFyVlpEOXMxRkltQmZRVDRYQkhhVnczeXBadHFYWFFrOFNaS0YwcUZYMXJKb2xxS29URUJwY09oU2xHTHFzRVpEZVZrTzlJMlhyMHFHTXFqd9IBb0FVX3lxTE9iMmk0NFpyZVM2WGhBbWtFRjFDYU9mNjFyVlpEOXMxRkltQmZRVDRYQkhhVnczeXBadHFYWFFrOFNaS0YwcUZYMXJKb2xxS29URUJwY09oU2xHTHFzRVpEZVZrTzlJMlhyMHFHTXFqdw?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 "국회, 역사적 사명감으로 무거운 결단" - 국제뉴스
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "국회, 역사적 사명감으로 무거운 결단"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTFA2bkZkc09KM2VfcWNiNG9ud3VxNUR4YlVoMXpfX2plWDliaWZEaXdwd3VYSU5CVkNIRE5HN3pJcVBGSk51MHlac09pb1EzczNGYm1qMHpMUGluWnQxSndFTkpndWVLcUs1MW1uaHhB?oc=5)
+
+---
+
