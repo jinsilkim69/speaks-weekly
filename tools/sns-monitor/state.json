@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-10T09:51:17.858Z",
+  "lastCheckedAt": "2026-12-10T10:01:17.432Z",
   "seenPostIds": {
-    "8830460c47ad798cc64b8eba18bee0a9105f65a1fa265f2c9380a523738da369": {
-      "seenAt": "2026-12-07T15:21:16.016Z",
-      "title": "Tillis on Trump ‘It’s a Wonderful Life’ AI video: ‘Administration doesn’t get it’ - The Hill",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "5b96ec23c71ec04b23b1e73fe219c775ff2d618f7ecb641dd77bc5ae053fb114": {
-      "seenAt": "2026-12-07T15:41:22.449Z",
-      "title": "[맞수토론] 만찬 앞두고 반기 든 정청래…김민석 \"분열적 태도 금물\" - JTBC",
-      "targetName": "정청래"
-    },
-    "9b3419f2014a3deba51d3c68d04222b806970cd08655f812f1babf9461346d17": {
-      "seenAt": "2026-12-07T15:41:23.198Z",
-      "title": "조국혁신당, ‘한준호 의혹 유포 배후설’ 일축… “허위사실 유포” - 채널A",
-      "targetName": "조국"
-    },
     "64deea3f65bb4fe2fc25c9e4a8042422f31cda8b806023e30bb170c8ec834a06": {
       "seenAt": "2026-12-07T15:51:19.791Z",
       "title": "민주당 김민석·한병도, “내란청산·민생관철”…최고위 충돌 격화 - 브레이크뉴스",
@@ -2517,12 +2502,31 @@
       "targetName": "김민석"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "post": {
+        "id": "e60df60761ab1d995f4933f8fb1c98678c01cb5b76dc7bf94061f62e31c40bda",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "[포토] 항의받는 더불어민주당 김민석 대표 - 일요시사",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNclhnVVYxUmhWWC1WV2NxMjJIRkFET2kyNW15NU5nSUNUdjlDM2I3X1V6cmpLSy1oYVU0aXlMUUJjcHRtZjF0SHE0bFpiTXlUM2xMMlJLWVBtTU9ndWFoc1FB?oc=5\" target=\"_blank\">[포토] 항의받는 더불어민주당 김민석 대표</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">일요시사</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNclhnVVYxUmhWWC1WV2NxMjJIRkFET2kyNW15NU5nSUNUdjlDM2I3X1V6cmpLSy1oYVU0aXlMUUJjcHRtZjF0SHE0bFpiTXlUM2xMMlJLWVBtTU9ndWFoc1FB?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 09:57:57 GMT",
+        "source": "일요시사",
+        "ageHours": 0.1
+      },
+      "delivered": [
+        "7feb08519b5a3fb6ed164637254ee2b714d6a2d9ee36ef370074d084638ccc5a"
+      ],
+      "archived": false
+    }
+  ],
   "lastAdminNewsDelivery": {
-    "postId": "08461e3364551dd6e73327a97ee55f37be03647afd31aef6f1deb11c4112ce23",
-    "title": "김민석 \"조희대 탄핵, 국회의 무거운 결단…헌재의 엄중한 판단 기대\" - 뉴스핌",
+    "postId": "e60df60761ab1d995f4933f8fb1c98678c01cb5b76dc7bf94061f62e31c40bda",
+    "title": "[포토] 항의받는 더불어민주당 김민석 대표 - 일요시사",
     "bot": "jongsuk_pol_bot",
-    "runId": "48518808184",
-    "sentAt": "2026-12-10T09:51:20.627Z"
+    "runId": "48520546437",
+    "sentAt": "2026-12-10T10:01:18.273Z"
   }
 }
