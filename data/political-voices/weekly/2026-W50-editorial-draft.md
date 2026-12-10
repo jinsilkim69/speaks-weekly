@@ -8763,3 +8763,16 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** [오마이포토] '조희대 수호 국민의힘 해산하라' 피켓 든 김민석 - OhmyNews
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '조희대 수호 국민의힘 해산하라' 피켓 든 김민석
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMijgFBVV95cUxPUVA2a3h0YUM4dy14bnU3RHJTa0hoaEtIYWdObjBVc1Y3SkJUV053WUJQR21feVZsdHFXVjdQQV9HcjFvRlM0di1wT2VjWkhpb013S19NRFVtTWRfMlN5TXZ4Y2ViX2liME8zSHBPZFM2ZlpUcTAyV0E1RXBjMmdXQTB0NTVadDdWUV9tWU130gF0QVVfeXFMT2JIVlpqeTVaYWw1TkM2cDBNZ2phZC1XYU05SGUtR2xqd3MtdW1Ld2k0dl9yMG00ZlFnWS0wckV1dkpsanVnaGxvSjVwYURUellxQXJuVnk4NEJxdnZDcEppb2xfbEtYSkIxdDVkWkViaktpYVY?oc=5)
+
+---
+

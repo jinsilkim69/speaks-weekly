@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-10T09:21:19.531Z",
+  "lastCheckedAt": "2026-12-10T09:31:19.522Z",
   "seenPostIds": {
-    "6b6a612243106ac991988647fa10337210584fecf0524e34b6a795832e27b715": {
-      "seenAt": "2026-12-07T14:21:19.746Z",
-      "title": "한동훈 “한준호 허언증 사태는 공정의 문제…민주당, 본질 흐려” - 매일경제",
-      "targetName": "한동훈"
-    },
     "cce1a97642eb9d227f62c00ac9242d7d9ff6ed6580bd4321e237623870f44607": {
       "seenAt": "2026-12-07T14:41:23.875Z",
       "title": "Trump pushes White House ballroom claims in Truth Social post - The Independent",
@@ -2505,14 +2500,19 @@
       "seenAt": "2026-12-10T09:21:20.995Z",
       "title": "'가' 표기 된 투표용지 공개하는 신장식 대표 - 데일리안",
       "targetName": "신장식"
+    },
+    "e06c5e81331b4739b90ef0a30180100dde1ca123bb942a99ed835f61d420defb": {
+      "seenAt": "2026-12-10T09:31:20.792Z",
+      "title": "[오마이포토] '조희대 수호 국민의힘 해산하라' 피켓 든 김민석 - OhmyNews",
+      "targetName": "김민석"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "9824e1e45305870a02334296206f4e3337f1e3eb62fba148b24c0795ecc5b9e2",
-    "title": "'가' 표기 된 투표용지 공개하는 신장식 대표 - 데일리안",
+    "postId": "e06c5e81331b4739b90ef0a30180100dde1ca123bb942a99ed835f61d420defb",
+    "title": "[오마이포토] '조희대 수호 국민의힘 해산하라' 피켓 든 김민석 - OhmyNews",
     "bot": "jongsuk_pol_bot",
-    "runId": "48513613797",
-    "sentAt": "2026-12-10T09:21:20.468Z"
+    "runId": "48515330525",
+    "sentAt": "2026-12-10T09:31:20.151Z"
   }
 }
