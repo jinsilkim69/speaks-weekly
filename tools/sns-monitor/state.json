@@ -1,11 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-10T03:41:19.257Z",
+  "lastCheckedAt": "2026-12-10T03:51:16.114Z",
   "seenPostIds": {
-    "16fb78cfb3c2145bdcb77574acd5a9a28b624f3acc991787a986ad43c479f429": {
-      "seenAt": "2026-12-07T06:41:14.328Z",
-      "title": "이재명 대통령, 오늘 청와대 관저서 집무실 첫 출근 - https://www.2news.co.kr/",
-      "targetName": "이재명"
-    },
     "ff0917fc67b3892ce18af098e7d0e25ab15a38d40e120cbe8e1b9c8354a092ef": {
       "seenAt": "2026-12-07T06:41:14.983Z",
       "title": "한동훈 \"한준호, 장관·의원직 모두 사퇴하라\"…김민석 대표에도 직격탄 - 경북도민일보",
@@ -2505,14 +2500,24 @@
       "seenAt": "2026-12-10T03:41:20.758Z",
       "title": "뉴이재명 ‘文 탈당 요구 집회’ 예고에 윤건영 “선 넘어” - 조선일보",
       "targetName": "이재명"
+    },
+    "6ec604256a8561765244e8af4c58a396831ce990b211ddc4cb028c091133742f": {
+      "seenAt": "2026-12-10T03:51:17.282Z",
+      "title": "“발목 잡고 방해하는 사람들이 많지 않으면...” 이재명 대통령이 오늘 새벽 올린 글 - 위키트리",
+      "targetName": "이재명"
+    },
+    "86ad3ee4c058d570400212a2addd3c54bd699ebc6aced5dd6d7a6e3fc29a2e92": {
+      "seenAt": "2026-12-10T03:51:17.916Z",
+      "title": "Trump says the Fed is hurting the US economy after it raises rates and signals more hikes - DW.com",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "542553a6d8af402de540bed82c43198367c5d173be3b75d0511d77d5117266b0",
-    "title": "뉴이재명 ‘文 탈당 요구 집회’ 예고에 윤건영 “선 넘어” - 조선일보",
+    "postId": "86ad3ee4c058d570400212a2addd3c54bd699ebc6aced5dd6d7a6e3fc29a2e92",
+    "title": "Trump says the Fed is hurting the US economy after it raises rates and signals more hikes - DW.com",
     "bot": "jongsuk_pol_bot",
-    "runId": "48466217224",
-    "sentAt": "2026-12-10T03:41:20.161Z"
+    "runId": "48467477942",
+    "sentAt": "2026-12-10T03:51:17.598Z"
   }
 }
