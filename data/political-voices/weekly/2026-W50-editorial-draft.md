@@ -7775,3 +7775,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 김민석에 다시 포문 연 정청래… `휴전` 물 건너 간 여당 내분 - 부산일보
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석에 다시 포문 연 정청래… `휴전` 물 건너 간 여당 내분
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMie0FVX3lxTE5UOFBFRXhWaEFQRDQ5Zk1wLU9aZ2NKREtCeklab0pZa2czYWJYLVF0RFlzUDdXZEQtZGZ5bXNSYy1EX3RyMkMzN1BsaDJTM1BWRmI5UDIzNFBoLXY4WlllelZKaHV6RUljTHF3cnZrb1ZkQkNZTjZ1a3VwUQ?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 이 대통령 중재 이틀 만에 다시 충돌…정청래 “소도 웃을 일” 김민석 직격 - 중앙일보
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이 대통령 중재 이틀 만에 다시 충돌…정청래 “소도 웃을 일” 김민석 직격
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OVlhpMWsyYl9FYkpWRDJoRk1TdGdrYno3QVlzeENtNzhyT1FTZURnb3J1eDVyX0tNUHNPMFU0MGxON0JHdHU1blJzWlpyOUZoM0gwNXRR?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 사과에 “소도 웃을 일”이라는 정청래…대통령 만찬 이후에도 도돌이표인 여당 내홍 - 경향신문
+
+- **수집일**: 2026-12-10 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 사과에 “소도 웃을 일”이라는 정청래…대통령 만찬 이후에도 도돌이표인 여당 내홍
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oRFJhV3VkRDVRWDJWeFFpSFdWN2xrVFpwRGJFZ2pCbF9CQUthNWl2eXZOdGY2V21tV2c5cUhXNkR2aHZadkR2UW5POUQ5QTdzYXdOdkRES21zUQ?oc=5)
+
+---
+

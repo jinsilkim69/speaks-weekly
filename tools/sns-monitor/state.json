@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-10T01:51:16.737Z",
+  "lastCheckedAt": "2026-12-10T02:01:15.395Z",
   "seenPostIds": {
-    "79cdc31ec490b4ddfd41501931b0ffdb38007f885b2d1d8344ab8e9f79630bf9": {
-      "seenAt": "2026-12-07T05:11:35.563Z",
-      "title": "김민석 \"한준호 삶 객관적 평가\"…한동훈 \"또다시 명언\" - 국제뉴스",
-      "targetName": "한동훈"
-    },
-    "40f26dddb48fcf4f1136f1d4e0dcc4ace24126a4d6f784fa522b9dd52a0f6509": {
-      "seenAt": "2026-12-07T05:11:36.320Z",
-      "title": "김민석 \"한준호 삶 객관적 평가\"…한동훈 \"또다시 명언\" - 국제뉴스",
-      "targetName": "김민석"
-    },
-    "f46a6966d52ed2e118729014bfd221d4e88a48479d09479353e36cc933997fd1": {
-      "seenAt": "2026-12-07T05:21:18.363Z",
-      "title": "정년 65세 시대 논쟁 확산…이중근 대한노인회장의 고령사회 구상, 조국 세대연대로 잇다 - 인천일보",
-      "targetName": "조국"
-    },
     "5026d2a3b041f76531f3186e7b34b679fd47ce0fe5a24eb18f0068509af6c932": {
       "seenAt": "2026-12-07T05:21:19.088Z",
       "title": "친청 “정청래, 당 쇄신 촉구한 것” 엄호…김민석 “분열적 언행 금물” 경고 - 중앙일보",
@@ -2515,31 +2500,29 @@
       "seenAt": "2026-12-10T01:51:19.068Z",
       "title": "이 대통령 중재 이틀 만에 다시 충돌…정청래 “소도 웃을 일” 김민석 직격 - 중앙일보",
       "targetName": "정청래"
+    },
+    "a8d904564606d82dc4cf8ea579cae3968fadb8c47bcce72f4cc6de1abbea4640": {
+      "seenAt": "2026-12-10T02:01:16.521Z",
+      "title": "김민석에 다시 포문 연 정청래… `휴전` 물 건너 간 여당 내분 - 부산일보",
+      "targetName": "정청래"
+    },
+    "b1e4d7c5b57947a11a93dd6e3e9ac0d33f70258035a03bb08c9aa5ca4c904ab7": {
+      "seenAt": "2026-12-10T02:01:17.113Z",
+      "title": "이 대통령 중재 이틀 만에 다시 충돌…정청래 “소도 웃을 일” 김민석 직격 - 중앙일보",
+      "targetName": "김민석"
+    },
+    "8daa8aee6b372d3a91c0b13b3eb973ec9b81161b2be3d782252bb75987761b19": {
+      "seenAt": "2026-12-10T02:01:17.695Z",
+      "title": "김민석 사과에 “소도 웃을 일”이라는 정청래…대통령 만찬 이후에도 도돌이표인 여당 내홍 - 경향신문",
+      "targetName": "김민석"
     }
   },
-  "pending": [
-    {
-      "post": {
-        "id": "a8d904564606d82dc4cf8ea579cae3968fadb8c47bcce72f4cc6de1abbea4640",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "김민석에 다시 포문 연 정청래… `휴전` 물 건너 간 여당 내분 - 부산일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE5UOFBFRXhWaEFQRDQ5Zk1wLU9aZ2NKREtCeklab0pZa2czYWJYLVF0RFlzUDdXZEQtZGZ5bXNSYy1EX3RyMkMzN1BsaDJTM1BWRmI5UDIzNFBoLXY4WlllelZKaHV6RUljTHF3cnZrb1ZkQkNZTjZ1a3VwUQ?oc=5\" target=\"_blank\">김민석에 다시 포문 연 정청래… `휴전` 물 건너 간 여당 내분</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">부산일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UOFBFRXhWaEFQRDQ5Zk1wLU9aZ2NKREtCeklab0pZa2czYWJYLVF0RFlzUDdXZEQtZGZ5bXNSYy1EX3RyMkMzN1BsaDJTM1BWRmI5UDIzNFBoLXY4WlllelZKaHV6RUljTHF3cnZrb1ZkQkNZTjZ1a3VwUQ?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 09:28:52 GMT",
-        "source": "부산일보",
-        "ageHours": 16.4
-      },
-      "delivered": [],
-      "archived": false
-    }
-  ],
+  "pending": [],
   "lastAdminNewsDelivery": {
-    "postId": "1adc94ccc140261d6cf28e05ac71f31a4bdcd357594718d58dc4e398b7564fd4",
-    "title": "이 대통령 중재 이틀 만에 다시 충돌…정청래 “소도 웃을 일” 김민석 직격 - 중앙일보",
+    "postId": "8daa8aee6b372d3a91c0b13b3eb973ec9b81161b2be3d782252bb75987761b19",
+    "title": "김민석 사과에 “소도 웃을 일”이라는 정청래…대통령 만찬 이후에도 도돌이표인 여당 내홍 - 경향신문",
     "bot": "jongsuk_pol_bot",
-    "runId": "48451739678",
-    "sentAt": "2026-12-10T01:51:18.769Z"
+    "runId": "48453073417",
+    "sentAt": "2026-12-10T02:01:17.399Z"
   }
 }
