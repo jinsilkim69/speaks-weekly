@@ -9569,3 +9569,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** "이재명 대통령의 사법부 개편 시도 극단에 달했다" 외신들도 '예의주시' [지금이뉴스] - YTN
+
+- **수집일**: 2026-12-11 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] "이재명 대통령의 사법부 개편 시도 극단에 달했다" 외신들도 '예의주시'
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidkFVX3lxTE9uaWFyaUhxd1J5dXI5VWZ3VF83Z3hIbGFEQzFlSTlzLTVxOWpBZGxZOHhVVk1JZG1xaVQ2LS1aM2ZYTVNMS3V0Y0VObENRRTRiZ21zbU5RZGIxUTZvWUNERy1kRTRfUkYtTEpKbWZSaUhHUUhPSVE?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 "지방이 성장 주도하는 시대 열자" | - 연합투데이
+
+- **수집일**: 2026-12-11 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 "지방이 성장 주도하는 시대 열자" |
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE13Zmh4TjJFUHg1T1pNTWRNTlBmZkNFLVh0RGtZTUNBM0RJN2FURm1Cd0xkTFNfVWtXYzF5Qy1rQzRDX1Qxdk5Fc2oyR3RuRWZTaW5vb09uUGFBQ3UzRElFa1Q2OEZoRElSeE1FTGRiTQ?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 靑관저 입주한 李대통령 전입신고…“이재명 주민도 잘 부탁” - 중앙일보
+
+- **수집일**: 2026-12-11 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 靑관저 입주한 李대통령 전입신고…“이재명 주민도 잘 부탁”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zSHVvenh5c1RyMHhLZEJwOGJRTHQwSV9vSkNjVTZXVGRRYkU3MmVBX0tLVXhWM3QtLWstVzd4a1FMbjhhUktyYi03MkZrUExVYWplWmZ3?oc=5)
+
+---
+
