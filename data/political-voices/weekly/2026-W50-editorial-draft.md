@@ -9608,3 +9608,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈·김형연 ‘대법원장 탄핵’ 1:1 토론…“판결에 보복”·“재판 절차 문제” - KBS 뉴스
+
+- **수집일**: 2026-12-12 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈·김형연 ‘대법원장 탄핵’ 1:1 토론…“판결에 보복”·“재판 절차 문제”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tMnFoT3hkQUVwN2JfZjFqVVE4QnNRNWpUcmlzZ3RieU96V29tSFBwZmw0Vk9yQXFwZ0xReTJqMUkyc0dfM2N0ckxUcDZlTHhyU2RvWUZ5NVFFeEk?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 김형연 "사법 쿠데타" vs 한동훈 "판결 보복"…曺탄핵 맞장토론 - 연합뉴스
+
+- **수집일**: 2026-12-12 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김형연 "사법 쿠데타" vs 한동훈 "판결 보복"…曺탄핵 맞장토론
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wZDJUbXoxalBvdTNScFdCLTA4Nlh3cWNPZ1lUNzNoNGx6dE5EejBKSC1zcHNiYVgwem9pV1VJVEo2azNoaDY1bTVDRmJqU1VWeUlSVVZFMkdkckHSAWBBVV95cUxPV0tQMHBfaThWdlBTSVZmNTBpOF9pWTQzTUdIWHcxVGRPWWo0OVdyUzc2a203U09lUkFhbzRYMmFLdGFseV9yRXlOWjVYcDZkUlI1MVpRSFJVMEVhX2N4V0M?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** [단독]한동훈, 비공개 강연서 “선거제 개혁 필요…중대선거구도 논의를” - 동아일보
+
+- **수집일**: 2026-12-12 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈, 비공개 강연서 “선거제 개혁 필요…중대선거구도 논의를”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTE5JUWlPbEJOM1NtTTZUMmF2a2RHclY5VGtST3NZaDJxS1pLOHI3SHhYQ1Rvc05ESGwzMGRTZ3U2VmNJLXdqdzJzMWdpMEQ0azFCc0xhRzQ3Q3JwenNDdHJFU2xlMTU0TndubTFmWVd5ckxmeFNGdmxn0gFmQVVfeXFMTWlMRU43X0M0Wk5ReDE2aUp2b1A5amd4WlZVTlVNVVNGbmJRQkIzS2ZqUnVlejEwM3JQMnFacGdqaTJ3c2lDcHc4V2J4UVcwaUJ3OXFKcnUyRG5qUGVVTEVwUF9nM1F3?oc=5)
+
+---
+

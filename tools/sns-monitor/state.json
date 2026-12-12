@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-11T11:34:42.916Z",
+  "lastCheckedAt": "2026-12-12T05:52:16.329Z",
   "seenPostIds": {
-    "aebc56592437c1b118a1aeec3edbf8842e44e4ecdc9965f05653f148f1bb53c9": {
-      "seenAt": "2026-12-07T23:51:19.758Z",
-      "title": "김민석 \"李만찬 기점으로 힘 합쳐야\"…정청래는 '손잡은 사진' 유출에 유감(종합) - 뉴시스",
-      "targetName": "김민석"
-    },
-    "68a245a4ef5732512038a197a2a3a08a37730ba07d35716f35620424f40e9e59": {
-      "seenAt": "2026-12-08T00:01:16.751Z",
-      "title": "정청래, 김민석과 웃는 사진에 \"뿌리칠 수 없어 찍었다...유출 유감\" - KBC광주방송",
-      "targetName": "김민석"
-    },
-    "e9b874c7749036b0c860e8f9f654b5e8e2072aa4e366122e9311df94d54bd846": {
-      "seenAt": "2026-12-08T00:01:17.411Z",
-      "title": "정청래, 김민석과 웃는 사진에 \"뿌리칠 수 없어 찍었다...유출 유감\" - KBC광주방송",
-      "targetName": "정청래"
-    },
     "a65ce37fbd8b416256205977ec6868af964097b9f60ea8fb35edf8ad3fdbbe2b": {
       "seenAt": "2026-12-08T00:11:15.905Z",
       "title": "정청래 \"할 말은 다 했다\"‥김민석과의 사진에 \"유출돼 유감\" - MBC 뉴스",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-11T11:34:47.972Z",
       "title": "靑관저 입주한 李대통령 전입신고…“이재명 주민도 잘 부탁” - 중앙일보",
       "targetName": "이재명"
+    },
+    "cc9a8a0a355293b2e61b791c6d754498df66cf65ca6fdc057d8065d3b66968e8": {
+      "seenAt": "2026-12-12T05:52:18.221Z",
+      "title": "한동훈·김형연 ‘대법원장 탄핵’ 1:1 토론…“판결에 보복”·“재판 절차 문제” - KBS 뉴스",
+      "targetName": "한동훈"
+    },
+    "ddd88cd956dee8b58d44d5c5923d3c7777c3081a2616490667b6a7f50f2b3619": {
+      "seenAt": "2026-12-12T05:52:18.886Z",
+      "title": "김형연 \"사법 쿠데타\" vs 한동훈 \"판결 보복\"…曺탄핵 맞장토론 - 연합뉴스",
+      "targetName": "한동훈"
+    },
+    "cd40c89f909a93ff1e61b46c4579cea98df863245d8e8c7d04ee225107ba55ea": {
+      "seenAt": "2026-12-12T05:52:19.540Z",
+      "title": "[단독]한동훈, 비공개 강연서 “선거제 개혁 필요…중대선거구도 논의를” - 동아일보",
+      "targetName": "한동훈"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "cc9a8a0a355293b2e61b791c6d754498df66cf65ca6fdc057d8065d3b66968e8",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "한동훈·김형연 ‘대법원장 탄핵’ 1:1 토론…“판결에 보복”·“재판 절차 문제” - KBS 뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tMnFoT3hkQUVwN2JfZjFqVVE4QnNRNWpUcmlzZ3RieU96V29tSFBwZmw0Vk9yQXFwZ0xReTJqMUkyc0dfM2N0ckxUcDZlTHhyU2RvWUZ5NVFFeEk?oc=5\" target=\"_blank\">한동훈·김형연 ‘대법원장 탄핵’ 1:1 토론…“판결에 보복”·“재판 절차 문제”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBS 뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tMnFoT3hkQUVwN2JfZjFqVVE4QnNRNWpUcmlzZ3RieU96V29tSFBwZmw0Vk9yQXFwZ0xReTJqMUkyc0dfM2N0ckxUcDZlTHhyU2RvWUZ5NVFFeEk?oc=5",
-        "pubDate": "Fri, 11 Dec 2026 09:06:00 GMT",
-        "source": "KBS 뉴스",
-        "ageHours": 2.5
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "ddd88cd956dee8b58d44d5c5923d3c7777c3081a2616490667b6a7f50f2b3619",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "김형연 \"사법 쿠데타\" vs 한동훈 \"판결 보복\"…曺탄핵 맞장토론 - 연합뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wZDJUbXoxalBvdTNScFdCLTA4Nlh3cWNPZ1lUNzNoNGx6dE5EejBKSC1zcHNiYVgwem9pV1VJVEo2azNoaDY1bTVDRmJqU1VWeUlSVVZFMkdkckHSAWBBVV95cUxPV0tQMHBfaThWdlBTSVZmNTBpOF9pWTQzTUdIWHcxVGRPWWo0OVdyUzc2a203U09lUkFhbzRYMmFLdGFseV9yRXlOWjVYcDZkUlI1MVpRSFJVMEVhX2N4V0M?oc=5\" target=\"_blank\">김형연 \"사법 쿠데타\" vs 한동훈 \"판결 보복\"…曺탄핵 맞장토론</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wZDJUbXoxalBvdTNScFdCLTA4Nlh3cWNPZ1lUNzNoNGx6dE5EejBKSC1zcHNiYVgwem9pV1VJVEo2azNoaDY1bTVDRmJqU1VWeUlSVVZFMkdkckHSAWBBVV95cUxPV0tQMHBfaThWdlBTSVZmNTBpOF9pWTQzTUdIWHcxVGRPWWo0OVdyUzc2a203U09lUkFhbzRYMmFLdGFseV9yRXlOWjVYcDZkUlI1MVpRSFJVMEVhX2N4V0M?oc=5",
-        "pubDate": "Fri, 11 Dec 2026 09:19:59 GMT",
-        "source": "연합뉴스",
-        "ageHours": 2.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "cd40c89f909a93ff1e61b46c4579cea98df863245d8e8c7d04ee225107ba55ea",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "[단독]한동훈, 비공개 강연서 “선거제 개혁 필요…중대선거구도 논의를” - 동아일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE5JUWlPbEJOM1NtTTZUMmF2a2RHclY5VGtST3NZaDJxS1pLOHI3SHhYQ1Rvc05ESGwzMGRTZ3U2VmNJLXdqdzJzMWdpMEQ0azFCc0xhRzQ3Q3JwenNDdHJFU2xlMTU0TndubTFmWVd5ckxmeFNGdmxn0gFmQVVfeXFMTWlMRU43X0M0Wk5ReDE2aUp2b1A5amd4WlZVTlVNVVNGbmJRQkIzS2ZqUnVlejEwM3JQMnFacGdqaTJ3c2lDcHc4V2J4UVcwaUJ3OXFKcnUyRG5qUGVVTEVwUF9nM1F3?oc=5\" target=\"_blank\">[단독]한동훈, 비공개 강연서 “선거제 개혁 필요…중대선거구도 논의를”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">동아일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JUWlPbEJOM1NtTTZUMmF2a2RHclY5VGtST3NZaDJxS1pLOHI3SHhYQ1Rvc05ESGwzMGRTZ3U2VmNJLXdqdzJzMWdpMEQ0azFCc0xhRzQ3Q3JwenNDdHJFU2xlMTU0TndubTFmWVd5ckxmeFNGdmxn0gFmQVVfeXFMTWlMRU43X0M0Wk5ReDE2aUp2b1A5amd4WlZVTlVNVVNGbmJRQkIzS2ZqUnVlejEwM3JQMnFacGdqaTJ3c2lDcHc4V2J4UVcwaUJ3OXFKcnUyRG5qUGVVTEVwUF9nM1F3?oc=5",
-        "pubDate": "Fri, 11 Dec 2026 08:19:00 GMT",
-        "source": "동아일보",
-        "ageHours": 3.3
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "1922c5a36f05a5f7f765970690f6bad07b6372e6207f875c1b5109905c815669",
@@ -3157,13 +3109,637 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "952249fee981e429523c758f5c632a55257c39fa442d79de2a76648ba98c6d03",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "나경원 \"이재명 대통령, 曺 탄핵 입장 밝혀야\" - 대전일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE03UjJyU25GM0doNVdMTWlUeng0dWt3QVNmenRyd25zdHkyc2lGNkNxc1o5US1iay1TVXlhZVRZdmx1dVlCQkZKOGhOazhiODJVdTRCWWNwdlU3ZHFhN1F2LXdGZlBsbkx1cDdQSFVHOA?oc=5\" target=\"_blank\">나경원 \"이재명 대통령, 曺 탄핵 입장 밝혀야\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">대전일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE03UjJyU25GM0doNVdMTWlUeng0dWt3QVNmenRyd25zdHkyc2lGNkNxc1o5US1iay1TVXlhZVRZdmx1dVlCQkZKOGhOazhiODJVdTRCWWNwdlU3ZHFhN1F2LXdGZlBsbkx1cDdQSFVHOA?oc=5",
+        "pubDate": "Sat, 12 Dec 2026 05:17:28 GMT",
+        "source": "대전일보",
+        "ageHours": 0.6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "1cc9d5106d029772838634c0c8600e15b0e96123b74a0a9b8309642d1cf47138",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "이재명 대통령, G20 정상회의 참석·페루 방문(12.13.~12.19.) - 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZU9QQTBXYnJPTjEwU2dkclJTd09EQ2ZxZklGV0N6ZEloN2Z2N2V6MzlmT3ZWREJDRHhneWdiNG5Jc3BmYXlLQTI1eThxMGp3Rk93LVZPWmgwSVdfemxsUGtSLU9qX2pJTzJuY2dKRG9ZVTUwcFBNc0xHLWh5UzByaDU5NjQ4bVpEMlBn?oc=5\" target=\"_blank\">이재명 대통령, G20 정상회의 참석·페루 방문(12.13.~12.19.) - 카드/한컷 | 멀티미디어</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">대한민국 정책브리핑</font>",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZU9QQTBXYnJPTjEwU2dkclJTd09EQ2ZxZklGV0N6ZEloN2Z2N2V6MzlmT3ZWREJDRHhneWdiNG5Jc3BmYXlLQTI1eThxMGp3Rk93LVZPWmgwSVdfemxsUGtSLU9qX2pJTzJuY2dKRG9ZVTUwcFBNc0xHLWh5UzByaDU5NjQ4bVpEMlBn?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 08:40:51 GMT",
+        "source": "대한민국 정책브리핑",
+        "ageHours": 21.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "0ed450330d531ed2236b55b1a657c551f11449ac88a630ab548e296a50412a66",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "이재명 대통령, 우회파병 논란 제동.. \"전쟁 개입 없다\" > 뉴스 - 지데일리",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5udXUwQXltMjNoUXZZWWtnMjNRbVBkTTFzbkNGNVdrNDhORE5Sem5kT3FlMGJqeTFGMUM4R044UVlQNjNVLURJRXB4N09hd05RSnNhUGRhcWVuZHBOeDZmaTMyeUR6T0FzZS1pag?oc=5\" target=\"_blank\">이재명 대통령, 우회파병 논란 제동.. \"전쟁 개입 없다\" > 뉴스</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">지데일리</font>",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5udXUwQXltMjNoUXZZWWtnMjNRbVBkTTFzbkNGNVdrNDhORE5Sem5kT3FlMGJqeTFGMUM4R044UVlQNjNVLURJRXB4N09hd05RSnNhUGRhcWVuZHBOeDZmaTMyeUR6T0FzZS1pag?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 22:03:00 GMT",
+        "source": "지데일리",
+        "ageHours": 7.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "08a70485031de79b7174fbba0a12af3563c47d3e5229c61d8c6dfdc91577970b",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "'조희대 탄핵 반대' 곽상언 인터뷰…이재명 대통령에 '노무현 추도사대로 정치하길' - BBC",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KM21ueTlZUDcxOWVBb2o3bmRDZXpOTnFTakx3SnQ2S0Q1dXZHMl9hdGRqb1hPdGg1V2h6Y1V0MUttOWVScjRiQTdBMXNfeEw1WUM5Z2JxV0FwSk5CMUHSAWNBVV95cUxOSWxrVE9NXzR4Q0ExRktlck1abXAzbDNvbUJkSnVWZjNTQklOem5MZFo1ZFVPQzYwV3lVQnFkd1lfM1F5elRoN01CUGdvT0hyR1otdEJDVDRVUDZvbTBNTVRtODg?oc=5\" target=\"_blank\">'조희대 탄핵 반대' 곽상언 인터뷰…이재명 대통령에 '노무현 추도사대로 정치하길'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KM21ueTlZUDcxOWVBb2o3bmRDZXpOTnFTakx3SnQ2S0Q1dXZHMl9hdGRqb1hPdGg1V2h6Y1V0MUttOWVScjRiQTdBMXNfeEw1WUM5Z2JxV0FwSk5CMUHSAWNBVV95cUxOSWxrVE9NXzR4Q0ExRktlck1abXAzbDNvbUJkSnVWZjNTQklOem5MZFo1ZFVPQzYwV3lVQnFkd1lfM1F5elRoN01CUGdvT0hyR1otdEJDVDRVUDZvbTBNTVRtODg?oc=5",
+        "pubDate": "Sat, 12 Dec 2026 02:43:01 GMT",
+        "source": "BBC",
+        "ageHours": 3.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "8b18a6b97e90e598bf3cc78c1ddeed991f26a5e6a500cee6a5c18a084ece1548",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "나경원 \"이재명 대통령, G20 뒤에 숨지 말고 대법원장 탄핵 입장 밝혀야\" - 스페셜타임스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFA5SXUxSENPRzhKNVFEMFlRUG42WGFHNDY2RHdoQmNUUDExMmNhWS1rdkwzeVlCaGQzV29YSTRnaEFEczNzQTBrTm9BQzhNRHVNQ1NHNzZjdk1BQVZSeE04NGhQbHpEV285aWRlTDExUGluRkk?oc=5\" target=\"_blank\">나경원 \"이재명 대통령, G20 뒤에 숨지 말고 대법원장 탄핵 입장 밝혀야\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">스페셜타임스</font>",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA5SXUxSENPRzhKNVFEMFlRUG42WGFHNDY2RHdoQmNUUDExMmNhWS1rdkwzeVlCaGQzV29YSTRnaEFEczNzQTBrTm9BQzhNRHVNQ1NHNzZjdk1BQVZSeE04NGhQbHpEV285aWRlTDExUGluRkk?oc=5",
+        "pubDate": "Sat, 12 Dec 2026 02:02:27 GMT",
+        "source": "스페셜타임스",
+        "ageHours": 3.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "e990a9afa4c3f5e2f79f20ed1cd201b1623c24ff0f0e70fbf5e05fe1f75b5080",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈 “조희대 탄핵 심판 주심 민주당 추천, 공정합니까” - 주간경향",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Zck9lRXItWHVUaE1mRkdEd2tSS3NWcExiVjRXVU85ejdURUtBcnZIaXdSX1dFVmlnQk5uV1M4ZmJGQlpHNkhubTdvT0pyZXFqZ0NYVUxyWXRRYk9WOEE?oc=5\" target=\"_blank\">한동훈 “조희대 탄핵 심판 주심 민주당 추천, 공정합니까”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">주간경향</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Zck9lRXItWHVUaE1mRkdEd2tSS3NWcExiVjRXVU85ejdURUtBcnZIaXdSX1dFVmlnQk5uV1M4ZmJGQlpHNkhubTdvT0pyZXFqZ0NYVUxyWXRRYk9WOEE?oc=5",
+        "pubDate": "Sat, 12 Dec 2026 02:20:00 GMT",
+        "source": "주간경향",
+        "ageHours": 3.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "45e175c9be8c42a446da37ad581cbb614ef374138587582f0e89fca1bcd7af31",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈, 대학생 실명 공격한 민주당 시의원에 “부끄러운 줄 알라” - 천지일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9Ka1gtVDBsY01QQVJ3aVpDRk95YkV0TjZaUnN2MGdyUGkxZkF1YmRkVzNUY19aTUNtbGZfSmxCWU53U0pYeDRBZDlJWWVYTC1jOHpQZG9FVjRZMExPUUJMcDB2b2tRSlROR2c?oc=5\" target=\"_blank\">한동훈, 대학생 실명 공격한 민주당 시의원에 “부끄러운 줄 알라”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">천지일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Ka1gtVDBsY01QQVJ3aVpDRk95YkV0TjZaUnN2MGdyUGkxZkF1YmRkVzNUY19aTUNtbGZfSmxCWU53U0pYeDRBZDlJWWVYTC1jOHpQZG9FVjRZMExPUUJMcDB2b2tRSlROR2c?oc=5",
+        "pubDate": "Sat, 12 Dec 2026 04:31:45 GMT",
+        "source": "천지일보",
+        "ageHours": 1.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "1feb01c049226ab6aacbaec56503775a011184751a139e9f3e8fd8c2ca3be088",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈 \"與, 탄핵은 국회 권한? 대통령 권한인 계엄은 뭔 문제냐\" - 뉴스1",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wUkt3WDBpWGctYmt0VEdlUVpfN1QzUTV3VFQ2NlZNLTRxWkxBUHg5YTByN3ZjQ0pDX3dDSXJMSlJFOFBQa2xYN2pDX2FNZUxUc2tPT3VLRHNvdw?oc=5\" target=\"_blank\">한동훈 \"與, 탄핵은 국회 권한? 대통령 권한인 계엄은 뭔 문제냐\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스1</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wUkt3WDBpWGctYmt0VEdlUVpfN1QzUTV3VFQ2NlZNLTRxWkxBUHg5YTByN3ZjQ0pDX3dDSXJMSlJFOFBQa2xYN2pDX2FNZUxUc2tPT3VLRHNvdw?oc=5",
+        "pubDate": "Sat, 12 Dec 2026 00:13:59 GMT",
+        "source": "뉴스1",
+        "ageHours": 5.6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "694149c2ee27b5789c3b9c72360266ac4a37978d1c5fd001513921d10e0ba2e8",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈 \"판결 보복\" - 김형연 \"사법쿠데타\" 토론 여진 계속 - OhmyNews",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFA1NFBNQWRMbHBYV0RsUFdVdzRCeWdxRHQxWU1INDlKeG1yaXdiV1NEOFhZLTJqTlZTWThobzVhdF9LTF9ndVlod3dxZnU4MURSa2V1aHZDWEtrU3Q5Yy1Pb05hNEdyb21iOHkydzFGR0JfQ2pRNGFJ0gF0QVVfeXFMTTZDM1pPR0dGMTYybkZKWi1TVGV5RGpZNF9idWVNcWZTUmFMcU1YR3U1OUNuVFBCdHVjMjdVZ3Y4azlpNHZ5QWdxS3A3NzRJMlBiVHZUUGs4eHdLemdRYlhuT1lZWk5aMDQ4djlCUEM0TDlkaXc?oc=5\" target=\"_blank\">한동훈 \"판결 보복\" - 김형연 \"사법쿠데타\" 토론 여진 계속</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OhmyNews</font>",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA1NFBNQWRMbHBYV0RsUFdVdzRCeWdxRHQxWU1INDlKeG1yaXdiV1NEOFhZLTJqTlZTWThobzVhdF9LTF9ndVlod3dxZnU4MURSa2V1aHZDWEtrU3Q5Yy1Pb05hNEdyb21iOHkydzFGR0JfQ2pRNGFJ0gF0QVVfeXFMTTZDM1pPR0dGMTYybkZKWi1TVGV5RGpZNF9idWVNcWZTUmFMcU1YR3U1OUNuVFBCdHVjMjdVZ3Y4azlpNHZ5QWdxS3A3NzRJMlBiVHZUUGs4eHdLemdRYlhuT1lZWk5aMDQ4djlCUEM0TDlkaXc?oc=5",
+        "pubDate": "Sat, 12 Dec 2026 01:45:00 GMT",
+        "source": "OhmyNews",
+        "ageHours": 4.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "6490c7df425c80bdc90cd947b71ec7a71bdab8d8020d3eaa808f6da224c5e0b8",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "오세훈 \"어떤 싸움도 불사\" 한동훈 \"민주공화정 지켜야\" 대법원장 탄핵에 범보수 결집 - 조선일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxNLXhRa0pOcGVPZEprOUZmRlhRcVFmQ1hiS3FmZGkwVzZ6VVFVMWhqaURfOUtGUzNpRnUya1pRV3lEWEVVT3g3a1Z1UkNLd19UNnlNenBwbmhwTXp0bzNoYTBmbEdKRmpjcHZLLTViOU5NOGxNSjg0d1RONEtNV3RrQlRFb3dHZw?oc=5\" target=\"_blank\">오세훈 \"어떤 싸움도 불사\" 한동훈 \"민주공화정 지켜야\" 대법원장 탄핵에 범보수 결집</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">조선일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNLXhRa0pOcGVPZEprOUZmRlhRcVFmQ1hiS3FmZGkwVzZ6VVFVMWhqaURfOUtGUzNpRnUya1pRV3lEWEVVT3g3a1Z1UkNLd19UNnlNenBwbmhwTXp0bzNoYTBmbEdKRmpjcHZLLTViOU5NOGxNSjg0d1RONEtNV3RrQlRFb3dHZw?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 10:14:45 GMT",
+        "source": "조선일보",
+        "ageHours": 19.6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "467a4f7203e3633a6475bde08cb8e14595d38e1a9c563ded29eafe01e60c3d10",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈 “조희대 탄핵 주심이 민주당 추천(?)…이게 공정합니까” - 문화일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTFBrTjQ5WFlacG5uNk4xRWE5azQxelJSNHpNLUZfRXFQZllhOS1ZdHlRclBXeFZVM1NialkyMzhLU05ENkNmRUxUaGJ5bFBsamIx?oc=5\" target=\"_blank\">한동훈 “조희대 탄핵 주심이 민주당 추천(?)…이게 공정합니까”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">문화일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBrTjQ5WFlacG5uNk4xRWE5azQxelJSNHpNLUZfRXFQZllhOS1ZdHlRclBXeFZVM1NialkyMzhLU05ENkNmRUxUaGJ5bFBsamIx?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 23:45:08 GMT",
+        "source": "문화일보",
+        "ageHours": 6.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "a5c0278d7d5d27edc2c789f65b773163b73106139a4ae2437a60aeda556d00ea",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "멜로망스 김민석, KBS 뉴스 깜짝 출연… 가수 아닌 시민으로 등장 - 한국일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE85ZUVYbFVsYUdQNnpLT25wbXE4S0tDREY2cWkzaElBLVBCYVRQWUFjMFA1UURUTzhoWWdVendCejlyY3VuWkRROEJOeXZlWVB0SmoyajJCcXkwMHk5dkR2RGpmakZTYzJsNUo1aGpB0gFzQVVfeXFMT2dGMlJWNF9Bb0JZUHZCeVlhTjhLSV8zS09FRmpaQVlyQVBYMm8xM2tmTk1NQl85OUJZbWdQQXVZam50RUN0T3FqRWNDUklwUEMyMTNGYXk4WVk5TkFpYjZyR1V0S053c2E4WS15NmRHZ3BlZw?oc=5\" target=\"_blank\">멜로망스 김민석, KBS 뉴스 깜짝 출연… 가수 아닌 시민으로 등장</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한국일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85ZUVYbFVsYUdQNnpLT25wbXE4S0tDREY2cWkzaElBLVBCYVRQWUFjMFA1UURUTzhoWWdVendCejlyY3VuWkRROEJOeXZlWVB0SmoyajJCcXkwMHk5dkR2RGpmakZTYzJsNUo1aGpB0gFzQVVfeXFMT2dGMlJWNF9Bb0JZUHZCeVlhTjhLSV8zS09FRmpaQVlyQVBYMm8xM2tmTk1NQl85OUJZbWdQQXVZam50RUN0T3FqRWNDUklwUEMyMTNGYXk4WVk5TkFpYjZyR1V0S053c2E4WS15NmRHZ3BlZw?oc=5",
+        "pubDate": "Sat, 12 Dec 2026 03:49:00 GMT",
+        "source": "한국일보",
+        "ageHours": 2.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "96abedf8b9d8134f57f6167512def99a13eb9fdcff61bdf07d133527ae0ce598",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "“서울 신사동 사는 김민석입니다”…멜로망스 김민석, KBS 뉴스 깜짝 출연 - https://www.frame-less.co.kr/",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE0teEt5WU9NTGkzNl92OEdmcFJabGZiRWhLNVFIdW9Hc3NBeE9QMHlTS1BldF9hdjAwLXpzbEx5UHBFTE5md2RMUVNwSkt3UWlrNEFEM3dJV2Y4alAySUM2ZkRTejVsU2hib19qN09B?oc=5\" target=\"_blank\">“서울 신사동 사는 김민석입니다”…멜로망스 김민석, KBS 뉴스 깜짝 출연</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://www.frame-less.co.kr/</font>",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0teEt5WU9NTGkzNl92OEdmcFJabGZiRWhLNVFIdW9Hc3NBeE9QMHlTS1BldF9hdjAwLXpzbEx5UHBFTE5md2RMUVNwSkt3UWlrNEFEM3dJV2Y4alAySUM2ZkRTejVsU2hib19qN09B?oc=5",
+        "pubDate": "Sat, 12 Dec 2026 00:53:07 GMT",
+        "source": "https://www.frame-less.co.kr/",
+        "ageHours": 5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "9b77a54548fbade551fe36ed0cf00f265d5c5ecaac53f4e4703285620c515314",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "멜로망스 김민석, '서울 신사동 시민'으로 KBS 뉴스 깜짝 등장 - https://www.2news.co.kr/",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YX0FGYThaWjBCMlR3ZWs0ZlgxaXctOWE0VUNjNW9NS1NMT05CU0hQZHB3Zk9jSDFHZkJRVnBhM3p4V255WndjV2ZIUDZOSWxYM2h1RkRkUFo4QklFNzg4ZVRRY3NDSFpC?oc=5\" target=\"_blank\">멜로망스 김민석, '서울 신사동 시민'으로 KBS 뉴스 깜짝 등장</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://www.2news.co.kr/</font>",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YX0FGYThaWjBCMlR3ZWs0ZlgxaXctOWE0VUNjNW9NS1NMT05CU0hQZHB3Zk9jSDFHZkJRVnBhM3p4V255WndjV2ZIUDZOSWxYM2h1RkRkUFo4QklFNzg4ZVRRY3NDSFpC?oc=5",
+        "pubDate": "Sat, 12 Dec 2026 01:34:00 GMT",
+        "source": "https://www.2news.co.kr/",
+        "ageHours": 4.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "66f40707fd6ef302ccb6018e543128d646207abd6a9bc8d8b98415b94e064ab1",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "김민석, 폭설 뉴스에 깜짝 등장…“서울 신사동 사는 김민석입니다” - 일간스포츠",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE42ZTM5ZGNiNm5ick4zVGNsR2R1OHFYcXdPOFVrT29RUGt1UFhLT2NOWjNtemtDdm5fNVhJejhlMmNiQTF6Q3V6bE5MNzB6V2dRczc0aEpaMGhGMnM?oc=5\" target=\"_blank\">김민석, 폭설 뉴스에 깜짝 등장…“서울 신사동 사는 김민석입니다”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">일간스포츠</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42ZTM5ZGNiNm5ick4zVGNsR2R1OHFYcXdPOFVrT29RUGt1UFhLT2NOWjNtemtDdm5fNVhJejhlMmNiQTF6Q3V6bE5MNzB6V2dRczc0aEpaMGhGMnM?oc=5",
+        "pubDate": "Sat, 12 Dec 2026 01:41:00 GMT",
+        "source": "일간스포츠",
+        "ageHours": 4.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "2da176e63820a991ec9b57d00cae803bc1338ae78a76decbe2f04220d9daf316",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "멜로망스 김민석, KBS 뉴스에 왜 나와? 대관령서 포착된 뜻밖의 모습 - 스포츠조선",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOZG9LcGtEZWFZLWRwaGN6VGJNYUc5YVpXREdBQV9EdDdUeFQwSEhmZlNfTGc0SnNJX1RHYW9iSDFsSHhzMWZMODctM3pqYzhCN0xtX21fQWtlS3hncjE0WndCWm43V28xcE5ucEp5d3BYY0t2cm1HYi1OaU5TeGhvd2NVUWo?oc=5\" target=\"_blank\">멜로망스 김민석, KBS 뉴스에 왜 나와? 대관령서 포착된 뜻밖의 모습</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">스포츠조선</font>",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZG9LcGtEZWFZLWRwaGN6VGJNYUc5YVpXREdBQV9EdDdUeFQwSEhmZlNfTGc0SnNJX1RHYW9iSDFsSHhzMWZMODctM3pqYzhCN0xtX21fQWtlS3hncjE0WndCWm43V28xcE5ucEp5d3BYY0t2cm1HYi1OaU5TeGhvd2NVUWo?oc=5",
+        "pubDate": "Sat, 12 Dec 2026 02:15:42 GMT",
+        "source": "스포츠조선",
+        "ageHours": 3.6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "506b686f8d41575a4e5c19e07c16c0450edbc9d1d3b4be85019a86c4a3d25580",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "멜로망스 김민석, ‘서울 신사동’ 주민으로 뉴스 등판…헤이즈·정준하도 폭소 - 스포츠서울",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SX1BUX3ZQWVBMRHBKRmtqWFpXT3RjM2t0YUFNazlWRHBXUVpOM0dnX1Z0R2NUa25jNG9OQXVkaUVrZVBWTVFNOEV3SmljRzc5OG9nLUlOZ0Q?oc=5\" target=\"_blank\">멜로망스 김민석, ‘서울 신사동’ 주민으로 뉴스 등판…헤이즈·정준하도 폭소</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">스포츠서울</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SX1BUX3ZQWVBMRHBKRmtqWFpXT3RjM2t0YUFNazlWRHBXUVpOM0dnX1Z0R2NUa25jNG9OQXVkaUVrZVBWTVFNOEV3SmljRzc5OG9nLUlOZ0Q?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 23:06:57 GMT",
+        "source": "스포츠서울",
+        "ageHours": 6.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "4d8d0a02d6830a1b4506880f05abcabf6c08624937406300ba4342a59e7b9a8d",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "멜로망스 김민석, 어쩌다 KBS 뉴스면에 떴나...연예계 동료들도 폭소 - OSEN",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFSkdPeTduTzMzLWNDYmVUMVFjN2duOEEtWDZ6LUdDa1k4cWxYM1Q1VV82VUI3SVNMZXVOT3Rhd3VQTTBSVEdGX1R6VllsaWV5QWJV?oc=5\" target=\"_blank\">멜로망스 김민석, 어쩌다 KBS 뉴스면에 떴나...연예계 동료들도 폭소</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OSEN</font>",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFSkdPeTduTzMzLWNDYmVUMVFjN2duOEEtWDZ6LUdDa1k4cWxYM1Q1VV82VUI3SVNMZXVOT3Rhd3VQTTBSVEdGX1R6VllsaWV5QWJV?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 14:57:00 GMT",
+        "source": "OSEN",
+        "ageHours": 14.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "01f8ef56c963c1077ba0dde134f0f7ffa701a9fa24422b7c4cb67186a60d013d",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "[속보] 정청래, 계속되는 마이웨이…靑 중재 나흘만 당 지도부 비판 재개 - 프레시안",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPRUxpbDlLeU9ITnNhZGxTUE16TVpzNmRlWWFUcThHb1I4SnZFVEpSYk1XajF6QVZpRnFyVi1zUXVhMzdSYXpUWTBzcW9vUHVjQ3BFMnZpbGtJYk93bmFjNmdtRVY3amlheDFULUNJYzdfa0ZXNERpSDgxZUYxZ1o1UWR4LTd1OF82QnY5bVR2MGFLLTRfUmhwV253?oc=5\" target=\"_blank\">[속보] 정청래, 계속되는 마이웨이…靑 중재 나흘만 당 지도부 비판 재개</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">프레시안</font>",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRUxpbDlLeU9ITnNhZGxTUE16TVpzNmRlWWFUcThHb1I4SnZFVEpSYk1XajF6QVZpRnFyVi1zUXVhMzdSYXpUWTBzcW9vUHVjQ3BFMnZpbGtJYk93bmFjNmdtRVY3amlheDFULUNJYzdfa0ZXNERpSDgxZUYxZ1o1UWR4LTd1OF82QnY5bVR2MGFLLTRfUmhwV253?oc=5",
+        "pubDate": "Sat, 12 Dec 2026 04:23:10 GMT",
+        "source": "프레시안",
+        "ageHours": 1.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "8dbdb30246b275fad337198887ddf6b006880f1ed6dd54febed1a4383ad45643",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "李, '우회파병론' 직격…'종전 등' 조건 빼버린 정청래 “재검토”에 반박 - 전자신문",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBZHlKbUJ6Yk16UzdFazhXdVNMZHdOT0F1M2hOMmJxdnpFVmFrdXVyQk5SdmNhNDV6enh6YWxlZXBVOERKanQ1aHVGdU9Fdw?oc=5\" target=\"_blank\">李, '우회파병론' 직격…'종전 등' 조건 빼버린 정청래 “재검토”에 반박</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">전자신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBZHlKbUJ6Yk16UzdFazhXdVNMZHdOT0F1M2hOMmJxdnpFVmFrdXVyQk5SdmNhNDV6enh6YWxlZXBVOERKanQ1aHVGdU9Fdw?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 20:59:00 GMT",
+        "source": "전자신문",
+        "ageHours": 8.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "0d2127be5acf07e8e6ab117b9dfea013a1ed82013ce07a0e3bd72e5764a7ebe6",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "정청래 “민주당, 뭔가 잘못돼 있기 때문에 바꿔야 한다는 것” - 중앙일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xd2pCd0kxa2pmR3RMbUdRbWsySVo4VlppMS1rRG96alRBcjJTYW9DWldrY0ZqbzF3Vk9kY3p3S1BXczM1VFBXU1RZU0hja2JqWExrLXBn?oc=5\" target=\"_blank\">정청래 “민주당, 뭔가 잘못돼 있기 때문에 바꿔야 한다는 것”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중앙일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xd2pCd0kxa2pmR3RMbUdRbWsySVo4VlppMS1rRG96alRBcjJTYW9DWldrY0ZqbzF3Vk9kY3p3S1BXczM1VFBXU1RZU0hja2JqWExrLXBn?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 15:23:49 GMT",
+        "source": "중앙일보",
+        "ageHours": 14.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "150ee6adfd20335e5c0cc0563f70f785f9bba60d52dea3a50025e6c0cf7782c0",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "정청래 \"당원주권주의 가야…이재명 정부 성공해야 5기 창출\" - 데일리메이커",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KRTdvb1lNRnJmU1JXRlowNWQzZm5VT3I4NDFnd2VNWG1pcTdocFNaMHV0VWd2czBTMWc1WGVpeUZ6YVpwN3c1MFh5ekJMWnQ1WjB4NzU3R1RqZWtRN1BaWGRsNFZLdw?oc=5\" target=\"_blank\">정청래 \"당원주권주의 가야…이재명 정부 성공해야 5기 창출\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">데일리메이커</font>",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KRTdvb1lNRnJmU1JXRlowNWQzZm5VT3I4NDFnd2VNWG1pcTdocFNaMHV0VWd2czBTMWc1WGVpeUZ6YVpwN3c1MFh5ekJMWnQ1WjB4NzU3R1RqZWtRN1BaWGRsNFZLdw?oc=5",
+        "pubDate": "Sat, 12 Dec 2026 02:58:44 GMT",
+        "source": "데일리메이커",
+        "ageHours": 2.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "0ad79ae348cffc4eddc4a604347a3f1de7498c6f11fe8b168864c7749cd8e025",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "정청래·김용민 ‘우회 파병’ 주장에…이 대통령 \"매우 부적절\" 공개 반박 - JTBC",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZQWF2a0w4QXhPaXlOdWg4Tm1VdEJhUWIwcFZ6aV93NXJ1Y0VZSTczU29JNGpkdGEwVVctZ3BPbnRQTGFiZXlCTUtVUzBTRjMtcElLdA?oc=5\" target=\"_blank\">정청래·김용민 ‘우회 파병’ 주장에…이 대통령 \"매우 부적절\" 공개 반박</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">JTBC</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZQWF2a0w4QXhPaXlOdWg4Tm1VdEJhUWIwcFZ6aV93NXJ1Y0VZSTczU29JNGpkdGEwVVctZ3BPbnRQTGFiZXlCTUtVUzBTRjMtcElLdA?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 09:01:00 GMT",
+        "source": "JTBC",
+        "ageHours": 20.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "eb25477e305da19837df2187dc0fd30b66e8f17683b41944186f4d3d28598498",
+        "targetId": "lee_junseok",
+        "targetName": "이준석",
+        "targetTitle": "개혁신당 의원",
+        "title": "정치권 강타한 이준석의 ‘SNS 정치’…소통도 대응도 페북으로 - JTBC",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE16N2dOVG12cnJVQWFBOEpfT1pDd3FKcGdHNWlmbG8tQ3F6d2hJVmNvc1VLSDcwcGRMWWNsWC1oWEFwbGRxdXlTYmZ6NEVaQjlnNjEzag?oc=5\" target=\"_blank\">정치권 강타한 이준석의 ‘SNS 정치’…소통도 대응도 페북으로</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">JTBC</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16N2dOVG12cnJVQWFBOEpfT1pDd3FKcGdHNWlmbG8tQ3F6d2hJVmNvc1VLSDcwcGRMWWNsWC1oWEFwbGRxdXlTYmZ6NEVaQjlnNjEzag?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 05:52:53 GMT",
+        "source": "JTBC",
+        "ageHours": 24
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "239df492e909db762539f7a480f91d78872010ab4f9a1107797b4679bbc2cc3a",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국 \"대법원장 탄핵 후가 골든타임..법원행정처 폐지해야\" - MBC 뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5raWlGV1FiZHh4aENNTkNHS3VRUVM2aVZUeFNxb0pCR1dTaEtxWDFaWmp0QjRNamRZMkxPcERKbU9wampiWWhjNjZqTVBQd251MTVsOXdubzJnU3A0b1lMS1lfaGRCN3JhZXVTYXp1YU1DYXFjY0xjdWpn0gF6QVVfeXFMT1hUVjRpS3BtMEF0bzZDM1F5amFhcFRaSXdtTGV0SC1nMWZ4QmxFekxRN3pxVXlTOUpPLTRxWnQ1N2pVX3h6RjR0WFlFX09mR2owTVZ1SnN3ZVNSVnduVVRaV0tBWE93OHY4OThDWkFMZTlpcE01LVRycGc?oc=5\" target=\"_blank\">조국 \"대법원장 탄핵 후가 골든타임..법원행정처 폐지해야\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MBC 뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5raWlGV1FiZHh4aENNTkNHS3VRUVM2aVZUeFNxb0pCR1dTaEtxWDFaWmp0QjRNamRZMkxPcERKbU9wampiWWhjNjZqTVBQd251MTVsOXdubzJnU3A0b1lMS1lfaGRCN3JhZXVTYXp1YU1DYXFjY0xjdWpn0gF6QVVfeXFMT1hUVjRpS3BtMEF0bzZDM1F5amFhcFRaSXdtTGV0SC1nMWZ4QmxFekxRN3pxVXlTOUpPLTRxWnQ1N2pVX3h6RjR0WFlFX09mR2owTVZ1SnN3ZVNSVnduVVRaV0tBWE93OHY4OThDWkFMZTlpcE01LVRycGc?oc=5",
+        "pubDate": "Sat, 12 Dec 2026 04:27:31 GMT",
+        "source": "MBC 뉴스",
+        "ageHours": 1.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "32c048c2afcbb732398e9924c0659ece29bfa5c4d242ba5588ff14641cab3a98",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국 “탄핵안 가결 후 오히려 맥 빠져…민주당 실기 때문” - 주간경향",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1ZTFaRjVsMG1idGV1NHBRT1lZN3BodU02NlJtdDVtbUltMlpHZXJSNFlxWHk5RUk0eFM5TlYxY2ZWUVA0ZFp5ZFVXZ25yZjVwWlJDQjlVYk90OWR0MFE?oc=5\" target=\"_blank\">조국 “탄핵안 가결 후 오히려 맥 빠져…민주당 실기 때문”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">주간경향</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1ZTFaRjVsMG1idGV1NHBRT1lZN3BodU02NlJtdDVtbUltMlpHZXJSNFlxWHk5RUk0eFM5TlYxY2ZWUVA0ZFp5ZFVXZ25yZjVwWlJDQjlVYk90OWR0MFE?oc=5",
+        "pubDate": "Sat, 12 Dec 2026 04:53:00 GMT",
+        "source": "주간경향",
+        "ageHours": 1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "88cf23b623706cc30731284243d270f7edb68fec55d53cf6d004bdb8994b4691",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국 “제2, 제3의 조희대 등장할 수 있어”…법원행정처까지 폐지 촉구 - 경기일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zeUZvTzByQVItVWFPV2FZZmRHUFR5ZlhRUlc3eVM4dnd0d3dEaGFrZ3Bpbk1WS2Y1RC1obmxjdHQ1LUtXMWh2UE5PY1E1RjBwQVRwOVpGYXVDWTg?oc=5\" target=\"_blank\">조국 “제2, 제3의 조희대 등장할 수 있어”…법원행정처까지 폐지 촉구</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">경기일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zeUZvTzByQVItVWFPV2FZZmRHUFR5ZlhRUlc3eVM4dnd0d3dEaGFrZ3Bpbk1WS2Y1RC1obmxjdHQ1LUtXMWh2UE5PY1E1RjBwQVRwOVpGYXVDWTg?oc=5",
+        "pubDate": "Sat, 12 Dec 2026 03:25:53 GMT",
+        "source": "경기일보",
+        "ageHours": 2.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "659a5cf0a5307114987d2a26b2392773b8021d48bec3de892078c222bf1b9c68",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국 \"법원행정처 폐지로 나아가지 않으면 실패\" - 굿모닝충청",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBDTVUyTENxX0haZ0RiMGdLZFZneFRXLUt4MjQ5NG1jdUZGbHRTQTdqQ3dsX3J3VnZlQldBejYzUmJaWVludnI5dWZoRzFwUTBvc3VDa3lxLWhSU0c3YzZjTGNWRmtLLVM1Tjkyc3NfTkFadw?oc=5\" target=\"_blank\">조국 \"법원행정처 폐지로 나아가지 않으면 실패\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">굿모닝충청</font>",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDTVUyTENxX0haZ0RiMGdLZFZneFRXLUt4MjQ5NG1jdUZGbHRTQTdqQ3dsX3J3VnZlQldBejYzUmJaWVludnI5dWZoRzFwUTBvc3VDa3lxLWhSU0c3YzZjTGNWRmtLLVM1Tjkyc3NfTkFadw?oc=5",
+        "pubDate": "Sat, 12 Dec 2026 02:55:05 GMT",
+        "source": "굿모닝충청",
+        "ageHours": 3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "4ed03beccfe332a443b13db37ab0d2a491305ebdce31568897180219c5889dfb",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "한술 더 뜨는 조국…“법원행정처도 폐지” - 문화일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRV19TeG1UT29hY0c3RWNzNWpCdzBfU0ducmp1cGloM296bk5VRGlCWlVqX2R1OE5ULS0xTEhDMTNWa1p4eWJBcFlYQWQyeXF0?oc=5\" target=\"_blank\">한술 더 뜨는 조국…“법원행정처도 폐지”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">문화일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRV19TeG1UT29hY0c3RWNzNWpCdzBfU0ducmp1cGloM296bk5VRGlCWlVqX2R1OE5ULS0xTEhDMTNWa1p4eWJBcFlYQWQyeXF0?oc=5",
+        "pubDate": "Sat, 12 Dec 2026 05:41:17 GMT",
+        "source": "문화일보",
+        "ageHours": 0.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "dabe8aac271414a903de126ce7b3cb7769b5e023bc83c2aacda9633365abffdd",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국 \"曺직무정지된 지금이 적기\"…與에 법원행정처 폐지 압박 - 연합뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rWl9MaVA2Z09Gb2VjM29RRWYzWTRDOEV4Z2pYdXRkZ1R1cS1PSGdsYWhBYTJnWFNTWnpWNlhvOE01VGRmOFJmeVZGbjhlZXhQamZvX3lKOTNPYjDSAWBBVV95cUxQUjNLeVFHWHR4a3Z0U3JYV0E3cTIwd2pLYnJ6eWtzOGhfQ1BUNjBXSFhPRWZGZ2pZUWI5ZVpMd0JiSFNNWmhkVGFIbS1jV3lmdm5WMVlUQUczTmRvaGxNQnY?oc=5\" target=\"_blank\">조국 \"曺직무정지된 지금이 적기\"…與에 법원행정처 폐지 압박</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rWl9MaVA2Z09Gb2VjM29RRWYzWTRDOEV4Z2pYdXRkZ1R1cS1PSGdsYWhBYTJnWFNTWnpWNlhvOE01VGRmOFJmeVZGbjhlZXhQamZvX3lKOTNPYjDSAWBBVV95cUxQUjNLeVFHWHR4a3Z0U3JYV0E3cTIwd2pLYnJ6eWtzOGhfQ1BUNjBXSFhPRWZGZ2pZUWI5ZVpMd0JiSFNNWmhkVGFIbS1jV3lmdm5WMVlUQUczTmRvaGxNQnY?oc=5",
+        "pubDate": "Sat, 12 Dec 2026 02:47:48 GMT",
+        "source": "연합뉴스",
+        "ageHours": 3.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "adb197e0e80773f8dc38d3e1af77f064ba7f0cfff3f54343949d5173e6e6e324",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "\"'제2, 제3의 조희대' 나올 수 있다\"…조국, 법원행정처 폐지 촉구 - 월요신문",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBaa1NkYzNXaDZtekpGODc0bHRFUDVneEVfZUN0bFVLcW83aGVEZXFxdmhjdnNDTU1HSkM5T0lqeHM5eGhpQ3JFaHJ5RzdWYkw5cXlWNlFSLUhFYmNQa1V0czRaTHdOQnhremc?oc=5\" target=\"_blank\">\"'제2, 제3의 조희대' 나올 수 있다\"…조국, 법원행정처 폐지 촉구</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">월요신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaa1NkYzNXaDZtekpGODc0bHRFUDVneEVfZUN0bFVLcW83aGVEZXFxdmhjdnNDTU1HSkM5T0lqeHM5eGhpQ3JFaHJ5RzdWYkw5cXlWNlFSLUhFYmNQa1V0czRaTHdOQnhremc?oc=5",
+        "pubDate": "Sat, 12 Dec 2026 03:23:25 GMT",
+        "source": "월요신문",
+        "ageHours": 2.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "3c1e328b768a505b70939e1c1ada4882305e5a8ee473a501b93314b395080575",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국 \"조희대 탄핵 가결에도 환호 안 들려…민주당 실기했기 때문\" - 뉴시스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LY3ZxVldQaDA3eEZLN3ZXc0JIdXM0LTNPTkI4QnlZODEtd1FSemRWcFh6WXBKb0ozb243Mi1uTGpGcUhsQTBET1NSWmt1N2NzVzJ6bHFVVGhqd1JFZDE5bdIBeEFVX3lxTE5PZ1NxQTRXV2NIX0diSXhQNXRYcjc5VTdXY25VNzY3YnhTOF80TUJzdzMzZXNTOWpQZXFoNEp3ckxONmtPemFzRHBrRWR4NW5QSm4wbS1CbVZwektjWE1MYmptOW10S28wMUJDZFRhZjBwZ0hHMkV3VA?oc=5\" target=\"_blank\">조국 \"조희대 탄핵 가결에도 환호 안 들려…민주당 실기했기 때문\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴시스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LY3ZxVldQaDA3eEZLN3ZXc0JIdXM0LTNPTkI4QnlZODEtd1FSemRWcFh6WXBKb0ozb243Mi1uTGpGcUhsQTBET1NSWmt1N2NzVzJ6bHFVVGhqd1JFZDE5bdIBeEFVX3lxTE5PZ1NxQTRXV2NIX0diSXhQNXRYcjc5VTdXY25VNzY3YnhTOF80TUJzdzMzZXNTOWpQZXFoNEp3ckxONmtPemFzRHBrRWR4NW5QSm4wbS1CbVZwektjWE1MYmptOW10S28wMUJDZFRhZjBwZ0hHMkV3VA?oc=5",
+        "pubDate": "Sat, 12 Dec 2026 02:54:25 GMT",
+        "source": "뉴시스",
+        "ageHours": 3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "72e75c6afbd2f8eac74db866f020d34bbeb7904320b49644d6216f3b15ec7619",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange - ABC News - Breaking News, Latest News and Videos",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQUjNlN2MwUkZSVkJWM0VDamZHRXZNUzM1LXBWOXdnaDJXZmhPUmlOUThDLThsdEdiS1FkTFNPS21ma244VFAzVnF3S2t6Wm5vZFBCN3dEd0FHWjQ0YWRlMjlWV1YyWDhsTGJ6QlRLM3lJMjFMREtCWUVqak8xSnNLLWNKMTUtZDl0a1lvTWpnTHdmTHJjZ0E5cmkyUnIyT0lmRVHSAacBQVVfeXFMTjhoNFYzYmEtRlVPXy1JYTFZelBnOFlIVjBxMV93eEszZFJpYzZuZHZjUHNMcDAtaUEtUTlyX2l6VUhjVVR6OHgtTFR5UW95UDdxWkRrNXZpc3FmR0dOb09DMG51WWV3Skh3UjQ0QnplNnV6bEwwem1jT3BCOXZ6UGd6TW5SXzhEbU44UWdmdnVUcGdIdGFQY0l3NHVGbFVKX1hIOHN1c2s?oc=5\" target=\"_blank\">Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC News - Breaking News, Latest News and Videos</font>",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUjNlN2MwUkZSVkJWM0VDamZHRXZNUzM1LXBWOXdnaDJXZmhPUmlOUThDLThsdEdiS1FkTFNPS21ma244VFAzVnF3S2t6Wm5vZFBCN3dEd0FHWjQ0YWRlMjlWV1YyWDhsTGJ6QlRLM3lJMjFMREtCWUVqak8xSnNLLWNKMTUtZDl0a1lvTWpnTHdmTHJjZ0E5cmkyUnIyT0lmRVHSAacBQVVfeXFMTjhoNFYzYmEtRlVPXy1JYTFZelBnOFlIVjBxMV93eEszZFJpYzZuZHZjUHNMcDAtaUEtUTlyX2l6VUhjVVR6OHgtTFR5UW95UDdxWkRrNXZpc3FmR0dOb09DMG51WWV3Skh3UjQ0QnplNnV6bEwwem1jT3BCOXZ6UGd6TW5SXzhEbU44UWdmdnVUcGdIdGFQY0l3NHVGbFVKX1hIOHN1c2s?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 18:53:48 GMT",
+        "source": "ABC News - Breaking News, Latest News and Videos",
+        "ageHours": 11
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "2d78153688c2637eb1a946791f90dcd930b7cc6e3ec39ec40ed5c2f60317eacc",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump pushes holiday truce in Ukraine, but Christmas dates a sticking point - Axios",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFBsTWhqd0s0RzFIZ2hJbTFkRGRtQ1Y5aEh4Sk1tQ0JnNGNSNFg0REcwUjJsZjZ0OGZxZjhUSVRWRm1qQndYLXBHWUh4czcxX2ozc1ZvV3hlMTdNdXpGY2RyMEVxNlNIb3Rza3UxNjNPYkFMYnhVR1ZqeUcwOA?oc=5\" target=\"_blank\">Trump pushes holiday truce in Ukraine, but Christmas dates a sticking point</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Axios</font>",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBsTWhqd0s0RzFIZ2hJbTFkRGRtQ1Y5aEh4Sk1tQ0JnNGNSNFg0REcwUjJsZjZ0OGZxZjhUSVRWRm1qQndYLXBHWUh4czcxX2ozc1ZvV3hlMTdNdXpGY2RyMEVxNlNIb3Rza3UxNjNPYkFMYnhVR1ZqeUcwOA?oc=5",
+        "pubDate": "Sat, 12 Dec 2026 01:51:26 GMT",
+        "source": "Axios",
+        "ageHours": 4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "436800bbd340e4e2b1bff85d925ff610de5c51079ce89dd07ec8124fcad5d0ce",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump opposes shutting down government over daylight saving bill - The Hill",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPT2lhTE9KWHNTNy1fcGVRalI1QnZiNEhaaUV1alUySFdPOVBSNUYydXFEeF9nWC1DcFExMVNOZ0xYaTVhM29ndE95QkJ0c3R4VjNod0djOXlEM0ZJeHdzLVVCZHVJRUMtaFJIbTMxcjBDSVBxTnF0QWFiOUhhazRxTWQxcGZiYnFkV2IxTFVUbVVmUlRneUHSAZsBQVVfeXFMTmhmTTVkdFpmUWViY3ZwRmtvSU4yLTNMTzA3MXRCWXhoNjRJdnU0bUllWHNkZzBsS0RJcllQY0ZnYzJ5c0gzSU00ZWlMSFBCY0phOUkxVTFUcGxfeGxQNHR0X0l6NXNTWmVWYlZoT3RWYkNNaFRhRHF2OEVmNlViU3FUZ2hZR1pxRE5lSDZ5RG50Yk9GSFJydEZhZGs?oc=5\" target=\"_blank\">Trump opposes shutting down government over daylight saving bill</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Hill</font>",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT2lhTE9KWHNTNy1fcGVRalI1QnZiNEhaaUV1alUySFdPOVBSNUYydXFEeF9nWC1DcFExMVNOZ0xYaTVhM29ndE95QkJ0c3R4VjNod0djOXlEM0ZJeHdzLVVCZHVJRUMtaFJIbTMxcjBDSVBxTnF0QWFiOUhhazRxTWQxcGZiYnFkV2IxTFVUbVVmUlRneUHSAZsBQVVfeXFMTmhmTTVkdFpmUWViY3ZwRmtvSU4yLTNMTzA3MXRCWXhoNjRJdnU0bUllWHNkZzBsS0RJcllQY0ZnYzJ5c0gzSU00ZWlMSFBCY0phOUkxVTFUcGxfeGxQNHR0X0l6NXNTWmVWYlZoT3RWYkNNaFRhRHF2OEVmNlViU3FUZ2hZR1pxRE5lSDZ5RG50Yk9GSFJydEZhZGs?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 21:06:00 GMT",
+        "source": "The Hill",
+        "ageHours": 8.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "e41c58c2c959439f4a17d04dfed3927836933e8063d7df830b2ad43efc5f6f48",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Exclusive: Trump’s AI-made Lincoln promenade images have sent architectural firms fleeing - CNN",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFBUV2hjd0UwWmZhdHhYMkFfQ0dDU3gwUk00NnNWU2xKUDltTE5objJFeVpKdFdIOXVaTS1HNXQwcUFZaGVJLUtaV1FHUEF4ZXBSQXFVNHh5UkFHM2UtbDFPSk9ycjZLQ2VBZlBYdEJTejQtcXJR?oc=5\" target=\"_blank\">Exclusive: Trump’s AI-made Lincoln promenade images have sent architectural firms fleeing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNN</font>",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUV2hjd0UwWmZhdHhYMkFfQ0dDU3gwUk00NnNWU2xKUDltTE5objJFeVpKdFdIOXVaTS1HNXQwcUFZaGVJLUtaV1FHUEF4ZXBSQXFVNHh5UkFHM2UtbDFPSk9ycjZLQ2VBZlBYdEJTejQtcXJR?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 18:58:16 GMT",
+        "source": "CNN",
+        "ageHours": 10.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "d027bcd52a7eed7cc786b0b69020c6487163cd3e6e12f597f816a709ff21d96c",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine - CNBC",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE1xcV8tQS1IcWtndUItRHlJemZ3SmQxNjRuN2VhZkRsQ0FteWpGcm9BWUxzTlRPVmVRSEVkNFV1WVpFSzl5QlFZLVRaaGNLRjU4M3k4b211UmdkVjdmQ0NzWm96Y2RlQ1poTzhTQUVyZUhVX1VzY25RdUppSHpvQdIBgwFBVV95cUxQUGdRSzI0R0VDdnJRU2VWZkxzZ3RZN1Vnbm1PNzRkcUd3cDZrUW1FZm1PV0dhX2E2bjF4RmJUMHowRlJiVnZLMkRCSHhQUUdBOUl1TVViN3luOWVCeUZUblBJTVFENy0wM1B6cl9fam5mQlhFOGVTRkVzbVd1UG54NFd0cw?oc=5\" target=\"_blank\">Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1xcV8tQS1IcWtndUItRHlJemZ3SmQxNjRuN2VhZkRsQ0FteWpGcm9BWUxzTlRPVmVRSEVkNFV1WVpFSzl5QlFZLVRaaGNLRjU4M3k4b211UmdkVjdmQ0NzWm96Y2RlQ1poTzhTQUVyZUhVX1VzY25RdUppSHpvQdIBgwFBVV95cUxQUGdRSzI0R0VDdnJRU2VWZkxzZ3RZN1Vnbm1PNzRkcUd3cDZrUW1FZm1PV0dhX2E2bjF4RmJUMHowRlJiVnZLMkRCSHhQUUdBOUl1TVViN3luOWVCeUZUblBJTVFENy0wM1B6cl9fam5mQlhFOGVTRkVzbVd1UG54NFd0cw?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 17:32:33 GMT",
+        "source": "CNBC",
+        "ageHours": 12.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "653e909169e3588c68655cf1551c6f3394b7c0dad22f453d758018f21821e88d",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires - BBC",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fZWgwY2pwUWlkd0dkWldmajNjSGE0OGFNT2IxdHZvMDU1a21OZHlfRU5iWDZUclJYdjlsQVpjcVY3d3h0a1ZJeHliNGY0M1p6SjRDcHRITGhKaVk?oc=5\" target=\"_blank\">Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fZWgwY2pwUWlkd0dkWldmajNjSGE0OGFNT2IxdHZvMDU1a21OZHlfRU5iWDZUclJYdjlsQVpjcVY3d3h0a1ZJeHliNGY0M1p6SjRDcHRITGhKaVk?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 22:08:16 GMT",
+        "source": "BBC",
+        "ageHours": 7.7
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "d75afe4e8f568285b09a7a97218cc9f946427ec26e40a22460708d3fb3047300",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump says Putin has agreed to holiday ceasefires in Ukraine - NBC News",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQdDBLLTl0eGsxZFNNOU1GNmxMV19qVlp1MlhmeHB4amVLeDNoZEhCVXZCZElFcy1BZTB4Z01QNXJTNzlHRmV3c1lPd1BXcVJteUVoS0hTeC04YTJzYkMxckRNd182SGxjZE1aZnpkeUhDcDczY3FwLTQxSnprdGJnOVkwYjRYUHphVzlNdWVlSHI1bGJwc3g4TFFaTXRBLTZQSVhaelM2dw?oc=5\" target=\"_blank\">Trump says Putin has agreed to holiday ceasefires in Ukraine</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NBC News</font>",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdDBLLTl0eGsxZFNNOU1GNmxMV19qVlp1MlhmeHB4amVLeDNoZEhCVXZCZElFcy1BZTB4Z01QNXJTNzlHRmV3c1lPd1BXcVJteUVoS0hTeC04YTJzYkMxckRNd182SGxjZE1aZnpkeUhDcDczY3FwLTQxSnprdGJnOVkwYjRYUHphVzlNdWVlSHI1bGJwc3g4TFFaTXRBLTZQSVhaelM2dw?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 18:23:20 GMT",
+        "source": "NBC News",
+        "ageHours": 11.5
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "e06741ae04dbac300da71ac87a1c440dcbfcb8b3785582af1354d732fba7ba79",
-    "title": "靑관저 입주한 李대통령 전입신고…“이재명 주민도 잘 부탁” - 중앙일보",
+    "postId": "cd40c89f909a93ff1e61b46c4579cea98df863245d8e8c7d04ee225107ba55ea",
+    "title": "[단독]한동훈, 비공개 강연서 “선거제 개혁 필요…중대선거구도 논의를” - 동아일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "48774268104",
-    "sentAt": "2026-12-11T11:34:47.553Z"
+    "runId": "48938473445",
+    "sentAt": "2026-12-12T05:52:19.212Z"
   }
 }
