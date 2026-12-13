@@ -9686,3 +9686,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 "청해부대 '우회 파병' 주장은 사실관계 왜곡" - MBC 뉴스
+
+- **수집일**: 2026-12-13 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "청해부대 '우회 파병' 주장은 사실관계 왜곡"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMieEFVX3lxTFB1alpmc3JNdDVTLUI4OHNNZnYtOC1FQkFaMjVhNHVQdFExdHFMT2djT3JHdHduSGZYQ2thZDc2czVIcXRMQURFZXFucC1zTXRfSzR3VDVZanJlX0VUNVRLMDFUQjdhZWZwaUNwOVN4WnNpUV81SkpnNNIBeEFVX3lxTE5GbWZsMVlKREg1NE5OQmlmaDN6ZzQwcndvSHlZUUFQVG5KUXgxSGZzTEN5OGp5Yzh4RjlrU1BWMjM3dWUzRU1TeGhLZEkxbGtxb1A0dXNfNTNmSGZmZV9XWGhiYnU0NTdHczZiLVhlX0V2bDdORVlTaw?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 청해부대 '우회 파병' 놓고 與 내부 이견…김민석 "사실관계 왜곡 안 돼" - 프라임경제
+
+- **수집일**: 2026-12-13 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 청해부대 '우회 파병' 놓고 與 내부 이견…김민석 "사실관계 왜곡 안 돼"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lcUlPOGc0dVJjVFVWc05acEQwbXRlOTRTTlRMdFgyMy1LVFFTdEQ1c3NpRm9vSk1ncE9Fa3dIZHhnRXIxS1E4NnQ0RTB4YVFSSnNfNHZhVTRIVUROMFJxdg?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석, 與일각 '청해부대 우회 파병' 우려에 "사실관계 왜곡" - 연합뉴스
+
+- **수집일**: 2026-12-13 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석, 與일각 '청해부대 우회 파병' 우려에 "사실관계 왜곡"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zYkxRRmNKZ09mQl94NHBBZmprU2RjWFU4WjQzODBOOXYzVE5reEhoUG5pa213MmQ4SmZmOWZxR2xGZFFQQXIxaTlGSmRsUE01ZWx3bkpJdi1ORzjSAWBBVV95cUxNdmpYYkNRQm9DM0Z6dGN6VTRIRnRiSlkyN21FUUg0MG9TYjdiZ1R2N092UWtuSi0tQ1laLTQ2c0YtQ1hpZklwYURjYmhBMGhycGlIYUxsSG1SQzhDbTBHRU8?oc=5)
+
+---
+
