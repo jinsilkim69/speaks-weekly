@@ -40,3 +40,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 "청해부대 파견 연장안 사실관계 왜곡 안 돼…국민 불안 초래 말아야" - 대전일보
+
+- **수집일**: 2026-12-15 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "청해부대 파견 연장안 사실관계 왜곡 안 돼…국민 불안 초래 말아야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE1Edll1X3lOX1FadFlWRW5FeXlJM1hrdzBQRDFhaDluOTU1NkctaWZUcy10a2JPaElYYklERVVqeDFVQ2RhTDJfWDVPa3p4ZUprVVNrVUxLVzc2V1VXMW1IaFNxYlFNUFB1T2QtcktsSQ?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 "청해부대 우회 파병 가능성?...정부 입장 왜곡하는 것" - 머니투데이
+
+- **수집일**: 2026-12-15 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "청해부대 우회 파병 가능성?...정부 입장 왜곡하는 것"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE4ySnpZV3haZHlselhXcG0zNVRiYUVwbWZ0NUhUcFJOeDZ5MWNaWkdBV1h5dUxNUE42MUlKdGZDaHBXY2xSbGlLLVRRQXJSQ0JMejUzWmExM2N4LUs3ZnpZLUZXX3Q3Q0U0SnZoONIBckFVX3lxTE9kQmxnUEk3Ylphcl9Gc0ZqRDBiMC1fN0hfMkFBVGZtalcxbnI2c1lldldUOGNnRmJSRmpaT3F4U2NMdDdURzBjNVRkMWpRSE12ZXBnM1lndnRVb0VweFQ4VmNIMU40MVNwWHNDSmpabWVJQQ?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 이 대통령 "우회 파병 주장 부적절"… 정청래·김용민 주장 반박 - www.hidomin.com
+
+- **수집일**: 2026-12-15 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이 대통령 "우회 파병 주장 부적절"… 정청래·김용민 주장 반박
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTFBBX0JyRkJ5Z1FqaEtNdGFJYzE1Z3J5eFgzYldsNWx4X3R1bkMyekxjOXd3MGlPTHFwY1pua1lyanNzSnlvbzlBS1VCbHJaRHE3aGFHTUxTWklsdi1ZdkctS2NkcFEyN2dvamc?oc=5)
+
+---
+
