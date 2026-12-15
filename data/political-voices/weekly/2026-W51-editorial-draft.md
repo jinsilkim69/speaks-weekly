@@ -79,3 +79,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 李대통령, 與 일각 '청해부대 우회 파병' 주장에 "매우 부적절"…정청래·김용민 겨냥? - KBC광주방송
+
+- **수집일**: 2026-12-15 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 李대통령, 與 일각 '청해부대 우회 파병' 주장에 "매우 부적절"…정청래·김용민 겨냥?
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzOUJBeG9jN0RpbEhmQWM3eTd0VlZGUXR1UjE2VklhdzhMR05NM1Zxd002UHZUUVYtYnpfQjBfTmdVUmRwMGF3eG0tMHBxQ3lIRUNEVnlTS19HVExHWTgxLQ?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 "국민의힘의 조정식 의장 입장 방해는 국회법 위반" - 굿모닝충청
+
+- **수집일**: 2026-12-15 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 "국민의힘의 조정식 의장 입장 방해는 국회법 위반"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMickFVX3lxTFBpV3JEeG9EbkpybWpnQk9DamFXdDczLXozbFZyWTJTekRvS0plVDRCRXNpRnN1SjdfamVrUkVFaGtrdldkRjdxOWxWTFRVQmZieGdvS2g3UGhVRUlhYWZPeU0yZHZZZjFrbjhtUTdrWWFUQQ?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 이 대통령 “우회 파병 시도 주장, 매우 부적절”…‘정청래 겨냥’ 해석 분분 - 한겨레
+
+- **수집일**: 2026-12-15 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이 대통령 “우회 파병 시도 주장, 매우 부적절”…‘정청래 겨냥’ 해석 분분
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE1WbUtDSDNEMENPVk8yVWdjVzBRVXJHMGh6LVg5YVVoTGJjUGZjM2pLRU5VNjJubUtpQXphVzlISmYwX0hZNG1kclJBR0p4OGpzTzliR2JXUzRhZUpyNWlrZFZDNlA0V1YwSjZZ?oc=5)
+
+---
+
