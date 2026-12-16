@@ -157,3 +157,42 @@
 
 ---
 
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길 “AI 기술탈취 대응”…청년 스타트업 보호 입법 예고 - 세계일보
+
+- **수집일**: 2026-12-17 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 “AI 기술탈취 대응”…청년 스타트업 보호 입법 예고
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWEFVX3lxTE05ZGpON3BoeHhRbkhObk5MR0JSdldNY0dUWUtQUW5qU3o1ZjVNYngycmlHNVJrVm9hNEJWVEhOczhCNXNTQkt2SDhoVVR5TFNkMXRjZlJIMUPSAVRBVV95cUxQTlZERW5IVzRYbjBQR3ZDeWx0bTh4ZG4zTlR6MWQwcExpOFUwdi1oWVRLWlFnT3FuS2JQZS1oZElleEw1SzdzSHNsbFFCV05NcVJQSWc?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길 "조희대 탄핵소추 통해 판사들 판결 독립 바라" - OBS경인TV
+
+- **수집일**: 2026-12-17 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 "조희대 탄핵소추 통해 판사들 판결 독립 바라"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE1vRjQ2MW5FNUZoQVZpOG9QNkQyclFYNGpjNmZRS1lJcW1mVUdlRHkyTU1oLXpNTjJYUmNTREJqN29OQi14YUluYVhXbEJyUlhzVmFyeHpCMHFOMTNMWW5ZbERvUWRKS01iUFdzMkN3?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길, ‘PX 부정유통 방지법’ 대표발의...“군 복지, 사적 이윤 수단 안 돼” - 투데이신문
+
+- **수집일**: 2026-12-17 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길, ‘PX 부정유통 방지법’ 대표발의...“군 복지, 사적 이윤 수단 안 돼”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE9TWERKR0o0cFdLT1laeTVxVFFZdGtmcXY0cmRvTWtZdElYMXVjOEhrME1KZUY1T3pudGRTLWhDVXlMeGxfX3VIOFdYTkVXY1gyTlFKTTYyaEZWRWhLUkdtOGZVS3ZPWF94LXI00gFvQVVfeXFMTWE0S0I2VXhMYTlvZ3M3c0UxYjNfX19NU2RLRWhtQm9CeU5PSnVGd18yOXFyTGZtMzNVekVFSWxaQ2ZldVZHeDAxZkdHb2p1Z25SRXhTcEZpNlJYc2o5RDlyS3plUW5IN0NGTThsLUlF?oc=5)
+
+---
+
