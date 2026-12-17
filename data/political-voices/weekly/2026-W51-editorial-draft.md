@@ -235,3 +235,42 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국 사태 소환에 불편한 혁신당 "진영 쪼개는 게 도움 되나?" - OhmyNews
+
+- **수집일**: 2026-12-17 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국 사태 소환에 불편한 혁신당 "진영 쪼개는 게 도움 되나?"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTE1JZVJFVmpWOW5mRFRQX2lwaU9CNGpVTnBGU1ZoOVMxdnJ1cTlWdE9qRTlJaUc0ZngySHNXYmh5bExBTTlTYzV2XzBsUzdCSXlRTTJPUml2UWgzaWxUMTJoYnVUcFFNUEgzcTdfOEw5bFhaSFZvSFo40gF0QVVfeXFMUHhZQVFyYWs0TmJRd3pONndLY1JDLU96NlpHWFlrMXdBSkt1WmNfc3E3cndiSVhzRzJGd3BVdi11R1NyejZmMnlDQ0ZxX2JZS3FjdzBCM3lyX1RlQUFqaEpzS0xrZzVIaXJJbVZwWE9KU0dMcG0?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국, '배달기사 금지 아파트' 논란에 "직업에 찍는 낙인" - 연합뉴스
+
+- **수집일**: 2026-12-17 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국, '배달기사 금지 아파트' 논란에 "직업에 찍는 낙인"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xZmFNSVB1ZXpKYW1RVmNELUhNMlA0endnNWwyci1vaUlBWDdSaktsb0s2Ni1IakV0UlhYMFBXVXQ5ajIwenNLYmxVZlhGRWp2dW14Z1c5a1JZNEXSAWBBVV95cUxPYWk3THQtR0dMaUlEbnFNaTJlT3dYU29uekk0RWw0MjlRdVYyQVl6aXNqZUN3UUxoc3dqVGNMT1kzb0JNcC11Y3V6Z29EUlotbnhhcDJVMjNMVUhPaWtvRm8?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국, 배달 오토바이 막는 아파트…‘배달 불가 지역’ 지정 검토해야 - 경기일보
+
+- **수집일**: 2026-12-17 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국, 배달 오토바이 막는 아파트…‘배달 불가 지역’ 지정 검토해야
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xYm9MX1paQmQ1TEk0S2QzQnVBcFNfTXc3bEJoNU8zcVVnSm1YZDZGSkFOdEN6b0N0QUU0NkRfLUtmMkpoOTlpdGxBWk5BZ21HdzRiM01RUWFyTGc?oc=5)
+
+---
+
