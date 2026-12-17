@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-17T18:25:43.372Z",
+  "lastCheckedAt": "2026-12-17T22:47:53.310Z",
   "seenPostIds": {
-    "1f023cc49975264c8ec9c10125b1ad2cc72e3bc526d8f7f8cd84f7c91b729b9b": {
-      "seenAt": "2026-12-08T02:11:16.007Z",
-      "title": "국민의힘, 이재명 대통령 부동산 발언에 “조롱” 비판 - 한국사회복지저널",
-      "targetName": "이재명"
-    },
-    "cf32c58f4d5bd7d9981494a164dc0598ecdceda0311f210a4b054d1220dcfd61": {
-      "seenAt": "2026-12-08T02:11:16.644Z",
-      "title": "송영길, KTX 타고 전주행…전북 5대 비전 특별강연 - 시사연합신문",
-      "targetName": "송영길"
-    },
-    "31ab0b61bd547a33d1cf10bbb986f3e7ee049c901e60caad581a868c0954f211": {
-      "seenAt": "2026-12-08T02:11:17.288Z",
-      "title": "이준석, 이 대통령에 \"아픈 손가락이라도 일벌백계\"…한준호 겨냥 - 조세일보",
-      "targetName": "이준석"
-    },
     "c5c202793da73e2fabb3eeffcaf76a20845917b16bbcde366784bcd220ccf743": {
       "seenAt": "2026-12-08T02:21:16.269Z",
       "title": "[포토] 조국혁신당 의원총회서 발언하는 김준형 원내대표 - 파이낸스투데이",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-17T18:25:47.093Z",
       "title": "신장식 의원 “언론 탄압 재발 막을 제도적 방파제 세울 것” - 일간투데이",
       "targetName": "신장식"
+    },
+    "845e8adec38ae5e9cd707e7bc2758f90911993c40272840ee8609598209e8808": {
+      "seenAt": "2026-12-17T22:47:54.573Z",
+      "title": "Trump Explodes in Angry 8-Word Truth Social Meltdown on Federal Reserve Interest Rates - The Daily Beast",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "30ece483d2aa7945c49baee45699cf6c874aaca0efc19dc3f884932fbe114599": {
+      "seenAt": "2026-12-17T22:47:55.290Z",
+      "title": "Trump Media Hits Another Record Low As Bitcoin’s Price Slides - Forbes",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "a1843576c78a505a585776c3680b2f6ae2282cc20e284d2f51db19d4e9ebcaa9": {
+      "seenAt": "2026-12-17T22:47:55.961Z",
+      "title": "Trump sees 'positive momentum' on Iran after Qatar PM talks - AFP.com",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "845e8adec38ae5e9cd707e7bc2758f90911993c40272840ee8609598209e8808",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Trump Explodes in Angry 8-Word Truth Social Meltdown on Federal Reserve Interest Rates - The Daily Beast",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQRGlJM3g3Mzhqdlktd3FKbTdiVDYtVkZSX1I3Nk82dDEzam9Xb1BDVy0tNzRZMkpFMGpiLXZJOVA3WjI5MnN1VUFqUEJUbGpqeVpiRzZqcHhvd3F4VEZ4SDFzeGdxeGNsT0FILTYtS3ZRUGozNnNGb0xYWUNCUGZ4UWo1d0tmejZoc2FKOGtrbnBoQ0hSazNvcFBXNnN3bHhHU0RvOGI3UjFQOFBmdk9GV0lMYWFaaXc?oc=5\" target=\"_blank\">Trump Explodes in Angry 8-Word Truth Social Meltdown on Federal Reserve Interest Rates</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Daily Beast</font>",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRGlJM3g3Mzhqdlktd3FKbTdiVDYtVkZSX1I3Nk82dDEzam9Xb1BDVy0tNzRZMkpFMGpiLXZJOVA3WjI5MnN1VUFqUEJUbGpqeVpiRzZqcHhvd3F4VEZ4SDFzeGdxeGNsT0FILTYtS3ZRUGozNnNGb0xYWUNCUGZ4UWo1d0tmejZoc2FKOGtrbnBoQ0hSazNvcFBXNnN3bHhHU0RvOGI3UjFQOFBmdk9GV0lMYWFaaXc?oc=5",
-        "pubDate": "Fri, 11 Dec 2026 03:29:00 GMT",
-        "source": "The Daily Beast",
-        "ageHours": 8.1
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "30ece483d2aa7945c49baee45699cf6c874aaca0efc19dc3f884932fbe114599",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Trump Media Hits Another Record Low As Bitcoin’s Price Slides - Forbes",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPNlZwVlJueVJGVWxnSmxQcTJlYVNDMHJHa2gwYjRkTzhHMmJuYUdnS1dqSGdVeWdGUXU2Z0N4UmwtekF0RGh5TTdlS2lEZ3FFdVJheTNrbWV4cENhanEtVk1acUsxQnVDbmJVYTFXN2k2MEpPUFIwOWxkYi1KZzFvbTJkQkJKZXZPQUY3RVJCekFiQmVYQUZJcVBwWWR5UEZtZzVXOWY3SUFGM2lXXzdjRm1KTQ?oc=5\" target=\"_blank\">Trump Media Hits Another Record Low As Bitcoin’s Price Slides</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Forbes</font>",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNlZwVlJueVJGVWxnSmxQcTJlYVNDMHJHa2gwYjRkTzhHMmJuYUdnS1dqSGdVeWdGUXU2Z0N4UmwtekF0RGh5TTdlS2lEZ3FFdVJheTNrbWV4cENhanEtVk1acUsxQnVDbmJVYTFXN2k2MEpPUFIwOWxkYi1KZzFvbTJkQkJKZXZPQUY3RVJCekFiQmVYQUZJcVBwWWR5UEZtZzVXOWY3SUFGM2lXXzdjRm1KTQ?oc=5",
-        "pubDate": "Thu, 10 Dec 2026 19:27:51 GMT",
-        "source": "Forbes",
-        "ageHours": 16.1
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "a1843576c78a505a585776c3680b2f6ae2282cc20e284d2f51db19d4e9ebcaa9",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Trump sees 'positive momentum' on Iran after Qatar PM talks - AFP.com",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxREdLbEptNDlwMWtJNmZ3SzV4cUxHNllGR1BIa3BSU0k0bHMtZkV6YUt2cEdCZkN2VWhUQlI0bURvTzB1b1B4Sm9aMA?oc=5\" target=\"_blank\">Trump sees 'positive momentum' on Iran after Qatar PM talks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AFP.com</font>",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxREdLbEptNDlwMWtJNmZ3SzV4cUxHNllGR1BIa3BSU0k0bHMtZkV6YUt2cEdCZkN2VWhUQlI0bURvTzB1b1B4Sm9aMA?oc=5",
-        "pubDate": "Thu, 10 Dec 2026 19:48:40 GMT",
-        "source": "AFP.com",
-        "ageHours": 15.8
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "5016db9bbc9cfe04ebfecdef1366605eb6424a73ebdf56427d2f6349f5261cd5",
@@ -9701,13 +9653,205 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "bcef8da4783b62c4ad28641766d966024e2765eeaead4c63dcb061bb78c2afa9",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "장동혁, 한동훈에 맞불 …오늘 유튜브 ‘당게 사건’ 자료 공개 - 문화일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE1jZjgwSFd3d3JxTGJwdFQ0aFh0VXY3UjNyQVF2WEQwcmd5c3plY0NlbjY4RWExX1lZVC1UQkRBZ1NtbnNLa2cyWEhSUXhDbjFk?oc=5\" target=\"_blank\">장동혁, 한동훈에 맞불 …오늘 유튜브 ‘당게 사건’ 자료 공개</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">문화일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1jZjgwSFd3d3JxTGJwdFQ0aFh0VXY3UjNyQVF2WEQwcmd5c3plY0NlbjY4RWExX1lZVC1UQkRBZ1NtbnNLa2cyWEhSUXhDbjFk?oc=5",
+        "pubDate": "Thu, 17 Dec 2026 20:46:01 GMT",
+        "source": "문화일보",
+        "ageHours": 2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "88137a3b999f298e601f92efc93e9a87820acd18cd9b76fa40f5f79aae3fcc81",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "장동혁, '한동훈 제명' 기자회견 추진했다 철회 가닥 - 아이뉴스24",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTFBQblNVSjl5YXhRLU45eDUtT0thTkp5UV82aEVFTFpmdGVUelFNQ1hvM092UFo2eDZ4WWhYenpWR0ZnazR5MWpTZTAwcw?oc=5\" target=\"_blank\">장동혁, '한동훈 제명' 기자회견 추진했다 철회 가닥</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">아이뉴스24</font>",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBQblNVSjl5YXhRLU45eDUtT0thTkp5UV82aEVFTFpmdGVUelFNQ1hvM092UFo2eDZ4WWhYenpWR0ZnazR5MWpTZTAwcw?oc=5",
+        "pubDate": "Thu, 17 Dec 2026 12:04:03 GMT",
+        "source": "아이뉴스24",
+        "ageHours": 10.7
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "eb2cd4b525618ffc2661d4409ec89975b3e010f70b6cf2b12f873ce6f98253f5",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "김민석, 정청래 겨냥한 듯 \"曺탄핵, 분위기 형성 차원 아니다\" - 한국경제",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsVl9yZTVlZ3NMdFUzZ01mTHd6YWZsNnZCN0dTNE1saFJHRkNaWHhNd0pqWHN1cGNPaTdLenhkc21aMlBjdVBVaFFob2ZWZ21rbXRnbnplRGlzdw?oc=5\" target=\"_blank\">김민석, 정청래 겨냥한 듯 \"曺탄핵, 분위기 형성 차원 아니다\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한국경제</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsVl9yZTVlZ3NMdFUzZ01mTHd6YWZsNnZCN0dTNE1saFJHRkNaWHhNd0pqWHN1cGNPaTdLenhkc21aMlBjdVBVaFFob2ZWZ21rbXRnbnplRGlzdw?oc=5",
+        "pubDate": "Thu, 17 Dec 2026 01:55:46 GMT",
+        "source": "한국경제",
+        "ageHours": 20.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "0e95387b56e75eb73358c04a35fd2ad2a9010d0ce4366b259daea4f466e6df56",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "‘탄핵 명분’ 놓고 또 갈라진 與… 흔들리는 김민석號 - 천지일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE91WmFVZEZ5WEFkd0JCS1p3eUpVaEJ5RVV3Z0luWTNzaHVseHVqMlpETDBKbUZFY0VDd3BXdGlTdnNqNjM4d1BQWFlLYlBNX3BhS2xHRzhUNUh3bVVuLTFSYzRDczMzd0FRelE?oc=5\" target=\"_blank\">‘탄핵 명분’ 놓고 또 갈라진 與… 흔들리는 김민석號</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">천지일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91WmFVZEZ5WEFkd0JCS1p3eUpVaEJ5RVV3Z0luWTNzaHVseHVqMlpETDBKbUZFY0VDd3BXdGlTdnNqNjM4d1BQWFlLYlBNX3BhS2xHRzhUNUh3bVVuLTFSYzRDczMzd0FRelE?oc=5",
+        "pubDate": "Thu, 17 Dec 2026 09:11:18 GMT",
+        "source": "천지일보",
+        "ageHours": 13.6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "77db54d2c733dc8075ba7716c0af0e2ea1aac8d36d1bad25806de9a3b947d83f",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "정청래 ``曺탄핵` 당 분위기 일신` 발언에…김민석 `그렇게 가볍게 다룰 문제냐` 버럭 - 매일신문",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wVDZRbURxYlhfaUVSMkFhZ3VPSk16OThGNkg3cDFCMm10b3p2MkFLWF9rNjhFNmpTaEtHZHhDZ0xoc2RJcmxWWXc3ZkxodDdpcmdvSGNXMTl6TnNwSy1ISHN3?oc=5\" target=\"_blank\">정청래 ``曺탄핵` 당 분위기 일신` 발언에…김민석 `그렇게 가볍게 다룰 문제냐` 버럭</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wVDZRbURxYlhfaUVSMkFhZ3VPSk16OThGNkg3cDFCMm10b3p2MkFLWF9rNjhFNmpTaEtHZHhDZ0xoc2RJcmxWWXc3ZkxodDdpcmdvSGNXMTl6TnNwSy1ISHN3?oc=5",
+        "pubDate": "Thu, 17 Dec 2026 02:46:56 GMT",
+        "source": "매일신문",
+        "ageHours": 20
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "6a80cd9cd8b7daf0bdfeee45a943053dc02beaee9b88d346629f7ee5f49d27c7",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "국힘 \"정청래 '분위기 일신용 曺탄핵' 고백, 헌정질서 파괴선언\"(종합) - 연합뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yZWE1ZU41QllJQk1zMFRCVU9Tby00ekoxbHo2VGl3T1FjdWc2U2lQNFE4ZllLUTJzNmoyWkdqa2NRLWl3OU9GTXRwUjFYWUxQTWs3NF9nejdldUXSAWBBVV95cUxQeENjaXdmenZ1OGlMXzdQZ3QzbzNsblEwa3ExYkhPOER4cmxCbWlBaDRUbjlsSUxCSXVBVURBZ2xKX2JxYk5vRmxlWVF5WVUwZ2RrajhMSjBFbVU1MlhvOUI?oc=5\" target=\"_blank\">국힘 \"정청래 '분위기 일신용 曺탄핵' 고백, 헌정질서 파괴선언\"(종합)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yZWE1ZU41QllJQk1zMFRCVU9Tby00ekoxbHo2VGl3T1FjdWc2U2lQNFE4ZllLUTJzNmoyWkdqa2NRLWl3OU9GTXRwUjFYWUxQTWs3NF9nejdldUXSAWBBVV95cUxQeENjaXdmenZ1OGlMXzdQZ3QzbzNsblEwa3ExYkhPOER4cmxCbWlBaDRUbjlsSUxCSXVBVURBZ2xKX2JxYk5vRmxlWVF5WVUwZ2RrajhMSjBFbVU1MlhvOUI?oc=5",
+        "pubDate": "Thu, 17 Dec 2026 07:14:04 GMT",
+        "source": "연합뉴스",
+        "ageHours": 15.6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "4fb54c104bf173c0494aac8967e0960da699619ab6be7edf6b75010a48d01422",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "“분위기 쇄신용” 정청래 발언에 들끓은 여야…與, ‘曹탄핵’ 암초될까 전전긍긍 - 서울경제",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jbjkxUnlDZ0RRVV9ldXNTclo5akpZdk1rdnFoV25hOWZoT3B2dWpWaHlXNGRlWG1NdUpDX0h2WlMxMUtDODByd0d6cDIwaXo3RFE?oc=5\" target=\"_blank\">“분위기 쇄신용” 정청래 발언에 들끓은 여야…與, ‘曹탄핵’ 암초될까 전전긍긍</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">서울경제</font>",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jbjkxUnlDZ0RRVV9ldXNTclo5akpZdk1rdnFoV25hOWZoT3B2dWpWaHlXNGRlWG1NdUpDX0h2WlMxMUtDODByd0d6cDIwaXo3RFE?oc=5",
+        "pubDate": "Thu, 17 Dec 2026 21:30:01 GMT",
+        "source": "서울경제",
+        "ageHours": 1.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "379887885fc369d07646ebebf8d5b786ca63324fabdb76157588c0f55efcd9ea",
+        "targetId": "song_younggil",
+        "targetName": "송영길",
+        "targetTitle": "소나무당 대표",
+        "title": "대법원장 탄핵 소추 청년민심 간담회, 발언하는 송영길 의원 - 연합뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuTDIzeU93cFVKUkVOSXI2cXZ3VzZheFZzaC1tcnV2VGpDTWduby11RmhEeWNUckcxQ3VSbjdvWXhnRGo0VHhqbFJQdzBQVVg5OGo3cUVnWl9ZWDh4OWF4d9IBYEFVX3lxTFBuTDIzeU93cFVKUkVOSXI2cXZ3VzZheFZzaC1tcnV2VGpDTWduby11RmhEeWNUckcxQ3VSbjdvWXhnRGo0VHhqbFJQdzBQVVg5OGo3cUVnWl9ZWDh4OWF4dw?oc=5\" target=\"_blank\">대법원장 탄핵 소추 청년민심 간담회, 발언하는 송영길 의원</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuTDIzeU93cFVKUkVOSXI2cXZ3VzZheFZzaC1tcnV2VGpDTWduby11RmhEeWNUckcxQ3VSbjdvWXhnRGo0VHhqbFJQdzBQVVg5OGo3cUVnWl9ZWDh4OWF4d9IBYEFVX3lxTFBuTDIzeU93cFVKUkVOSXI2cXZ3VzZheFZzaC1tcnV2VGpDTWduby11RmhEeWNUckcxQ3VSbjdvWXhnRGo0VHhqbFJQdzBQVVg5OGo3cUVnWl9ZWDh4OWF4dw?oc=5",
+        "pubDate": "Thu, 17 Dec 2026 05:51:16 GMT",
+        "source": "연합뉴스",
+        "ageHours": 16.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "9be3ba480469372cc8749d6f743f2fde9997e7bb28b1b7c50886149f1849825e",
+        "targetId": "song_younggil",
+        "targetName": "송영길",
+        "targetTitle": "소나무당 대표",
+        "title": "발언하는 송영길 더불어민주당 의원 - 뉴시스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uZWxrZW9TbndCQzYySTNzZllpV3ptRFozOExQSTV2bUUteXhVamRkc01uWU9XaFpnUkIwM0ozdmJqY2NaaUQyTTc0TFFIa0FYdGtjRmRaWGkyNDVvM2lPeA?oc=5\" target=\"_blank\">발언하는 송영길 더불어민주당 의원</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴시스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uZWxrZW9TbndCQzYySTNzZllpV3ptRFozOExQSTV2bUUteXhVamRkc01uWU9XaFpnUkIwM0ozdmJqY2NaaUQyTTc0TFFIa0FYdGtjRmRaWGkyNDVvM2lPeA?oc=5",
+        "pubDate": "Thu, 17 Dec 2026 06:12:01 GMT",
+        "source": "뉴시스",
+        "ageHours": 16.6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "8113419052c71015460c971d2a259111ea41782ce41ffec6550ca6b705646603",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "與 ‘K배당’ 이어 조국 ‘제2 무상급식’까지…野 “돈살포 작전세력” - 서울경제",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyTG1fWXZESWdwanpySXNvaVBxRHdnSFRyWDJ2bWIzR1ZiWG82NnVGRlhleWlkVlRlcWtlc0s3bzgtWExrS1ZwRGJPaXRrUVRGYlHSAVNBVV95cUxNWTI0VW9JWkFoak5uNk5pYlQ3QjgtSG0yM002ZGxhbEotTmQ5blNraVF3MnoyTVJqNjFDMHAySTdMekdTdW9sNktpb3QwQ1RyVnN4RQ?oc=5\" target=\"_blank\">與 ‘K배당’ 이어 조국 ‘제2 무상급식’까지…野 “돈살포 작전세력”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">서울경제</font>",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyTG1fWXZESWdwanpySXNvaVBxRHdnSFRyWDJ2bWIzR1ZiWG82NnVGRlhleWlkVlRlcWtlc0s3bzgtWExrS1ZwRGJPaXRrUVRGYlHSAVNBVV95cUxNWTI0VW9JWkFoak5uNk5pYlQ3QjgtSG0yM002ZGxhbEotTmQ5blNraVF3MnoyTVJqNjFDMHAySTdMekdTdW9sNktpb3QwQ1RyVnN4RQ?oc=5",
+        "pubDate": "Thu, 17 Dec 2026 22:00:00 GMT",
+        "source": "서울경제",
+        "ageHours": 0.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "b4454092f6238797dee1d7d71744536b2c15242fd2bacc3ade56a4b351017605",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again - BBC",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kU3FLMlRLa3dmcWljMllkcDlQbWFDdExBSU40aWl4V0ZnMlp1eDVsbXNOTFp1aUdrTWUwNlo5YnpSRzVFb2ktUlVKWTNiTjRlNWczR01vVUZ6SVU?oc=5\" target=\"_blank\">Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kU3FLMlRLa3dmcWljMllkcDlQbWFDdExBSU40aWl4V0ZnMlp1eDVsbXNOTFp1aUdrTWUwNlo5YnpSRzVFb2ktUlVKWTNiTjRlNWczR01vVUZ6SVU?oc=5",
+        "pubDate": "Thu, 17 Dec 2026 18:26:09 GMT",
+        "source": "BBC",
+        "ageHours": 4.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "f2b41c5452d02294454ddce2fbbc1ce6ded16a1f68c359e784c3f03083cfb5e9",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law - NPR",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOSUZZT3Z5ZHBVbk5nR2JYQW1sN24xZkZSc1Z3RzlEeFc0Z0ZtYmlyY05RV0tXcFhUQXhuVVdXWjE3TnBCN2FrV0xaQ05GekJ5eHJwTHdJb3ZQUVNLWWlva09pZ25VOE5nNjhYbFMwbUgtMGljYkUtS3B0Q3BRSTEyVVRHd2I4bTJ5aTFMUWRXdw?oc=5\" target=\"_blank\">Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NPR</font>",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSUZZT3Z5ZHBVbk5nR2JYQW1sN24xZkZSc1Z3RzlEeFc0Z0ZtYmlyY05RV0tXcFhUQXhuVVdXWjE3TnBCN2FrV0xaQ05GekJ5eHJwTHdJb3ZQUVNLWWlva09pZ25VOE5nNjhYbFMwbUgtMGljYkUtS3B0Q3BRSTEyVVRHd2I4bTJ5aTFMUWRXdw?oc=5",
+        "pubDate": "Thu, 17 Dec 2026 19:04:18 GMT",
+        "source": "NPR",
+        "ageHours": 3.7
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "3230a771666ce3535ac8b93fb10b62b983178f2a366e80e93376635e16d6d34a",
-    "title": "신장식 의원 “언론 탄압 재발 막을 제도적 방파제 세울 것” - 일간투데이",
+    "postId": "a1843576c78a505a585776c3680b2f6ae2282cc20e284d2f51db19d4e9ebcaa9",
+    "title": "Trump sees 'positive momentum' on Iran after Qatar PM talks - AFP.com",
     "bot": "jongsuk_pol_bot",
-    "runId": "50125705748",
-    "sentAt": "2026-12-17T18:25:46.691Z"
+    "runId": "50176466103",
+    "sentAt": "2026-12-17T22:47:55.614Z"
   }
 }
