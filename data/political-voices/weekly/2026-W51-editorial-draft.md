@@ -274,3 +274,42 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 혁신당 "'뉴이재명', 한준호 지키려 '조국 사태' 이용하나" - 뉴시스
+
+- **수집일**: 2026-12-17 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 혁신당 "'뉴이재명', 한준호 지키려 '조국 사태' 이용하나"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLWmxCemJsdjBYUjItck1mMEllOVJfSjVsYXVuTlF6Z2I1cGdvcFJOejF5TTlYSVlOczh6QktqakJJNzBDMGpfenJPLVhMbUxyOTdlMGxMQ29sSkd2bkpqeNIBeEFVX3lxTFBtSGRGckRoajF3OFFxSWtHbmg5TDgyb0IxMFZtQVRiX25wdEdSSS1qWDlLWDhTN09ZQTVDUUZOLWxuMHhCSnFhRjBJRFZSU3ZzNS1WMWk0U1hLWE5sekhoS1VuZzFxR1dhRDJBaGFnVHFGNGc2ajAycA?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 김어준 “한준호, 모든 부담 대통령에 떠 넘겨”···조국혁신당 “사퇴하라” - 주간경향
+
+- **수집일**: 2026-12-17 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김어준 “한준호, 모든 부담 대통령에 떠 넘겨”···조국혁신당 “사퇴하라”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wOFZpR1R2dHdvX09LTmhEU2x6d3hYUjBkR0JMV2pPM3hSTGpFemwzLW5vZUhsamRxMzFTYnozZGxTckpJXy1MQUY5YVhEQldqSldTWGdNaTVvUU9uMGc?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 한준호 사퇴요구한 조국혁신당 “조국 끌어와 대비, 억지논리” - 미디어오늘
+
+- **수집일**: 2026-12-17 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한준호 사퇴요구한 조국혁신당 “조국 끌어와 대비, 억지논리”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMicEFVX3lxTE1Vd3lQWlFnc0hmZmVwTGVSZ3hNNFdIaWVEOGQwanNmamFPelZZM2Nzd2xrblhZNDhoVTAxd2Q5eDhoTW1XelhpOTBZZ2FxS3VhQURtVWtCTVhBYUNVdTdJczBYVE1IZWNwSGlSanlaSDQ?oc=5)
+
+---
+
