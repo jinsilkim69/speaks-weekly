@@ -313,3 +313,42 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국혁신당, 대안 정당 ‘승부수’…“반사이익에 기댈 수 없어” - KBS 뉴스
+
+- **수집일**: 2026-12-18 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당, 대안 정당 ‘승부수’…“반사이익에 기댈 수 없어”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lMkd5SG40ZEJlWUFuOFFLNkY5ajZSbHhTZ0duLUp6MDVfaU5OMExyMXd1aGpmaEUyZHFMZTZLNlljN05PcTRIYTRMNlFqQ0ZVNlJYZlZUWU40MVZxVWxEOU1jTHVYZw?oc=5)
+
+---
+
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** 조희대 탄핵안 투표지에 `가` 쓰고 번쩍 들어 보인 신장식…SNS서도 인증 - 매일신문
+
+- **수집일**: 2026-12-18 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조희대 탄핵안 투표지에 `가` 쓰고 번쩍 들어 보인 신장식…SNS서도 인증
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhQkNwamZLQXE0bXc2bVEzYkYzNGpPTDgwcERfVHd0cVBiaWFucEpPcUswR0NFZjdEX3V0ck9VLUVacTJrZDBNb3lqY1BjMUEzWFU2LWE4NlFrTGt6c2JpSjlB?oc=5)
+
+---
+
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** 신장식 의원 “언론 탄압 재발 막을 제도적 방파제 세울 것” - 일간투데이
+
+- **수집일**: 2026-12-18 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 신장식 의원 “언론 탄압 재발 막을 제도적 방파제 세울 것”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE0wNURxQWVWQnB0NWVlUlJIWUF2SXNZaUpzekttYUpHZkd0d1d0dDJxRkFQN3hTc3RpTER3XzBjOW1vSUx3enVvZk9zZW5OUVlfQ1NBQzZWdXFmQnF5Yk5ySjlhSERPWG5LU0Jv?oc=5)
+
+---
+
