@@ -196,3 +196,42 @@
 
 ---
 
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길 의원, 군 복지제도 사각지대 해소 위한 ‘PX 부정유통 방지법’ 대표발의 - KNS뉴스통신
+
+- **수집일**: 2026-12-17 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 의원, 군 복지제도 사각지대 해소 위한 ‘PX 부정유통 방지법’ 대표발의
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZEFVX3lxTE16OGZURVhBeWFGcXlLVzFJUElxamZXRHhhaURxQkJXZy1wVmhuX2RnUnR6aW9KODdOemhJODJXdmE4d3g3bWxsN040Y3A1YkpiampNRTdpSzdQRWpuLW5fX0RMcjQ?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** [OBS 뉴스초대석] 송영길 "사법 권력으로부터 재판 독립…지방 중심 경제 활성화 노력" - OBS경인TV
+
+- **수집일**: 2026-12-17 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 "사법 권력으로부터 재판 독립…지방 중심 경제 활성화 노력"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE9yTzhRb3ZxWk1ITkwzMkVSTzBBX0N3QkZDYS1lVE1JajdRbFFoclJYSm1jYnBwZktnMTdBU3R3NEVvQ3JMeTBFYk1aTTdFbS16YjlvTllqVW1RSXhyUzFMZzJRQWRoOGlVNVFpZDdn?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** ‘팔로워 106만’ 조국 트위터, 돌연 사라졌다 복구 - JTBC
+
+- **수집일**: 2026-12-17 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] ‘팔로워 106만’ 조국 트위터, 돌연 사라졌다 복구
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mQ0hVeUN1aGlYV2ZWMExoUlhHSkdCaVlYNWdLTFZJRWstNW9iQVZNb1ZLMmJuM3N4ZE1RN3V0R2tib3RqU1R1aUZ4aXE0dE5uV25KbA?oc=5)
+
+---
+
