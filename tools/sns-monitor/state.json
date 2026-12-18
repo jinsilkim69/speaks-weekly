@@ -1,16 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-18T16:14:33.647Z",
+  "lastCheckedAt": "2026-12-18T20:32:18.798Z",
   "seenPostIds": {
-    "5a45731392b11339b36f6c39d42053d95750cf5cd66dc9e5f683f7d226e2e7f1": {
-      "seenAt": "2026-12-08T03:01:17.880Z",
-      "title": "Ballroom, arch, golf course: See where Trump’s DC projects stand - Live 5 News",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "d409ead68ace71596185a4561ae08fe51e70964f609e73999fd23310091e2a2e": {
-      "seenAt": "2026-12-08T03:01:18.650Z",
-      "title": "정청래, 김민석과 웃는 사진에 “하도 찍자고 해서 찍었는데 유출돼 유감” - KBS 뉴스",
-      "targetName": "정청래"
-    },
     "882a8c3b8dd8472833ced774bae573328a5a83f1cd4e4d83de24981421cbcc76": {
       "seenAt": "2026-12-08T03:01:19.313Z",
       "title": "Donald Trump Insists Now Closed Kennedy Center Was “Dead,” But That His Administration Saved It - Deadline",
@@ -2510,57 +2500,19 @@
       "seenAt": "2026-12-18T16:14:37.404Z",
       "title": "한동훈 \"與, 탄핵은 국회 권한? 대통령 권한인 계엄은 뭔 문제냐\" - 뉴스1",
       "targetName": "한동훈"
+    },
+    "6490c7df425c80bdc90cd947b71ec7a71bdab8d8020d3eaa808f6da224c5e0b8": {
+      "seenAt": "2026-12-18T20:32:20.986Z",
+      "title": "오세훈 \"어떤 싸움도 불사\" 한동훈 \"민주공화정 지켜야\" 대법원장 탄핵에 범보수 결집 - 조선일보",
+      "targetName": "한동훈"
+    },
+    "467a4f7203e3633a6475bde08cb8e14595d38e1a9c563ded29eafe01e60c3d10": {
+      "seenAt": "2026-12-18T20:32:21.719Z",
+      "title": "한동훈 “조희대 탄핵 주심이 민주당 추천(?)…이게 공정합니까” - 문화일보",
+      "targetName": "한동훈"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "694149c2ee27b5789c3b9c72360266ac4a37978d1c5fd001513921d10e0ba2e8",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "한동훈 \"판결 보복\" - 김형연 \"사법쿠데타\" 토론 여진 계속 - OhmyNews",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFA1NFBNQWRMbHBYV0RsUFdVdzRCeWdxRHQxWU1INDlKeG1yaXdiV1NEOFhZLTJqTlZTWThobzVhdF9LTF9ndVlod3dxZnU4MURSa2V1aHZDWEtrU3Q5Yy1Pb05hNEdyb21iOHkydzFGR0JfQ2pRNGFJ0gF0QVVfeXFMTTZDM1pPR0dGMTYybkZKWi1TVGV5RGpZNF9idWVNcWZTUmFMcU1YR3U1OUNuVFBCdHVjMjdVZ3Y4azlpNHZ5QWdxS3A3NzRJMlBiVHZUUGs4eHdLemdRYlhuT1lZWk5aMDQ4djlCUEM0TDlkaXc?oc=5\" target=\"_blank\">한동훈 \"판결 보복\" - 김형연 \"사법쿠데타\" 토론 여진 계속</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OhmyNews</font>",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA1NFBNQWRMbHBYV0RsUFdVdzRCeWdxRHQxWU1INDlKeG1yaXdiV1NEOFhZLTJqTlZTWThobzVhdF9LTF9ndVlod3dxZnU4MURSa2V1aHZDWEtrU3Q5Yy1Pb05hNEdyb21iOHkydzFGR0JfQ2pRNGFJ0gF0QVVfeXFMTTZDM1pPR0dGMTYybkZKWi1TVGV5RGpZNF9idWVNcWZTUmFMcU1YR3U1OUNuVFBCdHVjMjdVZ3Y4azlpNHZ5QWdxS3A3NzRJMlBiVHZUUGs4eHdLemdRYlhuT1lZWk5aMDQ4djlCUEM0TDlkaXc?oc=5",
-        "pubDate": "Sat, 12 Dec 2026 01:45:00 GMT",
-        "source": "OhmyNews",
-        "ageHours": 4.1
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "6490c7df425c80bdc90cd947b71ec7a71bdab8d8020d3eaa808f6da224c5e0b8",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "오세훈 \"어떤 싸움도 불사\" 한동훈 \"민주공화정 지켜야\" 대법원장 탄핵에 범보수 결집 - 조선일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxNLXhRa0pOcGVPZEprOUZmRlhRcVFmQ1hiS3FmZGkwVzZ6VVFVMWhqaURfOUtGUzNpRnUya1pRV3lEWEVVT3g3a1Z1UkNLd19UNnlNenBwbmhwTXp0bzNoYTBmbEdKRmpjcHZLLTViOU5NOGxNSjg0d1RONEtNV3RrQlRFb3dHZw?oc=5\" target=\"_blank\">오세훈 \"어떤 싸움도 불사\" 한동훈 \"민주공화정 지켜야\" 대법원장 탄핵에 범보수 결집</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">조선일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNLXhRa0pOcGVPZEprOUZmRlhRcVFmQ1hiS3FmZGkwVzZ6VVFVMWhqaURfOUtGUzNpRnUya1pRV3lEWEVVT3g3a1Z1UkNLd19UNnlNenBwbmhwTXp0bzNoYTBmbEdKRmpjcHZLLTViOU5NOGxNSjg0d1RONEtNV3RrQlRFb3dHZw?oc=5",
-        "pubDate": "Fri, 11 Dec 2026 10:14:45 GMT",
-        "source": "조선일보",
-        "ageHours": 19.6
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "467a4f7203e3633a6475bde08cb8e14595d38e1a9c563ded29eafe01e60c3d10",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "한동훈 “조희대 탄핵 주심이 민주당 추천(?)…이게 공정합니까” - 문화일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTFBrTjQ5WFlacG5uNk4xRWE5azQxelJSNHpNLUZfRXFQZllhOS1ZdHlRclBXeFZVM1NialkyMzhLU05ENkNmRUxUaGJ5bFBsamIx?oc=5\" target=\"_blank\">한동훈 “조희대 탄핵 주심이 민주당 추천(?)…이게 공정합니까”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">문화일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBrTjQ5WFlacG5uNk4xRWE5azQxelJSNHpNLUZfRXFQZllhOS1ZdHlRclBXeFZVM1NialkyMzhLU05ENkNmRUxUaGJ5bFBsamIx?oc=5",
-        "pubDate": "Fri, 11 Dec 2026 23:45:08 GMT",
-        "source": "문화일보",
-        "ageHours": 6.1
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "a5c0278d7d5d27edc2c789f65b773163b73106139a4ae2437a60aeda556d00ea",
@@ -11298,13 +11250,207 @@
         "8fdc3f4b1dbf2dc5122f780054dd64fe1a8a0fcaad00c76ceb9e5b758b49ecc3"
       ],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "5ca1a9af460fc6b0e29892c3068730e06ba6c25d8afc96728258f74f6d0e17ec",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "\"고정된 IP는 딱 하나\"...장동혁 '한동훈 당게 전담팀' 의혹 제기 [Y녹취록] - YTN",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBITkdqZ3Qwa3BsdHdHWG94NjhGV3lydkZsVlRTM1dfeXlqd01OenplRVQ0clFrOUFTMUdHTVJseVJoYm1JVDM1bVBWaVYxWFZCdDhhbnlsY3JEd3pHX0tDdzZQbW1SM3Exc25tT3V4QnM2QmVKbkE?oc=5\" target=\"_blank\">\"고정된 IP는 딱 하나\"...장동혁 '한동훈 당게 전담팀' 의혹 제기 [Y녹취록]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">YTN</font>",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBITkdqZ3Qwa3BsdHdHWG94NjhGV3lydkZsVlRTM1dfeXlqd01OenplRVQ0clFrOUFTMUdHTVJseVJoYm1JVDM1bVBWaVYxWFZCdDhhbnlsY3JEd3pHX0tDdzZQbW1SM3Exc25tT3V4QnM2QmVKbkE?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 05:10:00 GMT",
+        "source": "YTN",
+        "ageHours": 15.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "05972aa8c0a6f2a683fcd7d6d2e0c9765702a8fc6ac3dc00696f66cb74f5897c",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "김민석 띄운 ‘국민배당’에 당내 신중론…김남국 “돈으로 민심 산다 할 것” - 한겨레",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE84T2lGM1Eya19CRU9WazFaNXpfQkozblYtaW94b2lwNVU4ZXpaOTBYX1JQT0pSc0ZPSGZxRjNvNGlfX0tBdGdLRC03SWVadTd1NTJTeFRTU2ZiSzNlWG50Mm9hY1JWbzlMTGJoWUZsd0dOLW95?oc=5\" target=\"_blank\">김민석 띄운 ‘국민배당’에 당내 신중론…김남국 “돈으로 민심 산다 할 것”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한겨레</font>",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE84T2lGM1Eya19CRU9WazFaNXpfQkozblYtaW94b2lwNVU4ZXpaOTBYX1JQT0pSc0ZPSGZxRjNvNGlfX0tBdGdLRC03SWVadTd1NTJTeFRTU2ZiSzNlWG50Mm9hY1JWbzlMTGJoWUZsd0dOLW95?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 07:03:00 GMT",
+        "source": "한겨레",
+        "ageHours": 13.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "3ce36d30c4ac8dce4560135d78b601a28ebc599b6ac618fc06166a78072ae338",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "김민석, 박지원 면전 질타에 \"무겁게 듣고 명확히 바로잡겠다\" - 프레시안",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE9BSzNFbl9EbEZRQ3hOeTJ1MFlmTWRjcFlOZi1tLTJSMGdYT0tsb2tPQVlTejc1U1NBT2tVRHh4T29HdnBRRXc2SXlhaVl2dXNveG4yMU5TaFhtZGMySVNSS2duTkdmWV91WjMw?oc=5\" target=\"_blank\">김민석, 박지원 면전 질타에 \"무겁게 듣고 명확히 바로잡겠다\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">프레시안</font>",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BSzNFbl9EbEZRQ3hOeTJ1MFlmTWRjcFlOZi1tLTJSMGdYT0tsb2tPQVlTejc1U1NBT2tVRHh4T29HdnBRRXc2SXlhaVl2dXNveG4yMU5TaFhtZGMySVNSS2duTkdmWV91WjMw?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 11:33:05 GMT",
+        "source": "프레시안",
+        "ageHours": 9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "4a063807121c0d1a55d780b18ab02ee103bafc106a09adb7e2645c6a4a9ff793",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "\"조희대 탄핵은 당 분위기 일신용\" 정청래 발언에 여야 '발칵' [자막뉴스] - YTN",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aazJsNE1CLWdXdE1OamthTXRCU1RtbmtsMmozem5ZZGo5c1RNTjNfemJsRHV0MW9CWDZRNEc2WFl4UDF4Ty03Wi1ZRTZ6OFZHSFd3dWk4Umtma1RMalE?oc=5\" target=\"_blank\">\"조희대 탄핵은 당 분위기 일신용\" 정청래 발언에 여야 '발칵' [자막뉴스]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">YTN</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aazJsNE1CLWdXdE1OamthTXRCU1RtbmtsMmozem5ZZGo5c1RNTjNfemJsRHV0MW9CWDZRNEc2WFl4UDF4Ty03Wi1ZRTZ6OFZHSFd3dWk4Umtma1RMalE?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 00:11:00 GMT",
+        "source": "YTN",
+        "ageHours": 20.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "783299df383ef83255d1299de7932b7108257d5c6d49e54f1efb7ac51fbfb826",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "“분위기 쇄신용” 정청래 발언에 들끓은 여야…與, ‘曹탄핵’ 암초될까 전전긍긍 - 서울경제",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jbjkxUnlDZ0RRVV9ldXNTclo5akpZdk1rdnFoV25hOWZoT3B2dWpWaHlXNGRlWG1NdUpDX0h2WlMxMUtDODByd0d6cDIwaXo3RFHSAVNBVV95cUxOeFRBQ2dydVFwS0Y1VzN5Z2ZzTkRBMVlySnpFYXF1SWc4bnNteTZ2eHJXWnhabGJYZkFXdjg3MHVQUExyZThEM29ITEhoU29aTk1Hbw?oc=5\" target=\"_blank\">“분위기 쇄신용” 정청래 발언에 들끓은 여야…與, ‘曹탄핵’ 암초될까 전전긍긍</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">서울경제</font>",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jbjkxUnlDZ0RRVV9ldXNTclo5akpZdk1rdnFoV25hOWZoT3B2dWpWaHlXNGRlWG1NdUpDX0h2WlMxMUtDODByd0d6cDIwaXo3RFHSAVNBVV95cUxOeFRBQ2dydVFwS0Y1VzN5Z2ZzTkRBMVlySnpFYXF1SWc4bnNteTZ2eHJXWnhabGJYZkFXdjg3MHVQUExyZThEM29ITEhoU29aTk1Hbw?oc=5",
+        "pubDate": "Thu, 17 Dec 2026 21:30:01 GMT",
+        "source": "서울경제",
+        "ageHours": 23
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "5f0c2170f581b538278a0b97828c11a8ab39c83c4267ca713d003cdad588885c",
+        "targetId": "lee_junseok",
+        "targetName": "이준석",
+        "targetTitle": "개혁신당 의원",
+        "title": "이준석, 유엔에 서한…“조희대 탄핵 심판, 주시해 달라” - 헤럴드경제",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xX18zR1lKOFNXdGJsNHNSODZ6UG1FR3cwZ3EzZU1XRnppTVpXcHVUMkUxR1ZVeVA2M0ZLTHRBN1RDaXJiTHpsNktYMHFER2V2bkxlaTBB?oc=5\" target=\"_blank\">이준석, 유엔에 서한…“조희대 탄핵 심판, 주시해 달라”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">헤럴드경제</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xX18zR1lKOFNXdGJsNHNSODZ6UG1FR3cwZ3EzZU1XRnppTVpXcHVUMkUxR1ZVeVA2M0ZLTHRBN1RDaXJiTHpsNktYMHFER2V2bkxlaTBB?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 09:46:27 GMT",
+        "source": "헤럴드경제",
+        "ageHours": 10.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "5db4e9f1a5f9cdf2f01894170754dd62d13617276d910fd4cb431b30f7816c85",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "DOJ legal filings are sounding more and more like Trump - Maryland Daily Record",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPeldkLVlwcmhWNXJzQThDTmx0VlVuWlB3NGxUQ2ltOXdSNGpRLTJqXzN2RmtDSGd0S3h5bXhMRkJQV1YwTTNoYXRZaXVGUzRsS3B4VmRpdEp5d09Jd29kdFViMUg5M3d4MEE5aTJQM2owYmZtU2NoN2JUSHhKMVBZSHdXNGFyRTg4UG1VODBscFBWQ2VWazZsazNxZ3Q4cEFIell1MEN3?oc=5\" target=\"_blank\">DOJ legal filings are sounding more and more like Trump</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Maryland Daily Record</font>",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeldkLVlwcmhWNXJzQThDTmx0VlVuWlB3NGxUQ2ltOXdSNGpRLTJqXzN2RmtDSGd0S3h5bXhMRkJQV1YwTTNoYXRZaXVGUzRsS3B4VmRpdEp5d09Jd29kdFViMUg5M3d4MEE5aTJQM2owYmZtU2NoN2JUSHhKMVBZSHdXNGFyRTg4UG1VODBscFBWQ2VWazZsazNxZ3Q4cEFIell1MEN3?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 19:23:01 GMT",
+        "source": "Maryland Daily Record",
+        "ageHours": 1.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "2fc2f6efcbcb88df5ca010a38977f31135a8cb1bb8796d945bb4cd887fd278aa",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Natalie Harp’s Desperate Attempt to Save Trump’s Epstein Veto - New York Magazine",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQWW1KTkIxZFg2cC1BeTFuWDh1WUFVdVNFdGhXQngzdnA2S0NReDVucXFvZFFXNzNYSk54emFtZnAtVTFZWTRQVnc3Mlg3RkRyeFRjQ0xKSXBvd1RucUc4NGdGd2tlRWNJMFhzZVFwVTJuMkd6SDJvS284T2tsUmlPY0ZR?oc=5\" target=\"_blank\">Natalie Harp’s Desperate Attempt to Save Trump’s Epstein Veto</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">New York Magazine</font>",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWW1KTkIxZFg2cC1BeTFuWDh1WUFVdVNFdGhXQngzdnA2S0NReDVucXFvZFFXNzNYSk54emFtZnAtVTFZWTRQVnc3Mlg3RkRyeFRjQ0xKSXBvd1RucUc4NGdGd2tlRWNJMFhzZVFwVTJuMkd6SDJvS284T2tsUmlPY0ZR?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 18:08:00 GMT",
+        "source": "New York Magazine",
+        "ageHours": 2.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "09358cef7c469f3e08c1f06b59ca2ef0f9119af17c8fc1a51375b8dccae7e9be",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump takes victory lap on farm bill passage: ‘Great news for our Farmers!’ - The Hill",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE5LVDdhamp1aGt6UXMyRU94NzVrekI1RjRTYzF5cVA5N1cyN2hvMUhNSjZCZkVvRHcwSXgzUWhWYWRZQWZYOVQ0RWJfaWhpVDNWSzBFZHZKeGRHc0FyNDRwWmsxdExhOTlpMzNpZ1ZoS3U0TTYzMTFyQnNJTzA?oc=5\" target=\"_blank\">Trump takes victory lap on farm bill passage: ‘Great news for our Farmers!’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Hill</font>",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LVDdhamp1aGt6UXMyRU94NzVrekI1RjRTYzF5cVA5N1cyN2hvMUhNSjZCZkVvRHcwSXgzUWhWYWRZQWZYOVQ0RWJfaWhpVDNWSzBFZHZKeGRHc0FyNDRwWmsxdExhOTlpMzNpZ1ZoS3U0TTYzMTFyQnNJTzA?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 18:44:00 GMT",
+        "source": "The Hill",
+        "ageHours": 1.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "288336209ee6bc5d36f655c3b6ea88ff37ce2fdd7b2d453fa6108a4e463ed9c1",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "How Congress overrode Trump's veto of bill to release more files on Jeffrey Epstein - ABC7 Chicago",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOV21wZkl1OHllaXRhM0Z0MXlGWWx3VUMxQUloTFhsU1M0TnRPempfTjVQMXdRZmRuRFVObW1SRE5CMklicWlyd2E1WHdvZ1FFdFhlaW9XX2RiY3NFVTI5eU9hVzVlcUZhU2lXT0FyZkwtOG43MnJRLXFLa3F3VVEwb2t3UG5FcDViTFprdU9PbFRWNWJ5U2ZTQVBRUHdCa0loWUdXRjdCcG5BWE1ZTTBzdldycw?oc=5\" target=\"_blank\">How Congress overrode Trump's veto of bill to release more files on Jeffrey Epstein</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC7 Chicago</font>",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOV21wZkl1OHllaXRhM0Z0MXlGWWx3VUMxQUloTFhsU1M0TnRPempfTjVQMXdRZmRuRFVObW1SRE5CMklicWlyd2E1WHdvZ1FFdFhlaW9XX2RiY3NFVTI5eU9hVzVlcUZhU2lXT0FyZkwtOG43MnJRLXFLa3F3VVEwb2t3UG5FcDViTFprdU9PbFRWNWJ5U2ZTQVBRUHdCa0loWUdXRjdCcG5BWE1ZTTBzdldycw?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 14:33:56 GMT",
+        "source": "ABC7 Chicago",
+        "ageHours": 6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "5c97665711d89e52c12501ee90b414395f11c35f7cef184d13ff2ed685b17806",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "71 of the most stupid things Donald Trump has ever said - Indy100",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxOOUNfcXZPMlZvZUpiRlo4TTZLMThNUEplN1ZYa1Radk9WXzY3VldubTZYUGNUd1dmMXNoSVdNYUMzVlV3ZnRwMGRhQndYNHdXMWpSRC13UUdkamlVVk9TbnVGVVIyWEJNZUlMR1Fvb3VXQ2RkSm1qenpFb0hxUmJpOG51OXBlRG9YbXNjTTB2Tms?oc=5\" target=\"_blank\">71 of the most stupid things Donald Trump has ever said</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Indy100</font>",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOUNfcXZPMlZvZUpiRlo4TTZLMThNUEplN1ZYa1Radk9WXzY3VldubTZYUGNUd1dmMXNoSVdNYUMzVlV3ZnRwMGRhQndYNHdXMWpSRC13UUdkamlVVk9TbnVGVVIyWEJNZUlMR1Fvb3VXQ2RkSm1qenpFb0hxUmJpOG51OXBlRG9YbXNjTTB2Tms?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 20:00:45 GMT",
+        "source": "Indy100",
+        "ageHours": 0.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "694149c2ee27b5789c3b9c72360266ac4a37978d1c5fd001513921d10e0ba2e8",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈 \"판결 보복\" - 김형연 \"사법쿠데타\" 토론 여진 계속 - OhmyNews",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFA1NFBNQWRMbHBYV0RsUFdVdzRCeWdxRHQxWU1INDlKeG1yaXdiV1NEOFhZLTJqTlZTWThobzVhdF9LTF9ndVlod3dxZnU4MURSa2V1aHZDWEtrU3Q5Yy1Pb05hNEdyb21iOHkydzFGR0JfQ2pRNGFJ0gF0QVVfeXFMTTZDM1pPR0dGMTYybkZKWi1TVGV5RGpZNF9idWVNcWZTUmFMcU1YR3U1OUNuVFBCdHVjMjdVZ3Y4azlpNHZ5QWdxS3A3NzRJMlBiVHZUUGs4eHdLemdRYlhuT1lZWk5aMDQ4djlCUEM0TDlkaXc?oc=5\" target=\"_blank\">한동훈 \"판결 보복\" - 김형연 \"사법쿠데타\" 토론 여진 계속</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OhmyNews</font>",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA1NFBNQWRMbHBYV0RsUFdVdzRCeWdxRHQxWU1INDlKeG1yaXdiV1NEOFhZLTJqTlZTWThobzVhdF9LTF9ndVlod3dxZnU4MURSa2V1aHZDWEtrU3Q5Yy1Pb05hNEdyb21iOHkydzFGR0JfQ2pRNGFJ0gF0QVVfeXFMTTZDM1pPR0dGMTYybkZKWi1TVGV5RGpZNF9idWVNcWZTUmFMcU1YR3U1OUNuVFBCdHVjMjdVZ3Y4azlpNHZ5QWdxS3A3NzRJMlBiVHZUUGs4eHdLemdRYlhuT1lZWk5aMDQ4djlCUEM0TDlkaXc?oc=5",
+        "pubDate": "Sat, 12 Dec 2026 01:45:00 GMT",
+        "source": "OhmyNews",
+        "ageHours": 4.1
+      },
+      "delivered": [
+        "7feb08519b5a3fb6ed164637254ee2b714d6a2d9ee36ef370074d084638ccc5a"
+      ],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "1feb01c049226ab6aacbaec56503775a011184751a139e9f3e8fd8c2ca3be088",
-    "title": "한동훈 \"與, 탄핵은 국회 권한? 대통령 권한인 계엄은 뭔 문제냐\" - 뉴스1",
+    "postId": "467a4f7203e3633a6475bde08cb8e14595d38e1a9c563ded29eafe01e60c3d10",
+    "title": "한동훈 “조희대 탄핵 주심이 민주당 추천(?)…이게 공정합니까” - 문화일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "50335488670",
-    "sentAt": "2026-12-18T16:14:36.996Z"
+    "runId": "50382473723",
+    "sentAt": "2026-12-18T20:32:21.318Z"
   }
 }
