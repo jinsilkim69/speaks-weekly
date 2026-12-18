@@ -430,3 +430,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령, 우회파병 논란 제동.. "전쟁 개입 없다" > 뉴스 - 지데일리
+
+- **수집일**: 2026-12-18 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령, 우회파병 논란 제동.. "전쟁 개입 없다" > 뉴스
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE5udXUwQXltMjNoUXZZWWtnMjNRbVBkTTFzbkNGNVdrNDhORE5Sem5kT3FlMGJqeTFGMUM4R044UVlQNjNVLURJRXB4N09hd05RSnNhUGRhcWVuZHBOeDZmaTMyeUR6T0FzZS1pag?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** '조희대 탄핵 반대' 곽상언 인터뷰…이재명 대통령에 '노무현 추도사대로 정치하길' - BBC
+
+- **수집일**: 2026-12-18 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '조희대 탄핵 반대' 곽상언 인터뷰…이재명 대통령에 '노무현 추도사대로 정치하길'
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KM21ueTlZUDcxOWVBb2o3bmRDZXpOTnFTakx3SnQ2S0Q1dXZHMl9hdGRqb1hPdGg1V2h6Y1V0MUttOWVScjRiQTdBMXNfeEw1WUM5Z2JxV0FwSk5CMUHSAWNBVV95cUxOSWxrVE9NXzR4Q0ExRktlck1abXAzbDNvbUJkSnVWZjNTQklOem5MZFo1ZFVPQzYwV3lVQnFkd1lfM1F5elRoN01CUGdvT0hyR1otdEJDVDRVUDZvbTBNTVRtODg?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 나경원 "이재명 대통령, G20 뒤에 숨지 말고 대법원장 탄핵 입장 밝혀야" - 스페셜타임스
+
+- **수집일**: 2026-12-18 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 나경원 "이재명 대통령, G20 뒤에 숨지 말고 대법원장 탄핵 입장 밝혀야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMic0FVX3lxTFA5SXUxSENPRzhKNVFEMFlRUG42WGFHNDY2RHdoQmNUUDExMmNhWS1rdkwzeVlCaGQzV29YSTRnaEFEczNzQTBrTm9BQzhNRHVNQ1NHNzZjdk1BQVZSeE04NGhQbHpEV285aWRlTDExUGluRkk?oc=5)
+
+---
+
