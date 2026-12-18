@@ -469,3 +469,29 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈, 대학생 실명 공격한 민주당 시의원에 “부끄러운 줄 알라” - 천지일보
+
+- **수집일**: 2026-12-19 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈, 대학생 실명 공격한 민주당 시의원에 “부끄러운 줄 알라”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTE9Ka1gtVDBsY01QQVJ3aVpDRk95YkV0TjZaUnN2MGdyUGkxZkF1YmRkVzNUY19aTUNtbGZfSmxCWU53U0pYeDRBZDlJWWVYTC1jOHpQZG9FVjRZMExPUUJMcDB2b2tRSlROR2c?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 "與, 탄핵은 국회 권한? 대통령 권한인 계엄은 뭔 문제냐" - 뉴스1
+
+- **수집일**: 2026-12-19 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 "與, 탄핵은 국회 권한? 대통령 권한인 계엄은 뭔 문제냐"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wUkt3WDBpWGctYmt0VEdlUVpfN1QzUTV3VFQ2NlZNLTRxWkxBUHg5YTByN3ZjQ0pDX3dDSXJMSlJFOFBQa2xYN2pDX2FNZUxUc2tPT3VLRHNvdw?oc=5)
+
+---
+
