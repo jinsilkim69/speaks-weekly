@@ -521,3 +521,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 멜로망스 김민석, KBS 뉴스 깜짝 출연… 가수 아닌 시민으로 등장 - 한국일보
+
+- **수집일**: 2026-12-19 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 멜로망스 김민석, KBS 뉴스 깜짝 출연… 가수 아닌 시민으로 등장
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE85ZUVYbFVsYUdQNnpLT25wbXE4S0tDREY2cWkzaElBLVBCYVRQWUFjMFA1UURUTzhoWWdVendCejlyY3VuWkRROEJOeXZlWVB0SmoyajJCcXkwMHk5dkR2RGpmakZTYzJsNUo1aGpB0gFzQVVfeXFMT2dGMlJWNF9Bb0JZUHZCeVlhTjhLSV8zS09FRmpaQVlyQVBYMm8xM2tmTk1NQl85OUJZbWdQQXVZam50RUN0T3FqRWNDUklwUEMyMTNGYXk4WVk5TkFpYjZyR1V0S053c2E4WS15NmRHZ3BlZw?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** “서울 신사동 사는 김민석입니다”…멜로망스 김민석, KBS 뉴스 깜짝 출연 - https://www.frame-less.co.kr/
+
+- **수집일**: 2026-12-19 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] “서울 신사동 사는 김민석입니다”…멜로망스 김민석, KBS 뉴스 깜짝 출연
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE0teEt5WU9NTGkzNl92OEdmcFJabGZiRWhLNVFIdW9Hc3NBeE9QMHlTS1BldF9hdjAwLXpzbEx5UHBFTE5md2RMUVNwSkt3UWlrNEFEM3dJV2Y4alAySUM2ZkRTejVsU2hib19qN09B?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 멜로망스 김민석, '서울 신사동 시민'으로 KBS 뉴스 깜짝 등장 - https://www.2news.co.kr/
+
+- **수집일**: 2026-12-19 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 멜로망스 김민석, '서울 신사동 시민'으로 KBS 뉴스 깜짝 등장
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YX0FGYThaWjBCMlR3ZWs0ZlgxaXctOWE0VUNjNW9NS1NMT05CU0hQZHB3Zk9jSDFHZkJRVnBhM3p4V255WndjV2ZIUDZOSWxYM2h1RkRkUFo4QklFNzg4ZVRRY3NDSFpC?oc=5)
+
+---
+
