@@ -560,3 +560,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석, 폭설 뉴스에 깜짝 등장…“서울 신사동 사는 김민석입니다” - 일간스포츠
+
+- **수집일**: 2026-12-19 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석, 폭설 뉴스에 깜짝 등장…“서울 신사동 사는 김민석입니다”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE42ZTM5ZGNiNm5ick4zVGNsR2R1OHFYcXdPOFVrT29RUGt1UFhLT2NOWjNtemtDdm5fNVhJejhlMmNiQTF6Q3V6bE5MNzB6V2dRczc0aEpaMGhGMnM?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 멜로망스 김민석, KBS 뉴스에 왜 나와? 대관령서 포착된 뜻밖의 모습 - 스포츠조선
+
+- **수집일**: 2026-12-19 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 멜로망스 김민석, KBS 뉴스에 왜 나와? 대관령서 포착된 뜻밖의 모습
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMihAFBVV95cUxOZG9LcGtEZWFZLWRwaGN6VGJNYUc5YVpXREdBQV9EdDdUeFQwSEhmZlNfTGc0SnNJX1RHYW9iSDFsSHhzMWZMODctM3pqYzhCN0xtX21fQWtlS3hncjE0WndCWm43V28xcE5ucEp5d3BYY0t2cm1HYi1OaU5TeGhvd2NVUWo?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 멜로망스 김민석, ‘서울 신사동’ 주민으로 뉴스 등판…헤이즈·정준하도 폭소 - 스포츠서울
+
+- **수집일**: 2026-12-19 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 멜로망스 김민석, ‘서울 신사동’ 주민으로 뉴스 등판…헤이즈·정준하도 폭소
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SX1BUX3ZQWVBMRHBKRmtqWFpXT3RjM2t0YUFNazlWRHBXUVpOM0dnX1Z0R2NUa25jNG9OQXVkaUVrZVBWTVFNOEV3SmljRzc5OG9nLUlOZ0Q?oc=5)
+
+---
+
