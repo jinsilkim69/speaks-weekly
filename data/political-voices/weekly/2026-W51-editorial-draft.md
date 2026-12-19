@@ -599,3 +599,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 멜로망스 김민석, 어쩌다 KBS 뉴스면에 떴나...연예계 동료들도 폭소 - OSEN
+
+- **수집일**: 2026-12-19 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 멜로망스 김민석, 어쩌다 KBS 뉴스면에 떴나...연예계 동료들도 폭소
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFSkdPeTduTzMzLWNDYmVUMVFjN2duOEEtWDZ6LUdDa1k4cWxYM1Q1VV82VUI3SVNMZXVOT3Rhd3VQTTBSVEdGX1R6VllsaWV5QWJV?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** [속보] 정청래, 계속되는 마이웨이…靑 중재 나흘만 당 지도부 비판 재개 - 프레시안
+
+- **수집일**: 2026-12-19 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 계속되는 마이웨이…靑 중재 나흘만 당 지도부 비판 재개
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRUxpbDlLeU9ITnNhZGxTUE16TVpzNmRlWWFUcThHb1I4SnZFVEpSYk1XajF6QVZpRnFyVi1zUXVhMzdSYXpUWTBzcW9vUHVjQ3BFMnZpbGtJYk93bmFjNmdtRVY3amlheDFULUNJYzdfa0ZXNERpSDgxZUYxZ1o1UWR4LTd1OF82QnY5bVR2MGFLLTRfUmhwV253?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 李, '우회파병론' 직격…'종전 등' 조건 빼버린 정청래 “재검토”에 반박 - 전자신문
+
+- **수집일**: 2026-12-19 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 李, '우회파병론' 직격…'종전 등' 조건 빼버린 정청래 “재검토”에 반박
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBZHlKbUJ6Yk16UzdFazhXdVNMZHdOT0F1M2hOMmJxdnpFVmFrdXVyQk5SdmNhNDV6enh6YWxlZXBVOERKanQ1aHVGdU9Fdw?oc=5)
+
+---
+
