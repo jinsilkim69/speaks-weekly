@@ -716,3 +716,42 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국 “제2, 제3의 조희대 등장할 수 있어”…법원행정처까지 폐지 촉구 - 경기일보
+
+- **수집일**: 2026-12-20 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국 “제2, 제3의 조희대 등장할 수 있어”…법원행정처까지 폐지 촉구
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zeUZvTzByQVItVWFPV2FZZmRHUFR5ZlhRUlc3eVM4dnd0d3dEaGFrZ3Bpbk1WS2Y1RC1obmxjdHQ1LUtXMWh2UE5PY1E1RjBwQVRwOVpGYXVDWTg?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국 "법원행정처 폐지로 나아가지 않으면 실패" - 굿모닝충청
+
+- **수집일**: 2026-12-20 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국 "법원행정처 폐지로 나아가지 않으면 실패"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMickFVX3lxTFBDTVUyTENxX0haZ0RiMGdLZFZneFRXLUt4MjQ5NG1jdUZGbHRTQTdqQ3dsX3J3VnZlQldBejYzUmJaWVludnI5dWZoRzFwUTBvc3VDa3lxLWhSU0c3YzZjTGNWRmtLLVM1Tjkyc3NfTkFadw?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 한술 더 뜨는 조국…“법원행정처도 폐지” - 문화일보
+
+- **수집일**: 2026-12-20 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한술 더 뜨는 조국…“법원행정처도 폐지”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRV19TeG1UT29hY0c3RWNzNWpCdzBfU0ducmp1cGloM296bk5VRGlCWlVqX2R1OE5ULS0xTEhDMTNWa1p4eWJBcFlYQWQyeXF0?oc=5)
+
+---
+

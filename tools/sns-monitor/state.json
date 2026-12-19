@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-19T20:15:18.129Z",
+  "lastCheckedAt": "2026-12-19T23:03:30.263Z",
   "seenPostIds": {
-    "d16966d16171cf27902c121888a0604b873c9e35edcb7aab0891264235b8df61": {
-      "seenAt": "2026-12-08T05:01:18.700Z",
-      "title": "“정청래, 김어준·유시민 등 외부 감시자들 눈치 보는 것 아니냐” - 주간경향",
-      "targetName": "정청래"
-    },
-    "e56ab239bcf7af0544f8366fe66d447440e28ade9885f9f8a2da5f37baab7305": {
-      "seenAt": "2026-12-08T05:01:19.407Z",
-      "title": "송영길, KTX 타고 전주행…전북 5대 비전 특별강연 - 시사연합신문",
-      "targetName": "송영길"
-    },
-    "9b576600763e1d5e29880e0f9e6612a3f8a57e1cec1d2f27bff1d90dd0be2ace": {
-      "seenAt": "2026-12-08T05:11:18.609Z",
-      "title": "정청래, 김민석과 비공식 사진에 \"하도 찍자고 해서 찍었더니…유출 유감\" - 연합뉴스TV",
-      "targetName": "김민석"
-    },
     "587a06e5d0fa588080da7f497b7feb9194c3cd4005aec4d09ec03b7197c4a476": {
       "seenAt": "2026-12-08T05:11:19.320Z",
       "title": "조국혁신당, 국민의힘 '대법원장 부당 탄핵 보고서' 계획에 \"내란 반성문 먼저 써야\" 비판 - 한국사회복지저널",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-19T20:15:21.219Z",
       "title": "조국 “탄핵안 가결 후 오히려 맥 빠져…민주당 실기 때문” - 주간경향",
       "targetName": "조국"
+    },
+    "88cf23b623706cc30731284243d270f7edb68fec55d53cf6d004bdb8994b4691": {
+      "seenAt": "2026-12-19T23:03:31.324Z",
+      "title": "조국 “제2, 제3의 조희대 등장할 수 있어”…법원행정처까지 폐지 촉구 - 경기일보",
+      "targetName": "조국"
+    },
+    "659a5cf0a5307114987d2a26b2392773b8021d48bec3de892078c222bf1b9c68": {
+      "seenAt": "2026-12-19T23:03:31.929Z",
+      "title": "조국 \"법원행정처 폐지로 나아가지 않으면 실패\" - 굿모닝충청",
+      "targetName": "조국"
+    },
+    "4ed03beccfe332a443b13db37ab0d2a491305ebdce31568897180219c5889dfb": {
+      "seenAt": "2026-12-19T23:03:32.529Z",
+      "title": "한술 더 뜨는 조국…“법원행정처도 폐지” - 문화일보",
+      "targetName": "조국"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "88cf23b623706cc30731284243d270f7edb68fec55d53cf6d004bdb8994b4691",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "조국 “제2, 제3의 조희대 등장할 수 있어”…법원행정처까지 폐지 촉구 - 경기일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zeUZvTzByQVItVWFPV2FZZmRHUFR5ZlhRUlc3eVM4dnd0d3dEaGFrZ3Bpbk1WS2Y1RC1obmxjdHQ1LUtXMWh2UE5PY1E1RjBwQVRwOVpGYXVDWTg?oc=5\" target=\"_blank\">조국 “제2, 제3의 조희대 등장할 수 있어”…법원행정처까지 폐지 촉구</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">경기일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zeUZvTzByQVItVWFPV2FZZmRHUFR5ZlhRUlc3eVM4dnd0d3dEaGFrZ3Bpbk1WS2Y1RC1obmxjdHQ1LUtXMWh2UE5PY1E1RjBwQVRwOVpGYXVDWTg?oc=5",
-        "pubDate": "Sat, 12 Dec 2026 03:25:53 GMT",
-        "source": "경기일보",
-        "ageHours": 2.4
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "659a5cf0a5307114987d2a26b2392773b8021d48bec3de892078c222bf1b9c68",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "조국 \"법원행정처 폐지로 나아가지 않으면 실패\" - 굿모닝충청",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBDTVUyTENxX0haZ0RiMGdLZFZneFRXLUt4MjQ5NG1jdUZGbHRTQTdqQ3dsX3J3VnZlQldBejYzUmJaWVludnI5dWZoRzFwUTBvc3VDa3lxLWhSU0c3YzZjTGNWRmtLLVM1Tjkyc3NfTkFadw?oc=5\" target=\"_blank\">조국 \"법원행정처 폐지로 나아가지 않으면 실패\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">굿모닝충청</font>",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDTVUyTENxX0haZ0RiMGdLZFZneFRXLUt4MjQ5NG1jdUZGbHRTQTdqQ3dsX3J3VnZlQldBejYzUmJaWVludnI5dWZoRzFwUTBvc3VDa3lxLWhSU0c3YzZjTGNWRmtLLVM1Tjkyc3NfTkFadw?oc=5",
-        "pubDate": "Sat, 12 Dec 2026 02:55:05 GMT",
-        "source": "굿모닝충청",
-        "ageHours": 3
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "4ed03beccfe332a443b13db37ab0d2a491305ebdce31568897180219c5889dfb",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "한술 더 뜨는 조국…“법원행정처도 폐지” - 문화일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRV19TeG1UT29hY0c3RWNzNWpCdzBfU0ducmp1cGloM296bk5VRGlCWlVqX2R1OE5ULS0xTEhDMTNWa1p4eWJBcFlYQWQyeXF0?oc=5\" target=\"_blank\">한술 더 뜨는 조국…“법원행정처도 폐지”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">문화일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRV19TeG1UT29hY0c3RWNzNWpCdzBfU0ducmp1cGloM296bk5VRGlCWlVqX2R1OE5ULS0xTEhDMTNWa1p4eWJBcFlYQWQyeXF0?oc=5",
-        "pubDate": "Sat, 12 Dec 2026 05:41:17 GMT",
-        "source": "문화일보",
-        "ageHours": 0.2
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "dabe8aac271414a903de126ce7b3cb7769b5e023bc83c2aacda9633365abffdd",
@@ -12729,13 +12681,125 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "66f6840a0e372e13a0aeecfba9e3bbfadacf4c8646f0299a62889405c576fefa",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "만민공동회가 ‘한동훈 신당’ 출정식?…여의도 받글 뜯어보니 - 주간경향",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4S2Z6d0tOSkNYamhwVHFCM0pMU1gwbjdHai01cXByRDJhRGdxanZJS244SzNEazZXckFjMTd1X2VQaTEwcmFIUlpnUXZQcTVNLWZ1cmhOQjYzOXlMUmc?oc=5\" target=\"_blank\">만민공동회가 ‘한동훈 신당’ 출정식?…여의도 받글 뜯어보니</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">주간경향</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4S2Z6d0tOSkNYamhwVHFCM0pMU1gwbjdHai01cXByRDJhRGdxanZJS244SzNEazZXckFjMTd1X2VQaTEwcmFIUlpnUXZQcTVNLWZ1cmhOQjYzOXlMUmc?oc=5",
+        "pubDate": "Sat, 19 Dec 2026 22:21:00 GMT",
+        "source": "주간경향",
+        "ageHours": 0.7
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "56fce0da62837ec803812d354ba6cf16254fb294279de5cdad7ee61f280de8e9",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "국힘, 이번주 '한동훈 징계' 분수령…대여투쟁 속 내홍 불가피 - 뉴시스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zYzdFRmNqcVJILXoyOW1OMUJMd1BrNmlQLU05eTBNR1R0WUdYWi14YU5FVzdJVmZjcW1BeUpvRFRRZ29JUzNIVzQzTG81SzRCQnI0T29DcWJEekZrZ01kcNIBeEFVX3lxTE00NDZqaVdWRVA5Wnl0UXB6dTRHVkFmXy1oWUllaUpIUHo1TDNyUEtjRGxVSkRRcTV4Q1llMk1FUC1DNHIyZ1BLNm5RMTNscFNQZ0w5YW16Sks3UUgyLVhpVHNSUThSMG1sOE04M2JnQTduMmh3VHdtaw?oc=5\" target=\"_blank\">국힘, 이번주 '한동훈 징계' 분수령…대여투쟁 속 내홍 불가피</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴시스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zYzdFRmNqcVJILXoyOW1OMUJMd1BrNmlQLU05eTBNR1R0WUdYWi14YU5FVzdJVmZjcW1BeUpvRFRRZ29JUzNIVzQzTG81SzRCQnI0T29DcWJEekZrZ01kcNIBeEFVX3lxTE00NDZqaVdWRVA5Wnl0UXB6dTRHVkFmXy1oWUllaUpIUHo1TDNyUEtjRGxVSkRRcTV4Q1llMk1FUC1DNHIyZ1BLNm5RMTNscFNQZ0w5YW16Sks3UUgyLVhpVHNSUThSMG1sOE04M2JnQTduMmh3VHdtaw?oc=5",
+        "pubDate": "Sat, 19 Dec 2026 21:00:00 GMT",
+        "source": "뉴시스",
+        "ageHours": 2.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "fca3571e8854a906093811f546d7137c0fc076b5ee7d1c2973c8748c05010da1",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "김민석, '놀뭐' 금상 수상에도 \"진짜 너무 빡셌다\"…'대상' 로이킴에 유쾌한 축하 [★해시태그] - www.xportsnews.com",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE55U2M1UXNvSU94eERrN1ZHV0hETVhSTV9iY0pxS2pUNm9UMVJGYnlCZWJCVXVJUFBsY2JNUmNFSVNtbjNUUFFaekxjc1VGb3liNVdrZllR?oc=5\" target=\"_blank\">김민석, '놀뭐' 금상 수상에도 \"진짜 너무 빡셌다\"…'대상' 로이킴에 유쾌한 축하 [★해시태그]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.xportsnews.com</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55U2M1UXNvSU94eERrN1ZHV0hETVhSTV9iY0pxS2pUNm9UMVJGYnlCZWJCVXVJUFBsY2JNUmNFSVNtbjNUUFFaekxjc1VGb3liNVdrZllR?oc=5",
+        "pubDate": "Sat, 19 Dec 2026 20:40:02 GMT",
+        "source": "www.xportsnews.com",
+        "ageHours": 2.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "6ec6cd1d001f7f5554534fdc1e63daa594fd35d7a08f388bf91347fe4be1a672",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "최대 시험대 오른 김민석 리더십…'曺탄핵·崔재심' 산넘어 산 - 연합뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hVVV3N3NHS1R3eXB5bGYtYkdtTm1zNlA0bzFrUmFTRXhVR1NMbHZ1VTFmS2EwUGJvakhXb1otOXdHcWJCaWI3OEcwLW9QUWM5S0NZRGxjbzZLS1HSAWBBVV95cUxPNkRzQ2NhMEszX003dmVSS0RLSXVPZ0ZZdXo1TkpvdjZIYWdPaE9nY3A0QkY2TWlxak9QdDR2dDcyZGJOajBaUERrZ3NNQm0xRHNyeHFoSGNYVk45Y1htdHU?oc=5\" target=\"_blank\">최대 시험대 오른 김민석 리더십…'曺탄핵·崔재심' 산넘어 산</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hVVV3N3NHS1R3eXB5bGYtYkdtTm1zNlA0bzFrUmFTRXhVR1NMbHZ1VTFmS2EwUGJvakhXb1otOXdHcWJCaWI3OEcwLW9QUWM5S0NZRGxjbzZLS1HSAWBBVV95cUxPNkRzQ2NhMEszX003dmVSS0RLSXVPZ0ZZdXo1TkpvdjZIYWdPaE9nY3A0QkY2TWlxak9QdDR2dDcyZGJOajBaUERrZ3NNQm0xRHNyeHFoSGNYVk45Y1htdHU?oc=5",
+        "pubDate": "Sat, 19 Dec 2026 21:35:00 GMT",
+        "source": "연합뉴스",
+        "ageHours": 1.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "eaace82451da4fdb5152f7c879b6bcc7e85e91c6a389dc7582d4fed482245d78",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump says he wants group probing alleged China interference to work longer - Raleigh News & Observer",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOTmtQTk02TlBINnZVdEs2SDg0b25aZ3pqZE5NNU5KVmJNWUpoRkN1Z19PclhLS3pvRWtTRlR1SEhqOXlwUHg2aThxemJ6blE5TzRCWVFZUy03NzZYMFZtRWtfMVlqUkEwbElEU3lGQlEzZ01lYm14NmhsenVPM3QwVHZkSQ?oc=5\" target=\"_blank\">Trump says he wants group probing alleged China interference to work longer</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Raleigh News & Observer</font>",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTmtQTk02TlBINnZVdEs2SDg0b25aZ3pqZE5NNU5KVmJNWUpoRkN1Z19PclhLS3pvRWtTRlR1SEhqOXlwUHg2aThxemJ6blE5TzRCWVFZUy03NzZYMFZtRWtfMVlqUkEwbElEU3lGQlEzZ01lYm14NmhsenVPM3QwVHZkSQ?oc=5",
+        "pubDate": "Sat, 19 Dec 2026 21:11:00 GMT",
+        "source": "Raleigh News & Observer",
+        "ageHours": 1.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "d678153b7e7ec6ffa2497c15fe5cb1ab41a73ad6fcf9dedeab46f4e16763a669",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump Extends China Interference Task Force to 2027, Claims Sensitive Documents Found - Forth.News",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBSQ2RfZnZGNzk2VzQteEp6QnhMcmNaY1BGZ2RFa3l5b0lQY2pTZWUyeTF5Vl96OFc3cUNEOVQwMmVHNXVodFFEQl9NbzZ1emNaNmxkbmxPV1NaUTZQN21ONXRB?oc=5\" target=\"_blank\">Trump Extends China Interference Task Force to 2027, Claims Sensitive Documents Found</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Forth.News</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBSQ2RfZnZGNzk2VzQteEp6QnhMcmNaY1BGZ2RFa3l5b0lQY2pTZWUyeTF5Vl96OFc3cUNEOVQwMmVHNXVodFFEQl9NbzZ1emNaNmxkbmxPV1NaUTZQN21ONXRB?oc=5",
+        "pubDate": "Sat, 19 Dec 2026 21:13:56 GMT",
+        "source": "Forth.News",
+        "ageHours": 1.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "2b5e2038180211365742a2c4dee722d07aab5e882c7770dbdc1f0db4674eb6dc",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump Claims WH Task Force About to Declassify Docs Proving Gov’s MAGA Bias, Obama Fraud, and More - Mediaite",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxPem5uRUcyTUpnTXUzckN5WVdUOVdDZmFXbzVjSDRFdk14SzhScUk5ZWthZUJjT0hLblAtMUJOS0g1dXNMMWNIVHF4TXd4TmxudVp0RXdRTngxVjZ1ZVlrSDNVWnpoVUhjOWFrWXhuSEdvaEJIczZaNHhOQ201bDgwdTJmLWhrYnp1dm1vN3FRUno4bWhRR3VySHRpODNEUUx0bzBKWEtINXozUnZ1WGxlRXpGTGl3emJ4QTFVNkZxZGtSTkhtdDROcllST2Y?oc=5\" target=\"_blank\">Trump Claims WH Task Force About to Declassify Docs Proving Gov’s MAGA Bias, Obama Fraud, and More</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mediaite</font>",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPem5uRUcyTUpnTXUzckN5WVdUOVdDZmFXbzVjSDRFdk14SzhScUk5ZWthZUJjT0hLblAtMUJOS0g1dXNMMWNIVHF4TXd4TmxudVp0RXdRTngxVjZ1ZVlrSDNVWnpoVUhjOWFrWXhuSEdvaEJIczZaNHhOQ201bDgwdTJmLWhrYnp1dm1vN3FRUno4bWhRR3VySHRpODNEUUx0bzBKWEtINXozUnZ1WGxlRXpGTGl3emJ4QTFVNkZxZGtSTkhtdDROcllST2Y?oc=5",
+        "pubDate": "Sat, 19 Dec 2026 21:29:00 GMT",
+        "source": "Mediaite",
+        "ageHours": 1.6
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "32c048c2afcbb732398e9924c0659ece29bfa5c4d242ba5588ff14641cab3a98",
-    "title": "조국 “탄핵안 가결 후 오히려 맥 빠져…민주당 실기 때문” - 주간경향",
+    "postId": "4ed03beccfe332a443b13db37ab0d2a491305ebdce31568897180219c5889dfb",
+    "title": "한술 더 뜨는 조국…“법원행정처도 폐지” - 문화일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "50534554093",
-    "sentAt": "2026-12-19T20:15:20.879Z"
+    "runId": "50551298471",
+    "sentAt": "2026-12-19T23:03:32.225Z"
   }
 }
