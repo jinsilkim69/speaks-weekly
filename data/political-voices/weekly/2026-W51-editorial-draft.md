@@ -677,3 +677,42 @@
 
 ---
 
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 정치권 강타한 이준석의 ‘SNS 정치’…소통도 대응도 페북으로 - JTBC
+
+- **수집일**: 2026-12-20 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정치권 강타한 이준석의 ‘SNS 정치’…소통도 대응도 페북으로
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVEFVX3lxTE16N2dOVG12cnJVQWFBOEpfT1pDd3FKcGdHNWlmbG8tQ3F6d2hJVmNvc1VLSDcwcGRMWWNsWC1oWEFwbGRxdXlTYmZ6NEVaQjlnNjEzag?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국 "대법원장 탄핵 후가 골든타임..법원행정처 폐지해야" - MBC 뉴스
+
+- **수집일**: 2026-12-20 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국 "대법원장 탄핵 후가 골든타임..법원행정처 폐지해야"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiekFVX3lxTE5raWlGV1FiZHh4aENNTkNHS3VRUVM2aVZUeFNxb0pCR1dTaEtxWDFaWmp0QjRNamRZMkxPcERKbU9wampiWWhjNjZqTVBQd251MTVsOXdubzJnU3A0b1lMS1lfaGRCN3JhZXVTYXp1YU1DYXFjY0xjdWpn0gF6QVVfeXFMT1hUVjRpS3BtMEF0bzZDM1F5amFhcFRaSXdtTGV0SC1nMWZ4QmxFekxRN3pxVXlTOUpPLTRxWnQ1N2pVX3h6RjR0WFlFX09mR2owTVZ1SnN3ZVNSVnduVVRaV0tBWE93OHY4OThDWkFMZTlpcE01LVRycGc?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국 “탄핵안 가결 후 오히려 맥 빠져…민주당 실기 때문” - 주간경향
+
+- **수집일**: 2026-12-20 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국 “탄핵안 가결 후 오히려 맥 빠져…민주당 실기 때문”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1ZTFaRjVsMG1idGV1NHBRT1lZN3BodU02NlJtdDVtbUltMlpHZXJSNFlxWHk5RUk0eFM5TlYxY2ZWUVA0ZFp5ZFVXZ25yZjVwWlJDQjlVYk90OWR0MFE?oc=5)
+
+---
+

@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-19T17:00:09.150Z",
+  "lastCheckedAt": "2026-12-19T20:15:18.129Z",
   "seenPostIds": {
-    "21c1492d7b63fe47c38a662611fc7fcd8613bc966b93b73e6b7d6512f9884d94": {
-      "seenAt": "2026-12-08T04:11:15.705Z",
-      "title": "부메랑 돼 돌아온 ‘양치기 소년’ 저격글…이준석 \"한준호, 진실된 이력 몇 개나 되나\" - JTBC",
-      "targetName": "이준석"
-    },
-    "879ef428594953f208287a9e68a9ecbf5f850ab47dedbe46b686f25b2088ac38": {
-      "seenAt": "2026-12-08T04:21:28.570Z",
-      "title": "Trump says Kennedy Center with neoclassical columns just one concept under consideration - Tri-City Herald",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "eed4498282259cc8def0e21354218865da367d1055df7c46fa4ac8bc1a69ed21": {
-      "seenAt": "2026-12-08T04:31:19.320Z",
-      "title": "한동훈 \"한준호 이력 논란은 공정 문제…정직한 사람 자리 빼앗아\" - 스페셜타임스",
-      "targetName": "한동훈"
-    },
     "d16966d16171cf27902c121888a0604b873c9e35edcb7aab0891264235b8df61": {
       "seenAt": "2026-12-08T05:01:18.700Z",
       "title": "“정청래, 김어준·유시민 등 외부 감시자들 눈치 보는 것 아니냐” - 주간경향",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-19T17:00:12.546Z",
       "title": "정청래·김용민 ‘우회 파병’ 주장에…이 대통령 \"매우 부적절\" 공개 반박 - JTBC",
       "targetName": "정청래"
+    },
+    "eb25477e305da19837df2187dc0fd30b66e8f17683b41944186f4d3d28598498": {
+      "seenAt": "2026-12-19T20:15:19.813Z",
+      "title": "정치권 강타한 이준석의 ‘SNS 정치’…소통도 대응도 페북으로 - JTBC",
+      "targetName": "이준석"
+    },
+    "239df492e909db762539f7a480f91d78872010ab4f9a1107797b4679bbc2cc3a": {
+      "seenAt": "2026-12-19T20:15:20.548Z",
+      "title": "조국 \"대법원장 탄핵 후가 골든타임..법원행정처 폐지해야\" - MBC 뉴스",
+      "targetName": "조국"
+    },
+    "32c048c2afcbb732398e9924c0659ece29bfa5c4d242ba5588ff14641cab3a98": {
+      "seenAt": "2026-12-19T20:15:21.219Z",
+      "title": "조국 “탄핵안 가결 후 오히려 맥 빠져…민주당 실기 때문” - 주간경향",
+      "targetName": "조국"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "eb25477e305da19837df2187dc0fd30b66e8f17683b41944186f4d3d28598498",
-        "targetId": "lee_junseok",
-        "targetName": "이준석",
-        "targetTitle": "개혁신당 의원",
-        "title": "정치권 강타한 이준석의 ‘SNS 정치’…소통도 대응도 페북으로 - JTBC",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE16N2dOVG12cnJVQWFBOEpfT1pDd3FKcGdHNWlmbG8tQ3F6d2hJVmNvc1VLSDcwcGRMWWNsWC1oWEFwbGRxdXlTYmZ6NEVaQjlnNjEzag?oc=5\" target=\"_blank\">정치권 강타한 이준석의 ‘SNS 정치’…소통도 대응도 페북으로</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">JTBC</font>",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16N2dOVG12cnJVQWFBOEpfT1pDd3FKcGdHNWlmbG8tQ3F6d2hJVmNvc1VLSDcwcGRMWWNsWC1oWEFwbGRxdXlTYmZ6NEVaQjlnNjEzag?oc=5",
-        "pubDate": "Fri, 11 Dec 2026 05:52:53 GMT",
-        "source": "JTBC",
-        "ageHours": 24
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "239df492e909db762539f7a480f91d78872010ab4f9a1107797b4679bbc2cc3a",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "조국 \"대법원장 탄핵 후가 골든타임..법원행정처 폐지해야\" - MBC 뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5raWlGV1FiZHh4aENNTkNHS3VRUVM2aVZUeFNxb0pCR1dTaEtxWDFaWmp0QjRNamRZMkxPcERKbU9wampiWWhjNjZqTVBQd251MTVsOXdubzJnU3A0b1lMS1lfaGRCN3JhZXVTYXp1YU1DYXFjY0xjdWpn0gF6QVVfeXFMT1hUVjRpS3BtMEF0bzZDM1F5amFhcFRaSXdtTGV0SC1nMWZ4QmxFekxRN3pxVXlTOUpPLTRxWnQ1N2pVX3h6RjR0WFlFX09mR2owTVZ1SnN3ZVNSVnduVVRaV0tBWE93OHY4OThDWkFMZTlpcE01LVRycGc?oc=5\" target=\"_blank\">조국 \"대법원장 탄핵 후가 골든타임..법원행정처 폐지해야\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MBC 뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5raWlGV1FiZHh4aENNTkNHS3VRUVM2aVZUeFNxb0pCR1dTaEtxWDFaWmp0QjRNamRZMkxPcERKbU9wampiWWhjNjZqTVBQd251MTVsOXdubzJnU3A0b1lMS1lfaGRCN3JhZXVTYXp1YU1DYXFjY0xjdWpn0gF6QVVfeXFMT1hUVjRpS3BtMEF0bzZDM1F5amFhcFRaSXdtTGV0SC1nMWZ4QmxFekxRN3pxVXlTOUpPLTRxWnQ1N2pVX3h6RjR0WFlFX09mR2owTVZ1SnN3ZVNSVnduVVRaV0tBWE93OHY4OThDWkFMZTlpcE01LVRycGc?oc=5",
-        "pubDate": "Sat, 12 Dec 2026 04:27:31 GMT",
-        "source": "MBC 뉴스",
-        "ageHours": 1.4
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "32c048c2afcbb732398e9924c0659ece29bfa5c4d242ba5588ff14641cab3a98",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "조국 “탄핵안 가결 후 오히려 맥 빠져…민주당 실기 때문” - 주간경향",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1ZTFaRjVsMG1idGV1NHBRT1lZN3BodU02NlJtdDVtbUltMlpHZXJSNFlxWHk5RUk0eFM5TlYxY2ZWUVA0ZFp5ZFVXZ25yZjVwWlJDQjlVYk90OWR0MFE?oc=5\" target=\"_blank\">조국 “탄핵안 가결 후 오히려 맥 빠져…민주당 실기 때문”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">주간경향</font>",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1ZTFaRjVsMG1idGV1NHBRT1lZN3BodU02NlJtdDVtbUltMlpHZXJSNFlxWHk5RUk0eFM5TlYxY2ZWUVA0ZFp5ZFVXZ25yZjVwWlJDQjlVYk90OWR0MFE?oc=5",
-        "pubDate": "Sat, 12 Dec 2026 04:53:00 GMT",
-        "source": "주간경향",
-        "ageHours": 1
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "88cf23b623706cc30731284243d270f7edb68fec55d53cf6d004bdb8994b4691",
@@ -12617,13 +12569,173 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "4266072d51e04e28c414d72667ed9c07d9532cfa9716aab1e303e67a8673bfef",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "이재명 대통령 SNS ‘장특공’ 발언 여진…“세금폭탄” vs “검토 안 해” [지금뉴스] - KBS 뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFBJRzloUEhNWU81WTFZSjhlaU05T3pzbTJTSUctM29XSVp4Qk9PeVNOMHBLaDBVV1JtS0FsQmpsQVQyMkRFbWhpcTBTQXdtZng4VUtkNU1QbGk4WW5MMEFMbnVVRFZFaXhScG5rRE53?oc=5\" target=\"_blank\">이재명 대통령 SNS ‘장특공’ 발언 여진…“세금폭탄” vs “검토 안 해” [지금뉴스]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBS 뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJRzloUEhNWU81WTFZSjhlaU05T3pzbTJTSUctM29XSVp4Qk9PeVNOMHBLaDBVV1JtS0FsQmpsQVQyMkRFbWhpcTBTQXdtZng4VUtkNU1QbGk4WW5MMEFMbnVVRFZFaXhScG5rRE53?oc=5",
+        "pubDate": "Sat, 19 Dec 2026 15:35:14 GMT",
+        "source": "KBS 뉴스",
+        "ageHours": 4.7
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "63941fc6f798f2a9befff1048cb57d6b0df089daeb5176b7c48f106329330273",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "국회서 ‘탄핵 규탄’ 만민공동회…한동훈 “민주공화국 헌정 체계 무너져” - KBS 뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iUmJldk9TMjBZRmxxWmdldVdGUFduREx2azNvSU1mSHZlblpvZ096YVhLaUhXcU1sclZjd1ZkNlVmc0d1NjBuZkZ3ME90ajRsUWQ0TzBQY09hUWM?oc=5\" target=\"_blank\">국회서 ‘탄핵 규탄’ 만민공동회…한동훈 “민주공화국 헌정 체계 무너져”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBS 뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iUmJldk9TMjBZRmxxWmdldVdGUFduREx2azNvSU1mSHZlblpvZ096YVhLaUhXcU1sclZjd1ZkNlVmc0d1NjBuZkZ3ME90ajRsUWQ0TzBQY09hUWM?oc=5",
+        "pubDate": "Sat, 19 Dec 2026 09:48:00 GMT",
+        "source": "KBS 뉴스",
+        "ageHours": 10.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "66e3f625ac08c8661ab90b00b33071cf19307c1f01b8d753161381fc00b087ec",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈 “대법원장 탄핵은 대한민국을 탄핵한 것…민주공화국 지켜내야” - 강원일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sYWd6cHZVWkotVHk4cGJpSklmVWpVNm04Nml1SVp2b01NTGk0T0tXSDhVSkpNWVdyZGxEUUhWTmlvaTQ5TmEwTDdEMnpvRW0xbWRQRlZ3V3Bxd2M?oc=5\" target=\"_blank\">한동훈 “대법원장 탄핵은 대한민국을 탄핵한 것…민주공화국 지켜내야”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">강원일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sYWd6cHZVWkotVHk4cGJpSklmVWpVNm04Nml1SVp2b01NTGk0T0tXSDhVSkpNWVdyZGxEUUhWTmlvaTQ5TmEwTDdEMnpvRW0xbWRQRlZ3V3Bxd2M?oc=5",
+        "pubDate": "Sat, 19 Dec 2026 13:09:21 GMT",
+        "source": "강원일보",
+        "ageHours": 7.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "4a87561de6fbf52ba6e673a973c12bcf1719b5bf62299fd47258ffec0ec0e568",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "[속보] ‘수사 악연’ 전병헌도 한동훈과 시국선언…“괴물독재 타도” “민주공화국 지킬 덧셈” - www.dt.co.kr",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTFBRdGpwYmNWdW8yYzhkbjRFRHRNTFh1YVEzbjRfcVBnaWNmeDJQTUVJaE5UOWt6aEl5aDRZcWYwRm04U0Q3YU1od2VfV0p1Zw?oc=5\" target=\"_blank\">[속보] ‘수사 악연’ 전병헌도 한동훈과 시국선언…“괴물독재 타도” “민주공화국 지킬 덧셈”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.dt.co.kr</font>",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBRdGpwYmNWdW8yYzhkbjRFRHRNTFh1YVEzbjRfcVBnaWNmeDJQTUVJaE5UOWt6aEl5aDRZcWYwRm04U0Q3YU1od2VfV0p1Zw?oc=5",
+        "pubDate": "Sat, 19 Dec 2026 14:18:37 GMT",
+        "source": "www.dt.co.kr",
+        "ageHours": 5.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "4508cb8485f2376349d22c36affecb44a1eb82d4492ee7c74c6eaac818193d6e",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "‘호남행’ 김민석 “어려운 시기…DJ 같은 지혜·단단함으로 문제 헤쳐나가야” - KBS 뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kek1lQzJXbFlOaDBQemlmX0lrSTdocGlhRjVSbGlWUnYtbUpPajBraVlFeXN5dTNpQTdDdE5hWXIyMUY0dzFCbEN1RWtma2V0RkZoa1V2OGlobDQ?oc=5\" target=\"_blank\">‘호남행’ 김민석 “어려운 시기…DJ 같은 지혜·단단함으로 문제 헤쳐나가야”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBS 뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kek1lQzJXbFlOaDBQemlmX0lrSTdocGlhRjVSbGlWUnYtbUpPajBraVlFeXN5dTNpQTdDdE5hWXIyMUY0dzFCbEN1RWtma2V0RkZoa1V2OGlobDQ?oc=5",
+        "pubDate": "Sat, 19 Dec 2026 08:12:00 GMT",
+        "source": "KBS 뉴스",
+        "ageHours": 12.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "034c7e4fd679031a55f30e47cd240932fb0603491ba6f7b88817fa77468b34bf",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "정청래 \"김민석 ‘반분신’ 해명, 소도 웃을 일…화끈하게 공개 사과하라\" - JTBC",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBBSnNNRHZOYzk4Zkxaa29FTHRhdVI5eTQwaE9kaS1fVHRmdUJQdjY5RHBYNl9UaUhZdXVKeEJ2ck4yd0NIbTFJSUwzSmJ5alRqbm9xLVhNaF9zSW1ieFd6LUl2R2ZBck5hanc?oc=5\" target=\"_blank\">정청래 \"김민석 ‘반분신’ 해명, 소도 웃을 일…화끈하게 공개 사과하라\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">JTBC</font>",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBSnNNRHZOYzk4Zkxaa29FTHRhdVI5eTQwaE9kaS1fVHRmdUJQdjY5RHBYNl9UaUhZdXVKeEJ2ck4yd0NIbTFJSUwzSmJ5alRqbm9xLVhNaF9zSW1ieFd6LUl2R2ZBck5hanc?oc=5",
+        "pubDate": "Sat, 19 Dec 2026 05:22:59 GMT",
+        "source": "JTBC",
+        "ageHours": 14.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "1d0bf79d32bc4ab57c92761ef46e29a25a14f60616b7d6a0a5e15e262c886ce2",
+        "targetId": "lee_junseok",
+        "targetName": "이준석",
+        "targetTitle": "개혁신당 의원",
+        "title": "\"숨지 않고 달린 시간은 남는다\"…'테크볼 金' 이준석이 전한 도전의 메시지 - 뉴시스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE94cVpUdUdYUHo4YTliODdIbWVyaVl2NkkyTHpYZnAxc1FyN25NVV9VV0dua1Jyb2ducno2RGRUVGpKS2xKbDNCNndMbEljQTBmdEFNZDcxZUpudHZNZklPM9IBeEFVX3lxTFBwRUQzVzdpZ1JHOUxjcURLdXFTRTZmRHl2WncwUzZTZi1XVFR2QjRSZ3Q4MVY4eThHQkRYNi1yWkpza3BHNDhIRVFzMzhDZDB1bDFPSlVZZlc1NzIwcmhvRnpEc25aRWlpbTZUTFpETE1ndzBYQnF2ZA?oc=5\" target=\"_blank\">\"숨지 않고 달린 시간은 남는다\"…'테크볼 金' 이준석이 전한 도전의 메시지</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴시스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94cVpUdUdYUHo4YTliODdIbWVyaVl2NkkyTHpYZnAxc1FyN25NVV9VV0dua1Jyb2ducno2RGRUVGpKS2xKbDNCNndMbEljQTBmdEFNZDcxZUpudHZNZklPM9IBeEFVX3lxTFBwRUQzVzdpZ1JHOUxjcURLdXFTRTZmRHl2WncwUzZTZi1XVFR2QjRSZ3Q4MVY4eThHQkRYNi1yWkpza3BHNDhIRVFzMzhDZDB1bDFPSlVZZlc1NzIwcmhvRnpEc25aRWlpbTZUTFpETE1ndzBYQnF2ZA?oc=5",
+        "pubDate": "Sat, 19 Dec 2026 15:00:00 GMT",
+        "source": "뉴시스",
+        "ageHours": 5.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "f713d429ea4bf6372df09aad9f68e44138825d5477402b6a37ba2c25d152608b",
+        "targetId": "lee_junseok",
+        "targetName": "이준석",
+        "targetTitle": "개혁신당 의원",
+        "title": "\"숨지 않고 달린 시간은 남는다\"…'테크볼 金' 이준석이 전한 도전의 메시지 - 조선일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE84U0F1dWdvcHY5c1N2Z1hHS0VaRHd3bnRyalBNdFZrb01GczdjUDNWRl9TbUhRLTY0ajB4Y3pWMjVtRFVSdDQtOFZYWEx4N2xlMHRFX2E2Uk0wUTRfbDB2ejBqQ1VKM2p4bVA5aWoyY3hyNl9GWl9j?oc=5\" target=\"_blank\">\"숨지 않고 달린 시간은 남는다\"…'테크볼 金' 이준석이 전한 도전의 메시지</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">조선일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE84U0F1dWdvcHY5c1N2Z1hHS0VaRHd3bnRyalBNdFZrb01GczdjUDNWRl9TbUhRLTY0ajB4Y3pWMjVtRFVSdDQtOFZYWEx4N2xlMHRFX2E2Uk0wUTRfbDB2ejBqQ1VKM2p4bVA5aWoyY3hyNl9GWl9j?oc=5",
+        "pubDate": "Sat, 19 Dec 2026 15:41:00 GMT",
+        "source": "조선일보",
+        "ageHours": 4.6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "845d44dde5847bbb796998d30144e8ac1005a099ae9eca47fecb421279e04429",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국 \"국민에 배당 100만원 준다고 민주당 안 찍는다\" - 연합뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE96Y0lIUWVsa0NETUFuaFVBTFhwMlUzTU1DSFExejBuYTA3d0hBVjR4dXVXZE9nYnBOdmZKNTVBRFlzRE91cDlzaTZCdmcyWFFPMl8wVzhGTW5jYWPSAWBBVV95cUxOU1ZkQmtwXzdNbWNsXzVBZkNKU2VZdk8yR2tQTGExSmlzWVpCSE82QUt3R2puNFlQUEZkN0dKYXpfUDZObGFlYWtxV0RDWXVlUEkwSkRmRVVQaEMtYTRzSzk?oc=5\" target=\"_blank\">조국 \"국민에 배당 100만원 준다고 민주당 안 찍는다\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96Y0lIUWVsa0NETUFuaFVBTFhwMlUzTU1DSFExejBuYTA3d0hBVjR4dXVXZE9nYnBOdmZKNTVBRFlzRE91cDlzaTZCdmcyWFFPMl8wVzhGTW5jYWPSAWBBVV95cUxOU1ZkQmtwXzdNbWNsXzVBZkNKU2VZdk8yR2tQTGExSmlzWVpCSE82QUt3R2puNFlQUEZkN0dKYXpfUDZObGFlYWtxV0RDWXVlUEkwSkRmRVVQaEMtYTRzSzk?oc=5",
+        "pubDate": "Sat, 19 Dec 2026 08:50:18 GMT",
+        "source": "연합뉴스",
+        "ageHours": 11.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "f501c0463531fe46382dac6e0075453e5cfdf5abcc3e78c2d9efe916a0a70641",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump reposts claim that US military recorded 'steal' in 2026 midterm elections - WION",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQSW85dzVGbWFqSXpVTmdWczlDbVdiOVlXSlhldVJxTTVjVUVzLXFWa1hjNXU0WVJ3bUt0SzhRYnZNRS1uTERjc0l6dExaOHhqamotSWU0Y1FZbU9NUmdSd241YlJoT1RxTGFjY2RYakhGYU5veDFoQnl6UXFESUVMYTVyTUdtc3ZfSS1ZUTNFTmxYZjFCR3BOQ3Q5UFQ4Y1NIbTYwVE5hb9IBrAFBVV95cUxPcm1NQ0xQM2VjYjNYQk9qdmpva1ZBYW83bVpUTGhpVTlsRW9GYWxobXRFX3p6UEZ0bGl3LXdUR2tFQ2FmX0FIcXRrT3lMclZ2clFzcndBUFp6bjRTcTg4QzBWRldtOGR6WXpnTlNuNUl3X2RLN2czWFRZY21GWmJGVjVzYmt4RW5aTUNrRmlkdmpBWERhN0dSRUd1UDNwX0xQYkxYNkkyeWs0a3pG?oc=5\" target=\"_blank\">Trump reposts claim that US military recorded 'steal' in 2026 midterm elections</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WION</font>",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSW85dzVGbWFqSXpVTmdWczlDbVdiOVlXSlhldVJxTTVjVUVzLXFWa1hjNXU0WVJ3bUt0SzhRYnZNRS1uTERjc0l6dExaOHhqamotSWU0Y1FZbU9NUmdSd241YlJoT1RxTGFjY2RYakhGYU5veDFoQnl6UXFESUVMYTVyTUdtc3ZfSS1ZUTNFTmxYZjFCR3BOQ3Q5UFQ4Y1NIbTYwVE5hb9IBrAFBVV95cUxPcm1NQ0xQM2VjYjNYQk9qdmpva1ZBYW83bVpUTGhpVTlsRW9GYWxobXRFX3p6UEZ0bGl3LXdUR2tFQ2FmX0FIcXRrT3lMclZ2clFzcndBUFp6bjRTcTg4QzBWRldtOGR6WXpnTlNuNUl3X2RLN2czWFRZY21GWmJGVjVzYmt4RW5aTUNrRmlkdmpBWERhN0dSRUd1UDNwX0xQYkxYNkkyeWs0a3pG?oc=5",
+        "pubDate": "Sat, 19 Dec 2026 10:11:01 GMT",
+        "source": "WION",
+        "ageHours": 10.1
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "0ad79ae348cffc4eddc4a604347a3f1de7498c6f11fe8b168864c7749cd8e025",
-    "title": "정청래·김용민 ‘우회 파병’ 주장에…이 대통령 \"매우 부적절\" 공개 반박 - JTBC",
+    "postId": "32c048c2afcbb732398e9924c0659ece29bfa5c4d242ba5588ff14641cab3a98",
+    "title": "조국 “탄핵안 가결 후 오히려 맥 빠져…민주당 실기 때문” - 주간경향",
     "bot": "jongsuk_pol_bot",
-    "runId": "50514329711",
-    "sentAt": "2026-12-19T17:00:12.119Z"
+    "runId": "50534554093",
+    "sentAt": "2026-12-19T20:15:20.879Z"
   }
 }
