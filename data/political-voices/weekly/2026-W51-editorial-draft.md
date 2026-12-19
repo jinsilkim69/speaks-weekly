@@ -638,3 +638,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 “민주당, 뭔가 잘못돼 있기 때문에 바꿔야 한다는 것” - 중앙일보
+
+- **수집일**: 2026-12-20 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 “민주당, 뭔가 잘못돼 있기 때문에 바꿔야 한다는 것”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xd2pCd0kxa2pmR3RMbUdRbWsySVo4VlppMS1rRG96alRBcjJTYW9DWldrY0ZqbzF3Vk9kY3p3S1BXczM1VFBXU1RZU0hja2JqWExrLXBn?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 "당원주권주의 가야…이재명 정부 성공해야 5기 창출" - 데일리메이커
+
+- **수집일**: 2026-12-20 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 "당원주권주의 가야…이재명 정부 성공해야 5기 창출"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KRTdvb1lNRnJmU1JXRlowNWQzZm5VT3I4NDFnd2VNWG1pcTdocFNaMHV0VWd2czBTMWc1WGVpeUZ6YVpwN3c1MFh5ekJMWnQ1WjB4NzU3R1RqZWtRN1BaWGRsNFZLdw?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래·김용민 ‘우회 파병’ 주장에…이 대통령 "매우 부적절" 공개 반박 - JTBC
+
+- **수집일**: 2026-12-20 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래·김용민 ‘우회 파병’ 주장에…이 대통령 "매우 부적절" 공개 반박
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZQWF2a0w4QXhPaXlOdWg4Tm1VdEJhUWIwcFZ6aV93NXJ1Y0VZSTczU29JNGpkdGEwVVctZ3BPbnRQTGFiZXlCTUtVUzBTRjMtcElLdA?oc=5)
+
+---
+
