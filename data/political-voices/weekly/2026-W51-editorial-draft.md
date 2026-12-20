@@ -833,3 +833,29 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine - CNBC
+
+- **수집일**: 2026-12-20 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMifkFVX3lxTE1xcV8tQS1IcWtndUItRHlJemZ3SmQxNjRuN2VhZkRsQ0FteWpGcm9BWUxzTlRPVmVRSEVkNFV1WVpFSzl5QlFZLVRaaGNLRjU4M3k4b211UmdkVjdmQ0NzWm96Y2RlQ1poTzhTQUVyZUhVX1VzY25RdUppSHpvQdIBgwFBVV95cUxQUGdRSzI0R0VDdnJRU2VWZkxzZ3RZN1Vnbm1PNzRkcUd3cDZrUW1FZm1PV0dhX2E2bjF4RmJUMHowRlJiVnZLMkRCSHhQUUdBOUl1TVViN3luOWVCeUZUblBJTVFENy0wM1B6cl9fam5mQlhFOGVTRkVzbVd1UG54NFd0cw?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires - BBC
+
+- **수집일**: 2026-12-20 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fZWgwY2pwUWlkd0dkWldmajNjSGE0OGFNT2IxdHZvMDU1a21OZHlfRU5iWDZUclJYdjlsQVpjcVY3d3h0a1ZJeHliNGY0M1p6SjRDcHRITGhKaVk?oc=5)
+
+---
+
