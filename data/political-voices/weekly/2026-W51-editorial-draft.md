@@ -755,3 +755,42 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국 "曺직무정지된 지금이 적기"…與에 법원행정처 폐지 압박 - 연합뉴스
+
+- **수집일**: 2026-12-20 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국 "曺직무정지된 지금이 적기"…與에 법원행정처 폐지 압박
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rWl9MaVA2Z09Gb2VjM29RRWYzWTRDOEV4Z2pYdXRkZ1R1cS1PSGdsYWhBYTJnWFNTWnpWNlhvOE01VGRmOFJmeVZGbjhlZXhQamZvX3lKOTNPYjDSAWBBVV95cUxQUjNLeVFHWHR4a3Z0U3JYV0E3cTIwd2pLYnJ6eWtzOGhfQ1BUNjBXSFhPRWZGZ2pZUWI5ZVpMd0JiSFNNWmhkVGFIbS1jV3lmdm5WMVlUQUczTmRvaGxNQnY?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** "'제2, 제3의 조희대' 나올 수 있다"…조국, 법원행정처 폐지 촉구 - 월요신문
+
+- **수집일**: 2026-12-20 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] "'제2, 제3의 조희대' 나올 수 있다"…조국, 법원행정처 폐지 촉구
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTFBaa1NkYzNXaDZtekpGODc0bHRFUDVneEVfZUN0bFVLcW83aGVEZXFxdmhjdnNDTU1HSkM5T0lqeHM5eGhpQ3JFaHJ5RzdWYkw5cXlWNlFSLUhFYmNQa1V0czRaTHdOQnhremc?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국 "조희대 탄핵 가결에도 환호 안 들려…민주당 실기했기 때문" - 뉴시스
+
+- **수집일**: 2026-12-20 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국 "조희대 탄핵 가결에도 환호 안 들려…민주당 실기했기 때문"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LY3ZxVldQaDA3eEZLN3ZXc0JIdXM0LTNPTkI4QnlZODEtd1FSemRWcFh6WXBKb0ozb243Mi1uTGpGcUhsQTBET1NSWmt1N2NzVzJ6bHFVVGhqd1JFZDE5bdIBeEFVX3lxTE5PZ1NxQTRXV2NIX0diSXhQNXRYcjc5VTdXY25VNzY3YnhTOF80TUJzdzMzZXNTOWpQZXFoNEp3ckxONmtPemFzRHBrRWR4NW5QSm4wbS1CbVZwektjWE1MYmptOW10S28wMUJDZFRhZjBwZ0hHMkV3VA?oc=5)
+
+---
+
