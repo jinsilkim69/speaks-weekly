@@ -40,3 +40,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 대구과학고 시국선언 경위 조사에 한동훈 "고등학생 색출해 겁박하려 하나" - 매일신문
+
+- **수집일**: 2026-12-21 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 대구과학고 시국선언 경위 조사에 한동훈 "고등학생 색출해 겁박하려 하나"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9oLXBraUFMTHphZnQ3T2NQRjJBOVJNSmpqQ01iRERKZTBpVktJOW9YSTZsOXBLNjQtOU50c0ZOQjE4amhoWEc5Y05TcVNRT3paZmdCQ0VMNHNLc0stQkxsLU5R?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** [비하인드 뉴스] 한동훈 드디어 TV토론…상대는 ‘본회의장 짝꿍’ 김형연 - JTBC
+
+- **수집일**: 2026-12-21 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 드디어 TV토론…상대는 ‘본회의장 짝꿍’ 김형연
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mY2xCdHhBREpRdmJVbmExVmdTNFlBNzZaSHJZMkxrZ2VUczlqa2dIZFBaZEQ2TTVOVDhWNFhlTnJ3WFFtemR4U3U5Z2pOMjBsb3c?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 “조희대 탄핵 기준이면, 김상환 헌재소장도 탄핵 사유” - 매일경제
+
+- **수집일**: 2026-12-21 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 “조희대 탄핵 기준이면, 김상환 헌재소장도 탄핵 사유”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLOFhtTXdBeUtfQ0UzOGVpVk1IUUxlczU4ZDFfVjRpWkVPc3ExSW5yU05IY1gzRll5azJfVWlZT1VzZnhwWU5qRV9kOElQZ214N01KUFZn?oc=5)
+
+---
+
