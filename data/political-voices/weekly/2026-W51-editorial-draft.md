@@ -794,3 +794,42 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange - ABC News - Breaking News, Latest News and Videos
+
+- **수집일**: 2026-12-20 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUjNlN2MwUkZSVkJWM0VDamZHRXZNUzM1LXBWOXdnaDJXZmhPUmlOUThDLThsdEdiS1FkTFNPS21ma244VFAzVnF3S2t6Wm5vZFBCN3dEd0FHWjQ0YWRlMjlWV1YyWDhsTGJ6QlRLM3lJMjFMREtCWUVqak8xSnNLLWNKMTUtZDl0a1lvTWpnTHdmTHJjZ0E5cmkyUnIyT0lmRVHSAacBQVVfeXFMTjhoNFYzYmEtRlVPXy1JYTFZelBnOFlIVjBxMV93eEszZFJpYzZuZHZjUHNMcDAtaUEtUTlyX2l6VUhjVVR6OHgtTFR5UW95UDdxWkRrNXZpc3FmR0dOb09DMG51WWV3Skh3UjQ0QnplNnV6bEwwem1jT3BCOXZ6UGd6TW5SXzhEbU44UWdmdnVUcGdIdGFQY0l3NHVGbFVKX1hIOHN1c2s?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump pushes holiday truce in Ukraine, but Christmas dates a sticking point - Axios
+
+- **수집일**: 2026-12-20 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump pushes holiday truce in Ukraine, but Christmas dates a sticking point
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMie0FVX3lxTFBsTWhqd0s0RzFIZ2hJbTFkRGRtQ1Y5aEh4Sk1tQ0JnNGNSNFg0REcwUjJsZjZ0OGZxZjhUSVRWRm1qQndYLXBHWUh4czcxX2ozc1ZvV3hlMTdNdXpGY2RyMEVxNlNIb3Rza3UxNjNPYkFMYnhVR1ZqeUcwOA?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump opposes shutting down government over daylight saving bill - The Hill
+
+- **수집일**: 2026-12-20 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump opposes shutting down government over daylight saving bill
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMilgFBVV95cUxPT2lhTE9KWHNTNy1fcGVRalI1QnZiNEhaaUV1alUySFdPOVBSNUYydXFEeF9nWC1DcFExMVNOZ0xYaTVhM29ndE95QkJ0c3R4VjNod0djOXlEM0ZJeHdzLVVCZHVJRUMtaFJIbTMxcjBDSVBxTnF0QWFiOUhhazRxTWQxcGZiYnFkV2IxTFVUbVVmUlRneUHSAZsBQVVfeXFMTmhmTTVkdFpmUWViY3ZwRmtvSU4yLTNMTzA3MXRCWXhoNjRJdnU0bUllWHNkZzBsS0RJcllQY0ZnYzJ5c0gzSU00ZWlMSFBCY0phOUkxVTFUcGxfeGxQNHR0X0l6NXNTWmVWYlZoT3RWYkNNaFRhRHF2OEVmNlViU3FUZ2hZR1pxRE5lSDZ5RG50Yk9GSFJydEZhZGs?oc=5)
+
+---
+
