@@ -144,3 +144,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래, 헌법 1조만 외우면 민주당이 가야 할 길이 보이나 - 주간경향
+
+- **수집일**: 2026-12-22 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래, 헌법 1조만 외우면 민주당이 가야 할 길이 보이나
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGbmdUbnl2TGpUVDd4SmlGLTlzM2RkSzliZkl6MzNBV29GMjZzVnlVTUR3cjdlVkxNcndHeE5oR19iZzU4MC1fMVR3MXhDWnB5a3dxZXY5em1NZFpPVnc?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 反김민석 깃발 든 정청래…李대통령 중재에도 與 내홍 계속 - 뉴시스
+
+- **수집일**: 2026-12-22 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 反김민석 깃발 든 정청래…李대통령 중재에도 與 내홍 계속
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rM3lvcVJNTVI1QVpEai1CYlpDV1RJbUJjcV9nRThOcjk0OFZFN0xlanRPd1JDNjA4WWgyc0V5LTQyaER4TEh2eE5jTklMWW5vaXdpUWJFYmo5TXZURnVMMNIBeEFVX3lxTFBtR3JKajNLSlZPYS1SUzFiM1NZVTQ1ZkcyTXlJTERCUkZ1U21sSkg3WXRET3ZodkVTYWRBR2tYd1FfalYzMHl0NlpMOFZfaUZFTmdpaEl6MHlYNzNNbmZpNE56R28zRUFfWGtXd2w0ZlVMNm5Rb0YtWQ?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 측근 4명 모두 호남일보TV 국장과 구면 - 시민언론 뉴탐사
+
+- **수집일**: 2026-12-22 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 측근 4명 모두 호남일보TV 국장과 구면
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiR0FVX3lxTE0yVHhTd2w4TU9jS1c4aS1JSlE3aXJJdWVTOUVKUG5FZEEtdmJaSXczMUw2RjNtbkVGMEsxalZ5cVJXNWdIc0J3?oc=5)
+
+---
+
