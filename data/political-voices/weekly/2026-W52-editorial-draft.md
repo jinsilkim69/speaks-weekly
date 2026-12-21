@@ -79,3 +79,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 “曺 탄핵 기준이면 김상환 헌재소장도 탄핵해야” - 시사저널
+
+- **수집일**: 2026-12-21 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 “曺 탄핵 기준이면 김상환 헌재소장도 탄핵해야”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE5NV0RVZVZuY3duWTVvZ1JNTHpnUWtxNWxSYkZ6OEo0RE45R1FTWWtPbVFxVDBnTkJ0RXJrR3FNcGZlWm9TdjJMM0psbUFtVmlLR2N3T005ZXYyU2RrMlRsVHA3Q1R4WW0wVzRRS0hzRdIBc0FVX3lxTE01SHhRaTR2TFZzWFk2WGE4TDBsYkxBdEpTSjE4VmM1eFN3bWczMThNUU5oNFFFTU9mZEt3T2NRSmlVWEt3MnZEeUxTczdTcHFYbkx4Zk0tOXI0NTdhaGZHbmwwaXJoVDBPT0FqT3NYUUZwV2s?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** [기고] 조선일보의 장동혁 한동훈 보도에 대한 유감 - 프리진뉴스
+
+- **수집일**: 2026-12-21 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조선일보의 장동혁 한동훈 보도에 대한 유감
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE1qa1dHQ0p1V3k3LUdhZUs5Y3daVkZmak01UDh5WnRMbUNzNW9sQnZZX0hCLVRSREtxY2w4SkpkaWN6UnhGOWhTWTBPN2g4TVdCMnBya0xQUGdDVlp0SVR6ZGhJNmF2Q1NQMHhPSmNNaw?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** “수상하게 잘생긴 시민 인터뷰” 멜로망스 김민석 뉴스 깜짝 출연 - 중앙일보
+
+- **수집일**: 2026-12-21 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] “수상하게 잘생긴 시민 인터뷰” 멜로망스 김민석 뉴스 깜짝 출연
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yQkRDbzRHeklTaTV1UE1uTXFMenNUSGs5QS1WdkE4eHFrWWI1OWIzRjhEa2xCUU45ZkI5aFVFM3RLY1BtYTd1bmNMR2dQUzJyS1JHOUNB?oc=5)
+
+---
+
