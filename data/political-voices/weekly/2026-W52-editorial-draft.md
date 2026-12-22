@@ -183,3 +183,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 李 ‘화합’ 당부에도…정청래 “지금 민주당 뭔가 잘못됐다” - 동아일보
+
+- **수집일**: 2026-12-22 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 李 ‘화합’ 당부에도…정청래 “지금 민주당 뭔가 잘못됐다”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTE1mZGdaTEQwLXpqRFpWWE1VRm5OVVZRS3dfUW5aWjBqbi10bnREWHdSa3JNemxXbEVsLTV3S1ZFMldtUHNvemJ5LTdENDExc1R0VXhOZmdPMnBaellqbWMxYWVVYWZ2Mk1zRU85NFhuZ0pabVlSSV800gFmQVVfeXFMUEpZcHc4WG8wNnJaVVhqbVVmOE9tajJwM0xUeGFmUkUxWnVEZFlhaGNaTUJvNkM3V2twREdiSUdMODB2SmRtdmJXbzI4RWhnaXJ0RzA3S3hpUzFJblRWU1oxcXFNN0t3?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** ‘우회파병론’ 직격한 이 대통령…정청래 겨냥했나? - 채널A
+
+- **수집일**: 2026-12-22 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] ‘우회파병론’ 직격한 이 대통령…정청래 겨냥했나?
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jbVFzemo3ZHZ1U01DOUZPUVZJTWsyNHpGZGswdU1UU0JNQ2xaSTRmZW1IQ2hyYlNXb1RpZVVGUUlXT1VlYlBVWk1FYTRuYXFVamJ5YnBXX2NaaWdEb1HSAWNBVV95cUxPQ2ZFX2lGZFNSWHRaTjlMMkNQS2RSYUtLOHVFOUhjdktrTVpPNkY3SWMzVXphR2ZTVmlWVFcxQUJtdHZmOTJ0NzhxaElTZHdYMXFpSGlNM19jb1BseEhQc3FTTVk?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 박지원 "서영교, 저돌적 부지런 아는 것 많아...정청래 尹 탄핵 보냈듯, 조희대는 서영교가"[여의도초대석] - KBC광주방송
+
+- **수집일**: 2026-12-22 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 박지원 "서영교, 저돌적 부지런 아는 것 많아...정청래 尹 탄핵 보냈듯, 조희대는 서영교가"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tOThUT2l3RW1iY1BqNm9oSkt2MXBJc29GZFZLT1ZaaVcyQ0diMHJsamRTMUFCaTFUV2FoNTF2Zlg2eTdROXUxVEppcVE5RlFoVzY0WjVEb0lfbnhRamNkcA?oc=5)
+
+---
+
