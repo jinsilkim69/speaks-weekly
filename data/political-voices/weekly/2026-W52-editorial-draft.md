@@ -300,3 +300,42 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump rages over Jacky Liang’s murder — and warns NY’s lenient rules, accused teen is a ‘ticking time bomb’ - New York Post
+
+- **수집일**: 2026-12-23 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump rages over Jacky Liang’s murder — and warns NY’s lenient rules, accused teen is a ‘ticking time bomb’
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMixAFBVV95cUxNM3I5M3VMclJYR2hoNUFYY0pxemtDRXMxWGFpTXFIOFdHZmdDMWRVUjk4WkdCUlJDdFdfeG1QTVFKMG0wV0ZQVmNkVmhTVHc1VkZTd3BZTXFwTVZqOXVKZ09DbnhPWlduenNOWHA5NGRUbFYzNzAtVkgybTNKRUdILXFVRU15bU8zZVNxa3p2MWFGcHdtdGt5TV9Vd2llR2hVSTV0dmxHUndyTWNGR3NCeWRmNzg2SWdfemZXWkU0Q0tPN3lZ?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump says family of slain Chinese chef arrives in US for funeral - Anadolu Ajansı
+
+- **수집일**: 2026-12-23 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump says family of slain Chinese chef arrives in US for funeral
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcE9PNDAxZ0o0WHA5UlRkOE1qZW5sUWhNRTFPU0d1MlNoenVwWjV6R0kxOUt2OXBoS3V6eHRxRWpjaXlOd290QUZXTVV3UWRTVi1vdUZnWFMwM2kwTDgzQ3ZIMTNvOVp1WU43eHMzejJGTFBVREppeHRlSy1JNmwxZGVfTFZLMWtBOHdCTWVMajhQTFdSWFRVRk11MUVmSVRRcExBVzNzempTSHc?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump: Putin agrees to holiday cease-fire, prisoner swap with Ukraine - upi
+
+- **수집일**: 2026-12-23 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump: Putin agrees to holiday cease-fire, prisoner swap with Ukraine
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMikAFBVV95cUxNRGdKWE9wOThjeVBJNFdTOVNlRkVuRHgwNlRhWHF1Y3R6X2J6dDNRMGtvVEFtNFZZMjVtRG9KZzZKMnhFamlMU2tCaFJNNFg3OE5NMnNId3UxaVprMWdEN2pvc0RjZjdFTnM4OXN6TlBiamc3NU8yVFBkdzRaX0I4NzYxTGNId2hpSVNmalJHczTSAZYBQVVfeXFMUEo2TU5oN3ktaFctU3hkQUg1SXg2aDJnSGlNX3U3X29fM2ptOVhLZzhLR3lLamxQY1VlSzJibEx2Rl9KN1VOTUNJMm5GRWIzMjNRc0UyalBaV2FkVkxLbnpwN1N5X1JOOXVFM05FY01CWTJvQmx0OVB5ZjBfcllqbXcyaGtBdzR1RHZtdFlTZUIxNVFBWVlR?oc=5)
+
+---
+

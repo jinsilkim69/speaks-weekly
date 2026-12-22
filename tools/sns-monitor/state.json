@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-22T19:16:59.153Z",
+  "lastCheckedAt": "2026-12-22T23:52:15.510Z",
   "seenPostIds": {
-    "cc9aeddf5c32051481a162267589170f51dd198ef17e8311e379cee29f6b5d73": {
-      "seenAt": "2026-12-08T08:31:16.497Z",
-      "title": "[인터뷰] 신장식 \"김민석, '합당' 마음 없는데 하는 척만…정청래, 공 차 놓고 뛰는 방식 아니었으면\" - SBS 뉴스",
-      "targetName": "신장식"
-    },
-    "842edd87e1b12aaac0667e21907d26f8a8deaa45bc327e20e31b58c2e866b9bb": {
-      "seenAt": "2026-12-08T08:31:17.268Z",
-      "title": "PHOTOS: Column install begins in Trump's latest White House ballroom update - WBFF",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "3470640e2bf7f0cdee9065b43b03509736f9cd6d961739c03dfc5cfbd541d8ea": {
-      "seenAt": "2026-12-08T08:41:16.289Z",
-      "title": "조국, 범여권 차기 대선주자 조사 1위…\"반이재명 기류\" 민주당 분당 가능성도 [박영환의 시사1번지] - KBC광주방송",
-      "targetName": "조국"
-    },
     "8ff53457aa3da9dc73799fe97ac9ed655985fe770b2a4e6d933368838e6415ea": {
       "seenAt": "2026-12-08T08:41:16.943Z",
       "title": "Trump threatens Ukraine aid cuts, Europe troop withdrawal if US government shuts down - DW.com",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-22T19:17:01.976Z",
       "title": "Family of Jacky Liang in NYC, after Trump works with Mamdani and Xi - USA Today",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "7756352ffbf5ff9995e02b1537682deee6a0146872e18bf5f78cf4050d0a28f0": {
+      "seenAt": "2026-12-22T23:52:16.933Z",
+      "title": "Trump rages over Jacky Liang’s murder — and warns NY’s lenient rules, accused teen is a ‘ticking time bomb’ - New York Post",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "d463401c39ed6845ab4b527629d1e9a9a33e3cf0a87794d42bb3921ab7122e45": {
+      "seenAt": "2026-12-22T23:52:17.653Z",
+      "title": "Trump says family of slain Chinese chef arrives in US for funeral - Anadolu Ajansı",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "9689bb82522455aacae7cf406794253ead7bbb1f09066c83844dd33d0b2c4ddf": {
+      "seenAt": "2026-12-22T23:52:18.376Z",
+      "title": "Trump: Putin agrees to holiday cease-fire, prisoner swap with Ukraine - upi",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "7756352ffbf5ff9995e02b1537682deee6a0146872e18bf5f78cf4050d0a28f0",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Trump rages over Jacky Liang’s murder — and warns NY’s lenient rules, accused teen is a ‘ticking time bomb’ - New York Post",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNM3I5M3VMclJYR2hoNUFYY0pxemtDRXMxWGFpTXFIOFdHZmdDMWRVUjk4WkdCUlJDdFdfeG1QTVFKMG0wV0ZQVmNkVmhTVHc1VkZTd3BZTXFwTVZqOXVKZ09DbnhPWlduenNOWHA5NGRUbFYzNzAtVkgybTNKRUdILXFVRU15bU8zZVNxa3p2MWFGcHdtdGt5TV9Vd2llR2hVSTV0dmxHUndyTWNGR3NCeWRmNzg2SWdfemZXWkU0Q0tPN3lZ?oc=5\" target=\"_blank\">Trump rages over Jacky Liang’s murder — and warns NY’s lenient rules, accused teen is a ‘ticking time bomb’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">New York Post</font>",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNM3I5M3VMclJYR2hoNUFYY0pxemtDRXMxWGFpTXFIOFdHZmdDMWRVUjk4WkdCUlJDdFdfeG1QTVFKMG0wV0ZQVmNkVmhTVHc1VkZTd3BZTXFwTVZqOXVKZ09DbnhPWlduenNOWHA5NGRUbFYzNzAtVkgybTNKRUdILXFVRU15bU8zZVNxa3p2MWFGcHdtdGt5TV9Vd2llR2hVSTV0dmxHUndyTWNGR3NCeWRmNzg2SWdfemZXWkU0Q0tPN3lZ?oc=5",
-        "pubDate": "Sat, 12 Dec 2026 20:51:10 GMT",
-        "source": "New York Post",
-        "ageHours": 1.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "d463401c39ed6845ab4b527629d1e9a9a33e3cf0a87794d42bb3921ab7122e45",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Trump says family of slain Chinese chef arrives in US for funeral - Anadolu Ajansı",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcE9PNDAxZ0o0WHA5UlRkOE1qZW5sUWhNRTFPU0d1MlNoenVwWjV6R0kxOUt2OXBoS3V6eHRxRWpjaXlOd290QUZXTVV3UWRTVi1vdUZnWFMwM2kwTDgzQ3ZIMTNvOVp1WU43eHMzejJGTFBVREppeHRlSy1JNmwxZGVfTFZLMWtBOHdCTWVMajhQTFdSWFRVRk11MUVmSVRRcExBVzNzempTSHc?oc=5\" target=\"_blank\">Trump says family of slain Chinese chef arrives in US for funeral</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anadolu Ajansı</font>",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcE9PNDAxZ0o0WHA5UlRkOE1qZW5sUWhNRTFPU0d1MlNoenVwWjV6R0kxOUt2OXBoS3V6eHRxRWpjaXlOd290QUZXTVV3UWRTVi1vdUZnWFMwM2kwTDgzQ3ZIMTNvOVp1WU43eHMzejJGTFBVREppeHRlSy1JNmwxZGVfTFZLMWtBOHdCTWVMajhQTFdSWFRVRk11MUVmSVRRcExBVzNzempTSHc?oc=5",
-        "pubDate": "Sat, 12 Dec 2026 21:01:32 GMT",
-        "source": "Anadolu Ajansı",
-        "ageHours": 1.1
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "9689bb82522455aacae7cf406794253ead7bbb1f09066c83844dd33d0b2c4ddf",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Trump: Putin agrees to holiday cease-fire, prisoner swap with Ukraine - upi",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNRGdKWE9wOThjeVBJNFdTOVNlRkVuRHgwNlRhWHF1Y3R6X2J6dDNRMGtvVEFtNFZZMjVtRG9KZzZKMnhFamlMU2tCaFJNNFg3OE5NMnNId3UxaVprMWdEN2pvc0RjZjdFTnM4OXN6TlBiamc3NU8yVFBkdzRaX0I4NzYxTGNId2hpSVNmalJHczTSAZYBQVVfeXFMUEo2TU5oN3ktaFctU3hkQUg1SXg2aDJnSGlNX3U3X29fM2ptOVhLZzhLR3lLamxQY1VlSzJibEx2Rl9KN1VOTUNJMm5GRWIzMjNRc0UyalBaV2FkVkxLbnpwN1N5X1JOOXVFM05FY01CWTJvQmx0OVB5ZjBfcllqbXcyaGtBdzR1RHZtdFlTZUIxNVFBWVlR?oc=5\" target=\"_blank\">Trump: Putin agrees to holiday cease-fire, prisoner swap with Ukraine</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">upi</font>",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRGdKWE9wOThjeVBJNFdTOVNlRkVuRHgwNlRhWHF1Y3R6X2J6dDNRMGtvVEFtNFZZMjVtRG9KZzZKMnhFamlMU2tCaFJNNFg3OE5NMnNId3UxaVprMWdEN2pvc0RjZjdFTnM4OXN6TlBiamc3NU8yVFBkdzRaX0I4NzYxTGNId2hpSVNmalJHczTSAZYBQVVfeXFMUEo2TU5oN3ktaFctU3hkQUg1SXg2aDJnSGlNX3U3X29fM2ptOVhLZzhLR3lLamxQY1VlSzJibEx2Rl9KN1VOTUNJMm5GRWIzMjNRc0UyalBaV2FkVkxLbnpwN1N5X1JOOXVFM05FY01CWTJvQmx0OVB5ZjBfcllqbXcyaGtBdzR1RHZtdFlTZUIxNVFBWVlR?oc=5",
-        "pubDate": "Sat, 12 Dec 2026 17:07:29 GMT",
-        "source": "upi",
-        "ageHours": 5
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "72d848da2c0e38dc70e5f899045db044b6f1c465677a1112c5e8e7fbe89913a7",
@@ -17293,13 +17245,269 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "76fec88681887074a73dc23494031f252e1a4d13f89627106f47b535a32a5fa9",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈 대통령 파면사유 겨눈다 - www.newszoom.kr",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiRkFVX3lxTFB3a0JHSGRiZWFqemhvcTNTVzhQSmFfWC1QS1pVc1dTd3M1eDR1anNkSzJmVDdaeF9NblktSU1CWUZqUDdDSUE?oc=5\" target=\"_blank\">한동훈 대통령 파면사유 겨눈다</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.newszoom.kr</font>",
+        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB3a0JHSGRiZWFqemhvcTNTVzhQSmFfWC1QS1pVc1dTd3M1eDR1anNkSzJmVDdaeF9NblktSU1CWUZqUDdDSUE?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 19:54:00 GMT",
+        "source": "www.newszoom.kr",
+        "ageHours": 4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "44f9eb33efa1be026834e84e14374d32ac1193abaee85dc060ebd956bf4d11aa",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "오세훈 \"장동혁 잘 싸우고 있다\"면서도…한동훈 징계에 쓴소리 - KBC광주방송",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XUTd5bU9ZN1dEcHZvMXhEWFl0amN5bnhubGR6WmRVLWpHSVNuYUo4VzNMZTlqV3pFbUpIWTdOaEpBeGpXcWF3aXBxbk9naWFpcU5GN0k2R01vMEEyX0p3Qw?oc=5\" target=\"_blank\">오세훈 \"장동혁 잘 싸우고 있다\"면서도…한동훈 징계에 쓴소리</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBC광주방송</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XUTd5bU9ZN1dEcHZvMXhEWFl0amN5bnhubGR6WmRVLWpHSVNuYUo4VzNMZTlqV3pFbUpIWTdOaEpBeGpXcWF3aXBxbk9naWFpcU5GN0k2R01vMEEyX0p3Qw?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 14:00:01 GMT",
+        "source": "KBC광주방송",
+        "ageHours": 9.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "45613b497d854f102f20eac62acf474f1c391409b6dc135c9f29727334468262",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "김민석, 대학생 총궐기 목전서 “소통”…탄핵 철회엔 선 그어 - 경향신문",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fNEJtT19XelpVMnl5LVBtNHZSa0xNTFpGdS1nYlNXeENVQVVzODh2eERXcjNnWENQOXNuNWRrVDQ2VUdFcVFGMDFQUEEzS3kxeElyUHkwT1E4QdIBX0FVX3lxTE5lQ2NaNEFyQmQ0VnJEMEoyaDhsS3RwdWNuY3RjaWVPR3R6VUN1NmZ4X3hMSXRydUVkSXZVc0ljZnh4akJVX2NYS25maHQtakZnb1N1RGJGaWRCOTBYYzN3?oc=5\" target=\"_blank\">김민석, 대학생 총궐기 목전서 “소통”…탄핵 철회엔 선 그어</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">경향신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fNEJtT19XelpVMnl5LVBtNHZSa0xNTFpGdS1nYlNXeENVQVVzODh2eERXcjNnWENQOXNuNWRrVDQ2VUdFcVFGMDFQUEEzS3kxeElyUHkwT1E4QdIBX0FVX3lxTE5lQ2NaNEFyQmQ0VnJEMEoyaDhsS3RwdWNuY3RjaWVPR3R6VUN1NmZ4X3hMSXRydUVkSXZVc0ljZnh4akJVX2NYS25maHQtakZnb1N1RGJGaWRCOTBYYzN3?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 11:53:00 GMT",
+        "source": "경향신문",
+        "ageHours": 12
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "6526bfed607249fcac4e6564ac8fd0567937e4d392a33cc117c2f7a2e98ed14a",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "[뉴스분석] 최민희 '김민석의 민주당'에 전쟁 선언…친명-친청 민주당 쪼개질까 - 뉴스핌",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2OHhEUEVPMjlqMUpPbHNtbU1IUVJhc1ZmMDJEYjZnbUdudnVMWkhOZnNyX3Z5cWR6cUpILTNMNHBDM01zZlBvbnVLb0JEbzV0Tnl0MnVDdTNYeWJx?oc=5\" target=\"_blank\">[뉴스분석] 최민희 '김민석의 민주당'에 전쟁 선언…친명-친청 민주당 쪼개질까</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스핌</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2OHhEUEVPMjlqMUpPbHNtbU1IUVJhc1ZmMDJEYjZnbUdudnVMWkhOZnNyX3Z5cWR6cUpILTNMNHBDM01zZlBvbnVLb0JEbzV0Tnl0MnVDdTNYeWJx?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 21:00:00 GMT",
+        "source": "뉴스핌",
+        "ageHours": 2.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "bc296da898220355938230bbb817749f1c4fdcf6be6d872ba440deb702f8f714",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "국민의힘 규탄대회 참석한 정청래 의원 - 연합뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFVldONTJabnU1Q1FRT3JDc1RDdkJNWExRYjVUSGR6U2xITkVRV3cySmdiLVk5Tm0zQWdYelhLcUhIT2pMSThfUVhKaWR0bWV1cl9RQ0RBNEYtZknSAWBBVV95cUxPSk5md19LTnQxblItTzlNYWdCaUptbktCUHZUNWVHeVBpVlpXVTBUVFJ6bmpOM3JBTlhYc1dzTWpPektna3pGMVZKVWF5ZjRyQk1jTkRLY1BfVDVPb3NocUw?oc=5\" target=\"_blank\">국민의힘 규탄대회 참석한 정청래 의원</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFVldONTJabnU1Q1FRT3JDc1RDdkJNWExRYjVUSGR6U2xITkVRV3cySmdiLVk5Tm0zQWdYelhLcUhIT2pMSThfUVhKaWR0bWV1cl9RQ0RBNEYtZknSAWBBVV95cUxPSk5md19LTnQxblItTzlNYWdCaUptbktCUHZUNWVHeVBpVlpXVTBUVFJ6bmpOM3JBTlhYc1dzTWpPektna3pGMVZKVWF5ZjRyQk1jTkRLY1BfVDVPb3NocUw?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 05:33:57 GMT",
+        "source": "연합뉴스",
+        "ageHours": 18.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "93714b60eacfc352c602420346a6eddaede42f70fe37e9afd157e098a6d61c37",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "최민희와 예불하고 온 정청래 “함께 마음 다잡아”…崔 “액땜하는 날” - 동아일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE1icUUtaGFOLUdDM193OGtrZllQOWFlZTgyYnRRVXptZUVFRHZrQ01DUHVES1FqM2d2MGxMMkx1aG9qVFg0VjYtMWItUHJ3NFRBb1BTNlI1elJNTEVmNVFCMXJaLWk3LXFnMFVHYldsT1hrZFZTT0tN0gFmQVVfeXFMUHNJYzlaZ01fZERuMDh5S2l6RW5YRnA0aG9QaDFUR3RHaG1xeEZjXy1vY1VQTzhZaWNPRHNhTEVDQzhQRmMyY0tOcGViZ3VJZ3lPN1o3ZDlxQjRlMTNJRjVHRTlSQjFn?oc=5\" target=\"_blank\">최민희와 예불하고 온 정청래 “함께 마음 다잡아”…崔 “액땜하는 날”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">동아일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1icUUtaGFOLUdDM193OGtrZllQOWFlZTgyYnRRVXptZUVFRHZrQ01DUHVES1FqM2d2MGxMMkx1aG9qVFg0VjYtMWItUHJ3NFRBb1BTNlI1elJNTEVmNVFCMXJaLWk3LXFnMFVHYldsT1hrZFZTT0tN0gFmQVVfeXFMUHNJYzlaZ01fZERuMDh5S2l6RW5YRnA0aG9QaDFUR3RHaG1xeEZjXy1vY1VQTzhZaWNPRHNhTEVDQzhQRmMyY0tOcGViZ3VJZ3lPN1o3ZDlxQjRlMTNJRjVHRTlSQjFn?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 08:58:00 GMT",
+        "source": "동아일보",
+        "ageHours": 14.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "946859f4ea6a2a61eb80b97e40f3594db75caed5df59808497cc2d21cc7f0ca5",
+        "targetId": "lee_junseok",
+        "targetName": "이준석",
+        "targetTitle": "개혁신당 의원",
+        "title": "이준석이 주목한 ‘연세대 이준석’…“너무 잘해, 걱정할 건 李뿐” - 중앙일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WT1hCTEQ0TDgwTXc5S053Q0k3eEdfbVdrZjh0RktFbW1SOV9NVDd1Qk5WdnNXODFrWjVpU1prbzhvc20zc3pHWmJBdHBja2JDLWtaU3ZB?oc=5\" target=\"_blank\">이준석이 주목한 ‘연세대 이준석’…“너무 잘해, 걱정할 건 李뿐”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중앙일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WT1hCTEQ0TDgwTXc5S053Q0k3eEdfbVdrZjh0RktFbW1SOV9NVDd1Qk5WdnNXODFrWjVpU1prbzhvc20zc3pHWmJBdHBja2JDLWtaU3ZB?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 22:57:37 GMT",
+        "source": "중앙일보",
+        "ageHours": 0.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "eb438185cde94213ebd8ab6b191e0960b1be13b151017c08fa9d98faa6748db9",
+        "targetId": "lee_junseok",
+        "targetName": "이준석",
+        "targetTitle": "개혁신당 의원",
+        "title": "`하버드` 이준석도 반한 `연세대` 이준석…조희대 탄핵에 무슨 말 했길래? - 매일신문",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5CUEpPUjV3RV9sSVJXMWFTU0VCTEYwRENXOE9VSnhZaENKeWdORVdrWEd2bzhmeDdnblNUSjFhMjY2Y25FdFlJRFNVQkw0N1VheFI4Vk4xV2M1TVM1S0Q0cFBB?oc=5\" target=\"_blank\">`하버드` 이준석도 반한 `연세대` 이준석…조희대 탄핵에 무슨 말 했길래?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5CUEpPUjV3RV9sSVJXMWFTU0VCTEYwRENXOE9VSnhZaENKeWdORVdrWEd2bzhmeDdnblNUSjFhMjY2Y25FdFlJRFNVQkw0N1VheFI4Vk4xV2M1TVM1S0Q0cFBB?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 23:30:17 GMT",
+        "source": "매일신문",
+        "ageHours": 0.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "dae05b105a6ad9924038e7121e05ebcf6352c2aadfe71194f9d34f473af192a8",
+        "targetId": "lee_junseok",
+        "targetName": "이준석",
+        "targetTitle": "개혁신당 의원",
+        "title": "조희대 탄핵 정국에 등장한 세 명의 ‘이준석’ - 세계일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Dd0U4ZkxyOW95M1dGUjVBR1VWSXY5MFkxaGdpY1lfY29TZlZ1eFk2UDFyVXBoY1lCV0NyVVhBMnFHVlhjTkVZQUZTaVQtRFJRR2Q2VktGVWc?oc=5\" target=\"_blank\">조희대 탄핵 정국에 등장한 세 명의 ‘이준석’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">세계일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Dd0U4ZkxyOW95M1dGUjVBR1VWSXY5MFkxaGdpY1lfY29TZlZ1eFk2UDFyVXBoY1lCV0NyVVhBMnFHVlhjTkVZQUZTaVQtRFJRR2Q2VktGVWc?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 08:36:56 GMT",
+        "source": "세계일보",
+        "ageHours": 15.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "5be9ba373ec9c7f48901c2bf8ebc6b513984937839a2c236d71f825db5913884",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "‘탄핵 철회’ 언급한 이언주에 조국혁신당 “정치적 손절 빠르기로 유명…국회의원 자질 의심” - 채널A",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE82ZmowTmRQbENXMnN1ODV4OVpuRUZNWVpwTW9WYTY2VFAwZ3VXVXA3dTlfUXhubHBCcDNIdFl5RDZJSW0tWkE0YXFkZ0paSmpjWmlKdXBZbG1renBnN3fSAWNBVV95cUxPbTVQYVU3a2RsVEhSMTE4ZmUzN3FWQlI0My1aSEZFc1VETExUcG11djdMQjRuTHZFM2RZaS1ENmhBemMxVWExT2N1bnAzZ0FxNDljQVNqSFRycE1WLWlzdWtZWGs?oc=5\" target=\"_blank\">‘탄핵 철회’ 언급한 이언주에 조국혁신당 “정치적 손절 빠르기로 유명…국회의원 자질 의심”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">채널A</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE82ZmowTmRQbENXMnN1ODV4OVpuRUZNWVpwTW9WYTY2VFAwZ3VXVXA3dTlfUXhubHBCcDNIdFl5RDZJSW0tWkE0YXFkZ0paSmpjWmlKdXBZbG1renBnN3fSAWNBVV95cUxPbTVQYVU3a2RsVEhSMTE4ZmUzN3FWQlI0My1aSEZFc1VETExUcG11djdMQjRuTHZFM2RZaS1ENmhBemMxVWExT2N1bnAzZ0FxNDljQVNqSFRycE1WLWlzdWtZWGs?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 22:00:00 GMT",
+        "source": "채널A",
+        "ageHours": 1.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "409a9849206d052a943fbbb393fe416922a8b9153aff3d1986e813ef3f136a42",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "'조국 버리고 中 국가대표→올림픽 金' 영웅 몰락, 아시아인 피살사건에 1억 넘게 기부했는데... \"이미 늦었다\" 맹비난 쇄도 - 머니투데이",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9pZWVYV2JCN3ZmZTN6d2JRb2ZmaHY3WWpOeF9MWmREbHFKeXJvMGVJNEV1VDJUeU05ZFkxbDQ4clBEZEowaTIwNEYyTXUzelVpTllZeGZZay1mM2lTWkE5elB5R09rVnBlWXfSAW9BVV95cUxPT25HMFBnTlFBTElrSERncnRMSFUtUWhFYWJSeGVVSkNqVGdwcDB1dkRweEowaUZnNE13emFLcFY1YmZRdzNZcXhfQ3JSTkp6QUt4aGc5TVpqNjVvSDkwbTJGZTlNeXRyWDhFdU5ZQ0E?oc=5\" target=\"_blank\">'조국 버리고 中 국가대표→올림픽 金' 영웅 몰락, 아시아인 피살사건에 1억 넘게 기부했는데... \"이미 늦었다\" 맹비난 쇄도</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">머니투데이</font>",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pZWVYV2JCN3ZmZTN6d2JRb2ZmaHY3WWpOeF9MWmREbHFKeXJvMGVJNEV1VDJUeU05ZFkxbDQ4clBEZEowaTIwNEYyTXUzelVpTllZeGZZay1mM2lTWkE5elB5R09rVnBlWXfSAW9BVV95cUxPT25HMFBnTlFBTElrSERncnRMSFUtUWhFYWJSeGVVSkNqVGdwcDB1dkRweEowaUZnNE13emFLcFY1YmZRdzNZcXhfQ3JSTkp6QUt4aGc5TVpqNjVvSDkwbTJGZTlNeXRyWDhFdU5ZQ0E?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 15:20:00 GMT",
+        "source": "머니투데이",
+        "ageHours": 8.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "696c26d26f546ba8b8b4834238ffed33e6954cc9a2baf2b2468e84235f3e9f71",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Desperate Trump Defends 'Wins' In Ludicrously Long Truth Social Post - Yahoo News Singapore",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZENxdGFoc19pd0ViN2NwSVR1ZkZCTFhCTkV3dU0wOEJoQl9MMkM1UlN5djFaTFB6X3N3dTBTX3hweVpudG52YWRRREFyMVYtWFl0SnBmUnlnMFZ4UDJQSVFLbTFOYU9FWi1IQ0p2V3o3SC1BQlREY045ZHVEbXdyWkJkMnl4SjNC?oc=5\" target=\"_blank\">Desperate Trump Defends 'Wins' In Ludicrously Long Truth Social Post</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo News Singapore</font>",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZENxdGFoc19pd0ViN2NwSVR1ZkZCTFhCTkV3dU0wOEJoQl9MMkM1UlN5djFaTFB6X3N3dTBTX3hweVpudG52YWRRREFyMVYtWFl0SnBmUnlnMFZ4UDJQSVFLbTFOYU9FWi1IQ0p2V3o3SC1BQlREY045ZHVEbXdyWkJkMnl4SjNC?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 22:27:50 GMT",
+        "source": "Yahoo News Singapore",
+        "ageHours": 1.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "7fe3414fe276a752bea6762d211780081daa8458673324cf7087d6d7b5b8684e",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump Announces Deal to Sell Red Cross HQ to His Library Foundation for $25 Million - The New York Times",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxPNm43RkZIQVVMTkZWeDhiTDM3SVFDZkJRd0p0WTR2ZmRnY0pLOS1haHVtM25mUlV2dFp2RE0zNk5nbFlLcFNGYjdLVmZFcjRjVUUxUmZleEdIaDkzcFVxZVhiQXpKX2dNWU96NmRyaXBGdEs5bU5oaFB4Tm9aYXd0NQ?oc=5\" target=\"_blank\">Trump Announces Deal to Sell Red Cross HQ to His Library Foundation for $25 Million</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNm43RkZIQVVMTkZWeDhiTDM3SVFDZkJRd0p0WTR2ZmRnY0pLOS1haHVtM25mUlV2dFp2RE0zNk5nbFlLcFNGYjdLVmZFcjRjVUUxUmZleEdIaDkzcFVxZVhiQXpKX2dNWU96NmRyaXBGdEs5bU5oaFB4Tm9aYXd0NQ?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 21:05:33 GMT",
+        "source": "The New York Times",
+        "ageHours": 2.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "63ff4a33f97d862be53bc7fbfd5d4522c6fd627a16187d7c7ba13da5eb3cc789",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump posts apparently edited video removing Levin attacking Vance over ‘socialist agenda’ - The Hill",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOUFdCMDhzN2ZfUFNQV3lVSnJuVmFPUTNyQ3RZUnlJNkdRLXpwLUh1alNZUTFoTW9XbGdnLVZ0d0NtX0hVbHU0eGpQWTJCRE5iQlNVQnA5NmlDMERYRmNfQlVOSzdyZURleVhtZEJEOEViR1FEN2hFQkFSNC05ZkV5ZjFXNWRMZHd5Z05way1B0gGTAUFVX3lxTFBZeTduZDFTeWZyYmNVY1lxU0djejNURjNablhpZ0E0MUdKUGw4ZEgyNU9wR0ZsQjJDWXhyS19MTC1mckpIVHlJSk1pWVVtSE0wUjA5MU5ZcWpjY0FDZWxIOG1jcS1VWWNiUlhReFI2WXhsbDlMVWhWdzFpUE84REhNbUtBQng0c1pwczBvSS1DVHFhNA?oc=5\" target=\"_blank\">Trump posts apparently edited video removing Levin attacking Vance over ‘socialist agenda’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Hill</font>",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUFdCMDhzN2ZfUFNQV3lVSnJuVmFPUTNyQ3RZUnlJNkdRLXpwLUh1alNZUTFoTW9XbGdnLVZ0d0NtX0hVbHU0eGpQWTJCRE5iQlNVQnA5NmlDMERYRmNfQlVOSzdyZURleVhtZEJEOEViR1FEN2hFQkFSNC05ZkV5ZjFXNWRMZHd5Z05way1B0gGTAUFVX3lxTFBZeTduZDFTeWZyYmNVY1lxU0djejNURjNablhpZ0E0MUdKUGw4ZEgyNU9wR0ZsQjJDWXhyS19MTC1mckpIVHlJSk1pWVVtSE0wUjA5MU5ZcWpjY0FDZWxIOG1jcS1VWWNiUlhReFI2WXhsbDlMVWhWdzFpUE84REhNbUtBQng0c1pwczBvSS1DVHFhNA?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 13:31:00 GMT",
+        "source": "The Hill",
+        "ageHours": 10.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "82b97505d3ba02d22b36b15faa2fa0a7fd4dad885572f3aa8fc026ba51aad1cd",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump Accuses New York Times of Publishing ‘Exact Opposite of the TRUTH’ in New Social Media Rant - TheWrap",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNVHBIdVVtb0loelBoWjRRWDM4WWN1bHh2NTc3UWpUbnlJQUJ2NS10WHFFeXQ0d09aTkFpREQ1cG9UcWRDekhUQWo2SXZwS2d6UUxBWm5UeDVHczFLUUoxWFRlRXJTTndnMUc4blVfWTQtMmZVTFFtS2NTQy1KckY3dndiT19LcjZkbXhRWDFEZnNYVWhnQmRiTTdvdlVpQmdUT3dWbA?oc=5\" target=\"_blank\">Trump Accuses New York Times of Publishing ‘Exact Opposite of the TRUTH’ in New Social Media Rant</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TheWrap</font>",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVHBIdVVtb0loelBoWjRRWDM4WWN1bHh2NTc3UWpUbnlJQUJ2NS10WHFFeXQ0d09aTkFpREQ1cG9UcWRDekhUQWo2SXZwS2d6UUxBWm5UeDVHczFLUUoxWFRlRXJTTndnMUc4blVfWTQtMmZVTFFtS2NTQy1KckY3dndiT19LcjZkbXhRWDFEZnNYVWhnQmRiTTdvdlVpQmdUT3dWbA?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 19:31:12 GMT",
+        "source": "TheWrap",
+        "ageHours": 4.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "a9a4440dcd0028b2b5cb1ed0f286920d65d20d6b1dec6ed1bdfd3da2f1c9eb6b",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump, 80, Launches Unhinged Rant Trying to Rewrite History - The Daily Beast",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNTTNFZWxPM3VOUEtEUzJBN1hVTG9TYWpuVGQ3S194NThUZHJzV2gyQWJtQlBIMk9xVDl3OG55SGNjRGFCTHVUaThKa1FRTGxtc2xwc1hzeXJ5VTB5eFdHWXpTQzREZ0hBQ3Q4Y1Y4RFU2c2c2Y0twWW45YjI1OF9hSXhfSUlYaEtqYXpYREd1ZnA?oc=5\" target=\"_blank\">Trump, 80, Launches Unhinged Rant Trying to Rewrite History</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Daily Beast</font>",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTTNFZWxPM3VOUEtEUzJBN1hVTG9TYWpuVGQ3S194NThUZHJzV2gyQWJtQlBIMk9xVDl3OG55SGNjRGFCTHVUaThKa1FRTGxtc2xwc1hzeXJ5VTB5eFdHWXpTQzREZ0hBQ3Q4Y1Y4RFU2c2c2Y0twWW45YjI1OF9hSXhfSUlYaEtqYXpYREd1ZnA?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 23:17:29 GMT",
+        "source": "The Daily Beast",
+        "ageHours": 0.6
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "918b5f2752f2208813a83c0b6d1f970162c5248f7fbfad0303dbeee56dd919f6",
-    "title": "Family of Jacky Liang in NYC, after Trump works with Mamdani and Xi - USA Today",
+    "postId": "9689bb82522455aacae7cf406794253ead7bbb1f09066c83844dd33d0b2c4ddf",
+    "title": "Trump: Putin agrees to holiday cease-fire, prisoner swap with Ukraine - upi",
     "bot": "jongsuk_pol_bot",
-    "runId": "51146639961",
-    "sentAt": "2026-12-22T19:17:01.622Z"
+    "runId": "51201931251",
+    "sentAt": "2026-12-22T23:52:18.009Z"
   }
 }
