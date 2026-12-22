@@ -261,3 +261,42 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump's historic Christmas, New Year's stay at Mar-a-Lago in 2025 - Bradenton Herald
+
+- **수집일**: 2026-12-23 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump's historic Christmas, New Year's stay at Mar-a-Lago in 2025
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidEFVX3lxTFBxdk44STV0LXQ4VFZoa0pLaU5IajMtYjNlc3RPOF9yMjk3RDY0Ri1XUVplcE03RnVRcW5mdU9KSXV3RHM5ZEk0VndRRkJlV3JxcElxbGpWRndsbWhWb3d3SjI0Z2JZemJvQlJQTXN2U0x1RkNl?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Oxford Named "Slopaganda" Word Of The Year, And Trump Is Part Of The Story - Yahoo
+
+- **수집일**: 2026-12-23 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Oxford Named "Slopaganda" Word Of The Year, And Trump Is Part Of The Story
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMimgFBVV95cUxOby1ZY09xcXZleVl4ZFpYWmhHUncxWkctUnlVZzFtSVVGMEpGZlotOThSWUJCTU9qNXg3b2Y5d2F0V3Q3eUNLT3lVYnNrV3BNdFFfVHRwV04yQUxfMzc0aDh1aHhmd0hraTI2d0JaYzVoeURXdjR6TEQ2TGR6aVh6SGxfTnFRVUlQTzVwZzBCTDVzVS1RRUlkMEN3?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Family of Jacky Liang in NYC, after Trump works with Mamdani and Xi - USA Today
+
+- **수집일**: 2026-12-23 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Family of Jacky Liang in NYC, after Trump works with Mamdani and Xi
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMipwFBVV95cUxOd1lmQXUxNU13bmhSSzB4UEs0OFlGZkc4WWZEdXhZcm5IbEVLS2lrbThGclUtVng5ZGVYbUcxeTNiV1RxXzdnMFVCUk5KOXlrSjhldjNyQkRvV3VjVnd5c1k5dkNKN0l6c0VnbTFRNkgxSU80N1Fhc2JyLURYTzkwd1ZjRnpVUWJaa0NSOUxNREFHQUJ6TXlLVjdSSjV3aVhZZUwwWG41VQ?oc=5)
+
+---
+

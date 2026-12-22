@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-22T11:31:20.364Z",
+  "lastCheckedAt": "2026-12-22T19:16:59.153Z",
   "seenPostIds": {
-    "4dd70bb44e3aa64bb227919dbd1869f5c605af1ebae610f6e778c46f75e44c65": {
-      "seenAt": "2026-12-08T08:11:17.314Z",
-      "title": "조국혁신당 황현선 최고위원, 민주당과 합당은 신뢰 회복 선행돼야 - 전북도민일보",
-      "targetName": "조국"
-    },
-    "a5b557ee0324b10ff0c2c4a82aec4d1b0fc374c63c23c44418b7ab2cc7b5a42a": {
-      "seenAt": "2026-12-08T08:11:18.149Z",
-      "title": "조국혁신당 세종시당, 오는 27일 개편대회 열고 새 시당위원장 선출 - 충청타임즈",
-      "targetName": "조국"
-    },
-    "b0c1f9b275f9680706766534fb52d5201c5ee1c19e47bab8d91a9ec48d3c1568": {
-      "seenAt": "2026-12-08T08:21:32.100Z",
-      "title": "악수 건넨 정청래, 고개 돌린 송영길…단식 9일차 이기인의 40분 [오승혁의 현장] - 더팩트",
-      "targetName": "송영길"
-    },
     "cc9aeddf5c32051481a162267589170f51dd198ef17e8311e379cee29f6b5d73": {
       "seenAt": "2026-12-08T08:31:16.497Z",
       "title": "[인터뷰] 신장식 \"김민석, '합당' 마음 없는데 하는 척만…정청래, 공 차 놓고 뛰는 방식 아니었으면\" - SBS 뉴스",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-22T11:31:23.513Z",
       "title": "Trump thanks Xi for helping Jacky Liang’s family travel to US for funeral - The Hill",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "3ca8edfcd8e56e6d5a002bbe0ad92df197fac6344fd70473742190bbe0d87cfb": {
+      "seenAt": "2026-12-22T19:17:00.531Z",
+      "title": "Trump's historic Christmas, New Year's stay at Mar-a-Lago in 2025 - Bradenton Herald",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "bc74b5055cd07fdfba174d18e6ff09b8b8db715503173f2e0fc5ffb3f999f925": {
+      "seenAt": "2026-12-22T19:17:01.271Z",
+      "title": "Oxford Named \"Slopaganda\" Word Of The Year, And Trump Is Part Of The Story - Yahoo",
+      "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "918b5f2752f2208813a83c0b6d1f970162c5248f7fbfad0303dbeee56dd919f6": {
+      "seenAt": "2026-12-22T19:17:01.976Z",
+      "title": "Family of Jacky Liang in NYC, after Trump works with Mamdani and Xi - USA Today",
+      "targetName": "도널드 트럼프 (Donald Trump)"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "3ca8edfcd8e56e6d5a002bbe0ad92df197fac6344fd70473742190bbe0d87cfb",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Trump's historic Christmas, New Year's stay at Mar-a-Lago in 2025 - Bradenton Herald",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFBxdk44STV0LXQ4VFZoa0pLaU5IajMtYjNlc3RPOF9yMjk3RDY0Ri1XUVplcE03RnVRcW5mdU9KSXV3RHM5ZEk0VndRRkJlV3JxcElxbGpWRndsbWhWb3d3SjI0Z2JZemJvQlJQTXN2U0x1RkNl?oc=5\" target=\"_blank\">Trump's historic Christmas, New Year's stay at Mar-a-Lago in 2025</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bradenton Herald</font>",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxdk44STV0LXQ4VFZoa0pLaU5IajMtYjNlc3RPOF9yMjk3RDY0Ri1XUVplcE03RnVRcW5mdU9KSXV3RHM5ZEk0VndRRkJlV3JxcElxbGpWRndsbWhWb3d3SjI0Z2JZemJvQlJQTXN2U0x1RkNl?oc=5",
-        "pubDate": "Sat, 12 Dec 2026 19:36:00 GMT",
-        "source": "Bradenton Herald",
-        "ageHours": 2.5
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "bc74b5055cd07fdfba174d18e6ff09b8b8db715503173f2e0fc5ffb3f999f925",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Oxford Named \"Slopaganda\" Word Of The Year, And Trump Is Part Of The Story - Yahoo",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOby1ZY09xcXZleVl4ZFpYWmhHUncxWkctUnlVZzFtSVVGMEpGZlotOThSWUJCTU9qNXg3b2Y5d2F0V3Q3eUNLT3lVYnNrV3BNdFFfVHRwV04yQUxfMzc0aDh1aHhmd0hraTI2d0JaYzVoeURXdjR6TEQ2TGR6aVh6SGxfTnFRVUlQTzVwZzBCTDVzVS1RRUlkMEN3?oc=5\" target=\"_blank\">Oxford Named \"Slopaganda\" Word Of The Year, And Trump Is Part Of The Story</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo</font>",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOby1ZY09xcXZleVl4ZFpYWmhHUncxWkctUnlVZzFtSVVGMEpGZlotOThSWUJCTU9qNXg3b2Y5d2F0V3Q3eUNLT3lVYnNrV3BNdFFfVHRwV04yQUxfMzc0aDh1aHhmd0hraTI2d0JaYzVoeURXdjR6TEQ2TGR6aVh6SGxfTnFRVUlQTzVwZzBCTDVzVS1RRUlkMEN3?oc=5",
-        "pubDate": "Sat, 12 Dec 2026 18:31:02 GMT",
-        "source": "Yahoo",
-        "ageHours": 3.6
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "918b5f2752f2208813a83c0b6d1f970162c5248f7fbfad0303dbeee56dd919f6",
-        "targetId": "donald_trump",
-        "targetName": "도널드 트럼프 (Donald Trump)",
-        "targetTitle": "미국 대통령",
-        "title": "Family of Jacky Liang in NYC, after Trump works with Mamdani and Xi - USA Today",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOd1lmQXUxNU13bmhSSzB4UEs0OFlGZkc4WWZEdXhZcm5IbEVLS2lrbThGclUtVng5ZGVYbUcxeTNiV1RxXzdnMFVCUk5KOXlrSjhldjNyQkRvV3VjVnd5c1k5dkNKN0l6c0VnbTFRNkgxSU80N1Fhc2JyLURYTzkwd1ZjRnpVUWJaa0NSOUxNREFHQUJ6TXlLVjdSSjV3aVhZZUwwWG41VQ?oc=5\" target=\"_blank\">Family of Jacky Liang in NYC, after Trump works with Mamdani and Xi</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">USA Today</font>",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOd1lmQXUxNU13bmhSSzB4UEs0OFlGZkc4WWZEdXhZcm5IbEVLS2lrbThGclUtVng5ZGVYbUcxeTNiV1RxXzdnMFVCUk5KOXlrSjhldjNyQkRvV3VjVnd5c1k5dkNKN0l6c0VnbTFRNkgxSU80N1Fhc2JyLURYTzkwd1ZjRnpVUWJaa0NSOUxNREFHQUJ6TXlLVjdSSjV3aVhZZUwwWG41VQ?oc=5",
-        "pubDate": "Sat, 12 Dec 2026 19:29:00 GMT",
-        "source": "USA Today",
-        "ageHours": 2.6
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "7756352ffbf5ff9995e02b1537682deee6a0146872e18bf5f78cf4050d0a28f0",
@@ -16957,13 +16909,397 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "4506011a9d7d78ce8df2c89379783b87486375d864b3a3dbeefc0c322b756d2e",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "이재명 대통령, 반도체 호황의 '그늘'도 걷어낸다 > 뉴스 - 지데일리",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBIaTV1ckpnU3FEMTMwOXVYUXh5d2k1MXFneFRKUUQ1NE43djhfZnMzel9KOFVQWUtHenR2cU95M3NzZnZrSWhTSXhRVFd0bUNNbGlkRkh6bk1haUNJelgyYWZ1bC1pb2RUT0FQbw?oc=5\" target=\"_blank\">이재명 대통령, 반도체 호황의 '그늘'도 걷어낸다 > 뉴스</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">지데일리</font>",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIaTV1ckpnU3FEMTMwOXVYUXh5d2k1MXFneFRKUUQ1NE43djhfZnMzel9KOFVQWUtHenR2cU95M3NzZnZrSWhTSXhRVFd0bUNNbGlkRkh6bk1haUNJelgyYWZ1bC1pb2RUT0FQbw?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 11:26:00 GMT",
+        "source": "지데일리",
+        "ageHours": 7.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "482dd8edd0497df2aeaa87f8b694d7ad343f3053e6fd72c07e313672b2477aef",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "한동훈 “대학가 탄핵 규탄 들불…이재명 대통령이 직접 입장 밝혀야” - 공감신문",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mbkY4OC1HSnNZckh5V0Nqay1oNmhtS3N4b2ZNOGRvUmZUWVF4bWpyY1ZFaWx5Rjd5ZnJ5dHoxeFNEVEYwRUR4Q1QxZkhtZExFbFYybnE1Sk9valBLZXVJNkliclVEWWc3?oc=5\" target=\"_blank\">한동훈 “대학가 탄핵 규탄 들불…이재명 대통령이 직접 입장 밝혀야”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">공감신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mbkY4OC1HSnNZckh5V0Nqay1oNmhtS3N4b2ZNOGRvUmZUWVF4bWpyY1ZFaWx5Rjd5ZnJ5dHoxeFNEVEYwRUR4Q1QxZkhtZExFbFYybnE1Sk9valBLZXVJNkliclVEWWc3?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 12:11:57 GMT",
+        "source": "공감신문",
+        "ageHours": 7.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "c188352358193c1eb9ca19f55c5ae6ba296ad9bc66ee6698b0d3d5a6d2ff544d",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "[정부家] 이재명 대통령 ㊺ㅣ 한은 지방 이전 논란 반박…G20·페루 순방 마치고 한미정상회담·핵추진잠수함 협의 가속 - CBC뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kakpYZ2ptbHV2U0xPYzdHQVhkX2FoTnNxOURJYmtkc0JLUFJHRktKZWtFYmpOZmFOZkpndnVpdkFtMnhjWjh2M3pONWJFTElKUEFxSVRWaTZaeGozUmFmVk9xMXYtSzVx?oc=5\" target=\"_blank\">[정부家] 이재명 대통령 ㊺ㅣ 한은 지방 이전 논란 반박…G20·페루 순방 마치고 한미정상회담·핵추진잠수함 협의 가속</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CBC뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kakpYZ2ptbHV2U0xPYzdHQVhkX2FoTnNxOURJYmtkc0JLUFJHRktKZWtFYmpOZmFOZkpndnVpdkFtMnhjWjh2M3pONWJFTElKUEFxSVRWaTZaeGozUmFmVk9xMXYtSzVx?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 16:16:28 GMT",
+        "source": "CBC뉴스",
+        "ageHours": 3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "228161dd8afbcaac13d9aaa3187ea6b54cdf42e4cc5c53b9732c4937c9f4ffc0",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈 “대학가 탄핵 규탄 들불…이재명 대통령이 직접 입장 밝혀야” - 공감신문",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mbkY4OC1HSnNZckh5V0Nqay1oNmhtS3N4b2ZNOGRvUmZUWVF4bWpyY1ZFaWx5Rjd5ZnJ5dHoxeFNEVEYwRUR4Q1QxZkhtZExFbFYybnE1Sk9valBLZXVJNkliclVEWWc3?oc=5\" target=\"_blank\">한동훈 “대학가 탄핵 규탄 들불…이재명 대통령이 직접 입장 밝혀야”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">공감신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mbkY4OC1HSnNZckh5V0Nqay1oNmhtS3N4b2ZNOGRvUmZUWVF4bWpyY1ZFaWx5Rjd5ZnJ5dHoxeFNEVEYwRUR4Q1QxZkhtZExFbFYybnE1Sk9valBLZXVJNkliclVEWWc3?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 12:11:57 GMT",
+        "source": "공감신문",
+        "ageHours": 7.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "f169e9aa1c3cd8c8245e4a2f2934ebcf5799e760130268c5f3f81a04c6566fbf",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "장동혁, 오늘 한동훈 제명 가처분 심문서 직접 변론 - KBS 뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtMDE2X2FsdEZxMlFfa3N5RTZOWTVQdnQ2ekd3TzBoREhWU045N1JZX2YydTludVhvNUlUdklaN2pHQktBRG4xQ09qQTc3cTZpZ0ZERy1TQXhWU1k?oc=5\" target=\"_blank\">장동혁, 오늘 한동훈 제명 가처분 심문서 직접 변론</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBS 뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtMDE2X2FsdEZxMlFfa3N5RTZOWTVQdnQ2ekd3TzBoREhWU045N1JZX2YydTludVhvNUlUdklaN2pHQktBRG4xQ09qQTc3cTZpZ0ZERy1TQXhWU1k?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 16:01:00 GMT",
+        "source": "KBS 뉴스",
+        "ageHours": 3.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "e75815cff7be23105b83d502f09dfe1644b8aba39d680748c19ccf0f53c4f2d4",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈 “조희대 탄핵, 李대통령 입장은 뭔가” - 에너지경제신문",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BOTVNQTBUMmE0eWV5RG02a0Rjb09RamI3LWg1OFlhRFBIdGVPREJHSHM0MndkNVNXbEtiOUdCaUw5MlBJZVF4T0xqcDBJUDduNnUwNTQ4ZnBScWM?oc=5\" target=\"_blank\">한동훈 “조희대 탄핵, 李대통령 입장은 뭔가”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">에너지경제신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BOTVNQTBUMmE0eWV5RG02a0Rjb09RamI3LWg1OFlhRFBIdGVPREJHSHM0MndkNVNXbEtiOUdCaUw5MlBJZVF4T0xqcDBJUDduNnUwNTQ4ZnBScWM?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 10:00:00 GMT",
+        "source": "에너지경제신문",
+        "ageHours": 9.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "918e88acaf519cbddc9e20c81d738e3fde9cdf4aa504c102d5a48b9f29283cec",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "안으론 ‘최민희 내전’ 밖으론 ‘조희대 역풍’…사면초가 김민석號 - 시사저널",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE45LUZEQnNyeXZ6Q1hxTVNUT2hLaGZTb0lRUWxBSHJnQXoyVWU1aU5LTERQSEE5N285VWR0Um9VbGRWLXZPUDN6Zm5Ud1ZaYVF6dmV5NXB1ZjBJc3FtbFNHMjFHbTFPSVVMODNSaFI5ONIBc0FVX3lxTFBjOFY0UUlpQXdRQ2o5SG5nRVh0aWpnc2tIUE42R1lxRkkwWUFyU095UWdUaGtHMjZCdzZlU2dWUHBLV2ZqZzRBM2RHSG9LUHBTQ3hZclUzT2M4Y2pmbkVsN3dxTGRVSVVOSl9XcmtlcF91Vm8?oc=5\" target=\"_blank\">안으론 ‘최민희 내전’ 밖으론 ‘조희대 역풍’…사면초가 김민석號</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">시사저널</font>",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45LUZEQnNyeXZ6Q1hxTVNUT2hLaGZTb0lRUWxBSHJnQXoyVWU1aU5LTERQSEE5N285VWR0Um9VbGRWLXZPUDN6Zm5Ud1ZaYVF6dmV5NXB1ZjBJc3FtbFNHMjFHbTFPSVVMODNSaFI5ONIBc0FVX3lxTFBjOFY0UUlpQXdRQ2o5SG5nRVh0aWpnc2tIUE42R1lxRkkwWUFyU095UWdUaGtHMjZCdzZlU2dWUHBLV2ZqZzRBM2RHSG9LUHBTQ3hZclUzT2M4Y2pmbkVsN3dxTGRVSVVOSl9XcmtlcF91Vm8?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 14:55:00 GMT",
+        "source": "시사저널",
+        "ageHours": 4.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "dcc41735a9b8e13e394443e7ac827515a242438f404df39204347f58a4d2f509",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "“김민석, 대학생에 고통 주는 ‘탄정너식’ 대화” … 개혁신당 이기인의 말 - 문화일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE9DZHNIa2phc3Jpdko0c0kwUm9pVXBJZnBfdXEwQk9sSnQ5aDRwYUVpNUZBZTFFMmF3ZXAtMzhZRFpkeGY1M014SzduQjMzTHJp?oc=5\" target=\"_blank\">“김민석, 대학생에 고통 주는 ‘탄정너식’ 대화” … 개혁신당 이기인의 말</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">문화일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9DZHNIa2phc3Jpdko0c0kwUm9pVXBJZnBfdXEwQk9sSnQ5aDRwYUVpNUZBZTFFMmF3ZXAtMzhZRFpkeGY1M014SzduQjMzTHJp?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 15:43:10 GMT",
+        "source": "문화일보",
+        "ageHours": 3.6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "908ca595e56d6f2965a5c637a92d245abe10adc906bfdee4ba5a22fd5e0b3209",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "김민석 더불어민주당 당대표, 직무정지를 목적으로 하는 소추권 남용이라고 - 의정일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBSOTFrRjJLaUM2djhlVGNrSHpxV2RkT2lwT0VWWnBxNWg1cFR4UmdyOUZEWDlrVHRHS19aLVczWU84Vmh4VE9FSzlyazY1SnlidmRsWWs3RFpQZWNBQnc2M3FNTnRaTDI4Wmc?oc=5\" target=\"_blank\">김민석 더불어민주당 당대표, 직무정지를 목적으로 하는 소추권 남용이라고</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">의정일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSOTFrRjJLaUM2djhlVGNrSHpxV2RkT2lwT0VWWnBxNWg1cFR4UmdyOUZEWDlrVHRHS19aLVczWU84Vmh4VE9FSzlyazY1SnlidmRsWWs3RFpQZWNBQnc2M3FNTnRaTDI4Wmc?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 18:01:21 GMT",
+        "source": "의정일보",
+        "ageHours": 1.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "8c5d5dcfab11d7e7e9b505c11e509ead3e75812c441d1d5fe1dafdb2ac54153f",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "野, 김민석 '대학생 만남 제안'에 \"오만하기 짝이 없어…가르치려 드는 것\"(종합) - 뉴시스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5RzZ0b1BNeHppWHBubm1sWnNtbWktWkhVY0xJR3NZLU1fMFlBRTdyUWJfcll5dXZJZlFBOVJjaHZyRU82Tjl4UlVRRlBpVzNFOHV5aUdFR0JCc1B3Mlp1YtIBeEFVX3lxTE80Wmd5RmtWTTlOQXVEVzVCZVd4Ykd6NHRRZFN1ODJsQnRWZmVITDd6azJTUUF4ZEZPbEFfZTFJbV8yOXdaWW8wNExSVkFIQVpEMjd0dHpHNWNuSlB5NFhjWkk4NTRackNTRVlJVDBkYV83eDRaWG1pMA?oc=5\" target=\"_blank\">野, 김민석 '대학생 만남 제안'에 \"오만하기 짝이 없어…가르치려 드는 것\"(종합)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴시스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5RzZ0b1BNeHppWHBubm1sWnNtbWktWkhVY0xJR3NZLU1fMFlBRTdyUWJfcll5dXZJZlFBOVJjaHZyRU82Tjl4UlVRRlBpVzNFOHV5aUdFR0JCc1B3Mlp1YtIBeEFVX3lxTE80Wmd5RmtWTTlOQXVEVzVCZVd4Ykd6NHRRZFN1ODJsQnRWZmVITDd6azJTUUF4ZEZPbEFfZTFJbV8yOXdaWW8wNExSVkFIQVpEMjd0dHpHNWNuSlB5NFhjWkk4NTRackNTRVlJVDBkYV83eDRaWG1pMA?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 06:43:34 GMT",
+        "source": "뉴시스",
+        "ageHours": 12.6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "8f58cf57f614f3f20ca45fcbd1cb0d5a6367faa714835afc9ba765554c88b837",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "\"학생들과 대화? 김민석, 청와대 가야\"...원희룡 \"대통령이 직접 ‘탄핵 반대’ 말하라\" - JTBC",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sQmQzUHdpR1JkYTh1Vmt3R1JQZkJVZF9xcFdMQW5rVkhmTVltZVQ1dmFkZ1JRcUJhekhpcTl0V2ZaQ3ZYekwta2NmQ050S3N6eDR4cA?oc=5\" target=\"_blank\">\"학생들과 대화? 김민석, 청와대 가야\"...원희룡 \"대통령이 직접 ‘탄핵 반대’ 말하라\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">JTBC</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sQmQzUHdpR1JkYTh1Vmt3R1JQZkJVZF9xcFdMQW5rVkhmTVltZVQ1dmFkZ1JRcUJhekhpcTl0V2ZaQ3ZYekwta2NmQ050S3N6eDR4cA?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 04:16:00 GMT",
+        "source": "JTBC",
+        "ageHours": 15
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "74c5e54ad18410a4891625256ee3de6c9141f1df2456d62dee44726c95c4b542",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "[김종석의 왜]정청래 ‘내가 최민희다’? - 채널A",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pQjQxbVJ4d2NVdWE0UE10SFA4Sk5FOHRGd3NQMHFBTUxmcE5OSDh3ZmZpT2o4UVJjVlUweEd0cUs1WngxV0M1ekJLSmtMbHVWSHVjQjVfcEVXM2NhM0HSAWNBVV95cUxQYThjNHlzbVBpNy1FUkhMTTVjR0xUQm9IYkxJRVc1emd2dHRmVGFYZXh5ODRGQ2tOeGVyMTdKWnp1SDBZV3N3bmp1NWd2VkxMRERpUm9iaHc5aDdJejdqRWZaT2c?oc=5\" target=\"_blank\">[김종석의 왜]정청래 ‘내가 최민희다’?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">채널A</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pQjQxbVJ4d2NVdWE0UE10SFA4Sk5FOHRGd3NQMHFBTUxmcE5OSDh3ZmZpT2o4UVJjVlUweEd0cUs1WngxV0M1ekJLSmtMbHVWSHVjQjVfcEVXM2NhM0HSAWNBVV95cUxQYThjNHlzbVBpNy1FUkhMTTVjR0xUQm9IYkxJRVc1emd2dHRmVGFYZXh5ODRGQ2tOeGVyMTdKWnp1SDBZV3N3bmp1NWd2VkxMRERpUm9iaHc5aDdJejdqRWZaT2c?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 11:58:00 GMT",
+        "source": "채널A",
+        "ageHours": 7.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "df650b722ad487bfa0dec7c6dff0246550cff25aefcc38da8ce47b5ba3d519ab",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "'수습 난맥' 김민석, '마이웨이' 정청래‥위기 극복 동력은? - MBC 뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE1XRldIdkFFNUxSS0xVSWhzNENEaTdpODZaVEZUaHpvV2JiZzUtVXl3TXM3WDRaZC11THByZHVZb09yZmQ0RDhKT09vc2pmVjlQeE96d3Jfc0dkd19lRWZyekFZdzhycEpuQUZYSlRXSlpBVHRNZTA3VGtn0gF6QVVfeXFMUGYzRmo0bnFUQUlzaWMtN2lrbXdGcVpmVVBsM2NJMHVSbmszdGFMVlhrSGx3eTdTY1ZWUVl1RGE0TnhDNDFzaDZtVVVnUUZLZVB5YVBRTTl0UEJUUWhHZm0wOG9McHFScXZDdG9sTWZyLVl4TmdnWllUeUE?oc=5\" target=\"_blank\">'수습 난맥' 김민석, '마이웨이' 정청래‥위기 극복 동력은?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MBC 뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1XRldIdkFFNUxSS0xVSWhzNENEaTdpODZaVEZUaHpvV2JiZzUtVXl3TXM3WDRaZC11THByZHVZb09yZmQ0RDhKT09vc2pmVjlQeE96d3Jfc0dkd19lRWZyekFZdzhycEpuQUZYSlRXSlpBVHRNZTA3VGtn0gF6QVVfeXFMUGYzRmo0bnFUQUlzaWMtN2lrbXdGcVpmVVBsM2NJMHVSbmszdGFMVlhrSGx3eTdTY1ZWUVl1RGE0TnhDNDFzaDZtVVVnUUZLZVB5YVBRTTl0UEJUUWhHZm0wOG9McHFScXZDdG9sTWZyLVl4TmdnWllUeUE?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 10:58:05 GMT",
+        "source": "MBC 뉴스",
+        "ageHours": 8.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "84fbb280aa46090136cd43c0764d2a1f7e84b2e96dd92ecba94db7edaae5c062",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "“상처입은 분께 죄송” 김민석 사과에도…‘친정청래계’는 “책임져야” [지금뉴스] - KBS 뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE1iY3VwTGNURnZHQk1feklJdzhxLWNtRFVLaXJjZXhZMzBDMnVaVkluVHF1S0xVaDEzM1lLdGxmNU83ZkRpWFBKcVg4cEhxNnJHOE9zRXMxU2dzbWZwekFrNl9OSUxaNnE5bzRCTHhn?oc=5\" target=\"_blank\">“상처입은 분께 죄송” 김민석 사과에도…‘친정청래계’는 “책임져야” [지금뉴스]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBS 뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iY3VwTGNURnZHQk1feklJdzhxLWNtRFVLaXJjZXhZMzBDMnVaVkluVHF1S0xVaDEzM1lLdGxmNU83ZkRpWFBKcVg4cEhxNnJHOE9zRXMxU2dzbWZwekFrNl9OSUxaNnE5bzRCTHhn?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 16:31:24 GMT",
+        "source": "KBS 뉴스",
+        "ageHours": 2.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "1a25385e9c8ff2d5a764a712282c7ac7fa2ea1c407bf4aff704f806232a9eed3",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "정청래 \"울분이 소낙비처럼 쏟아져… 최민희와 함께 맞겠다\" - 한국일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE5Nb2NGM2ZvbDVYWUN3OW1tY25IS3NtX0pLbENBcm1oRW1uTHR6THRvZXFoeVQydnFjVXBnVElkNVRWbGxPSHA5Y0tHeEtZVzRFNnlMWnU0d1FtdTd5c1hFUG9SM2FrTXpwZEdva0t30gFzQVVfeXFMTmRkcUNGOWNnTjNVcWJKb21VUTVDRVBOYmJMLVdQY0FMZzVoX1JaY195SkxHZjNpazR3TndQMnpFUzgwaTBib3QteVpCeEFjTG9XMUoxb05xUko2OVJSUmdkWHlfY0Y2eHBtRGtfeVZ5OU82dw?oc=5\" target=\"_blank\">정청래 \"울분이 소낙비처럼 쏟아져… 최민희와 함께 맞겠다\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한국일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Nb2NGM2ZvbDVYWUN3OW1tY25IS3NtX0pLbENBcm1oRW1uTHR6THRvZXFoeVQydnFjVXBnVElkNVRWbGxPSHA5Y0tHeEtZVzRFNnlMWnU0d1FtdTd5c1hFUG9SM2FrTXpwZEdva0t30gFzQVVfeXFMTmRkcUNGOWNnTjNVcWJKb21VUTVDRVBOYmJMLVdQY0FMZzVoX1JaY195SkxHZjNpazR3TndQMnpFUzgwaTBib3QteVpCeEFjTG9XMUoxb05xUko2OVJSUmdkWHlfY0Y2eHBtRGtfeVZ5OU82dw?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 05:36:00 GMT",
+        "source": "한국일보",
+        "ageHours": 13.7
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "b30baf3ade0506dfc2eac4b22ae5c0bae2db859b92d74d201f872df123feec61",
+        "targetId": "lee_junseok",
+        "targetName": "이준석",
+        "targetTitle": "개혁신당 의원",
+        "title": "이준석 “외교 엉망이니 한국은행 도발해서 덮으려하는 듯” 비판 - 문화일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE5sN1VvMDhxOVZ6aXNXVnBQbGFqaWNLb0E5SEViUjFFWEgwbnVfOU1tc083Wm5EWXdwSW9FMG84QVIxVUZuY2p4LXFfTlpGRkNz?oc=5\" target=\"_blank\">이준석 “외교 엉망이니 한국은행 도발해서 덮으려하는 듯” 비판</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">문화일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5sN1VvMDhxOVZ6aXNXVnBQbGFqaWNLb0E5SEViUjFFWEgwbnVfOU1tc083Wm5EWXdwSW9FMG84QVIxVUZuY2p4LXFfTlpGRkNz?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 12:30:00 GMT",
+        "source": "문화일보",
+        "ageHours": 6.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "053b2bdb1c27c42fa2696fc8b40669e80de4ff054b016c0f0459ba5255be53c8",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "민주당과 2030이 멀어진 이유…여명, 조국사태·남녀갈등·부동산 등 9가지 지목 - 매일신문",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QV3c2TUlTRElmTnotSWtzb1VLeTBJSzluQVRmZ205SWd1YmVocmFObjdxX2w0MS1LUVBqTVcyV2REVVpUYVljbkFXWUlPejFiazVSMlppN296N0xWcWhQS2V3?oc=5\" target=\"_blank\">민주당과 2030이 멀어진 이유…여명, 조국사태·남녀갈등·부동산 등 9가지 지목</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QV3c2TUlTRElmTnotSWtzb1VLeTBJSzluQVRmZ205SWd1YmVocmFObjdxX2w0MS1LUVBqTVcyV2REVVpUYVljbkFXWUlPejFiazVSMlppN296N0xWcWhQS2V3?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 18:59:00 GMT",
+        "source": "매일신문",
+        "ageHours": 0.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "1b836e1629f5b8e898247cf8ad4eee7a53c0f01edffbe0f6ff7561193c9e52ea",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국 \"서남권 반도체, 지역에 뿌리내려야…소부장 육성 필수\" - KBC광주방송",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ERG5hajBRb3hPMnFxeEhoWFlYZEllRXFxQThrY1FJTjFkRGgtN3hmcHhRaGt4dmFUdU50WjlISjg0djZlbXNmbnBaZjhhaFphTm41MGx2NmdXU3RRbzBDTw?oc=5\" target=\"_blank\">조국 \"서남권 반도체, 지역에 뿌리내려야…소부장 육성 필수\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBC광주방송</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ERG5hajBRb3hPMnFxeEhoWFlYZEllRXFxQThrY1FJTjFkRGgtN3hmcHhRaGt4dmFUdU50WjlISjg0djZlbXNmbnBaZjhhaFphTm41MGx2NmdXU3RRbzBDTw?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 06:44:01 GMT",
+        "source": "KBC광주방송",
+        "ageHours": 12.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "a483ccb62bc7363812fc861f7f29a2aad6ea25c7447f9d1bf0689780db974106",
+        "targetId": "shin_jangsik",
+        "targetName": "신장식",
+        "targetTitle": "조국혁신당 원내대변인",
+        "title": "생각에 잠긴 신장식 대표 - 연합뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VbVVtai02azRlSWt2VXNTMUotYi1kM1VyZmhBdmV6QU92UnByRGpzUy12Q1pmY0pfaVE4NmNJTEFkWkxKelFjZ0RTM1NDQkoxWDlPSERpSGhiSVnSAWBBVV95cUxNSjhLNGg2Z05jZUZHTTZORTNwb1l0YUtHQWhRT0lrZ3dVbUdOQndnWUJTZVlna0ZFRVM2RG9QdW9YY0pCcFRkbnF3bDhWQlh0d1d6RWdrOHNsMDZHMkhkWDQ?oc=5\" target=\"_blank\">생각에 잠긴 신장식 대표</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VbVVtai02azRlSWt2VXNTMUotYi1kM1VyZmhBdmV6QU92UnByRGpzUy12Q1pmY0pfaVE4NmNJTEFkWkxKelFjZ0RTM1NDQkoxWDlPSERpSGhiSVnSAWBBVV95cUxNSjhLNGg2Z05jZUZHTTZORTNwb1l0YUtHQWhRT0lrZ3dVbUdOQndnWUJTZVlna0ZFRVM2RG9QdW9YY0pCcFRkbnF3bDhWQlh0d1d6RWdrOHNsMDZHMkhkWDQ?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 01:02:29 GMT",
+        "source": "연합뉴스",
+        "ageHours": 18.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "9aa4d2b5c8fb4ede1464e5218e1da9cf1eec3d7d82700a850b7b2401eedb32f3",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump says government signed deal to sell Red Cross headquarters to his library foundation - CBS News",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxPbFJwZzhRUDJFdFkyWW9hMHFSVlFCN3pMWThwbGxxZFRkNVFRLV9maEc2bmtPMzY5N1lRZy05T1cwdTdFSXZ3RW5QRk9IcDVrNUxVQm4xT211RlBrX1NZZGNJLWx2eGJlWFFHb0NkUmhWSThJX2hSSUhiSGVHR3dMTA?oc=5\" target=\"_blank\">Trump says government signed deal to sell Red Cross headquarters to his library foundation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CBS News</font>",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbFJwZzhRUDJFdFkyWW9hMHFSVlFCN3pMWThwbGxxZFRkNVFRLV9maEc2bmtPMzY5N1lRZy05T1cwdTdFSXZ3RW5QRk9IcDVrNUxVQm4xT211RlBrX1NZZGNJLWx2eGJlWFFHb0NkUmhWSThJX2hSSUhiSGVHR3dMTA?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 18:48:25 GMT",
+        "source": "CBS News",
+        "ageHours": 0.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "61f1fb69f4328eaa839c307a4f5d52fdb73fb5a296827083cd854311acd0f2ea",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump defends Red Cross building deal amid fierce backlash - The Hill",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZjhVMjRoRXE0Tkh5Rm9ySlR5NlFGd1ZkT0JTclhTX1ZLN2NLT0RXTFhTOGh1cXpTMzVRNUl3MWZYcUMyVkFoUlRya1JCUGxLTkxCUC1sLUM5SEpLaXNkRXJ2V2prUFhQOHlPQ0ZQd3NPV0RIZDg2SjhGcFJPMVJjYVhQeU9UN3FE0gGOAUFVX3lxTE9BR2FGZnE2WGpFQzlJbkRZLXQyWVBBVTNSMTJONmQyelFOR08yUFBreGRmdHhJM3hlamxoMGhXbi10WVJfUm91VjNaVXNFNTgzeFdpN19raDVaRTFia0hjQ0pDeWdNZENrZVVqalV2dGtWS3hmN2FxZXFLSVprOE9OOEp2b3RpX2hGVmJFMFE?oc=5\" target=\"_blank\">Trump defends Red Cross building deal amid fierce backlash</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Hill</font>",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZjhVMjRoRXE0Tkh5Rm9ySlR5NlFGd1ZkT0JTclhTX1ZLN2NLT0RXTFhTOGh1cXpTMzVRNUl3MWZYcUMyVkFoUlRya1JCUGxLTkxCUC1sLUM5SEpLaXNkRXJ2V2prUFhQOHlPQ0ZQd3NPV0RIZDg2SjhGcFJPMVJjYVhQeU9UN3FE0gGOAUFVX3lxTE9BR2FGZnE2WGpFQzlJbkRZLXQyWVBBVTNSMTJONmQyelFOR08yUFBreGRmdHhJM3hlamxoMGhXbi10WVJfUm91VjNaVXNFNTgzeFdpN19raDVaRTFia0hjQ0pDeWdNZENrZVVqalV2dGtWS3hmN2FxZXFLSVprOE9OOEp2b3RpX2hGVmJFMFE?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 17:36:00 GMT",
+        "source": "The Hill",
+        "ageHours": 1.7
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "b26a095e82c5c6f67fae626a8c1055ad98c33d105d6de379366f8292cf8646fe",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump says contract signed to purchase Red Cross headquarters - Politico",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOMXJfdDR0Rkt4b2FmVHBVZWVtWkNZMFY4clB5RC0xOE5RcVNNRXpmQkV6VEIyM29NWHAxTXNlQVZVQk9DTDUzemZYUkFFSUhkVXpCVFB6LXY5ZjRqLUdCT09iNGNnMzRPZ0Utci1qU2tUci1XT1JmYVNBVEE3eDlvanc2R3k?oc=5\" target=\"_blank\">Trump says contract signed to purchase Red Cross headquarters</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Politico</font>",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMXJfdDR0Rkt4b2FmVHBVZWVtWkNZMFY4clB5RC0xOE5RcVNNRXpmQkV6VEIyM29NWHAxTXNlQVZVQk9DTDUzemZYUkFFSUhkVXpCVFB6LXY5ZjRqLUdCT09iNGNnMzRPZ0Utci1qU2tUci1XT1JmYVNBVEE3eDlvanc2R3k?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 17:54:00 GMT",
+        "source": "Politico",
+        "ageHours": 1.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "422b4cfc0f9d26d687878771430992c2d5808a4a2c58a1126da81affe5b372cb",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation - NPR",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE41TzhmVjUtemRwZGRKZnU0aFk5Z1RHMGFubWdqLWlydWRKZ19IVlFKb2tnZ2VMSWxjVm15dEF3S2tFYmZrQkk3TFpmTzlWcDdqd2dXaHlOTG9GSHhzUFFlQXdsVFVXNnJaNGdqSUx2eTdkYmdicG1SVjVVWEJHcVE?oc=5\" target=\"_blank\">Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NPR</font>",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41TzhmVjUtemRwZGRKZnU0aFk5Z1RHMGFubWdqLWlydWRKZ19IVlFKb2tnZ2VMSWxjVm15dEF3S2tFYmZrQkk3TFpmTzlWcDdqd2dXaHlOTG9GSHhzUFFlQXdsVFVXNnJaNGdqSUx2eTdkYmdicG1SVjVVWEJHcVE?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 15:48:40 GMT",
+        "source": "NPR",
+        "ageHours": 3.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "b7900e7def8d83a6c79648df016efbbb390eafa4914f7b77712358bc3357926d",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump says he’s turning Red Cross HQ into a White House extension — by selling it to his library foundation - CNN",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxObV9MNjd6Q1pYX2hCLUZzcHlIbjZUSV9EVFU5ckhZYmR2SVVrUU8xR2tla1RyRGZxVHQyRHdsQlA0NFJKVnVDajJkckFKdUdvdV9lbzd0VGlITUVlajRWZjNMT2FodTJndTYtN2pPZF9qUTRYNFJLMVYxVjAtX3hzTE5xZTVvanc?oc=5\" target=\"_blank\">Trump says he’s turning Red Cross HQ into a White House extension — by selling it to his library foundation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNN</font>",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObV9MNjd6Q1pYX2hCLUZzcHlIbjZUSV9EVFU5ckhZYmR2SVVrUU8xR2tla1RyRGZxVHQyRHdsQlA0NFJKVnVDajJkckFKdUdvdV9lbzd0VGlITUVlajRWZjNMT2FodTJndTYtN2pPZF9qUTRYNFJLMVYxVjAtX3hzTE5xZTVvanc?oc=5",
+        "pubDate": "Tue, 22 Dec 2026 17:12:57 GMT",
+        "source": "CNN",
+        "ageHours": 2.1
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "6351eefcb672d2c00f4f5d1636816fbcc84c473bb8a2221bf1dd57114d5ebe9c",
-    "title": "Trump thanks Xi for helping Jacky Liang’s family travel to US for funeral - The Hill",
+    "postId": "918b5f2752f2208813a83c0b6d1f970162c5248f7fbfad0303dbeee56dd919f6",
+    "title": "Family of Jacky Liang in NYC, after Trump works with Mamdani and Xi - USA Today",
     "bot": "jongsuk_pol_bot",
-    "runId": "51046300289",
-    "sentAt": "2026-12-22T11:31:23.063Z"
+    "runId": "51146639961",
+    "sentAt": "2026-12-22T19:17:01.622Z"
   }
 }
