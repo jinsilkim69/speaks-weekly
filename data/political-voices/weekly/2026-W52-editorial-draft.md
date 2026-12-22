@@ -222,3 +222,42 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국 “제2의 조희대 막으려면 법원행정처 폐지해야…지금이 골든타임” - 강원도민일보
+
+- **수집일**: 2026-12-22 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국 “제2의 조희대 막으려면 법원행정처 폐지해야…지금이 골든타임”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVa3Z0eFVYNGc4MWNxUThRUklrV3JTWUtiU2ozMWlBUlhNSWl1Q2k3WVFBMXViTUdpR1dTVEd2c2Nsd2Nfb2hIeWcxY2RQNzZvRVh2N3lpNHNEcFRBMEY4aEc4aS1URzA?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국 "법원행정처 폐지 지금이 골든타임"…野 "빈집털이 하겠다는 것"(종합) - 뉴시스
+
+- **수집일**: 2026-12-22 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국 "법원행정처 폐지 지금이 골든타임"…野 "빈집털이 하겠다는 것"(종합)
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JYk5TVXkweW1qYlgtN283a1JUQ1hPT29JRVJUVU85ODBpYUZMc0ktZjMwajNFbllNQ3BUSXJlejU3SjRjN0Rva3BaMkp1VnhjYnhGbV9FQ3RaX1Y3bTVJUNIBeEFVX3lxTE1EMHMxY3FHZWllY2N1TEx5OHE5d2IzaWdoZ0JTeDdNaGg1QjFRSHdhbFVqZjRPMmVUREE3enRQeWFlRnBkRnNXdERZbWl4dHUybVBVb3kzRUVBdnZqOUJabzR5aTlsQjZsR2JHMUNBY05BSFViX3lZQg?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump thanks Xi for helping Jacky Liang’s family travel to US for funeral - The Hill
+
+- **수집일**: 2026-12-22 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump thanks Xi for helping Jacky Liang’s family travel to US for funeral
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQT213Y01UX2N1ZU1ZYW1UQ2JZbmxtVy1lVWtVMTRXSXliazJueE9JYzFiU2NMaHg5RmxvLUF1YktIUnprNERKbW43NVVjNnJfQjUyYkV1OUhDVmV3LWVYSzdDbW8xZHRHZFdLRkozamFRbnNneGdvZWZEeFQwY2xlamtUXzM1X1pyMHY3VW9UTE9CLUltOHJ2ZlhyenhNTTNyeERnbk1ud1VNdjBWeHJNSGZuZm1JZHNHalQ1Tk1JSGl6VWfSAcgBQVVfeXFMUDY4dGd0Z2djb0cxdVJpTzBWN2lXeDh3N3F6OVA1Q2VwUjMyRTJWQU1VbWlnUEdkdUtmb1VVVDlzVnVKNUF0SzdLUVVIY0ZuNW81eU16M3lXZ2VFUUdmSW5xaVNqOTFDYXZVamZxemRJODRma2xJU1NuNklzX19MX2tpdXFaYktBYU5tUWNDSmVnZzU0bHJIZXZIemtHMzdPTUVMdlJGdDB0Mi1jaS1XZm5uRUhNR2o4cU1OeHVpbHh6OTlQczVSWVk?oc=5)
+
+---
+
