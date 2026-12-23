@@ -339,3 +339,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 "성남집 근저당 비판, 명예훼손" - 한국경제
+
+- **수집일**: 2026-12-23 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 "성남집 근저당 비판, 명예훼손"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RdG9TdWdoZDBDVDZmUWlMUlBDcndid0NmOGtIajBCdE1sX1lpLWhMaHJDWDhTaV9DWmNya0VId0FBSFNwZFhWQnVDTnRtVlVRN05ZZjZ0bXA3UQ?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 글 올린 26분 뒤 한준호도 경고, 결국 임명 강행하나? : 네이버 블로그 - Howl.Link
+
+- **수집일**: 2026-12-23 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 글 올린 26분 뒤 한준호도 경고, 결국 임명 강행하나? : 네이버 블로그
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiO0FVX3lxTE5yb2RlWGpYUzVfY3lGTHQ5RzhHU0lfMkE5OGFOOGdWUXlQWWczejd1V0hTN1lXb1pNTVZz?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령, G20 정상회의 개최지 마이애미로 출국 [뉴시스Pic] - 뉴시스
+
+- **수집일**: 2026-12-23 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령, G20 정상회의 개최지 마이애미로 출국
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnNkZOX0MxWEdlY2lwMDdVeWRjaUxxZGw2Wk5jVmVmWTNLSG9LVG9LX3RiSTBRSEgwZFFPMFpkal9aNVluZUNwQUg3MS1YSmtHSkZlUmZUa0xjRDlONzY5WtIBeEFVX3lxTE1HUld0cE92cFRNa09kcURCYnBfNXMyY29DYms3SmxhWUVQS01IckVvZTJDMzUwT3p3RlFBZUlwb0Vyd0ptcFFGLUZ3ejRfMlVab1gwTDZGc1ptOE8zSG9XOVJVdnBqaWlJZ0lLMDVMZDVNLVVOYTd2LQ?oc=5)
+
+---
+
