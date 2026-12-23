@@ -378,3 +378,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** [이재명과 부동산] 아침 부동산 글 3편에 담긴 대통령의 부동산철학 4가지 [전문] - 데일리브리프
+
+- **수집일**: 2026-12-23 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 아침 부동산 글 3편에 담긴 대통령의 부동산철학 4가지
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE02eXpMODZYRG1QeFh5SUI3YXlqcDJBY19VTlE5ZTFJTDlLWmJ5UDIyM1hTS3FDZXdFVVNhbVJkVlkwYjByNDlCUnFiVEF5T09EQ3laQ0xnazZFbTVMYWdyLUZlUllzckFOV3hQam53?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 전 국민 무료 '모두의 AI' 15일 출격…이재명 대통령 "함께 잘 키워가자" - https://www.2news.co.kr/
+
+- **수집일**: 2026-12-23 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 전 국민 무료 '모두의 AI' 15일 출격…이재명 대통령 "함께 잘 키워가자"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1takJQYUh0WDBlQ3JLR0lla0stSjhwSlVJRmJmWVF6WUJ6dUJ4V3h1STZnSlJLWEZtTUdWZXVjN3RLakwwOXF6YTRvZS1TUGNFSTRuWUc5TTVGeWZzbjJqREVnYm1oUjNv?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 `한준호 허언증은 전염병, 靑도 전염`…`♥문자` 해명에 일침 - 매일신문
+
+- **수집일**: 2026-12-23 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 `한준호 허언증은 전염병, 靑도 전염`…`♥문자` 해명에 일침
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5aZkJwcFpjV3lfN3AyblZIY2VvQlRjaEh4TEQyTjlTTDg0Y1lXbmNCcmxBMWd3ZG9Ec2NLUXNJTDMyUk51OHNtYzJZNTFHWVpSVVBDZE56QVNfYVdPQnJ3RXJB?oc=5)
+
+---
+
