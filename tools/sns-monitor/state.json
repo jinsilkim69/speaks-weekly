@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-23T13:42:43.809Z",
+  "lastCheckedAt": "2026-12-23T19:57:28.434Z",
   "seenPostIds": {
-    "efbee26cae27b3049877bccc35a3be8a878d9118e4714c80f2bead3c3a9db736": {
-      "seenAt": "2026-12-08T09:51:16.503Z",
-      "title": "`반분신` 사과에도… 김민석과 웃는 사진 유출에 웃지 못하는 정청래 - 부산일보",
-      "targetName": "김민석"
-    },
-    "3fb0620333405661d357e3c4a44f9a2dff363fbe18476ff619f816d8a0a87e79": {
-      "seenAt": "2026-12-08T10:31:14.766Z",
-      "title": "정청래, 김민석과 웃는 사진에 “하도 찍자고 해서 찍었는데 유출돼 유감” [이런뉴스] - KBS 뉴스",
-      "targetName": "정청래"
-    },
-    "50df29ddac121bdd90645605248a95e7a9f83a3e92441583132eb648e7ea9e45": {
-      "seenAt": "2026-12-08T10:41:20.291Z",
-      "title": "張 반발에 사관학교 野합동집회 불발? 한동훈 “안 갈 테니 방해 말라” - 시사저널",
-      "targetName": "한동훈"
-    },
     "15e4f2da2106a32721e1223d699d2b9bca54b7c3c48266c7cc4f7c053322a6d9": {
       "seenAt": "2026-12-08T10:41:20.954Z",
       "title": "정청래, 김민석과 웃는 사진에 “하도 찍자고 해서 찍었는데 유출돼 유감” - KBS 뉴스",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-23T13:42:47.376Z",
       "title": "한동훈 `한준호 허언증은 전염병, 靑도 전염`…`♥문자` 해명에 일침 - 매일신문",
       "targetName": "한동훈"
+    },
+    "930c35c9de2dabbcc762e86d4ff0e17505600ef654bfdfd510cf4536e2b0be0f": {
+      "seenAt": "2026-12-23T19:57:30.016Z",
+      "title": "한동훈 “젊을 때 민주화운동 수십년 팔아먹고 영화 누린 정치인들 민주주의 파괴” - 주간경향",
+      "targetName": "한동훈"
+    },
+    "aefdf3d9914d6012e361adf38bb36eb4554e5c61366d747d1407f31f7a01e86b": {
+      "seenAt": "2026-12-23T19:57:30.748Z",
+      "title": "한동훈, 대구과학고 시국선언 경위 조사에 \"고등학생 색출하겠다는 것이냐\" - JTBC",
+      "targetName": "한동훈"
+    },
+    "582f3d46e118666306ab9b48f5ec5a03632dc16e6241042c7259a21233458b19": {
+      "seenAt": "2026-12-23T19:57:31.467Z",
+      "title": "장동혁 집회·오세훈 1인시위·한동훈 토론…보수 주자 '탄핵 반대' 3인3색 - 뉴스1",
+      "targetName": "한동훈"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "930c35c9de2dabbcc762e86d4ff0e17505600ef654bfdfd510cf4536e2b0be0f",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "한동훈 “젊을 때 민주화운동 수십년 팔아먹고 영화 누린 정치인들 민주주의 파괴” - 주간경향",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE53MkVYMG84WlFzdjZuWnF3dlNRQXFNbjVvTXZBMEJqVjZWOS1TRXp5YUVDX0JVbkxJd21GekxLcU5GLW94aXcyOTY1dk4zWnNnRHpmLWRoOWQtM2hrV1E?oc=5\" target=\"_blank\">한동훈 “젊을 때 민주화운동 수십년 팔아먹고 영화 누린 정치인들 민주주의 파괴”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">주간경향</font>",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53MkVYMG84WlFzdjZuWnF3dlNRQXFNbjVvTXZBMEJqVjZWOS1TRXp5YUVDX0JVbkxJd21GekxLcU5GLW94aXcyOTY1dk4zWnNnRHpmLWRoOWQtM2hrV1E?oc=5",
-        "pubDate": "Sun, 13 Dec 2026 06:58:00 GMT",
-        "source": "주간경향",
-        "ageHours": 2.7
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "aefdf3d9914d6012e361adf38bb36eb4554e5c61366d747d1407f31f7a01e86b",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "한동훈, 대구과학고 시국선언 경위 조사에 \"고등학생 색출하겠다는 것이냐\" - JTBC",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE8xVjFsM3NzUU1YMjEtYm5aR0dpQVFrTGZKTlMyckkyRGFOZ2s1RlhUV0RFbUJJT0JOM2JYbzRwZy00WTRvZ2oxdlFNaWtpeEdRZGIwVA?oc=5\" target=\"_blank\">한동훈, 대구과학고 시국선언 경위 조사에 \"고등학생 색출하겠다는 것이냐\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">JTBC</font>",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8xVjFsM3NzUU1YMjEtYm5aR0dpQVFrTGZKTlMyckkyRGFOZ2s1RlhUV0RFbUJJT0JOM2JYbzRwZy00WTRvZ2oxdlFNaWtpeEdRZGIwVA?oc=5",
-        "pubDate": "Sun, 13 Dec 2026 02:30:00 GMT",
-        "source": "JTBC",
-        "ageHours": 7.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "582f3d46e118666306ab9b48f5ec5a03632dc16e6241042c7259a21233458b19",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "장동혁 집회·오세훈 1인시위·한동훈 토론…보수 주자 '탄핵 반대' 3인3색 - 뉴스1",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TZ19yX25oT200djBZbnNrMURVSHJtUkZDemNzbTU5a01VWkNVSm9uamFkVVBOcXVUMW9nVVpqek9aelBrajBoSUdrdHByZjBqc1RISTRxZ3NOQQ?oc=5\" target=\"_blank\">장동혁 집회·오세훈 1인시위·한동훈 토론…보수 주자 '탄핵 반대' 3인3색</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스1</font>",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TZ19yX25oT200djBZbnNrMURVSHJtUkZDemNzbTU5a01VWkNVSm9uamFkVVBOcXVUMW9nVVpqek9aelBrajBoSUdrdHByZjBqc1RISTRxZ3NOQQ?oc=5",
-        "pubDate": "Sun, 13 Dec 2026 04:37:41 GMT",
-        "source": "뉴스1",
-        "ageHours": 5
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "148083d1c819b6ae91331e333e5680be6f95f20abcbbcaf756542f581f937081",
@@ -18605,13 +18557,269 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "b28c454a3d186efabb7ff1a35737cda86fb7d94d4cb8d0cc02e993ce59ce27f2",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "\"이것이야 말로 ‘빛의 혁명’입니다\"…한동훈 SNS에 올라온 영상 [현장영상] - 경기일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZZXZrWk1vOGI5NFkxLWdMVktvcjNCalBsR3dLSlM2U0I2ZUllSDJtOE4xQXdDUXl0Nll2RUFSZ0ozZGROOXY1ZWM1OEhNOF90Q0FvLWVrcjctM0k?oc=5\" target=\"_blank\">\"이것이야 말로 ‘빛의 혁명’입니다\"…한동훈 SNS에 올라온 영상 [현장영상]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">경기일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZZXZrWk1vOGI5NFkxLWdMVktvcjNCalBsR3dLSlM2U0I2ZUllSDJtOE4xQXdDUXl0Nll2RUFSZ0ozZGROOXY1ZWM1OEhNOF90Q0FvLWVrcjctM0k?oc=5",
+        "pubDate": "Wed, 23 Dec 2026 14:20:16 GMT",
+        "source": "경기일보",
+        "ageHours": 5.6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "368ab3473bec3a9aa301c58c9b4adc19777da681963155965c361e7c3d460d08",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "“드루킹보다 심각” vs “나치 정당”…법정서 끝장 충돌한 장동혁·한동훈 - 시사저널",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5hdi1kWnFTNWlESllhN25jb2cxTFpGVXM5MS13QjJDeG5xLXZKTE0ySXJBQUNVU0hkbjNPNjF1WGhCR1hCc3ltWE1kS0dFTWpOcmk4U0RRZnZKaGdyU2FZNFZjelFsc3hrQnpTYVVVY9IBc0FVX3lxTFBYdDZfX3pxa1A4akVXX09kZ2pNNlpvbGxrRUo3YVlUQkd0MUsxbUhhRmNpaUNTVGdXal9ITDVVQmNLWmxYRURsemZWVERQb1FJblAxN284Z2tHTmprNHl0ajBONFUtUmlMdFFMTVNWc1g3Qjg?oc=5\" target=\"_blank\">“드루킹보다 심각” vs “나치 정당”…법정서 끝장 충돌한 장동혁·한동훈</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">시사저널</font>",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5hdi1kWnFTNWlESllhN25jb2cxTFpGVXM5MS13QjJDeG5xLXZKTE0ySXJBQUNVU0hkbjNPNjF1WGhCR1hCc3ltWE1kS0dFTWpOcmk4U0RRZnZKaGdyU2FZNFZjelFsc3hrQnpTYVVVY9IBc0FVX3lxTFBYdDZfX3pxa1A4akVXX09kZ2pNNlpvbGxrRUo3YVlUQkd0MUsxbUhhRmNpaUNTVGdXal9ITDVVQmNLWmxYRURsemZWVERQb1FJblAxN284Z2tHTmprNHl0ajBONFUtUmlMdFFMTVNWc1g3Qjg?oc=5",
+        "pubDate": "Wed, 23 Dec 2026 17:43:49 GMT",
+        "source": "시사저널",
+        "ageHours": 2.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "85fa6b8d49a4a453520645e37c5f78e072735e635473c5ef02e9d9db3cbba7f6",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "‘한동훈 제명 효력정지 가처분’ 첫 심문 임한 장동혁 “심각한 범죄 행위…기각될 것” - 경향신문",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE55eWdnMHM3U2VhZFVMdUljZFNSTU9PNU5sM29tX1o4MFdJUnliYkdiSThscHhzZkx5UUNsOVk3TjlkY0xlNmxQZVUySjVEZEZmTGFueXlQUUxhUWY5TnE40gFfQVVfeXFMTnl5Z2cwczdTZWFkVUx1SWNkU1JNT081Tmwzb21fWjgwV0lSeWJiR2JJOGxweHNmTHlRQ2w5WTdOOWRjTGU2bFBlVTJKNURkRmZMYW55eVBRTGFRZjlOcTg?oc=5\" target=\"_blank\">‘한동훈 제명 효력정지 가처분’ 첫 심문 임한 장동혁 “심각한 범죄 행위…기각될 것”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">경향신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE55eWdnMHM3U2VhZFVMdUljZFNSTU9PNU5sM29tX1o4MFdJUnliYkdiSThscHhzZkx5UUNsOVk3TjlkY0xlNmxQZVUySjVEZEZmTGFueXlQUUxhUWY5TnE40gFfQVVfeXFMTnl5Z2cwczdTZWFkVUx1SWNkU1JNT081Tmwzb21fWjgwV0lSeWJiR2JJOGxweHNmTHlRQ2w5WTdOOWRjTGU2bFBlVTJKNURkRmZMYW55eVBRTGFRZjlOcTg?oc=5",
+        "pubDate": "Wed, 23 Dec 2026 11:47:00 GMT",
+        "source": "경향신문",
+        "ageHours": 8.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "f1ec27cb7268ac92f67cace3c0f682fb4651c06f3f387b7e9f7fd587d621f0fe",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "한동훈 의원, 금융기관 서울 잔류에 김민석 대표 겨냥 “정치적 계산 없나” - 대전일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE9JN3BKTWRWMGRJeG56cGdGaHc3dFZNbVVoczVJLWRvZVpiYWFRMVR2MnNEQ2xseENpeEVOOUROc2ZFY1QwR1F6dlhSV0Z1SWs1bWhycEJoM0xIemEyRHRNUmNkY1BlRS1SR3BBamFMSQ?oc=5\" target=\"_blank\">한동훈 의원, 금융기관 서울 잔류에 김민석 대표 겨냥 “정치적 계산 없나”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">대전일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9JN3BKTWRWMGRJeG56cGdGaHc3dFZNbVVoczVJLWRvZVpiYWFRMVR2MnNEQ2xseENpeEVOOUROc2ZFY1QwR1F6dlhSV0Z1SWs1bWhycEJoM0xIemEyRHRNUmNkY1BlRS1SR3BBamFMSQ?oc=5",
+        "pubDate": "Wed, 23 Dec 2026 12:56:00 GMT",
+        "source": "대전일보",
+        "ageHours": 7
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "01e3c01f5312cf1009fc538b1c264ee39f215452c48c5e1492ed02c239d1a3cd",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "조희대 탄핵 앞장선 정청래·조국당, 뒷감당은 김민석? - 시사오늘",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE5POWcwckxBb01DaWVnbWF1clA4TUoxb19hQ0liT2o3YnptYWNMcmFJVzhDbTM1ZF9CWkIzUG1ScFF3SFJ4OFdELW1xU3VpNEpXeWt5SlBRcGtUMHRKNEpjN0Z1Rl8tbzNwQVI4?oc=5\" target=\"_blank\">조희대 탄핵 앞장선 정청래·조국당, 뒷감당은 김민석?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">시사오늘</font>",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5POWcwckxBb01DaWVnbWF1clA4TUoxb19hQ0liT2o3YnptYWNMcmFJVzhDbTM1ZF9CWkIzUG1ScFF3SFJ4OFdELW1xU3VpNEpXeWt5SlBRcGtUMHRKNEpjN0Z1Rl8tbzNwQVI4?oc=5",
+        "pubDate": "Wed, 23 Dec 2026 05:42:30 GMT",
+        "source": "시사오늘",
+        "ageHours": 14.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "cb9548d2d479cec6bf7be2eef84cce8b74ab50187fb61a86267d330a9228d686",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국혁신당, 전남광주에 제2당사…호남 민심 공략 본격화 - KBC광주방송",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aU3hKeXZGY2VfSjFYQmVack1mQTdmX0tVTFRoUk9jN1FKWWJxc3doRTVwNFdyQzQ2aUstZ3NBODhWMGpjRE8tM2s3YTBrRG1KNFhSaTh1WjVzRzNROUhfdQ?oc=5\" target=\"_blank\">조국혁신당, 전남광주에 제2당사…호남 민심 공략 본격화</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBC광주방송</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aU3hKeXZGY2VfSjFYQmVack1mQTdmX0tVTFRoUk9jN1FKWWJxc3doRTVwNFdyQzQ2aUstZ3NBODhWMGpjRE8tM2s3YTBrRG1KNFhSaTh1WjVzRzNROUhfdQ?oc=5",
+        "pubDate": "Wed, 23 Dec 2026 06:32:14 GMT",
+        "source": "KBC광주방송",
+        "ageHours": 13.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "d7a6c2b01923818205c0bbbb7c1353f76fb5df2b5376025eeca5591ef9248681",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "[나눔트렌드] 조국혁신당, 2년 연속 구세군 자선냄비 봉사활동 - 베이비뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBvNFl3ajluZmpISkFqQjZlSTlNZTZwLWhsQjUxRktubmk0YnhFUjNkUmhYYTdrd2swekRvNFJPakF4dURGV0JHb3ZORUw3aHF2Q0ZlMkNES1ZXUnYxSzV5em81QWc5Y2lNZExsUw?oc=5\" target=\"_blank\">[나눔트렌드] 조국혁신당, 2년 연속 구세군 자선냄비 봉사활동</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">베이비뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvNFl3ajluZmpISkFqQjZlSTlNZTZwLWhsQjUxRktubmk0YnhFUjNkUmhYYTdrd2swekRvNFJPakF4dURGV0JHb3ZORUw3aHF2Q0ZlMkNES1ZXUnYxSzV5em81QWc5Y2lNZExsUw?oc=5",
+        "pubDate": "Wed, 23 Dec 2026 13:40:02 GMT",
+        "source": "베이비뉴스",
+        "ageHours": 6.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "3c23c0654bf58e4f2706139042f16fe83529e13d77a4f471a19d3c9b43be3206",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "발언하는 조국혁신당 신장식 대표 - 연합뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HWmhGNUVjZDF0SUZXMXR4MEx2Z1d5dXpaQjZlU0V2OEdwdjEzeWdfOGFaeld3ekRhTER5ZVRFZ1NOUkRCNXlDbElQeXhZSEdQWjByR0JKUHZNT2_SAWBBVV95cUxOd0pQY2NWTEV1dEpzY1hGSDdRbGJvRW9lSzZfZy1WSDQ1aVFNX2swS2ZGU083U1ZrRktKaEJ3OFNuZWx4eklwNGZiX1VvTGVzU2ViVEdYdjZqSGViWmFWWno?oc=5\" target=\"_blank\">발언하는 조국혁신당 신장식 대표</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HWmhGNUVjZDF0SUZXMXR4MEx2Z1d5dXpaQjZlU0V2OEdwdjEzeWdfOGFaeld3ekRhTER5ZVRFZ1NOUkRCNXlDbElQeXhZSEdQWjByR0JKUHZNT2_SAWBBVV95cUxOd0pQY2NWTEV1dEpzY1hGSDdRbGJvRW9lSzZfZy1WSDQ1aVFNX2swS2ZGU083U1ZrRktKaEJ3OFNuZWx4eklwNGZiX1VvTGVzU2ViVEdYdjZqSGViWmFWWno?oc=5",
+        "pubDate": "Wed, 23 Dec 2026 04:52:20 GMT",
+        "source": "연합뉴스",
+        "ageHours": 15.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "ce859dd22729367751a9ceda3e892bf7af22e8a92fe210e1d0f6be072f9a1c41",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "분단된 조국, 두 개의 시상식… 토마스 만은 무엇을 남기려 했나 [영화 리뷰] - 서울신문",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE5kZXlFbmw2QzljbXRWOEZndG5wTWFYblFRY3U5WG9oUHlseTA3ZGs2ZXRsdGdMS0NzTXF2UXpFeVZyQmQtQ1o5cTFVeWE5OW9Fb1N3WS1MQkp6ZkNienhrUV9XbGJwSVBFaFFscm5EVzFfTnM?oc=5\" target=\"_blank\">분단된 조국, 두 개의 시상식… 토마스 만은 무엇을 남기려 했나 [영화 리뷰]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">서울신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kZXlFbmw2QzljbXRWOEZndG5wTWFYblFRY3U5WG9oUHlseTA3ZGs2ZXRsdGdMS0NzTXF2UXpFeVZyQmQtQ1o5cTFVeWE5OW9Fb1N3WS1MQkp6ZkNienhrUV9XbGJwSVBFaFFscm5EVzFfTnM?oc=5",
+        "pubDate": "Wed, 23 Dec 2026 15:47:38 GMT",
+        "source": "서울신문",
+        "ageHours": 4.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "c6a5680f579073928e70fcc25b749bf12f2d1625cba18f3f4b1752138cb14b49",
+        "targetId": "shin_jangsik",
+        "targetName": "신장식",
+        "targetTitle": "조국혁신당 원내대변인",
+        "title": "발언하는 조국혁신당 신장식 대표 - 연합뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HWmhGNUVjZDF0SUZXMXR4MEx2Z1d5dXpaQjZlU0V2OEdwdjEzeWdfOGFaeld3ekRhTER5ZVRFZ1NOUkRCNXlDbElQeXhZSEdQWjByR0JKUHZNT2_SAWBBVV95cUxOd0pQY2NWTEV1dEpzY1hGSDdRbGJvRW9lSzZfZy1WSDQ1aVFNX2swS2ZGU083U1ZrRktKaEJ3OFNuZWx4eklwNGZiX1VvTGVzU2ViVEdYdjZqSGViWmFWWno?oc=5\" target=\"_blank\">발언하는 조국혁신당 신장식 대표</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HWmhGNUVjZDF0SUZXMXR4MEx2Z1d5dXpaQjZlU0V2OEdwdjEzeWdfOGFaeld3ekRhTER5ZVRFZ1NOUkRCNXlDbElQeXhZSEdQWjByR0JKUHZNT2_SAWBBVV95cUxOd0pQY2NWTEV1dEpzY1hGSDdRbGJvRW9lSzZfZy1WSDQ1aVFNX2swS2ZGU083U1ZrRktKaEJ3OFNuZWx4eklwNGZiX1VvTGVzU2ViVEdYdjZqSGViWmFWWno?oc=5",
+        "pubDate": "Wed, 23 Dec 2026 04:52:20 GMT",
+        "source": "연합뉴스",
+        "ageHours": 15.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "963e2a463eb97db4e268cd9cf37bfe80d12c29604f9c33b4575b9387426effb2",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump remembers Clint Eastwood: ‘The coolest of them all’ - The Hill",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxPdUkzSThxNE9xdGFiZDhYZVVsSHFsZFZoUk1kV3cxdlBvaW1DQ3hzdURnc0FPOTB1QmxCekE1YVM3amxqa0hHdHRhZGNKUGo0RmNfUkFZRlRnMDltVWNEQTVyTDhIQzFfQzVxOGhYZGNZOUJwS2gtQ3JIeXRGSEJzNXVTc9IBiAFBVV95cUxPSlFKZFJnT1V6dGRHV2pUcEZzY1JDZU9kdXlaQTVSVlFIbjIybVhZZW9jdnFSMFRRWWFsVER5VkxRUFIybmRWeVNWY0FUdlk2cnJ5V1lLalVBNWdQd2FSQ0t5WkEyZ2Jxa3IySDNQQUVfZU1KdWd4bkFiLUhHNFR2TzNPU1lvOVFs?oc=5\" target=\"_blank\">Trump remembers Clint Eastwood: ‘The coolest of them all’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Hill</font>",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdUkzSThxNE9xdGFiZDhYZVVsSHFsZFZoUk1kV3cxdlBvaW1DQ3hzdURnc0FPOTB1QmxCekE1YVM3amxqa0hHdHRhZGNKUGo0RmNfUkFZRlRnMDltVWNEQTVyTDhIQzFfQzVxOGhYZGNZOUJwS2gtQ3JIeXRGSEJzNXVTc9IBiAFBVV95cUxPSlFKZFJnT1V6dGRHV2pUcEZzY1JDZU9kdXlaQTVSVlFIbjIybVhZZW9jdnFSMFRRWWFsVER5VkxRUFIybmRWeVNWY0FUdlk2cnJ5V1lLalVBNWdQd2FSQ0t5WkEyZ2Jxa3IySDNQQUVfZU1KdWd4bkFiLUhHNFR2TzNPU1lvOVFs?oc=5",
+        "pubDate": "Wed, 23 Dec 2026 14:51:00 GMT",
+        "source": "The Hill",
+        "ageHours": 5.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "fa489d2b145df695c2844ef1a00ddb6431d89b8b2cf9b7a719276cdcdf67b4a1",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump Dusts Off Clint Eastwood’s 2012 Empty Chair Obama Skit to Remember Late Actor - Mediaite",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxONTV2anpBUXJGSWRLSzBwVUdxN292d2hENXU1RVo1ci1yRWZPaThyYkZqemFQeGozWlByN3g3RTZ3MERJSVllVk1IUExnQ1poOElId21HOUJZTWRrN1dEckJ3R2J3clFmdmk5alhiRHZodXVpR2NEdHJodnhiVkhBaUJIOHVuX1RHUkRtR1I0RkhJSnVoaWlxZXI2OUZZOVZScGw1ZUZ1eW1mNGtqYTdvRnQ0aWEtUQ?oc=5\" target=\"_blank\">Trump Dusts Off Clint Eastwood’s 2012 Empty Chair Obama Skit to Remember Late Actor</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mediaite</font>",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONTV2anpBUXJGSWRLSzBwVUdxN292d2hENXU1RVo1ci1yRWZPaThyYkZqemFQeGozWlByN3g3RTZ3MERJSVllVk1IUExnQ1poOElId21HOUJZTWRrN1dEckJ3R2J3clFmdmk5alhiRHZodXVpR2NEdHJodnhiVkhBaUJIOHVuX1RHUkRtR1I0RkhJSnVoaWlxZXI2OUZZOVZScGw1ZUZ1eW1mNGtqYTdvRnQ0aWEtUQ?oc=5",
+        "pubDate": "Wed, 23 Dec 2026 11:55:00 GMT",
+        "source": "Mediaite",
+        "ageHours": 8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "2b3ffca4a40535270006153d63fc95887b0f9a79f012816a53ce1b47bb25406c",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "President Trump Marks Clint Eastwood’s Death With Clips From Infamous 2012 RNC Speech - The Hollywood Reporter",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbHVIUmIwcXlhakdPMWNWOWxNSjd2SmhGT3pLdTQ2M0tVXzJBOHY1TEhLY2tCazdXc1BWV05wWFF4SXgtZXkxM3N5bGVaYXdaOGxUQkpicklFdzd3eng1MjVmR1JkSHZTbFBzbkdLOHRWTFZlNW1JeG51RUNBeGxPQkxybkhPWDVnTzRnZ2VrVVF1VGl0ZFRfWHFBX2VVREhKeE9kcDhHNVQ2R3llNks5cy02TmtJcEQx?oc=5\" target=\"_blank\">President Trump Marks Clint Eastwood’s Death With Clips From Infamous 2012 RNC Speech</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Hollywood Reporter</font>",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbHVIUmIwcXlhakdPMWNWOWxNSjd2SmhGT3pLdTQ2M0tVXzJBOHY1TEhLY2tCazdXc1BWV05wWFF4SXgtZXkxM3N5bGVaYXdaOGxUQkpicklFdzd3eng1MjVmR1JkSHZTbFBzbkdLOHRWTFZlNW1JeG51RUNBeGxPQkxybkhPWDVnTzRnZ2VrVVF1VGl0ZFRfWHFBX2VVREhKeE9kcDhHNVQ2R3llNks5cy02TmtJcEQx?oc=5",
+        "pubDate": "Wed, 23 Dec 2026 19:23:02 GMT",
+        "source": "The Hollywood Reporter",
+        "ageHours": 0.6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "5bf98b66c5bcad430575c1dbb34bcd8e2bd5fc29bb40e9969ce86897438e866d",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump lauds Clint Eastwood's conservative politics after actor's death - Reuters",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPaTBpWWQ3X01OQ2FqRE40V1ZBT2U2bTIzU19QS1dZMk1mVzYyRENscnFoRWVnaHp3cXRLX3hUNVhGd05TNWNjNHBadzUycExxMXplbHBRVXMyRGt6QjMwZmM0VVI4cldrclQyTzdrSjNEQTE2aE9xd05hdW9uWlB1cnkyazFCU0NXWVVqU1NISW1GZVpQUkRHQkN2blhOS005YW1VeHpVazZjYi14M0IxNk1DVQ?oc=5\" target=\"_blank\">Trump lauds Clint Eastwood's conservative politics after actor's death</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaTBpWWQ3X01OQ2FqRE40V1ZBT2U2bTIzU19QS1dZMk1mVzYyRENscnFoRWVnaHp3cXRLX3hUNVhGd05TNWNjNHBadzUycExxMXplbHBRVXMyRGt6QjMwZmM0VVI4cldrclQyTzdrSjNEQTE2aE9xd05hdW9uWlB1cnkyazFCU0NXWVVqU1NISW1GZVpQUkRHQkN2blhOS005YW1VeHpVazZjYi14M0IxNk1DVQ?oc=5",
+        "pubDate": "Wed, 23 Dec 2026 16:05:37 GMT",
+        "source": "Reuters",
+        "ageHours": 3.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "72bd6e0ea270dd84272a837e0fd1c686fbc44f437c91a01d4613d098fa61e3b4",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump Remembers Clint Eastwood By Posting His \"Empty Chair\" Speech - Deadline",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE8wa250U1pHNVRMeUpibGRWM0Z3N1dqLWluMGNWcW15NDRhTy1zV2dVbGRJQndNSGhRb0d6WVYyMGdYOHBmb0VXQUFLa0MzUE9KN0pxNGlxTEV6VkNBRDFGX1NLcDBLQXMxcjE4MDBLRFVvR1I4VTBQMmhhdDExZw?oc=5\" target=\"_blank\">Trump Remembers Clint Eastwood By Posting His \"Empty Chair\" Speech</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Deadline</font>",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8wa250U1pHNVRMeUpibGRWM0Z3N1dqLWluMGNWcW15NDRhTy1zV2dVbGRJQndNSGhRb0d6WVYyMGdYOHBmb0VXQUFLa0MzUE9KN0pxNGlxTEV6VkNBRDFGX1NLcDBLQXMxcjE4MDBLRFVvR1I4VTBQMmhhdDExZw?oc=5",
+        "pubDate": "Wed, 23 Dec 2026 13:49:00 GMT",
+        "source": "Deadline",
+        "ageHours": 6.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "f444d08c536736f34073311a8649e96b2abc0b89e936649a62bdfc242efcabda",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump Library foundation buying Red Cross HQ for White House 'expansion' - USA Today",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNTWtYUFVVcGdjQmJIMHFBbDgzeGJfcTNxb1k5NU9wRXBuTEVqQXgxOGJaUmQ0VlpKVXZnMzk0aDZGaTBoSnprcFVMMHFBeXlWcVZUQkpIZ0daM2ZqeUJjRUoySXNaMGZ6YlBkRGNTWGNCS1lReVd0dlNnRnJvOTljcTMxbno4N2RmTFgtQkNIRXp4NEJhTXVybjVIRHM3QUIyVlIxNEx3?oc=5\" target=\"_blank\">Trump Library foundation buying Red Cross HQ for White House 'expansion'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">USA Today</font>",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTWtYUFVVcGdjQmJIMHFBbDgzeGJfcTNxb1k5NU9wRXBuTEVqQXgxOGJaUmQ0VlpKVXZnMzk0aDZGaTBoSnprcFVMMHFBeXlWcVZUQkpIZ0daM2ZqeUJjRUoySXNaMGZ6YlBkRGNTWGNCS1lReVd0dlNnRnJvOTljcTMxbno4N2RmTFgtQkNIRXp4NEJhTXVybjVIRHM3QUIyVlIxNEx3?oc=5",
+        "pubDate": "Wed, 23 Dec 2026 16:29:00 GMT",
+        "source": "USA Today",
+        "ageHours": 3.5
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "0bcbeb99481729896f98a80f4b0e6948cbae3de8b50f25e84455aa862811fde5",
-    "title": "한동훈 `한준호 허언증은 전염병, 靑도 전염`…`♥문자` 해명에 일침 - 매일신문",
+    "postId": "582f3d46e118666306ab9b48f5ec5a03632dc16e6241042c7259a21233458b19",
+    "title": "장동혁 집회·오세훈 1인시위·한동훈 토론…보수 주자 '탄핵 반대' 3인3색 - 뉴스1",
     "bot": "jongsuk_pol_bot",
-    "runId": "51346681612",
-    "sentAt": "2026-12-23T13:42:46.986Z"
+    "runId": "51424710317",
+    "sentAt": "2026-12-23T19:57:31.101Z"
   }
 }

@@ -417,3 +417,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 “젊을 때 민주화운동 수십년 팔아먹고 영화 누린 정치인들 민주주의 파괴” - 주간경향
+
+- **수집일**: 2026-12-24 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 “젊을 때 민주화운동 수십년 팔아먹고 영화 누린 정치인들 민주주의 파괴”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE53MkVYMG84WlFzdjZuWnF3dlNRQXFNbjVvTXZBMEJqVjZWOS1TRXp5YUVDX0JVbkxJd21GekxLcU5GLW94aXcyOTY1dk4zWnNnRHpmLWRoOWQtM2hrV1E?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈, 대구과학고 시국선언 경위 조사에 "고등학생 색출하겠다는 것이냐" - JTBC
+
+- **수집일**: 2026-12-24 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈, 대구과학고 시국선언 경위 조사에 "고등학생 색출하겠다는 것이냐"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVEFVX3lxTE8xVjFsM3NzUU1YMjEtYm5aR0dpQVFrTGZKTlMyckkyRGFOZ2s1RlhUV0RFbUJJT0JOM2JYbzRwZy00WTRvZ2oxdlFNaWtpeEdRZGIwVA?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 장동혁 집회·오세훈 1인시위·한동훈 토론…보수 주자 '탄핵 반대' 3인3색 - 뉴스1
+
+- **수집일**: 2026-12-24 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 장동혁 집회·오세훈 1인시위·한동훈 토론…보수 주자 '탄핵 반대' 3인3색
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TZ19yX25oT200djBZbnNrMURVSHJtUkZDemNzbTU5a01VWkNVSm9uamFkVVBOcXVUMW9nVVpqek9aelBrajBoSUdrdHByZjBqc1RISTRxZ3NOQQ?oc=5)
+
+---
+
