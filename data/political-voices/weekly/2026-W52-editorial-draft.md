@@ -560,3 +560,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 "당론은 당론, 지켜야 할 선 있다"…與, 내부 잡도리 나서나 - 프레시안
+
+- **수집일**: 2026-12-25 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "당론은 당론, 지켜야 할 선 있다"…與, 내부 잡도리 나서나
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMif0FVX3lxTE5LUnlaVFNKbWplRFZYc0lpWTdYNDhhVWYyRzNJWTZCcnllZVJFdmFHZEdXZ0xXSTAySDNzZ0VTZVNXVm9aTFNBU3I2bVhtZncydDB3VVktZXZETlBYODF5elBNbmhNMEhVZW9BRjd5TU9QVHIyMU9QVUtHWFZaUG8?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석, 곽상언·정청래 등 겨냥?…"당론은 당론, 자유 의견에도 선 있어" - KBC광주방송
+
+- **수집일**: 2026-12-25 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석, 곽상언·정청래 등 겨냥?…"당론은 당론, 자유 의견에도 선 있어"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5ZzRkY3dJWnFnZExyd1U1M1UyRUdXT2NIU1AtZHFkSDU4ZXhHcGRsNm1rb1FNZjR5bHBjOUZ0QU9DU0FVTWlsaHA1M2pYLVpLQ0UwdWVmRmxyM0JaU3hUNg?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 “당론은 당론…당인 자유의견에 지켜야 할 선 있다” - 채널A
+
+- **수집일**: 2026-12-25 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 “당론은 당론…당인 자유의견에 지켜야 할 선 있다”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiY0FVX3lxTE4zOWxjS3lHaHI2VHpZNnZkMnktS3BIUFdiSFd4cWxxSTlfU2I4UVFxdXBENGFvdzlqRjg5a2hmQklZSGh0MUN3SnVsOGhISTY1YWs5VkFuUy1TQld3OXdCQ3o4b9IBY0FVX3lxTE4zOWxjS3lHaHI2VHpZNnZkMnktS3BIUFdiSFd4cWxxSTlfU2I4UVFxdXBENGFvdzlqRjg5a2hmQklZSGh0MUN3SnVsOGhISTY1YWs5VkFuUy1TQld3OXdCQ3o4bw?oc=5)
+
+---
+

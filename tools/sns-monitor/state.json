@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-24T15:41:19.619Z",
+  "lastCheckedAt": "2026-12-24T21:17:45.848Z",
   "seenPostIds": {
-    "5a15e4d779ef2eb5f5cb4f3d9a2c4f86cfcd647a2a3b20a6c9a99b40835b375e": {
-      "seenAt": "2026-12-08T11:51:16.092Z",
-      "title": "US shutdown threat: Can Trump pull troops globally, cut Ukraine aid? - Al Jazeera",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "fefd8e7da570efcd8f709aea52e5a78a011c0bbced8ec1c69f0e21b3803e42d9": {
-      "seenAt": "2026-12-08T12:01:16.692Z",
-      "title": "한동훈 “이게 조희대 탄핵 사유? 민주당 미쳐가” - 위키트리",
-      "targetName": "한동훈"
-    },
-    "8e19fa8eb1e6a21f062af7441dae36af29ad19bcae66fca3b158e3ba39a9924a": {
-      "seenAt": "2026-12-08T12:01:17.398Z",
-      "title": "한동훈, 與의총에 실시간 유튜브로 반박…\"KGB 공소장 같아\" - 연합뉴스",
-      "targetName": "한동훈"
-    },
     "29a7db862320eec602facff375daf5871b36d15982176c7c22dfd6ca54dbe8d2": {
       "seenAt": "2026-12-08T12:01:18.158Z",
       "title": "Panicked Trump Issues ‘Last Chance’ Demand in Morning Meltdown - The Daily Beast",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-24T15:41:23.059Z",
       "title": "김민석 “당론은 당론…자유 의견에는 지켜야 할 선 있어” - KBS 뉴스",
       "targetName": "김민석"
+    },
+    "63f869935d2d00d4d745556013355485a350218c9b538b686e3c59a322e9dfea": {
+      "seenAt": "2026-12-24T21:17:47.076Z",
+      "title": "김민석 \"당론은 당론, 지켜야 할 선 있다\"…與, 내부 잡도리 나서나 - 프레시안",
+      "targetName": "김민석"
+    },
+    "c42f096318f24a0f0fe98aec2ef808d89a43cc4e01095c786cfc883b5be2c07b": {
+      "seenAt": "2026-12-24T21:17:47.721Z",
+      "title": "김민석, 곽상언·정청래 등 겨냥?…\"당론은 당론, 자유 의견에도 선 있어\" - KBC광주방송",
+      "targetName": "김민석"
+    },
+    "c3aa7059db3e725a5af22f439eb4de88fc300cc68f3f5e96961cce3f0fd2564d": {
+      "seenAt": "2026-12-24T21:17:48.388Z",
+      "title": "김민석 “당론은 당론…당인 자유의견에 지켜야 할 선 있다” - 채널A",
+      "targetName": "김민석"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "63f869935d2d00d4d745556013355485a350218c9b538b686e3c59a322e9dfea",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "김민석 \"당론은 당론, 지켜야 할 선 있다\"…與, 내부 잡도리 나서나 - 프레시안",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5LUnlaVFNKbWplRFZYc0lpWTdYNDhhVWYyRzNJWTZCcnllZVJFdmFHZEdXZ0xXSTAySDNzZ0VTZVNXVm9aTFNBU3I2bVhtZncydDB3VVktZXZETlBYODF5elBNbmhNMEhVZW9BRjd5TU9QVHIyMU9QVUtHWFZaUG8?oc=5\" target=\"_blank\">김민석 \"당론은 당론, 지켜야 할 선 있다\"…與, 내부 잡도리 나서나</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">프레시안</font>",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LUnlaVFNKbWplRFZYc0lpWTdYNDhhVWYyRzNJWTZCcnllZVJFdmFHZEdXZ0xXSTAySDNzZ0VTZVNXVm9aTFNBU3I2bVhtZncydDB3VVktZXZETlBYODF5elBNbmhNMEhVZW9BRjd5TU9QVHIyMU9QVUtHWFZaUG8?oc=5",
-        "pubDate": "Sun, 13 Dec 2026 09:15:19 GMT",
-        "source": "프레시안",
-        "ageHours": 0.4
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "c42f096318f24a0f0fe98aec2ef808d89a43cc4e01095c786cfc883b5be2c07b",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "김민석, 곽상언·정청래 등 겨냥?…\"당론은 당론, 자유 의견에도 선 있어\" - KBC광주방송",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5ZzRkY3dJWnFnZExyd1U1M1UyRUdXT2NIU1AtZHFkSDU4ZXhHcGRsNm1rb1FNZjR5bHBjOUZ0QU9DU0FVTWlsaHA1M2pYLVpLQ0UwdWVmRmxyM0JaU3hUNg?oc=5\" target=\"_blank\">김민석, 곽상언·정청래 등 겨냥?…\"당론은 당론, 자유 의견에도 선 있어\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBC광주방송</font>",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5ZzRkY3dJWnFnZExyd1U1M1UyRUdXT2NIU1AtZHFkSDU4ZXhHcGRsNm1rb1FNZjR5bHBjOUZ0QU9DU0FVTWlsaHA1M2pYLVpLQ0UwdWVmRmxyM0JaU3hUNg?oc=5",
-        "pubDate": "Sun, 13 Dec 2026 04:36:15 GMT",
-        "source": "KBC광주방송",
-        "ageHours": 5.1
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "c3aa7059db3e725a5af22f439eb4de88fc300cc68f3f5e96961cce3f0fd2564d",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "김민석 “당론은 당론…당인 자유의견에 지켜야 할 선 있다” - 채널A",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE4zOWxjS3lHaHI2VHpZNnZkMnktS3BIUFdiSFd4cWxxSTlfU2I4UVFxdXBENGFvdzlqRjg5a2hmQklZSGh0MUN3SnVsOGhISTY1YWs5VkFuUy1TQld3OXdCQ3o4b9IBY0FVX3lxTE4zOWxjS3lHaHI2VHpZNnZkMnktS3BIUFdiSFd4cWxxSTlfU2I4UVFxdXBENGFvdzlqRjg5a2hmQklZSGh0MUN3SnVsOGhISTY1YWs5VkFuUy1TQld3OXdCQ3o4bw?oc=5\" target=\"_blank\">김민석 “당론은 당론…당인 자유의견에 지켜야 할 선 있다”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">채널A</font>",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4zOWxjS3lHaHI2VHpZNnZkMnktS3BIUFdiSFd4cWxxSTlfU2I4UVFxdXBENGFvdzlqRjg5a2hmQklZSGh0MUN3SnVsOGhISTY1YWs5VkFuUy1TQld3OXdCQ3o4b9IBY0FVX3lxTE4zOWxjS3lHaHI2VHpZNnZkMnktS3BIUFdiSFd4cWxxSTlfU2I4UVFxdXBENGFvdzlqRjg5a2hmQklZSGh0MUN3SnVsOGhISTY1YWs5VkFuUy1TQld3OXdCQ3o4bw?oc=5",
-        "pubDate": "Sun, 13 Dec 2026 04:44:00 GMT",
-        "source": "채널A",
-        "ageHours": 4.9
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "d1635e1b60a76d5c88b0319d4d9b6c22717e6469ded4482f8ec27b5b0fb406e0",
@@ -19935,13 +19887,125 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "1350c5bf2db9cf8573a6b43f84188eed03d5e86f9630506f2ce7fa9ad7e6f4af",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "김민석 친형, 대학생들 향해 “반지성의 극치…美 뒷배 공작 의심” - 중앙일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RNVNKcUdUX2k0MTFsWFJsa1dqR0ltbXpyRDV3dUNlTENfU0d3cXIwbUlOQXZXcV9tNmZCUzZsMUpHQ2F1N1pSR0hnYzJmMUNTc3pabU5B?oc=5\" target=\"_blank\">김민석 친형, 대학생들 향해 “반지성의 극치…美 뒷배 공작 의심”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중앙일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RNVNKcUdUX2k0MTFsWFJsa1dqR0ltbXpyRDV3dUNlTENfU0d3cXIwbUlOQXZXcV9tNmZCUzZsMUpHQ2F1N1pSR0hnYzJmMUNTc3pabU5B?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 12:03:01 GMT",
+        "source": "중앙일보",
+        "ageHours": 9.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "664f35238adcde806a4f53343cfaa9f38b2f7524de579908f7336d636d02746a",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "‘김민석 친형’ 김민웅, 대학생들에 “반지성의 극치…파시즘 등장 예고” - 시사저널",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFBkcWlVbGRJX1FKODZCUjhtMHVId01KVW5yZWlnTDlxcWE1dHplUkFEdXA0SFpIMjFDTFptQk5XWlBYb3VJVXVfOFE1Z3otN1hhbzJ0WmdITUN3REdnWXVBM2VTNWd0WmJuU0doSlViWdIBc0FVX3lxTE5JYWYybDAyNFlTQmZTQU1Mb09PQzQxT0l1WkhPMkZXSko3aEJrbWh6RFBRNktDWVNLT2QybkRnbDh3X0xRYnBPRWNTVWVCT1U3Q0tvTlhJMmVYeEJtc19EMk9INVFiaEtya3k0czdKYmtOdVU?oc=5\" target=\"_blank\">‘김민석 친형’ 김민웅, 대학생들에 “반지성의 극치…파시즘 등장 예고”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">시사저널</font>",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkcWlVbGRJX1FKODZCUjhtMHVId01KVW5yZWlnTDlxcWE1dHplUkFEdXA0SFpIMjFDTFptQk5XWlBYb3VJVXVfOFE1Z3otN1hhbzJ0WmdITUN3REdnWXVBM2VTNWd0WmJuU0doSlViWdIBc0FVX3lxTE5JYWYybDAyNFlTQmZTQU1Mb09PQzQxT0l1WkhPMkZXSko3aEJrbWh6RFBRNktDWVNLT2QybkRnbDh3X0xRYnBPRWNTVWVCT1U3Q0tvTlhJMmVYeEJtc19EMk9INVFiaEtya3k0czdKYmtOdVU?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 11:55:33 GMT",
+        "source": "시사저널",
+        "ageHours": 9.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "3956f35d0bb13be0214cca1912001380716777c5dc19e2777f6ea4f5d9824e4b",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "김민석 친형 김민웅 대학생 비판...“반지성의 극치…파시즘 등장 예고” - CBC뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE53X3UxR2NQelNkUkM2ejZDRk5DTUthcWpKUlh6RHNPbk1WaW94MTBZdjJKT19JN2VEcURvdjNIWTdteUhURzRSaF9rdmE2ZUN6UW91SjhDY0szeUR1OHBBSklHalBNV2lQ?oc=5\" target=\"_blank\">김민석 친형 김민웅 대학생 비판...“반지성의 극치…파시즘 등장 예고”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CBC뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53X3UxR2NQelNkUkM2ejZDRk5DTUthcWpKUlh6RHNPbk1WaW94MTBZdjJKT19JN2VEcURvdjNIWTdteUhURzRSaF9rdmE2ZUN6UW91SjhDY0szeUR1OHBBSklHalBNV2lQ?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 13:50:00 GMT",
+        "source": "CBC뉴스",
+        "ageHours": 7.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "ce48585b51d05d4e58a661764bfc0def9efdd4fe13c58d42c15b9ff9d3f08365",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Did Trump post that no one has sacrificed more for Christianity than him? - Snopes.com",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE4yQlV4VzFGSzF6ZW00NC1Ic1JvRGRiMThjcDNHbGhxU1NWaV9uRE1jWFV5dExhZWVRcV9xX01VVFRoN3RpZ3UxWjRZREltSzBrSVBLX3ZvdVBaMUVTNTM3WjRrNTUzVGFIc3BIN2l0WQ?oc=5\" target=\"_blank\">Did Trump post that no one has sacrificed more for Christianity than him?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Snopes.com</font>",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yQlV4VzFGSzF6ZW00NC1Ic1JvRGRiMThjcDNHbGhxU1NWaV9uRE1jWFV5dExhZWVRcV9xX01VVFRoN3RpZ3UxWjRZREltSzBrSVBLX3ZvdVBaMUVTNTM3WjRrNTUzVGFIc3BIN2l0WQ?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 20:32:36 GMT",
+        "source": "Snopes.com",
+        "ageHours": 0.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "a3f9e93f3a548bac31cd70bccdd4369c99d335021e960c331d766b7a9db71fc7",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump says this US institution is America’s ‘biggest problem’ — not China - AL.com",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPWTFPaVNPb1JhclZnS2YtTVpwek1qb0l4LXlHZXdsSW1QY1JaQkRhZDF6WjVhbDdkRGE0bFI3dzNPWENjX2NaNDZUY2ZtdmtVUEwyTGZvRkZBNWtBaU9UdW85bHJTN0lQMnVFdjAySUZBbDh5MmxLWGVhLXhqUW9ZMjRiVkVZUWx2UEdsZGxPZThZaEQzN2FmY2w4VDNXNDJPOFRGZVZxUEtDVlpNNmc?oc=5\" target=\"_blank\">Trump says this US institution is America’s ‘biggest problem’ — not China</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AL.com</font>",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWTFPaVNPb1JhclZnS2YtTVpwek1qb0l4LXlHZXdsSW1QY1JaQkRhZDF6WjVhbDdkRGE0bFI3dzNPWENjX2NaNDZUY2ZtdmtVUEwyTGZvRkZBNWtBaU9UdW85bHJTN0lQMnVFdjAySUZBbDh5MmxLWGVhLXhqUW9ZMjRiVkVZUWx2UEdsZGxPZThZaEQzN2FmY2w4VDNXNDJPOFRGZVZxUEtDVlpNNmc?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 19:35:00 GMT",
+        "source": "AL.com",
+        "ageHours": 1.7
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "f879982412e0a2ff9595a654d21bb142e3c288695352dd02423643c032a51c81",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Ben Sasse Hits Back After Trump Graveyard Post: ‘Not Dead Yet’ - Newsweek",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQRDB1alZuQUtCVDN1eV9LLTQzeEc2bExjNzVDMGw3dmRKR21vOXlfZTNvT0k2d2t6UjA5VHZwV1JLOFFncXZXcGtqaV93VW44cl9IRzl4NXNmb09PeXhsdGRONHhqaTB6YUhrYlRhVExHUjF5eHIwWVVESHlEZmVyUjBscDlSYnlLRWpNMEZ6Q1dwS0FwSmdLOA?oc=5\" target=\"_blank\">Ben Sasse Hits Back After Trump Graveyard Post: ‘Not Dead Yet’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Newsweek</font>",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRDB1alZuQUtCVDN1eV9LLTQzeEc2bExjNzVDMGw3dmRKR21vOXlfZTNvT0k2d2t6UjA5VHZwV1JLOFFncXZXcGtqaV93VW44cl9IRzl4NXNmb09PeXhsdGRONHhqaTB6YUhrYlRhVExHUjF5eHIwWVVESHlEZmVyUjBscDlSYnlLRWpNMEZ6Q1dwS0FwSmdLOA?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 17:10:00 GMT",
+        "source": "Newsweek",
+        "ageHours": 4.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "b9bd5500fd721ea913f833f089d9b9e66bf5ce07d3d3bec37ff3f2726bad99ef",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump uses Clint Eastwood’s death to take another swipe at Barack Obama - TheGrio",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE00Q21PbWxvYkFtTVZYOWxzaFF2aWJNRWtycDNyX05DRkppVm1YRkRza3lWUzh0eDBJS2RaUVZjQV8zN0Y4R0x2UDZrd1BMdTB3Z21NQmxrWDBUdzRmcXdKNGVPRFAzY0preGN5Y1NaMk52YlBhYjNzZTF3Zw?oc=5\" target=\"_blank\">Trump uses Clint Eastwood’s death to take another swipe at Barack Obama</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TheGrio</font>",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE00Q21PbWxvYkFtTVZYOWxzaFF2aWJNRWtycDNyX05DRkppVm1YRkRza3lWUzh0eDBJS2RaUVZjQV8zN0Y4R0x2UDZrd1BMdTB3Z21NQmxrWDBUdzRmcXdKNGVPRFAzY0preGN5Y1NaMk52YlBhYjNzZTF3Zw?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 17:14:50 GMT",
+        "source": "TheGrio",
+        "ageHours": 4
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "0b7fa3cf283343f129919c9da45db853aa1b38d51201106c64836c23c6233534",
-    "title": "김민석 “당론은 당론…자유 의견에는 지켜야 할 선 있어” - KBS 뉴스",
+    "postId": "c3aa7059db3e725a5af22f439eb4de88fc300cc68f3f5e96961cce3f0fd2564d",
+    "title": "김민석 “당론은 당론…당인 자유의견에 지켜야 할 선 있다” - 채널A",
     "bot": "jongsuk_pol_bot",
-    "runId": "51616959492",
-    "sentAt": "2026-12-24T15:41:22.562Z"
+    "runId": "51668555690",
+    "sentAt": "2026-12-24T21:17:48.060Z"
   }
 }
