@@ -521,3 +521,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 "당인 자유 의견, 지켜야 할 선 있다"…곽상언·정청래·김용민 겨냥? - JTBC
+
+- **수집일**: 2026-12-25 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "당인 자유 의견, 지켜야 할 선 있다"…곽상언·정청래·김용민 겨냥?
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1RV90TXhsRV9NUHRVZDJtNTNlUkc1Xzc5YVZGN0NWVE1HMzU2REZLTkh4S3RnNHpOZlZ6V284Szc1anRUZVRUTU5NbWowNXlyQ3FXSw?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 “당론은 당론”은 파시즘의 어원을 떠오르게 한다 [논설실 Pick] - 매일경제
+
+- **수집일**: 2026-12-25 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 “당론은 당론”은 파시즘의 어원을 떠오르게 한다
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5fTWlFY0I1VUlsUmlrckN2cEpZbS0yQmlqeEFVRTFUZGdEMlVJcHIxVVBZU3g4bFpZcV9vQXVFaHo1dW1fTlE?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 “당론은 당론…자유 의견에는 지켜야 할 선 있어” - KBS 뉴스
+
+- **수집일**: 2026-12-25 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 “당론은 당론…자유 의견에는 지켜야 할 선 있어”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE42NHdFdExhN2R6aUlEcXJrUHlLQklKaExWM0pXR3Y5a2Y1bmhJTHVfTWVWRVV5TU9UbjgtTHpaeVBkT09LcS01Z1pjczdnTk12eWxhektNaTFsNmc?oc=5)
+
+---
+
