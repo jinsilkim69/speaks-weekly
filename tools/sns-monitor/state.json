@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-24T00:18:48.617Z",
+  "lastCheckedAt": "2026-12-24T07:25:00.748Z",
   "seenPostIds": {
-    "63cadb80e0984fd14dddc2790bf6c76c5a5fd2c18cd680f8863065e1acae20be": {
-      "seenAt": "2026-12-08T10:51:21.259Z",
-      "title": "\"거짓말하는 머슴은 절대 안 된다\" 이재명 대통령이 스스로 했던 말 - 위키트리",
-      "targetName": "이재명"
-    },
-    "0bca4812bf24dc608b9003208f69212b0ca14740072f02d784b66e4043092441": {
-      "seenAt": "2026-12-08T11:11:20.345Z",
-      "title": "한동훈, 與 탄핵안 공개 실시간 반박‥\"소련 KGB 공소장 같다\" - MBC 뉴스",
-      "targetName": "한동훈"
-    },
-    "93db59831dea07375216e74086dd39f1e4681c6d7f1a3598bd8833116f9544be": {
-      "seenAt": "2026-12-08T11:11:21.088Z",
-      "title": "Donald Trump threatens troop withdrawals as Iran war keeps US focused on Middle East - The Jerusalem Post",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "bc55c82bf7f0b95a0092486f0cd73c1e3eec9c0b478295c303b10a37af6fdfb2": {
       "seenAt": "2026-12-08T11:41:15.310Z",
       "title": "한동훈, 與 탄핵 국민 보고에 생중계로 반박 - 국제뉴스",
@@ -2515,57 +2500,19 @@
       "seenAt": "2026-12-24T00:18:51.208Z",
       "title": "한동훈 의원, \"대구교육청 경위조사 제 정신이냐\" - 경북신문",
       "targetName": "한동훈"
+    },
+    "9f7ba4a843b7feaef353d51873bd982bc34f5dc5145c831d715e6898956371cc": {
+      "seenAt": "2026-12-24T07:25:04.407Z",
+      "title": "내부 단속 나선 김민석 \"당론은 당론‥지켜야 할 선 있다\" - MBC 뉴스",
+      "targetName": "김민석"
+    },
+    "849dca24ad3eddb10d10fe0ca7ed7dee03d4be01d4e9cda37db622d132f5f25d": {
+      "seenAt": "2026-12-24T07:25:05.258Z",
+      "title": "김민석, 탄핵 이견에 “당론은 당론…자유 의견에도 지켜야 할 선 있어” - 강원도민일보",
+      "targetName": "김민석"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "0f86164545f227bb310e90d6a52bdb3e3872b57196b0c7f4f70bd606930dbe9a",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "한동훈 \"누구라도 상대해주겠다... 탄핵주도자들은 토론에 응하라\" - 데일리중앙",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE9PNThlR2ZJMTZCLTAwTGw4OU9JZmYzNXpvV0UtNVRDdlBLZ0RtdVNoMkdqQ3dEOVI5VFhId2QtMlRkZGNsRGFfbjdWMkE1alI1VHZVRHNDS01tVkl4aFJDTkREanNEaHNOa0hSamJ3?oc=5\" target=\"_blank\">한동훈 \"누구라도 상대해주겠다... 탄핵주도자들은 토론에 응하라\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">데일리중앙</font>",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PNThlR2ZJMTZCLTAwTGw4OU9JZmYzNXpvV0UtNVRDdlBLZ0RtdVNoMkdqQ3dEOVI5VFhId2QtMlRkZGNsRGFfbjdWMkE1alI1VHZVRHNDS01tVkl4aFJDTkREanNEaHNOa0hSamJ3?oc=5",
-        "pubDate": "Sun, 13 Dec 2026 04:42:41 GMT",
-        "source": "데일리중앙",
-        "ageHours": 5
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "9f7ba4a843b7feaef353d51873bd982bc34f5dc5145c831d715e6898956371cc",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "내부 단속 나선 김민석 \"당론은 당론‥지켜야 할 선 있다\" - MBC 뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFBpRTlYOGdWbjU1Um85WGtSQlRhanZIUjBvTGRyRVRmUmFncjFyZHRQMjExbTctUW9UMl9aRlRXTEcyTS1GaVRsWjREZUtwZVp1Q3RYWkRsVlcyTE5hVlUwMU9KR2tSNU5UQVJmTkxYSXA4TmRLRTZlc2NB0gF6QVVfeXFMT2FRUHVhR2ZaY1pPdTB5U1kxaHg0d2VjakFEMWl2bmZwQVppM3pUNjM0cDZxMmMxSWdrSFBCaEs1V0pZVHFlaU5faFNVUVk5RUxMMDNPX0pfZU5LRVkyUVBBTFJpV05WRU1EVW5NNV9Wb29PMmN1bGtBQlE?oc=5\" target=\"_blank\">내부 단속 나선 김민석 \"당론은 당론‥지켜야 할 선 있다\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MBC 뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBpRTlYOGdWbjU1Um85WGtSQlRhanZIUjBvTGRyRVRmUmFncjFyZHRQMjExbTctUW9UMl9aRlRXTEcyTS1GaVRsWjREZUtwZVp1Q3RYWkRsVlcyTE5hVlUwMU9KR2tSNU5UQVJmTkxYSXA4TmRLRTZlc2NB0gF6QVVfeXFMT2FRUHVhR2ZaY1pPdTB5U1kxaHg0d2VjakFEMWl2bmZwQVppM3pUNjM0cDZxMmMxSWdrSFBCaEs1V0pZVHFlaU5faFNVUVk5RUxMMDNPX0pfZU5LRVkyUVBBTFJpV05WRU1EVW5NNV9Wb29PMmN1bGtBQlE?oc=5",
-        "pubDate": "Sun, 13 Dec 2026 05:34:24 GMT",
-        "source": "MBC 뉴스",
-        "ageHours": 4.1
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "849dca24ad3eddb10d10fe0ca7ed7dee03d4be01d4e9cda37db622d132f5f25d",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "김민석, 탄핵 이견에 “당론은 당론…자유 의견에도 지켜야 할 선 있어” - 강원도민일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqY181b1NibVBCb3lkWGhwZUp6NFNvUy1WbWRJRXBDSFdyaHJMVXZTOG1zWXdpa2gyd0toWXBZaVJsY3RyM2ZDVk1OWDN2SkE0SUw4MlBTamdzeS1CdmVhLUl4UVdub1E?oc=5\" target=\"_blank\">김민석, 탄핵 이견에 “당론은 당론…자유 의견에도 지켜야 할 선 있어”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">강원도민일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqY181b1NibVBCb3lkWGhwZUp6NFNvUy1WbWRJRXBDSFdyaHJMVXZTOG1zWXdpa2gyd0toWXBZaVJsY3RyM2ZDVk1OWDN2SkE0SUw4MlBTamdzeS1CdmVhLUl4UVdub1E?oc=5",
-        "pubDate": "Sun, 13 Dec 2026 05:47:37 GMT",
-        "source": "강원도민일보",
-        "ageHours": 3.9
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "80d59a70d7ee97e06815cd601fc6ab5e1eaade2b7e4561bcd58a5a8d099c6228",
@@ -19021,13 +18968,607 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "da478117f1ef04a5e50d66a76b89ac0f476986d4d418d8c48f15a735e9442745",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "이재명 대통령, 4만여명에게 새해 연하장 발송 - 농민신문",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pcmFWaTFhSldZTm9OUnItTGZoQXB4NnRmZzNlOElEZ2JaR0o4LW5hcnlzQVVnYjRoUHZqMUZ6eHRiWF9ETlpJNVlOZ1ZabzF1R0NLRnhnZ1dLUQ?oc=5\" target=\"_blank\">이재명 대통령, 4만여명에게 새해 연하장 발송</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">농민신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pcmFWaTFhSldZTm9OUnItTGZoQXB4NnRmZzNlOElEZ2JaR0o4LW5hcnlzQVVnYjRoUHZqMUZ6eHRiWF9ETlpJNVlOZ1ZabzF1R0NLRnhnZ1dLUQ?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 01:39:00 GMT",
+        "source": "농민신문",
+        "ageHours": 5.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "db4a837e464a54729119744bb7e837203c734b191c0b74fa3917a8e02b9d92ec",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "[기획특집_세계를 움직이는 정상들이 뉴스보다 먼저 띄운 말, \"아침을 여는 SNS 소통 메시지\"⑦] 이재명은 최전방으로, 트럼프는 할리우드로… 크리스마스에도 멈추지 않은 정상들의 소통 정치 - STN SPORTS",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE9YcUFHX1J1c2IwRi1YRHlCclFNY1MwSXh0dWVrblJSU0hnVWIzeTR6VUMyeUpFdzhUaWlPYi13THNwNFBjX01NazVOcmtqaGJKWi1XWWtKaTJWZWQ3akFvYW44VTdXSTNnZGZ5NHRHbw?oc=5\" target=\"_blank\">[기획특집_세계를 움직이는 정상들이 뉴스보다 먼저 띄운 말, \"아침을 여는 SNS 소통 메시지\"⑦] 이재명은 최전방으로, 트럼프는 할리우드로… 크리스마스에도 멈추지 않은 정상들의 소통 정치</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">STN SPORTS</font>",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YcUFHX1J1c2IwRi1YRHlCclFNY1MwSXh0dWVrblJSU0hnVWIzeTR6VUMyeUpFdzhUaWlPYi13THNwNFBjX01NazVOcmtqaGJKWi1XWWtKaTJWZWQ3akFvYW44VTdXSTNnZGZ5NHRHbw?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 03:20:13 GMT",
+        "source": "STN SPORTS",
+        "ageHours": 4.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "f1032c2e795ac296a5d9da3ee0c785ab1ef5908fe9a66a06fa8377db280ba5c8",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "안철수 \"대법원장 탄핵 철회만이 청년에게 응답하는 유일한 길\"…이재명 대통령 대국민 사과 촉구 - https://www.newscenterkorea.com/",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE9uSkVvd2tfWWU1dHI1bmJUdTZUR3o4eUt0cTI5Tnh2eFZncWtGLTZseDdla2t1aXJvUE1mN2NaTGlWSFFYOVh1OVhDS0NxUW1Jay1UMlBGbmFlZEtZZ2hxR0NmQzVFSDNnVjJuZ3F5OWtTdw?oc=5\" target=\"_blank\">안철수 \"대법원장 탄핵 철회만이 청년에게 응답하는 유일한 길\"…이재명 대통령 대국민 사과 촉구</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://www.newscenterkorea.com/</font>",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uSkVvd2tfWWU1dHI1bmJUdTZUR3o4eUt0cTI5Tnh2eFZncWtGLTZseDdla2t1aXJvUE1mN2NaTGlWSFFYOVh1OVhDS0NxUW1Jay1UMlBGbmFlZEtZZ2hxR0NmQzVFSDNnVjJuZ3F5OWtTdw?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 02:12:42 GMT",
+        "source": "https://www.newscenterkorea.com/",
+        "ageHours": 5.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "c7969f70bf08bf26ce7376e00c2f574f465e956baf6055f37eac8a66bc2d376b",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "국민 65.7% “이재명 대통령 재판 재개해야” - 에너지경제신문",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE41OHhCaFEzNW55WGpBWlNqWUJHZHlVVGdtQ0ptM2stdFRPY2ZIVDlyMnJsV2c0M3llY3JuNjhTYkpYa0JpUjMxZkhfbjg2UmdlcHZQVjVlc3RWa0E?oc=5\" target=\"_blank\">국민 65.7% “이재명 대통령 재판 재개해야”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">에너지경제신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41OHhCaFEzNW55WGpBWlNqWUJHZHlVVGdtQ0ptM2stdFRPY2ZIVDlyMnJsV2c0M3llY3JuNjhTYkpYa0JpUjMxZkhfbjg2UmdlcHZQVjVlc3RWa0E?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 04:32:36 GMT",
+        "source": "에너지경제신문",
+        "ageHours": 2.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "e16e0ed34d3e7e3fc52fb24f615e55c54f92719519d49f09c16ed2f4afdb7ee5",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "“한겨울 추위에도…” 이재명 대통령이 보낸 신년 연하장 - 위키트리",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CejVpamdfYVNhZXVkbl9xYWFJcDhwTXBDaVR3R21id21RaWhLc0t6REJmdlFKZDAyQ1ZvMlA4V3VqZnM4S2RqNDhkRUZISDFCa0RHZkZB?oc=5\" target=\"_blank\">“한겨울 추위에도…” 이재명 대통령이 보낸 신년 연하장</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">위키트리</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CejVpamdfYVNhZXVkbl9xYWFJcDhwTXBDaVR3R21id21RaWhLc0t6REJmdlFKZDAyQ1ZvMlA4V3VqZnM4S2RqNDhkRUZISDFCa0RHZkZB?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 01:14:00 GMT",
+        "source": "위키트리",
+        "ageHours": 6.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "488d4aece84dbc73fb675720618f3c2b7c68f339bc9b2cf9ac0832c0e5360b23",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "'징계무효' 배현진 \"張 지도부 일괄 사퇴하라\"…한동훈 \"고생했다\"(종합) - KB Think",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE02MFpKd0dhbE5FS19yMEFlUkNOVHJRWXNmNEdvck5ENHJnb1FWaTJrR2hWZE8wT0VrV29PYTR3bDJQZjVSbEVBWTVsakZYR0MtcFZGLTd3SXg1bmJNbVpWaTc3ZENKZXB2c2hLZnZoeWM4Zw?oc=5\" target=\"_blank\">'징계무효' 배현진 \"張 지도부 일괄 사퇴하라\"…한동훈 \"고생했다\"(종합)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KB Think</font>",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE02MFpKd0dhbE5FS19yMEFlUkNOVHJRWXNmNEdvck5ENHJnb1FWaTJrR2hWZE8wT0VrV29PYTR3bDJQZjVSbEVBWTVsakZYR0MtcFZGLTd3SXg1bmJNbVpWaTc3ZENKZXB2c2hLZnZoeWM4Zw?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 03:38:20 GMT",
+        "source": "KB Think",
+        "ageHours": 3.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "1eab1c684161e5d3b8c9bc751a45d926465d13a04c39a6a82b0f9b4c7a2ce974",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈 “장동혁 숙청 징계, 法이 무효화…李 억지 탄핵과 본질 같아” - 시사저널",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE00aEEzeWRqUVVTcUFBbURCdGJqekFWSG53clYtT0E1UXhwMmszU1Npb3M4UF8wS19INVdCdDkwM0VpaUJ6aDJHX1d5X2pIazVmMFNwdWpKWXZjWXFzWXRKQTJHQWFxZXZjc2ZER1RTd9IBc0FVX3lxTE9MY1lVNkZPUDNFQTRfcm1MbjFSYXcyNXhpbDRTZW5zTUsxdTJvc1l0Z0pZdWZCWkJzNVZLX2JYOWEwd3J5Q0RaOXgyS3A0ZGQySG96NFRhMHlDU1dDSXB5TjRyUXh6QjhROExlcmpCRWpTdzQ?oc=5\" target=\"_blank\">한동훈 “장동혁 숙청 징계, 法이 무효화…李 억지 탄핵과 본질 같아”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">시사저널</font>",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00aEEzeWRqUVVTcUFBbURCdGJqekFWSG53clYtT0E1UXhwMmszU1Npb3M4UF8wS19INVdCdDkwM0VpaUJ6aDJHX1d5X2pIazVmMFNwdWpKWXZjWXFzWXRKQTJHQWFxZXZjc2ZER1RTd9IBc0FVX3lxTE9MY1lVNkZPUDNFQTRfcm1MbjFSYXcyNXhpbDRTZW5zTUsxdTJvc1l0Z0pZdWZCWkJzNVZLX2JYOWEwd3J5Q0RaOXgyS3A0ZGQySG96NFRhMHlDU1dDSXB5TjRyUXh6QjhROExlcmpCRWpTdzQ?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 03:27:31 GMT",
+        "source": "시사저널",
+        "ageHours": 4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "8ffee00c65afc027df3b75d8400421bfb32fadd23e32f7b69d64587bca7795d4",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈, 배현진 '징계 무효'에 \"장동혁, 李 못지않게 사적권한 남용\" - 뉴시스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE4zNC03VFNwZjRfMGlJdUcxWHd6SlF1RjVtb2VUUC0yeU1WSVRaNEpSRWFGUkxwN0dwSV9Ca3FOZ0VwZHdjVTU1R3RxOC1XTEU0blhUbkVpUVg3bjg5bVF0bThtUFVlUUFtdHVNSl9Sc3k2VEJiTGF2X9IBeEFVX3lxTE4zNC03VFNwZjRfMGlJdUcxWHd6SlF1RjVtb2VUUC0yeU1WSVRaNEpSRWFGUkxwN0dwSV9Ca3FOZ0VwZHdjVTU1R3RxOC1XTEU0blhUbkVpUVg3bjg5bVF0bThtUFVlUUFtdHVNSl9Sc3k2VEJiTGF2Xw?oc=5\" target=\"_blank\">한동훈, 배현진 '징계 무효'에 \"장동혁, 李 못지않게 사적권한 남용\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴시스</font>",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4zNC03VFNwZjRfMGlJdUcxWHd6SlF1RjVtb2VUUC0yeU1WSVRaNEpSRWFGUkxwN0dwSV9Ca3FOZ0VwZHdjVTU1R3RxOC1XTEU0blhUbkVpUVg3bjg5bVF0bThtUFVlUUFtdHVNSl9Sc3k2VEJiTGF2X9IBeEFVX3lxTE4zNC03VFNwZjRfMGlJdUcxWHd6SlF1RjVtb2VUUC0yeU1WSVRaNEpSRWFGUkxwN0dwSV9Ca3FOZ0VwZHdjVTU1R3RxOC1XTEU0blhUbkVpUVg3bjg5bVF0bThtUFVlUUFtdHVNSl9Sc3k2VEJiTGF2Xw?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 02:38:16 GMT",
+        "source": "뉴시스",
+        "ageHours": 4.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "3c8c9e3ab82ccfee4dc5c28112a876e5f18233a9884cfa04678bc94ec50bff32",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈, 배현진 징계 무효 판결에 \"장동혁·이재명, 사적 권한남용 본질 같아\" - 이데일리",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOMnpuVzY0SWtjUjh2SkJzUW94blNQX09QX1hsNUhvWkRXWms3VjZnUFdwR3dQcVFwcW01d0hXNmh6RTZCY2R6b184dTZnMG8zek8tbHdLajI1TXJoc2JTVWg2Q05vZ0pBOWEySXpuTjBITmxmQ2E2S181RXI2bHdseQ?oc=5\" target=\"_blank\">한동훈, 배현진 징계 무효 판결에 \"장동혁·이재명, 사적 권한남용 본질 같아\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">이데일리</font>",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMnpuVzY0SWtjUjh2SkJzUW94blNQX09QX1hsNUhvWkRXWms3VjZnUFdwR3dQcVFwcW01d0hXNmh6RTZCY2R6b184dTZnMG8zek8tbHdLajI1TXJoc2JTVWg2Q05vZ0pBOWEySXpuTjBITmxmQ2E2S181RXI2bHdseQ?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 02:45:40 GMT",
+        "source": "이데일리",
+        "ageHours": 4.7
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "6cd967f1e5febc2bb4c413acec363fec6f9cdccf2e06e435b650a2aa29d45b01",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈, 배현진 징계 무효 판결에 \"공정한 판결 감사\" - 국제뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE54djdiNUdRc3p6Mkd5ZVc4MWNkUzBEbTFhWldLR0ZhN3VDRXFsTjhIblkzR1JublUxVFA0MlN1UGhEeHBNZnJxSmR1NEtNZHR1d3FiMXdXTzVsd29ySDJTUjZ1OG9fZUhLaGlXa1Fn?oc=5\" target=\"_blank\">한동훈, 배현진 징계 무효 판결에 \"공정한 판결 감사\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">국제뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54djdiNUdRc3p6Mkd5ZVc4MWNkUzBEbTFhWldLR0ZhN3VDRXFsTjhIblkzR1JublUxVFA0MlN1UGhEeHBNZnJxSmR1NEtNZHR1d3FiMXdXTzVsd29ySDJTUjZ1OG9fZUhLaGlXa1Fn?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 03:03:47 GMT",
+        "source": "국제뉴스",
+        "ageHours": 4.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "6d526d44dcee070ecdc000e60875efee201a240a2bc4a2c8b6f1d3deaa92306c",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "장동혁 \"민주주의의 밤이었다\"... 한동훈 \"2026 빛의 혁명\" - 데일리중앙",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBScndiYnZqZW9PMnBQUkFqOWxjU2hpSlVwdC1ocm81cGNMUkV2cDBYRUFJVzBjeXRDVmY3RVFSUy00dDhqRDhRMnhRZU9iNzRJeHNWSUttZE5NcVdycHVNb3lpMEhaYXJCOE9hdQ?oc=5\" target=\"_blank\">장동혁 \"민주주의의 밤이었다\"... 한동훈 \"2026 빛의 혁명\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">데일리중앙</font>",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBScndiYnZqZW9PMnBQUkFqOWxjU2hpSlVwdC1ocm81cGNMUkV2cDBYRUFJVzBjeXRDVmY3RVFSUy00dDhqRDhRMnhRZU9iNzRJeHNWSUttZE5NcVdycHVNb3lpMEhaYXJCOE9hdQ?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 03:43:44 GMT",
+        "source": "데일리중앙",
+        "ageHours": 3.7
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "e3de06c59598749d0a856330223106af462911ca0e25cc6ae3cd1637a786eca7",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "배현진 \"지도부 일괄 사퇴하고 한동훈 등 정적 제거용 징계 철회하라\" - 부산일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE9HMmFfdDJtdXdQd1lpcUoyb3lhUTRJd2hldWotUzVTRmdOZnpSakwtZVloQ2FLYjhDLU13MjY3V2E3WmZfSHY5bzRXbGs3UnRub1lZbURxN3h6MjhRZW5jTHlkQ2tzVUR2SU9qOHVpVnMta1kw?oc=5\" target=\"_blank\">배현진 \"지도부 일괄 사퇴하고 한동훈 등 정적 제거용 징계 철회하라\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">부산일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9HMmFfdDJtdXdQd1lpcUoyb3lhUTRJd2hldWotUzVTRmdOZnpSakwtZVloQ2FLYjhDLU13MjY3V2E3WmZfSHY5bzRXbGs3UnRub1lZbURxN3h6MjhRZW5jTHlkQ2tzVUR2SU9qOHVpVnMta1kw?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 05:24:02 GMT",
+        "source": "부산일보",
+        "ageHours": 2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "4a32809f6b7d672855f16a0d041ad38c1ad358e353308f4fe2438dbf493d2b83",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "김민석 ‘탄핵 철회론’ 일축... “선 넘으면 경고해야” - 조선일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxOMk4zbE81TmUtdk9Fb0RWRERkY2JSNkhEQjVWN0dHcGxXX1NrNFpnQnZUcGpNX3M4d0tGcXBKTVVaN1pUV1NFeGxLWWYyeEZqYk5leFFIbHEwV3VWWGoxeGdqd21jR0xuelAtd1lvTnphbnNHcEhHbm5WR0p3MXJnUW5JRFh6UQ?oc=5\" target=\"_blank\">김민석 ‘탄핵 철회론’ 일축... “선 넘으면 경고해야”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">조선일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMk4zbE81TmUtdk9Fb0RWRERkY2JSNkhEQjVWN0dHcGxXX1NrNFpnQnZUcGpNX3M4d0tGcXBKTVVaN1pUV1NFeGxLWWYyeEZqYk5leFFIbHEwV3VWWGoxeGdqd21jR0xuelAtd1lvTnphbnNHcEhHbm5WR0p3MXJnUW5JRFh6UQ?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 00:03:00 GMT",
+        "source": "조선일보",
+        "ageHours": 7.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "1786e525f3b11ab00bdb6f8b46f0680a6979cbbdec8c8b02dc16b9f18de96d8c",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "대학생 궐기에 대응법 없는 김민석, 리더십 흔들 … 先대화 후 '이재명 결단설' 나온다 - 뉴데일리",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE5nSW1Ea005bkhIdEV3OS01YzhBRkRYMG9IN3pqbG9lelVmRHV5dWVMNEp6QUdwbkJQU0JuMGhDVTFYWkhDaTBvN19ScTBxalRSdzhtT25yRlo0OTlvc3g5Z1NTR0JPOUJYak9aRzgzTWxXVzZ4S3MxWUcwQdIBgAFBVV95cUxNUElKMUotLWxZcGZUdkJTV2dhTy1zci1KOG5nZ0hEeUd2enNZYUI1T2g1SFZQRXlFUVJRdUlWUVFyYXgwN2lwajhXeE9jM2NMVXJBZXFlNVo5bmY2dmVBYm1MT2NISGRmSVhIUGJHRkRHT2gtWTJ6SExvY1hjYTdTbQ?oc=5\" target=\"_blank\">대학생 궐기에 대응법 없는 김민석, 리더십 흔들 … 先대화 후 '이재명 결단설' 나온다</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴데일리</font>",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5nSW1Ea005bkhIdEV3OS01YzhBRkRYMG9IN3pqbG9lelVmRHV5dWVMNEp6QUdwbkJQU0JuMGhDVTFYWkhDaTBvN19ScTBxalRSdzhtT25yRlo0OTlvc3g5Z1NTR0JPOUJYak9aRzgzTWxXVzZ4S3MxWUcwQdIBgAFBVV95cUxNUElKMUotLWxZcGZUdkJTV2dhTy1zci1KOG5nZ0hEeUd2enNZYUI1T2g1SFZQRXlFUVJRdUlWUVFyYXgwN2lwajhXeE9jM2NMVXJBZXFlNVo5bmY2dmVBYm1MT2NISGRmSVhIUGJHRkRHT2gtWTJ6SExvY1hjYTdTbQ?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 01:17:25 GMT",
+        "source": "뉴데일리",
+        "ageHours": 6.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "adcbfe6e868cead92864405a9b97c692dd492091c4c0270cae1fb4f14a3a0e5c",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "[속보]김민석 친형 “대학생, 반지성 극치…파시즘 등장 예고” - 문화일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzN2UxR0RHVlkyVG42MS1GOHd3ZEMxdkZUZzhTUExfTHdrRm1TV1lkMWZ4ZjJtbnNMYmo4SlpBaDdteWhwVnFOZi1vMTFJakxw?oc=5\" target=\"_blank\">[속보]김민석 친형 “대학생, 반지성 극치…파시즘 등장 예고”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">문화일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzN2UxR0RHVlkyVG42MS1GOHd3ZEMxdkZUZzhTUExfTHdrRm1TV1lkMWZ4ZjJtbnNMYmo4SlpBaDdteWhwVnFOZi1vMTFJakxw?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 07:00:28 GMT",
+        "source": "문화일보",
+        "ageHours": 0.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "1ffdab2f8e09df51a25e6e3359d01c8bda0999c55c45459441a851ee980ab7ce",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "김민석 “탄핵 철회 얘기는 한 명 얼핏 한 정도…당론서 벗어나는 것 옳지 않아” - 채널A",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xTHdjaXJSZVFqak1TNXlTbGZHc2c0SlBKS05SS1B5bG1HUFZiRGhUeXZzV0ZVcm5oU1FhWlFsNmFtVmRMNzNqMVkwUUtZR3U3OU12em1DdGhyYkJwRFHSAWNBVV95cUxOVzlKQVRFaHlybnZZbjZ1bGU0c0tyV1hTZjliSTdqRlI1RThJNXpGTjAwenlvN09aZHhrSE5ZYW5jaGtSUjlvcWItYVhsWlBKTzRIX3d2YldlQ0tTTkEzZGZ2THM?oc=5\" target=\"_blank\">김민석 “탄핵 철회 얘기는 한 명 얼핏 한 정도…당론서 벗어나는 것 옳지 않아”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">채널A</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xTHdjaXJSZVFqak1TNXlTbGZHc2c0SlBKS05SS1B5bG1HUFZiRGhUeXZzV0ZVcm5oU1FhWlFsNmFtVmRMNzNqMVkwUUtZR3U3OU12em1DdGhyYkJwRFHSAWNBVV95cUxOVzlKQVRFaHlybnZZbjZ1bGU0c0tyV1hTZjliSTdqRlI1RThJNXpGTjAwenlvN09aZHhrSE5ZYW5jaGtSUjlvcWItYVhsWlBKTzRIX3d2YldlQ0tTTkEzZGZ2THM?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 00:36:00 GMT",
+        "source": "채널A",
+        "ageHours": 6.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "ae4fd029bd65c0103ecdf6a83f76120c570b23dd6ab4eb3a2835a744b5b79d75",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "김민석 “대학생 소통 적극적으로…조희대 측 ’대법관 증인’ 거부, 오만“ - 연합뉴스TV",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwRmo0ZjZDUmkwU1h0cHo4SlM2b2RVLW9ZV0lKMUc4UU5IMHVlOENkRmlhRkZhaXlpQUw3bmd1S0IzckpmMFRGT0RYS2U4LUdsd2liY01kMWdVcDhxSXY1ZHllaVQxU3M?oc=5\" target=\"_blank\">김민석 “대학생 소통 적극적으로…조희대 측 ’대법관 증인’ 거부, 오만“</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스TV</font>",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwRmo0ZjZDUmkwU1h0cHo4SlM2b2RVLW9ZV0lKMUc4UU5IMHVlOENkRmlhRkZhaXlpQUw3bmd1S0IzckpmMFRGT0RYS2U4LUdsd2liY01kMWdVcDhxSXY1ZHllaVQxU3M?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 00:25:00 GMT",
+        "source": "연합뉴스TV",
+        "ageHours": 7
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "44cf7faf48cbe015660b115232b8b8a2702180e61af81f2088b6b7e491429ee4",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "대학생 국회 행진 지켜본 김민석 \"민주주의의 한 과정\" - OhmyNews",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFByWHlRa3pzaEtBel9oYndjMXNhZFJRNjdIYXhRd0l2QXNBUjNmRjIwYU9BZm5KbldSeUg0cmFoTTU2Q1N5VkxmeEZ1dF80dklXdGdnN1N4a203NlBxbU9nbkpXWGJPcFdBenhkSjdXQzJvemZxbmRN0gF0QVVfeXFMT0xQOFhPcXExS3VHOU4xZGwtUWYxTmRKNk9fMnRCTDIxXzVqTFZMS3g4N2dna1BzX0ZWU0g4VzV3ZC0tLXpueGtlSldYanFSeVVCWkh0bk0zdVBVU2dxZk1HOXVPVGFOMWhyWWpCaUdfRkQ3V1M?oc=5\" target=\"_blank\">대학생 국회 행진 지켜본 김민석 \"민주주의의 한 과정\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OhmyNews</font>",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFByWHlRa3pzaEtBel9oYndjMXNhZFJRNjdIYXhRd0l2QXNBUjNmRjIwYU9BZm5KbldSeUg0cmFoTTU2Q1N5VkxmeEZ1dF80dklXdGdnN1N4a203NlBxbU9nbkpXWGJPcFdBenhkSjdXQzJvemZxbmRN0gF0QVVfeXFMT0xQOFhPcXExS3VHOU4xZGwtUWYxTmRKNk9fMnRCTDIxXzVqTFZMS3g4N2dna1BzX0ZWU0g4VzV3ZC0tLXpueGtlSldYanFSeVVCWkh0bk0zdVBVU2dxZk1HOXVPVGFOMWhyWWpCaUdfRkQ3V1M?oc=5",
+        "pubDate": "Wed, 23 Dec 2026 23:32:00 GMT",
+        "source": "OhmyNews",
+        "ageHours": 7.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "90dd83831eaed640e6d711c5b09a8373363e3f7ace0f46ff8264ab2f44f3cd28",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "김민석 “조희대 탄핵 철회 ‘얼핏’ 한 분이 말해··선 넘으면 주의든 경고든 해야” - 주간경향",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kVGUxVnFELXJxUE9VRVF1ZWhsaEVlUzB2UFRRYXFmZGF0Y1R4S2R3S2VPLXJfWS1nWEk3TTJ1U1RPclU2LXR6RW1yZ1NZZEN1UGxHaE9pQ0FnSWk1WUE?oc=5\" target=\"_blank\">김민석 “조희대 탄핵 철회 ‘얼핏’ 한 분이 말해··선 넘으면 주의든 경고든 해야”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">주간경향</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kVGUxVnFELXJxUE9VRVF1ZWhsaEVlUzB2UFRRYXFmZGF0Y1R4S2R3S2VPLXJfWS1nWEk3TTJ1U1RPclU2LXR6RW1yZ1NZZEN1UGxHaE9pQ0FnSWk1WUE?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 00:55:00 GMT",
+        "source": "주간경향",
+        "ageHours": 6.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "011f287a35328165fc3fb75773131d40599bbee70db7ca6510997a5aa6e8d424",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "“조희대 탄핵 압박했던 조국·정청래 어디 갔나···후폭풍에 책임져야” - 주간경향",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zWHQ3N3VOUjFET3NDQThYMHlNbFgtbjBNeDhvMXNFNmxwV1h0Z0FFU1VQZzliUElkak91SGtKQ1c4TEFkUnZGb2lmOHM0YWV3Rl9Xc1VZMkp0UEdIbHc?oc=5\" target=\"_blank\">“조희대 탄핵 압박했던 조국·정청래 어디 갔나···후폭풍에 책임져야”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">주간경향</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zWHQ3N3VOUjFET3NDQThYMHlNbFgtbjBNeDhvMXNFNmxwV1h0Z0FFU1VQZzliUElkak91SGtKQ1c4TEFkUnZGb2lmOHM0YWV3Rl9Xc1VZMkp0UEdIbHc?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 03:00:00 GMT",
+        "source": "주간경향",
+        "ageHours": 4.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "9af3b51c2d62bf85c277dcf822ef6b790cbcebf73ae976560c39f2a7aea26756",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "[핫피플]김민석 면전서 “다음은 정청래냐” - 채널A",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE44YUFBYURVakxORXdJOG1jbVpPakFkOTg2b1NTLUtobnhKTk5nWkhRanZRVkFaNTlIYVFwb0U0dnZ6Z0VBaTgtNTB0TS1SeHAwSFZ1MVRtM0RZWm5oVm1n?oc=5\" target=\"_blank\">[핫피플]김민석 면전서 “다음은 정청래냐”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">채널A</font>",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44YUFBYURVakxORXdJOG1jbVpPakFkOTg2b1NTLUtobnhKTk5nWkhRanZRVkFaNTlIYVFwb0U0dnZ6Z0VBaTgtNTB0TS1SeHAwSFZ1MVRtM0RZWm5oVm1n?oc=5",
+        "pubDate": "Wed, 23 Dec 2026 23:49:00 GMT",
+        "source": "채널A",
+        "ageHours": 7.6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "5d72e3c564f5dcac205dc2cafa8af997fdff50763ec49f7e8c5ea5a570e2599e",
+        "targetId": "song_younggil",
+        "targetName": "송영길",
+        "targetTitle": "소나무당 대표",
+        "title": "송영길의원 TV \"선거운동 하나도 안했어요\" - 한국시민기자협회 뉴스포털1",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1acmxKMng3ZTZ5OEU0ZE9Ubk5IaE5vcDFMRmVYVkszbzNhVDZOemJnV3R3Ml9hUzZxUld4X2Y5R3cyc3gtYVBYZHlpT0hLZXNiTXRPc1kwb3JCYjRJNS14UkNnc3pMMnhDM2Y2ZGZCVTctOEdx0gF3QVVfeXFMTWhHdkpkWEFmR0ZvdExxUXFncGxXNGQzYTItUkxBTlE5NlF4UFQ3eDkzbVJlZlRiVGo2bWpwWUZPLUJpUzRDV01ZVmFnRUJ0dHZYLUt4bm44Y1FuNG5CT3VGUE9mUTNtdWE5M3Y3OHhLS0pGTUczZDg?oc=5\" target=\"_blank\">송영길의원 TV \"선거운동 하나도 안했어요\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한국시민기자협회 뉴스포털1</font>",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1acmxKMng3ZTZ5OEU0ZE9Ubk5IaE5vcDFMRmVYVkszbzNhVDZOemJnV3R3Ml9hUzZxUld4X2Y5R3cyc3gtYVBYZHlpT0hLZXNiTXRPc1kwb3JCYjRJNS14UkNnc3pMMnhDM2Y2ZGZCVTctOEdx0gF3QVVfeXFMTWhHdkpkWEFmR0ZvdExxUXFncGxXNGQzYTItUkxBTlE5NlF4UFQ3eDkzbVJlZlRiVGo2bWpwWUZPLUJpUzRDV01ZVmFnRUJ0dHZYLUt4bm44Y1FuNG5CT3VGUE9mUTNtdWE5M3Y3OHhLS0pGTUczZDg?oc=5",
+        "pubDate": "Wed, 23 Dec 2026 22:54:55 GMT",
+        "source": "한국시민기자협회 뉴스포털1",
+        "ageHours": 8.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "e5198467550fed855147957775f9ff74f9e826084db8eb27d666596336461eaa",
+        "targetId": "cheon_haram",
+        "targetName": "천하람",
+        "targetTitle": "개혁신당 원내대표",
+        "title": "천하람 개혁신당 원내대표 발언 - 국제뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE9CcTE3cTJ0Q2tTMTZKdDRDOV8zLVVEVFhzTzdCemYzazg0aXpJQkhPUExIM0p4NzJ5WkVJWWdvTjhpU09qYmFYWFBsZVlFUzYwMjV0eXBHX2lvTjNwZ0FGc2ZoSFV0SXAyTmdPeHp3?oc=5\" target=\"_blank\">천하람 개혁신당 원내대표 발언</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">국제뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CcTE3cTJ0Q2tTMTZKdDRDOV8zLVVEVFhzTzdCemYzazg0aXpJQkhPUExIM0p4NzJ5WkVJWWdvTjhpU09qYmFYWFBsZVlFUzYwMjV0eXBHX2lvTjNwZ0FGc2ZoSFV0SXAyTmdPeHp3?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 02:09:26 GMT",
+        "source": "국제뉴스",
+        "ageHours": 5.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "22377275138d6a642fbf7ee869903eaab5864085cbe3f0ae32f05cc36a157ad7",
+        "targetId": "cheon_haram",
+        "targetName": "천하람",
+        "targetTitle": "개혁신당 원내대표",
+        "title": "「M포토」 비대위서 발언하는 천하람 원내대표 - M이코노미뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12Y1BKaFFSSnZsV1VzTXFEYXozTWpMdWs2NjE3Z1lSOWw3eDl0OUlCSy1NWmdrWGwzanB3Q3hZR0NvOTJnbHdwX2hpVTNZXzFnbUFGQktoT1dscHR4ZVRJT09wd2pkTDg?oc=5\" target=\"_blank\">「M포토」 비대위서 발언하는 천하람 원내대표</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">M이코노미뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12Y1BKaFFSSnZsV1VzTXFEYXozTWpMdWs2NjE3Z1lSOWw3eDl0OUlCSy1NWmdrWGwzanB3Q3hZR0NvOTJnbHdwX2hpVTNZXzFnbUFGQktoT1dscHR4ZVRJT09wd2pkTDg?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 02:02:34 GMT",
+        "source": "M이코노미뉴스",
+        "ageHours": 5.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "e6a10080a23edb9b09b991809a3ee944a5fba405a0be41b675c0708b2745ef42",
+        "targetId": "cheon_haram",
+        "targetName": "천하람",
+        "targetTitle": "개혁신당 원내대표",
+        "title": "천하람 \"전남대 학생들, 민주당 정신 차릴 마지막 기회…대법원장 탄핵 철회해야\" - 뉴스핌",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE1oX2xfemVsS2c2QVU1NGxRY3ZFbVQ2NEtsMHA3cktaSGIwUG4xSnlkSU5qdm5SYkxocjg0Yi1BbFpZQlA2UE5CU0NveGx6S1JPZlBBckNocmI3NGNR?oc=5\" target=\"_blank\">천하람 \"전남대 학생들, 민주당 정신 차릴 마지막 기회…대법원장 탄핵 철회해야\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스핌</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1oX2xfemVsS2c2QVU1NGxRY3ZFbVQ2NEtsMHA3cktaSGIwUG4xSnlkSU5qdm5SYkxocjg0Yi1BbFpZQlA2UE5CU0NveGx6S1JPZlBBckNocmI3NGNR?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 01:10:00 GMT",
+        "source": "뉴스핌",
+        "ageHours": 6.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "e0e0133b8b760133827428edd30c2bd9097ed5ab2eb837b11b5f3b6c04a12363",
+        "targetId": "cheon_haram",
+        "targetName": "천하람",
+        "targetTitle": "개혁신당 원내대표",
+        "title": "천하람, 조희대 탄핵소추 철회 압박…\"與, 혼자 건방지게 설치다가 끝나\" - 데일리안",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMilwJBVV95cUxObGFWaUVoamNmQlI5amU5dnhUZGVTX0ExNDVOc1EwcHl2a0JKX1hpLWhvZ2RaVDMtaVlZSW5zVERvTko3VUhVZlF2ZlBYR1BJQnExckJpNEpOb3R2V0lCTjZRTlpXYTZRT2xCdHZHSDhUb1NsM0NFT3RWTlBGQUlpbWlaUWkyaHZ5am1sR1R4QmpYSDVsWEhJMFdUYktwR2xwd3U5U2VLTGVSTHVDUi1ub0RnTGZFLTFzbllNM0JfY1pDUWlZMHN6NDRfdGlLQ2lPQ0Zld3NrNjZsdTFFQ2QzZHoyS3lwZzhhRW9DaThPd2ZDWUFKckROZWhWeTJieFFqa2U2VXgwZFZ2OXZUdDZKY2tSWnlfVlU?oc=5\" target=\"_blank\">천하람, 조희대 탄핵소추 철회 압박…\"與, 혼자 건방지게 설치다가 끝나\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">데일리안</font>",
+        "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxObGFWaUVoamNmQlI5amU5dnhUZGVTX0ExNDVOc1EwcHl2a0JKX1hpLWhvZ2RaVDMtaVlZSW5zVERvTko3VUhVZlF2ZlBYR1BJQnExckJpNEpOb3R2V0lCTjZRTlpXYTZRT2xCdHZHSDhUb1NsM0NFT3RWTlBGQUlpbWlaUWkyaHZ5am1sR1R4QmpYSDVsWEhJMFdUYktwR2xwd3U5U2VLTGVSTHVDUi1ub0RnTGZFLTFzbllNM0JfY1pDUWlZMHN6NDRfdGlLQ2lPQ0Zld3NrNjZsdTFFQ2QzZHoyS3lwZzhhRW9DaThPd2ZDWUFKckROZWhWeTJieFFqa2U2VXgwZFZ2OXZUdDZKY2tSWnlfVlU?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 02:04:00 GMT",
+        "source": "데일리안",
+        "ageHours": 5.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "d9f18251d7e71973b4e0ddc843f6ed626c02045b1a8940eba9418d710c55a486",
+        "targetId": "cheon_haram",
+        "targetName": "천하람",
+        "targetTitle": "개혁신당 원내대표",
+        "title": "천하람 의원 “전남대 학생들이 민주당에 마지막 기회 줬다”… 대법원장 탄핵소추 철회 촉구 - www.ainews1.co.kr",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE01dEo1OTR5T2hmcnhkd1FURXUxMThyUFVOa0s0NVVBbUR2UzRzbjZZYklLdUNGeWNlOExSWkhna1N5UjE2Z2ljV01hR0FDWHJNNEtLMkNjeUZRSXRaX2RaZFJOSDVpNWQzX2J3?oc=5\" target=\"_blank\">천하람 의원 “전남대 학생들이 민주당에 마지막 기회 줬다”… 대법원장 탄핵소추 철회 촉구</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.ainews1.co.kr</font>",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE01dEo1OTR5T2hmcnhkd1FURXUxMThyUFVOa0s0NVVBbUR2UzRzbjZZYklLdUNGeWNlOExSWkhna1N5UjE2Z2ljV01hR0FDWHJNNEtLMkNjeUZRSXRaX2RaZFJOSDVpNWQzX2J3?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 07:02:41 GMT",
+        "source": "www.ainews1.co.kr",
+        "ageHours": 0.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "629a96d6ddead2cb7049a5923b3cf5a2e4cf1e2ae2f788b867303dbdfef87e26",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "신장식 조국혁신당 대표, 성탄 앞두고 호남 민생 행보…동복댐 주민 간담회 - KBC광주방송",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHWDFfclVUVjBtUklrWUhkMEM5TEc5MEVJYmpVNEg3ZjhITTdkMjQ0VXdrVDFGYWNpX3RieC1QWWJxaXRDSENiOWZOWjRMSkdMVmpSM3RnSzRoU1h4cVJNXw?oc=5\" target=\"_blank\">신장식 조국혁신당 대표, 성탄 앞두고 호남 민생 행보…동복댐 주민 간담회</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBC광주방송</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHWDFfclVUVjBtUklrWUhkMEM5TEc5MEVJYmpVNEg3ZjhITTdkMjQ0VXdrVDFGYWNpX3RieC1QWWJxaXRDSENiOWZOWjRMSkdMVmpSM3RnSzRoU1h4cVJNXw?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 07:22:23 GMT",
+        "source": "KBC광주방송",
+        "ageHours": 0
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "003ffc20a2ae1491c3d0c55742c0f2ca7152fe2a5eda1d144d32f346e7f08232",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "“조희대 탄핵 압박했던 조국·정청래 어디 갔나···후폭풍에 책임져야” - 주간경향",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zWHQ3N3VOUjFET3NDQThYMHlNbFgtbjBNeDhvMXNFNmxwV1h0Z0FFU1VQZzliUElkak91SGtKQ1c4TEFkUnZGb2lmOHM0YWV3Rl9Xc1VZMkp0UEdIbHc?oc=5\" target=\"_blank\">“조희대 탄핵 압박했던 조국·정청래 어디 갔나···후폭풍에 책임져야”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">주간경향</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zWHQ3N3VOUjFET3NDQThYMHlNbFgtbjBNeDhvMXNFNmxwV1h0Z0FFU1VQZzliUElkak91SGtKQ1c4TEFkUnZGb2lmOHM0YWV3Rl9Xc1VZMkp0UEdIbHc?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 03:00:00 GMT",
+        "source": "주간경향",
+        "ageHours": 4.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "fd215c7b56778cf289f729161090e7a9a532a33d0885c2a28792feb4e0d63499",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국혁신당 대변인 한가선, '시국선언' 대학생들에 전화번호 공개 : 30대 정치인의 '직접 소통' 제안 - 허프포스트코리아",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE04aFlnVTNnNkJBR2VDbHRlbGRFVzhxNV9RTkx1RmNaRWVQLTZOSjJocVZWSThHTTV5dUVlSUpBQnVZbnB3dlJ0UV9jVE9GNlU2bUZ1NkQwSQ?oc=5\" target=\"_blank\">조국혁신당 대변인 한가선, '시국선언' 대학생들에 전화번호 공개 : 30대 정치인의 '직접 소통' 제안</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">허프포스트코리아</font>",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE04aFlnVTNnNkJBR2VDbHRlbGRFVzhxNV9RTkx1RmNaRWVQLTZOSjJocVZWSThHTTV5dUVlSUpBQnVZbnB3dlJ0UV9jVE9GNlU2bUZ1NkQwSQ?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 01:46:29 GMT",
+        "source": "허프포스트코리아",
+        "ageHours": 5.6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "eddbad32a49c9db5475a1c83aadc6f35fa0b9078b7c4efd06014b893ab5318cd",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국혁신당 시흥시 지역위, 다문화·외국인 아동 보육정책 논의 - 경인신문",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jME1jcjItZmpsRmQwLWhZSTdrZ1V2X2d3VFJ3Y0lpOHdUR3lBZzdOc01EU1k4QXZOQmlHWVhwdm1QME5SOWVMRDVOOEphWWtiNUJGTjRZRGkteXVrMmZIOGhkRkg0TFU?oc=5\" target=\"_blank\">조국혁신당 시흥시 지역위, 다문화·외국인 아동 보육정책 논의</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">경인신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jME1jcjItZmpsRmQwLWhZSTdrZ1V2X2d3VFJ3Y0lpOHdUR3lBZzdOc01EU1k4QXZOQmlHWVhwdm1QME5SOWVMRDVOOEphWWtiNUJGTjRZRGkteXVrMmZIOGhkRkg0TFU?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 04:42:04 GMT",
+        "source": "경인신문",
+        "ageHours": 2.7
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "0197f5320c30f27fd3a4823943fe36b4c222f0dcec9570a46206dcb0c71927f0",
+        "targetId": "shin_jangsik",
+        "targetName": "신장식",
+        "targetTitle": "조국혁신당 원내대변인",
+        "title": "신장식 조국혁신당 대표, 성탄 앞두고 호남 민생 행보…동복댐 주민 간담회 - KBC광주방송",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHWDFfclVUVjBtUklrWUhkMEM5TEc5MEVJYmpVNEg3ZjhITTdkMjQ0VXdrVDFGYWNpX3RieC1QWWJxaXRDSENiOWZOWjRMSkdMVmpSM3RnSzRoU1h4cVJNXw?oc=5\" target=\"_blank\">신장식 조국혁신당 대표, 성탄 앞두고 호남 민생 행보…동복댐 주민 간담회</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBC광주방송</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHWDFfclVUVjBtUklrWUhkMEM5TEc5MEVJYmpVNEg3ZjhITTdkMjQ0VXdrVDFGYWNpX3RieC1QWWJxaXRDSENiOWZOWjRMSkdMVmpSM3RnSzRoU1h4cVJNXw?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 07:22:23 GMT",
+        "source": "KBC광주방송",
+        "ageHours": 0
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "da3dd86f5a2897b58fb7c8775a68be73fb853e28a1b911e58410d9fd295c2373",
+        "targetId": "shin_jangsik",
+        "targetName": "신장식",
+        "targetTitle": "조국혁신당 원내대변인",
+        "title": "신장식 조국혁신당 대표, 성탄 앞두고 나주·광주·화순 민생 행보 - 노컷뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XQnZGTHkxZ2k3cmFOQjN1ZUVMblVqRjA0LXJyMDhRb0pNN0pNTHJsMDFhMlVialo2UkRqeVEyTjR0V3p4QURWUlNVRFFmb2UtOFE?oc=5\" target=\"_blank\">신장식 조국혁신당 대표, 성탄 앞두고 나주·광주·화순 민생 행보</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">노컷뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XQnZGTHkxZ2k3cmFOQjN1ZUVMblVqRjA0LXJyMDhRb0pNN0pNTHJsMDFhMlVialo2UkRqeVEyTjR0V3p4QURWUlNVRFFmb2UtOFE?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 07:02:39 GMT",
+        "source": "노컷뉴스",
+        "ageHours": 0.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "4c9c04efe171c760de631bd0541998aa5fbc16b2f8767a16b0510be803c5e657",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump calls the Fed the ‘Biggest Problem’ - The Hill",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNVTFkeHkzbjVCVFJXNkdRaG1wbnpETXNHYkROVy1uTTV2bEViVTVXYzhMd1pqSkpQVkM1UmtVVTJjTEpsNkxEelI4VTdWMEpwT2wxaTFmdVktQlpUOHJLd2sxM2liNHNlbV9RMkJhSld5TlZ1SGhfWEYzLWl2T09HcUFkb05pZHNEXzRGRNIBkgFBVV95cUxNTTZYQV9sa3FoRFhfLTNSWlVQOUN5LW1jeno3TmRhMkR3bUdRcEhaTTc2V1ZzenA1dXBPQmMtSWRMblZHeFhJTWROcE5QUm9lV2NwOFBZeHhKcXNqV3IwNkpJVW5RUXNtSVhGajltLW1WNjllLWNpTzYzN1A1ZktuX1hPT0EyRlRWQjA2TFcwanNaZw?oc=5\" target=\"_blank\">Trump calls the Fed the ‘Biggest Problem’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Hill</font>",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVTFkeHkzbjVCVFJXNkdRaG1wbnpETXNHYkROVy1uTTV2bEViVTVXYzhMd1pqSkpQVkM1UmtVVTJjTEpsNkxEelI4VTdWMEpwT2wxaTFmdVktQlpUOHJLd2sxM2liNHNlbV9RMkJhSld5TlZ1SGhfWEYzLWl2T09HcUFkb05pZHNEXzRGRNIBkgFBVV95cUxNTTZYQV9sa3FoRFhfLTNSWlVQOUN5LW1jeno3TmRhMkR3bUdRcEhaTTc2V1ZzenA1dXBPQmMtSWRMblZHeFhJTWROcE5QUm9lV2NwOFBZeHhKcXNqV3IwNkpJVW5RUXNtSVhGajltLW1WNjllLWNpTzYzN1A1ZktuX1hPT0EyRlRWQjA2TFcwanNaZw?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 02:56:00 GMT",
+        "source": "The Hill",
+        "ageHours": 4.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "f4af655fd3966f309c5ae76f869d5cca6881c145f74e4a7792c3f3c04640643b",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "The New York Times. . President Trump signed a sweeping bipartisan farm bill into law on Wednesday after a lengthy standoff in Congress. https://nytimes.visitlink.me/LSXgk4 - Facebook",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSWFyOExzQ2paR2xSWTlMLWJpUWlhSmJadzdWdXJ2dkFLLUx1N3B0ZjZnemdhd0pVOUhPUk1rdTFZVDVpRUtHSWNuZFNyajZsZ1pHaF92cnVGTV9PRW94U0tEQkdEOVgzVUluRC1MX1R5eklpSHhfWmsyMVJ4Y3pyTWV6bkhOcDFLdThfbEkyY0ZMdHNwQUNocE5KdktyX0NxUU15eERmVnZLZEJELU85ZUtOUzUxOFpFOHJTVVNoVWoyQmItNFZ4VWZfTUZIWDh4bjdLSg?oc=5\" target=\"_blank\">The New York Times. . President Trump signed a sweeping bipartisan farm bill into law on Wednesday after a lengthy standoff in Congress. https://nytimes.visitlink.me/LSXgk4</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Facebook</font>",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSWFyOExzQ2paR2xSWTlMLWJpUWlhSmJadzdWdXJ2dkFLLUx1N3B0ZjZnemdhd0pVOUhPUk1rdTFZVDVpRUtHSWNuZFNyajZsZ1pHaF92cnVGTV9PRW94U0tEQkdEOVgzVUluRC1MX1R5eklpSHhfWmsyMVJ4Y3pyTWV6bkhOcDFLdThfbEkyY0ZMdHNwQUNocE5KdktyX0NxUU15eERmVnZLZEJELU85ZUtOUzUxOFpFOHJTVVNoVWoyQmItNFZ4VWZfTUZIWDh4bjdLSg?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 02:15:02 GMT",
+        "source": "Facebook",
+        "ageHours": 5.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "26d6e601063f22b1830a175c3db54a610bb041c733f4440c2f41525950da7ca1",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump’s Christmas Truce Boast Contradicted by His Own Words - The Daily Beast",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPX1A5Z3U2cFd3X3htUDMtTjRNaEJpNWFXN1ZTclZfaWRDOHdHMUZDV2M4SDRmcVI0by1JcFEwWXRHSTBsZmpJb3dEaWxLMS1JaGt0UDR1RDQzSnV3ZnRPSzY1RElSSk14aDV3bG1aVG9lVWRBbzR1SGpYc1pwMDJxQU1kYlZTY1JUTjkwVUx2Ui1TSzhIcm1vRzlXU2FXTTB2anFQVUxTRU9MLXNnT2cw?oc=5\" target=\"_blank\">Trump’s Christmas Truce Boast Contradicted by His Own Words</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Daily Beast</font>",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX1A5Z3U2cFd3X3htUDMtTjRNaEJpNWFXN1ZTclZfaWRDOHdHMUZDV2M4SDRmcVI0by1JcFEwWXRHSTBsZmpJb3dEaWxLMS1JaGt0UDR1RDQzSnV3ZnRPSzY1RElSSk14aDV3bG1aVG9lVWRBbzR1SGpYc1pwMDJxQU1kYlZTY1JUTjkwVUx2Ui1TSzhIcm1vRzlXU2FXTTB2anFQVUxTRU9MLXNnT2cw?oc=5",
+        "pubDate": "Thu, 24 Dec 2026 05:55:43 GMT",
+        "source": "The Daily Beast",
+        "ageHours": 1.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "0f86164545f227bb310e90d6a52bdb3e3872b57196b0c7f4f70bd606930dbe9a",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈 \"누구라도 상대해주겠다... 탄핵주도자들은 토론에 응하라\" - 데일리중앙",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE9PNThlR2ZJMTZCLTAwTGw4OU9JZmYzNXpvV0UtNVRDdlBLZ0RtdVNoMkdqQ3dEOVI5VFhId2QtMlRkZGNsRGFfbjdWMkE1alI1VHZVRHNDS01tVkl4aFJDTkREanNEaHNOa0hSamJ3?oc=5\" target=\"_blank\">한동훈 \"누구라도 상대해주겠다... 탄핵주도자들은 토론에 응하라\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">데일리중앙</font>",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PNThlR2ZJMTZCLTAwTGw4OU9JZmYzNXpvV0UtNVRDdlBLZ0RtdVNoMkdqQ3dEOVI5VFhId2QtMlRkZGNsRGFfbjdWMkE1alI1VHZVRHNDS01tVkl4aFJDTkREanNEaHNOa0hSamJ3?oc=5",
+        "pubDate": "Sun, 13 Dec 2026 04:42:41 GMT",
+        "source": "데일리중앙",
+        "ageHours": 5
+      },
+      "delivered": [
+        "8fdc3f4b1dbf2dc5122f780054dd64fe1a8a0fcaad00c76ceb9e5b758b49ecc3"
+      ],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "ebbcb3b67e920dc13852bdbae8e5aaa2fe2555b77bf24065e8118d713b259c65",
-    "title": "한동훈 의원, \"대구교육청 경위조사 제 정신이냐\" - 경북신문",
+    "postId": "849dca24ad3eddb10d10fe0ca7ed7dee03d4be01d4e9cda37db622d132f5f25d",
+    "title": "김민석, 탄핵 이견에 “당론은 당론…자유 의견에도 지켜야 할 선 있어” - 강원도민일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "51471673141",
-    "sentAt": "2026-12-24T00:18:50.826Z"
+    "runId": "51535527821",
+    "sentAt": "2026-12-24T07:25:04.851Z"
   }
 }

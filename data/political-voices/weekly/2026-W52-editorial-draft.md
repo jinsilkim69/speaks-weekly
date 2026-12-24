@@ -495,3 +495,29 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 내부 단속 나선 김민석 "당론은 당론‥지켜야 할 선 있다" - MBC 뉴스
+
+- **수집일**: 2026-12-24 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 내부 단속 나선 김민석 "당론은 당론‥지켜야 할 선 있다"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiekFVX3lxTFBpRTlYOGdWbjU1Um85WGtSQlRhanZIUjBvTGRyRVRmUmFncjFyZHRQMjExbTctUW9UMl9aRlRXTEcyTS1GaVRsWjREZUtwZVp1Q3RYWkRsVlcyTE5hVlUwMU9KR2tSNU5UQVJmTkxYSXA4TmRLRTZlc2NB0gF6QVVfeXFMT2FRUHVhR2ZaY1pPdTB5U1kxaHg0d2VjakFEMWl2bmZwQVppM3pUNjM0cDZxMmMxSWdrSFBCaEs1V0pZVHFlaU5faFNVUVk5RUxMMDNPX0pfZU5LRVkyUVBBTFJpV05WRU1EVW5NNV9Wb29PMmN1bGtBQlE?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석, 탄핵 이견에 “당론은 당론…자유 의견에도 지켜야 할 선 있어” - 강원도민일보
+
+- **수집일**: 2026-12-24 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석, 탄핵 이견에 “당론은 당론…자유 의견에도 지켜야 할 선 있어”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqY181b1NibVBCb3lkWGhwZUp6NFNvUy1WbWRJRXBDSFdyaHJMVXZTOG1zWXdpa2gyd0toWXBZaVJsY3RyM2ZDVk1OWDN2SkE0SUw4MlBTamdzeS1CdmVhLUl4UVdub1E?oc=5)
+
+---
+
