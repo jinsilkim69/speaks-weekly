@@ -456,3 +456,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 조희대 탄핵소추 후폭풍…한동훈 의원, 대구과학고 시국선언 조사 비판 - 경북일보
+
+- **수집일**: 2026-12-24 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조희대 탄핵소추 후폭풍…한동훈 의원, 대구과학고 시국선언 조사 비판
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE5DX19EZzVxcGNsb0F1b1I0MFREMFB1anZXRFM4TDhsYUJZRDE4cFowcHZYRzVlZWFleGhIcDd3NTZ1bWhmZUdmTnNDaW1sU1dXS3oycmgtamlPME1mN2p4a2tkRUMtaVdueWFRSjBFcw?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 교육청 "대구과학고 성명, 누가 올렸는지 파악중" …한동훈 "제 정신이냐?" - 뉴시스
+
+- **수집일**: 2026-12-24 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 교육청 "대구과학고 성명, 누가 올렸는지 파악중" …한동훈 "제 정신이냐?"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE80aHgwbU1Qb0R2Zkg4TDE4RUJNSDZEZ3NLUm52eTNyY2R5QWprWXFSOFZUajZMVzdIQXJaem03aHJDNkJlbmRMSklnRUtKcTB4aktwaUthd1BEcGpHV2pnedIBeEFVX3lxTE1uckpvYnlSRmxfRHl5SlZwUlA5YkJhU2FjT0xxRF9ObFVJQks3RC1uUGZSVTFYQXFkODU3ejlXcGhFM1JYYkRJUFJURXI5cElKVVRUTFVrNERMWHVOTWpXa2k1b2RRVnY3ZnAtMzlPVjY3bllDb3ZpSw?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 의원, "대구교육청 경위조사 제 정신이냐" - 경북신문
+
+- **수집일**: 2026-12-24 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 의원, "대구교육청 경위조사 제 정신이냐"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWEFVX3lxTE41YWFYT3RTZ2JGdF9jOEF4RjA0SmxuYlhCbXpodld5RTVhNkhMOHJlYVVoYkZKVVJNTjRHaXdBZG9PSWZmVzJjX0pTaUJYTFNvYllJOXp3cko?oc=5)
+
+---
+
