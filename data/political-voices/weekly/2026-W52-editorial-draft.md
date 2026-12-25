@@ -677,3 +677,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 한동훈 "김민석·정청래·조국, 탄핵 주도자들 토론 응하라…국민 평가받자" - 뉴스1
+
+- **수집일**: 2026-12-26 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 "김민석·정청래·조국, 탄핵 주도자들 토론 응하라…국민 평가받자"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZOXpzNkU1Q0g5Y3hUODJ3dWloU1g0OTBOdGJ1SzhUbFdZcWtHM24wYS0xOVJ4elhrMzNiS2NDYVRxTFB6UkJ1c3IwM1ZjRHBNdTV3NkpNUEo5UQ?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 홍준표, 조국 겨냥 “사법시험 출신 아닌 콤플렉스로 사법 시스템 파괴 주장” - 경기일보
+
+- **수집일**: 2026-12-26 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 홍준표, 조국 겨냥 “사법시험 출신 아닌 콤플렉스로 사법 시스템 파괴 주장”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mbUxITG1YWmVXekpjRE9JY0JLUGZlUjNXSTlPN3lOTkZmZU9IQjNENENjYlNmWmFpOEJWdHBtV3FSQ1E5VFprMUFxdXVFUThjRVEyMmRVV256N3M?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 한준호 장관 후보자 인사청문회, ‘제2의 조국 사태’ 되기 전에… - 한겨레21
+
+- **수집일**: 2026-12-26 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한준호 장관 후보자 인사청문회, ‘제2의 조국 사태’ 되기 전에…
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMickFVX3lxTFBPMldKcldlMlpubzBXbGNva0IxMXFWc0t2WnUzUmVjd1pmVjRzcUxKdDd2YzVRdEp1UUVwNXZHSmtjVUdhV0tSTGVQeF9iNm94a3RKOVR1bEJvQ0ZQbUFqd1VJajFqdVBZSWlEa2pnZW1Vdw?oc=5)
+
+---
+

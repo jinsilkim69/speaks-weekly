@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-25T10:25:31.818Z",
+  "lastCheckedAt": "2026-12-25T17:42:32.340Z",
   "seenPostIds": {
-    "8388c32b45d93550c29e24a216a23f17ef096183c5a54380c86b1255df2bbccb": {
-      "seenAt": "2026-12-08T13:11:24.431Z",
-      "title": "[김종석의 샷]與 ‘의총 생중계’…한동훈 ‘라방’ 켜고 반박 - 채널A",
-      "targetName": "한동훈"
-    },
-    "6bb818f282829cc6256b5d061cbf6dbfbc4c139188831b3f8b9ac6a0649f6418": {
-      "seenAt": "2026-12-08T13:11:25.060Z",
-      "title": "Panicked President Trump Issues ‘Last Chance’ Demand in Morning Truth Social Meltdown - Yahoo News New Zealand",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "e657b05f654a49cf2a557b3d32badebd91a2a4efe53d21bad462ad085bdc9baf": {
-      "seenAt": "2026-12-08T13:21:16.475Z",
-      "title": "한동훈, 與 조희대 탄핵안에 맞불 방송…\"기각되면 다 사퇴해야\" - 월요신문",
-      "targetName": "한동훈"
-    },
     "628e65d3190b1f54bc77e4e973cad4e24b0e5dc2416a7211265aca85ef56da07": {
       "seenAt": "2026-12-08T13:21:17.196Z",
       "title": "제주 일가족 사망에 조국혁신당 \"금융·복지 안전망은 어디에\" - www.gukjenews.com",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-25T10:25:34.275Z",
       "title": "김민석, 곽상언·정청래 겨냥...당인 자유 의견, 지켜야 할 선 있어 - 아주경제",
       "targetName": "정청래"
+    },
+    "14509f8a15aa4f935943e842fc0871d31dc6f5ddb09f6bf7673435b2a9fa9008": {
+      "seenAt": "2026-12-25T17:42:33.583Z",
+      "title": "한동훈 \"김민석·정청래·조국, 탄핵 주도자들 토론 응하라…국민 평가받자\" - 뉴스1",
+      "targetName": "정청래"
+    },
+    "20121e1e58bfdfae4a8e732eab522981fc928f26bb409a2d3a64a4c892b3bcbc": {
+      "seenAt": "2026-12-25T17:42:34.275Z",
+      "title": "홍준표, 조국 겨냥 “사법시험 출신 아닌 콤플렉스로 사법 시스템 파괴 주장” - 경기일보",
+      "targetName": "조국"
+    },
+    "767d90b45d0c8f3cf71bcb80d0e375bbd62b9df1ff81ed37bdcf70c3512f1a74": {
+      "seenAt": "2026-12-25T17:42:34.969Z",
+      "title": "한준호 장관 후보자 인사청문회, ‘제2의 조국 사태’ 되기 전에… - 한겨레21",
+      "targetName": "조국"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "14509f8a15aa4f935943e842fc0871d31dc6f5ddb09f6bf7673435b2a9fa9008",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "한동훈 \"김민석·정청래·조국, 탄핵 주도자들 토론 응하라…국민 평가받자\" - 뉴스1",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZOXpzNkU1Q0g5Y3hUODJ3dWloU1g0OTBOdGJ1SzhUbFdZcWtHM24wYS0xOVJ4elhrMzNiS2NDYVRxTFB6UkJ1c3IwM1ZjRHBNdTV3NkpNUEo5UQ?oc=5\" target=\"_blank\">한동훈 \"김민석·정청래·조국, 탄핵 주도자들 토론 응하라…국민 평가받자\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스1</font>",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZOXpzNkU1Q0g5Y3hUODJ3dWloU1g0OTBOdGJ1SzhUbFdZcWtHM24wYS0xOVJ4elhrMzNiS2NDYVRxTFB6UkJ1c3IwM1ZjRHBNdTV3NkpNUEo5UQ?oc=5",
-        "pubDate": "Sun, 13 Dec 2026 02:42:33 GMT",
-        "source": "뉴스1",
-        "ageHours": 7
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "20121e1e58bfdfae4a8e732eab522981fc928f26bb409a2d3a64a4c892b3bcbc",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "홍준표, 조국 겨냥 “사법시험 출신 아닌 콤플렉스로 사법 시스템 파괴 주장” - 경기일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mbUxITG1YWmVXekpjRE9JY0JLUGZlUjNXSTlPN3lOTkZmZU9IQjNENENjYlNmWmFpOEJWdHBtV3FSQ1E5VFprMUFxdXVFUThjRVEyMmRVV256N3M?oc=5\" target=\"_blank\">홍준표, 조국 겨냥 “사법시험 출신 아닌 콤플렉스로 사법 시스템 파괴 주장”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">경기일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mbUxITG1YWmVXekpjRE9JY0JLUGZlUjNXSTlPN3lOTkZmZU9IQjNENENjYlNmWmFpOEJWdHBtV3FSQ1E5VFprMUFxdXVFUThjRVEyMmRVV256N3M?oc=5",
-        "pubDate": "Sun, 13 Dec 2026 04:30:52 GMT",
-        "source": "경기일보",
-        "ageHours": 5.2
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "767d90b45d0c8f3cf71bcb80d0e375bbd62b9df1ff81ed37bdcf70c3512f1a74",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "한준호 장관 후보자 인사청문회, ‘제2의 조국 사태’ 되기 전에… - 한겨레21",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBPMldKcldlMlpubzBXbGNva0IxMXFWc0t2WnUzUmVjd1pmVjRzcUxKdDd2YzVRdEp1UUVwNXZHSmtjVUdhV0tSTGVQeF9iNm94a3RKOVR1bEJvQ0ZQbUFqd1VJajFqdVBZSWlEa2pnZW1Vdw?oc=5\" target=\"_blank\">한준호 장관 후보자 인사청문회, ‘제2의 조국 사태’ 되기 전에…</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한겨레21</font>",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPMldKcldlMlpubzBXbGNva0IxMXFWc0t2WnUzUmVjd1pmVjRzcUxKdDd2YzVRdEp1UUVwNXZHSmtjVUdhV0tSTGVQeF9iNm94a3RKOVR1bEJvQ0ZQbUFqd1VJajFqdVBZSWlEa2pnZW1Vdw?oc=5",
-        "pubDate": "Sun, 13 Dec 2026 09:33:01 GMT",
-        "source": "한겨레21",
-        "ageHours": 0.1
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "95c3e8f0e8faad05d18238e264e986c9e4d9b720322a83be7d21995210db2c25",
@@ -20687,13 +20639,365 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "0c803539cfdb1109602f5a08af478eba0d54a6ed39ede5950ffbca5465fc2f67",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "이재명 대통령 “국정의 나침반 돼 준 국민 여러분께 성과로 보답할 수 있도록 최선 다하겠다” - 시사뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yN213NFNsZzdQUnZUeERLazRsVUYxMHVmTzlFWTB6bHhqbE45bHY5eFhaNGlsaHJuVTBBSG0yVFh0T1ZtMXhSel9mMF8xbzRQRkxHZlVlUEtWYjEzRllmZ1ZQWQ?oc=5\" target=\"_blank\">이재명 대통령 “국정의 나침반 돼 준 국민 여러분께 성과로 보답할 수 있도록 최선 다하겠다”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">시사뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yN213NFNsZzdQUnZUeERLazRsVUYxMHVmTzlFWTB6bHhqbE45bHY5eFhaNGlsaHJuVTBBSG0yVFh0T1ZtMXhSel9mMF8xbzRQRkxHZlVlUEtWYjEzRllmZ1ZQWQ?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 12:22:05 GMT",
+        "source": "시사뉴스",
+        "ageHours": 5.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "0bff9bcce4c7e6409c3a076180c3189dc86d05ff7bfef5ae4f0ec9d03e07b77a",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "이재명 대통령 성탄절 메시지, 소외된 이들의 삶과 국민 안전 강조 - MSG뉴스 - Howl.link",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiO0FVX3lxTFBzUDZkazBjekJxVkR1NFFVUnc5Wnl2OE00WE5wclJWazVmRXROZlc5WElJU3Z1Z252c25j?oc=5\" target=\"_blank\">이재명 대통령 성탄절 메시지, 소외된 이들의 삶과 국민 안전 강조 - MSG뉴스</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Howl.link</font>",
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBzUDZkazBjekJxVkR1NFFVUnc5Wnl2OE00WE5wclJWazVmRXROZlc5WElJU3Z1Z252c25j?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 10:08:53 GMT",
+        "source": "Howl.link",
+        "ageHours": 7.6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "260953dd0034b382b67f3fe0ac78d172418b98ff1822f253b50cc8e06ff5cc3f",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈, 김민웅 `美 뒷배 공작` 주장에 `한강에 미국 항공모함이라도 와 있나?` - 매일신문",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5acm1wMFhZbC1Eem9rbUpSQXpoNUpUVXl6SThJN2NQdW50WXozeDZxU2ZmcF9CSlZrTjZZazEzaVNFLWVPOVgtN2ZrVlFESGdhSkdoem9jX096ckFHOTZZSnlR?oc=5\" target=\"_blank\">한동훈, 김민웅 `美 뒷배 공작` 주장에 `한강에 미국 항공모함이라도 와 있나?`</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5acm1wMFhZbC1Eem9rbUpSQXpoNUpUVXl6SThJN2NQdW50WXozeDZxU2ZmcF9CSlZrTjZZazEzaVNFLWVPOVgtN2ZrVlFESGdhSkdoem9jX096ckFHOTZZSnlR?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 11:04:00 GMT",
+        "source": "매일신문",
+        "ageHours": 6.6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "1d0dfe5ce2418d95b23e55a44760323e689df67b5a72f86a35ab8574530169e5",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈 “학생들 배후 미국” 김민웅에, “한강에 미국 항공모함이라도 와 있나” - 주간경향",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ib1N0VGxBcURWU2g3QXB2dGtiZzhnTUo3Q1RYaHh3TVB6M255MnhJazJoX0FpWVNWNGowX2VBT0t6YlU1WkdXOEFkZHN5RW82cV9qYmhla0hRSXM5Ync?oc=5\" target=\"_blank\">한동훈 “학생들 배후 미국” 김민웅에, “한강에 미국 항공모함이라도 와 있나”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">주간경향</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ib1N0VGxBcURWU2g3QXB2dGtiZzhnTUo3Q1RYaHh3TVB6M255MnhJazJoX0FpWVNWNGowX2VBT0t6YlU1WkdXOEFkZHN5RW82cV9qYmhla0hRSXM5Ync?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 13:22:00 GMT",
+        "source": "주간경향",
+        "ageHours": 4.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "e8429791204564e1f54a64ec4afb434d9cb87c1c89fa42bc75557aec4f7defe4",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈, 전남대 학생 비판한 이개호에 “당신들 시대 끝나” - 스페셜타임스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE9UOFhkYm1SaWo4d3RPYkdiME1Qd0pQdFpRMms3c2VOc0pxR2E2UmlERTEwcFhmTTFiai1UcEZlWi1ocXRFRVlLTG1GRU1ZOHg3QVljbjZRM2c0d0ZYRDAtd0NSczViYVJnN0pDWTVqVk10OWM?oc=5\" target=\"_blank\">한동훈, 전남대 학생 비판한 이개호에 “당신들 시대 끝나”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">스페셜타임스</font>",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UOFhkYm1SaWo4d3RPYkdiME1Qd0pQdFpRMms3c2VOc0pxR2E2UmlERTEwcFhmTTFiai1UcEZlWi1ocXRFRVlLTG1GRU1ZOHg3QVljbjZRM2c0d0ZYRDAtd0NSczViYVJnN0pDWTVqVk10OWM?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 13:03:08 GMT",
+        "source": "스페셜타임스",
+        "ageHours": 4.7
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "ad3782f33842a3ed437a807d66fef57329fe863ae977facc63b097709efceb36",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "“한동훈 X물” “장동혁 대표 사퇴해야”… 국힘 또 내전 - 동아일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE1MV0N2T2R3RzF4eTJWTzNvV3VIakVoQ2tHMDAtQmdGa0V6UVZlUFRiN3VCRHNDaUNGcjBzdndYQ1haNnhMX1B1amdFMVRHX3NFbk5UTU96REVxVFVZS1NJaHVza09aQ1JTWDB4NUd4WnpXTzliWlRN0gFmQVVfeXFMTVUwczhjX0tNR1JvT3A0cVYwVmhRYVk0UnB2LS1rYmhxVHZCX2dRWW5vcU5SeVdPNkZWRzRyOVBGa2JBT1RmT2twdmcxWi1fLXZ2amtpbUNpbEV2am1vSW1SMjcyZmZR?oc=5\" target=\"_blank\">“한동훈 X물” “장동혁 대표 사퇴해야”… 국힘 또 내전</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">동아일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1MV0N2T2R3RzF4eTJWTzNvV3VIakVoQ2tHMDAtQmdGa0V6UVZlUFRiN3VCRHNDaUNGcjBzdndYQ1haNnhMX1B1amdFMVRHX3NFbk5UTU96REVxVFVZS1NJaHVza09aQ1JTWDB4NUd4WnpXTzliWlRN0gFmQVVfeXFMTVUwczhjX0tNR1JvT3A0cVYwVmhRYVk0UnB2LS1rYmhxVHZCX2dRWW5vcU5SeVdPNkZWRzRyOVBGa2JBT1RmT2twdmcxWi1fLXZ2amtpbUNpbEV2am1vSW1SMjcyZmZR?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 16:40:00 GMT",
+        "source": "동아일보",
+        "ageHours": 1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "9099212ed8d5b363db8cd9515b9a964872e6bcc74564f678d3fca624cabde779",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈, 與이개호 ‘전남대답지 못해’ 발언에 “당신들 시대 끝나” - 문화일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VZFg4TmpNQk5iTjdjLTVfMmpqNHNsam5ZVXc5NVFFSk9IZUdYMGs0UENKbklRRjJlRjdtYTJUam5EVHQ5ckpvaHNSMXRScHlV?oc=5\" target=\"_blank\">한동훈, 與이개호 ‘전남대답지 못해’ 발언에 “당신들 시대 끝나”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">문화일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VZFg4TmpNQk5iTjdjLTVfMmpqNHNsam5ZVXc5NVFFSk9IZUdYMGs0UENKbklRRjJlRjdtYTJUam5EVHQ5ckpvaHNSMXRScHlV?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 11:13:40 GMT",
+        "source": "문화일보",
+        "ageHours": 6.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "c6a45829807086c3e301ee17482b019bc1e3be429ced51d94c7cd7f91f451361",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈, 이개호 ‘전남대 답지 못해’ 발언에 “당신들 시대 끝났다” - 중앙일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DMWUwaktZVmNRbEJCOWtsQlNpcW82WjdxY2ZKZ2JrZ0VWY2oxazVsX1piWEFmNENieWhlRzhCd21tUmg5WGxPUnJKNWxxOGdwY0hFdHpn?oc=5\" target=\"_blank\">한동훈, 이개호 ‘전남대 답지 못해’ 발언에 “당신들 시대 끝났다”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중앙일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DMWUwaktZVmNRbEJCOWtsQlNpcW82WjdxY2ZKZ2JrZ0VWY2oxazVsX1piWEFmNENieWhlRzhCd21tUmg5WGxPUnJKNWxxOGdwY0hFdHpn?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 06:51:42 GMT",
+        "source": "중앙일보",
+        "ageHours": 10.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "65a32d9e18f7e6adb9ab48826072f3ecf2d9103acabf92e529c0599478430bd0",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "주호영, 김민석 친형과 김어준 겨냥해 망언 공방 비판 - 스페셜타임스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE9Va216UWRfMXd6MTFhNjg3OEh3YkJUd1pXWVB2bDlUWmpsczNob09QWnliejhEVVEyS2tBNVFaS1E4MEtQQ0dYWWlsVDNjeWpBZWZUWmg0ZVhrb0lTQV95SDh0Rlg2U0JHSGd0SXNaMXdHOFE?oc=5\" target=\"_blank\">주호영, 김민석 친형과 김어준 겨냥해 망언 공방 비판</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">스페셜타임스</font>",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Va216UWRfMXd6MTFhNjg3OEh3YkJUd1pXWVB2bDlUWmpsczNob09QWnliejhEVVEyS2tBNVFaS1E4MEtQQ0dYWWlsVDNjeWpBZWZUWmg0ZVhrb0lTQV95SDh0Rlg2U0JHSGd0SXNaMXdHOFE?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 14:01:25 GMT",
+        "source": "스페셜타임스",
+        "ageHours": 3.7
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "248c7a4d1ced4be06ae2a48e3518f8e53afe63f8b69d2500aabf58d67fd9da20",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "김민석 \"각 대학 직접 찾아 대화하고 싶다\"…탄핵 철회 또 선 그어 - 머니투데이",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9zSEh5UFhQZ3gyWXpkMkp0c0lyQXhxYUJQS0NwUGJxUUhzMjRhX2RPMzktN0JyNlFHZUVoRi1yd1dwTl8zVnkxT2FzMF9yZldsNTVSOTdFd2pxNEs3Y1Zpb3MySnJ2bFRRclMwTdIBckFVX3lxTFBuMjMzTHcyNXVaN215RjR5Ni10TTctWWNUanFIQUNWQzFvY1NLMV9NbWVFYnFXenlQRVVaTTJidDljeVdhZlFHQTRpT3d0aF83QU96N19oTXZ6X2Z4Vjd2ajVIX3FWeFNlYi1HZDhMYm5YZw?oc=5\" target=\"_blank\">김민석 \"각 대학 직접 찾아 대화하고 싶다\"…탄핵 철회 또 선 그어</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">머니투데이</font>",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zSEh5UFhQZ3gyWXpkMkp0c0lyQXhxYUJQS0NwUGJxUUhzMjRhX2RPMzktN0JyNlFHZUVoRi1yd1dwTl8zVnkxT2FzMF9yZldsNTVSOTdFd2pxNEs3Y1Zpb3MySnJ2bFRRclMwTdIBckFVX3lxTFBuMjMzTHcyNXVaN215RjR5Ni10TTctWWNUanFIQUNWQzFvY1NLMV9NbWVFYnFXenlQRVVaTTJidDljeVdhZlFHQTRpT3d0aF83QU96N19oTXZ6X2Z4Vjd2ajVIX3FWeFNlYi1HZDhMYm5YZw?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 14:41:48 GMT",
+        "source": "머니투데이",
+        "ageHours": 3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "2c05192d3ffb119db5a64076e4ebc8050b0d7363eb8d56d72f90c3171674e842",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "‘기독교’ 김민석-장동혁, 성탄절에 보인 각각 다른 행보 - 동아일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE5VZEdJam5tcW1HR0ROUjlBR2gxTTIzdkJvUzJ1RTNlMWcxZWR4aG1hT0huYzZSLU9HTWh1UUFCMHljV2Z5aVRwVHNibkVfakd4a3plNnVKRkN3TXZfNkw0dFV1QlZsRU1UN3ZPcEtQdlctb3RjU1Fj0gFmQVVfeXFMUE9RQnBtZEswMnBFS1kwNUp6SXl1dXY3eHcwUFJ1Y0V1STVwSlBlTmJKZzVlYXVtTkVBd2NtTEplYmF4YmtBb2pkQzJNS3BFYVRmYmxQSlh3MGpNRW8zTUJtOThiNmJn?oc=5\" target=\"_blank\">‘기독교’ 김민석-장동혁, 성탄절에 보인 각각 다른 행보</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">동아일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VZEdJam5tcW1HR0ROUjlBR2gxTTIzdkJvUzJ1RTNlMWcxZWR4aG1hT0huYzZSLU9HTWh1UUFCMHljV2Z5aVRwVHNibkVfakd4a3plNnVKRkN3TXZfNkw0dFV1QlZsRU1UN3ZPcEtQdlctb3RjU1Fj0gFmQVVfeXFMUE9RQnBtZEswMnBFS1kwNUp6SXl1dXY3eHcwUFJ1Y0V1STVwSlBlTmJKZzVlYXVtTkVBd2NtTEplYmF4YmtBb2pkQzJNS3BFYVRmYmxQSlh3MGpNRW8zTUJtOThiNmJn?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 10:18:56 GMT",
+        "source": "동아일보",
+        "ageHours": 7.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "751a8c8a3b190b7325134be176ca5669702d9f093fd4730865c124cf5565ddb8",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "김어준, 대학가 탄핵 규탄에 “무지한가”…김민석 친형 ‘미국 배후설’ 제기 - 더시사법률",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pc2tOdjU3d2lMdFFIVDkxSHBhekpCYTlWbzE2cW1FdDdsZTJ5MVRyYzBZZXpjclJPSVViVlN3VlBaSHNqcDZTdTdETFZxVFN3a2tXYnoyQk00TllyOHc2Ug?oc=5\" target=\"_blank\">김어준, 대학가 탄핵 규탄에 “무지한가”…김민석 친형 ‘미국 배후설’ 제기</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">더시사법률</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pc2tOdjU3d2lMdFFIVDkxSHBhekpCYTlWbzE2cW1FdDdsZTJ5MVRyYzBZZXpjclJPSVViVlN3VlBaSHNqcDZTdTdETFZxVFN3a2tXYnoyQk00TllyOHc2Ug?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 06:44:10 GMT",
+        "source": "더시사법률",
+        "ageHours": 11
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "0207e1e4c67db1630fbc773481d89751cbc21146aa196dceaa5b36ea416cef1f",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "정의구현사제단,이재명,김민석의 침묵 - 한국NGO신문",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFByWTBrbldBaWFKX010RmNYSVZOZFpodENHbUR1WENlWnQtUGtoMEx4MTVTTno3SENESTV2U0hTWkU1cXhqcVY5eGkwOW9lb0NnTTFDT0RKOWVxbnp0VFVuZ2dxWXlVb0Ja?oc=5\" target=\"_blank\">정의구현사제단,이재명,김민석의 침묵</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한국NGO신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByWTBrbldBaWFKX010RmNYSVZOZFpodENHbUR1WENlWnQtUGtoMEx4MTVTTno3SENESTV2U0hTWkU1cXhqcVY5eGkwOW9lb0NnTTFDT0RKOWVxbnp0VFVuZ2dxWXlVb0Ja?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 12:49:14 GMT",
+        "source": "한국NGO신문",
+        "ageHours": 4.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "5118a344f950572122e230cbf05829edb8af005278285e4965591b780ffca18a",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "정청래, 통일촌 교회 찾아 성탄예배…한반도 평화 기원 - 국제뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFBRZEpVME1hNi1qbUF4MTM1N3g2NmpBejh0cUJIa1BUNkNGbVBtUFM5aFE3RE1RMnBKdjRuVlplOXBaTjNyTGJrQWNDcUJMdC1CN2xrd3BaUmJUVEZ0RzRISlRrSWROQmg0cjdhSXF3?oc=5\" target=\"_blank\">정청래, 통일촌 교회 찾아 성탄예배…한반도 평화 기원</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">국제뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRZEpVME1hNi1qbUF4MTM1N3g2NmpBejh0cUJIa1BUNkNGbVBtUFM5aFE3RE1RMnBKdjRuVlplOXBaTjNyTGJrQWNDcUJMdC1CN2xrd3BaUmJUVEZ0RzRISlRrSWROQmg0cjdhSXF3?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 11:28:56 GMT",
+        "source": "국제뉴스",
+        "ageHours": 6.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "c5078d6a005ac00ecf2df6022c4c5aaf76249b8366e0ca6117c4c64ba47ad539",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "[비하인드 뉴스] \"남의 당 얘기\"…탄핵 앞장 조국당, 정작 호남 공략만 - JTBC",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KWEFCb3E3ZG5vYTc3aDMxMEFQTVVtQnBwLVVXZ3V0ZC1RR3pvQ0dXcWNyN3ZCZlpPX1o2MmdPUGtvMDhCR1RtNDhuTFRzUlN0Wk1MSw?oc=5\" target=\"_blank\">[비하인드 뉴스] \"남의 당 얘기\"…탄핵 앞장 조국당, 정작 호남 공략만</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">JTBC</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KWEFCb3E3ZG5vYTc3aDMxMEFQTVVtQnBwLVVXZ3V0ZC1RR3pvQ0dXcWNyN3ZCZlpPX1o2MmdPUGtvMDhCR1RtNDhuTFRzUlN0Wk1MSw?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 12:20:00 GMT",
+        "source": "JTBC",
+        "ageHours": 5.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "5ebd2f069947c58d5959eedcbec1b0c657878a693f0f2d8b654e624e5848127b",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국 “계엄과 曺탄핵, 같은 권한남용 아냐”…여권 내 탄핵 철회론엔 “비겁” - 미디어오늘",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5uTE0zdTMzMHN6OGw3Q3lqZVlHclhBbUxwVGVCb2xEZ0RhRHBFNjhiRUdZaV8yYi1rY3MxcS01aHIwenY5bnNyenBHU01sRVBnZmotbnh3MDkycXNxSXBuTHk2emk4TTR5Rkt5UmlfLUc?oc=5\" target=\"_blank\">조국 “계엄과 曺탄핵, 같은 권한남용 아냐”…여권 내 탄핵 철회론엔 “비겁”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">미디어오늘</font>",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uTE0zdTMzMHN6OGw3Q3lqZVlHclhBbUxwVGVCb2xEZ0RhRHBFNjhiRUdZaV8yYi1rY3MxcS01aHIwenY5bnNyenBHU01sRVBnZmotbnh3MDkycXNxSXBuTHk2emk4TTR5Rkt5UmlfLUc?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 12:43:48 GMT",
+        "source": "미디어오늘",
+        "ageHours": 5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "c7cdb5f471fcc56547ceccc5453f2823498857ca7bcc561d1aa94808d97d34f3",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "‘Strapped for cash’ Trump’s Truth Social may not survive his presidency, experts say - The Independent",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPdG5KNGRZcERJanFqNmFJVWgyMWwwV09CLUJ2Q2hGX2tfZUpaLTdoUnpWYmxFczIxdVNvVVRsZGMteFV6WVQtMFhTT3RSaFhHNHVWUGtVdFlaVXVsYlN5MVpsOW9JRjd2SnVoWU1yUmVKX1RLQ0Y1d2E3dnBfMG94OTJ2Vjdja3BwbjhxcWRYeFJBOXdXeW1qaTRybnQ1SUJjd0ttdXFUUnZnMFRERnRIUA?oc=5\" target=\"_blank\">‘Strapped for cash’ Trump’s Truth Social may not survive his presidency, experts say</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Independent</font>",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdG5KNGRZcERJanFqNmFJVWgyMWwwV09CLUJ2Q2hGX2tfZUpaLTdoUnpWYmxFczIxdVNvVVRsZGMteFV6WVQtMFhTT3RSaFhHNHVWUGtVdFlaVXVsYlN5MVpsOW9JRjd2SnVoWU1yUmVKX1RLQ0Y1d2E3dnBfMG94OTJ2Vjdja3BwbjhxcWRYeFJBOXdXeW1qaTRybnQ1SUJjd0ttdXFUUnZnMFRERnRIUA?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 12:54:00 GMT",
+        "source": "The Independent",
+        "ageHours": 4.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "444f492c50231446e33c30f35e8ebb84b36cde2e20653a301ecb295a86cd6476",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "President Trump focuses on crime, midterm losses in Christmas message - USA Today",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPZEgxTzhKclkxSHAzd2dacXRkbV8zRUQzOG9oaE9zYU1OdVE0Y2J0X0NrYmQzV1JCdGZZS2NGYkVLemkwSlM4ZzZiemRwOHVCaEJQUXJ5aWFpTkRtOTBJZ0RTbEczZUxrQ040UENfU2FSMFZHaHlEZXdoUDkySjQ5V3dpSUgzUTJkRUUwcGl4cWFLSkY5RmJWYnVvMWEydWpN?oc=5\" target=\"_blank\">President Trump focuses on crime, midterm losses in Christmas message</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">USA Today</font>",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZEgxTzhKclkxSHAzd2dacXRkbV8zRUQzOG9oaE9zYU1OdVE0Y2J0X0NrYmQzV1JCdGZZS2NGYkVLemkwSlM4ZzZiemRwOHVCaEJQUXJ5aWFpTkRtOTBJZ0RTbEczZUxrQ040UENfU2FSMFZHaHlEZXdoUDkySjQ5V3dpSUgzUTJkRUUwcGl4cWFLSkY5RmJWYnVvMWEydWpN?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 16:36:00 GMT",
+        "source": "USA Today",
+        "ageHours": 1.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "c769652912970d4b915f8b5eb7c7962d8595ab7d2384f877b889ad8fc86208d3",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump, 80, Rages Against ‘Sickos’ in Unhinged Christmas Day Tirade - The Daily Beast",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxQeXczaDNEZUMxTEtQcE9Pc1VvMmE5UTZOREttXzhNYlp6djdhWnVMM1NBeER3cUFGWG5wQkV5SU15TGNBMFIxSWVHcHVmNGZUUEt2Qy1SUnpKQ2kxdnh4azByVXRYaXVJZE9hSHpiMUR4TDI5Y3lCSTUzbWxvOW5JTzVmOG0?oc=5\" target=\"_blank\">Trump, 80, Rages Against ‘Sickos’ in Unhinged Christmas Day Tirade</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Daily Beast</font>",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeXczaDNEZUMxTEtQcE9Pc1VvMmE5UTZOREttXzhNYlp6djdhWnVMM1NBeER3cUFGWG5wQkV5SU15TGNBMFIxSWVHcHVmNGZUUEt2Qy1SUnpKQ2kxdnh4azByVXRYaXVJZE9hSHpiMUR4TDI5Y3lCSTUzbWxvOW5JTzVmOG0?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 16:54:56 GMT",
+        "source": "The Daily Beast",
+        "ageHours": 0.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "0c89bf963dcdf2d5e071c3f00709a774eab17a7b4ac807649b4b93acb88b6d95",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump says ‘America is Great Again’ while calling out blue state crime in Christmas post - Fox News",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQc1ZwZTBMN1k4eHRHUzNpTFkwTFFnQS02V2hKMGN5UVh3OXZRTENaVWZYVGZFR2N1S01Jbm4tay1rZmpNaThHQnRJbnBxcTQ2TWVRMU1TckprWVctblIxcnB4T1l6ZTVqQ2lUakdzdlU3ZGlPazBFUEhteVZudUl6WDhfaG5DdXFGcl9jeWF3d3RTUkJZRnFsVFhTUnlvbUFDaWhQaURZdzVMQXRtVVNJ0gG0AUFVX3lxTE4tS2V3dUgzRTlMUjZJdmFucFNYVWw5QmJiN1dVNVA2b1otX1lFSFl2dmVFaXhTMm1oaGx1TGVjTUU4b1RRc2hHdWMtNWZjN0NOZnlMYWtWc3pSYkZJS2ZlRVpuRTZVNEdVcDZtZUw5dWVKOVNJNEFfbkd3ZWhZQTc1SEc1MzBpekMzU0ZBN2tNWnpSbVpCVFM2eHhzOU5SOUtSbkJaT1ljeS1MeXhpdTB4UnVmXw?oc=5\" target=\"_blank\">Trump says ‘America is Great Again’ while calling out blue state crime in Christmas post</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fox News</font>",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc1ZwZTBMN1k4eHRHUzNpTFkwTFFnQS02V2hKMGN5UVh3OXZRTENaVWZYVGZFR2N1S01Jbm4tay1rZmpNaThHQnRJbnBxcTQ2TWVRMU1TckprWVctblIxcnB4T1l6ZTVqQ2lUakdzdlU3ZGlPazBFUEhteVZudUl6WDhfaG5DdXFGcl9jeWF3d3RTUkJZRnFsVFhTUnlvbUFDaWhQaURZdzVMQXRtVVNJ0gG0AUFVX3lxTE4tS2V3dUgzRTlMUjZJdmFucFNYVWw5QmJiN1dVNVA2b1otX1lFSFl2dmVFaXhTMm1oaGx1TGVjTUU4b1RRc2hHdWMtNWZjN0NOZnlMYWtWc3pSYkZJS2ZlRVpuRTZVNEdVcDZtZUw5dWVKOVNJNEFfbkd3ZWhZQTc1SEc1MzBpekMzU0ZBN2tNWnpSbVpCVFM2eHhzOU5SOUtSbkJaT1ljeS1MeXhpdTB4UnVmXw?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 16:48:28 GMT",
+        "source": "Fox News",
+        "ageHours": 0.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "5cf4e9a433f802f1faf2893d0bfb39bb96cc813b0b6f0ed034c37c573638ed80",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump issues sharp Christmas message on Truth Social - UkrMedia News",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE9YSlhkZ1dzVE9nU05wTllpcmtwSFdYSEFhQ1g1c0wyZWt1NjZRbEhSS3B1VFYwTExMQ29STEZ6aUVCZF90TEF6S01hb2hLbUsxSUVLS3dHTkw3VVVLS1dQUHYxS1VfYks3cThMbjJzRTZsR3BRcDhBVnlOaw?oc=5\" target=\"_blank\">Trump issues sharp Christmas message on Truth Social</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UkrMedia News</font>",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9YSlhkZ1dzVE9nU05wTllpcmtwSFdYSEFhQ1g1c0wyZWt1NjZRbEhSS3B1VFYwTExMQ29STEZ6aUVCZF90TEF6S01hb2hLbUsxSUVLS3dHTkw3VVVLS1dQUHYxS1VfYks3cThMbjJzRTZsR3BRcDhBVnlOaw?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 16:26:23 GMT",
+        "source": "UkrMedia News",
+        "ageHours": 1.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "7f1612765f729e61e8812785c853464f5488ba79e344aafd6fc7c6b4c1fe574f",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump Rants Against Crime and Immigrants in Blue States in Christmas Post - Newsweek",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbHhIUkZraW9haE9TMFNhUmNfcGltVmMtMHVURDNUWDBKSzBUOThUN0lhTmNqanpNV25YaTFvMzREXzdsUnpWbzRCeXpWTGhGOWd5M2JzR3V3dmdqVHIxdndtQVVVOS1FNFAtWFZGUkhOS1pKcnNKLThpMWJJQXpKTklfUDJSUFpGMkpTMy1NR1JRM0tuZjB0emlhMElaX1VRalFBZ1l4UGd6OFE?oc=5\" target=\"_blank\">Trump Rants Against Crime and Immigrants in Blue States in Christmas Post</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Newsweek</font>",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbHhIUkZraW9haE9TMFNhUmNfcGltVmMtMHVURDNUWDBKSzBUOThUN0lhTmNqanpNV25YaTFvMzREXzdsUnpWbzRCeXpWTGhGOWd5M2JzR3V3dmdqVHIxdndtQVVVOS1FNFAtWFZGUkhOS1pKcnNKLThpMWJJQXpKTklfUDJSUFpGMkpTMy1NR1JRM0tuZjB0emlhMElaX1VRalFBZ1l4UGd6OFE?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 16:38:00 GMT",
+        "source": "Newsweek",
+        "ageHours": 1.1
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "056cd61667cb4322330dfdfede6fdecda35a121b5a1e387fb8cb525236d9cd4d",
-    "title": "김민석, 곽상언·정청래 겨냥...당인 자유 의견, 지켜야 할 선 있어 - 아주경제",
+    "postId": "767d90b45d0c8f3cf71bcb80d0e375bbd62b9df1ff81ed37bdcf70c3512f1a74",
+    "title": "한준호 장관 후보자 인사청문회, ‘제2의 조국 사태’ 되기 전에… - 한겨레21",
     "bot": "jongsuk_pol_bot",
-    "runId": "51770134770",
-    "sentAt": "2026-12-25T10:25:33.879Z"
+    "runId": "51823614341",
+    "sentAt": "2026-12-25T17:42:34.620Z"
   }
 }
