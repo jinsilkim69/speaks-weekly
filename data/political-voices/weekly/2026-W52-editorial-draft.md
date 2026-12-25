@@ -638,3 +638,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 곽상언·정청래 겨냥했나…김민석 “당론은 당론, 비판에도 선 있어” - 시사저널
+
+- **수집일**: 2026-12-25 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 곽상언·정청래 겨냥했나…김민석 “당론은 당론, 비판에도 선 있어”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTFBSUEk5SFktcTBGQUtma0RRMEVEUmRtNjZKNGhLUy05Q3g3TmVzYnBWcFFxRGVPbnplS3NNTUI2RjlISGdIem5oeWxQamw2VnFUa1lzWWZibG9DUnZZT2N0eldHaG9Ja3NnWHRsVXdrUdIBc0FVX3lxTE9nc2p5OTkwNHdCSW5wUURtNGNLR3lBTHVVN3g1allpTWk4VWVpcl9Ba0dSdkxQZzgxRXRJRUtydFFRNFRXeHQ5Q3E5NTFoZjZpNGUyejhsQS1NbkpCWm1va2JyQ2MwQUhaU0V1ZnY4VGEwSTA?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 김민석 "당인 자유 의견, 지켜야 할 선 있다" … 곽상언·정청래 겨냥했나 - 뉴데일리
+
+- **수집일**: 2026-12-25 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "당인 자유 의견, 지켜야 할 선 있다" … 곽상언·정청래 겨냥했나
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMigAFBVV95cUxOMGxUZzRFd19NM0xtbUxyZUtWRGNLdVZ1dUZxYnNWVWRrN2pJSVcwMmZrd0d5V2kzUHdnUTlOTGYyMFN5Q1VvWkVmUk1HVS12UnNkYVFGQ0czU3U3X2Z6MjNQY2pYTVJyUHF4MUQzcFBDVlJtUGJYUUNOcmpiRzJ1NNIBgAFBVV95cUxOMGxUZzRFd19NM0xtbUxyZUtWRGNLdVZ1dUZxYnNWVWRrN2pJSVcwMmZrd0d5V2kzUHdnUTlOTGYyMFN5Q1VvWkVmUk1HVS12UnNkYVFGQ0czU3U3X2Z6MjNQY2pYTVJyUHF4MUQzcFBDVlJtUGJYUUNOcmpiRzJ1NA?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 김민석, 곽상언·정청래 겨냥...당인 자유 의견, 지켜야 할 선 있어 - 아주경제
+
+- **수집일**: 2026-12-25 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석, 곽상언·정청래 겨냥...당인 자유 의견, 지켜야 할 선 있어
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE42WWJ1UnU1UXVqa0dRT01mREdXbGlxR1o1d28wbFNEaXJhVEFQaFNnTGxnRll0V29TczVBOE5VSndOeUIyZ0g1MWNxRk8tcEtMZm1BSm56MDdmZ9IBWEFVX3lxTFBxNzVsQ3FpN01FelNVd3paempxNzBDaldLZHBIWHJQbGk1aWpDb1FSSF90QjFXbnVVd0tWcDNWblFZZUdxajZjOUhxS2t4MFhRcUpNUy01dUg?oc=5)
+
+---
+
