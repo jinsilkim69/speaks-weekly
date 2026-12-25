@@ -599,3 +599,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 김민석, 곽상언·정청래 등 겨냥?…"당론은 당론, 자유 의견에도 선 있어" - KBC광주방송
+
+- **수집일**: 2026-12-25 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석, 곽상언·정청래 등 겨냥?…"당론은 당론, 자유 의견에도 선 있어"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5ZzRkY3dJWnFnZExyd1U1M1UyRUdXT2NIU1AtZHFkSDU4ZXhHcGRsNm1rb1FNZjR5bHBjOUZ0QU9DU0FVTWlsaHA1M2pYLVpLQ0UwdWVmRmxyM0JaU3hUNg?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 김민석 "당인 자유 의견, 지켜야 할 선 있다"…곽상언·정청래·김용민 겨냥? - JTBC
+
+- **수집일**: 2026-12-25 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "당인 자유 의견, 지켜야 할 선 있다"…곽상언·정청래·김용민 겨냥?
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1RV90TXhsRV9NUHRVZDJtNTNlUkc1Xzc5YVZGN0NWVE1HMzU2REZLTkh4S3RnNHpOZlZ6V284Szc1anRUZVRUTU5NbWowNXlyQ3FXSw?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 겨냥했나…李 “허위사실 기초한 선동행위는 중대 사회악” - 아시아투데이
+
+- **수집일**: 2026-12-25 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 겨냥했나…李 “허위사실 기초한 선동행위는 중대 사회악”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTFBhdl9RNHUySVJzZS1FcndMS2RodktDOUllZ2U4ZURiNm9abFc2cER1eFhTNUpwcXktZjB5YU44ZktDX2t5d0xibmVTSjN3Q3NWSUtNeElhLXpBS1VlV0I1OHpSc2trV09tdHhlelNB?oc=5)
+
+---
+
