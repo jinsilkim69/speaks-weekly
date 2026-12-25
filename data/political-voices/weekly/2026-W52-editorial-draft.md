@@ -716,3 +716,42 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국 "조희대 탄핵에도 국민 환호 없어…민주당이 실기한 탓" - 한국경제
+
+- **수집일**: 2026-12-26 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국 "조희대 탄핵에도 국민 환호 없어…민주당이 실기한 탓"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sbGRhM0ZyUVRDYmlSMzdrVld5LU5Ya2dMMEdfeDd5NmVWaWkyS2xsV1BtUGRUWEc0QjlvWi1YUG5aLXZRWDRBNTZoYUQ1Qm5mbFBwLUNmNnZudw?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국, ‘조희대 탄핵’에 “국민 환호 들리지 않는다…민주당이 실기했기 때문” - 채널A
+
+- **수집일**: 2026-12-26 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국, ‘조희대 탄핵’에 “국민 환호 들리지 않는다…민주당이 실기했기 때문”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBvUU9vVVFZTkZpUk5pREtIQ0RFYWpQSzVYWjA4ZWxqR2QwSmdrcGFyZ0psc2kwdks4Z1VwdVluZUJwbk5WMWR1MHlNSllxWFotekNUZEc5UExrYmFmQ3RvQXVYSdIBY0FVX3lxTFBvUU9vVVFZTkZpUk5pREtIQ0RFYWpQSzVYWjA4ZWxqR2QwSmdrcGFyZ0psc2kwdks4Z1VwdVluZUJwbk5WMWR1MHlNSllxWFotekNUZEc5UExrYmFmQ3RvQXVYSQ?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국 "조희대 직무정지 지금이 사법개혁 골든타임" - 뉴스핌
+
+- **수집일**: 2026-12-26 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국 "조희대 직무정지 지금이 사법개혁 골든타임"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSSDFNdFNCRmZRMGx4ak9GdnlzY0Vkc3gyenh2ZTlZNHEzUTF2Z2tfN2tLNGY0d0JZNUNMLWxhbjlRdjUwQXpFRXJvSUkyLUlaWEQ2TEdfUVpudWFo?oc=5)
+
+---
+

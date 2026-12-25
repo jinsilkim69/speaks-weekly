@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-25T17:42:32.340Z",
+  "lastCheckedAt": "2026-12-25T22:50:57.366Z",
   "seenPostIds": {
-    "628e65d3190b1f54bc77e4e973cad4e24b0e5dc2416a7211265aca85ef56da07": {
-      "seenAt": "2026-12-08T13:21:17.196Z",
-      "title": "제주 일가족 사망에 조국혁신당 \"금융·복지 안전망은 어디에\" - www.gukjenews.com",
-      "targetName": "조국"
-    },
-    "d6b12c517f88b995b65f55e3dfb879fc5d6ab04d458b9b72884ce0b92a632662": {
-      "seenAt": "2026-12-08T13:21:17.897Z",
-      "title": "Trump threatens to pull troops, Ukraine aid if Congress doesn’t avoid government shutdown - NBC News",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "b03722d6c2a03c778dd713269517838a20c2592d18434256fb8ce0afe0237cc0": {
-      "seenAt": "2026-12-08T13:31:21.889Z",
-      "title": "Trump defends privately funded White House ballroom as a 'gift to America' - KATU",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "9ae5aa1c4ea1d0117f627b5a20b0abee19f27bc07f315191deaa5fefb88b3886": {
       "seenAt": "2026-12-08T13:41:17.157Z",
       "title": "Trump defends privately funded White House ballroom as a 'gift to America' - KABB",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-25T17:42:34.969Z",
       "title": "한준호 장관 후보자 인사청문회, ‘제2의 조국 사태’ 되기 전에… - 한겨레21",
       "targetName": "조국"
+    },
+    "95c3e8f0e8faad05d18238e264e986c9e4d9b720322a83be7d21995210db2c25": {
+      "seenAt": "2026-12-25T22:50:58.961Z",
+      "title": "조국 \"조희대 탄핵에도 국민 환호 없어…민주당이 실기한 탓\" - 한국경제",
+      "targetName": "조국"
+    },
+    "b964657394d0cc9ddcca910b1afbbb9d4b039240983ab5fd909b9c29bccb0b38": {
+      "seenAt": "2026-12-25T22:50:59.660Z",
+      "title": "조국, ‘조희대 탄핵’에 “국민 환호 들리지 않는다…민주당이 실기했기 때문” - 채널A",
+      "targetName": "조국"
+    },
+    "eec2937f7c8cd0325c30d4bbeec7772bb1811e04ac22cebeeaf2847852f5e1ce": {
+      "seenAt": "2026-12-25T22:51:00.427Z",
+      "title": "조국 \"조희대 직무정지 지금이 사법개혁 골든타임\" - 뉴스핌",
+      "targetName": "조국"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "95c3e8f0e8faad05d18238e264e986c9e4d9b720322a83be7d21995210db2c25",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "조국 \"조희대 탄핵에도 국민 환호 없어…민주당이 실기한 탓\" - 한국경제",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sbGRhM0ZyUVRDYmlSMzdrVld5LU5Ya2dMMEdfeDd5NmVWaWkyS2xsV1BtUGRUWEc0QjlvWi1YUG5aLXZRWDRBNTZoYUQ1Qm5mbFBwLUNmNnZudw?oc=5\" target=\"_blank\">조국 \"조희대 탄핵에도 국민 환호 없어…민주당이 실기한 탓\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한국경제</font>",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sbGRhM0ZyUVRDYmlSMzdrVld5LU5Ya2dMMEdfeDd5NmVWaWkyS2xsV1BtUGRUWEc0QjlvWi1YUG5aLXZRWDRBNTZoYUQ1Qm5mbFBwLUNmNnZudw?oc=5",
-        "pubDate": "Sun, 13 Dec 2026 01:31:50 GMT",
-        "source": "한국경제",
-        "ageHours": 8.1
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "b964657394d0cc9ddcca910b1afbbb9d4b039240983ab5fd909b9c29bccb0b38",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "조국, ‘조희대 탄핵’에 “국민 환호 들리지 않는다…민주당이 실기했기 때문” - 채널A",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTFBvUU9vVVFZTkZpUk5pREtIQ0RFYWpQSzVYWjA4ZWxqR2QwSmdrcGFyZ0psc2kwdks4Z1VwdVluZUJwbk5WMWR1MHlNSllxWFotekNUZEc5UExrYmFmQ3RvQXVYSdIBY0FVX3lxTFBvUU9vVVFZTkZpUk5pREtIQ0RFYWpQSzVYWjA4ZWxqR2QwSmdrcGFyZ0psc2kwdks4Z1VwdVluZUJwbk5WMWR1MHlNSllxWFotekNUZEc5UExrYmFmQ3RvQXVYSQ?oc=5\" target=\"_blank\">조국, ‘조희대 탄핵’에 “국민 환호 들리지 않는다…민주당이 실기했기 때문”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">채널A</font>",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBvUU9vVVFZTkZpUk5pREtIQ0RFYWpQSzVYWjA4ZWxqR2QwSmdrcGFyZ0psc2kwdks4Z1VwdVluZUJwbk5WMWR1MHlNSllxWFotekNUZEc5UExrYmFmQ3RvQXVYSdIBY0FVX3lxTFBvUU9vVVFZTkZpUk5pREtIQ0RFYWpQSzVYWjA4ZWxqR2QwSmdrcGFyZ0psc2kwdks4Z1VwdVluZUJwbk5WMWR1MHlNSllxWFotekNUZEc5UExrYmFmQ3RvQXVYSQ?oc=5",
-        "pubDate": "Sun, 13 Dec 2026 00:33:00 GMT",
-        "source": "채널A",
-        "ageHours": 9.1
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "eec2937f7c8cd0325c30d4bbeec7772bb1811e04ac22cebeeaf2847852f5e1ce",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "조국 \"조희대 직무정지 지금이 사법개혁 골든타임\" - 뉴스핌",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSSDFNdFNCRmZRMGx4ak9GdnlzY0Vkc3gyenh2ZTlZNHEzUTF2Z2tfN2tLNGY0d0JZNUNMLWxhbjlRdjUwQXpFRXJvSUkyLUlaWEQ2TEdfUVpudWFo?oc=5\" target=\"_blank\">조국 \"조희대 직무정지 지금이 사법개혁 골든타임\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스핌</font>",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSSDFNdFNCRmZRMGx4ak9GdnlzY0Vkc3gyenh2ZTlZNHEzUTF2Z2tfN2tLNGY0d0JZNUNMLWxhbjlRdjUwQXpFRXJvSUkyLUlaWEQ2TEdfUVpudWFo?oc=5",
-        "pubDate": "Sun, 13 Dec 2026 03:42:00 GMT",
-        "source": "뉴스핌",
-        "ageHours": 6
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "ae38df75e1fda83dc0ce637220496f5b4c9e10650216922bb2a3708fff655811",
@@ -20991,13 +20943,221 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "3055dcf73ea6fec1dfa78b3923f4257b08e376169dc99c9a9a65ce6e6b8235a9",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "국힘 '한동훈 징계' 내홍 확산…당 안팎에선 \"통합해야\" - 뉴시스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWYUF1Nm5oYTN2N2RaS1BCM2JDVVhUYU9zeVJBUTNVRTMxUmxnaFl6endmd29pc0NGbGpzYUcwNmlJUkJZdDRHbnI4YmtWNUdWYjV0T3RmVGFvTDlycll1T9IBeEFVX3lxTE1OSkE3djlOSDdKd0ZmeWRiNWlRZWx0cDRhZVhXbVNkLTczVFNGZ1BXZ3RINlpTa0xlcHE2bEc0WWJZOFE4UXVjTTdGREYtYWtQdlpHVGszaktFa2xEeXpScVRjY0lEckg3UWRXNzFoWEFnQTBYVzlQUg?oc=5\" target=\"_blank\">국힘 '한동훈 징계' 내홍 확산…당 안팎에선 \"통합해야\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴시스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWYUF1Nm5oYTN2N2RaS1BCM2JDVVhUYU9zeVJBUTNVRTMxUmxnaFl6endmd29pc0NGbGpzYUcwNmlJUkJZdDRHbnI4YmtWNUdWYjV0T3RmVGFvTDlycll1T9IBeEFVX3lxTE1OSkE3djlOSDdKd0ZmeWRiNWlRZWx0cDRhZVhXbVNkLTczVFNGZ1BXZ3RINlpTa0xlcHE2bEc0WWJZOFE4UXVjTTdGREYtYWtQdlpHVGszaktFa2xEeXpScVRjY0lEckg3UWRXNzFoWEFnQTBYVzlQUg?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 21:00:00 GMT",
+        "source": "뉴시스",
+        "ageHours": 1.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "6f52172863f33ad1788b22b5d1632ada8eea4382565229033e6fd351e1adbc40",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "與, 한동훈에 \"국힘 내홍에 헌재 끌어들이지 말라\" - 대전일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5PUTlSRnhGZnhCeG9PU1pIMkhORE96cGVhMDFIdklqV2dkZk92S09rVk1hMjZYQmR2VDh6bG90UnhrX2RKSHFpSEFZY1RKRVVDUUpPV19kSUxEOGhyUFoxQWpvUHFJeXYycTY5QnYxQQ?oc=5\" target=\"_blank\">與, 한동훈에 \"국힘 내홍에 헌재 끌어들이지 말라\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">대전일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PUTlSRnhGZnhCeG9PU1pIMkhORE96cGVhMDFIdklqV2dkZk92S09rVk1hMjZYQmR2VDh6bG90UnhrX2RKSHFpSEFZY1RKRVVDUUpPV19kSUxEOGhyUFoxQWpvUHFJeXYycTY5QnYxQQ?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 11:36:00 GMT",
+        "source": "대전일보",
+        "ageHours": 11.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "f69d12e4b21729b26c8acdcd1aaaa62ecce8f014c87d3243e075219a04973837",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "무너지는 민주당, 李대통령은 침묵·김민석은 우왕좌왕 [이슈 현미경] - 이데일리",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ29vMmc3dF9NX1FLQnlfMTZmS0pmLXBvWDEwSmlRTWtVRnRUdXFLc0RLLV9ydzRPT2tRMVpGQWtoeWdEMTJ0bDNjUXFGUWp5aHNtcjNJN1Z2SjZGZDU2emVfdm5hTzJVdHdELWs3SERkbkg5d2FZOUl4RmhaQlhodQ?oc=5\" target=\"_blank\">무너지는 민주당, 李대통령은 침묵·김민석은 우왕좌왕 [이슈 현미경]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">이데일리</font>",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ29vMmc3dF9NX1FLQnlfMTZmS0pmLXBvWDEwSmlRTWtVRnRUdXFLc0RLLV9ydzRPT2tRMVpGQWtoeWdEMTJ0bDNjUXFGUWp5aHNtcjNJN1Z2SjZGZDU2emVfdm5hTzJVdHdELWs3SERkbkg5d2FZOUl4RmhaQlhodQ?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 21:43:02 GMT",
+        "source": "이데일리",
+        "ageHours": 1.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "4980d5845c335a19e16ba447187c9b52ce39e7bea89c7e65b6153b001adf6a5c",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "칼빼든 김민석, 깃발든 정청래…민주당 차기 총선 공천 전쟁 본격화 - 뉴스1",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BLWMwUWwxdE43ekEyYmVhUEdwMlNfcnlNcllLam8zTXRHV0Z5Nm5zR0dNeUJGcFdnVldfREdxX1NlNUs4b25Ndy12dURMZWpFMmlKZ25HcUhwUQ?oc=5\" target=\"_blank\">칼빼든 김민석, 깃발든 정청래…민주당 차기 총선 공천 전쟁 본격화</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스1</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BLWMwUWwxdE43ekEyYmVhUEdwMlNfcnlNcllLam8zTXRHV0Z5Nm5zR0dNeUJGcFdnVldfREdxX1NlNUs4b25Ndy12dURMZWpFMmlKZ25HcUhwUQ?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 21:30:00 GMT",
+        "source": "뉴스1",
+        "ageHours": 1.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "e7e79c52dec80ced31bbdea91e46fc575dd52df54d4319a99b4af308963f47ea",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "'단결'만 주문하는 김민석號…위기 수습 전략은 어디에? - 더팩트",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LUDRydVJSZ2d5RVpHclBraHljTkFvSFJUekd2cHZPMTh0SVVhSjc1REhudjlDbUF2X25qZlhlVGFnLUgzNUk5U1pWVTRFeWFXbU0xdGo4VmHSAVNBVV95cUxPZ0pMNUxJdG5VYTVoSGpMdWdNME0yRHpVVkw4Smo3SnFPOFFheXhyQzlRU0FKcVhOY0FZdjdCZVlLWFVtRUxYWmpSYUthY1RZTXZ2NA?oc=5\" target=\"_blank\">'단결'만 주문하는 김민석號…위기 수습 전략은 어디에?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">더팩트</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LUDRydVJSZ2d5RVpHclBraHljTkFvSFJUekd2cHZPMTh0SVVhSjc1REhudjlDbUF2X25qZlhlVGFnLUgzNUk5U1pWVTRFeWFXbU0xdGo4VmHSAVNBVV95cUxPZ0pMNUxJdG5VYTVoSGpMdWdNME0yRHpVVkw4Smo3SnFPOFFheXhyQzlRU0FKcVhOY0FZdjdCZVlLWFVtRUxYWmpSYUthY1RZTXZ2NA?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 15:01:01 GMT",
+        "source": "더팩트",
+        "ageHours": 7.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "6287ad0806a3019fa3de439b2da000044cfe34228c0823664f0971222671c52b",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "[이종근의 좌충우돌]김민석 대표님의 주옥같은 말씀, 동시통역해 보니 - 매일산업뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE1wOFlUZGJkZzhmS3pxN2FJZm1NbWt3SGstUEE3bzN5a0wzQ3NIcHA5UnpEZkFxM08zYnd1ZlJVNTBTdzFTSmhDajlSdUdMMHc0aWNXYWw2cnE4dzh3R1ZpMnlzMA?oc=5\" target=\"_blank\">[이종근의 좌충우돌]김민석 대표님의 주옥같은 말씀, 동시통역해 보니</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일산업뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1wOFlUZGJkZzhmS3pxN2FJZm1NbWt3SGstUEE3bzN5a0wzQ3NIcHA5UnpEZkFxM08zYnd1ZlJVNTBTdzFTSmhDajlSdUdMMHc0aWNXYWw2cnE4dzh3R1ZpMnlzMA?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 21:00:00 GMT",
+        "source": "매일산업뉴스",
+        "ageHours": 1.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "975b8e77ec2965ddcc92c1dc476dc42ff094fbc253073ce34fdf9a8f01f201c8",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "칼빼든 김민석, 깃발든 정청래…민주당 차기 총선 공천 전쟁 본격화 - 뉴스1",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BLWMwUWwxdE43ekEyYmVhUEdwMlNfcnlNcllLam8zTXRHV0Z5Nm5zR0dNeUJGcFdnVldfREdxX1NlNUs4b25Ndy12dURMZWpFMmlKZ25HcUhwUQ?oc=5\" target=\"_blank\">칼빼든 김민석, 깃발든 정청래…민주당 차기 총선 공천 전쟁 본격화</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스1</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BLWMwUWwxdE43ekEyYmVhUEdwMlNfcnlNcllLam8zTXRHV0Z5Nm5zR0dNeUJGcFdnVldfREdxX1NlNUs4b25Ndy12dURMZWpFMmlKZ25HcUhwUQ?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 21:30:00 GMT",
+        "source": "뉴스1",
+        "ageHours": 1.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "87110875316426e23190245393c3079055a7a0f39dd35e876d3379adb6b2b37c",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국 \"사법부 독립·삼권분립은 대법원장의 '면책 특권' 보장 안 해\" - 굿모닝충청",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE1iNlduc3FZNURZV2JpSUxIcUdIVTEwU1l4Qlg5N1d6S1NFamtVdEtkaGxQVnd3TE1QbFZieXNsekVjanpGUW81VXE5WjlsT1JlY2x1dy15RkZzak0yd0dDdHpDa0VkWFdQNnY5T0l3czY2dw?oc=5\" target=\"_blank\">조국 \"사법부 독립·삼권분립은 대법원장의 '면책 특권' 보장 안 해\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">굿모닝충청</font>",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1iNlduc3FZNURZV2JpSUxIcUdIVTEwU1l4Qlg5N1d6S1NFamtVdEtkaGxQVnd3TE1QbFZieXNsekVjanpGUW81VXE5WjlsT1JlY2x1dy15RkZzak0yd0dDdHpDa0VkWFdQNnY5T0l3czY2dw?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 17:30:45 GMT",
+        "source": "굿모닝충청",
+        "ageHours": 5.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "91f17d7e3fe57d6fb7602a7ae89e2e74d54825315f0b104079993788f43cdb74",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "고소 6년 만에 기소된 조국 5촌조카, 1심 면소…포괄일죄 - 연합뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE96X0Q5MUVqU0luZ0J2UG1XN2p2bktwSHdYUEpibVpTOHBqVE01QW9yYUhnQ240eERuYzgzajFIVkxEQVpLMDllcGRiVW0ydW1jalFOTmxZeGVxWk3SAWBBVV95cUxPdGo4cllWcUVrYllVakFYclRGeWo2dTlkTlplODMxOHAzU3F4NlludUdtMGp0dEpVS2dQcG9TaFNZek84VHd1eFJfTFlwQ0N6YVd5SHo0QUc1RzlVMTVTdk8?oc=5\" target=\"_blank\">고소 6년 만에 기소된 조국 5촌조카, 1심 면소…포괄일죄</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96X0Q5MUVqU0luZ0J2UG1XN2p2bktwSHdYUEpibVpTOHBqVE01QW9yYUhnQ240eERuYzgzajFIVkxEQVpLMDllcGRiVW0ydW1jalFOTmxZeGVxWk3SAWBBVV95cUxPdGo4cllWcUVrYllVakFYclRGeWo2dTlkTlplODMxOHAzU3F4NlludUdtMGp0dEpVS2dQcG9TaFNZek84VHd1eFJfTFlwQ0N6YVd5SHo0QUc1RzlVMTVTdk8?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 22:00:01 GMT",
+        "source": "연합뉴스",
+        "ageHours": 0.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "2f5b22c28d94ac03660a3f164d37cb064685ded2b316647ce3d47e8efbf68f9f",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump posts Christmas message focused on crime, immigration and the midterm elections - NBC News",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSHJOS3V4bUNQU1pOaGFPWVRtajNJbEJCRlVla1BHUGFhb1IxaExjRzdXWEZQaTlmbDBMRnZDdUtaTDRWRGVsM3NNTWdkZk5fNUJjQXo5UWkyZ0hENV9EM2ZEcGx5c0NmRXlwbTNFU3kyME5JUnlYNHZ5alhsZTNaTzdXVlVxM1FqZ2lKOURuT1U3aFVLTE8xelE4ek5iU0kzWjhUbXVUVkJNdm4yTHlPMjFzb01uemJCR0tnaFZHTUdUVW8?oc=5\" target=\"_blank\">Trump posts Christmas message focused on crime, immigration and the midterm elections</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NBC News</font>",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSHJOS3V4bUNQU1pOaGFPWVRtajNJbEJCRlVla1BHUGFhb1IxaExjRzdXWEZQaTlmbDBMRnZDdUtaTDRWRGVsM3NNTWdkZk5fNUJjQXo5UWkyZ0hENV9EM2ZEcGx5c0NmRXlwbTNFU3kyME5JUnlYNHZ5alhsZTNaTzdXVlVxM1FqZ2lKOURuT1U3aFVLTE8xelE4ek5iU0kzWjhUbXVUVkJNdm4yTHlPMjFzb01uemJCR0tnaFZHTUdUVW8?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 18:31:56 GMT",
+        "source": "NBC News",
+        "ageHours": 4.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "ad9b5c6f91e75e12fc8d2080ff5c5c7c8f227e40cacaf74eec7ca1a2dd0ec73e",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump shares Christmas message on crime, midterm losses - The Hill",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM1RnNl9DQkRZeDlCTm9yUkRVWm9ZaDJNUXROeUMxbU8tSEY5NDItdC11Um16ZDBYVFc4TmVQd3ZWTENoQXozMmYyY2RYM1Q2Q2ZsZnhpblN4VzV0RGVLV3p0SDd4SkNKa05Gc0tsX3djVzhOaUNPTi1sa2JuOHNjNXB6MzNQTjJwb0dZ0gGQAUFVX3lxTFB0ZldicEs4XzJndmR3SE5GTkZuSnd6aC10WmVvNnRsYzU3WTFuNkxEc2tXb05PVGhJc2duZ09Mc0dRSm1UWG1xSGZ3cUd1SVFYSjB4OEh5Q0VJeEdpcFZOdTBJRmhiWjRwSHhRTDhfSVVuMWVEY3U5ckNTXzgtdTNKRXpkUnhCUWxEdW9qbURnbA?oc=5\" target=\"_blank\">Trump shares Christmas message on crime, midterm losses</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Hill</font>",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM1RnNl9DQkRZeDlCTm9yUkRVWm9ZaDJNUXROeUMxbU8tSEY5NDItdC11Um16ZDBYVFc4TmVQd3ZWTENoQXozMmYyY2RYM1Q2Q2ZsZnhpblN4VzV0RGVLV3p0SDd4SkNKa05Gc0tsX3djVzhOaUNPTi1sa2JuOHNjNXB6MzNQTjJwb0dZ0gGQAUFVX3lxTFB0ZldicEs4XzJndmR3SE5GTkZuSnd6aC10WmVvNnRsYzU3WTFuNkxEc2tXb05PVGhJc2duZ09Mc0dRSm1UWG1xSGZ3cUd1SVFYSjB4OEh5Q0VJeEdpcFZOdTBJRmhiWjRwSHhRTDhfSVVuMWVEY3U5ckNTXzgtdTNKRXpkUnhCUWxEdW9qbURnbA?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 18:11:00 GMT",
+        "source": "The Hill",
+        "ageHours": 4.7
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "80f14e118baef8486de0c3ca3c2890baa94b4906a8454b2f423121fc99fb1578",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump’s Christmas message to Americans reiterates focus on crime - NewsNation",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNdmNqVWJKZUdiMmt5Y2t6c0tLSXg0ZXE5SUpMYTJvZ055c1Z0dmxDSGJwRERTTGhmQmE3LUE0aUdEaHI2ZmtacDFKY0szVDNxUXdZeHhvbWFzTDhueUdZd0ZBQWdxZGRvOXkzb2dOQU9Gb3QwNS0zSkVsUjF6T3RqRFVfMFDSAYoBQVVfeXFMUFVBbmplV0luWXd5OWNXMmV4OGtVdUkySUFDV3ZNakV3SzlEenJZTG1Jb21GQUFrclVkZEJWOHB0d2xUdERIVmFOQnJMeE9hNlFRaXlYTkxUOXBxVk1vUjloci1nRFpub283bm55VmJ1cHVHZmF0TWxfb2lLdTlXb1RTN2NYTTMtQVZn?oc=5\" target=\"_blank\">Trump’s Christmas message to Americans reiterates focus on crime</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NewsNation</font>",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdmNqVWJKZUdiMmt5Y2t6c0tLSXg0ZXE5SUpMYTJvZ055c1Z0dmxDSGJwRERTTGhmQmE3LUE0aUdEaHI2ZmtacDFKY0szVDNxUXdZeHhvbWFzTDhueUdZd0ZBQWdxZGRvOXkzb2dOQU9Gb3QwNS0zSkVsUjF6T3RqRFVfMFDSAYoBQVVfeXFMUFVBbmplV0luWXd5OWNXMmV4OGtVdUkySUFDV3ZNakV3SzlEenJZTG1Jb21GQUFrclVkZEJWOHB0d2xUdERIVmFOQnJMeE9hNlFRaXlYTkxUOXBxVk1vUjloci1nRFpub283bm55VmJ1cHVHZmF0TWxfb2lLdTlXb1RTN2NYTTMtQVZn?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 21:03:03 GMT",
+        "source": "NewsNation",
+        "ageHours": 1.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "bcaf90f4f08c0c220e1f79cdbac1ed85a033594b50f145af027f2c6eb12e40ae",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration - Al Jazeera",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQQkhkWGNoSk4zMV9GbEVJYmFwUWtRM2Y3NFZvVThmVk5iN3JHeVlOMWpKbkJHRlp1NGhpX016RGZZNnllV3lBdlFSS25VcmhVNURqbS1KdDRfZVF3QktCX0xCeG94U1c0aDQ2NG84WmlDUFVNOU00aFJhbzhTTXZKdmZOMFF5a2xtam41Vzk5TjIyYjZmOV9DV1RlbjdiWVIzV09LU2ozeHhJLWZuM1hjcGtFbzhFd9IBuwFBVV95cUxNdktIVDNGU0xhUktBOFBfQ3Z2MTlnZWllbVlFMy0wN2ZkWVdjMDEwczJabGVSaDZiMGM5OF91VmFmUTlONHQtMXdNWW1LdENDUkNoelVfRVlYalRYSzJidWU1OEZDVGh4NnNIUXVaTEg5VVV3Yk90NFNveUh6enBOZUNQNEFsUDhYY05wVmtFbFNlVlVDOTJGV1ZyclE4NjRwZTNLZjRDMkFnUzg1d1JqeUtUZUVrakRweWNJ?oc=5\" target=\"_blank\">Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Al Jazeera</font>",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQkhkWGNoSk4zMV9GbEVJYmFwUWtRM2Y3NFZvVThmVk5iN3JHeVlOMWpKbkJHRlp1NGhpX016RGZZNnllV3lBdlFSS25VcmhVNURqbS1KdDRfZVF3QktCX0xCeG94U1c0aDQ2NG84WmlDUFVNOU00aFJhbzhTTXZKdmZOMFF5a2xtam41Vzk5TjIyYjZmOV9DV1RlbjdiWVIzV09LU2ozeHhJLWZuM1hjcGtFbzhFd9IBuwFBVV95cUxNdktIVDNGU0xhUktBOFBfQ3Z2MTlnZWllbVlFMy0wN2ZkWVdjMDEwczJabGVSaDZiMGM5OF91VmFmUTlONHQtMXdNWW1LdENDUkNoelVfRVlYalRYSzJidWU1OEZDVGh4NnNIUXVaTEg5VVV3Yk90NFNveUh6enBOZUNQNEFsUDhYY05wVmtFbFNlVlVDOTJGV1ZyclE4NjRwZTNLZjRDMkFnUzg1d1JqeUtUZUVrakRweWNJ?oc=5",
+        "pubDate": "Fri, 25 Dec 2026 19:26:55 GMT",
+        "source": "Al Jazeera",
+        "ageHours": 3.4
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "767d90b45d0c8f3cf71bcb80d0e375bbd62b9df1ff81ed37bdcf70c3512f1a74",
-    "title": "한준호 장관 후보자 인사청문회, ‘제2의 조국 사태’ 되기 전에… - 한겨레21",
+    "postId": "eec2937f7c8cd0325c30d4bbeec7772bb1811e04ac22cebeeaf2847852f5e1ce",
+    "title": "조국 \"조희대 직무정지 지금이 사법개혁 골든타임\" - 뉴스핌",
     "bot": "jongsuk_pol_bot",
-    "runId": "51823614341",
-    "sentAt": "2026-12-25T17:42:34.620Z"
+    "runId": "51859992003",
+    "sentAt": "2026-12-25T22:51:00.029Z"
   }
 }
