@@ -833,3 +833,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 트럼프 “이재명 대통령과 만날 것…우리는 좋은 관계” - 중앙일보
+
+- **수집일**: 2026-12-27 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 트럼프 “이재명 대통령과 만날 것…우리는 좋은 관계”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE45R2ZHcVBZNHRpQXpMemVMN29na1BPcU9KOU5rRENGcmQyLXBsMy1OajA4amJCRWRkOXdJb3VKOG1Kay1BNEhqNGNzZHdfV0RsdzAyU09n?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 “부동산 투기 전담기구 설치, 형사처벌 등 엄벌” - 베이비타임즈
+
+- **수집일**: 2026-12-27 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 “부동산 투기 전담기구 설치, 형사처벌 등 엄벌”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE54YXYybFhmaE1hUU9fcGIxQmdodVNFNy0wVjVMeXhNMmtBVHlYSUFid3ZURjhSMFRnQUFjRUxHSDdkb1E0c3NHZEwycDFvaGFGNjl4a3hVa1pxOHR4TGhBVEUwU3dlOGw4NnVuRQ?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 트럼프 만남 성사될까…이재명 대통령, 미국·페루 순방길 올라 - 전남일보|진일보
+
+- **수집일**: 2026-12-27 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 트럼프 만남 성사될까…이재명 대통령, 미국·페루 순방길 올라
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMib0FVX3lxTE1CX1Rmemxlc2tVUjFWRDY2NXZiYlNlNE1MdjMxWUZqQjI3TlBmQkl1dUhyMHBaQXpoODl3d2g3LWcyem1rdFJZWmhEZURyR3hUMzhnOVZVQnFmaExmV0ZqcThQWExPcmxQMFFXYS04TQ?oc=5)
+
+---
+

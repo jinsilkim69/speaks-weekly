@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-26T09:52:27.711Z",
+  "lastCheckedAt": "2026-12-26T16:20:34.549Z",
   "seenPostIds": {
-    "ad2ffc2408fb70e8c556ea81b298be7473d27a05aa32a2d8bec177eed035e601": {
-      "seenAt": "2026-12-08T14:31:19.598Z",
-      "title": "US government shutdown: Trump threatens to withdraw troops, foreign aid, as budget limit hits - Fortune",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "5850897995bfdc1db141f29013f2008311a74e234113b8c9f790aee2c016434c": {
-      "seenAt": "2026-12-08T14:31:20.301Z",
-      "title": "Trump defends privately funded White House ballroom as a 'gift to America' - WKEF",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "51157e43dc6c4049ef4a5e6cecb9b957b833ea21aa148924d177aca862877b4b": {
-      "seenAt": "2026-12-08T14:41:18.088Z",
-      "title": "US government shutdown: Trump threatens to withdraw troops, foreign aid, as budget limit hits - Fortune",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
     "73f484e80fb31b5f5f4742db00550fd5488dc3821c776429ab1c967cd7b77996": {
       "seenAt": "2026-12-08T14:51:29.468Z",
       "title": "“여러분은 조국의 소중한 자산입니다”…서울에서 만난 카타르의 어제와 내일 - 외교문화뉴스",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-26T09:52:30.078Z",
       "title": "Trump calls 13-year-old in NYC chef's killing 'sick & demented thug' & 'ticking time bomb' - KATU",
       "targetName": "도널드 트럼프 (Donald Trump)"
+    },
+    "3ca83f0c0a407ca05688cd83d5772a0bb6fe42739a93f1d7e0d98e687ed00dda": {
+      "seenAt": "2026-12-26T16:20:35.629Z",
+      "title": "트럼프 “이재명 대통령과 만날 것…우리는 좋은 관계” - 중앙일보",
+      "targetName": "이재명"
+    },
+    "77b7379a9b5745e6054d51476d4e693349eb318fd3202357cbedf182243b3586": {
+      "seenAt": "2026-12-26T16:20:36.324Z",
+      "title": "이재명 대통령 “부동산 투기 전담기구 설치, 형사처벌 등 엄벌” - 베이비타임즈",
+      "targetName": "이재명"
+    },
+    "386b92a8c0b3e4a96a487361ece4d0391871519298480ff711e6ad9aef1cefc7": {
+      "seenAt": "2026-12-26T16:20:37.026Z",
+      "title": "트럼프 만남 성사될까…이재명 대통령, 미국·페루 순방길 올라 - 전남일보|진일보",
+      "targetName": "이재명"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "3ca83f0c0a407ca05688cd83d5772a0bb6fe42739a93f1d7e0d98e687ed00dda",
-        "targetId": "lee_jaemyung",
-        "targetName": "이재명",
-        "targetTitle": "대통령",
-        "title": "트럼프 “이재명 대통령과 만날 것…우리는 좋은 관계” - 중앙일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE45R2ZHcVBZNHRpQXpMemVMN29na1BPcU9KOU5rRENGcmQyLXBsMy1OajA4amJCRWRkOXdJb3VKOG1Kay1BNEhqNGNzZHdfV0RsdzAyU09n?oc=5\" target=\"_blank\">트럼프 “이재명 대통령과 만날 것…우리는 좋은 관계”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중앙일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45R2ZHcVBZNHRpQXpMemVMN29na1BPcU9KOU5rRENGcmQyLXBsMy1OajA4amJCRWRkOXdJb3VKOG1Kay1BNEhqNGNzZHdfV0RsdzAyU09n?oc=5",
-        "pubDate": "Sun, 13 Dec 2026 21:33:35 GMT",
-        "source": "중앙일보",
-        "ageHours": 4.3
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "77b7379a9b5745e6054d51476d4e693349eb318fd3202357cbedf182243b3586",
-        "targetId": "lee_jaemyung",
-        "targetName": "이재명",
-        "targetTitle": "대통령",
-        "title": "이재명 대통령 “부동산 투기 전담기구 설치, 형사처벌 등 엄벌” - 베이비타임즈",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE54YXYybFhmaE1hUU9fcGIxQmdodVNFNy0wVjVMeXhNMmtBVHlYSUFid3ZURjhSMFRnQUFjRUxHSDdkb1E0c3NHZEwycDFvaGFGNjl4a3hVa1pxOHR4TGhBVEUwU3dlOGw4NnVuRQ?oc=5\" target=\"_blank\">이재명 대통령 “부동산 투기 전담기구 설치, 형사처벌 등 엄벌”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">베이비타임즈</font>",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54YXYybFhmaE1hUU9fcGIxQmdodVNFNy0wVjVMeXhNMmtBVHlYSUFid3ZURjhSMFRnQUFjRUxHSDdkb1E0c3NHZEwycDFvaGFGNjl4a3hVa1pxOHR4TGhBVEUwU3dlOGw4NnVuRQ?oc=5",
-        "pubDate": "Sun, 13 Dec 2026 14:54:00 GMT",
-        "source": "베이비타임즈",
-        "ageHours": 11
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "386b92a8c0b3e4a96a487361ece4d0391871519298480ff711e6ad9aef1cefc7",
-        "targetId": "lee_jaemyung",
-        "targetName": "이재명",
-        "targetTitle": "대통령",
-        "title": "트럼프 만남 성사될까…이재명 대통령, 미국·페루 순방길 올라 - 전남일보|진일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE1CX1Rmemxlc2tVUjFWRDY2NXZiYlNlNE1MdjMxWUZqQjI3TlBmQkl1dUhyMHBaQXpoODl3d2g3LWcyem1rdFJZWmhEZURyR3hUMzhnOVZVQnFmaExmV0ZqcThQWExPcmxQMFFXYS04TQ?oc=5\" target=\"_blank\">트럼프 만남 성사될까…이재명 대통령, 미국·페루 순방길 올라</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">전남일보|진일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CX1Rmemxlc2tVUjFWRDY2NXZiYlNlNE1MdjMxWUZqQjI3TlBmQkl1dUhyMHBaQXpoODl3d2g3LWcyem1rdFJZWmhEZURyR3hUMzhnOVZVQnFmaExmV0ZqcThQWExPcmxQMFFXYS04TQ?oc=5",
-        "pubDate": "Sun, 13 Dec 2026 10:58:00 GMT",
-        "source": "전남일보|진일보",
-        "ageHours": 14.9
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "665cfddafdb8721aaa3aa746a4ae22c7f68505699276f90873483bee18f262c2",
@@ -21663,13 +21615,173 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "3c35721c1ecd371dfa44625117d2a46316c59d5b7639057a9f9d74639679b7b0",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "정점식, 이재명 대통령 ’필버 철회 요청’에 “’조희대 탄핵’ 입장 표명부터“ - 연합뉴스TV",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TZW5QOW1rcFlwaC00N3laejVLR0pJVVFzOG4wQlQ3ME9BckF5dTFFcGYzZlp3WDJqT2V1NV9VbWp1Q2tvTzRsYjdmaG1tc2k2Szhxbm02Q2dJN1JBV2I4S0Z0VXlCckU?oc=5\" target=\"_blank\">정점식, 이재명 대통령 ’필버 철회 요청’에 “’조희대 탄핵’ 입장 표명부터“</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스TV</font>",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TZW5QOW1rcFlwaC00N3laejVLR0pJVVFzOG4wQlQ3ME9BckF5dTFFcGYzZlp3WDJqT2V1NV9VbWp1Q2tvTzRsYjdmaG1tc2k2Szhxbm02Q2dJN1JBV2I4S0Z0VXlCckU?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 06:21:00 GMT",
+        "source": "연합뉴스TV",
+        "ageHours": 10
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "4e73fbd14426e94dd285a0e3af97924891b07d7ad3bfe450d3bcb81bd9d9b301",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "정점식 이재명 대통령 필리버스터 철회 요청에 \"너무나 염치가 없는 작태\" - 뉴스클레임",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5YZEFOMjhhVEFxUHAyS0ZBNklhTFVHT0pWRG1TeUE1NXk4U3JIV25sTVQ5QU1FeVJZYU5wQWpiWDNBUHN4OF9XMzUyYzZnNXFXdXR3M2ZvVmdoM213cFJEX2JhY25namthMUUtMTR0dWc?oc=5\" target=\"_blank\">정점식 이재명 대통령 필리버스터 철회 요청에 \"너무나 염치가 없는 작태\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스클레임</font>",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YZEFOMjhhVEFxUHAyS0ZBNklhTFVHT0pWRG1TeUE1NXk4U3JIV25sTVQ5QU1FeVJZYU5wQWpiWDNBUHN4OF9XMzUyYzZnNXFXdXR3M2ZvVmdoM213cFJEX2JhY25namthMUUtMTR0dWc?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 13:25:16 GMT",
+        "source": "뉴스클레임",
+        "ageHours": 2.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "33dcd616c7838a543731e24a43d9f2bef410dd6c765f23408970d85f04f12ba1",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "이재명 대통령, 국민의힘에 일몰법안 필리버스터 철회 요청 - 스페셜타임스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBjZWh2ZmZ2LUM5cFZqSUVyS2JwNHhfcl9QdkFlMV80VjE1cjlvQ2xiclJPQzdKbEE2Y2tyQ3pZYTV2U2pydHJxVWF3MkY1ZlFEcEhMb3poTlJzMFhXZ0NnSDNRNFNoYnRlOU1FR29kNFNIZlk?oc=5\" target=\"_blank\">이재명 대통령, 국민의힘에 일몰법안 필리버스터 철회 요청</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">스페셜타임스</font>",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjZWh2ZmZ2LUM5cFZqSUVyS2JwNHhfcl9QdkFlMV80VjE1cjlvQ2xiclJPQzdKbEE2Y2tyQ3pZYTV2U2pydHJxVWF3MkY1ZlFEcEhMb3poTlJzMFhXZ0NnSDNRNFNoYnRlOU1FR29kNFNIZlk?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 09:59:03 GMT",
+        "source": "스페셜타임스",
+        "ageHours": 6.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "6aa919813bc0bad8d650598c3c015061c1df7052ef164f9540d06a6e1ac2ac6b",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "`당게 조사` 이호선, 한동훈에 1억 손배소…韓측 `근거 없는 망상` - 매일신문",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uU056YU5WQW01UnBUbFJiX0xPS0lVVDJaQ01VWGR0NUxleHV3b0xSVVJ0VzBwb2txd1FJamlkOGpFSUtnVTI0S0FieFlqbGhKbHZxY01nbEh2bVozOFU0OEFn?oc=5\" target=\"_blank\">`당게 조사` 이호선, 한동훈에 1억 손배소…韓측 `근거 없는 망상`</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uU056YU5WQW01UnBUbFJiX0xPS0lVVDJaQ01VWGR0NUxleHV3b0xSVVJ0VzBwb2txd1FJamlkOGpFSUtnVTI0S0FieFlqbGhKbHZxY01nbEh2bVozOFU0OEFn?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 14:16:34 GMT",
+        "source": "매일신문",
+        "ageHours": 2.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "6d5b5aea693836233ad659a7c2a1f7fd29c0cc6beed8e402e9d5bf08f06f3209",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "'당원게시판 감사' 이호선, 한동훈에 1억 손배소…韓측 반박 - 대전일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5fcTFPNDQ2MmV4YmljY29vTkVYMzM2RDhHMDg0SVlXVXVHVEI1YWtTWkpSRmZuZ21RYktkb1hNQWxxaEdNbVVGLXFlZW11SHRUaDZsQm54c0RxaXdjM2x5Zi1nYUFJOTlYelZHaGMyZ9IBc0FVX3lxTE1hUWtIWVRqS05WVkc4TTJVemdRYVpJSVlxcjF0X1E0TEhERUtrN1BaQnNERW9zVG9LVlVfN3dEbGNxZTVPZzdsVDI2UklkOE44aVhvZzVQTlRBQVFrd3VLWWppNXkwSkFOT1VBNjlYV0lrajg?oc=5\" target=\"_blank\">'당원게시판 감사' 이호선, 한동훈에 1억 손배소…韓측 반박</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">대전일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5fcTFPNDQ2MmV4YmljY29vTkVYMzM2RDhHMDg0SVlXVXVHVEI1YWtTWkpSRmZuZ21RYktkb1hNQWxxaEdNbVVGLXFlZW11SHRUaDZsQm54c0RxaXdjM2x5Zi1nYUFJOTlYelZHaGMyZ9IBc0FVX3lxTE1hUWtIWVRqS05WVkc4TTJVemdRYVpJSVlxcjF0X1E0TEhERUtrN1BaQnNERW9zVG9LVlVfN3dEbGNxZTVPZzdsVDI2UklkOE44aVhvZzVQTlRBQVFrd3VLWWppNXkwSkFOT1VBNjlYV0lrajg?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 13:51:00 GMT",
+        "source": "대전일보",
+        "ageHours": 2.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "35c142daf331678d683ace4e85dacee04d7cf7677cd96dc4545722d2c9ae99e8",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈, 조희대 탄핵 취소 요구…이재명 대통령에 메시지 - CBC뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YaThSdG5rdXdBZy1nM2x4eUdMM0ZYbkdNVnR3dUp0X2FiS3lINWtnYl9wVTh2RzJ1aF9yclp3Q1cwYjRIa3NfVGtwN08wdlNQSkJkOENKdUhmNWdMc0tiSWJzQTBOcTRn?oc=5\" target=\"_blank\">한동훈, 조희대 탄핵 취소 요구…이재명 대통령에 메시지</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CBC뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YaThSdG5rdXdBZy1nM2x4eUdMM0ZYbkdNVnR3dUp0X2FiS3lINWtnYl9wVTh2RzJ1aF9yclp3Q1cwYjRIa3NfVGtwN08wdlNQSkJkOENKdUhmNWdMc0tiSWJzQTBOcTRn?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 12:10:00 GMT",
+        "source": "CBC뉴스",
+        "ageHours": 4.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "c57e0451c7c6bf6def977763c67c7445403f920c0cf7bdbc4fe2dc1cc704a08c",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "류근 \"전남대, 선배 세대 배신\" vs 한동훈 \"당신들이야말로 배신자\"...학생총회 공방 확산 - 남도일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9SRi0zMURFYXRiVWZWQVVHa1N0b3VtVW85b2h2aGwtOTVFM21VLXFrVktBUFhyX3RZc1BiTnN1aDRDYk1zVXJRNzhadC1wckhybWdOZXFGSWU5WFRRMkJreFRKaG1ra213TDVVU9IBcEFVX3lxTE5hb2VZd1cwcHBSTkRtN2Z1eVowLVNqVXE4cjE5S1dNZU85aDRCcFhWNVV5SHB1REQ0TXQ3Tnh5Uk9yckxTWmNTRW90Zl9mZkRham1jQlgzVU11Z3hzUmVpUlVpWVBhOTY0N3FQblhHajI?oc=5\" target=\"_blank\">류근 \"전남대, 선배 세대 배신\" vs 한동훈 \"당신들이야말로 배신자\"...학생총회 공방 확산</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">남도일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SRi0zMURFYXRiVWZWQVVHa1N0b3VtVW85b2h2aGwtOTVFM21VLXFrVktBUFhyX3RZc1BiTnN1aDRDYk1zVXJRNzhadC1wckhybWdOZXFGSWU5WFRRMkJreFRKaG1ra213TDVVU9IBcEFVX3lxTE5hb2VZd1cwcHBSTkRtN2Z1eVowLVNqVXE4cjE5S1dNZU85aDRCcFhWNVV5SHB1REQ0TXQ3Tnh5Uk9yckxTWmNTRW90Zl9mZkRham1jQlgzVU11Z3hzUmVpUlVpWVBhOTY0N3FQblhHajI?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 11:16:00 GMT",
+        "source": "남도일보",
+        "ageHours": 5.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "cc49b853cf0781e464b329e66b5ec18548435b556c45c18d7406d425a9a3018b",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "멜로망스 김민석, 대관령서 시민 인터뷰…취재진은 못 알아봐(놀뭐) - 메디컬투데이",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE11OUxUWElXblNSSDJmTjV2Z19VNTIwSnh5WDE4NWRQaUFvakl2d0lfRDhVOWtRT1ZUTEN2djJKV1Y2MTVVZDJnR0dJb3pmUEZ0clBiQTVseEMxQThKQy05Nno3OEt1bW5QSzJONg?oc=5\" target=\"_blank\">멜로망스 김민석, 대관령서 시민 인터뷰…취재진은 못 알아봐(놀뭐)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">메디컬투데이</font>",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11OUxUWElXblNSSDJmTjV2Z19VNTIwSnh5WDE4NWRQaUFvakl2d0lfRDhVOWtRT1ZUTEN2djJKV1Y2MTVVZDJnR0dJb3pmUEZ0clBiQTVseEMxQThKQy05Nno3OEt1bW5QSzJONg?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 14:00:31 GMT",
+        "source": "메디컬투데이",
+        "ageHours": 2.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "39ef51bebe0beef2b47eb4bd7616000bc6d294a39c671fd3d596c891b509517b",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "[뉴스더] 위기의 김민석 리더십…'운명의 한 주' - TV조선뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE0tNGRXZ1BkNnduSEdXdTVHTVhCQ2VDZldNQ1hSYzJZaVNKc0c5WmthdVlLTkE3SXpqeDhPaGJ2TUJ3R0k3MjdYS3FUOWtCWW5tOUloTEFIekRCRENMZG1HODB1U2FGX2I0czdJR1lRNVNoNDNHMHJDNFBXajRMWDg?oc=5\" target=\"_blank\">[뉴스더] 위기의 김민석 리더십…'운명의 한 주'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TV조선뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tNGRXZ1BkNnduSEdXdTVHTVhCQ2VDZldNQ1hSYzJZaVNKc0c5WmthdVlLTkE3SXpqeDhPaGJ2TUJ3R0k3MjdYS3FUOWtCWW5tOUloTEFIekRCRENMZG1HODB1U2FGX2I0czdJR1lRNVNoNDNHMHJDNFBXajRMWDg?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 10:21:33 GMT",
+        "source": "TV조선뉴스",
+        "ageHours": 6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "1db839caa3897eced86e60c2cbcd337564a515d3688231b07fb0273d45894f1f",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "한동훈, 김민석 친형 '美 공작' 제기하자…\"한강에 美 항공모함 왔나\" - 뉴시스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFB4dXhkMUx1UlU3bDA4Zzl6dElrcWxhTVplT0RFSXIwMjhhTUFGWWhVbkhnWG1FZGdyT1RoTlZxUThtRWFibXFRbk1YTG1XR09iRGI0TjJLZDNaY1ljX3UteVFjSEh4ejFsYnptdmdCSnVlY3JjSnFKX0RKZDEzdGfSAXhBVV95cUxOaW1zM2dXbEthRFJWWFFrcEthOVdvWXdoSVhPaUplSjZtcVpDUW1CZ20taDV2cWRMRTV6R3ZudFBGeEhZa05Pam9MS2cwdk1CRkNFZS1rVlNiTjBVUlVsRzdjU0xpdV9oT29lNnVxdG5qTnFrY2FBbWE?oc=5\" target=\"_blank\">한동훈, 김민석 친형 '美 공작' 제기하자…\"한강에 美 항공모함 왔나\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴시스</font>",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4dXhkMUx1UlU3bDA4Zzl6dElrcWxhTVplT0RFSXIwMjhhTUFGWWhVbkhnWG1FZGdyT1RoTlZxUThtRWFibXFRbk1YTG1XR09iRGI0TjJLZDNaY1ljX3UteVFjSEh4ejFsYnptdmdCSnVlY3JjSnFKX0RKZDEzdGfSAXhBVV95cUxOaW1zM2dXbEthRFJWWFFrcEthOVdvWXdoSVhPaUplSjZtcVpDUW1CZ20taDV2cWRMRTV6R3ZudFBGeEhZa05Pam9MS2cwdk1CRkNFZS1rVlNiTjBVUlVsRzdjU0xpdV9oT29lNnVxdG5qTnFrY2FBbWE?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 02:23:47 GMT",
+        "source": "뉴시스",
+        "ageHours": 13.9
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "2f0af9075248b4eafcea94890f5f007c43867e2e5eb22131e76729e2e37e9b61",
-    "title": "Trump calls 13-year-old in NYC chef's killing 'sick & demented thug' & 'ticking time bomb' - KATU",
+    "postId": "386b92a8c0b3e4a96a487361ece4d0391871519298480ff711e6ad9aef1cefc7",
+    "title": "트럼프 만남 성사될까…이재명 대통령, 미국·페루 순방길 올라 - 전남일보|진일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "51930770710",
-    "sentAt": "2026-12-26T09:52:29.747Z"
+    "runId": "51974379179",
+    "sentAt": "2026-12-26T16:20:36.639Z"
   }
 }
