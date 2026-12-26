@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-26T16:20:34.549Z",
+  "lastCheckedAt": "2026-12-26T20:51:04.277Z",
   "seenPostIds": {
-    "73f484e80fb31b5f5f4742db00550fd5488dc3821c776429ab1c967cd7b77996": {
-      "seenAt": "2026-12-08T14:51:29.468Z",
-      "title": "“여러분은 조국의 소중한 자산입니다”…서울에서 만난 카타르의 어제와 내일 - 외교문화뉴스",
-      "targetName": "조국"
-    },
-    "e8384a6273d282171d1873d9af6db0faf409c5e9ae7cf2d07affd92a01572561": {
-      "seenAt": "2026-12-08T15:11:29.492Z",
-      "title": "李 대통령 중재에도…김민석 “사과”·정청래 “유감” 온도차 극명 - 경북매일",
-      "targetName": "김민석"
-    },
-    "0c4bf5ceb148bd506d4275f29aa33b67fd708ecba2b66d205c0ab0568c93d1f0": {
-      "seenAt": "2026-12-08T15:11:30.214Z",
-      "title": "이준석, 이 대통령에 \"아픈 손가락이라도 일벌백계\"…한준호 겨냥 - 조세일보",
-      "targetName": "이준석"
-    },
     "64c1823df9e184db3904819b456610f7db5bfb96160353d0577063134ec15b8c": {
       "seenAt": "2026-12-08T15:11:30.889Z",
       "title": "Trump Casts Doubt on Iran Talks - Arms Control Association",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-26T16:20:37.026Z",
       "title": "트럼프 만남 성사될까…이재명 대통령, 미국·페루 순방길 올라 - 전남일보|진일보",
       "targetName": "이재명"
+    },
+    "665cfddafdb8721aaa3aa746a4ae22c7f68505699276f90873483bee18f262c2": {
+      "seenAt": "2026-12-26T20:51:05.356Z",
+      "title": "이재명 대통령 “허위사실에 기초한 선동행위는 반드시 엄벌해야 할 중대 사회악” - 시사뉴스",
+      "targetName": "이재명"
+    },
+    "70f376b9d4f8b88272254420c94574175e207e5fc95e0d156eea00087b511167": {
+      "seenAt": "2026-12-26T20:51:06.091Z",
+      "title": "한동훈 “온갖 영화 누린 86 운동권이 민주주의 파괴” - 중앙일보",
+      "targetName": "한동훈"
+    },
+    "918244d3fb9efc75385a477a648e9c92278dee6e935f8c00feed7a51908bcf82": {
+      "seenAt": "2026-12-26T20:51:06.797Z",
+      "title": "한동훈 \"민주당이 반민주세력\", 유승민 \"민주공화정에 대한 도발\" - 프레시안",
+      "targetName": "한동훈"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "665cfddafdb8721aaa3aa746a4ae22c7f68505699276f90873483bee18f262c2",
-        "targetId": "lee_jaemyung",
-        "targetName": "이재명",
-        "targetTitle": "대통령",
-        "title": "이재명 대통령 “허위사실에 기초한 선동행위는 반드시 엄벌해야 할 중대 사회악” - 시사뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE13bnpYQmVHdHJodTdIbXQtTkp6bDVJLWNnekJXS2xvcVowbUhzWVB4c1FNeDU3V1hBOWF3SEV1U2laS1pZa05fUG41V1RlZnVGb2J1OVN4T1ZRb1FmdnZGc3Zzdw?oc=5\" target=\"_blank\">이재명 대통령 “허위사실에 기초한 선동행위는 반드시 엄벌해야 할 중대 사회악”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">시사뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE13bnpYQmVHdHJodTdIbXQtTkp6bDVJLWNnekJXS2xvcVowbUhzWVB4c1FNeDU3V1hBOWF3SEV1U2laS1pZa05fUG41V1RlZnVGb2J1OVN4T1ZRb1FmdnZGc3Zzdw?oc=5",
-        "pubDate": "Sun, 13 Dec 2026 10:49:51 GMT",
-        "source": "시사뉴스",
-        "ageHours": 15.1
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "70f376b9d4f8b88272254420c94574175e207e5fc95e0d156eea00087b511167",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "한동훈 “온갖 영화 누린 86 운동권이 민주주의 파괴” - 중앙일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE44VWs5NlNyLWRiMmh2VnBpVHN1T1NtT1JseW5UNWdIZzI5SjhLU0tXUERsQjctcXFkVE02T3k2VDIybFljajBtV2lZMldhajM1MW5wU1dn?oc=5\" target=\"_blank\">한동훈 “온갖 영화 누린 86 운동권이 민주주의 파괴”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중앙일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44VWs5NlNyLWRiMmh2VnBpVHN1T1NtT1JseW5UNWdIZzI5SjhLU0tXUERsQjctcXFkVE02T3k2VDIybFljajBtV2lZMldhajM1MW5wU1dn?oc=5",
-        "pubDate": "Mon, 14 Dec 2026 00:33:00 GMT",
-        "source": "중앙일보",
-        "ageHours": 1.4
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "918244d3fb9efc75385a477a648e9c92278dee6e935f8c00feed7a51908bcf82",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "한동훈 \"민주당이 반민주세력\", 유승민 \"민주공화정에 대한 도발\" - 프레시안",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFB6eklhNEQyV0pDbWQ1TExBdng0bDk0c0NPMVpEZlNGQk5RRU5CYTNsenlLay1laEJSY2JwcGxLeElRd29hTXR1T1JRZi1aWHgyeWdWVGdCLTh0cDIzcnFmdVA0TXhiZzh0dHNfOFMwR3hSNG9kTHdjMzZkbHZ6bWc?oc=5\" target=\"_blank\">한동훈 \"민주당이 반민주세력\", 유승민 \"민주공화정에 대한 도발\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">프레시안</font>",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6eklhNEQyV0pDbWQ1TExBdng0bDk0c0NPMVpEZlNGQk5RRU5CYTNsenlLay1laEJSY2JwcGxLeElRd29hTXR1T1JRZi1aWHgyeWdWVGdCLTh0cDIzcnFmdVA0TXhiZzh0dHNfOFMwR3hSNG9kTHdjMzZkbHZ6bWc?oc=5",
-        "pubDate": "Sun, 13 Dec 2026 10:59:45 GMT",
-        "source": "프레시안",
-        "ageHours": 14.9
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "5d7501d2b2aff8b457220af10d558a2efed4a79168f186c3ad80d8d57a987f02",
@@ -21775,13 +21727,157 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "f82b3e4536ca5a1d0715c848e03bd6e70dfec3506017bb3b75d9c83b9f4b306b",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "이재명 대통령 “핵추진잠수함 건조 절차 이미 시작” - 부산일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFBDa0JIRFFvWEMyUEN3ak4wd2JVM0ZLZnd6TERtaVZObEc5d2ZsZW4wMUwwWGRQWTdONVZOSm9XZDdhelpkRllGX0Y2bW9xOG53Q2sySUhmQkFRWTk4T0VSUTVLUHMzTXVLcGk4ZVdaZEE1VlprTWdoVA?oc=5\" target=\"_blank\">이재명 대통령 “핵추진잠수함 건조 절차 이미 시작”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">부산일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDa0JIRFFvWEMyUEN3ak4wd2JVM0ZLZnd6TERtaVZObEc5d2ZsZW4wMUwwWGRQWTdONVZOSm9XZDdhelpkRllGX0Y2bW9xOG53Q2sySUhmQkFRWTk4T0VSUTVLUHMzTXVLcGk4ZVdaZEE1VlprTWdoVA?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 04:01:09 GMT",
+        "source": "부산일보",
+        "ageHours": 16.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "1849b07b5fe49365050d9dd2cbfa20fa37023591d7be71ed8e041240779a26bc",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "‘당원게시판’ 조사한 이호선, 한동훈에 1억 손배소…한동훈 측 “근거 없는 망상” - 경향신문",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fQm1yd3ExSGUyc25wM1lCOEhFOGR3SFJ6ZURJWUYydVNkOE1ld0hrX0ZST3U1T1E4bUEzeF8yT0VtYjk2NS0yVG1UcHdxc01hWlRCREJvQVB3d9IBX0FVX3lxTE1xdENnN0lxajM5QU8xcGU5MzBMNFdIREJpZXpCM0V0QkVUR2lKajNRb0NNNVVvaWpEei1FcVNRalpnTDZIR1QxOXpfTEV6X3pIRXZrYjQyR3FwSURLOEpz?oc=5\" target=\"_blank\">‘당원게시판’ 조사한 이호선, 한동훈에 1억 손배소…한동훈 측 “근거 없는 망상”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">경향신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fQm1yd3ExSGUyc25wM1lCOEhFOGR3SFJ6ZURJWUYydVNkOE1ld0hrX0ZST3U1T1E4bUEzeF8yT0VtYjk2NS0yVG1UcHdxc01hWlRCREJvQVB3d9IBX0FVX3lxTE1xdENnN0lxajM5QU8xcGU5MzBMNFdIREJpZXpCM0V0QkVUR2lKajNRb0NNNVVvaWpEei1FcVNRalpnTDZIR1QxOXpfTEV6X3pIRXZrYjQyR3FwSURLOEpz?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 12:33:00 GMT",
+        "source": "경향신문",
+        "ageHours": 8.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "26a4b8bf66640b60445a6efdd5158a328694b7d3fea074dae4747681864faee5",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈 “李대통령, 끌려 내려오기 싫으면 대법원장 탄핵 취소하라” - 경기일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TSTBqOExFaUxRSE1tWE9pdnExUmpsOWwwVmFVQWVZaHJzSEY0VFRwRlQzRVFrUUdtNjlHZUV0SzBwR2trNzNVQ2hKSlJiV3NyTXNzOEpCQU1iWk0?oc=5\" target=\"_blank\">한동훈 “李대통령, 끌려 내려오기 싫으면 대법원장 탄핵 취소하라”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">경기일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TSTBqOExFaUxRSE1tWE9pdnExUmpsOWwwVmFVQWVZaHJzSEY0VFRwRlQzRVFrUUdtNjlHZUV0SzBwR2trNzNVQ2hKSlJiV3NyTXNzOEpCQU1iWk0?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 07:55:28 GMT",
+        "source": "경기일보",
+        "ageHours": 12.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "0cc4c267db46357eb45134b84a5785557d6d98d4af5baaf8b041fd638a528037",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "탄핵 국면전환만 기다리나…김민석 리더십에 일각 \"무책임\" 비판 - 연합뉴스 한민족센터",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFBaWC1KQ0ZFTExTeGkxZ3JzTjUwQzZWSmQ3X0tBblB3QzJLZzUwZ0hmTXN1aGJIamVUQjJqSzlxSl9aM3I2ZndmZWpndDFsdjhSajduUEI4T0p2SFR0ZW5oQ01PR2hrbm52em11ejJzMlZzTVFr?oc=5\" target=\"_blank\">탄핵 국면전환만 기다리나…김민석 리더십에 일각 \"무책임\" 비판</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스 한민족센터</font>",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBaWC1KQ0ZFTExTeGkxZ3JzTjUwQzZWSmQ3X0tBblB3QzJLZzUwZ0hmTXN1aGJIamVUQjJqSzlxSl9aM3I2ZndmZWpndDFsdjhSajduUEI4T0p2SFR0ZW5oQ01PR2hrbm52em11ejJzMlZzTVFr?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 20:00:01 GMT",
+        "source": "연합뉴스 한민족센터",
+        "ageHours": 0.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "ec9650c3f41589f26f4c5662eaa6e19a2f0a732d7d14d2287db34a528b0ff54e",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "탄핵 정국서 맞붙은 조국·이언주…7년 전 ‘눈물 삭발’ 악연 소환 - 중앙일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xcUZWSElMUTdnd0owdFU0TGNxd0NnTWRqYnJuN0tXdUlTTllxcFIzN2lla0JNQjFOSlJHVlJ3T2xKd2RqS3pYU25sSXdUdEVQMWU5dVZB?oc=5\" target=\"_blank\">탄핵 정국서 맞붙은 조국·이언주…7년 전 ‘눈물 삭발’ 악연 소환</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중앙일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xcUZWSElMUTdnd0owdFU0TGNxd0NnTWRqYnJuN0tXdUlTTllxcFIzN2lla0JNQjFOSlJHVlJ3T2xKd2RqS3pYU25sSXdUdEVQMWU5dVZB?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 20:00:00 GMT",
+        "source": "중앙일보",
+        "ageHours": 0.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "e3b0337f0d36e390ff062ed731d01322d83e80e1e3617473c0c850bc14f16a3e",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "'Sickos' and 'barbarians': Trump calls out violent criminals in Christmas rant - WJAR",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMi2gJBVV95cUxNcnYzNjAxUFdEOUM2Vkgwcjg5TDBVWkNsWmNUMWN0dVl0UmxZNkt5UWJnS0NXcVZWYlVMVm1vLWpLV2s1dERvVUJQbkRfRVpfUkFoMURuc2ZYVERFd19ZeGtQQ1pGeTltNGc4bFBWNmdHOWRZQzlpOFl1UG5leFNJbC1FV0Z2Nm5kZXhsOHBhbmRjV2w5VXVYaWtuT2FyY1puOVp4bmlhVHc4SjhjMXdhSDR6cW1CVktBbm14STVOSlh6eHBSRGpqeVZvaGlxNFUtMXRNYjVNcHRsTUdLZndOSEM2SEhlR0FyNjZmUGRkdEQwck0zeVlkemZyN3RqTzk0UDhrLTRMeW52WEhyRUdKc3NvWUE2WjNwTVhkaW90andkU3hPVU05clpYVHRCZzFxNGpiSjVRV2dlZEw1WFdBV1FZTFJpS2NqMGRlRGNwOWFVeVJyNzBNQU9B?oc=5\" target=\"_blank\">'Sickos' and 'barbarians': Trump calls out violent criminals in Christmas rant</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WJAR</font>",
+        "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNcnYzNjAxUFdEOUM2Vkgwcjg5TDBVWkNsWmNUMWN0dVl0UmxZNkt5UWJnS0NXcVZWYlVMVm1vLWpLV2s1dERvVUJQbkRfRVpfUkFoMURuc2ZYVERFd19ZeGtQQ1pGeTltNGc4bFBWNmdHOWRZQzlpOFl1UG5leFNJbC1FV0Z2Nm5kZXhsOHBhbmRjV2w5VXVYaWtuT2FyY1puOVp4bmlhVHc4SjhjMXdhSDR6cW1CVktBbm14STVOSlh6eHBSRGpqeVZvaGlxNFUtMXRNYjVNcHRsTUdLZndOSEM2SEhlR0FyNjZmUGRkdEQwck0zeVlkemZyN3RqTzk0UDhrLTRMeW52WEhyRUdKc3NvWUE2WjNwTVhkaW90andkU3hPVU05clpYVHRCZzFxNGpiSjVRV2dlZEw1WFdBV1FZTFJpS2NqMGRlRGNwOWFVeVJyNzBNQU9B?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 14:07:45 GMT",
+        "source": "WJAR",
+        "ageHours": 6.7
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "b93132ec3d3d5b80f288494ef924ff1a6549ac51a0982a2b4e0ae1b3bdd65f79",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump shares Post column while putting NYC subways on notice in pair of Christmas posts - New York Post",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNWkU0RnFhZzZySGg2bkRsTGRXMXBnUWxFNnJIX2hVMThUNjd3S281eXVYU0RGMVE3YTltLUlaaXYyb3hhYjRhd0lDTS1CWHFWeE5qYVhsUzN1OFdGcXlvZDdLRjd5Zmp2SzIyS2ttN3NqMW5YSzdaam1heUtadkRDZ2k5UzdVNjRxTUNCa1pVNGhIU2hFNDNqMXY3RFFBY0NjOEZPVFI4aG5UNDBHLS1rSg?oc=5\" target=\"_blank\">Trump shares Post column while putting NYC subways on notice in pair of Christmas posts</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">New York Post</font>",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWkU0RnFhZzZySGg2bkRsTGRXMXBnUWxFNnJIX2hVMThUNjd3S281eXVYU0RGMVE3YTltLUlaaXYyb3hhYjRhd0lDTS1CWHFWeE5qYVhsUzN1OFdGcXlvZDdLRjd5Zmp2SzIyS2ttN3NqMW5YSzdaam1heUtadkRDZ2k5UzdVNjRxTUNCa1pVNGhIU2hFNDNqMXY3RFFBY0NjOEZPVFI4aG5UNDBHLS1rSg?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 15:41:00 GMT",
+        "source": "New York Post",
+        "ageHours": 5.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "460a6da82a53cea1c4222451a8295c9bd5cec82db8e29945f76e10a115dc7f16",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Fox News viewers hit out at Trump as he boasts 'America is great again' in Christmas message - NewsBreak: Local News & Alerts",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxQU1FsVWV1TjJCX0NsLTZOTkdBenBqNkM4VEpQRTlLMEdkZGJhdjZ4RzRDYmZJUnc4TUxzeW9oV3BFSW96UERKNkFwS3N1U3ZPaVJBWC1BOFB5MGcxY3dWWjg3VmhuOFdyUHJ0bkUycGJkWGdtRHhoSVRUMnNkSHlWS1pXaWt3YVFzUmVsZk0weW8yQnY4U0RaRE16VHpHckNiUWh4YkJ0d2k5TEl6a2Y1WlFDdmhtYUZLN3F0Y3dzQWJOM2p5c2V5R0RZWFZiVWhFSFpZMmdEWE9CaHZTMDlWVUZ0OUpXcWM?oc=5\" target=\"_blank\">Fox News viewers hit out at Trump as he boasts 'America is great again' in Christmas message</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NewsBreak: Local News & Alerts</font>",
+        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQU1FsVWV1TjJCX0NsLTZOTkdBenBqNkM4VEpQRTlLMEdkZGJhdjZ4RzRDYmZJUnc4TUxzeW9oV3BFSW96UERKNkFwS3N1U3ZPaVJBWC1BOFB5MGcxY3dWWjg3VmhuOFdyUHJ0bkUycGJkWGdtRHhoSVRUMnNkSHlWS1pXaWt3YVFzUmVsZk0weW8yQnY4U0RaRE16VHpHckNiUWh4YkJ0d2k5TEl6a2Y1WlFDdmhtYUZLN3F0Y3dzQWJOM2p5c2V5R0RZWFZiVWhFSFpZMmdEWE9CaHZTMDlWVUZ0OUpXcWM?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 16:37:24 GMT",
+        "source": "NewsBreak: Local News & Alerts",
+        "ageHours": 4.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "3de31d511a7b18f4930004e6c8644ac409daaf10ca108f482e7fd8928f5ac5c6",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "President Trump focuses on crime, midterm losses in Christmas message - Post and Courier",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUlhoSnNSVnR0ZkdVS3lSZWJHQTZyLVA5Yjhqc1JNQTFveXBScmFURFk3Zy03NUZZNVBkYjVvck9CMGNtR2dUQTIxT0lobkltdHkxVG1UOFZSZTdUWlY3S296YzlUSWVndDFqN2V5eTdlMThreUlwRlBjcXpzUWlQZnhfMUwxdmpGYnJoY1JKYnE1UllFX19uRHVKbFI2eXNCWi1TNUJCM3FIQ0pvU2tvQ3U4UVZvdi14cWZacXBRcFdTcGlGb1FaeGhkaG9PUXBtWGVoaVFIM1dwb0FxS3pnRE5kZXgyNzh1TTlCNTRINXhEaEp1ajJKc0l3OA?oc=5\" target=\"_blank\">President Trump focuses on crime, midterm losses in Christmas message</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Post and Courier</font>",
+        "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUlhoSnNSVnR0ZkdVS3lSZWJHQTZyLVA5Yjhqc1JNQTFveXBScmFURFk3Zy03NUZZNVBkYjVvck9CMGNtR2dUQTIxT0lobkltdHkxVG1UOFZSZTdUWlY3S296YzlUSWVndDFqN2V5eTdlMThreUlwRlBjcXpzUWlQZnhfMUwxdmpGYnJoY1JKYnE1UllFX19uRHVKbFI2eXNCWi1TNUJCM3FIQ0pvU2tvQ3U4UVZvdi14cWZacXBRcFdTcGlGb1FaeGhkaG9PUXBtWGVoaVFIM1dwb0FxS3pnRE5kZXgyNzh1TTlCNTRINXhEaEp1ajJKc0l3OA?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 09:00:00 GMT",
+        "source": "Post and Courier",
+        "ageHours": 11.9
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "386b92a8c0b3e4a96a487361ece4d0391871519298480ff711e6ad9aef1cefc7",
-    "title": "트럼프 만남 성사될까…이재명 대통령, 미국·페루 순방길 올라 - 전남일보|진일보",
+    "postId": "918244d3fb9efc75385a477a648e9c92278dee6e935f8c00feed7a51908bcf82",
+    "title": "한동훈 \"민주당이 반민주세력\", 유승민 \"민주공화정에 대한 도발\" - 프레시안",
     "bot": "jongsuk_pol_bot",
-    "runId": "51974379179",
-    "sentAt": "2026-12-26T16:20:36.639Z"
+    "runId": "52006827464",
+    "sentAt": "2026-12-26T20:51:06.440Z"
   }
 }

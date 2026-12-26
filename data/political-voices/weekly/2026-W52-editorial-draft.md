@@ -872,3 +872,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 “허위사실에 기초한 선동행위는 반드시 엄벌해야 할 중대 사회악” - 시사뉴스
+
+- **수집일**: 2026-12-27 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 “허위사실에 기초한 선동행위는 반드시 엄벌해야 할 중대 사회악”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiY0FVX3lxTE13bnpYQmVHdHJodTdIbXQtTkp6bDVJLWNnekJXS2xvcVowbUhzWVB4c1FNeDU3V1hBOWF3SEV1U2laS1pZa05fUG41V1RlZnVGb2J1OVN4T1ZRb1FmdnZGc3Zzdw?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 “온갖 영화 누린 86 운동권이 민주주의 파괴” - 중앙일보
+
+- **수집일**: 2026-12-27 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 “온갖 영화 누린 86 운동권이 민주주의 파괴”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE44VWs5NlNyLWRiMmh2VnBpVHN1T1NtT1JseW5UNWdIZzI5SjhLU0tXUERsQjctcXFkVE02T3k2VDIybFljajBtV2lZMldhajM1MW5wU1dn?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 "민주당이 반민주세력", 유승민 "민주공화정에 대한 도발" - 프레시안
+
+- **수집일**: 2026-12-27 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 "민주당이 반민주세력", 유승민 "민주공화정에 대한 도발"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMif0FVX3lxTFB6eklhNEQyV0pDbWQ1TExBdng0bDk0c0NPMVpEZlNGQk5RRU5CYTNsenlLay1laEJSY2JwcGxLeElRd29hTXR1T1JRZi1aWHgyeWdWVGdCLTh0cDIzcnFmdVA0TXhiZzh0dHNfOFMwR3hSNG9kTHdjMzZkbHZ6bWc?oc=5)
+
+---
+
