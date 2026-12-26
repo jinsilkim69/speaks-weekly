@@ -794,3 +794,42 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump, 80, Self-Soothes With Weeks-Old Puff Piece From Larry Kudlow - The Daily Beast
+
+- **수집일**: 2026-12-26 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump, 80, Self-Soothes With Weeks-Old Puff Piece From Larry Kudlow
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMimwFBVV95cUxNRmw5bFJnckkwbmM0ZHdKTlh3NGhEVm5vUEpxLWhtc3luM29fLTltcUtzZGpiU243Z19QaUxnUG1PWk1QdlV6UzVWZjdYVUdvdXh1bTc3aUtCS3V5UEs5X0FoWnBoNWUtdXRuamJMa0g3OVVDNGNFVXZFZ3VFME5GcDI3S20xSXVibE5LNHlVRUR4ckRxel8zQnVxTQ?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Knicks Owner James Dolan to Give 'Friend' Trump Championship Ring, Jersey - Yahoo Sports
+
+- **수집일**: 2026-12-26 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Knicks Owner James Dolan to Give 'Friend' Trump Championship Ring, Jersey
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMimAFBVV95cUxPOEMzZTIxOUxod0J5YmtSSnIyYTZhd0laUWRMZGZxY1JDeDBiWXlJYmF1NVkwSGlTOFdVcHJPeWJVUFR2b3g5dzhtTTQ2UjVBQWRlYm4zeTB2V3JVZ0ZWOUVVWjk0dkl6eURqeVhhdXUtS0lZNDNXMHlYdGFRd2JpYzBMVUZqWjhiNV9HbmZ1RE9RVVpzQUZFMQ?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump calls 13-year-old in NYC chef's killing 'sick & demented thug' & 'ticking time bomb' - KATU
+
+- **수집일**: 2026-12-26 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump calls 13-year-old in NYC chef's killing 'sick & demented thug' & 'ticking time bomb'
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMilwNBVV95cUxQLVVvbFcycWt2ZFpNbmNBNXNwc0pseHVvdUVncVRjYzdVeGVkemRySFdEN0pkRl9tWFFiZFlzdXhWUjFHdm5GQUpqSWJ1T1gweVhCZk9leVZabU54WWpaNVliVkhSVVVZNEZpdnZncHB6OFpSb0lOSTVfRTdpNHh0cVBEb2t4UXdFT1M3aS1GN2NMbWJuUllPX2hzQThUdGVvaEpzb1hJa3BiODJlUmUzZHFSMlkzX0xua1FrbGFSbGFUZmJFbGNEbUlma0dFeUZvUmdCZUV4WEdNSVE2MzFPa1ZKTk9oNUpRVHRrenZlWXlDcXhXYUxlSnFPazNmd0tqT3Jfb1M1OXpxdDRDalBsNUg1dWNfbS03VlZqakY3aEMzaHVZTklPR1g1M1FlQ0xWdFlwWmdEMzIyd2daNlFtdkFqN25LQXAzaGV0bTBabmdhZ1diOFpzek1UVUloMEthSVlCMzdsUDFMemtDWTFlOGItUFlZVGRleGxnbEhZeWkyVHVUX3B4MmJPNmRvRlFRaVJvaTdFdw?oc=5)
+
+---
+
