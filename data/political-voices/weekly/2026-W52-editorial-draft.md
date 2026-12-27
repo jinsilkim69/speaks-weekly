@@ -989,3 +989,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 박지원, '잘못돼 있기에 바꿔야' 정청래에 "지지도 떨어지는데…과유불급" - 데일리안
+
+- **수집일**: 2026-12-27 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 박지원, '잘못돼 있기에 바꿔야' 정청래에 "지지도 떨어지는데…과유불급"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMimAJBVV95cUxPVnB2RVNZUm1ibWxvNDRwT21hVW0tbmt5eDFwcmRUTXRtRmk3RE1HQ3RPbVdoOW9mT2hjbUU0eThVOG00Sk9Gc0hNcWNYeTlDb01nM0l2NVhQQllHTEVHYTBUWF9UVzJKeDRpRjB6MVBmbzFkRVl5SE1XcVJDS3hza2I3SzltVi1JQkt2bG5scTBYclhUMXdvbzliNHdBZ1M1dHZ1WFhIbVAyVnEtM3p6dlgzbEhHbDdNRnJsN19LSjRjb1JLQzRpaWpjcEljVGtSNHlWMUlYQXRKbjVycEE4TTNyemphcVhCaVdYakJxUFlLa2h3ZXp5ZDd2Q1llX180ZTFvSGx0cmJsUFpnQ1YwQ0prajJMbkhw?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국, 조희대 탄핵 놓고 민주당 책임론…“적기 놓쳤다” - 뉴스피릿
+
+- **수집일**: 2026-12-27 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국, 조희대 탄핵 놓고 민주당 책임론…“적기 놓쳤다”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTE5SemJuenVrYzNnM19VMW8wdnhteExpcXoxbDJVVDNMdjRtZC1IVXhvZjI5dE02VHpyVlV6c25VUTgyLUdINjVjRC1zc1NRQ05lNmM3a0o1dE9nUEgzSUxBQk1HUmR1UHp3STdn?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국 “법원행정처 폐지해야…조희대 직무 멈춘 지금이 골든타임” - 한겨레
+
+- **수집일**: 2026-12-27 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국 “법원행정처 폐지해야…조희대 직무 멈춘 지금이 골든타임”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTE81UGJwUGNFeXlZMkNRaGlzN2J6NzYweDZ5TnEwQTRwSEx1M1M3NmdNVVltYzl3YTFzYkRSMFJQV3gwTmFVZDNGT3BuTkl0aDhuSWZzTmZBSUl5bG9nN1BlMw?oc=5)
+
+---
+
