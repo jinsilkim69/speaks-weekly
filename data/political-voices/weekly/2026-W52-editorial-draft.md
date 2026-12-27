@@ -911,3 +911,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 “허위사실 엄벌? 李 재판재개가 그 시작…한준호 임명-조희대 탄핵 모두 국민무시” - www.dt.co.kr
+
+- **수집일**: 2026-12-27 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 “허위사실 엄벌? 李 재판재개가 그 시작…한준호 임명-조희대 탄핵 모두 국민무시”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBkWU5CZmVtei12b203YW4wMWU2Ymx2bnpPXzhzLXNtWXVORUs5dHpQdS1lM0wzV1NRWjBzVjVReTJKcnZTVURydXVhczNuQQ?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석 "당론은 당론, 지켜야 할 선 있다"…與, 내부 잡도리 나서나 - 프레시안
+
+- **수집일**: 2026-12-27 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석 "당론은 당론, 지켜야 할 선 있다"…與, 내부 잡도리 나서나
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTFAzUE95ZWVGZ0pGWm1ZNHo2cFB1WjdscEhSRko2VUhyQXpXeGVzLVF4ZDExLWNWZG9uRzRsTUJZajRwZU9yQkJJcXMwTVhzZzNqQWxvbFBEY3FVYWN6ZXRPajAwODNIX0o4RTlj?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 멜로망스 김민석, 퍼스널 ‘겨울’이네..날렵해진 턱선에 훈훈한 외모 - OSEN
+
+- **수집일**: 2026-12-27 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 멜로망스 김민석, 퍼스널 ‘겨울’이네..날렵해진 턱선에 훈훈한 외모
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1LV1NRLTZaTG9hVjJfSFo2QVNVN0ROS1JnSDAwN29TY2hrNHQ0bTZWaDJqNUJEV0oydkdTdnYxWnl1YTAzQjVfQWh4Nmt1YU1MYlE4cQ?oc=5)
+
+---
+
