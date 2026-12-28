@@ -118,3 +118,29 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 "허위 선동은 사회악"...26분 뒤 한준호가 올린 글은? [Y녹취록] - YTN
+
+- **수집일**: 2026-12-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 "허위 선동은 사회악"...26분 뒤 한준호가 올린 글은?
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidkFVX3lxTE5KNmlCZkZDNlM3WDRkUjZWVTRKT3haSDAwQXlkbUZBUmgta2M2VU8wLTVrTmY4NVJfY3JlS044ZnpGTEtpTHRET0c2X2tscC14a2FCZS1iYzBITnFlM2JqTjZyY09yRFc0QUd1b0tZVmtNa1VlVVE?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 이재명 대통령 순방 이후 달라진다..이재명 대통령, 경제인 동행 진짜 이유? - 고발뉴스닷컴
+
+- **수집일**: 2026-12-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 순방 이후 달라진다..이재명 대통령, 경제인 동행 진짜 이유?
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE90U3hzM2lmcXBFdjR1a200dUlleVAtQWNrX2JKRlJ2bUYtVFVTd3kzeG9CVHBHclB3ejd5N1JrV1lybXN5a1I0LThEeHUtendlYnAtMWxOeTYwRkg5cUF1QmhyWG1IeUd5SmVCLQ?oc=5)
+
+---
+
