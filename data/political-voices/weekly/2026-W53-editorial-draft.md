@@ -79,3 +79,42 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** 26 surprisingly real things Trump said or posted in 2026 - Snopes
+
+- **수집일**: 2026-12-28 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 26 surprisingly real things Trump said or posted in 2026
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMickFVX3lxTE5WcG5SaUxKU3NaYVRzN09TbTBtcWlhNnNMUE9ZalNDVmRtV0hHbGNTZ2d5QndlSy1wZ0ZkOFF3WEY1dmZhc1FiYjZTZXVSd3E2c0l0RDFiejZtUG5QNFdndWtLR09nXzVtQmo2R09DRlpDQQ?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump Hosts G20 in Florida Amid Weakened Presidency and Trade Talks - Forth.News
+
+- **수집일**: 2026-12-28 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump Hosts G20 in Florida Amid Weakened Presidency and Trade Talks
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DSmthdEhzWnNIbldWNzFZaGE0emZlb1V3Tlh0Y0Z5TVExeGVpZW1idkpxQTV5dFJ3VlBTTWtidERiVE5HUGZDcnJUV3pSZjJySWw1VzduWlRNU1VZSkF3dUJn?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump calls 13-year-old in NYC chef's killing 'sick & demented thug' & 'ticking time bomb' - KATU
+
+- **수집일**: 2026-12-28 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump calls 13-year-old in NYC chef's killing 'sick & demented thug' & 'ticking time bomb'
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMilANBVV95cUxPYjdKd2dQTkhnZ0d2Nm43eFdLZ01oMEFtZnRDdDZvaV9sTGx3Ti1WYk1Id0NndHluTTB3dHFrZ1p4SWk3bnpfcjI5RjJkaUFoLXRXc1RKbDZsRlVOQkFSWXVGYXdxVm11VG9waE1aWElwaHFfcVBoWlVOZXgwSjcyQnY1VU81czU3WkE5aExtLTdRSWhwS3VuUEpKRTJFcFJtZWRfWmI0U3F4bm01SC12ZzdYMmtUbzFqOGp0X002eU1JdXhxcnN3QTlIcWhJRl9EVDhzejhnYS15dTBwd1hqbFF1RENEbUJiVGJXNUk1dXFUWXNCVG9pai1jWFJlTGFhajdQa0hfQ1E4bVo2MWl5SG9hcjFBV0xmRzNueUdhaktLZ3ZqY0dqT3ZDQU1YX0RiWW91ZGFsQXBUYkdpOFNPSVVpSXpPVktlNWtNUFcwMUpCVlVYMUxjTi1NWDB3Z09mc0w3SmwzSWQ5SE05dHRsWUV2X0VpdXhjbEpWWVNNNFVmNFNhdkV3VDhSWkxXZV9QR0syXw?oc=5)
+
+---
+
