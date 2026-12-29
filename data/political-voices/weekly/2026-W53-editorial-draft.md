@@ -144,3 +144,42 @@
 
 ---
 
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** 트럼프 "이재명 대통령 만날 것, 많이 좋아한다"…정상회담 성사되나 - JTBC
+
+- **수집일**: 2026-12-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 트럼프 "이재명 대통령 만날 것, 많이 좋아한다"…정상회담 성사되나
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4YW1UaWxMSURFaHQ4X2hMdTd1dG1jaHFJWVREY2JtcmZRNU5uRzZNc3UweXNZZ2dHY2s5STQ0RjA5R1AzckczdUVBUDdYcm96dEhRYw?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** [그래픽] 이재명 대통령 국정 지지율 추이 - 연합뉴스
+
+- **수집일**: 2026-12-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이재명 대통령 국정 지지율 추이
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pWi02S2dicnk5b19EVHhkM2ZxZjhjellqTEZtdlhTUHgyUTZLbVQzOERyLVR1TmtjdlhCeW1EUVRQdEowZGRNbnlDS1hqaHdPYUpBcmVtX1dXSU3SAWBBVV95cUxQOURhNmpYZEhrS1VXamdoVGRXQUhvTGFHVFB5bUs3Q0phcXRDUXdaM3lTazZwV01PZ29qMXFIbHF6X0oyZ0JWVXA0dnd4cW5aNEU0T21ZeWpvTERsblRFS0Q?oc=5)
+
+---
+
+## [검색 후보] 이재명 (직함 확인 필요)
+**기사 제목:** "이재명식 인사 폭주" 野, 한준호 장관 임명 맹폭 … "국민에 대한 선전포고" - 뉴데일리
+
+- **수집일**: 2026-12-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] "이재명식 인사 폭주" 野, 한준호 장관 임명 맹폭 … "국민에 대한 선전포고"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMie0FVX3lxTE80a1lLa2Ixc1VJeV9lMVdvX3J6a3BCdGFWejJ6SFJUUzlpX0lfeXNIZjhsbTBjSHY0MEdUakxlOU9uSWFST0o5M2g0dTVYOGthTzdUeHgycWdfYlJURVVmc3prY0s3eUdjZi1jcW1UdUR1LXZ5WkpSdFdLa9IBgAFBVV95cUxNVVFLSmxkX0dudl9qSWJuLVl6ZW8xSmRUdnNnMG1Tc0RaU0V0UGQyeUtyc3ZmcU9URWdmQjd5bWJ2MjRQTTRjMXFqNEtfOU9tMEZfQW9tWldWb05TMmlDM3U0aTlkMUYtMG8yN2ZmMWM4dXlLZEhYUzJ1RF9iM256aA?oc=5)
+
+---
+
