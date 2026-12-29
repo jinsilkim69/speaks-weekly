@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-29T17:57:55.837Z",
+  "lastCheckedAt": "2026-12-29T23:33:17.745Z",
   "seenPostIds": {
-    "5d0c9cb4880a484f82132b477e27bce77b4c3f3f646cd700174a61589d8620df": {
-      "seenAt": "2026-12-09T00:01:14.957Z",
-      "title": "6시간 마라톤 만찬‥\"정청래 사과 요구 김민석 수용\" - MBC 뉴스",
-      "targetName": "김민석"
-    },
-    "a44505653927b36d8185bfc32ed5705d54527986561f444c0a08c21d08adcb69": {
-      "seenAt": "2026-12-09T00:01:15.826Z",
-      "title": "사관학교 통합 반대 집회 두고도 張·韓 갈등…한동훈 \"장동혁이 참석 막아\" - 뉴스핌",
-      "targetName": "한동훈"
-    },
-    "281a475181fc83b2398b22e79684aaf14ba8e9b2b54e0531dbd5b9a5f0a77258": {
-      "seenAt": "2026-12-09T00:01:16.470Z",
-      "title": "이호선 \"68년생 한동훈은 존재하지 않는다…당원게시판 논란 세 가지 주장 따져봐야\" - 프리진뉴스",
-      "targetName": "한동훈"
-    },
     "8b0dfe0ca52e3bdf16117575ac017a2ff24d7c5a1db6919bf21360e63504464a": {
       "seenAt": "2026-12-09T00:11:19.050Z",
       "title": "정청래, 김민석 해명에 “소도 웃을 일…SNS 말고 직접 사과하라” - 헤럴드경제",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-29T17:57:58.525Z",
       "title": "한동훈 “비대위원장 때부터 운동권 독재 청산론”…홍익표는 2년전 “친일파 논리” - www.dt.co.kr",
       "targetName": "한동훈"
+    },
+    "0f957960215d164a9dc57cd154539139a15631ef74bc77add8959f88a9248ce9": {
+      "seenAt": "2026-12-29T23:33:18.913Z",
+      "title": "한동훈, 조희대 탄핵·한준호 임명 철회 서명운동 가세…1시간만에 1만5000명 - 데일리안",
+      "targetName": "한동훈"
+    },
+    "7f80e06ff122014326b1073a7bc40c45aff469403b6d965464b243d23641ceec": {
+      "seenAt": "2026-12-29T23:33:19.606Z",
+      "title": "경찰, 한동훈 ‘당원게시판 의혹’ 자료 확보…“절차 따라 수사 중” - KBS 뉴스",
+      "targetName": "한동훈"
+    },
+    "41bf710824505f98c0b13b9a0c0c66d46a90aeced65355ff513175564bd39ef6": {
+      "seenAt": "2026-12-29T23:33:20.314Z",
+      "title": "민심 들끓자… ‘국민 배당’ 또 꺼낸 김민석 - 조선일보",
+      "targetName": "김민석"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "0f957960215d164a9dc57cd154539139a15631ef74bc77add8959f88a9248ce9",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "한동훈, 조희대 탄핵·한준호 임명 철회 서명운동 가세…1시간만에 1만5000명 - 데일리안",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMilwJBVV95cUxQSENncUtFV1UzYnlfNkVlVGhYOHdJdDROcURoRVJncG1IZF9RVkl5b3gtQ1V6bjR1Y0x2UjJ1T3BFbkZ0NDZXQ0c4THpPMUZqYUNVM0dZcE5JTEhtWm93N0lnWnNzU3hUTk9kSmZwRDBlN3Z3ZkdZX2U4eTk1bXhQNDExcUUtdEZod3ZPZDUwdlhDQmh5Tnk0YlFuZXF3Q0o3dGtVdnBNUlltOXUxZDFobVFSYWcwTVo5UWZ2OTJuWkpqNEtpV24xRHE5bW1DdnlJa2kzVGo3TUlVeFJhLTNjQmhMYkFSYWNKSFFOMUwwTzlMcVl1dnRieXYyOENDTzNNWlktSlhIalJNYldyQXhacEFScWhneWs?oc=5\" target=\"_blank\">한동훈, 조희대 탄핵·한준호 임명 철회 서명운동 가세…1시간만에 1만5000명</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">데일리안</font>",
-        "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQSENncUtFV1UzYnlfNkVlVGhYOHdJdDROcURoRVJncG1IZF9RVkl5b3gtQ1V6bjR1Y0x2UjJ1T3BFbkZ0NDZXQ0c4THpPMUZqYUNVM0dZcE5JTEhtWm93N0lnWnNzU3hUTk9kSmZwRDBlN3Z3ZkdZX2U4eTk1bXhQNDExcUUtdEZod3ZPZDUwdlhDQmh5Tnk0YlFuZXF3Q0o3dGtVdnBNUlltOXUxZDFobVFSYWcwTVo5UWZ2OTJuWkpqNEtpV24xRHE5bW1DdnlJa2kzVGo3TUlVeFJhLTNjQmhMYkFSYWNKSFFOMUwwTzlMcVl1dnRieXYyOENDTzNNWlktSlhIalJNYldyQXhacEFScWhneWs?oc=5",
-        "pubDate": "Mon, 14 Dec 2026 13:13:00 GMT",
-        "source": "데일리안",
-        "ageHours": 4.1
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "7f80e06ff122014326b1073a7bc40c45aff469403b6d965464b243d23641ceec",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "경찰, 한동훈 ‘당원게시판 의혹’ 자료 확보…“절차 따라 수사 중” - KBS 뉴스",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rVG1vb3VOV3pkOGUzQlgtRG14M3JRZ1M3SDJhbFVoQW5SWFJaN01qUy1HeTg4UmFvTHdKT1FZZjhubUNMa2hxV2R3NjBhbllLMUY5X3k5REhGVEE?oc=5\" target=\"_blank\">경찰, 한동훈 ‘당원게시판 의혹’ 자료 확보…“절차 따라 수사 중”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBS 뉴스</font>",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rVG1vb3VOV3pkOGUzQlgtRG14M3JRZ1M3SDJhbFVoQW5SWFJaN01qUy1HeTg4UmFvTHdKT1FZZjhubUNMa2hxV2R3NjBhbllLMUY5X3k5REhGVEE?oc=5",
-        "pubDate": "Mon, 14 Dec 2026 03:31:00 GMT",
-        "source": "KBS 뉴스",
-        "ageHours": 13.8
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "41bf710824505f98c0b13b9a0c0c66d46a90aeced65355ff513175564bd39ef6",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "민심 들끓자… ‘국민 배당’ 또 꺼낸 김민석 - 조선일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPNTRXT0xqbFJ6NHA3dGhISHNZNmlHUEVtN1RlODlqdmFoRHJ1djkyNEpMNTJGUmhySG9uSTlPYVc0RGdWSzN3VjJaZUh1UU9aSUFiWXJjYUhhTFBuTUNaQUVONW42OXdTdEIwOFdSWEc3eFJvbFZhVGdmOEJSSjRheFhDWGVXZw?oc=5\" target=\"_blank\">민심 들끓자… ‘국민 배당’ 또 꺼낸 김민석</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">조선일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNTRXT0xqbFJ6NHA3dGhISHNZNmlHUEVtN1RlODlqdmFoRHJ1djkyNEpMNTJGUmhySG9uSTlPYVc0RGdWSzN3VjJaZUh1UU9aSUFiWXJjYUhhTFBuTUNaQUVONW42OXdTdEIwOFdSWEc3eFJvbFZhVGdmOEJSSjRheFhDWGVXZw?oc=5",
-        "pubDate": "Mon, 14 Dec 2026 15:52:00 GMT",
-        "source": "조선일보",
-        "ageHours": 1.5
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "c29ec29882f0cf0aa8213b3cdad95af5eb234d4354a8af4561cd37c84f6b0823",
@@ -26001,13 +25953,285 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "22c23d9b385a07c3d2fff2fd374cd51c6ae442c5878ec14adbb16c10801bd5a9",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "李, 돌연 \"돌멩이 도움 필요\" 이유는?…한동훈 \"민심에 공격 명령 내려\" 등 [12/30(수) 데일리안 출근길 뉴스] - 데일리안",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiogJBVV95cUxQZjV1NlI2ZHEzMlUzSlZtS1FmNVh6RTVLYUpNZi1wcU9rLWtNZzhSQlI0cHE2SENhbm0zLVhUSmlUem0xY0IzcHExcjhoWmE2MEl6RlM2bVhuRDhfVWJGZG9kRnRhbDNTdWpYQU9UM2ZZNm40VE1BcDQ3MkVkaFdaRjNNY3hmRjNTc2RZbnczQWxTSGN2bzNQNmpwTkZJWVpCNEJxeWJ3RTBSTzFTaWtob1F6QW5sWEpDV0lYQTJ3TzdIVDI4d29nRi1YVm1KUFFOdkZQSXV2Sl9KLUtfMjJxeS1JU21ZVmdINldLdUlLLVBhRkhTd3ZvZ0g2QUNsM3BFZjFPNmhJeHoxTkVTUnNta0J5azdJTnhIYTlFV0xOdzU2Zw?oc=5\" target=\"_blank\">李, 돌연 \"돌멩이 도움 필요\" 이유는?…한동훈 \"민심에 공격 명령 내려\" 등 [12/30(수) 데일리안 출근길 뉴스]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">데일리안</font>",
+        "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQZjV1NlI2ZHEzMlUzSlZtS1FmNVh6RTVLYUpNZi1wcU9rLWtNZzhSQlI0cHE2SENhbm0zLVhUSmlUem0xY0IzcHExcjhoWmE2MEl6RlM2bVhuRDhfVWJGZG9kRnRhbDNTdWpYQU9UM2ZZNm40VE1BcDQ3MkVkaFdaRjNNY3hmRjNTc2RZbnczQWxTSGN2bzNQNmpwTkZJWVpCNEJxeWJ3RTBSTzFTaWtob1F6QW5sWEpDV0lYQTJ3TzdIVDI4d29nRi1YVm1KUFFOdkZQSXV2Sl9KLUtfMjJxeS1JU21ZVmdINldLdUlLLVBhRkhTd3ZvZ0g2QUNsM3BFZjFPNmhJeHoxTkVTUnNta0J5azdJTnhIYTlFV0xOdzU2Zw?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 21:00:00 GMT",
+        "source": "데일리안",
+        "ageHours": 2.6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "c23b81b2e817637d042fbeae8f962754062452b1efd86cf3cf8ac770fc765438",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "탄핵 앞장서면 '공천 가점'·반대하면 '징계'… 김민석의 정면돌파 - 한국일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZeGZJcVZ1blpfRC1zM0JtZjVEbmZHbTdhemx4TDJHT2hKM1dZbWhKUEdPQXRTU0RIM2dFanlfc3hRS3NnT2dzelVVNTU4Vk5EcC1pc2ZzWXhRQ1BUZnhqdU9tbXJzZzdXRFIxUTRn0gFzQVVfeXFMTUdncEpqaklmUndhOXU4S01fN2FuU1lyWE9Td0VqWC1rUGNnaWl6Z3ZMYm11RUVhaGx0Mmtfd2VLdVFfUlFzWUx2akd3TkRhcUItMzV3czQ1eFA4b1hBTWpuVzJaX196TWdHaV8yOV8tbGFySQ?oc=5\" target=\"_blank\">탄핵 앞장서면 '공천 가점'·반대하면 '징계'… 김민석의 정면돌파</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한국일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZeGZJcVZ1blpfRC1zM0JtZjVEbmZHbTdhemx4TDJHT2hKM1dZbWhKUEdPQXRTU0RIM2dFanlfc3hRS3NnT2dzelVVNTU4Vk5EcC1pc2ZzWXhRQ1BUZnhqdU9tbXJzZzdXRFIxUTRn0gFzQVVfeXFMTUdncEpqaklmUndhOXU4S01fN2FuU1lyWE9Td0VqWC1rUGNnaWl6Z3ZMYm11RUVhaGx0Mmtfd2VLdVFfUlFzWUx2akd3TkRhcUItMzV3czQ1eFA4b1hBTWpuVzJaX196TWdHaV8yOV8tbGFySQ?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 19:30:00 GMT",
+        "source": "한국일보",
+        "ageHours": 4.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "47ebc851707f96774c2fca690bb19d6dbb04eb7fae2b1e86fa88ac7981986ad2",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "김민석 징계 기각에 정청래 “민주당은 공정한가” - 경향신문",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mcm9VYVZncHlyVDdXdzNfTFo0UWV0TkRKb3E0ZGxZWThoY1BueFhPcFppbl9oWWJFR0QwUDd1OUw1Y2RwR3F1T0RMcWdfNHpFc0ROQlFKS3BCQdIBX0FVX3lxTE9wRjJ6aV9HZkxsRVJsa1pWUnVOd3A4V1pDSEg0THB1VGxKR2dIR1FUQnNnWGxCZmtsdzhNM1RCOW5xcHNyUlVqaktnZ08wbDBmUV9nUFIxZWVXaEtMTnp3?oc=5\" target=\"_blank\">김민석 징계 기각에 정청래 “민주당은 공정한가”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">경향신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mcm9VYVZncHlyVDdXdzNfTFo0UWV0TkRKb3E0ZGxZWThoY1BueFhPcFppbl9oWWJFR0QwUDd1OUw1Y2RwR3F1T0RMcWdfNHpFc0ROQlFKS3BCQdIBX0FVX3lxTE9wRjJ6aV9HZkxsRVJsa1pWUnVOd3A4V1pDSEg0THB1VGxKR2dIR1FUQnNnWGxCZmtsdzhNM1RCOW5xcHNyUlVqaktnZ08wbDBmUV9nUFIxZWVXaEtMTnp3?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 12:02:00 GMT",
+        "source": "경향신문",
+        "ageHours": 11.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "24602a4a2dbdb947421bbfa89226e49e15df2752b87c6983490b024c2aa6be8e",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "정청래 \"김민석 징계 기각은 면죄부 준 것…불공정한 잣대\" - 연합뉴스TV",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqcnpmaHM3RHBTZ1A4amQtcldhaThDdGZJZFJzSFdMc09aU09sQm1fbW1JangtYlJVem5QbTZuVWRHN0dLcmYzcW4teUdicVNZd1daTG1iVVpOU19RZXMxbWJHekV6TE0?oc=5\" target=\"_blank\">정청래 \"김민석 징계 기각은 면죄부 준 것…불공정한 잣대\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스TV</font>",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqcnpmaHM3RHBTZ1A4amQtcldhaThDdGZJZFJzSFdMc09aU09sQm1fbW1JangtYlJVem5QbTZuVWRHN0dLcmYzcW4teUdicVNZd1daTG1iVVpOU19RZXMxbWJHekV6TE0?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 13:27:00 GMT",
+        "source": "연합뉴스TV",
+        "ageHours": 10.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "00d4cc4d48ece3e5d12ee1e13f565d85f4eca6efbef56e9ef1635b381dfd2540",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "정청래, 金 '공천 가점' 언급에 \"대표 기분 따라 점수 주는 당 아냐\"(종합) - 뉴스1",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUdmQ0U01TNnJWbFBOM0NoSTVaNjBVZXhuY3FSYmJkTVcwQXdfU0lIRVE3b3ZHYnk5ZC1HTTdPQXpHRGRHaXVRWWpXZVlyNml6SnFOb0ZDV05pUQ?oc=5\" target=\"_blank\">정청래, 金 '공천 가점' 언급에 \"대표 기분 따라 점수 주는 당 아냐\"(종합)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스1</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUdmQ0U01TNnJWbFBOM0NoSTVaNjBVZXhuY3FSYmJkTVcwQXdfU0lIRVE3b3ZHYnk5ZC1HTTdPQXpHRGRHaXVRWWpXZVlyNml6SnFOb0ZDV05pUQ?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 13:52:31 GMT",
+        "source": "뉴스1",
+        "ageHours": 9.7
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "696a1b8e358d244780d274570beb639dafdddcafeed99f559f407a06958326d2",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "\"최민희는 중징계, 김민석은 면죄부\"…정청래, 형평성 비판 - KBC광주방송",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5UVXVYTnp0WXBlbkoyRjRtaTJYV3BYenFjanZ6SmhGM0FfTzgyd1dFdTNuYVFVaUdnNG54N0ZxUDB6OTJub0NTUmlCN3lvdzh3RndicWIta0ZsVWZEX1FLbVRR?oc=5\" target=\"_blank\">\"최민희는 중징계, 김민석은 면죄부\"…정청래, 형평성 비판</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBC광주방송</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5UVXVYTnp0WXBlbkoyRjRtaTJYV3BYenFjanZ6SmhGM0FfTzgyd1dFdTNuYVFVaUdnNG54N0ZxUDB6OTJub0NTUmlCN3lvdzh3RndicWIta0ZsVWZEX1FLbVRR?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 13:40:01 GMT",
+        "source": "KBC광주방송",
+        "ageHours": 9.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "bd2b633d631145a91d8510d679c605057e758075f5ebbd4e10705a6d501141ed",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "민주당 윤리원 김민석 징계 기각…정청래 '공정한가' 반발 - 재경일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pWjBzUGpZdFJLQ2NrWTJ4aDE0RmpKTDZKZ285VExQamUwaXpac1lNcU80VWxudGt1VlVjUjFOSDNEWHpQcmc1b1pSSQ?oc=5\" target=\"_blank\">민주당 윤리원 김민석 징계 기각…정청래 '공정한가' 반발</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">재경일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pWjBzUGpZdFJLQ2NrWTJ4aDE0RmpKTDZKZ285VExQamUwaXpac1lNcU80VWxudGt1VlVjUjFOSDNEWHpQcmc1b1pSSQ?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 21:52:00 GMT",
+        "source": "재경일보",
+        "ageHours": 1.7
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "f29d5738ea77a2ed2347f43ba1aa4de44eea02ce585e8502c668bac5e1eea8c8",
+        "targetId": "cheon_haram",
+        "targetName": "천하람",
+        "targetTitle": "개혁신당 원내대표",
+        "title": "천하람, 순천 24개 읍·면·동 244km 도보 행보…‘백만보 걷기’ - BBS불교방송",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE1icnVMR20yU2dYRy02T1A0dUJ2ano3M2FSaHZWTzFudTJtcnlzaC0tTzEyejN4OVdZTGlQeURfVkF1WEpVeGtDamp5ZmRBOTVzVklqMmNjOUtYSFcwNWdvSGcyNDNhNGtLLUtR?oc=5\" target=\"_blank\">천하람, 순천 24개 읍·면·동 244km 도보 행보…‘백만보 걷기’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBS불교방송</font>",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1icnVMR20yU2dYRy02T1A0dUJ2ano3M2FSaHZWTzFudTJtcnlzaC0tTzEyejN4OVdZTGlQeURfVkF1WEpVeGtDamp5ZmRBOTVzVklqMmNjOUtYSFcwNWdvSGcyNDNhNGtLLUtR?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 23:14:54 GMT",
+        "source": "BBS불교방송",
+        "ageHours": 0.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "e84a834daa01ed40a1f22cb78ef4c0b1b0352e1dab7cbabecf1fd6f6ed921e90",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국혁신당, 노동자 사망 대불산단 특별근로감독 실시 촉구 - 연합뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LMWJvZFFnZThiX1Y3bUdleDVyU19tN0h1cXdLRno3UkVHbXhlUjh5SEVkNExCcC1HNGdscFhTS1ZhZzljdDVvUmkyOU9NSUd3NWFMVnBlYTZUUXfSAWBBVV95cUxOVEJhclc2TVZweFJUbEdBUzB1bUt5b0phblZpSU9zYXIwNWtUQkMyVnpNUEhrZ2hrbnZldUtmMXpHbUV6VVkxdEZCRV9rSVJDbzk2MzlkYXJMc1oyeFE5S3Q?oc=5\" target=\"_blank\">조국혁신당, 노동자 사망 대불산단 특별근로감독 실시 촉구</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LMWJvZFFnZThiX1Y3bUdleDVyU19tN0h1cXdLRno3UkVHbXhlUjh5SEVkNExCcC1HNGdscFhTS1ZhZzljdDVvUmkyOU9NSUd3NWFMVnBlYTZUUXfSAWBBVV95cUxOVEJhclc2TVZweFJUbEdBUzB1bUt5b0phblZpSU9zYXIwNWtUQkMyVnpNUEhrZ2hrbnZldUtmMXpHbUV6VVkxdEZCRV9rSVJDbzk2MzlkYXJMc1oyeFE5S3Q?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 07:50:43 GMT",
+        "source": "연합뉴스",
+        "ageHours": 15.7
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "0f275a0cd5c5c09d07146b34e5c63b4c5becec9b73a418fc9cb78eb6ba10ae4d",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국혁신당 \"미국의 쿠바 침략, 강력히 규탄\" - 프레시안",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE1iNUVjMWkzNFFGZGI5LU12NktWd2cwZDFxeFRjR1JKZ3g2RDB5Sy04ZU5LUUpUM01WMl9nLXZFenNYRGpuanZMNklXRktKTHJzNGwwVy1SblQ4ZmZBLTJIYnlkY2hLbl8wdWtz?oc=5\" target=\"_blank\">조국혁신당 \"미국의 쿠바 침략, 강력히 규탄\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">프레시안</font>",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1iNUVjMWkzNFFGZGI5LU12NktWd2cwZDFxeFRjR1JKZ3g2RDB5Sy04ZU5LUUpUM01WMl9nLXZFenNYRGpuanZMNklXRktKTHJzNGwwVy1SblQ4ZmZBLTJIYnlkY2hLbl8wdWtz?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 21:06:11 GMT",
+        "source": "프레시안",
+        "ageHours": 2.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "1741e10806f012d70e0ccfa312cb2cdabc59675ac7d34caa6eb2f620dc525d83",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "[사설] 조국 원장이 짚은 탄핵 여론을 살펴보니... - 중부일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5EYUtMeWU5ZU9kdGpGOVpGNmlkMm40X3R0OFhjcmhjTlh6Y19BRjBNakh1YVNyY01HMzNOX0x4ZXNsRm42N2V5ZkpIOThwRlVPYjhXTUtxQ2RlSnJGenAxNm1Pc0FIY3B6bEs1S1lNSQ?oc=5\" target=\"_blank\">[사설] 조국 원장이 짚은 탄핵 여론을 살펴보니...</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중부일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5EYUtMeWU5ZU9kdGpGOVpGNmlkMm40X3R0OFhjcmhjTlh6Y19BRjBNakh1YVNyY01HMzNOX0x4ZXNsRm42N2V5ZkpIOThwRlVPYjhXTUtxQ2RlSnJGenAxNm1Pc0FIY3B6bEs1S1lNSQ?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 10:02:00 GMT",
+        "source": "중부일보",
+        "ageHours": 13.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "ce2295dd52e4a1fb001c785fa4d192a60a8a22acc7bc02012d4dc11034ccd5ce",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds - The Guardian",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxOZWk4cWZiTnR1YjhuUzBmMTFOaUFxS3puRFJtY1VYUjM2OU5ZQ091ZmtzUEtsTWhkTm5YcXRwV05OUUswakZEb3JDYTlPWmhlOHE5STVuUGtQN1NFUDVjR0RJU192SWl6WnVtVGFlcFkyWUNOclRLRWdIbG83d1BjVmdkZXc2MTI1aUk1eg?oc=5\" target=\"_blank\">Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Guardian</font>",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZWk4cWZiTnR1YjhuUzBmMTFOaUFxS3puRFJtY1VYUjM2OU5ZQ091ZmtzUEtsTWhkTm5YcXRwV05OUUswakZEb3JDYTlPWmhlOHE5STVuUGtQN1NFUDVjR0RJU192SWl6WnVtVGFlcFkyWUNOclRLRWdIbG83d1BjVmdkZXc2MTI1aUk1eg?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 21:59:00 GMT",
+        "source": "The Guardian",
+        "ageHours": 1.6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "15f298c96930736432262192e8d954bc91fafe7e240e2d20950da16660660a60",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump’s paid early access to Truth Social posts for Wall Street likely unconstitutional: Judge - The Hill",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNTFNPQkEyRll5NERFQmZ0UDNCOURIZzZoNm81OThqTG1fMnFLaUY0cmtfdHhoM2lRdEZfTUR6b09FUDFWTlpUUkhrc1I4cEVITnhRMmI3OUxfSGhHVFNyeFV3YUJDOHg4cXZGWE5EVVlaMGcwUmZsVzJyY1E0SDJIMGZaWjdyUi1mOFIxeUNhRjNncHQwSUZr0gGcAUFVX3lxTE55VWdiWDlKZUlIdFhBNlVNbXZnUmJLcGlWbWY4dk4xaXdsUVp4bE51alY0UE5vNVRidHVNYWdTOGZpTVpmazNiaHRGSk5JOG1mOUszd05hWkZHalhSMTZkaVBSa1NCS09RajlnTmJ1UG5mTmpIU0pqN3l5Z3h1di1ZZElpSklXaDU3dUtvUlVWcEtuaEhVRWdBSVRnVA?oc=5\" target=\"_blank\">Trump’s paid early access to Truth Social posts for Wall Street likely unconstitutional: Judge</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Hill</font>",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTFNPQkEyRll5NERFQmZ0UDNCOURIZzZoNm81OThqTG1fMnFLaUY0cmtfdHhoM2lRdEZfTUR6b09FUDFWTlpUUkhrc1I4cEVITnhRMmI3OUxfSGhHVFNyeFV3YUJDOHg4cXZGWE5EVVlaMGcwUmZsVzJyY1E0SDJIMGZaWjdyUi1mOFIxeUNhRjNncHQwSUZr0gGcAUFVX3lxTE55VWdiWDlKZUlIdFhBNlVNbXZnUmJLcGlWbWY4dk4xaXdsUVp4bE51alY0UE5vNVRidHVNYWdTOGZpTVpmazNiaHRGSk5JOG1mOUszd05hWkZHalhSMTZkaVBSa1NCS09RajlnTmJ1UG5mTmpIU0pqN3l5Z3h1di1ZZElpSklXaDU3dUtvUlVWcEtuaEhVRWdBSVRnVA?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 23:05:00 GMT",
+        "source": "The Hill",
+        "ageHours": 0.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "7cbbf559b136fc48c192d33aba6d5437e024706fa7791c54014d2d521202ffe9",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Judge says paid access to Trump's social media posts likely unconstitutional - Reuters",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa09WQ0VIbUFmRk5JZUE0VzRGaHNlNDVoU3RvS3NUM1NvY0R5QXRSZXBKcF9wS084NUlWOVNWUzJHeG9mMkdMbXZxTlZ1cVpQMTRERWdNQXR5VUxKT2t4enVEQmUtMC1hRG1PTmQ5TU9zY2w1V1VodzhrYV9nU0dEUkVfdEhQbEIwTmg0eDEyQ1Y3a1ZxdUZWNHdGM0tIbk43cWVmVTJRdGV6SzRmZnhmN2JodThnZVdiUHBlMHBZZHVJOFU?oc=5\" target=\"_blank\">Judge says paid access to Trump's social media posts likely unconstitutional</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa09WQ0VIbUFmRk5JZUE0VzRGaHNlNDVoU3RvS3NUM1NvY0R5QXRSZXBKcF9wS084NUlWOVNWUzJHeG9mMkdMbXZxTlZ1cVpQMTRERWdNQXR5VUxKT2t4enVEQmUtMC1hRG1PTmQ5TU9zY2w1V1VodzhrYV9nU0dEUkVfdEhQbEIwTmg0eDEyQ1Y3a1ZxdUZWNHdGM0tIbk43cWVmVTJRdGV6SzRmZnhmN2JodThnZVdiUHBlMHBZZHVJOFU?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 22:11:48 GMT",
+        "source": "Reuters",
+        "ageHours": 1.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "a33b736e3098c2ae95345237993c02fc740a3f1f5bb8764a5ec88496caf6086d",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Judge Finds Sale Of Faster Access To Donald Trump’s Truth Social Posts Likely Violates First And Fifth Amendments - Deadline",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOZFB3MGJHbkt3aXpnVVlHWGp0Z3p4Q2Mwb2J2NTF0UGFOd01qVGxKZzFQV2NDanRBUGpIUWFFQ3pmM3RGSllBVFdhWHpGc3FXTjJROTBBd0pDUmZqcm1pMDl4eXNtcUUwRFZ4ZHc1WDRGS3F3TkFQT3oyR1VzYlh6aUlYQ1dSLWxjTEl1azU5VzRJOFFGUHc?oc=5\" target=\"_blank\">Judge Finds Sale Of Faster Access To Donald Trump’s Truth Social Posts Likely Violates First And Fifth Amendments</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Deadline</font>",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZFB3MGJHbkt3aXpnVVlHWGp0Z3p4Q2Mwb2J2NTF0UGFOd01qVGxKZzFQV2NDanRBUGpIUWFFQ3pmM3RGSllBVFdhWHpGc3FXTjJROTBBd0pDUmZqcm1pMDl4eXNtcUUwRFZ4ZHc1WDRGS3F3TkFQT3oyR1VzYlh6aUlYQ1dSLWxjTEl1azU5VzRJOFFGUHc?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 22:10:00 GMT",
+        "source": "Deadline",
+        "ageHours": 1.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "4d99a7bf8d2da5406c2719e9f4e66506ee42c1eed8d67addc79d2129a66253fc",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Judge Rules Trump Media Service Offering 'Preferential' Access to President's Truth Social Posts Likely Unconstitutional - Variety",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOV1ZqNGFKUnhGVkNjMTZqTW5teVVQTDd5Mm5PNHAyR2Z5bzFTaG00ODN3dnVKSTFuODhONmpIaXUweUlhdkRUdS1xT1ZzR1RfYVdxX3NfYlcxZEdqWU96UDhKekJpU0JfU1hBRGphMFlieC1pTFVKV01VRTVqN1V4UEc4d2VnOFFzS2NBcmRBSEx2cXdXalQ3emV4ZzVlQTRWZzJZZjhVdGNXS0JYVUR3enNGc21BTkVHY2dSWW9Ldw?oc=5\" target=\"_blank\">Judge Rules Trump Media Service Offering 'Preferential' Access to President's Truth Social Posts Likely Unconstitutional</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Variety</font>",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOV1ZqNGFKUnhGVkNjMTZqTW5teVVQTDd5Mm5PNHAyR2Z5bzFTaG00ODN3dnVKSTFuODhONmpIaXUweUlhdkRUdS1xT1ZzR1RfYVdxX3NfYlcxZEdqWU96UDhKekJpU0JfU1hBRGphMFlieC1pTFVKV01VRTVqN1V4UEc4d2VnOFFzS2NBcmRBSEx2cXdXalQ3emV4ZzVlQTRWZzJZZjhVdGNXS0JYVUR3enNGc21BTkVHY2dSWW9Ldw?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 21:14:00 GMT",
+        "source": "Variety",
+        "ageHours": 2.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "da59a2bf41c3ac038f846c533c9ab617cf8113f2b08cf84684b74a9ee0a7a4c2",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Selling Access to Trump’s Truth Social Appears Unconstitutional, Judge Finds - The Intercept",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE96U2I0eTh1X09VQWduemxtbjd5NGVEUmcwLV9tSm5keE16WEoybXhLWXUyZkh1RjIyNG8xVlgyN0xpaW51cWR4emNUS0wxREhhU1RQa3BDdWl6VmFIVWdoOTNES2ZkSGVwZ0ZJbEZ0WUFVNXAtOGFVRTdxU3JMQQ?oc=5\" target=\"_blank\">Selling Access to Trump’s Truth Social Appears Unconstitutional, Judge Finds</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Intercept</font>",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE96U2I0eTh1X09VQWduemxtbjd5NGVEUmcwLV9tSm5keE16WEoybXhLWXUyZkh1RjIyNG8xVlgyN0xpaW51cWR4emNUS0wxREhhU1RQa3BDdWl6VmFIVWdoOTNES2ZkSGVwZ0ZJbEZ0WUFVNXAtOGFVRTdxU3JMQQ?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 23:29:28 GMT",
+        "source": "The Intercept",
+        "ageHours": 0.1
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "3bae7ee96e6da3ea9669e0762b3260f12a2eb0ae3f220a6ddbf2c6b465b79354",
-    "title": "한동훈 “비대위원장 때부터 운동권 독재 청산론”…홍익표는 2년전 “친일파 논리” - www.dt.co.kr",
+    "postId": "41bf710824505f98c0b13b9a0c0c66d46a90aeced65355ff513175564bd39ef6",
+    "title": "민심 들끓자… ‘국민 배당’ 또 꺼낸 김민석 - 조선일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "52580255046",
-    "sentAt": "2026-12-29T17:57:58.172Z"
+    "runId": "52637604909",
+    "sentAt": "2026-12-29T23:33:19.963Z"
   }
 }

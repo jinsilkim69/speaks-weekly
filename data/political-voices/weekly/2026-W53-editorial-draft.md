@@ -261,3 +261,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈, 조희대 탄핵·한준호 임명 철회 서명운동 가세…1시간만에 1만5000명 - 데일리안
+
+- **수집일**: 2026-12-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈, 조희대 탄핵·한준호 임명 철회 서명운동 가세…1시간만에 1만5000명
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMilwJBVV95cUxQSENncUtFV1UzYnlfNkVlVGhYOHdJdDROcURoRVJncG1IZF9RVkl5b3gtQ1V6bjR1Y0x2UjJ1T3BFbkZ0NDZXQ0c4THpPMUZqYUNVM0dZcE5JTEhtWm93N0lnWnNzU3hUTk9kSmZwRDBlN3Z3ZkdZX2U4eTk1bXhQNDExcUUtdEZod3ZPZDUwdlhDQmh5Tnk0YlFuZXF3Q0o3dGtVdnBNUlltOXUxZDFobVFSYWcwTVo5UWZ2OTJuWkpqNEtpV24xRHE5bW1DdnlJa2kzVGo3TUlVeFJhLTNjQmhMYkFSYWNKSFFOMUwwTzlMcVl1dnRieXYyOENDTzNNWlktSlhIalJNYldyQXhacEFScWhneWs?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 경찰, 한동훈 ‘당원게시판 의혹’ 자료 확보…“절차 따라 수사 중” - KBS 뉴스
+
+- **수집일**: 2026-12-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 경찰, 한동훈 ‘당원게시판 의혹’ 자료 확보…“절차 따라 수사 중”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rVG1vb3VOV3pkOGUzQlgtRG14M3JRZ1M3SDJhbFVoQW5SWFJaN01qUy1HeTg4UmFvTHdKT1FZZjhubUNMa2hxV2R3NjBhbllLMUY5X3k5REhGVEE?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 민심 들끓자… ‘국민 배당’ 또 꺼낸 김민석 - 조선일보
+
+- **수집일**: 2026-12-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 민심 들끓자… ‘국민 배당’ 또 꺼낸 김민석
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMihgFBVV95cUxPNTRXT0xqbFJ6NHA3dGhISHNZNmlHUEVtN1RlODlqdmFoRHJ1djkyNEpMNTJGUmhySG9uSTlPYVc0RGdWSzN3VjJaZUh1UU9aSUFiWXJjYUhhTFBuTUNaQUVONW42OXdTdEIwOFdSWEc3eFJvbFZhVGdmOEJSSjRheFhDWGVXZw?oc=5)
+
+---
+
