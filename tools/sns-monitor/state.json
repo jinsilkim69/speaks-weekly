@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-29T09:29:54.958Z",
+  "lastCheckedAt": "2026-12-29T17:57:55.837Z",
   "seenPostIds": {
-    "57c8ce08e28faaeb253077606ad335d6d4c5a69511fa6bcb64b934692dff00fd": {
-      "seenAt": "2026-12-08T23:31:23.633Z",
-      "title": "Trump appears to forget midterm elections have already happened - Truth or Fake - France 24",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "fc048dc02447bcc22c9e7ce25e8154c78040aff4d48ec9f0ca54f0f25e4e568f": {
-      "seenAt": "2026-12-08T23:41:15.995Z",
-      "title": "한기호 “한동훈 참석하면 집회 막겠다고 겁박”…박민영 “일정 문제, 사실과 다른 주장” - 프리진뉴스",
-      "targetName": "한동훈"
-    },
-    "b327241bfefe68aa2413bac9b613869e7023c770fd1cef13db349f54aa19d53f": {
-      "seenAt": "2026-12-08T23:51:18.482Z",
-      "title": "김민석 “‘반분신’ 정청래 아냐, ‘오해와 혼선’에 사과”… 정청래 “비공식 사진 유출 유감” - 부산일보",
-      "targetName": "정청래"
-    },
     "5d0c9cb4880a484f82132b477e27bce77b4c3f3f646cd700174a61589d8620df": {
       "seenAt": "2026-12-09T00:01:14.957Z",
       "title": "6시간 마라톤 만찬‥\"정청래 사과 요구 김민석 수용\" - MBC 뉴스",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-29T09:29:57.900Z",
       "title": "한동훈 \"민주공화국을 위한 서명운동 동참해 달라\" - 한국경제",
       "targetName": "한동훈"
+    },
+    "4ecc181a5b4137a3bc32bf10e8a2e82b61b87dc99406990ebda20843f2496ee2": {
+      "seenAt": "2026-12-29T17:57:57.025Z",
+      "title": "한동훈도 서명운동 돌입 '조희대 탄핵·한준호 임명 철회'…주진우·개혁신당 이어 보수 주도권 경쟁도 - 매일신문",
+      "targetName": "한동훈"
+    },
+    "0a18df091232f7b291a13775f786c5e00bfb42997646317af1dc4a3dd710615a": {
+      "seenAt": "2026-12-29T17:57:57.789Z",
+      "title": "한동훈 “민주화운동 팔아먹으며 영화 누린 86 운동권 민주주의 파괴···청산해야” - 주간경향",
+      "targetName": "한동훈"
+    },
+    "3bae7ee96e6da3ea9669e0762b3260f12a2eb0ae3f220a6ddbf2c6b465b79354": {
+      "seenAt": "2026-12-29T17:57:58.525Z",
+      "title": "한동훈 “비대위원장 때부터 운동권 독재 청산론”…홍익표는 2년전 “친일파 논리” - www.dt.co.kr",
+      "targetName": "한동훈"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "4ecc181a5b4137a3bc32bf10e8a2e82b61b87dc99406990ebda20843f2496ee2",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "한동훈도 서명운동 돌입 '조희대 탄핵·한준호 임명 철회'…주진우·개혁신당 이어 보수 주도권 경쟁도 - 매일신문",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1VNWxoVTJwR18zOXFDamhzMk44V2tuMzRla25yX1VNMlJGOTE4SXVFd09VU3hSeE5XRG9ZNnVaNGdfdmRKVkU2c2Y4TERFVWw0d1h1MTJIMklQeXhVQXhtRVlR?oc=5\" target=\"_blank\">한동훈도 서명운동 돌입 '조희대 탄핵·한준호 임명 철회'…주진우·개혁신당 이어 보수 주도권 경쟁도</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일신문</font>",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1VNWxoVTJwR18zOXFDamhzMk44V2tuMzRla25yX1VNMlJGOTE4SXVFd09VU3hSeE5XRG9ZNnVaNGdfdmRKVkU2c2Y4TERFVWw0d1h1MTJIMklQeXhVQXhtRVlR?oc=5",
-        "pubDate": "Mon, 14 Dec 2026 12:02:25 GMT",
-        "source": "매일신문",
-        "ageHours": 5.3
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "0a18df091232f7b291a13775f786c5e00bfb42997646317af1dc4a3dd710615a",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "한동훈 “민주화운동 팔아먹으며 영화 누린 86 운동권 민주주의 파괴···청산해야” - 주간경향",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE9qZFgzczU2VF95el9haE1uY3FxZ2NtZEJJSlhBWVVPYXV6dnRHalVvNGZMU2J2RFVaSE9xYk1PU3YtZXJzUVNKYmZFdVhlbkttLWhYUm8yaWw4aWR4dWc?oc=5\" target=\"_blank\">한동훈 “민주화운동 팔아먹으며 영화 누린 86 운동권 민주주의 파괴···청산해야”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">주간경향</font>",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9qZFgzczU2VF95el9haE1uY3FxZ2NtZEJJSlhBWVVPYXV6dnRHalVvNGZMU2J2RFVaSE9xYk1PU3YtZXJzUVNKYmZFdVhlbkttLWhYUm8yaWw4aWR4dWc?oc=5",
-        "pubDate": "Mon, 14 Dec 2026 07:51:00 GMT",
-        "source": "주간경향",
-        "ageHours": 9.5
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "3bae7ee96e6da3ea9669e0762b3260f12a2eb0ae3f220a6ddbf2c6b465b79354",
-        "targetId": "han_donghoon",
-        "targetName": "한동훈",
-        "targetTitle": "국민의힘 대표",
-        "title": "한동훈 “비대위원장 때부터 운동권 독재 청산론”…홍익표는 2년전 “친일파 논리” - www.dt.co.kr",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE82a3BLT2pKbmlEODFFYWE5QnF0VXNHQjRnVnc5RFc2UlhkLThVYWMwTy1TWlFoYjJIaVdCQ25SQmE4ekRIa2k0ajgwLV8yUQ?oc=5\" target=\"_blank\">한동훈 “비대위원장 때부터 운동권 독재 청산론”…홍익표는 2년전 “친일파 논리”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.dt.co.kr</font>",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE82a3BLT2pKbmlEODFFYWE5QnF0VXNHQjRnVnc5RFc2UlhkLThVYWMwTy1TWlFoYjJIaVdCQ25SQmE4ekRIa2k0ajgwLV8yUQ?oc=5",
-        "pubDate": "Mon, 14 Dec 2026 12:25:17 GMT",
-        "source": "www.dt.co.kr",
-        "ageHours": 4.9
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "0f957960215d164a9dc57cd154539139a15631ef74bc77add8959f88a9248ce9",
@@ -25729,13 +25681,333 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "44b65891476f63822fb4211382980e37738ee0cbd0ac6854f3d08c927bf02034",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "국정 고비마다 ‘대통령의 친구들’ 찾는 이재명 대통령 - 시사위크",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE10WGlYRV90SC1zMlcyVFlaRG9yU05OdVllZkk0MXhXby1RZTJKOG1IQzlFSHI5S3NhVEtqcVpZY2V4UnozSUxvMVpnZGRYN3h6MXhaVnZGZXBjUEF1TXpjUnZaZU9aTTVkc1pj0gFvQVVfeXFMTW1pNmMwZEktd3I4XzRmTFZmTnRPN2dVczVNYVZ1aVBpQlp2c3R0VmRLZGZDUFk0TTR1UUx4bVA1Zm9OQUVCYm95anhrY0x5QjlTOFA2d3dpU1pXV05SZklIaU9zbEpvcmN5VGdWVTJF?oc=5\" target=\"_blank\">국정 고비마다 ‘대통령의 친구들’ 찾는 이재명 대통령</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">시사위크</font>",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10WGlYRV90SC1zMlcyVFlaRG9yU05OdVllZkk0MXhXby1RZTJKOG1IQzlFSHI5S3NhVEtqcVpZY2V4UnozSUxvMVpnZGRYN3h6MXhaVnZGZXBjUEF1TXpjUnZaZU9aTTVkc1pj0gFvQVVfeXFMTW1pNmMwZEktd3I4XzRmTFZmTnRPN2dVczVNYVZ1aVBpQlp2c3R0VmRLZGZDUFk0TTR1UUx4bVA1Zm9OQUVCYm95anhrY0x5QjlTOFA2d3dpU1pXV05SZklIaU9zbEpvcmN5VGdWVTJF?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 06:24:41 GMT",
+        "source": "시사위크",
+        "ageHours": 11.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "d110e047f027c3233c59c9220ebd84fcbac6c6666ecf2e76675b0a0fd67a1c9c",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "이재명 '돌멩이론'에 野 강력 반발 … \"또 갈라치기, 민심 공격명령\" - 뉴데일리",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE5wTFJvWVB1VnU0NEdjWTd3cldNbk1fR0JPYVdiRUU1Y3hRRUFkdmRLX0xSN2NsaWZIMGZ1a3dkeGsyWXJONWk3NlIxYmdkRnpBN1BBWkNPTllwSU5KMGVuRFh2ZHJaS3pyMEw4Um15ZU1tWWY2cTJwcnZXRdIBgAFBVV95cUxNejNZejhmSHhWVWVReTJiNjlkX3FVV3M5YmlPd0ZPNERzZXI5eUE5ZjI3VUZnVTJlU1BaZC1iNG1fQmo2RnJPdUFQSWwtUXEzMm1vSVpjakhSdGNVRnZGWnFkaVlZUGdOVWFJdUdUbFJKeHRVWlc5V2tjWVFCVHdZZA?oc=5\" target=\"_blank\">이재명 '돌멩이론'에 野 강력 반발 … \"또 갈라치기, 민심 공격명령\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴데일리</font>",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wTFJvWVB1VnU0NEdjWTd3cldNbk1fR0JPYVdiRUU1Y3hRRUFkdmRLX0xSN2NsaWZIMGZ1a3dkeGsyWXJONWk3NlIxYmdkRnpBN1BBWkNPTllwSU5KMGVuRFh2ZHJaS3pyMEw4Um15ZU1tWWY2cTJwcnZXRdIBgAFBVV95cUxNejNZejhmSHhWVWVReTJiNjlkX3FVV3M5YmlPd0ZPNERzZXI5eUE5ZjI3VUZnVTJlU1BaZC1iNG1fQmo2RnJPdUFQSWwtUXEzMm1vSVpjakhSdGNVRnZGWnFkaVlZUGdOVWFJdUdUbFJKeHRVWlc5V2tjWVFCVHdZZA?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 02:24:21 GMT",
+        "source": "뉴데일리",
+        "ageHours": 15.6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "369d0a2b16d3587e32e3ccd125b64ce2dd12b1918ac15dca456827631752b474",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈 \"與대변인 '韓 불법계엄 동조' 허위사실 유포…정정·사과 요구\" - 뉴시스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFBka2ExUzYwYURmVXFockduQlhXX3R2VGNlalZhN190U240LVppZGMzbXpFWVA3YjBtWG0tUC02ekxTVy1fUEVHZTE4MjFoeGMxa0dUUm96cldOY2hTbjVLZTMtM2s5OG8yYUJ0WjR3WXZmYjUtc0ZTStIBeEFVX3lxTFBka2ExUzYwYURmVXFockduQlhXX3R2VGNlalZhN190U240LVppZGMzbXpFWVA3YjBtWG0tUC02ekxTVy1fUEVHZTE4MjFoeGMxa0dUUm96cldOY2hTbjVLZTMtM2s5OG8yYUJ0WjR3WXZmYjUtc0ZTSg?oc=5\" target=\"_blank\">한동훈 \"與대변인 '韓 불법계엄 동조' 허위사실 유포…정정·사과 요구\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴시스</font>",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBka2ExUzYwYURmVXFockduQlhXX3R2VGNlalZhN190U240LVppZGMzbXpFWVA3YjBtWG0tUC02ekxTVy1fUEVHZTE4MjFoeGMxa0dUUm96cldOY2hTbjVLZTMtM2s5OG8yYUJ0WjR3WXZmYjUtc0ZTStIBeEFVX3lxTFBka2ExUzYwYURmVXFockduQlhXX3R2VGNlalZhN190U240LVppZGMzbXpFWVA3YjBtWG0tUC02ekxTVy1fUEVHZTE4MjFoeGMxa0dUUm96cldOY2hTbjVLZTMtM2s5OG8yYUJ0WjR3WXZmYjUtc0ZTSg?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 11:35:31 GMT",
+        "source": "뉴시스",
+        "ageHours": 6.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "3b698e56468042277eeb28d67d1837420a769919f4880b3df4b372483d173bd0",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "[지역 정가] 백종헌도 한동훈과 나란히…부산 친한계 세 넓히나 - 에너지경제신문",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wZDhFZ2RMd21BeGxaZk5ELV91cVo2MWFydkVkd2ZudHQ1Nm10RHhJd0FEYnZ2RHo0RG93cEpMTzhXR1BsX2F6LTcyV0UyalFWcWx6emxiNFZUVjg?oc=5\" target=\"_blank\">[지역 정가] 백종헌도 한동훈과 나란히…부산 친한계 세 넓히나</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">에너지경제신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wZDhFZ2RMd21BeGxaZk5ELV91cVo2MWFydkVkd2ZudHQ1Nm10RHhJd0FEYnZ2RHo0RG93cEpMTzhXR1BsX2F6LTcyV0UyalFWcWx6emxiNFZUVjg?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 08:39:28 GMT",
+        "source": "에너지경제신문",
+        "ageHours": 9.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "b843eec3ff51b2186fe3989770cff31b678712af00d7888264f94ec59a689891",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "李 \"국힘, 독재 말하기 전 반성부터\"…한동훈 \"번지수 잘못 찾아\" - 머니투데이",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1fU2RlWDFjNGYzV252aXhJbzFEUzhXbGJhOE5vekYxc2RjcFBwZGNkT1FMcWpPc2JKQS1VdkVZODFRY3VxeVJoTnpsZE1pamJzME5wdndkaVBIVG0yNk16VmRlRTdVbkd2SndobdIBckFVX3lxTE0tVktEVFNLQk5rR09xWjNJQ2RYelRzU3Q1V2VCMWVkUGpxSDR2RzJHVTR0c1JtMmJqVjhqa3BzemVCaGk3ZWZoRkM0MlNEU05tZTNEZjB5Tk9LY2k4MnQ0TjFzZmRqdERpSXlLYTU2enNLQQ?oc=5\" target=\"_blank\">李 \"국힘, 독재 말하기 전 반성부터\"…한동훈 \"번지수 잘못 찾아\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">머니투데이</font>",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fU2RlWDFjNGYzV252aXhJbzFEUzhXbGJhOE5vekYxc2RjcFBwZGNkT1FMcWpPc2JKQS1VdkVZODFRY3VxeVJoTnpsZE1pamJzME5wdndkaVBIVG0yNk16VmRlRTdVbkd2SndobdIBckFVX3lxTE0tVktEVFNLQk5rR09xWjNJQ2RYelRzU3Q1V2VCMWVkUGpxSDR2RzJHVTR0c1JtMmJqVjhqa3BzemVCaGk3ZWZoRkM0MlNEU05tZTNEZjB5Tk9LY2k4MnQ0TjFzZmRqdERpSXlLYTU2enNLQQ?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 10:48:29 GMT",
+        "source": "머니투데이",
+        "ageHours": 7.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "5a785d1f57476c422ddd810e7f6753291be66d2620fef292b460bda00db0718c",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "친청 “엄청난 분노”… ‘김민석 기각’ 집단반발 - 조선일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPd2pMbndYSHBfLWZKMzNZal9wUEZOY1pGTUE0UHFsZlc0RktZUkppVnVibWhIQi1uV0hBaUF1bFhEeXotcmxoTms5YWNaUDNYQzNCb0VLSWItVUlsQkVlU2pIZ1lvTzh2ZERRZU9IVVBMVjVPdzk2RVE3b1ZUbEtCb25BNVNWbDR0YUVGa1Z1dWo?oc=5\" target=\"_blank\">친청 “엄청난 분노”… ‘김민석 기각’ 집단반발</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">조선일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPd2pMbndYSHBfLWZKMzNZal9wUEZOY1pGTUE0UHFsZlc0RktZUkppVnVibWhIQi1uV0hBaUF1bFhEeXotcmxoTms5YWNaUDNYQzNCb0VLSWItVUlsQkVlU2pIZ1lvTzh2ZERRZU9IVVBMVjVPdzk2RVE3b1ZUbEtCb25BNVNWbDR0YUVGa1Z1dWo?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 15:49:00 GMT",
+        "source": "조선일보",
+        "ageHours": 2.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "75082fe32e5e8dc2e6b06f6495dcb7e774c0ef443d1d9d131853ca56cf39aeb8",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "국힘, ’탄핵 반대 배후설’ 김민웅 맹공…김민석엔 “동의하나“ - 연합뉴스TV",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVcUV1SnMzeDZYVWlUMUw3V3g5SlY0YzBfWGZWMmhCUm9zclA1RjJyc3d4anBjb202elBOOGlJenhubXRGWFRPbk1Pd21scnJQbmdiUmpyOVJ6WEdwUGVqNENXaUs0bVk?oc=5\" target=\"_blank\">국힘, ’탄핵 반대 배후설’ 김민웅 맹공…김민석엔 “동의하나“</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스TV</font>",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVcUV1SnMzeDZYVWlUMUw3V3g5SlY0YzBfWGZWMmhCUm9zclA1RjJyc3d4anBjb202elBOOGlJenhubXRGWFRPbk1Pd21scnJQbmdiUmpyOVJ6WEdwUGVqNENXaUs0bVk?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 05:34:00 GMT",
+        "source": "연합뉴스TV",
+        "ageHours": 12.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "d09587c56898b4439a3e4163acce7e2858423b86df3820f0f4938db5a59d1235",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "與 김민석 징계청원 기각…‘석청’갈등 악화일로(종합) - 국제신문",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUnpnUkdHMmR4QUczdzd3bEdoQXYyelJxUmdPUUFtQWhtN3NLMElmaUNqOE5wdjM2b0U1MjZac0tJWWthM2JzeXlsOVIwd1RMX05lbGNya1UweTBqSDdad2dnRHhUcWo2UzhVbWJ4ckVzREhWZFRFNzhjejl6THF0amJiUFN2dnFzcGxB?oc=5\" target=\"_blank\">與 김민석 징계청원 기각…‘석청’갈등 악화일로(종합)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">국제신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUnpnUkdHMmR4QUczdzd3bEdoQXYyelJxUmdPUUFtQWhtN3NLMElmaUNqOE5wdjM2b0U1MjZac0tJWWthM2JzeXlsOVIwd1RMX05lbGNya1UweTBqSDdad2dnRHhUcWo2UzhVbWJ4ckVzREhWZFRFNzhjejl6THF0amJiUFN2dnFzcGxB?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 10:22:00 GMT",
+        "source": "국제신문",
+        "ageHours": 7.6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "8923ac0ce03ceed851fed7e741dde52b9487a253839e3a80875d30533aa57077",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "정청래, 김민석 징계 기각에 “더 큰 부메랑으로 돌아올 것” 반발 - 한겨레",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5nazlKc3U1LW9hSVRVd21WN0NhUHl4Vnhfb01odWd0REc4c3pYN0VBNEZneWdlTFVyMnIyeEViQk5lVHBzQS1pTFJGNktNM0Y5bWFIMGdxR3lROFRCRFU4NDJmNHp5N3lfOGdWRzVWakxCUERM?oc=5\" target=\"_blank\">정청래, 김민석 징계 기각에 “더 큰 부메랑으로 돌아올 것” 반발</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한겨레</font>",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5nazlKc3U1LW9hSVRVd21WN0NhUHl4Vnhfb01odWd0REc4c3pYN0VBNEZneWdlTFVyMnIyeEViQk5lVHBzQS1pTFJGNktNM0Y5bWFIMGdxR3lROFRCRFU4NDJmNHp5N3lfOGdWRzVWakxCUERM?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 14:11:00 GMT",
+        "source": "한겨레",
+        "ageHours": 3.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "497dac63ad9b92d0d56462914708c9baca6eb056d879b1e10da7bcfd3077d7c2",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "김민석 징계 기각에 정청래 “민주당은 공정한가” - 경향신문",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wRjJ6aV9HZkxsRVJsa1pWUnVOd3A4V1pDSEg0THB1VGxKR2dIR1FUQnNnWGxCZmtsdzhNM1RCOW5xcHNyUlVqaktnZ08wbDBmUV9nUFIxZWVXaEtMTnp30gFfQVVfeXFMT3BGMnppX0dmTGxFUmxrWlZSdU53cDhXWkNISDRMcHVUbEpHZ0hHUVRCc2dYbEJma2x3OE0zVEI5bnFwc3JSVWpqS2dnTzBsMGZRX2dQUjFlZVdoS0xOenc?oc=5\" target=\"_blank\">김민석 징계 기각에 정청래 “민주당은 공정한가”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">경향신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wRjJ6aV9HZkxsRVJsa1pWUnVOd3A4V1pDSEg0THB1VGxKR2dIR1FUQnNnWGxCZmtsdzhNM1RCOW5xcHNyUlVqaktnZ08wbDBmUV9nUFIxZWVXaEtMTnp30gFfQVVfeXFMT3BGMnppX0dmTGxFUmxrWlZSdU53cDhXWkNISDRMcHVUbEpHZ0hHUVRCc2dYbEJma2x3OE0zVEI5bnFwc3JSVWpqS2dnTzBsMGZRX2dQUjFlZVdoS0xOenc?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 12:02:00 GMT",
+        "source": "경향신문",
+        "ageHours": 5.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "68fd2e1e89d307fcc7eea9ea4b9a947844ff9614fa28bcb9be6877764f5b86bc",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "정청래, 김민석 징계 기각에 “더 큰 부메랑으로 돌아올 것” 반발 - 한겨레",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5nazlKc3U1LW9hSVRVd21WN0NhUHl4Vnhfb01odWd0REc4c3pYN0VBNEZneWdlTFVyMnIyeEViQk5lVHBzQS1pTFJGNktNM0Y5bWFIMGdxR3lROFRCRFU4NDJmNHp5N3lfOGdWRzVWakxCUERM?oc=5\" target=\"_blank\">정청래, 김민석 징계 기각에 “더 큰 부메랑으로 돌아올 것” 반발</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한겨레</font>",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5nazlKc3U1LW9hSVRVd21WN0NhUHl4Vnhfb01odWd0REc4c3pYN0VBNEZneWdlTFVyMnIyeEViQk5lVHBzQS1pTFJGNktNM0Y5bWFIMGdxR3lROFRCRFU4NDJmNHp5N3lfOGdWRzVWakxCUERM?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 14:11:00 GMT",
+        "source": "한겨레",
+        "ageHours": 3.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "11ea9ccc84d01eb817689f5ce9de7d096517791634e4a064f66596536b3166b3",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "최민희 중징계·김민석 기각…정청래 “공정 무너지면 당도 위험” - 중앙일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Od0JSUkd4aWtLRTRMaUczU3VhWElYSjdROEhmM2RHRnFwd0I1N0lBcmVGUGM1ckRQY0RWckdaQWNRbndqUTQycnBHbWZVS1FoWGxVX093?oc=5\" target=\"_blank\">최민희 중징계·김민석 기각…정청래 “공정 무너지면 당도 위험”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중앙일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Od0JSUkd4aWtLRTRMaUczU3VhWElYSjdROEhmM2RHRnFwd0I1N0lBcmVGUGM1ckRQY0RWckdaQWNRbndqUTQycnBHbWZVS1FoWGxVX093?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 14:38:58 GMT",
+        "source": "중앙일보",
+        "ageHours": 3.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "ea8dfe281beaf9a8b208fc662731ab572385ce41bbd35331f522d0febbfee186",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "정청래, 金 '공천 가점' 언급에 \"대표 기분 따라 점수 주는 당 아냐\"(종합) - 파이낸셜뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zNXdVeGxyZTdVakdKWkFZbG1Ud3BKcklJUk85M2xQN2RpUXN5TFVZWmxhbHp2SUdycUZNTjBjR21ZVWY0bXBETUVWMmZTWUlwOThhWktsalIzQQ?oc=5\" target=\"_blank\">정청래, 金 '공천 가점' 언급에 \"대표 기분 따라 점수 주는 당 아냐\"(종합)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">파이낸셜뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zNXdVeGxyZTdVakdKWkFZbG1Ud3BKcklJUk85M2xQN2RpUXN5TFVZWmxhbHp2SUdycUZNTjBjR21ZVWY0bXBETUVWMmZTWUlwOThhWktsalIzQQ?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 13:53:26 GMT",
+        "source": "파이낸셜뉴스",
+        "ageHours": 4.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "891964356d02d783092cc5f7a8d9ea82097447ce61ce3be3273efa462a56f8c4",
+        "targetId": "lee_junseok",
+        "targetName": "이준석",
+        "targetTitle": "개혁신당 의원",
+        "title": "한동훈 “국힘 복귀한다”…홍준표 “배신자 말고 이준석 영입해야” - JTBC",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE91RjJuendJaUZRaUE4SkJWM1NVMjhGQWZ1ZlQ0ZC01THVlUWFLVVdSTF85MUFXaGRYNG91MDJBUnkxOWpDYjBBaGUwaU5MZURQWUZBVQ?oc=5\" target=\"_blank\">한동훈 “국힘 복귀한다”…홍준표 “배신자 말고 이준석 영입해야”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">JTBC</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91RjJuendJaUZRaUE4SkJWM1NVMjhGQWZ1ZlQ0ZC01THVlUWFLVVdSTF85MUFXaGRYNG91MDJBUnkxOWpDYjBBaGUwaU5MZURQWUZBVQ?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 01:42:00 GMT",
+        "source": "JTBC",
+        "ageHours": 16.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "a2ef4fba650d9e2dab277c90c0fd24c8ef6f6f445972fa6c33116a188638934f",
+        "targetId": "lee_junseok",
+        "targetName": "이준석",
+        "targetTitle": "개혁신당 의원",
+        "title": "홍준표 “이준석은 누명 씌워 쫓아내…사과하고 다시 영입해야” - 미주중앙일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sWnRYZzZNMDhScUZtZG0wcGx2QjlJUS03U1JUelZtb3FCbUpvRXAyUUlOeGQ0dWNYTmlXelBuSWpMS2liSE9oVEdUeWc2WGc2dVpmclJoX2VPMVBfS3ZVUVJn?oc=5\" target=\"_blank\">홍준표 “이준석은 누명 씌워 쫓아내…사과하고 다시 영입해야”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">미주중앙일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sWnRYZzZNMDhScUZtZG0wcGx2QjlJUS03U1JUelZtb3FCbUpvRXAyUUlOeGQ0dWNYTmlXelBuSWpMS2liSE9oVEdUeWc2WGc2dVpmclJoX2VPMVBfS3ZVUVJn?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 02:05:00 GMT",
+        "source": "미주중앙일보",
+        "ageHours": 15.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "b9914dfb302ae385798c56c50136c74dea5bc8237fff31f666ddd0a8ed3585e3",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "민주당 내홍 격화…호남 민심 잡기 나선 조국혁신당 - KBC광주방송",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HVzNlY3Q2dE52cnBnbHhpdXZjN0stUnhQdFNLSm9LTG1YclFnQzhkcG5oM0tpOUVmTGFxdlVmTmVqb2VZTWc5ajFNX2pjS1JzaWFMQ3hVU2ZKbHMxLWFYVw?oc=5\" target=\"_blank\">민주당 내홍 격화…호남 민심 잡기 나선 조국혁신당</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBC광주방송</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HVzNlY3Q2dE52cnBnbHhpdXZjN0stUnhQdFNLSm9LTG1YclFnQzhkcG5oM0tpOUVmTGFxdlVmTmVqb2VZTWc5ajFNX2pjS1JzaWFMQ3hVU2ZKbHMxLWFYVw?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 12:08:55 GMT",
+        "source": "KBC광주방송",
+        "ageHours": 5.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "a40f084221d6d901818770c807deb2e0039ea2c032d880c555ef6c1ceee3ff50",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국혁신당 \"국힘, 필리버스터 방침 철회하라…탄핵은 헌재서 다퉈라\" - 뉴시스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE92SDRkNjVCYVRWa0RZTF9VX2VIT0VhWUpFVnVpRzJOWEJPU3JJWTFkWTN4MGlIWjN4dFpGU000QXNTMTU5R0tsS2NsTTRrVmplNmhGUWFXOFJTbnZKQzZVTkw1Z2o0SWhPZmQ5Z2VzbG05WmZma0xLMtIBeEFVX3lxTE92SDRkNjVCYVRWa0RZTF9VX2VIT0VhWUpFVnVpRzJOWEJPU3JJWTFkWTN4MGlIWjN4dFpGU000QXNTMTU5R0tsS2NsTTRrVmplNmhGUWFXOFJTbnZKQzZVTkw1Z2o0SWhPZmQ5Z2VzbG05WmZma0xLMg?oc=5\" target=\"_blank\">조국혁신당 \"국힘, 필리버스터 방침 철회하라…탄핵은 헌재서 다퉈라\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴시스</font>",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE92SDRkNjVCYVRWa0RZTF9VX2VIT0VhWUpFVnVpRzJOWEJPU3JJWTFkWTN4MGlIWjN4dFpGU000QXNTMTU5R0tsS2NsTTRrVmplNmhGUWFXOFJTbnZKQzZVTkw1Z2o0SWhPZmQ5Z2VzbG05WmZma0xLMtIBeEFVX3lxTE92SDRkNjVCYVRWa0RZTF9VX2VIT0VhWUpFVnVpRzJOWEJPU3JJWTFkWTN4MGlIWjN4dFpGU000QXNTMTU5R0tsS2NsTTRrVmplNmhGUWFXOFJTbnZKQzZVTkw1Z2o0SWhPZmQ5Z2VzbG05WmZma0xLMg?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 01:19:38 GMT",
+        "source": "뉴시스",
+        "ageHours": 16.6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "87eb3cd9739331c23fa3e4f78f56b99284975536aa743704d610d4a096eb721b",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump calls Cuba strikes a success: ‘We got the motherlode’ - NewsNation",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1vaHJuUmhXV21IcXFFY2RkQmtESV8wTjdDSjJBUWhVUkJEX2F2M2FBdnViVTdqX09WdEEtNTJ0cjRuaGhtcFZGNkFUUmRackFWTUgzclA3YU9QQko3aC0xNjMyVnNTOWhfdVVkcnVHVWRSWTAxc0M5M0l6R3dnR1HSAYQBQVVfeXFMTUtmbElDdFg5SElzNnFZSTF2V29vSWFpMnczdEkySHEzUmFqbGhfckVnWUZDcnJ6SkY2enZNeDVhYkpPZGkwWTNnOElhWEltLXp1SnplTF80ZE02UEtCOXZocmZUQUdFbUxFTVI1a3NzUFRZbDRoY1RJTXo3QlVQNUhQY0xt?oc=5\" target=\"_blank\">Trump calls Cuba strikes a success: ‘We got the motherlode’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NewsNation</font>",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vaHJuUmhXV21IcXFFY2RkQmtESV8wTjdDSjJBUWhVUkJEX2F2M2FBdnViVTdqX09WdEEtNTJ0cjRuaGhtcFZGNkFUUmRackFWTUgzclA3YU9QQko3aC0xNjMyVnNTOWhfdVVkcnVHVWRSWTAxc0M5M0l6R3dnR1HSAYQBQVVfeXFMTUtmbElDdFg5SElzNnFZSTF2V29vSWFpMnczdEkySHEzUmFqbGhfckVnWUZDcnJ6SkY2enZNeDVhYkpPZGkwWTNnOElhWEltLXp1SnplTF80ZE02UEtCOXZocmZUQUdFbUxFTVI1a3NzUFRZbDRoY1RJTXo3QlVQNUhQY0xt?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 17:17:56 GMT",
+        "source": "NewsNation",
+        "ageHours": 0.7
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "e9734fd213534adf3882f20382e6882b744c7448d4191a28607096efc83c49d1",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump blames Democratic attacks for failure to reach Iran deal - The Hill",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNYzBJaGJtemFjakZCd3ZEX3MzdFd1a2J3YTB5bXBWQXYtVjZWMVphMW5fR1pzV2NjSjJuazZ3YkR0Umt1VVgyWkZjdVI0SXgtZHFQUFlSVkpaWnF1UXEwOVg5NWlKM2VtLThGXzRoVVNvRnoyVHYtUnltanpnc1laSV9RVlA5a3lEYVZ1Nm1aSFViM1J3emNYUDZn0gGfAUFVX3lxTE1JZXlBdUJwSER4RDZaWG40SHBIUEl4TkRhN0VBelMyV1dZc3ZsdTZBbUhoNmtDUjltVy15SVVVeFF5Z3B3MzJySU82bHBqaGJEWkVUTXZnbGdRUEdyUDlIcUp4OEVVRzVIR0lROXZQZzl6RjVyOG1rUW1tS29jcE9rMjNVdWNxbjdpSFU3S19QcTcyZlRGd3NxcTZwWmhFbw?oc=5\" target=\"_blank\">Trump blames Democratic attacks for failure to reach Iran deal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Hill</font>",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYzBJaGJtemFjakZCd3ZEX3MzdFd1a2J3YTB5bXBWQXYtVjZWMVphMW5fR1pzV2NjSjJuazZ3YkR0Umt1VVgyWkZjdVI0SXgtZHFQUFlSVkpaWnF1UXEwOVg5NWlKM2VtLThGXzRoVVNvRnoyVHYtUnltanpnc1laSV9RVlA5a3lEYVZ1Nm1aSFViM1J3emNYUDZn0gGfAUFVX3lxTE1JZXlBdUJwSER4RDZaWG40SHBIUEl4TkRhN0VBelMyV1dZc3ZsdTZBbUhoNmtDUjltVy15SVVVeFF5Z3B3MzJySU82bHBqaGJEWkVUTXZnbGdRUEdyUDlIcUp4OEVVRzVIR0lROXZQZzl6RjVyOG1rUW1tS29jcE9rMjNVdWNxbjdpSFU3S19QcTcyZlRGd3NxcTZwWmhFbw?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 16:22:00 GMT",
+        "source": "The Hill",
+        "ageHours": 1.6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "bd5a780ca8f50fe55efab990196198e8ff71a2ed3831a3fcb0e6d6a6446c6c7f",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Is president Trump’s Truth social at risk of shutting down? - The Business Standard",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQQnVUREJBdDdBUnotMUljdTl2Q0xhSDVzZU40YUJEdkhNbHUtN1NnOVppVWdyLXo3UDdnLV9qZzQyZW04NkV5bGJmUzFBVDdGZlVtU3ZDbkltYkhrTzFKT2wyeGZmUVFBeTlWeE5LeHppUXVoUHRQMXRmSEpodThwTXpxblhMcjhnTnJYM2l3SUc?oc=5\" target=\"_blank\">Is president Trump’s Truth social at risk of shutting down?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Business Standard</font>",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQnVUREJBdDdBUnotMUljdTl2Q0xhSDVzZU40YUJEdkhNbHUtN1NnOVppVWdyLXo3UDdnLV9qZzQyZW04NkV5bGJmUzFBVDdGZlVtU3ZDbkltYkhrTzFKT2wyeGZmUVFBeTlWeE5LeHppUXVoUHRQMXRmSEpodThwTXpxblhMcjhnTnJYM2l3SUc?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 17:25:00 GMT",
+        "source": "The Business Standard",
+        "ageHours": 0.5
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "4139eb534e2e2ef61ba5763e30635946224c093a16a62bd1e7caf1f7c38573e4",
-    "title": "한동훈 \"민주공화국을 위한 서명운동 동참해 달라\" - 한국경제",
+    "postId": "3bae7ee96e6da3ea9669e0762b3260f12a2eb0ae3f220a6ddbf2c6b465b79354",
+    "title": "한동훈 “비대위원장 때부터 운동권 독재 청산론”…홍익표는 2년전 “친일파 논리” - www.dt.co.kr",
     "bot": "jongsuk_pol_bot",
-    "runId": "52491428723",
-    "sentAt": "2026-12-29T09:29:57.404Z"
+    "runId": "52580255046",
+    "sentAt": "2026-12-29T17:57:58.172Z"
   }
 }

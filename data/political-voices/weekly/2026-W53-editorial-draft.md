@@ -222,3 +222,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈도 서명운동 돌입 '조희대 탄핵·한준호 임명 철회'…주진우·개혁신당 이어 보수 주도권 경쟁도 - 매일신문
+
+- **수집일**: 2026-12-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈도 서명운동 돌입 '조희대 탄핵·한준호 임명 철회'…주진우·개혁신당 이어 보수 주도권 경쟁도
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1VNWxoVTJwR18zOXFDamhzMk44V2tuMzRla25yX1VNMlJGOTE4SXVFd09VU3hSeE5XRG9ZNnVaNGdfdmRKVkU2c2Y4TERFVWw0d1h1MTJIMklQeXhVQXhtRVlR?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 “민주화운동 팔아먹으며 영화 누린 86 운동권 민주주의 파괴···청산해야” - 주간경향
+
+- **수집일**: 2026-12-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 “민주화운동 팔아먹으며 영화 누린 86 운동권 민주주의 파괴···청산해야”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9qZFgzczU2VF95el9haE1uY3FxZ2NtZEJJSlhBWVVPYXV6dnRHalVvNGZMU2J2RFVaSE9xYk1PU3YtZXJzUVNKYmZFdVhlbkttLWhYUm8yaWw4aWR4dWc?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 “비대위원장 때부터 운동권 독재 청산론”…홍익표는 2년전 “친일파 논리” - www.dt.co.kr
+
+- **수집일**: 2026-12-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 “비대위원장 때부터 운동권 독재 청산론”…홍익표는 2년전 “친일파 논리”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiTkFVX3lxTE82a3BLT2pKbmlEODFFYWE5QnF0VXNHQjRnVnc5RFc2UlhkLThVYWMwTy1TWlFoYjJIaVdCQ25SQmE4ekRIa2k0ajgwLV8yUQ?oc=5)
+
+---
+
