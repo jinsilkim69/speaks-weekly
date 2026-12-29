@@ -183,3 +183,42 @@
 
 ---
 
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 ‘조희대 탄핵·한준호 임명 철회’ 서명운동…3만명 동참 - 중앙일보
+
+- **수집일**: 2026-12-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 ‘조희대 탄핵·한준호 임명 철회’ 서명운동…3만명 동참
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aSmk1ZkdIdk9NUF9LNXVpUWZpbVRiVXhuOWdDZ1doNGpVU3lTT0RFeldBdzhzZk9QZHBaY0dWNUJFQXY0NFkydXVXOUc5bnFSV2hxdDVB?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈, '조희대 탄핵·한준호 임명 철회' 온라인 서명운동 돌입 - 연합뉴스
+
+- **수집일**: 2026-12-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈, '조희대 탄핵·한준호 임명 철회' 온라인 서명운동 돌입
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PZXp0Y1FFeXZLdHAxaF9CYmcxUEYtQ3NkMkRsYTdCc3ROMVpISlk0cjdtSzN4UmFMU1E3NmVyMFdsSnlpc05FSXUtRFM3bHlHQmFfTWFlRUdRaHfSAWBBVV95cUxPdnVDeE1uTnJMQ1hFRWJJVENsTVc3cUFpZlNzMlBtZVhoczA5Tk1BQS04dFdqLWRaSjdlQnRMZ2tEbDlabDVGNEdUck9yQloxNmVaa1dBWUdDUWNqYk1jaWQ?oc=5)
+
+---
+
+## [검색 후보] 한동훈 (직함 확인 필요)
+**기사 제목:** 한동훈 "민주공화국을 위한 서명운동 동참해 달라" - 한국경제
+
+- **수집일**: 2026-12-29 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한동훈 "민주공화국을 위한 서명운동 동참해 달라"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwakZCeXpNeGRUV2plM19rRTJKR1RPUllNYUxWcGxMemFkQjg0OXBfcTB4TkQwLTBZc1pmLTFXRnUwSzB1RjZPRk5ibzJvZWNDMWt0TWhxeHZfdw?oc=5)
+
+---
+
