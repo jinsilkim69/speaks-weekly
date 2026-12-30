@@ -378,3 +378,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석, 반도체 초과 세수 활용한 `국민 배당` 제안 `특단의 대책 필요` - 부산일보
+
+- **수집일**: 2026-12-31 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석, 반도체 초과 세수 활용한 `국민 배당` 제안 `특단의 대책 필요`
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMidEFVX3lxTE1oX0RKU2hvcUQzWFNJQ2o2VzRvMUhOUnZYaUtCZXZBRkQxb1k5NVFSYzA1TFdRVXVOSnlVQlVDNXFXWU14blRRUFBYUWRlY3prMlk4dmU5Vzd0emg4dzBZdzd3eXpSRHRLUkZ6ZXFUZEUwdnRI?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 의사진행 발언하는 정청래 의원 - 뉴스핌
+
+- **수집일**: 2026-12-31 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 의사진행 발언하는 정청래 의원
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zWnVZV0JLZzdyRXZCN0pZREtZd3FyVXQxZHFQaFQ1UmVvcEd0RzNNMlczZzJCZ25GRHBIaUNXaC1OUkJCOTQwNVNSajdYWjlfWHlxZDFHSmdCdzZs?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 정청래 모교 대전 보문고의 ‘시국선언’… 탄핵정국의 뼈아픈 단면 - 동양일보
+
+- **수집일**: 2026-12-31 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 정청래 모교 대전 보문고의 ‘시국선언’… 탄핵정국의 뼈아픈 단면
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTFAtcThPTWFUNmlfY0hpVkxxMk44WHlBMzg1dl8tZWhuTzVKZDFxc1V3MXlZYXRYQVVOdUV3QmJGR3k5ZmlYd3NIRkRkM0h3SlVWa1NXWFprc2dhaU1CZGpER0xTcHJKa2dkMkVN?oc=5)
+
+---
+

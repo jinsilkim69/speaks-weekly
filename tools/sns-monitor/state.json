@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-30T14:21:47.645Z",
+  "lastCheckedAt": "2026-12-30T21:19:51.083Z",
   "seenPostIds": {
-    "feabfed094a65eeda2f37d3f7738201a7d64074d7755ef36a6a135550b9bf6d9": {
-      "seenAt": "2026-12-09T00:31:26.815Z",
-      "title": "“김민석과 웃는 사진 유출 유감”…靑만찬 ‘뒤끝’ 드러낸 정청래 - 서울경제",
-      "targetName": "김민석"
-    },
-    "f955ec37c6ebe45f4769a963f0f489eda7a40a6f0d64bd15cdadd7555a8bc8a2": {
-      "seenAt": "2026-12-09T00:31:27.579Z",
-      "title": "정청래, 김민석 해명에 “소도 웃을 일…SNS 말고 직접 사과하라” - 헤럴드경제",
-      "targetName": "정청래"
-    },
-    "8fe70abacb232bad2319f98fab02b27993390ad7d34fa589cc9ce6b5ffaadeb8": {
-      "seenAt": "2026-12-09T00:31:28.345Z",
-      "title": "이준석, 이 대통령에 \"아픈 손가락이라도 일벌백계\"…한준호 겨냥 - 조세일보",
-      "targetName": "이준석"
-    },
     "291454ab65a19ec9cd98d798f449b4ec2453e44778f0992108d91d3a550c0b01": {
       "seenAt": "2026-12-09T00:41:16.639Z",
       "title": "정청래 \"김민석 'SNS 해명'은 소도 웃을 일…조희대 탄핵될 것\" - 연합인포맥스",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-30T14:21:50.892Z",
       "title": "\"반도체 호황으로 늘어난 세수를 국민에게\"…김민석, '국민 배당' 재차 거론 - KBC광주방송",
       "targetName": "김민석"
+    },
+    "9543568cda24c876b5b639fcb486b5e77a98eb283503fe56698afe73b7637f9a": {
+      "seenAt": "2026-12-30T21:19:52.303Z",
+      "title": "김민석, 반도체 초과 세수 활용한 `국민 배당` 제안 `특단의 대책 필요` - 부산일보",
+      "targetName": "김민석"
+    },
+    "5a60bae3fcf6e09a814e4e2c6dd16c71bb594c467fa8ec6b6fba82b727ae70db": {
+      "seenAt": "2026-12-30T21:19:52.972Z",
+      "title": "의사진행 발언하는 정청래 의원 - 뉴스핌",
+      "targetName": "정청래"
+    },
+    "93c4a964c7081c192dedf6213fd6d9bdf6f96d27ae5eccb73f8efa158c474442": {
+      "seenAt": "2026-12-30T21:19:53.642Z",
+      "title": "정청래 모교 대전 보문고의 ‘시국선언’… 탄핵정국의 뼈아픈 단면 - 동양일보",
+      "targetName": "정청래"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "9543568cda24c876b5b639fcb486b5e77a98eb283503fe56698afe73b7637f9a",
-        "targetId": "kim_minseok",
-        "targetName": "김민석",
-        "targetTitle": "더불어민주당 최고위원",
-        "title": "김민석, 반도체 초과 세수 활용한 `국민 배당` 제안 `특단의 대책 필요` - 부산일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1oX0RKU2hvcUQzWFNJQ2o2VzRvMUhOUnZYaUtCZXZBRkQxb1k5NVFSYzA1TFdRVXVOSnlVQlVDNXFXWU14blRRUFBYUWRlY3prMlk4dmU5Vzd0emg4dzBZdzd3eXpSRHRLUkZ6ZXFUZEUwdnRI?oc=5\" target=\"_blank\">김민석, 반도체 초과 세수 활용한 `국민 배당` 제안 `특단의 대책 필요`</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">부산일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1oX0RKU2hvcUQzWFNJQ2o2VzRvMUhOUnZYaUtCZXZBRkQxb1k5NVFSYzA1TFdRVXVOSnlVQlVDNXFXWU14blRRUFBYUWRlY3prMlk4dmU5Vzd0emg4dzBZdzd3eXpSRHRLUkZ6ZXFUZEUwdnRI?oc=5",
-        "pubDate": "Mon, 14 Dec 2026 06:58:40 GMT",
-        "source": "부산일보",
-        "ageHours": 10.4
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "5a60bae3fcf6e09a814e4e2c6dd16c71bb594c467fa8ec6b6fba82b727ae70db",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "의사진행 발언하는 정청래 의원 - 뉴스핌",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zWnVZV0JLZzdyRXZCN0pZREtZd3FyVXQxZHFQaFQ1UmVvcEd0RzNNMlczZzJCZ25GRHBIaUNXaC1OUkJCOTQwNVNSajdYWjlfWHlxZDFHSmdCdzZs?oc=5\" target=\"_blank\">의사진행 발언하는 정청래 의원</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스핌</font>",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zWnVZV0JLZzdyRXZCN0pZREtZd3FyVXQxZHFQaFQ1UmVvcEd0RzNNMlczZzJCZ25GRHBIaUNXaC1OUkJCOTQwNVNSajdYWjlfWHlxZDFHSmdCdzZs?oc=5",
-        "pubDate": "Mon, 14 Dec 2026 02:32:00 GMT",
-        "source": "뉴스핌",
-        "ageHours": 14.8
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "93c4a964c7081c192dedf6213fd6d9bdf6f96d27ae5eccb73f8efa158c474442",
-        "targetId": "jung_cheongrae",
-        "targetName": "정청래",
-        "targetTitle": "국회 법제사법위원장",
-        "title": "정청래 모교 대전 보문고의 ‘시국선언’… 탄핵정국의 뼈아픈 단면 - 동양일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFAtcThPTWFUNmlfY0hpVkxxMk44WHlBMzg1dl8tZWhuTzVKZDFxc1V3MXlZYXRYQVVOdUV3QmJGR3k5ZmlYd3NIRkRkM0h3SlVWa1NXWFprc2dhaU1CZGpER0xTcHJKa2dkMkVN?oc=5\" target=\"_blank\">정청래 모교 대전 보문고의 ‘시국선언’… 탄핵정국의 뼈아픈 단면</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">동양일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtcThPTWFUNmlfY0hpVkxxMk44WHlBMzg1dl8tZWhuTzVKZDFxc1V3MXlZYXRYQVVOdUV3QmJGR3k5ZmlYd3NIRkRkM0h3SlVWa1NXWFprc2dhaU1CZGpER0xTcHJKa2dkMkVN?oc=5",
-        "pubDate": "Mon, 14 Dec 2026 06:05:15 GMT",
-        "source": "동양일보",
-        "ageHours": 11.3
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "027e4f46339bdb65fc886f769519e0a39492500b4c886963c20523ec30e9af87",
@@ -27201,13 +27153,285 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "207660401ae87ba6d7b03b7ad3f975c45ffa6dd53b2ea654ed9d31f7dff87560",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "\"이재명 나오면 좋아요 눌러주면 안 되나\"... 대통령이 공유한 게시물, 아슬아슬한 직접 소통 - 한국일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE1QMDlhRGJWREx2R3F0ZVlqbjFfZXhmMk0waWs2c3V6aHBFMWR5eVhpYTQ0T3hWa0xHMUpkTHNlV29HMEc5akNJMzF5ck1rX3c1ZVFFUU84amgwQzdDTm1vVjBRdmt1XzdEMjAtRmh30gFzQVVfeXFMUG8tMy02ZGFqSjMyMGVQcEN0RFNNR1pDMXBzRGlxQXZOaURPTGFQejh2ZnFmYWNaUE9LcF90ckUxclNIZkNITHNzTDNsSVdVQjl2LW9YUnExZ01ZcnJ0ZU1lRGVodkRodGFNTF9wY3QyUmpibw?oc=5\" target=\"_blank\">\"이재명 나오면 좋아요 눌러주면 안 되나\"... 대통령이 공유한 게시물, 아슬아슬한 직접 소통</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한국일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QMDlhRGJWREx2R3F0ZVlqbjFfZXhmMk0waWs2c3V6aHBFMWR5eVhpYTQ0T3hWa0xHMUpkTHNlV29HMEc5akNJMzF5ck1rX3c1ZVFFUU84amgwQzdDTm1vVjBRdmt1XzdEMjAtRmh30gFzQVVfeXFMUG8tMy02ZGFqSjMyMGVQcEN0RFNNR1pDMXBzRGlxQXZOaURPTGFQejh2ZnFmYWNaUE9LcF90ckUxclNIZkNITHNzTDNsSVdVQjl2LW9YUnExZ01ZcnJ0ZU1lRGVodkRodGFNTF9wY3QyUmpibw?oc=5",
+        "pubDate": "Wed, 30 Dec 2026 07:48:00 GMT",
+        "source": "한국일보",
+        "ageHours": 13.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "6a5ef0e1a444d7f2037a13c7a9e320b592942e3b79cf5fbe2ebd01cec7768b7e",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈 “탄핵소추위원 김의겸, 탄핵 난파선 탈출…베짱 어디갔나” - 문화일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE5GTXBQRmJjSl9FR0haSkx2RkNxTFFPWVdTcXJsRWh1T01Kd0Rwbm9ueUhoWFAxZ0stVlFhWVpIVXFEMjdLUmtVZlYxR1JLdmxn?oc=5\" target=\"_blank\">한동훈 “탄핵소추위원 김의겸, 탄핵 난파선 탈출…베짱 어디갔나”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">문화일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5GTXBQRmJjSl9FR0haSkx2RkNxTFFPWVdTcXJsRWh1T01Kd0Rwbm9ueUhoWFAxZ0stVlFhWVpIVXFEMjdLUmtVZlYxR1JLdmxn?oc=5",
+        "pubDate": "Wed, 30 Dec 2026 15:12:09 GMT",
+        "source": "문화일보",
+        "ageHours": 6.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "7fca76346b1901d45b16f8b14309d63e38b017741cd715d730daf1292d31ad14",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "오세훈 23.2% 차기 대통령감 1위…장동혁 13%·한동훈 12.3%·김민석 9.5% - 머니투데이",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFB0LXpsaUVkR0pOU0xDSWtLMTFXZFdMV3laa25FUTBpN2VpeE4yOU9vVkEwM0hUekRTMFhLdkYyMjJOZVliNlEzd2g0Sm1XMWQ4RUwxaHdPLWxpRXl0cWZIbWNHc1A3WVA1aUpkZ9IBckFVX3lxTE9TRWV3NFE1MFBkX0dJb2NUbXplMWJYajluNkUxQ0ptZWN5c2FiS1U2ZUpIZk84S1hCWV9LVFpNYUwyWDdNRXoyTXdzQmRxRFdKZjBraWF6VTRaeElWMGtpVzZ6aXEyTFU3SEs4N2t5Q2pwZw?oc=5\" target=\"_blank\">오세훈 23.2% 차기 대통령감 1위…장동혁 13%·한동훈 12.3%·김민석 9.5%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">머니투데이</font>",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0LXpsaUVkR0pOU0xDSWtLMTFXZFdMV3laa25FUTBpN2VpeE4yOU9vVkEwM0hUekRTMFhLdkYyMjJOZVliNlEzd2g0Sm1XMWQ4RUwxaHdPLWxpRXl0cWZIbWNHc1A3WVA1aUpkZ9IBckFVX3lxTE9TRWV3NFE1MFBkX0dJb2NUbXplMWJYajluNkUxQ0ptZWN5c2FiS1U2ZUpIZk84S1hCWV9LVFpNYUwyWDdNRXoyTXdzQmRxRFdKZjBraWF6VTRaeElWMGtpVzZ6aXEyTFU3SEs4N2t5Q2pwZw?oc=5",
+        "pubDate": "Wed, 30 Dec 2026 19:59:56 GMT",
+        "source": "머니투데이",
+        "ageHours": 1.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "b80571a975546e523781be0c2a9d55a854546bb1fb5537dfaf6cdc47aae39559",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "김민석 ‘탄핵 가점’ MBC 앵커 “책임론 불거져” SBS 앵커 “갈라치기 비판도” - 미디어오늘",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1nRjE1bllDNFdjVG1hRTloQVF6M3Z0TEFHYkN2RG1tU0dxUlU4ZlE3WFlIVnVYZVF3ZS1RUldDa2pNU2Jqby1CSnpGTTRyTkdhRmMxX09yNUxIOGtOOWwwb1R3UXZmd0dpaFMwUlZDa0w?oc=5\" target=\"_blank\">김민석 ‘탄핵 가점’ MBC 앵커 “책임론 불거져” SBS 앵커 “갈라치기 비판도”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">미디어오늘</font>",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1nRjE1bllDNFdjVG1hRTloQVF6M3Z0TEFHYkN2RG1tU0dxUlU4ZlE3WFlIVnVYZVF3ZS1RUldDa2pNU2Jqby1CSnpGTTRyTkdhRmMxX09yNUxIOGtOOWwwb1R3UXZmd0dpaFMwUlZDa0w?oc=5",
+        "pubDate": "Wed, 30 Dec 2026 11:50:00 GMT",
+        "source": "미디어오늘",
+        "ageHours": 9.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "b0d32130406c491abfd479e860618fa4ff2ce59848cb2901d09506cfc8f7d7b2",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "국힘, 산은 노조 김민석 등 與 후원 두고 “뒷거래 의혹 규명해야” - 부산일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5DYmYtaGIxakZrVURCdV9wcXFKbHVxVk1fOUJHRHFDMVVNLU5fcWNuTFY5S0ZwQVYwakdtNkRSMW5BX2dUSDhYcnpIcnQ1UWlvNlp2QmFfd1QyWWhmVTFWbWZkbzZJZWpMVjdvOFhpd0ZJTzNz?oc=5\" target=\"_blank\">국힘, 산은 노조 김민석 등 與 후원 두고 “뒷거래 의혹 규명해야”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">부산일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5DYmYtaGIxakZrVURCdV9wcXFKbHVxVk1fOUJHRHFDMVVNLU5fcWNuTFY5S0ZwQVYwakdtNkRSMW5BX2dUSDhYcnpIcnQ1UWlvNlp2QmFfd1QyWWhmVTFWbWZkbzZJZWpMVjdvOFhpd0ZJTzNz?oc=5",
+        "pubDate": "Wed, 30 Dec 2026 07:20:14 GMT",
+        "source": "부산일보",
+        "ageHours": 14
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "e979babfc1a93f57257a1fe047dc3cc01b39e64ba334c276bb00d62b04e8cc58",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "野, 산은 ‘김민석 3만원’ 후원 독려에 “지방이전도 내편 챙기기” - 중앙일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE85SHltNno5NUpIVi1HbjlsN01PUVpfaVQta1BnLVFmWnB4QkZWTUFwdDJVaHNKaE5Lck5rNVIxTTd3VE82Y2t2b0lFQVQ4YkFhV0I2Nl93?oc=5\" target=\"_blank\">野, 산은 ‘김민석 3만원’ 후원 독려에 “지방이전도 내편 챙기기”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중앙일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85SHltNno5NUpIVi1HbjlsN01PUVpfaVQta1BnLVFmWnB4QkZWTUFwdDJVaHNKaE5Lck5rNVIxTTd3VE82Y2t2b0lFQVQ4YkFhV0I2Nl93?oc=5",
+        "pubDate": "Wed, 30 Dec 2026 07:43:11 GMT",
+        "source": "중앙일보",
+        "ageHours": 13.6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "a22d02933459511566b636631a5675070bcd226478f4d9bb154940a331a304bb",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "[천지일보 여론조사] 범여권 대권 구도 ‘안갯속’… 김민석·김부겸·정청래·조국 오차 내 경합 - 천지일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9ENFRyZVN1SHFWSUZwbVRSX19sQTNnd1BqalVFckhRREIwaWFjUUR4b2Jad0o0OFNDRjNWbnhITHlCWkcwT2pWV0txOExyS3F0dDEwQl9qSWtTYzVya1UzWEcybDBTY25OR2c?oc=5\" target=\"_blank\">[천지일보 여론조사] 범여권 대권 구도 ‘안갯속’… 김민석·김부겸·정청래·조국 오차 내 경합</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">천지일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ENFRyZVN1SHFWSUZwbVRSX19sQTNnd1BqalVFckhRREIwaWFjUUR4b2Jad0o0OFNDRjNWbnhITHlCWkcwT2pWV0txOExyS3F0dDEwQl9qSWtTYzVya1UzWEcybDBTY25OR2c?oc=5",
+        "pubDate": "Wed, 30 Dec 2026 21:00:00 GMT",
+        "source": "천지일보",
+        "ageHours": 0.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "ade2d8adeb86d55c939b3573786916bb57e2a2c0ee501a6b05100bc2c5a2c988",
+        "targetId": "lee_junseok",
+        "targetName": "이준석",
+        "targetTitle": "개혁신당 의원",
+        "title": "이준석 \"AI가 생산성 1000배 격차 만든다...AI 부가세 논의해야\" - 머니투데이",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XRENfbFVEN3I0MGtSVk1FRWtYMnplSGJPak9BRi1nYlBVbmRhQXh0bVJBdGI3eDd0cENxYlVBOVRYcVRmZzRTdV84aFI1YzBQTzJhWUh2RUFzVEhYM2JvUzRZMjBaZVnSAWxBVV95cUxNNVZVOTI1XzFJT214S2JPVEJpODJ2TmNhQS14VVlJNE9CaTl6YmhuajMySV9EdExsUm9WVld1eDRuS01Na2NjcEU1eXJ3eW1pMFU2dTJjd01NbWZSS3p0aXpLZmhlT3V4UFFtR18?oc=5\" target=\"_blank\">이준석 \"AI가 생산성 1000배 격차 만든다...AI 부가세 논의해야\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">머니투데이</font>",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XRENfbFVEN3I0MGtSVk1FRWtYMnplSGJPak9BRi1nYlBVbmRhQXh0bVJBdGI3eDd0cENxYlVBOVRYcVRmZzRTdV84aFI1YzBQTzJhWUh2RUFzVEhYM2JvUzRZMjBaZVnSAWxBVV95cUxNNVZVOTI1XzFJT214S2JPVEJpODJ2TmNhQS14VVlJNE9CaTl6YmhuajMySV9EdExsUm9WVld1eDRuS01Na2NjcEU1eXJ3eW1pMFU2dTJjd01NbWZSS3p0aXpLZmhlT3V4UFFtR18?oc=5",
+        "pubDate": "Wed, 30 Dec 2026 19:08:00 GMT",
+        "source": "머니투데이",
+        "ageHours": 2.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "3707765c90eb3bc8cb962cbadbae4407bdd20538ec91b190c88e02d8d442e42f",
+        "targetId": "lee_junseok",
+        "targetName": "이준석",
+        "targetTitle": "개혁신당 의원",
+        "title": "AI 기자가 이준석을 인터뷰했다…AI가 바꿀 학교와 국회의 미래[AI사피엔스] - 머니투데이",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE01TGNfamlzY2cxVDJZOS16ZzZpdXR4eWY0Z25sTVIwSTJaaFgyRFJvNHV6cmhVYk9GWHA2bHBrN1dpOER6SjBJNzA3WndLT25PdXpn?oc=5\" target=\"_blank\">AI 기자가 이준석을 인터뷰했다…AI가 바꿀 학교와 국회의 미래[AI사피엔스]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">머니투데이</font>",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01TGNfamlzY2cxVDJZOS16ZzZpdXR4eWY0Z25sTVIwSTJaaFgyRFJvNHV6cmhVYk9GWHA2bHBrN1dpOER6SjBJNzA3WndLT25PdXpn?oc=5",
+        "pubDate": "Wed, 30 Dec 2026 11:00:18 GMT",
+        "source": "머니투데이",
+        "ageHours": 10.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "a58e52580ec0a244874cc4b1b174a11aa3fc76cfc078edd2a435ae805aab8f84",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "[천지일보 여론조사] 범여권 대권 구도 ‘안갯속’… 김민석·김부겸·정청래·조국 오차 내 경합 - 천지일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9ENFRyZVN1SHFWSUZwbVRSX19sQTNnd1BqalVFckhRREIwaWFjUUR4b2Jad0o0OFNDRjNWbnhITHlCWkcwT2pWV0txOExyS3F0dDEwQl9qSWtTYzVya1UzWEcybDBTY25OR2c?oc=5\" target=\"_blank\">[천지일보 여론조사] 범여권 대권 구도 ‘안갯속’… 김민석·김부겸·정청래·조국 오차 내 경합</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">천지일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ENFRyZVN1SHFWSUZwbVRSX19sQTNnd1BqalVFckhRREIwaWFjUUR4b2Jad0o0OFNDRjNWbnhITHlCWkcwT2pWV0txOExyS3F0dDEwQl9qSWtTYzVya1UzWEcybDBTY25OR2c?oc=5",
+        "pubDate": "Wed, 30 Dec 2026 21:00:00 GMT",
+        "source": "천지일보",
+        "ageHours": 0.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "051db0d3a27efa469e27de3745e03d26171b19071ff17b9b6ce8cb4b17ad68cb",
+        "targetId": "shin_jangsik",
+        "targetName": "신장식",
+        "targetTitle": "조국혁신당 원내대변인",
+        "title": "신장식이 전한 전남광주 민심…반도체 등 대형 사업 좌초 우려 - 노컷뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BMXJaMWpPNV9FcW9CVlkwMmJmNU42TWROQVdSVl92VU90WG5ZSm1nYVZRekZ2SUVEYWdRcDhaYzBVYUs3WXp0bFlRcVFWb09EWFU4NA?oc=5\" target=\"_blank\">신장식이 전한 전남광주 민심…반도체 등 대형 사업 좌초 우려</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">노컷뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BMXJaMWpPNV9FcW9CVlkwMmJmNU42TWROQVdSVl92VU90WG5ZSm1nYVZRekZ2SUVEYWdRcDhaYzBVYUs3WXp0bFlRcVFWb09EWFU4NA?oc=5",
+        "pubDate": "Wed, 30 Dec 2026 06:00:00 GMT",
+        "source": "노컷뉴스",
+        "ageHours": 15.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "af1bcfeec66386f755adf38192cd1226852743715223babbd50a36457355951a",
+        "targetId": "shin_jangsik",
+        "targetName": "신장식",
+        "targetTitle": "조국혁신당 원내대변인",
+        "title": "신장식 혁신당 대표 호남 총선 출마 거론 메가프로젝트 입법 - 재경일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE5DQlRCS2gxdW5PVFZnTU5Nalo2bHQ1TEtZaHBmdlhLSXpzYk5lQ0FWbVFEbndJMlE3eTZhNnExZEgzSWxBVkl2NjNxNA?oc=5\" target=\"_blank\">신장식 혁신당 대표 호남 총선 출마 거론 메가프로젝트 입법</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">재경일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5DQlRCS2gxdW5PVFZnTU5Nalo2bHQ1TEtZaHBmdlhLSXpzYk5lQ0FWbVFEbndJMlE3eTZhNnExZEgzSWxBVkl2NjNxNA?oc=5",
+        "pubDate": "Wed, 30 Dec 2026 06:25:29 GMT",
+        "source": "재경일보",
+        "ageHours": 14.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "085fc3b0f770c857f1a555dd4b2e91f53d3af5b86071edfdb49731513ebf3757",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump ‘Likely’ Violated Constitution by Charging Users for Early Access to Truth Social Posts, Rules Judge - Time Magazine",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQkVteDJEdW5NVVBrWFVidTY0Z0Rka1pWZnllNk9CYjFCS3gyMy10YlZoOTFIUTZHdUJCRURtd2N6eUZHTXlOY0FyZFFIOW53aFUyU0ppb2xnOHRad0ZNazBQYTFhcGxpbVNsRmdBbWIxUUlkVFAtNG1maEU0cFI1TGRiY0F4UWpva25lWHVLck9rN2dBVWNkbjA4bXZsb2tQZTQ2YVZSLTRCNTJmWDhkS29HeDBTenAxcGxn?oc=5\" target=\"_blank\">Trump ‘Likely’ Violated Constitution by Charging Users for Early Access to Truth Social Posts, Rules Judge</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Time Magazine</font>",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQkVteDJEdW5NVVBrWFVidTY0Z0Rka1pWZnllNk9CYjFCS3gyMy10YlZoOTFIUTZHdUJCRURtd2N6eUZHTXlOY0FyZFFIOW53aFUyU0ppb2xnOHRad0ZNazBQYTFhcGxpbVNsRmdBbWIxUUlkVFAtNG1maEU0cFI1TGRiY0F4UWpva25lWHVLck9rN2dBVWNkbjA4bXZsb2tQZTQ2YVZSLTRCNTJmWDhkS29HeDBTenAxcGxn?oc=5",
+        "pubDate": "Wed, 30 Dec 2026 14:56:58 GMT",
+        "source": "Time Magazine",
+        "ageHours": 6.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "9436b13387accfc7dda620b3070e3cb5802949ea1384ebdad054ce6020b83ac6",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Paid early access to Trump’s posts may violate Constitution, judge rules - The Washington Post",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVmg1SzJkTy1tNk5fTnppUE1DOTdHWGtXakNxeEFXVkZoVkd4OGcycDdmZlFmNGpoYTM1Rlp2WUxjcndtWG5lRzA1VzVsTDg5TmE1clBMb1d6OW9XNGE5REI4U3Q5bXhpMFN5WXZSUUY3TUdvZ0VzSXdCMXVSQlFGRHVfc25aM1d3OFM5YkFtYVhYbTN5Uzhzakt0WjgwQzZWSXJZOE5zbUdCMl96QVhhNFJHbUlGVDlN?oc=5\" target=\"_blank\">Paid early access to Trump’s posts may violate Constitution, judge rules</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Washington Post</font>",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVmg1SzJkTy1tNk5fTnppUE1DOTdHWGtXakNxeEFXVkZoVkd4OGcycDdmZlFmNGpoYTM1Rlp2WUxjcndtWG5lRzA1VzVsTDg5TmE1clBMb1d6OW9XNGE5REI4U3Q5bXhpMFN5WXZSUUY3TUdvZ0VzSXdCMXVSQlFGRHVfc25aM1d3OFM5YkFtYVhYbTN5Uzhzakt0WjgwQzZWSXJZOE5zbUdCMl96QVhhNFJHbUlGVDlN?oc=5",
+        "pubDate": "Wed, 30 Dec 2026 20:22:10 GMT",
+        "source": "The Washington Post",
+        "ageHours": 1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "0b6839d91a46dc28ba2ed9daf7726ed49b8dc0185e61631e625133b691915a32",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump’s early access to Truth Social posts for Wall Street likely violates Constitution, judge says - LiveNOW from FOX",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFB4RVYtWUFVUHVWZTFMYnZEVUFweEVYb29Ccy1mYk1nNEVZcUlyX194NG9OeUhnMTg4UlNCQjA4bWtUS09wREpadGs4RWRRUFRvVW9yVDRKdW5DNjFzY3ZxdzhaOWdzaHpmc2hJYm4xY3pXUdIBd0FVX3lxTE1xdEwzeUdnWVBkSGVleFJBVjhrdm5nVUp5T1ZIdktvOHJkMDM2NVdXNmxOTHlYby1QWXVlSFh1RlkzMnlmcXZrSXpMYW9CUkY0VG9RVW5DbEVKaTN5SE1RbzJmR29ELXdEalUzczB5MHJ4blR6Mm1n?oc=5\" target=\"_blank\">Trump’s early access to Truth Social posts for Wall Street likely violates Constitution, judge says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LiveNOW from FOX</font>",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4RVYtWUFVUHVWZTFMYnZEVUFweEVYb29Ccy1mYk1nNEVZcUlyX194NG9OeUhnMTg4UlNCQjA4bWtUS09wREpadGs4RWRRUFRvVW9yVDRKdW5DNjFzY3ZxdzhaOWdzaHpmc2hJYm4xY3pXUdIBd0FVX3lxTE1xdEwzeUdnWVBkSGVleFJBVjhrdm5nVUp5T1ZIdktvOHJkMDM2NVdXNmxOTHlYby1QWXVlSFh1RlkzMnlmcXZrSXpMYW9CUkY0VG9RVW5DbEVKaTN5SE1RbzJmR29ELXdEalUzczB5MHJ4blR6Mm1n?oc=5",
+        "pubDate": "Wed, 30 Dec 2026 17:09:14 GMT",
+        "source": "LiveNOW from FOX",
+        "ageHours": 4.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "6d9a9026f0ba5cba3c6c23bedf574e647a588c0ff0dc784dadb6de53e1ca285f",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Court Rules on 'Brazenly Corrupt' Trump Truth Social Scheme - Common Dreams",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBtSTgwT09vamhVOFlpOFBzUWVjZnJORURPNUVZckVUZlJBOGphUEE2ZWNzZTktRG9oSF9pTWRXSmlWNUhCbm8tNHo3X1pUREtLcUxGSm9wNkFUVEpGa0U2enhnZzFuUGVxcUFjNEF5ZW1BUFBabmc?oc=5\" target=\"_blank\">Court Rules on 'Brazenly Corrupt' Trump Truth Social Scheme</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Common Dreams</font>",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtSTgwT09vamhVOFlpOFBzUWVjZnJORURPNUVZckVUZlJBOGphUEE2ZWNzZTktRG9oSF9pTWRXSmlWNUhCbm8tNHo3X1pUREtLcUxGSm9wNkFUVEpGa0U2enhnZzFuUGVxcUFjNEF5ZW1BUFBabmc?oc=5",
+        "pubDate": "Wed, 30 Dec 2026 15:29:51 GMT",
+        "source": "Common Dreams",
+        "ageHours": 5.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "512fc88cfec3cb298466755a6708f5c42bbf823974cc53a777c1e8a93130ec23",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump giving paid users early access to Truth Social posts is likely illegal - Advocate.com",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNa1JjbkRsVHJHZkFUMFZYY2Z4c0c5bC16NTBtQTZJbDQ0Tk1xYWZfaDN2WFMyNE1RQ2ZXT1NCZzFPZ2JVc1lKdm54enVOalh4UldGamkzX1p4MU5IbFB4NlI4dHNYaWY5NUtIeUZicFhiaUVxTGJJeXVqRWpzQ1hNeWw4ZHhyQVlHWnc?oc=5\" target=\"_blank\">Trump giving paid users early access to Truth Social posts is likely illegal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Advocate.com</font>",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNa1JjbkRsVHJHZkFUMFZYY2Z4c0c5bC16NTBtQTZJbDQ0Tk1xYWZfaDN2WFMyNE1RQ2ZXT1NCZzFPZ2JVc1lKdm54enVOalh4UldGamkzX1p4MU5IbFB4NlI4dHNYaWY5NUtIeUZicFhiaUVxTGJJeXVqRWpzQ1hNeWw4ZHhyQVlHWnc?oc=5",
+        "pubDate": "Wed, 30 Dec 2026 18:15:16 GMT",
+        "source": "Advocate.com",
+        "ageHours": 3.1
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "a85a1ea32305a99a023ed26e6794d46dc290e56034a11c8895a2251260628486",
-    "title": "\"반도체 호황으로 늘어난 세수를 국민에게\"…김민석, '국민 배당' 재차 거론 - KBC광주방송",
+    "postId": "93c4a964c7081c192dedf6213fd6d9bdf6f96d27ae5eccb73f8efa158c474442",
+    "title": "정청래 모교 대전 보문고의 ‘시국선언’… 탄핵정국의 뼈아픈 단면 - 동양일보",
     "bot": "jongsuk_pol_bot",
-    "runId": "52768827597",
-    "sentAt": "2026-12-30T14:21:50.485Z"
+    "runId": "52842110378",
+    "sentAt": "2026-12-30T21:19:53.294Z"
   }
 }
