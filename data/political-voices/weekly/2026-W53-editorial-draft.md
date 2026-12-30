@@ -300,3 +300,42 @@
 
 ---
 
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 여당 내부 `김민석 지도부 교체론` 제기? 알고 보니… - 매일신문
+
+- **수집일**: 2026-12-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 여당 내부 `김민석 지도부 교체론` 제기? 알고 보니…
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYkFVX3lxTFByUjBxbk13T211MzdlODJFOG8za0VQd2JVZFNGS0VfUTlKT3hUcVFIUk5rbjBWN1JOTk1MUW9hVzZpSm1aZW5HNGpHcXZUNUxhcU00NnY0Rktha3ZUbVNDTXdB?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 장동혁 "김민석, 또 'K-보너스' 타령…할 줄 아는 건 돈 뿌리기뿐" - 뉴스1
+
+- **수집일**: 2026-12-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 장동혁 "김민석, 또 'K-보너스' 타령…할 줄 아는 건 돈 뿌리기뿐"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBySFRYQ2VjNDJ1dkVlLWZuVzJNTGUwaDRnY0lfd21YWVBmZjJlTjdzQ0xzc0l0Qk1GeC1qelh6X3pQVlhod2NMOW1KeUNZMU82Q0tzZVFYYndJZw?oc=5)
+
+---
+
+## [검색 후보] 김민석 (직함 확인 필요)
+**기사 제목:** 김민석, 반도체 호황 '국민 배당' 재차 거론…“특단의 대책이 필요” - 경기일보
+
+- **수집일**: 2026-12-30 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 김민석, 반도체 호황 '국민 배당' 재차 거론…“특단의 대책이 필요”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Pc1BLeHpoQjNobElsdFpWem1nOGhEUWsxODVSZmZNQWxrU3daM2pQS29YVHdZc3NISHBQTW1sZTRHcnJCb2ExbHhHcG1KaFM0NVB3MkM5NkZvc0E?oc=5)
+
+---
+
