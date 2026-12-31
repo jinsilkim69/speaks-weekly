@@ -417,3 +417,42 @@
 
 ---
 
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 하헌기 “정청래, 국정 뒷받침보다 지지층 열광하는 싸움에 몰두” - 평화나무
+
+- **수집일**: 2026-12-31 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 하헌기 “정청래, 국정 뒷받침보다 지지층 열광하는 싸움에 몰두”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiakFVX3lxTFBlalFBNkl6bTZuei10U0VPUGNnN3NnWHAtSDlUWFdYdXBJSW5JUWFHTDFZMzFzQlltSE9zbUR6Vk4tUkt6c0xxNDZwSUYweTFiaVdHZFFoczVQOXpuQ0dINTl5T2g1Tzl4T3c?oc=5)
+
+---
+
+## [검색 후보] 정청래 (직함 확인 필요)
+**기사 제목:** 악수하는 홍익표 통일부 장관 후보자-정청래 의원 - 연합뉴스
+
+- **수집일**: 2026-12-31 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 악수하는 홍익표 통일부 장관 후보자-정청래 의원
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLNTZfMnJpV3JNa093S09aRUFkUDVXczkybTlrM3ZIODYydHZicWVLUHltblhGbEg4ekEtUi1vQ3NMVGE2eHdfeHhESmdSSmFFMDR5NVh0YjhDMFXSAWBBVV95cUxQTXp6VkpXY0xiT25wZWV4TmFxXzd5d2NLbkowMzFUTW8wR3diNVdjWWNVVWdWTUh2Rjk1N3JCNC0tcTJUNHota3doWnpJeGpzd01odVRlQ0hVajBOWVBLb2c?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** '800조 반도체' 성공 전략은... 송영길, 전남광주시의회 특강 - OhmyNews
+
+- **수집일**: 2026-12-31 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '800조 반도체' 성공 전략은... 송영길, 전남광주시의회 특강
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTE5Mel9QTGU4X3prZ2JnQlVSTmFLZDU5dGpPRWtldHU5SnE5VzgxN0U1MDRZTV9Yby0tZGwyRHNES1RGOHY2ellhNzF0MTdqVVM2aExINzBPVEMtQkVrOVplNWhuZk9uamp6SzJFdnN4Wm5BZ3pnQ3ZF0gF0QVVfeXFMUGI4c1VkcE41bW1LVE5lWHdmdXp0eGhldzYxWTZNMXhFNG16dXZTSkFMcUJCUGZtMXRZcUJka01DTy1UWGo0XzRvWG12M3hlQXVPbHRzZzFJNy1BY0dJMWppdERRa2FfbThWM1hlSE9GeWZQZ2s?oc=5)
+
+---
+
