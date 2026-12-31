@@ -456,3 +456,42 @@
 
 ---
 
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** (2026 좋은법·좋은정책 대상)송영길 "주가, 실력에 비해 저평가…막중한 책임감 느껴" - 뉴스토마토
+
+- **수집일**: 2026-12-31 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] (2026 좋은법·좋은정책 대상)송영길 "주가, 실력에 비해 저평가…막중한 책임감 느껴"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwb1kteHhLc0hHOElsQzdBVGRlV0hkUm9FazU0V3dBZnFjUDcyN2QxSnZqWi13OWFDUEl5WmNfQ2NuN25ya0t0WXY5cmd1RkVvNlJVVHhUQzA0anBIMk1KOA?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** '800조 반도체' 성공 조건은…송영길, 전남광주서 해법 제시 - 뉴시스
+
+- **수집일**: 2026-12-31 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] '800조 반도체' 성공 조건은…송영길, 전남광주서 해법 제시
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibkFVX3lxTE03NzQ4S01VSVNTc2ptcHctVy1QYnRQQ0ZOYkQ4aWhmNEk3bTNpY0ZjbzVYclBsWFBsYnVTeVZoTjZ5elJfMzJlbGpDVnNQRmhLX21vM1FQa044TUctaWhwUE5nTjhUZ0tiQnBrMEhB0gF4QVVfeXFMTW9jVWdvUHNmRHB6Z1JiNnp4aEtycTZVMng2cTItZHVvTWIxYWtQbk5nbkVNV3ZIOGVIY0prN2l4VllqOTBmZkNQa2JMWklzVzNOZ0Q3Q2JWTUlzdjI3Znpnbm5jZl85bVNyWW9ORWo4V2NuRWppckVf?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길 의원, 내일 ‘800조 반도체 프로젝트’ 성공 해법 전남광주서 특강 - 남도일보
+
+- **수집일**: 2026-12-31 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 의원, 내일 ‘800조 반도체 프로젝트’ 성공 해법 전남광주서 특강
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE1sRWVWaloyVENqcU10ZVNVSXcxdnBQMzk0NHFlUFlBUF9SQng0MFI0UmJSc0c5akMxa3dZdWl1NzVtdG5BZ3BFVF9xVV9rMktmMy1fMmpwM3RKc2NpbXM0dEcyQjd6UEd4ZkZFbNIBcEFVX3lxTE1mTUJLZGVnX3BDU1JrcWRGOFFRMVJoTTM1emVSczl1NU4xUURyd01LUUZFSjd6SW9RYVhaRUt2U1RqNkRHVVRhellSLTljdnp2VUlEQ2JpdkdMR2pUQWJUSnMybXNfci1QbEpMSzVHaG8?oc=5)
+
+---
+
