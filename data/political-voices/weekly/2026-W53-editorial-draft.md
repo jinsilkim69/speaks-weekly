@@ -495,3 +495,42 @@
 
 ---
 
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길 의원, AI 기술탈취로부터 청년 스타트업 보호 추진 - 서울일보
+
+- **수집일**: 2027-01-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 의원, AI 기술탈취로부터 청년 스타트업 보호 추진
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTFBmRFdkZ2FKanRYMmN2ZklzdTE0dThRd1g4Rmt2WG1JXzFhSW9wUmZrUEN2WHFrcXF3NmtVaDdhakMxWWIxbjZGSWtNR1ZNTkFub1VWOEVvTm9Kc0NjeXItclpzbFdoaDg1d3Fj0gFvQVVfeXFMTU9fcXJ3Zy1SNjFCREhNQVBqVzJNVERjMkNZTFNSaGdGN3kxUEZhdUFhQXNVWXNfMDc1UFFQMzFIQXlIS1djS0ZsNGF2YWxGM2U2R1I3N21ma2RBQ1ZkZkpwc3RxNlQ5RUtBblVYMWY0?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길 의원, 전남광주의회 초청 ‘반도체 성공 전략···’ 강의 - 세계일보
+
+- **수집일**: 2027-01-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 의원, 전남광주의회 초청 ‘반도체 성공 전략···’ 강의
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wc29JblY3Zi0za2hOMmRQcGxWbDRjWkZ4amk1NmlYaVhWTEFGa2V0clEwUUpHZGQyMVo0M1FfanlnMTZ0RUZlRWV4U09kOU04czNTUFYyZzk?oc=5)
+
+---
+
+## [검색 후보] 송영길 (직함 확인 필요)
+**기사 제목:** 송영길 의원 ‘800조 반도체 메가 프로젝트’ 초청 특강 - 헤럴드경제
+
+- **수집일**: 2027-01-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 송영길 의원 ‘800조 반도체 메가 프로젝트’ 초청 특강
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FQUppcXRQZWFhY19GbmpSU3U0SlpwMGhlalMwbHJkQ194RDQxdHFfYUQ2YUFsQWdrcEcxS0tSOGZ1eGFiUXZFNTVzZVlqb0o4aVpSYk9n?oc=5)
+
+---
+

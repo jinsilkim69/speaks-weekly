@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-31T10:47:54.505Z",
+  "lastCheckedAt": "2026-12-31T18:42:02.832Z",
   "seenPostIds": {
-    "e56d59c2762530d3d50712562389eacba2ed70545944fbd2a840b09209770097": {
-      "seenAt": "2026-12-09T01:01:16.259Z",
-      "title": "Tillis: Trump Ukraine post ‘disgusting, dangerous and deadly’ - The Hill",
-      "targetName": "도널드 트럼프 (Donald Trump)"
-    },
-    "415f7fb2fa5cf69d51055739c1171406f10e708d32515dfe4f8cf57fd7a92963": {
-      "seenAt": "2026-12-09T01:01:16.859Z",
-      "title": "백진숙 조국혁신당 충남도당위원장 \"완성된 곳이 아닌 완성할 곳 간다\" - OhmyNews",
-      "targetName": "조국"
-    },
-    "c6bb8704f2ffab6989e091f4fe31ab6055035f4295525f7735d99d4d32ceb0bf": {
-      "seenAt": "2026-12-09T01:11:21.106Z",
-      "title": "이재명 대통령 “결혼·맞벌이가 주거 불안으로 이어져선 안 돼” - 뉴스팟",
-      "targetName": "이재명"
-    },
     "bccde4ef4195068e6d1614481422de66980e26522cadce560aaab42dfc62404e": {
       "seenAt": "2026-12-09T01:11:21.906Z",
       "title": "한동훈, `법관들 자성이 먼저` 주장에 아우슈비츠 소환 `유대인 학살 항거에 자성 요구하는 격` - 매일신문",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-31T10:47:57.324Z",
       "title": "송영길 의원, 내일 ‘800조 반도체 프로젝트’ 성공 해법 전남광주서 특강 - 남도일보",
       "targetName": "송영길"
+    },
+    "512c08f4f2a9289fd475cdf95f7e52ec22587a69c06297cacdbfa781966b1926": {
+      "seenAt": "2026-12-31T18:42:04.136Z",
+      "title": "송영길 의원, AI 기술탈취로부터 청년 스타트업 보호 추진 - 서울일보",
+      "targetName": "송영길"
+    },
+    "9f6ba19a330b73f79d95b5d6a80bb99ec223fbdb27e89a05c54384f91fed1bb1": {
+      "seenAt": "2026-12-31T18:42:04.840Z",
+      "title": "송영길 의원, 전남광주의회 초청 ‘반도체 성공 전략···’ 강의 - 세계일보",
+      "targetName": "송영길"
+    },
+    "b90cf88096004176efc9b44e89c30fff50957cdf258c328901086edb9616ab64": {
+      "seenAt": "2026-12-31T18:42:05.639Z",
+      "title": "송영길 의원 ‘800조 반도체 메가 프로젝트’ 초청 특강 - 헤럴드경제",
+      "targetName": "송영길"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "512c08f4f2a9289fd475cdf95f7e52ec22587a69c06297cacdbfa781966b1926",
-        "targetId": "song_younggil",
-        "targetName": "송영길",
-        "targetTitle": "소나무당 대표",
-        "title": "송영길 의원, AI 기술탈취로부터 청년 스타트업 보호 추진 - 서울일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFBmRFdkZ2FKanRYMmN2ZklzdTE0dThRd1g4Rmt2WG1JXzFhSW9wUmZrUEN2WHFrcXF3NmtVaDdhakMxWWIxbjZGSWtNR1ZNTkFub1VWOEVvTm9Kc0NjeXItclpzbFdoaDg1d3Fj0gFvQVVfeXFMTU9fcXJ3Zy1SNjFCREhNQVBqVzJNVERjMkNZTFNSaGdGN3kxUEZhdUFhQXNVWXNfMDc1UFFQMzFIQXlIS1djS0ZsNGF2YWxGM2U2R1I3N21ma2RBQ1ZkZkpwc3RxNlQ5RUtBblVYMWY0?oc=5\" target=\"_blank\">송영길 의원, AI 기술탈취로부터 청년 스타트업 보호 추진</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">서울일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmRFdkZ2FKanRYMmN2ZklzdTE0dThRd1g4Rmt2WG1JXzFhSW9wUmZrUEN2WHFrcXF3NmtVaDdhakMxWWIxbjZGSWtNR1ZNTkFub1VWOEVvTm9Kc0NjeXItclpzbFdoaDg1d3Fj0gFvQVVfeXFMTU9fcXJ3Zy1SNjFCREhNQVBqVzJNVERjMkNZTFNSaGdGN3kxUEZhdUFhQXNVWXNfMDc1UFFQMzFIQXlIS1djS0ZsNGF2YWxGM2U2R1I3N21ma2RBQ1ZkZkpwc3RxNlQ5RUtBblVYMWY0?oc=5",
-        "pubDate": "Mon, 14 Dec 2026 08:43:19 GMT",
-        "source": "서울일보",
-        "ageHours": 8.6
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "9f6ba19a330b73f79d95b5d6a80bb99ec223fbdb27e89a05c54384f91fed1bb1",
-        "targetId": "song_younggil",
-        "targetName": "송영길",
-        "targetTitle": "소나무당 대표",
-        "title": "송영길 의원, 전남광주의회 초청 ‘반도체 성공 전략···’ 강의 - 세계일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wc29JblY3Zi0za2hOMmRQcGxWbDRjWkZ4amk1NmlYaVhWTEFGa2V0clEwUUpHZGQyMVo0M1FfanlnMTZ0RUZlRWV4U09kOU04czNTUFYyZzk?oc=5\" target=\"_blank\">송영길 의원, 전남광주의회 초청 ‘반도체 성공 전략···’ 강의</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">세계일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wc29JblY3Zi0za2hOMmRQcGxWbDRjWkZ4amk1NmlYaVhWTEFGa2V0clEwUUpHZGQyMVo0M1FfanlnMTZ0RUZlRWV4U09kOU04czNTUFYyZzk?oc=5",
-        "pubDate": "Mon, 14 Dec 2026 08:52:25 GMT",
-        "source": "세계일보",
-        "ageHours": 8.5
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "b90cf88096004176efc9b44e89c30fff50957cdf258c328901086edb9616ab64",
-        "targetId": "song_younggil",
-        "targetName": "송영길",
-        "targetTitle": "소나무당 대표",
-        "title": "송영길 의원 ‘800조 반도체 메가 프로젝트’ 초청 특강 - 헤럴드경제",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FQUppcXRQZWFhY19GbmpSU3U0SlpwMGhlalMwbHJkQ194RDQxdHFfYUQ2YUFsQWdrcEcxS0tSOGZ1eGFiUXZFNTVzZVlqb0o4aVpSYk9n?oc=5\" target=\"_blank\">송영길 의원 ‘800조 반도체 메가 프로젝트’ 초청 특강</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">헤럴드경제</font>",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FQUppcXRQZWFhY19GbmpSU3U0SlpwMGhlalMwbHJkQ194RDQxdHFfYUQ2YUFsQWdrcEcxS0tSOGZ1eGFiUXZFNTVzZVlqb0o4aVpSYk9n?oc=5",
-        "pubDate": "Mon, 14 Dec 2026 08:36:06 GMT",
-        "source": "헤럴드경제",
-        "ageHours": 8.8
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "6507c2ed2afe4c9be900ce04a2e7ba0d7df4e8f6b22d7be5363e51eb2ca160ad",
@@ -28545,13 +28497,253 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "df05a37ca9a7867b4fe94b0ba46a8eb1d1da33868c3043434838feafbf1378a0",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "추경호 대구시장, 이재명 대통령 SNS 글에 “허위사실” 반발 - 경북일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE1TbXZYRWJKZXlUcm5lM3hURmFmOGdJZmNGcnBJWnNRUnRhb0dTbFY1MUt6NmRuRjVRM2tjQlpvYmNpajk4OEZjNHktRG9wZWxVMDA5c1NDOUhEX2pZVUY3ZFBsUWpCdHNTak1zV1IzTQ?oc=5\" target=\"_blank\">추경호 대구시장, 이재명 대통령 SNS 글에 “허위사실” 반발</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">경북일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TbXZYRWJKZXlUcm5lM3hURmFmOGdJZmNGcnBJWnNRUnRhb0dTbFY1MUt6NmRuRjVRM2tjQlpvYmNpajk4OEZjNHktRG9wZWxVMDA5c1NDOUhEX2pZVUY3ZFBsUWpCdHNTak1zV1IzTQ?oc=5",
+        "pubDate": "Thu, 31 Dec 2026 14:54:28 GMT",
+        "source": "경북일보",
+        "ageHours": 3.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "74736f038ef8ecc305083b5c8d6843162b7fc1f9e7a188ab2f09a03ebf15a804",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈 “계엄 날 숨었던 정권이 명령 거부 군인을 억지 죄인 만들어” - 문화일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTFBuYlpIME5RSG9od2lKSDRIR0FlbXZaSlZZSG9MdnZyRk1fYURxNmF5VE51eEZkbTBPOVlTQ3U0Zzg0MUtzeHdFMS1telp6Tl9x?oc=5\" target=\"_blank\">한동훈 “계엄 날 숨었던 정권이 명령 거부 군인을 억지 죄인 만들어”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">문화일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBuYlpIME5RSG9od2lKSDRIR0FlbXZaSlZZSG9MdnZyRk1fYURxNmF5VE51eEZkbTBPOVlTQ3U0Zzg0MUtzeHdFMS1telp6Tl9x?oc=5",
+        "pubDate": "Thu, 31 Dec 2026 13:43:41 GMT",
+        "source": "문화일보",
+        "ageHours": 5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "cca2fc4968a6a58e8f1cfa81de6e819368050cfc10425ed53108d88e7c10e03e",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈, ‘조희대 탄핵·한준호 임명 철회’ 20만 명 서명 받아 - 서울경제",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZdTBOQzhROHUyTUVObjhUSnQ2NDM2anAzNmFpUzZMeVFBZ3RaVl9taTJEYWY2dzZqSS1lZmRXT0tMNGFSUnFNSnNQcDFzaGlhRWfSAVNBVV95cUxQYWVPaGMwMHNBRmtRYzRVeUM5RG9sOF92OThuZGdPVEJlS3VvclN6Qnh3RXJyU2tvbk96SXFnUHA0czlqejdpV1doQVdWSmtmTEl5WQ?oc=5\" target=\"_blank\">한동훈, ‘조희대 탄핵·한준호 임명 철회’ 20만 명 서명 받아</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">서울경제</font>",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZdTBOQzhROHUyTUVObjhUSnQ2NDM2anAzNmFpUzZMeVFBZ3RaVl9taTJEYWY2dzZqSS1lZmRXT0tMNGFSUnFNSnNQcDFzaGlhRWfSAVNBVV95cUxQYWVPaGMwMHNBRmtRYzRVeUM5RG9sOF92OThuZGdPVEJlS3VvclN6Qnh3RXJyU2tvbk96SXFnUHA0czlqejdpV1doQVdWSmtmTEl5WQ?oc=5",
+        "pubDate": "Thu, 31 Dec 2026 11:02:30 GMT",
+        "source": "서울경제",
+        "ageHours": 7.7
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "2b5dd1fd7b3b33620463f4a4ce942c118462b679f89d629c9e3837d2eb77fc32",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "홍준표, '한동훈 대사면' 김무성에 \"그 배신의 DNA 어디 가겠나\" - 뉴데일리",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFBscjZMM0NscXpyazBjSW5UYjdYbWlxbllqSXc2Z1hiQWhWU3UzUDZ5a2FHWmhZaU0wdDdKR0ptRTh2bnRGUi1YNU9aekY2ZGF0RjRvM0lZSGlnLTB5a1FkcURVNzlBN2NPYmd5WXNrVFRpSG1ERnd2WGFrd9IBgAFBVV95cUxOY19saVVvOHlvdHJzR01LU1lZVXl6WVJOejNIYzBUSlR4Rm5aSzZERU94V1FveUVxeEJaS3pTODU4eXVUTlF4OUN0ZWQ1VFJYT1JMNlR6T3pfRzN5TmZDcGl6bnRKWk1US1B6M0M2QlB2c3FpOVpxS0ptMV9ueWVDWg?oc=5\" target=\"_blank\">홍준표, '한동훈 대사면' 김무성에 \"그 배신의 DNA 어디 가겠나\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴데일리</font>",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBscjZMM0NscXpyazBjSW5UYjdYbWlxbllqSXc2Z1hiQWhWU3UzUDZ5a2FHWmhZaU0wdDdKR0ptRTh2bnRGUi1YNU9aekY2ZGF0RjRvM0lZSGlnLTB5a1FkcURVNzlBN2NPYmd5WXNrVFRpSG1ERnd2WGFrd9IBgAFBVV95cUxOY19saVVvOHlvdHJzR01LU1lZVXl6WVJOejNIYzBUSlR4Rm5aSzZERU94V1FveUVxeEJaS3pTODU4eXVUTlF4OUN0ZWQ1VFJYT1JMNlR6T3pfRzN5TmZDcGl6bnRKWk1US1B6M0M2QlB2c3FpOVpxS0ptMV9ueWVDWg?oc=5",
+        "pubDate": "Thu, 31 Dec 2026 04:56:24 GMT",
+        "source": "뉴데일리",
+        "ageHours": 13.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "fabaa412d8b6f7ae5a6512284b46fe2708c648c92c344b50a7b5ed4e0fc73eb5",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "김민석 \"제 이름부터 돌멩이\"…김용민 \"돌덩이부터 해결해야\" - 뉴스1",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE50RGNrSGNSY2hkM2xaVmpiWkc5MlRpMzNKTVotU3lwU2tSaTlWR1pSX3N3MUpkWUhYbDFMblVQN0NwX0VMTGVYampMSENfZzdtMElkakZ0MlBvQQ?oc=5\" target=\"_blank\">김민석 \"제 이름부터 돌멩이\"…김용민 \"돌덩이부터 해결해야\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스1</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50RGNrSGNSY2hkM2xaVmpiWkc5MlRpMzNKTVotU3lwU2tSaTlWR1pSX3N3MUpkWUhYbDFMblVQN0NwX0VMTGVYampMSENfZzdtMElkakZ0MlBvQQ?oc=5",
+        "pubDate": "Thu, 31 Dec 2026 12:19:23 GMT",
+        "source": "뉴스1",
+        "ageHours": 6.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "e583c21992f097a1b6a56de6af6f06c6ef70dd747b9d2bcb5ed3c56e8cc04b7e",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "민주당 김민석·한병도, 연말 본회의와 탄핵 정국 대응 밝혀 - 브레이크뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBEU0hQTmRSRVE4OS1BSF9vYnJta3JxT1Y0WGpwd2tPbm5lSTdvODZmZkEzbEFwUFYxTlVHeWsxZlpNOHc?oc=5\" target=\"_blank\">민주당 김민석·한병도, 연말 본회의와 탄핵 정국 대응 밝혀</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">브레이크뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBEU0hQTmRSRVE4OS1BSF9vYnJta3JxT1Y0WGpwd2tPbm5lSTdvODZmZkEzbEFwUFYxTlVHeWsxZlpNOHc?oc=5",
+        "pubDate": "Thu, 31 Dec 2026 14:49:00 GMT",
+        "source": "브레이크뉴스",
+        "ageHours": 3.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "3815dc9a39923ba2605fec12db228d99fedf7cdd9d1709779ec3faa110880476",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "정청래, 조희대 탄핵소추 사유 6가지 공개…“반드시 파면돼야” - www.newscenterkorea.com",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE1oTmFFdUpVTFRlZVN5ZVhFM0loQnM4b2VtNVBINE5XZUlDVk5zNlZSMm9mR3EwN0c3dWhHMXdKX0pibXBWMVhlVmFEUUtoTWVrZXZVZVhHQ09DZDVKbnlIX2VYQnBfYnl3bFhzWFRxSmwwdw?oc=5\" target=\"_blank\">정청래, 조희대 탄핵소추 사유 6가지 공개…“반드시 파면돼야”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.newscenterkorea.com</font>",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1oTmFFdUpVTFRlZVN5ZVhFM0loQnM4b2VtNVBINE5XZUlDVk5zNlZSMm9mR3EwN0c3dWhHMXdKX0pibXBWMVhlVmFEUUtoTWVrZXZVZVhHQ09DZDVKbnlIX2VYQnBfYnl3bFhzWFRxSmwwdw?oc=5",
+        "pubDate": "Thu, 31 Dec 2026 12:07:14 GMT",
+        "source": "www.newscenterkorea.com",
+        "ageHours": 6.6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "5ad3f9a102e4bc0a1dafa03e809b9a4059e3cb1ca0f44acef1dfada7ec4c6728",
+        "targetId": "cheon_haram",
+        "targetName": "천하람",
+        "targetTitle": "개혁신당 원내대표",
+        "title": "[현장] 천하람 “순천에선 민주당이 기득권… 변화 에너지 쌓여 있다” - 천지일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE8zTTZpVXlzUXFTdlRISWswYjVyT08wTzhyS2dvaFI1TVRrUk43VXpjOWVRT3N1NXRMcnEtdGZuNktJdmtwWDVCNURTRnZSRkR3alJDbzl6OVg4OXVOd2dobUxEcmpnMkpaNWc?oc=5\" target=\"_blank\">[현장] 천하람 “순천에선 민주당이 기득권… 변화 에너지 쌓여 있다”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">천지일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zTTZpVXlzUXFTdlRISWswYjVyT08wTzhyS2dvaFI1TVRrUk43VXpjOWVRT3N1NXRMcnEtdGZuNktJdmtwWDVCNURTRnZSRkR3alJDbzl6OVg4OXVOd2dobUxEcmpnMkpaNWc?oc=5",
+        "pubDate": "Thu, 31 Dec 2026 11:02:48 GMT",
+        "source": "천지일보",
+        "ageHours": 7.7
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "8ee174705303bbe8861fadde8d1cdda5e2467a098db0266fee5046d017cb293d",
+        "targetId": "cheon_haram",
+        "targetName": "천하람",
+        "targetTitle": "개혁신당 원내대표",
+        "title": "'람보' 변신 천하람, 순천 244km 도보 대장정 - KBC광주방송",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HS0hTUGNZNmQ1V3luWm4zWFRtTmk0WGQ1OHJTeDF4XzhqeTdQaWxZeC1CZjJEMWhaQTI5NVBrSnVoazR2ZjlKQUdnVGVLUlBQNGZVbFQ4SzhCMVZ1RUJjVw?oc=5\" target=\"_blank\">'람보' 변신 천하람, 순천 244km 도보 대장정</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBC광주방송</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HS0hTUGNZNmQ1V3luWm4zWFRtTmk0WGQ1OHJTeDF4XzhqeTdQaWxZeC1CZjJEMWhaQTI5NVBrSnVoazR2ZjlKQUdnVGVLUlBQNGZVbFQ4SzhCMVZ1RUJjVw?oc=5",
+        "pubDate": "Thu, 31 Dec 2026 12:31:31 GMT",
+        "source": "KBC광주방송",
+        "ageHours": 6.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "3e436c3bcbf980ebb8cb59cd4ddbb327d081af7f6b76bcf251b85d38f3e1aef1",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국 조국혁신당 혁신정책연구원장, 이제 거리가 아니라 헌법재판소 재판정 안으로 촛점이 이동 - 의정일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBkMTAwMTEtMENrWjJTMGV2NENEdjYwc2E3RHFJUkN5TUk2aXJNS3NlaFBHeXBneW5XRUs5VHR3Y0lic21rZ1ZZbUx4WEcxZV9qQlBLUHVkLS1OTkw0UTVZZ0w0Vl96R3lmN2c?oc=5\" target=\"_blank\">조국 조국혁신당 혁신정책연구원장, 이제 거리가 아니라 헌법재판소 재판정 안으로 촛점이 이동</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">의정일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkMTAwMTEtMENrWjJTMGV2NENEdjYwc2E3RHFJUkN5TUk2aXJNS3NlaFBHeXBneW5XRUs5VHR3Y0lic21rZ1ZZbUx4WEcxZV9qQlBLUHVkLS1OTkw0UTVZZ0w0Vl96R3lmN2c?oc=5",
+        "pubDate": "Thu, 31 Dec 2026 16:16:37 GMT",
+        "source": "의정일보",
+        "ageHours": 2.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "67afc45ccfe4fcf4eef9baba64d0f9f8c7856228685820697322186c2b696b13",
+        "targetId": "shin_jangsik",
+        "targetName": "신장식",
+        "targetTitle": "조국혁신당 원내대변인",
+        "title": "신장식 \"국힘은 민생 입법 발목 잡고, 민주당은 민주진보 4당 외면\" - 뉴시스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xVWFDc3Q5RG9JMkprcVBTTllPb3M5a1JRM280R3dCdE85MVRhaWkwaXhjbjYxaDJYWnZlUHJMRVBWUUJ2Z05YZzNkckpaLTg5R0R3amV1SUVRU2VGbTdzVjdB?oc=5\" target=\"_blank\">신장식 \"국힘은 민생 입법 발목 잡고, 민주당은 민주진보 4당 외면\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴시스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xVWFDc3Q5RG9JMkprcVBTTllPb3M5a1JRM280R3dCdE85MVRhaWkwaXhjbjYxaDJYWnZlUHJMRVBWUUJ2Z05YZzNkckpaLTg5R0R3amV1SUVRU2VGbTdzVjdB?oc=5",
+        "pubDate": "Thu, 31 Dec 2026 01:12:24 GMT",
+        "source": "뉴시스",
+        "ageHours": 17.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "43490d75749424d7af7d3f0542fe5be7acaf22801fcbecce35eaef69da1ec50e",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Judge says Trump providing early access to Truth Social posts is unconstitutional - weareiowa.com",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMilAJBVV95cUxNN1U2R0ttMlNNY0ZoVkhIeWN0MGw1SE1uZ1hvamlzNzhJN1doZUJsZTdSR1V3ei03M1lHU2F1dkkxRzNqTlZVeW9jSFFCVDBWVnJWNmgtMVQ2OGVRXy1wZld3MHN3OHlNcWhkaEhEanpNcG0xUk1BTW1pVzhubWVNUEsxVDJTVGZRS0pJSndtanM4V0ZDOXBMeXhBVERVdE9jLXljUUswREdUYUFrVVJyalVKeVhERmdPd3djV2dzTE5wU0kyZ3d3dFNOU1Bpa3pDdVNuSDdBUzBobXJmMkRhN3Z5dlFZTXpRRWFqUno4blRpZWFIWmV0cDhTOFU2bi13OGlHalU0NEc3U1ZmMVRrM2dhM2c?oc=5\" target=\"_blank\">Judge says Trump providing early access to Truth Social posts is unconstitutional</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">weareiowa.com</font>",
+        "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNN1U2R0ttMlNNY0ZoVkhIeWN0MGw1SE1uZ1hvamlzNzhJN1doZUJsZTdSR1V3ei03M1lHU2F1dkkxRzNqTlZVeW9jSFFCVDBWVnJWNmgtMVQ2OGVRXy1wZld3MHN3OHlNcWhkaEhEanpNcG0xUk1BTW1pVzhubWVNUEsxVDJTVGZRS0pJSndtanM4V0ZDOXBMeXhBVERVdE9jLXljUUswREdUYUFrVVJyalVKeVhERmdPd3djV2dzTE5wU0kyZ3d3dFNOU1Bpa3pDdVNuSDdBUzBobXJmMkRhN3Z5dlFZTXpRRWFqUno4blRpZWFIWmV0cDhTOFU2bi13OGlHalU0NEc3U1ZmMVRrM2dhM2c?oc=5",
+        "pubDate": "Thu, 31 Dec 2026 14:41:00 GMT",
+        "source": "weareiowa.com",
+        "ageHours": 4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "bbebdfa3bbc34f2f09600300014457e372a365c77bcb13794f95a95e4ca92d20",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump shows latest progress on White House ballroom in new photos - WCHS",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZWVJdXhYQnlZbU9WNloxNV84RjZZNW44Qmt6aV80aHJncmhjZ0VVaElwaFpoM2M1MG5heHgzMUxTLUZ0ckNSaW5Yczh0anRORy04ekgyNjNfVmdMbE12VnJlTmd6WGg1ay1OMW54MVA2Smc3MER0Q3pjVTFBdzlVQWRDNlF0T29DRUVvZlN3Q1NIaWJ2SlJJQkMyeW42RnhxRXUtYTV2WG1oVWpJVUNMTVFnaDdxTWh1MlBqZ2VoYldQTUhFZ0dkaXVmWWpTRWY4WFNsMVVMQVJfVzZKYWh3?oc=5\" target=\"_blank\">Trump shows latest progress on White House ballroom in new photos</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WCHS</font>",
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZWVJdXhYQnlZbU9WNloxNV84RjZZNW44Qmt6aV80aHJncmhjZ0VVaElwaFpoM2M1MG5heHgzMUxTLUZ0ckNSaW5Yczh0anRORy04ekgyNjNfVmdMbE12VnJlTmd6WGg1ay1OMW54MVA2Smc3MER0Q3pjVTFBdzlVQWRDNlF0T29DRUVvZlN3Q1NIaWJ2SlJJQkMyeW42RnhxRXUtYTV2WG1oVWpJVUNMTVFnaDdxTWh1MlBqZ2VoYldQTUhFZ0dkaXVmWWpTRWY4WFNsMVVMQVJfVzZKYWh3?oc=5",
+        "pubDate": "Thu, 31 Dec 2026 16:22:32 GMT",
+        "source": "WCHS",
+        "ageHours": 2.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "b20bee4eca404e9cb5ad9e6f24fec2f14f09f142034822a86258d9dc3ed24e49",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern - Reuters",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5\" target=\"_blank\">China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5",
+        "pubDate": "Thu, 31 Dec 2026 12:52:18 GMT",
+        "source": "Reuters",
+        "ageHours": 5.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "db74d144f17af996289a60093b9ef93019fe61abd1de9cc5571d7d11a6c19791",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Judge Rules Truth Social's Paid Early Access to Donald Trump's Posts Is Likely Unconstitutional as White House Vows to Appeal: 'Outrageous Intrusion' - AOL.com",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9FeWVFLVU3SVlmTFpHRF91ZEt0NEwwbnZiX1ZlN0FVTk1KVlJxVVdVMGVGeEx6OWNrLThvOGxxb0FicmNHc2ZPX21qQzY4cGNzUHBQa3dFQXZiZVM2S1BMX21ZZXg2YU1meGhETnBYczYtZVhSY1JDck5lRUtyNkU?oc=5\" target=\"_blank\">Judge Rules Truth Social's Paid Early Access to Donald Trump's Posts Is Likely Unconstitutional as White House Vows to Appeal: 'Outrageous Intrusion'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AOL.com</font>",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FeWVFLVU3SVlmTFpHRF91ZEt0NEwwbnZiX1ZlN0FVTk1KVlJxVVdVMGVGeEx6OWNrLThvOGxxb0FicmNHc2ZPX21qQzY4cGNzUHBQa3dFQXZiZVM2S1BMX21ZZXg2YU1meGhETnBYczYtZVhSY1JDck5lRUtyNkU?oc=5",
+        "pubDate": "Thu, 31 Dec 2026 13:42:36 GMT",
+        "source": "AOL.com",
+        "ageHours": 5
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "1471434ef4203e5a558b91a0d179ee1a43fc976fe01b6a33b178d9250b2d528e",
-    "title": "송영길 의원, 내일 ‘800조 반도체 프로젝트’ 성공 해법 전남광주서 특강 - 남도일보",
+    "postId": "b90cf88096004176efc9b44e89c30fff50957cdf258c328901086edb9616ab64",
+    "title": "송영길 의원 ‘800조 반도체 메가 프로젝트’ 초청 특강 - 헤럴드경제",
     "bot": "jongsuk_pol_bot",
-    "runId": "52950745859",
-    "sentAt": "2026-12-31T10:47:56.761Z"
+    "runId": "53018925515",
+    "sentAt": "2026-12-31T18:42:05.281Z"
   }
 }
