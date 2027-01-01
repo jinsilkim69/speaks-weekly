@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-31T18:42:02.832Z",
+  "lastCheckedAt": "2027-01-01T00:30:01.035Z",
   "seenPostIds": {
-    "bccde4ef4195068e6d1614481422de66980e26522cadce560aaab42dfc62404e": {
-      "seenAt": "2026-12-09T01:11:21.906Z",
-      "title": "한동훈, `법관들 자성이 먼저` 주장에 아우슈비츠 소환 `유대인 학살 항거에 자성 요구하는 격` - 매일신문",
-      "targetName": "한동훈"
-    },
-    "e2a1b9ecfc0adf2bd729b52e0cefd62acd867c94a4c6cc98b3e42d7400e879b9": {
-      "seenAt": "2026-12-09T01:11:22.732Z",
-      "title": "영주부터 사관학교 집회까지…장동혁·한동훈 신경전 고조 - 아시아경제",
-      "targetName": "한동훈"
-    },
-    "b66ceacc0353eb177de7f757576cae979ba82b354d2c65c0e124cc91cc927b3e": {
-      "seenAt": "2026-12-09T01:21:20.895Z",
-      "title": "정청래, 김민석 ‘SNS 사과’에 “소도 웃을 일…화끈하게 직접 사과하라” - 서울경제",
-      "targetName": "김민석"
-    },
     "2f9120935f323e7e20ede21fcd748ccfba033c13c03f9a35cbd10af6d53a73af": {
       "seenAt": "2026-12-09T01:21:21.654Z",
       "title": "정청래, 김민석 ‘SNS 사과’에 “소도 웃을 일…화끈하게 직접 사과하라” - 서울경제",
@@ -2515,57 +2500,24 @@
       "seenAt": "2026-12-31T18:42:05.639Z",
       "title": "송영길 의원 ‘800조 반도체 메가 프로젝트’ 초청 특강 - 헤럴드경제",
       "targetName": "송영길"
+    },
+    "6507c2ed2afe4c9be900ce04a2e7ba0d7df4e8f6b22d7be5363e51eb2ca160ad": {
+      "seenAt": "2027-01-01T00:30:02.095Z",
+      "title": "이준석 “민주주의는 침묵 속에서도 죽어”…탄핵 반대 서명 동참 촉구 - 경기일보",
+      "targetName": "이준석"
+    },
+    "bd53c3b28404aa80d1d26b9e0cea2690b35c80b0ebff53b88a201cc30956fe5d": {
+      "seenAt": "2027-01-01T00:30:02.838Z",
+      "title": "“오늘 대법원장 무너지면, 그날 당신의 아이가 법정에 홀로 선다” 이준석, 서명 동참 독려 - 문화일보",
+      "targetName": "이준석"
+    },
+    "306b2c496622e8db05731c4153ef03324f41ed788477b1961c440808d86a111c": {
+      "seenAt": "2027-01-01T00:30:03.594Z",
+      "title": "이준석 \"대법원장 무너지면 판사는 권력의 표정 먼저 읽을 것\" - 뉴데일리",
+      "targetName": "이준석"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "6507c2ed2afe4c9be900ce04a2e7ba0d7df4e8f6b22d7be5363e51eb2ca160ad",
-        "targetId": "lee_junseok",
-        "targetName": "이준석",
-        "targetTitle": "개혁신당 의원",
-        "title": "이준석 “민주주의는 침묵 속에서도 죽어”…탄핵 반대 서명 동참 촉구 - 경기일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wb0NUOWpLdDhIR1NaMjJyTkNHejdiM19xQVhfVUp3U2N0Q0pQZjM0cEUxampjdHhZWTVNWjd6UjVpaGNkelVldXFUdzhqOGVaeFIydEU5aldINkU?oc=5\" target=\"_blank\">이준석 “민주주의는 침묵 속에서도 죽어”…탄핵 반대 서명 동참 촉구</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">경기일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wb0NUOWpLdDhIR1NaMjJyTkNHejdiM19xQVhfVUp3U2N0Q0pQZjM0cEUxampjdHhZWTVNWjd6UjVpaGNkelVldXFUdzhqOGVaeFIydEU5aldINkU?oc=5",
-        "pubDate": "Mon, 14 Dec 2026 07:42:58 GMT",
-        "source": "경기일보",
-        "ageHours": 9.6
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "bd53c3b28404aa80d1d26b9e0cea2690b35c80b0ebff53b88a201cc30956fe5d",
-        "targetId": "lee_junseok",
-        "targetName": "이준석",
-        "targetTitle": "개혁신당 의원",
-        "title": "“오늘 대법원장 무너지면, 그날 당신의 아이가 법정에 홀로 선다” 이준석, 서명 동참 독려 - 문화일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE12elQ5bUNQQnJIODlpYzBYdXpyU21LTXVwUzh2Y1Z6M3hNUktBbEhFbjE1bGRhTi1YeDQ2M05qVGdjeU1vVkxHNWQyRDdlRDBt?oc=5\" target=\"_blank\">“오늘 대법원장 무너지면, 그날 당신의 아이가 법정에 홀로 선다” 이준석, 서명 동참 독려</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">문화일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE12elQ5bUNQQnJIODlpYzBYdXpyU21LTXVwUzh2Y1Z6M3hNUktBbEhFbjE1bGRhTi1YeDQ2M05qVGdjeU1vVkxHNWQyRDdlRDBt?oc=5",
-        "pubDate": "Mon, 14 Dec 2026 08:47:29 GMT",
-        "source": "문화일보",
-        "ageHours": 8.6
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "306b2c496622e8db05731c4153ef03324f41ed788477b1961c440808d86a111c",
-        "targetId": "lee_junseok",
-        "targetName": "이준석",
-        "targetTitle": "개혁신당 의원",
-        "title": "이준석 \"대법원장 무너지면 판사는 권력의 표정 먼저 읽을 것\" - 뉴데일리",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxNZUJEd3NyQ3BkV0RJXzljdi1saVRJT3dCRXJ0NzBDVG1LWWxXX3hZOGx6Smc0amxzbnZGZllSUTFMVlRlc3gwZmlwR0dWR2UwYlA3RjF4YS1hUm5KNVJuYmJ0VWNHWEs0ak1LUS1oU3B3bm8xY2RVQW5Sb1d4OG9BVtIBgAFBVV95cUxNZUJEd3NyQ3BkV0RJXzljdi1saVRJT3dCRXJ0NzBDVG1LWWxXX3hZOGx6Smc0amxzbnZGZllSUTFMVlRlc3gwZmlwR0dWR2UwYlA3RjF4YS1hUm5KNVJuYmJ0VWNHWEs0ak1LUS1oU3B3bm8xY2RVQW5Sb1d4OG9BVg?oc=5\" target=\"_blank\">이준석 \"대법원장 무너지면 판사는 권력의 표정 먼저 읽을 것\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴데일리</font>",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZUJEd3NyQ3BkV0RJXzljdi1saVRJT3dCRXJ0NzBDVG1LWWxXX3hZOGx6Smc0amxzbnZGZllSUTFMVlRlc3gwZmlwR0dWR2UwYlA3RjF4YS1hUm5KNVJuYmJ0VWNHWEs0ak1LUS1oU3B3bm8xY2RVQW5Sb1d4OG9BVtIBgAFBVV95cUxNZUJEd3NyQ3BkV0RJXzljdi1saVRJT3dCRXJ0NzBDVG1LWWxXX3hZOGx6Smc0amxzbnZGZllSUTFMVlRlc3gwZmlwR0dWR2UwYlA3RjF4YS1hUm5KNVJuYmJ0VWNHWEs0ak1LUS1oU3B3bm8xY2RVQW5Sb1d4OG9BVg?oc=5",
-        "pubDate": "Mon, 14 Dec 2026 06:34:50 GMT",
-        "source": "뉴데일리",
-        "ageHours": 10.8
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "d393f85d3bc0c49a2522ecdd8c3e6aa0f3d9d0311fe2e7ba9b3785327a309734",
@@ -28737,13 +28689,285 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "ea6c9c55e3d5ba1df02dfd112d5e57eb4f6f2025c05220468579ff388e292357",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "이재명 대통령께…가짜뉴스와의 싸움, 자신의 X부터입니다[기자수첩-정치] - 데일리안",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiogJBVV95cUxPaElRSDJTdEZaREpvVXdFczZnWDB5aDBuQVBJakR3MmctWTBWMnBSOXgzbFNrN0c4Y0ZaamQ3QWUzOFIwRVFRdlRqMExpSmJOTHppLUFNT0Z3TXNUWFNXdTMxdDhQdno4LURQa3ROY2dkcXBSOFcwVWc0bnZ5bWxOTHZGM0c0dElyTjVrVDNiWVdSSmdOcEp0MEt4OU52aU5hdm5wUUlMNnVablZCRXpHQWVoOUZEQzYxdWhJRHNNdnQ4NEt6aWZCY2FKZVVFbHRqbF9SNXZKQnhSN04xQzczTE5ILVdmZVJNQTl0T19ZZGItbFNBS0hubFFSSEJ1WkdiN1Uxb3NyLUdBYU03VXl5N3VMWVRKMHAzdzNaUUFaenJOUQ?oc=5\" target=\"_blank\">이재명 대통령께…가짜뉴스와의 싸움, 자신의 X부터입니다[기자수첩-정치]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">데일리안</font>",
+        "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPaElRSDJTdEZaREpvVXdFczZnWDB5aDBuQVBJakR3MmctWTBWMnBSOXgzbFNrN0c4Y0ZaamQ3QWUzOFIwRVFRdlRqMExpSmJOTHppLUFNT0Z3TXNUWFNXdTMxdDhQdno4LURQa3ROY2dkcXBSOFcwVWc0bnZ5bWxOTHZGM0c0dElyTjVrVDNiWVdSSmdOcEp0MEt4OU52aU5hdm5wUUlMNnVablZCRXpHQWVoOUZEQzYxdWhJRHNNdnQ4NEt6aWZCY2FKZVVFbHRqbF9SNXZKQnhSN04xQzczTE5ILVdmZVJNQTl0T19ZZGItbFNBS0hubFFSSEJ1WkdiN1Uxb3NyLUdBYU03VXl5N3VMWVRKMHAzdzNaUUFaenJOUQ?oc=5",
+        "pubDate": "Thu, 31 Dec 2026 20:19:00 GMT",
+        "source": "데일리안",
+        "ageHours": 4.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "c53e2018939ec16c863c94f7f1ab5dfb5328ace6994b3cca62bddbdac9c263e6",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "차기 대선주자, 오세훈 23% 한동훈 10% 장동혁 7% 강훈식 6% [중앙일보 신년 여론조사] - 중앙일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1bkZwc0tPYUxwcmwxbUpNWEpTSG5SUzhiRDIyTDJZdURNV0Uyc09MbVNoSzR5cExETkhjZkw0QVhDUHctYy1TLU1CbjJfNl93Z0JJd2NR?oc=5\" target=\"_blank\">차기 대선주자, 오세훈 23% 한동훈 10% 장동혁 7% 강훈식 6% [중앙일보 신년 여론조사]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중앙일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1bkZwc0tPYUxwcmwxbUpNWEpTSG5SUzhiRDIyTDJZdURNV0Uyc09MbVNoSzR5cExETkhjZkw0QVhDUHctYy1TLU1CbjJfNl93Z0JJd2NR?oc=5",
+        "pubDate": "Thu, 31 Dec 2026 21:00:02 GMT",
+        "source": "중앙일보",
+        "ageHours": 3.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "6f76433e46f34bee73075523fb66b726deb866fd07327d7a608578290d566db8",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "장동혁 \"한동훈, 복당 절대 불가능 … 8월 임기 끝까지 채운다\" - 뉴데일리",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE1yc1pxQlRIcUxCNGhQQmp5M0J3eHcxSUZUeXVLWXJyYV8xSGsxRXoyTGxpamcyWWkyMy1CMnpOSXAzeDhRbWc2ODBSaUdtOWItMllrWTJXdG53RE9sTnIzZURiUE8taXloOTg5cm4zbm9QUzhsNzN6OFc3UdIBgAFBVV95cUxOWjU1LU1IZUFGS0RPclRRTzh0RVA0cndvY0FjOWtlZU0tOG1RNVlJSTVLRmhoRzAzM2R4SS01OVBEZGQxRVYyZFhGelZfMUdqLWFLbHNZQnNxWElKUm5WS1pXdU50VFZlTFNzVzRzakZlbDNEa1FEWDczdEU1b0JjcA?oc=5\" target=\"_blank\">장동혁 \"한동훈, 복당 절대 불가능 … 8월 임기 끝까지 채운다\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴데일리</font>",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1yc1pxQlRIcUxCNGhQQmp5M0J3eHcxSUZUeXVLWXJyYV8xSGsxRXoyTGxpamcyWWkyMy1CMnpOSXAzeDhRbWc2ODBSaUdtOWItMllrWTJXdG53RE9sTnIzZURiUE8taXloOTg5cm4zbm9QUzhsNzN6OFc3UdIBgAFBVV95cUxOWjU1LU1IZUFGS0RPclRRTzh0RVA0cndvY0FjOWtlZU0tOG1RNVlJSTVLRmhoRzAzM2R4SS01OVBEZGQxRVYyZFhGelZfMUdqLWFLbHNZQnNxWElKUm5WS1pXdU50VFZlTFNzVzRzakZlbDNEa1FEWDczdEU1b0JjcA?oc=5",
+        "pubDate": "Thu, 31 Dec 2026 23:21:27 GMT",
+        "source": "뉴데일리",
+        "ageHours": 1.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "954a65274c3e6910ac7db3ec99a79678d333d67e4b3f982b838dceea5d6d4516",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈 “계엄 날 숨었던 정권이 계엄 명령 거부한 군인에게 징역 7년?” - 주간경향",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5bDI1NHE4dURtaHRkY21keDZmbVJESEVOVzRjUFlrWGtvSldaMUYzMjhvUVhRTXdZOE1VSldJSXhaS3BYZGJjcXUtMUNMSW93N05Ybng5WXdwUWcwcmc?oc=5\" target=\"_blank\">한동훈 “계엄 날 숨었던 정권이 계엄 명령 거부한 군인에게 징역 7년?”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">주간경향</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5bDI1NHE4dURtaHRkY21keDZmbVJESEVOVzRjUFlrWGtvSldaMUYzMjhvUVhRTXdZOE1VSldJSXhaS3BYZGJjcXUtMUNMSW93N05Ybng5WXdwUWcwcmc?oc=5",
+        "pubDate": "Thu, 31 Dec 2026 14:51:00 GMT",
+        "source": "주간경향",
+        "ageHours": 9.6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "8510fb757813e1ecff1d414cab82dead349f274a5170245e4934084303a3d7a3",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "한동훈 “‘롤러코스피’와 ‘부동산 패닉’…李정부 1년 반에 국민 벌써 지쳐” - 시사저널",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE9TeW4wYUdHeElIQWkzWXVka1dOSVZnTUxXeWFzSlVFNjBpd0VFcEVLbzJIU3Z5UzdWU3N6bUFnZTFZbWFGTDJBdW9MYmdkR3c2YVFySnlCa1ExZEdiRUowVS1ldmtnemxpbE1xcTlTONIBc0FVX3lxTE1KbzR6T1cycVZKdFpNV0RQeTk5aUpRam1udmtvS1Vpbi1qOFloWEhKeUYzMFh6di1BOXFsdURTU0xpQU1ONU1GNDl3TW5pY0Q4b2hsVHRzdWtnaS1Dd2hCQmNFeS1hQVVHd21TQy1pQXlkYUk?oc=5\" target=\"_blank\">한동훈 “‘롤러코스피’와 ‘부동산 패닉’…李정부 1년 반에 국민 벌써 지쳐”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">시사저널</font>",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TeW4wYUdHeElIQWkzWXVka1dOSVZnTUxXeWFzSlVFNjBpd0VFcEVLbzJIU3Z5UzdWU3N6bUFnZTFZbWFGTDJBdW9MYmdkR3c2YVFySnlCa1ExZEdiRUowVS1ldmtnemxpbE1xcTlTONIBc0FVX3lxTE1KbzR6T1cycVZKdFpNV0RQeTk5aUpRam1udmtvS1Vpbi1qOFloWEhKeUYzMFh6di1BOXFsdURTU0xpQU1ONU1GNDl3TW5pY0Q4b2hsVHRzdWtnaS1Dd2hCQmNFeS1hQVVHd21TQy1pQXlkYUk?oc=5",
+        "pubDate": "Thu, 31 Dec 2026 06:15:32 GMT",
+        "source": "시사저널",
+        "ageHours": 18.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "58527dc1c7536f58c8b879179765b02b8bb952622e2c2881173c7e39a738e328",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "李의 ‘돌멩이 SOS’에… 김민석 “난 이름부터 돌멩이” - 조선일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQQXA0MThaVmY0NUNZNmlteGlPVHJoSEd5TjBSM3hVbjE0QUpYbVlLM3I0cGszLWFuSzlTUXQ5ZnNjSGJBWlgzQmR4bUVKRVRVQUJQWWdCTE5sOGhiVFpVQkNpRWpNR0JCYlE3eEF6ZTR6eE81cVRHR2FXdmFXTXRKZWR0RUtKZw?oc=5\" target=\"_blank\">李의 ‘돌멩이 SOS’에… 김민석 “난 이름부터 돌멩이”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">조선일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQXA0MThaVmY0NUNZNmlteGlPVHJoSEd5TjBSM3hVbjE0QUpYbVlLM3I0cGszLWFuSzlTUXQ5ZnNjSGJBWlgzQmR4bUVKRVRVQUJQWWdCTE5sOGhiVFpVQkNpRWpNR0JCYlE3eEF6ZTR6eE81cVRHR2FXdmFXTXRKZWR0RUtKZw?oc=5",
+        "pubDate": "Thu, 31 Dec 2026 15:49:00 GMT",
+        "source": "조선일보",
+        "ageHours": 8.7
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "defdf5f30b4b8a177a682af10cc4c4d3624876146f82056e0e66038b32e66270",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "이재명·김민석의 독한 ‘마이 웨이’…민심 경고에도 정면돌파 - 에너지경제신문",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hTEljRklxUTltOE5Va05LR2xaeHpCdkFvSnhsRzhlRGdjWWdoMW5vcDZ3RkM0VjI2dXF0Yml5cG5rYTQzY0pHUldlRURoajJEQThsNGkwblRES1E?oc=5\" target=\"_blank\">이재명·김민석의 독한 ‘마이 웨이’…민심 경고에도 정면돌파</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">에너지경제신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hTEljRklxUTltOE5Va05LR2xaeHpCdkFvSnhsRzhlRGdjWWdoMW5vcDZ3RkM0VjI2dXF0Yml5cG5rYTQzY0pHUldlRURoajJEQThsNGkwblRES1E?oc=5",
+        "pubDate": "Thu, 31 Dec 2026 08:00:00 GMT",
+        "source": "에너지경제신문",
+        "ageHours": 16.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "6334c67c802a23ff2a8aa9787bd428e82f6b4370d8086af7ffa6abc83fb1be66",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "與의총서 난상토론…김민석 \"탄핵 싸움에 모든 것 다 걸고 하자\" - 연합뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6UzNzaEtNVTdPemYwcnd6d2EyNEhPY09XWG02VE04WU9rbTNQcW54RTNtZzRvTXJMVzd4Rms4MjRlSUx1MmZDRlFuRUFPYVktdFBta3pFZmZSOEHSAWBBVV95cUxNajR5SW9ldGxmbkJ5MUxSVUtHQnZCa01VOWQ1Z3BvNjJ2Wi1BX3E4MXJUSi1KTlZLckJPY01QUUY0eXVtbFE0Z3VybkRld2xSUWhKcmJSRDRGYnYwZWNEblk?oc=5\" target=\"_blank\">與의총서 난상토론…김민석 \"탄핵 싸움에 모든 것 다 걸고 하자\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6UzNzaEtNVTdPemYwcnd6d2EyNEhPY09XWG02VE04WU9rbTNQcW54RTNtZzRvTXJMVzd4Rms4MjRlSUx1MmZDRlFuRUFPYVktdFBta3pFZmZSOEHSAWBBVV95cUxNajR5SW9ldGxmbkJ5MUxSVUtHQnZCa01VOWQ1Z3BvNjJ2Wi1BX3E4MXJUSi1KTlZLckJPY01QUUY0eXVtbFE0Z3VybkRld2xSUWhKcmJSRDRGYnYwZWNEblk?oc=5",
+        "pubDate": "Thu, 31 Dec 2026 09:36:28 GMT",
+        "source": "연합뉴스",
+        "ageHours": 14.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "6640ba7cc6d7b2726c7e9194bf2fd046fa0e70525593c6e0b8218b5bfe0cd3a8",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "김민석, 새해 첫날 “曺 탄핵으로 민주주의·헌정 질서 바로 세울 것” - 중앙일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE41XzllemNRNThyUVA3NU5vNmhHY3JOU21vYWdnS0JMem8wMHEwRVEzRFRBN3N3Yy05NUNKWVRQaDlmaTRaSTVnaS04ZFRfdktfOTIyUGt3?oc=5\" target=\"_blank\">김민석, 새해 첫날 “曺 탄핵으로 민주주의·헌정 질서 바로 세울 것”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중앙일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41XzllemNRNThyUVA3NU5vNmhHY3JOU21vYWdnS0JMem8wMHEwRVEzRFRBN3N3Yy05NUNKWVRQaDlmaTRaSTVnaS04ZFRfdktfOTIyUGt3?oc=5",
+        "pubDate": "Fri, 01 Jan 2027 00:04:19 GMT",
+        "source": "중앙일보",
+        "ageHours": 0.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "aab399f2e812e38151cd5a51dc0c75d5ec358dac611f87a84f5d8f92fa51f110",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "김민석 경고 하루 만에 ‘조희대 파면’ 외친 정청래…‘단합용 탄핵’ 효과론 - 인디포커스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiQ0FVX3lxTE92dFlFY1FIaXV6Y1d1R29qT0dfM1ZEZ25VVmVIb0w0bmtqMDVEVExOTU5ESjNBUThldU8ySER6RWwxU0E?oc=5\" target=\"_blank\">김민석 경고 하루 만에 ‘조희대 파면’ 외친 정청래…‘단합용 탄핵’ 효과론</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">인디포커스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE92dFlFY1FIaXV6Y1d1R29qT0dfM1ZEZ25VVmVIb0w0bmtqMDVEVExOTU5ESjNBUThldU8ySER6RWwxU0E?oc=5",
+        "pubDate": "Thu, 31 Dec 2026 05:41:00 GMT",
+        "source": "인디포커스",
+        "ageHours": 18.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "4fc0a351f2b6ec39c4d420fed1e8e46da2f70e459b2bed04d979df73f4f0472e",
+        "targetId": "jung_cheongrae",
+        "targetName": "정청래",
+        "targetTitle": "국회 법제사법위원장",
+        "title": "김민석, 정청래 겨냥 \"윤리심판원 비난 용인 안 돼…지켜야 할 선 있다\" - KBC광주방송",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFBqdGhmQ0oxdEtad0RpdzBiX0dSLVFGU0JZcmR4cWVfNHFMeFJ4clBJamN4YWNkWDFnVFV1bElhWHlmcXdjbzY2bEl4T1QzRm41Yk1sQnRiNWtOU0t0bmg0eW5hLVRQQ0xONHd4M3c0Q0xSNW82N3ItT0ZURQ?oc=5\" target=\"_blank\">김민석, 정청래 겨냥 \"윤리심판원 비난 용인 안 돼…지켜야 할 선 있다\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBC광주방송</font>",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqdGhmQ0oxdEtad0RpdzBiX0dSLVFGU0JZcmR4cWVfNHFMeFJ4clBJamN4YWNkWDFnVFV1bElhWHlmcXdjbzY2bEl4T1QzRm41Yk1sQnRiNWtOU0t0bmg0eW5hLVRQQ0xONHd4M3c0Q0xSNW82N3ItT0ZURQ?oc=5",
+        "pubDate": "Thu, 31 Dec 2026 00:35:09 GMT",
+        "source": "KBC광주방송",
+        "ageHours": 23.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "10eff386f1dc596df49a9256ed83a04991598b4cefcb200eeaad0cceabe3823f",
+        "targetId": "lee_junseok",
+        "targetName": "이준석",
+        "targetTitle": "개혁신당 의원",
+        "title": "[홍준표퇴진의정당성] 사이버용팔이정치깡패 표현의 자유로 옹호하는 이준석 재영입 언급은 망언 - 네이트 판",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTFBsWkRpMnlMMTRYbTZuYVNWZ1BoMkVhTlhrRS1hc1ZSVGxPSkdyamJRTVJQSk5uRzFtU3pEQXNsaXMwZGxOZ1JqWG5jdjc?oc=5\" target=\"_blank\">[홍준표퇴진의정당성] 사이버용팔이정치깡패 표현의 자유로 옹호하는 이준석 재영입 언급은 망언</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">네이트 판</font>",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBsWkRpMnlMMTRYbTZuYVNWZ1BoMkVhTlhrRS1hc1ZSVGxPSkdyamJRTVJQSk5uRzFtU3pEQXNsaXMwZGxOZ1JqWG5jdjc?oc=5",
+        "pubDate": "Thu, 31 Dec 2026 11:43:53 GMT",
+        "source": "네이트 판",
+        "ageHours": 12.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "e5e184bffdb12af0a70199529fe95c81a2e0993b0451c8880a1527f3dbe9bcd0",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump taps EPA boss Lee Zeldin for acting UN ambassador - CNBC",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE9pY24tTmJINmZNQ1A3bm55REZTbDBLU2pESUpiOFlzQ0Fnb2QxbEhkZkdVbmxOWFQ0RzBhcHMtTGlMYnQ3TXJKVU5CT3JmUnlPSmptbFdTNThPU3JFcTlwQ3BCcmo4Rm9vY3lfamc3VUtiUGUxc3fSAXtBVV95cUxNTS0zaFNQVVZITTAwSkJ4a2FJM0pLbjNrUE9rYXZaUnR3MXFXTU5kYTRMZUx2SkNOSGYzVGZGQzRkcWJFLTZCX0FkdTQ5VEFySFBvNDJRZ0ZrWXdTSEYzTmdGN3BRV0t4UWIzVTg1MFBsbEdEYnJZQnZoTEE?oc=5\" target=\"_blank\">Trump taps EPA boss Lee Zeldin for acting UN ambassador</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pY24tTmJINmZNQ1A3bm55REZTbDBLU2pESUpiOFlzQ0Fnb2QxbEhkZkdVbmxOWFQ0RzBhcHMtTGlMYnQ3TXJKVU5CT3JmUnlPSmptbFdTNThPU3JFcTlwQ3BCcmo4Rm9vY3lfamc3VUtiUGUxc3fSAXtBVV95cUxNTS0zaFNQVVZITTAwSkJ4a2FJM0pLbjNrUE9rYXZaUnR3MXFXTU5kYTRMZUx2SkNOSGYzVGZGQzRkcWJFLTZCX0FkdTQ5VEFySFBvNDJRZ0ZrWXdTSEYzTmdGN3BRV0t4UWIzVTg1MFBsbEdEYnJZQnZoTEE?oc=5",
+        "pubDate": "Thu, 31 Dec 2026 21:18:51 GMT",
+        "source": "CNBC",
+        "ageHours": 3.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "05f337857c24695a09026bb275d211404b11fb7c4606203a28d5735e1d6d8ff4",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations - Al Jazeera",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOeGdFNVZNTUlyYmJGeVBuZE51TG1XRGkxY085TWpvY2NMQ1lYT2dlSzA1N3BMenNrYmV1dGd4SW9pWGw0QVo5cHp6SUdOYklGckcxNXNneE9WdzFCRFRmZHk1dVhOT2VKdTJFWkU1QkNWQzRnM1kxY2RkblhrRDlwRDM2VnlhSWRxY2d2MGVaZF8xZE9SX0wwUlRyNWFsQ2VCSm1sQjc3cEFBdnBHbzJpOUhzQVJBQdIBuwFBVV95cUxQbVNqdWZheTNvcE9WZkduanFWeXpzVGxOS2J1RS1XTW9SNnY3VnNOalFsRDNmTXM5cEFCTHBTbTllRk90OV9kemJmQXozalB4VzUxVFlZRllueFVzTnFTUGN2QTMxTFp3aXlYNmw3WDYwMTZFMTZwRGNDR0FVTTAtUWU4NmE2eGU1TTc0RVd5Z0lsZk1ZRWxVcmNmWEZObTRqTWRWaXZDQ3RSU3lKdmhEM2dPaHlpVG5sakcw?oc=5\" target=\"_blank\">Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Al Jazeera</font>",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeGdFNVZNTUlyYmJGeVBuZE51TG1XRGkxY085TWpvY2NMQ1lYT2dlSzA1N3BMenNrYmV1dGd4SW9pWGw0QVo5cHp6SUdOYklGckcxNXNneE9WdzFCRFRmZHk1dVhOT2VKdTJFWkU1QkNWQzRnM1kxY2RkblhrRDlwRDM2VnlhSWRxY2d2MGVaZF8xZE9SX0wwUlRyNWFsQ2VCSm1sQjc3cEFBdnBHbzJpOUhzQVJBQdIBuwFBVV95cUxQbVNqdWZheTNvcE9WZkduanFWeXpzVGxOS2J1RS1XTW9SNnY3VnNOalFsRDNmTXM5cEFCTHBTbTllRk90OV9kemJmQXozalB4VzUxVFlZRllueFVzTnFTUGN2QTMxTFp3aXlYNmw3WDYwMTZFMTZwRGNDR0FVTTAtUWU4NmE2eGU1TTc0RVd5Z0lsZk1ZRWxVcmNmWEZObTRqTWRWaXZDQ3RSU3lKdmhEM2dPaHlpVG5sakcw?oc=5",
+        "pubDate": "Thu, 31 Dec 2026 22:34:53 GMT",
+        "source": "Al Jazeera",
+        "ageHours": 1.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "a2ad3c41181e42f3a89380ce71928dc5c798eb60ee9746fab2dd5b18f491ecdd",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump names Lee Zeldin acting United Nations ambassador - The Washington Post",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMUp5QkVLazNSclJBQ2xhUFZqUzJFTVJJOGNmU180bl8yYVhvLVZPRWM5dFppRjlJYUllQVBCak5VRmtFX1lJaXhoRGMwel9ESE5ucFdvb1JWQzNDYUZnZ1BOTExtVGFOVlhIdUpoNVlhWVVCc2dTbGVvSXAzZkR6X3JuVVhGZWtSZXhYa1dKaTRKX2I1b1JRQmh5SU9VVTBfY1pEUmF6b09hRmc?oc=5\" target=\"_blank\">Trump names Lee Zeldin acting United Nations ambassador</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Washington Post</font>",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMUp5QkVLazNSclJBQ2xhUFZqUzJFTVJJOGNmU180bl8yYVhvLVZPRWM5dFppRjlJYUllQVBCak5VRmtFX1lJaXhoRGMwel9ESE5ucFdvb1JWQzNDYUZnZ1BOTExtVGFOVlhIdUpoNVlhWVVCc2dTbGVvSXAzZkR6X3JuVVhGZWtSZXhYa1dKaTRKX2I1b1JRQmh5SU9VVTBfY1pEUmF6b09hRmc?oc=5",
+        "pubDate": "Thu, 31 Dec 2026 22:46:12 GMT",
+        "source": "The Washington Post",
+        "ageHours": 1.7
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "605f9661094897553234bb93ebf8aa68afc7883f86baa42a36f2759ef82e4bac",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump signs order to hit Canada with 35% tariff on vehicles, core auto parts - Automotive News",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxORHEzeVNOcFFTWWExMWxQZ0h6ZDZRUkprM2lPZzFhVWl0cHN1eURUOE1fdk9BN3V3OUx5R3dxeTRZeHl1dWgxenhsN0laOWdIM3ZaMjZlbXFaSEZoMVlQX1A1RmlPUE9GN1BBWjZkVFUzMkFHSXVTV0lVM2MxYWkxZnl5RzZZeVpmc1E0N1k5bUg?oc=5\" target=\"_blank\">Trump signs order to hit Canada with 35% tariff on vehicles, core auto parts</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Automotive News</font>",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORHEzeVNOcFFTWWExMWxQZ0h6ZDZRUkprM2lPZzFhVWl0cHN1eURUOE1fdk9BN3V3OUx5R3dxeTRZeHl1dWgxenhsN0laOWdIM3ZaMjZlbXFaSEZoMVlQX1A1RmlPUE9GN1BBWjZkVFUzMkFHSXVTV0lVM2MxYWkxZnl5RzZZeVpmc1E0N1k5bUg?oc=5",
+        "pubDate": "Thu, 31 Dec 2026 23:49:00 GMT",
+        "source": "Automotive News",
+        "ageHours": 0.7
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "f51072bd7f2c447b9eb54ebfb340fe1adaaa035b5575ec8b4ec8771df1c06fd8",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump’s paid early access to Truth Social posts for Wall Street likely unconstitutional: Judge - WOWK 13 News",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOTEVJNnZjeVZtZXNBVkROcF9BVGgtVF9RbmRzREliTkNJSTd2ZDM5bElHZDFsWDdjbmZmX2VPQzVIX1lCR1dOd1BGeUdHQ3R2d2NBbTQ5RGk4U0g0N1U4YWV2Y3BLZ0M4TkZBLUphTnhheXZjcVZkcFlxcURhUDl0cHZSTzVLaW1zZ3F4QU5GUktqa3JRNTVKcTR0OFFIYmludHk5TEg0R2ZSY09lSmNrLUpJVWRjUHB5bjFzQ1Rn0gHDAUFVX3lxTE4yeDB2clZKcGg2S2NzMm1hRHN1N0xmM0E5eG9oY2ZRaDBNSlZXNWM1eHUzWVlUdVVVM21SYS1GcTl2a1o4SkRRak9YbTIzT0FkWUtWMlhFaUdlSmMzcVZRV1hpaVIzdGY3MjhHcWZZX3VvOFFMUzR5MUxtWWRXd2N1eEo3NHdIdUNVUzRlWTBzZHZJNW4ydkJNRVhfR0FRTG9KQjlVNmpBVWd0cTh0REdyVkxnNldnX2FJb18wMGtOcXI1UQ?oc=5\" target=\"_blank\">Trump’s paid early access to Truth Social posts for Wall Street likely unconstitutional: Judge</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WOWK 13 News</font>",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTEVJNnZjeVZtZXNBVkROcF9BVGgtVF9RbmRzREliTkNJSTd2ZDM5bElHZDFsWDdjbmZmX2VPQzVIX1lCR1dOd1BGeUdHQ3R2d2NBbTQ5RGk4U0g0N1U4YWV2Y3BLZ0M4TkZBLUphTnhheXZjcVZkcFlxcURhUDl0cHZSTzVLaW1zZ3F4QU5GUktqa3JRNTVKcTR0OFFIYmludHk5TEg0R2ZSY09lSmNrLUpJVWRjUHB5bjFzQ1Rn0gHDAUFVX3lxTE4yeDB2clZKcGg2S2NzMm1hRHN1N0xmM0E5eG9oY2ZRaDBNSlZXNWM1eHUzWVlUdVVVM21SYS1GcTl2a1o4SkRRak9YbTIzT0FkWUtWMlhFaUdlSmMzcVZRV1hpaVIzdGY3MjhHcWZZX3VvOFFMUzR5MUxtWWRXd2N1eEo3NHdIdUNVUzRlWTBzZHZJNW4ydkJNRVhfR0FRTG9KQjlVNmpBVWd0cTh0REdyVkxnNldnX2FJb18wMGtOcXI1UQ?oc=5",
+        "pubDate": "Thu, 31 Dec 2026 15:04:15 GMT",
+        "source": "WOWK 13 News",
+        "ageHours": 9.4
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "b90cf88096004176efc9b44e89c30fff50957cdf258c328901086edb9616ab64",
-    "title": "송영길 의원 ‘800조 반도체 메가 프로젝트’ 초청 특강 - 헤럴드경제",
+    "postId": "306b2c496622e8db05731c4153ef03324f41ed788477b1961c440808d86a111c",
+    "title": "이준석 \"대법원장 무너지면 판사는 권력의 표정 먼저 읽을 것\" - 뉴데일리",
     "bot": "jongsuk_pol_bot",
-    "runId": "53018925515",
-    "sentAt": "2026-12-31T18:42:05.281Z"
+    "runId": "53062408018",
+    "sentAt": "2027-01-01T00:30:03.193Z"
   }
 }

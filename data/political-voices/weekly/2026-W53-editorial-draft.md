@@ -534,3 +534,42 @@
 
 ---
 
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 이준석 “민주주의는 침묵 속에서도 죽어”…탄핵 반대 서명 동참 촉구 - 경기일보
+
+- **수집일**: 2027-01-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이준석 “민주주의는 침묵 속에서도 죽어”…탄핵 반대 서명 동참 촉구
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wb0NUOWpLdDhIR1NaMjJyTkNHejdiM19xQVhfVUp3U2N0Q0pQZjM0cEUxampjdHhZWTVNWjd6UjVpaGNkelVldXFUdzhqOGVaeFIydEU5aldINkU?oc=5)
+
+---
+
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** “오늘 대법원장 무너지면, 그날 당신의 아이가 법정에 홀로 선다” 이준석, 서명 동참 독려 - 문화일보
+
+- **수집일**: 2027-01-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] “오늘 대법원장 무너지면, 그날 당신의 아이가 법정에 홀로 선다” 이준석, 서명 동참 독려
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUEFVX3lxTE12elQ5bUNQQnJIODlpYzBYdXpyU21LTXVwUzh2Y1Z6M3hNUktBbEhFbjE1bGRhTi1YeDQ2M05qVGdjeU1vVkxHNWQyRDdlRDBt?oc=5)
+
+---
+
+## [검색 후보] 이준석 (직함 확인 필요)
+**기사 제목:** 이준석 "대법원장 무너지면 판사는 권력의 표정 먼저 읽을 것" - 뉴데일리
+
+- **수집일**: 2027-01-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 이준석 "대법원장 무너지면 판사는 권력의 표정 먼저 읽을 것"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMigAFBVV95cUxNZUJEd3NyQ3BkV0RJXzljdi1saVRJT3dCRXJ0NzBDVG1LWWxXX3hZOGx6Smc0amxzbnZGZllSUTFMVlRlc3gwZmlwR0dWR2UwYlA3RjF4YS1hUm5KNVJuYmJ0VWNHWEs0ak1LUS1oU3B3bm8xY2RVQW5Sb1d4OG9BVtIBgAFBVV95cUxNZUJEd3NyQ3BkV0RJXzljdi1saVRJT3dCRXJ0NzBDVG1LWWxXX3hZOGx6Smc0amxzbnZGZllSUTFMVlRlc3gwZmlwR0dWR2UwYlA3RjF4YS1hUm5KNVJuYmJ0VWNHWEs0ak1LUS1oU3B3bm8xY2RVQW5Sb1d4OG9BVg?oc=5)
+
+---
+
