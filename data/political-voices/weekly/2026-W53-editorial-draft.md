@@ -573,3 +573,42 @@
 
 ---
 
+## [검색 후보] 천하람 (직함 확인 필요)
+**기사 제목:** 천하람 "한준호 재가, 조희대 탄핵...李 오만 오판, 尹처럼 결국, 일장춘몽 재판소로"[여의도초대석] - KBC광주방송
+
+- **수집일**: 2027-01-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 천하람 "한준호 재가, 조희대 탄핵...李 오만 오판, 尹처럼 결국, 일장춘몽 재판소로"
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA5UUdTaTNoR1lqb1Z2cTNPWXJNUnc4QThGajAwMXkzdEpqT29IcUhXYVQwYVJlenQ5dlctcDVpSDNjUUpQQnNEME5LcHo1dENPc3k5WElxeFo4STJjWEhYbFF3?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 조국의 충격적 뒤통수 때리기..청와대 흔드는 진짜 이유는? - 고발뉴스닷컴
+
+- **수집일**: 2027-01-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국의 충격적 뒤통수 때리기..청와대 흔드는 진짜 이유는?
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMibEFVX3lxTE1tS0VhbnEzc2pnUTVnTFlncmpBa3haMzM5c2ZfNEU1RENuR2ZOZmg0WmJPbVRtZEJiSXJuSWxGeW1jYmNoWlhHS0VoVUZsNGhral9YTHdodlRaMmhNUW9hSlpzZGNZdmc4UWk2eg?oc=5)
+
+---
+
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 한준호 임명에 조국혁신당 “국민 눈높이 못 미쳐…깊은 우려” - 동아일보
+
+- **수집일**: 2027-01-01 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 한준호 임명에 조국혁신당 “국민 눈높이 못 미쳐…깊은 우려”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMid0FVX3lxTE9TZ2pGRUFVLVNzTkwwVnZ3OHJBZEpTb1ZGU3FtNXJDSlByTHRqRTZySXU0YzRIZzhZSzNXbTRLNkl5Q1FLNjlUVWswaDJZb0pobV83RHJvZS1QZmVOUVJyMEpObzFidExYMlppVHZfdnppSUFVTmh30gFmQVVfeXFMUENSeURQOE9VOWktMld6VjVrZU9ROWp2Vk1LVE95cnVCOWNETExCQ1NCbFpJcEVTMlk2Z2RrMUNZZDJFSnV1aGtvbG1mNktRSFlCN3NMd0s5Q0VpX2RfYTBWOHpmX2p3?oc=5)
+
+---
+
