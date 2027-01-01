@@ -1,21 +1,6 @@
 {
-  "lastCheckedAt": "2027-01-01T08:13:17.826Z",
+  "lastCheckedAt": "2027-01-01T16:41:25.587Z",
   "seenPostIds": {
-    "91ee014d00ba670375f4e14c32046a28afeed1f4ebb07fae6b3c540a957d5e6e": {
-      "seenAt": "2026-12-09T01:31:19.623Z",
-      "title": "윤상현·천하람·정성호의원,\"반복되는 스토킹·교제폭력, 국가 차원의 선제적 대응체계 구축 시급\" - 대한일보",
-      "targetName": "천하람"
-    },
-    "542bebbace1d16147fdca718cb867d0a0971167791b6e32b221d52d402ed6578": {
-      "seenAt": "2026-12-09T01:31:20.225Z",
-      "title": "정청래 \"김민석 'SNS 해명'은 소도 웃을 일…조희대 탄핵될 것\" | - 연합인포맥스",
-      "targetName": "김민석"
-    },
-    "d11b4e1bfc25de0ed8ea31a663f7f6dc54b12cc7569a83c08bbab23bb1adf5aa": {
-      "seenAt": "2026-12-09T01:41:29.873Z",
-      "title": "李 대통령 중재 이틀 만에…정청래 \"김민석 해명, 소도 웃을 일\" - 한국경제",
-      "targetName": "김민석"
-    },
     "138cdd3060de349f81ad882e5ca25033d16f1c8d02169e0352df7b82d54e4fe1": {
       "seenAt": "2026-12-09T01:41:30.646Z",
       "title": "정청래 \"김민석 'SNS 해명'은 소도 웃을 일…조희대 탄핵될 것\" | - 연합인포맥스",
@@ -2515,57 +2500,24 @@
       "seenAt": "2027-01-01T08:13:21.709Z",
       "title": "한준호 임명에 조국혁신당 “국민 눈높이 못 미쳐…깊은 우려” - 동아일보",
       "targetName": "조국"
+    },
+    "bf17ffd08ca4244466bba885e563c0a392f620e94c74c852bebea063208fbccf": {
+      "seenAt": "2027-01-01T16:41:26.860Z",
+      "title": "“제2의 조국 사태 될라”⋯‘청년 민심 어쩌나’ 긴장한 민주당 - 국민일보",
+      "targetName": "조국"
+    },
+    "8c9fac3ace53487e08815399c4e8dcb54576e426539a27fe47f17c776d0d4455": {
+      "seenAt": "2027-01-01T16:41:27.634Z",
+      "title": "조국혁신당까지 반대했지만 한준호 행안부장관 결국 임명 - 경상일보",
+      "targetName": "조국"
+    },
+    "75aea25d1f83201b6a07f3dfb8a9ecefa6770ee35b331e29e4b14fff302f3051": {
+      "seenAt": "2027-01-01T16:41:28.329Z",
+      "title": "한준호 임명에…국힘 \"막가파 정권\", 조국혁신당도 \"국민 눈높이 못미쳐\" - 프레시안",
+      "targetName": "조국"
     }
   },
   "pending": [
-    {
-      "post": {
-        "id": "bf17ffd08ca4244466bba885e563c0a392f620e94c74c852bebea063208fbccf",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "“제2의 조국 사태 될라”⋯‘청년 민심 어쩌나’ 긴장한 민주당 - 국민일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE50NkZVM3hqY0hTMDFLUVpqMU9KYVg0aHFsdkNDOUN5UlVGV2hTZFFiTG9veEhuRi1PVnNxTFlFaEFJNXluOUNhRkZpQ2lNQ0w4amZ4UFR5Rks?oc=5\" target=\"_blank\">“제2의 조국 사태 될라”⋯‘청년 민심 어쩌나’ 긴장한 민주당</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">국민일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50NkZVM3hqY0hTMDFLUVpqMU9KYVg0aHFsdkNDOUN5UlVGV2hTZFFiTG9veEhuRi1PVnNxTFlFaEFJNXluOUNhRkZpQ2lNQ0w4amZ4UFR5Rks?oc=5",
-        "pubDate": "Mon, 14 Dec 2026 10:00:36 GMT",
-        "source": "국민일보",
-        "ageHours": 7.3
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "8c9fac3ace53487e08815399c4e8dcb54576e426539a27fe47f17c776d0d4455",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "조국혁신당까지 반대했지만 한준호 행안부장관 결국 임명 - 경상일보",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFA3am9LVmpTMnRYQTBvV2xFSkxFdlo1UlNKemtnSlRPTV9nWVFTVXFFcm1pSHRaajh1Q3VyOVVtcDZ3YmM3R0lsUmkyVnoyb3BjZHk1NmFXZldCTklVV0J5d2hnRGY2bG1WZDBzcQ?oc=5\" target=\"_blank\">조국혁신당까지 반대했지만 한준호 행안부장관 결국 임명</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">경상일보</font>",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3am9LVmpTMnRYQTBvV2xFSkxFdlo1UlNKemtnSlRPTV9nWVFTVXFFcm1pSHRaajh1Q3VyOVVtcDZ3YmM3R0lsUmkyVnoyb3BjZHk1NmFXZldCTklVV0J5d2hnRGY2bG1WZDBzcQ?oc=5",
-        "pubDate": "Mon, 14 Dec 2026 15:00:02 GMT",
-        "source": "경상일보",
-        "ageHours": 2.4
-      },
-      "delivered": [],
-      "archived": false
-    },
-    {
-      "post": {
-        "id": "75aea25d1f83201b6a07f3dfb8a9ecefa6770ee35b331e29e4b14fff302f3051",
-        "targetId": "cho_kuk",
-        "targetName": "조국",
-        "targetTitle": "조국혁신당 대표",
-        "title": "한준호 임명에…국힘 \"막가파 정권\", 조국혁신당도 \"국민 눈높이 못미쳐\" - 프레시안",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE1EaGhvR2RWOVpNZWRBa0tqbmgxZXp2bkRmWjVpUjZTVjh3TlhrelBFYV9FMlJCcFNyemVwOTZFd1o1QjZFVXFqblEzUDRvNGxKNXMwUDZQT0x3aDZVTlYweXJVaEJESTNxNldQaDBKX1FmTkw3NmRraFdR?oc=5\" target=\"_blank\">한준호 임명에…국힘 \"막가파 정권\", 조국혁신당도 \"국민 눈높이 못미쳐\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">프레시안</font>",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1EaGhvR2RWOVpNZWRBa0tqbmgxZXp2bkRmWjVpUjZTVjh3TlhrelBFYV9FMlJCcFNyemVwOTZFd1o1QjZFVXFqblEzUDRvNGxKNXMwUDZQT0x3aDZVTlYweXJVaEJESTNxNldQaDBKX1FmTkw3NmRraFdR?oc=5",
-        "pubDate": "Mon, 14 Dec 2026 10:41:08 GMT",
-        "source": "프레시안",
-        "ageHours": 6.7
-      },
-      "delivered": [],
-      "archived": false
-    },
     {
       "post": {
         "id": "26eb2470fcb3408cf550bd1dd491c323a18eaa88824b370080f87be7d549f2ab",
@@ -29617,13 +29569,381 @@
       },
       "delivered": [],
       "archived": false
+    },
+    {
+      "post": {
+        "id": "fc5e5b456f20db3af964fcad3172eefed02eddfa7e1aca19dfa143c419099761",
+        "targetId": "lee_jaemyung",
+        "targetName": "이재명",
+        "targetTitle": "대통령",
+        "title": "[정치브리핑] 이재명 대통령 ‘양극화 극복’…여야는 새해 첫날부터 격돌 - 강릉뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE43Q1BqSGU3UWJwVVZ2RkhnQUpvaVBHdHhsOUw4bGRsc0JMZU5abXdCWXh5dVVWeWNQd2RPMmN0UFQ2VWlBMjhwR2pmbmhRQUExVTJndlpXRWZxQmN3dmJCb01pYWlTT3hSbXJFc0UxSQ?oc=5\" target=\"_blank\">[정치브리핑] 이재명 대통령 ‘양극화 극복’…여야는 새해 첫날부터 격돌</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">강릉뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43Q1BqSGU3UWJwVVZ2RkhnQUpvaVBHdHhsOUw4bGRsc0JMZU5abXdCWXh5dVVWeWNQd2RPMmN0UFQ2VWlBMjhwR2pmbmhRQUExVTJndlpXRWZxQmN3dmJCb01pYWlTT3hSbXJFc0UxSQ?oc=5",
+        "pubDate": "Fri, 01 Jan 2027 11:21:52 GMT",
+        "source": "강릉뉴스",
+        "ageHours": 5.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "76f3bb7f23fa909b1d29cdffb7bc550ef70ffe6d3f27fe27d59a2538389d8bce",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "장동혁 '한동훈 재징계 방침'에 당내 반발‥\"대표가 분열 자초\" - MBC 뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5xYmg5NFBfS2FYQXBGU3BWZGNqMEN4WVFTcXNNUlJpWGZtcTMyMjhXX1hUc3Y1WFRRYjlfX0xudUw1bno4eUlKZHlHOEd3VnJhLXV3V1p4NG9WU1lJWmFUdlBpY2FqQkRkQlU0X2FVcGJTQzhZR3VSYkR30gF6QVVfeXFMTS1qTnN1Vl93ZXZUa0pZY0xqWDFnelVzZy1rZTdIdTQxanF0RDl4TEpSUzJaaUNRb1RieW40WFpMNjM2NGFCRWN0R0tod1BlRWdsLWdtQ1JxMkNoUm9OSVhtWU9oa2J1dk8wOTRWdzhOemRxc0gxeXJwV0E?oc=5\" target=\"_blank\">장동혁 '한동훈 재징계 방침'에 당내 반발‥\"대표가 분열 자초\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MBC 뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5xYmg5NFBfS2FYQXBGU3BWZGNqMEN4WVFTcXNNUlJpWGZtcTMyMjhXX1hUc3Y1WFRRYjlfX0xudUw1bno4eUlKZHlHOEd3VnJhLXV3V1p4NG9WU1lJWmFUdlBpY2FqQkRkQlU0X2FVcGJTQzhZR3VSYkR30gF6QVVfeXFMTS1qTnN1Vl93ZXZUa0pZY0xqWDFnelVzZy1rZTdIdTQxanF0RDl4TEpSUzJaaUNRb1RieW40WFpMNjM2NGFCRWN0R0tod1BlRWdsLWdtQ1JxMkNoUm9OSVhtWU9oa2J1dk8wOTRWdzhOemRxc0gxeXJwV0E?oc=5",
+        "pubDate": "Fri, 01 Jan 2027 09:10:22 GMT",
+        "source": "MBC 뉴스",
+        "ageHours": 7.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "f315eaf13f8d5392821e8ad4e7e5070d1b273286d980d0a12037e2d72abf513f",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "장동혁 '한동훈 재징계' 방침에 당내 충돌…윤상현·진종오 직격 - 뉴스엔뷰",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWalJ3MHJWYldmNE44aV9tYjFiNnhFWlJnbThvR2ktSEZMTmxhMlJZNVo0MXo4UG1fNlpTUVI1d2JpSEs5TE1fMmdkdWwxLUxLd1VscTlRSEhHZ3RCZWc2TDNES001UQ?oc=5\" target=\"_blank\">장동혁 '한동훈 재징계' 방침에 당내 충돌…윤상현·진종오 직격</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스엔뷰</font>",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWalJ3MHJWYldmNE44aV9tYjFiNnhFWlJnbThvR2ktSEZMTmxhMlJZNVo0MXo4UG1fNlpTUVI1d2JpSEs5TE1fMmdkdWwxLUxLd1VscTlRSEhHZ3RCZWc2TDNES001UQ?oc=5",
+        "pubDate": "Fri, 01 Jan 2027 10:54:41 GMT",
+        "source": "뉴스엔뷰",
+        "ageHours": 5.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "f60ab158236b335315baa64a9af5f7e8f6532c8038da70d753e349f24fbc2e0b",
+        "targetId": "han_donghoon",
+        "targetName": "한동훈",
+        "targetTitle": "국민의힘 대표",
+        "title": "[속보] 장동혁 “내년 8월까지 임기 채울 것”…한동훈·배현진 징계 불복에도 강경 대응 - 강원일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1eFpicEZNYUphYzNtZmkwWXh3Z05QeHB5REVfaE15Y0NSVVEtLTRMLUZheTIybVJwcGIxd0p5OFExek9mZHJ0M1JaWlZBTU1LWHRBRnFjbXZYVXc?oc=5\" target=\"_blank\">[속보] 장동혁 “내년 8월까지 임기 채울 것”…한동훈·배현진 징계 불복에도 강경 대응</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">강원일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1eFpicEZNYUphYzNtZmkwWXh3Z05QeHB5REVfaE15Y0NSVVEtLTRMLUZheTIybVJwcGIxd0p5OFExek9mZHJ0M1JaWlZBTU1LWHRBRnFjbXZYVXc?oc=5",
+        "pubDate": "Fri, 01 Jan 2027 09:17:39 GMT",
+        "source": "강원일보",
+        "ageHours": 7.4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "fbfe9e89216c0a0d39b1c613bc2eadaaccf8f260602f858b1f79f4cf4320c8e6",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "김민석, AI에 탄핵 질문…주진우 \"논리 없는 민주당 현주소\" - 연합뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOU09KeE92bzhoa1JwVXdHUWg1TXRFLWtldktrV0x1MktLUkFKT2pJUl8tQ0RYR0VIZjBhbVM0S202UW5IbEhHYWJXUER0dld6RkhiMUVKOGN4MnPSAWBBVV95cUxOdk1NVG90anItYndia0JwUm5WTkJlaERFV3ZSd1dhdno4d1VBOGVxX1RwVkwxSWIzVjRkODE0cm9hb2VZWXB4U1pCYm9EQXFka3hNR0xHVXdvclVrejcxdl8?oc=5\" target=\"_blank\">김민석, AI에 탄핵 질문…주진우 \"논리 없는 민주당 현주소\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOU09KeE92bzhoa1JwVXdHUWg1TXRFLWtldktrV0x1MktLUkFKT2pJUl8tQ0RYR0VIZjBhbVM0S202UW5IbEhHYWJXUER0dld6RkhiMUVKOGN4MnPSAWBBVV95cUxOdk1NVG90anItYndia0JwUm5WTkJlaERFV3ZSd1dhdno4d1VBOGVxX1RwVkwxSWIzVjRkODE0cm9hb2VZWXB4U1pCYm9EQXFka3hNR0xHVXdvclVrejcxdl8?oc=5",
+        "pubDate": "Fri, 01 Jan 2027 11:35:11 GMT",
+        "source": "연합뉴스",
+        "ageHours": 5.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "f11b896653f98a3a2cfe55ea009c3946e230c0c84a36da81b275f2738e42f831",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "‘탄핵 논리’ AI 검색한 김민석에…주진우 “논리 없는 與 현주소” - 중앙일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE92WGdjRWtFZkZZRllSS0w5T21vNV9xN1ZLQlZIOTFaRTVGZ1J1M09nOVNVSnBPdDJQSWR3NlloZGpGVGtvS2FIa1p0a2dXV0czekdXak9R?oc=5\" target=\"_blank\">‘탄핵 논리’ AI 검색한 김민석에…주진우 “논리 없는 與 현주소”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중앙일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92WGdjRWtFZkZZRllSS0w5T21vNV9xN1ZLQlZIOTFaRTVGZ1J1M09nOVNVSnBPdDJQSWR3NlloZGpGVGtvS2FIa1p0a2dXV0czekdXak9R?oc=5",
+        "pubDate": "Fri, 01 Jan 2027 12:49:05 GMT",
+        "source": "중앙일보",
+        "ageHours": 3.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "1fc94edf85a3bb483009711926651ce2983330939d5c795067757e73dc9256c2",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "주진우, AI에 탄핵 논리 물은 김민석에 \"딱 걸렸다\" - 한국경제",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLbVFsa0RfVkZMVERzVkRld19XS1dXeE95S0hZMmFxY2szajZ5Y0NBUWxsSjNicHJ4dFhxN2xxaURCN29OQ2lGT0ZVR1F6STc0c2VUdmJEVzJDUQ?oc=5\" target=\"_blank\">주진우, AI에 탄핵 논리 물은 김민석에 \"딱 걸렸다\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한국경제</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLbVFsa0RfVkZMVERzVkRld19XS1dXeE95S0hZMmFxY2szajZ5Y0NBUWxsSjNicHJ4dFhxN2xxaURCN29OQ2lGT0ZVR1F6STc0c2VUdmJEVzJDUQ?oc=5",
+        "pubDate": "Fri, 01 Jan 2027 08:31:52 GMT",
+        "source": "한국경제",
+        "ageHours": 8.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "d73b9cb85f1c344fbbfff39afce9555e7cc209cd246b7b9f7934f194976265af",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "주진우, AI에게 탄핵 논리 질문한 김민석 저격 \"논리 없는 민주당 현주소\" - 한국일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFA3RzhxYWd2RDdZZE9yM2NSWHJWQ0xHNWlWZUlKVWJzSGQxUnlfRlBlaU9pbFpzU0o4TVBRQjhOMmFsNjdubWNESlhSMVp1ejdFT25MMlAwZlNpNjM4UERnU0pYWHNwc0xZd1JaWGNB0gFzQVVfeXFMTmRCZzNCVV94ZGlUQWhNQ2RDMGp0TDJFZ1ExdmllS2c3ZUh2RjVuaWN1OGlTdHQ4QlFvMXlaMWNCQ19DLWdtR1hUV3paVHIzUEVzMEhyUGpBcGhHWExnZ2dlRjc0eHQ0bFpXODd6emVxbHJSdw?oc=5\" target=\"_blank\">주진우, AI에게 탄핵 논리 질문한 김민석 저격 \"논리 없는 민주당 현주소\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한국일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3RzhxYWd2RDdZZE9yM2NSWHJWQ0xHNWlWZUlKVWJzSGQxUnlfRlBlaU9pbFpzU0o4TVBRQjhOMmFsNjdubWNESlhSMVp1ejdFT25MMlAwZlNpNjM4UERnU0pYWHNwc0xZd1JaWGNB0gFzQVVfeXFMTmRCZzNCVV94ZGlUQWhNQ2RDMGp0TDJFZ1ExdmllS2c3ZUh2RjVuaWN1OGlTdHQ4QlFvMXlaMWNCQ19DLWdtR1hUV3paVHIzUEVzMEhyUGpBcGhHWExnZ2dlRjc0eHQ0bFpXODd6emVxbHJSdw?oc=5",
+        "pubDate": "Fri, 01 Jan 2027 12:35:00 GMT",
+        "source": "한국일보",
+        "ageHours": 4.1
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "5454438c7cbe188cb8d259d946f1a87294a06a77fdea7a3f8d49a70edd08e9fb",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "김민석, 제미나이에 曺 탄핵 질문 … 주진우 \" 86운동권 비참한 말로, 학생들이 한심하게 볼 것\" - 뉴데일리",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE9JdUZnc2lEdXEyQjJYT1lBdHBNUTl1TFdWVHlVVlVuWGdBSVc1RTg0dUhmQnZUM1FORV8tSnN1Qy1WWGg4OTZQa1RUckVjeXF4a0I1ZVhsclJ6cUh5TDA2TG5wNUFCR2ZUVUpSa005YlV1RkVUWGxyLXl4a9IBgAFBVV95cUxQMVpNcERzaDVjNldYd3ZPRzNaODYzSEdHYTYtQnRRWGh6aWxsVmJuNk9sVS1jNFdLUkFITktQNzZUY0JFMkQ0ZjRDTy1vT05LUTZhU0M3dE5aTEFzY09wci1LMTlXOUlEMzU1d3hMMkl2OUNRRVVCUXoxOHRYRWtFMg?oc=5\" target=\"_blank\">김민석, 제미나이에 曺 탄핵 질문 … 주진우 \" 86운동권 비참한 말로, 학생들이 한심하게 볼 것\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴데일리</font>",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JdUZnc2lEdXEyQjJYT1lBdHBNUTl1TFdWVHlVVlVuWGdBSVc1RTg0dUhmQnZUM1FORV8tSnN1Qy1WWGg4OTZQa1RUckVjeXF4a0I1ZVhsclJ6cUh5TDA2TG5wNUFCR2ZUVUpSa005YlV1RkVUWGxyLXl4a9IBgAFBVV95cUxQMVpNcERzaDVjNldYd3ZPRzNaODYzSEdHYTYtQnRRWGh6aWxsVmJuNk9sVS1jNFdLUkFITktQNzZUY0JFMkQ0ZjRDTy1vT05LUTZhU0M3dE5aTEFzY09wci1LMTlXOUlEMzU1d3hMMkl2OUNRRVVCUXoxOHRYRWtFMg?oc=5",
+        "pubDate": "Fri, 01 Jan 2027 08:03:53 GMT",
+        "source": "뉴데일리",
+        "ageHours": 8.6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "32db1899078da88a25bc0a601774b612bc537e36f96112b1d6d2c0e7600c6ec8",
+        "targetId": "kim_minseok",
+        "targetName": "김민석",
+        "targetTitle": "더불어민주당 최고위원",
+        "title": "“모든 걸 다 걸자”는 김민석에, 주진우 “탄핵 논리 제미나이에 물어? 권력 좇고 논리 없어” - 주간경향",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZQmVEYWY5ZUZ0elMxVDhLOXBvbmx0Z3Mwb0JIRXQ0RzZXZ3BZWXlLMTBNZ01DYllwNFJLTXMwQm45RE5uaWRjZlNJMHhDa1pmNXZaMldPUXJQWUpaVVE?oc=5\" target=\"_blank\">“모든 걸 다 걸자”는 김민석에, 주진우 “탄핵 논리 제미나이에 물어? 권력 좇고 논리 없어”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">주간경향</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZQmVEYWY5ZUZ0elMxVDhLOXBvbmx0Z3Mwb0JIRXQ0RzZXZ3BZWXlLMTBNZ01DYllwNFJLTXMwQm45RE5uaWRjZlNJMHhDa1pmNXZaMldPUXJQWUpaVVE?oc=5",
+        "pubDate": "Fri, 01 Jan 2027 13:49:00 GMT",
+        "source": "주간경향",
+        "ageHours": 2.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "1e1e6d22c74bc2b12244c54f8558b6a0bf0b26a9c37205e937a015ad012ff9af",
+        "targetId": "lee_junseok",
+        "targetName": "이준석",
+        "targetTitle": "개혁신당 의원",
+        "title": "성제준, 개혁신당 향해 \"개X신당 할 뻔\" 이준석 원색 비난 - 한국신용신문",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE9jd1luWUthVEFNemlzdGNBRWF4VUlickh6Zk0ySlhrSjA0Z3A0d2FDQnhpQ00zT2w3QmZXTXlsdEg3VXE2bDkyb1QwU1BTMW0ybWhKMlIxckx3SHB1TndvSU5CdGwxTTJQa1Q0?oc=5\" target=\"_blank\">성제준, 개혁신당 향해 \"개X신당 할 뻔\" 이준석 원색 비난</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한국신용신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9jd1luWUthVEFNemlzdGNBRWF4VUlickh6Zk0ySlhrSjA0Z3A0d2FDQnhpQ00zT2w3QmZXTXlsdEg3VXE2bDkyb1QwU1BTMW0ybWhKMlIxckx3SHB1TndvSU5CdGwxTTJQa1Q0?oc=5",
+        "pubDate": "Fri, 01 Jan 2027 11:54:00 GMT",
+        "source": "한국신용신문",
+        "ageHours": 4.8
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "2325e647db418bdd9c920079937756b3b2dbd64f8434e6a2d36514c124f96fdc",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국 \"이렇게 가면 민주진보진영 전체가 가라앉는다\" - 한국경제",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EVlYwalJxSk5oc2tFQ3JZNGNxSlJpVzFNOGY5UVY4clZRM1VQcTdvaTJNWV9DazdBRGZjT09oZXhVbjYzeDljT2kzUVhXejJRN2ZtakJXSk51QQ?oc=5\" target=\"_blank\">조국 \"이렇게 가면 민주진보진영 전체가 가라앉는다\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한국경제</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EVlYwalJxSk5oc2tFQ3JZNGNxSlJpVzFNOGY5UVY4clZRM1VQcTdvaTJNWV9DazdBRGZjT09oZXhVbjYzeDljT2kzUVhXejJRN2ZtakJXSk51QQ?oc=5",
+        "pubDate": "Fri, 01 Jan 2027 09:25:12 GMT",
+        "source": "한국경제",
+        "ageHours": 7.3
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "65c77119ce828c3e8184bf0463f72e0ccec05fd11bcffdae23da7996ad257fb2",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국 “이대로면 진보 다 가라앉는다…총선 대패하고 대선도 진다” - OBC 뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE91ZEZua09GdEZ2RGZIOGhYTUx6UFJPMkNpOVRDODh0QlFBVURIdVNuOHhNMklpMFg1NlJRM3ZwSVR3S21Cb0VEMTFVVXp0aUpoanoyNlA5VDRGYXJEMXNIdmtLMU9ROEZsOHc?oc=5\" target=\"_blank\">조국 “이대로면 진보 다 가라앉는다…총선 대패하고 대선도 진다”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OBC 뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91ZEZua09GdEZ2RGZIOGhYTUx6UFJPMkNpOVRDODh0QlFBVURIdVNuOHhNMklpMFg1NlJRM3ZwSVR3S21Cb0VEMTFVVXp0aUpoanoyNlA5VDRGYXJEMXNIdmtLMU9ROEZsOHc?oc=5",
+        "pubDate": "Fri, 01 Jan 2027 12:43:57 GMT",
+        "source": "OBC 뉴스",
+        "ageHours": 4
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "89ddeb1b17e6a2533a5d3e9a93d111de47cbeac8a5331523dbd38db727662fd0",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국혁신당 “이대로 가다 내란세력이 다시 득세할까 걱정” - 동아일보",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FWWVITERIbm5UOUNPNXVmNnJyb0ZTd0xyVXR4dlZVY1RheVFmM3Z0YWtWTThsT29VSmZkRnAzZW0yb2NiaDdHX3hVaXRZRmRPTWY1ZXdrb3ZJUWhTN0RsRVl1V25EZ9IBZkFVX3lxTE1FWWVITERIbm5UOUNPNXVmNnJyb0ZTd0xyVXR4dlZVY1RheVFmM3Z0YWtWTThsT29VSmZkRnAzZW0yb2NiaDdHX3hVaXRZRmRPTWY1ZXdrb3ZJUWhTN0RsRVl1V25EZw?oc=5\" target=\"_blank\">조국혁신당 “이대로 가다 내란세력이 다시 득세할까 걱정”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">동아일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FWWVITERIbm5UOUNPNXVmNnJyb0ZTd0xyVXR4dlZVY1RheVFmM3Z0YWtWTThsT29VSmZkRnAzZW0yb2NiaDdHX3hVaXRZRmRPTWY1ZXdrb3ZJUWhTN0RsRVl1V25EZ9IBZkFVX3lxTE1FWWVITERIbm5UOUNPNXVmNnJyb0ZTd0xyVXR4dlZVY1RheVFmM3Z0YWtWTThsT29VSmZkRnAzZW0yb2NiaDdHX3hVaXRZRmRPTWY1ZXdrb3ZJUWhTN0RsRVl1V25EZw?oc=5",
+        "pubDate": "Fri, 01 Jan 2027 12:02:41 GMT",
+        "source": "동아일보",
+        "ageHours": 4.6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "0166c7355930eca10dc72f13bfd1630567f361040696ed9268bf494f52a17278",
+        "targetId": "cho_kuk",
+        "targetName": "조국",
+        "targetTitle": "조국혁신당 대표",
+        "title": "조국 \"이대로면 진보진영 전체 가라앉아…총선·대선 대패 우려\" - 더팩트",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE51b28ycDMzNzQ5Umt5cjdUelZ1VVV2U1JaR0w5dEJhcjFvRTVuYS1fQS14OWpseTJGb0xETnJta0RjYlJvOWVDanp0bGthQkJJVkZtYjVfelDSAVNBVV95cUxOMkotVzRreUFvanRpd2duWENxdUZvS3ZoQ2xwbXBLQWpMcnNSZXJ3SnB6cElaTW90U2lkLXQ5dG1mQWhMZ1B2VXcwYlBqeGRLa2NMNA?oc=5\" target=\"_blank\">조국 \"이대로면 진보진영 전체 가라앉아…총선·대선 대패 우려\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">더팩트</font>",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51b28ycDMzNzQ5Umt5cjdUelZ1VVV2U1JaR0w5dEJhcjFvRTVuYS1fQS14OWpseTJGb0xETnJta0RjYlJvOWVDanp0bGthQkJJVkZtYjVfelDSAVNBVV95cUxOMkotVzRreUFvanRpd2duWENxdUZvS3ZoQ2xwbXBLQWpMcnNSZXJ3SnB6cElaTW90U2lkLXQ5dG1mQWhMZ1B2VXcwYlBqeGRLa2NMNA?oc=5",
+        "pubDate": "Fri, 01 Jan 2027 10:05:16 GMT",
+        "source": "더팩트",
+        "ageHours": 6.6
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "54b5c618dea05c6baadb9d90645171da26b41d6c08ab2a37db863364a471c9d2",
+        "targetId": "shin_jangsik",
+        "targetName": "신장식",
+        "targetTitle": "조국혁신당 원내대변인",
+        "title": "신장식 혁신당 대표 \"3월 3일까지 당명 변경·제2 창당\" - KBC광주방송",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HdE9jb0NmMVQxR1lLc2dwOVJpVVRuNmN0WDBRQnNDcUpNZnpxTnZoUFJaNk03ZFhPcUN4WWdnVlA2bHliSVpfX1VweWRERGRaY1o2VzhOTUFBcUlLd2RBNmRR?oc=5\" target=\"_blank\">신장식 혁신당 대표 \"3월 3일까지 당명 변경·제2 창당\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBC광주방송</font>",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HdE9jb0NmMVQxR1lLc2dwOVJpVVRuNmN0WDBRQnNDcUpNZnpxTnZoUFJaNk03ZFhPcUN4WWdnVlA2bHliSVpfX1VweWRERGRaY1o2VzhOTUFBcUlLd2RBNmRR?oc=5",
+        "pubDate": "Fri, 01 Jan 2027 12:12:19 GMT",
+        "source": "KBC광주방송",
+        "ageHours": 4.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "6eaeca3779588a03a78244154068bf9d6ccb0b2b4d15db650c36ba0fec052d5c",
+        "targetId": "shin_jangsik",
+        "targetName": "신장식",
+        "targetTitle": "조국혁신당 원내대변인",
+        "title": "혁신당 신장식 \"3월까지 당명 바꾸고 제2 창당‥호남 민심 반영\" - MBC 뉴스",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFBabEIwVU8xVUxraTVwcWNxWThselh0cEVRVUxEbXBoSTFCY0pydnVSb0s2T0J3MnJGLXRFYno1VktNSnoxaUhkMXNVLVZWSU9oRE9MZkFEeVdyRFJOUEpyRUJySzRZNDliUEpISWxhVlBDazBkTG1scFJR0gF6QVVfeXFMUDRNWTBUeTVHa3FHNmU3dE9rRXU5YTJCWnJEVTEzd2Z5Nm12NGhDTVBScnhkdU9rV2pFb2xfTk12bDI0N1hsNklzYUVtX25MY0k3aDJRWGRTUG93M0tmNmlGdFl5bmpabUpCdExQRkJzd25ja1hHNzBBQWc?oc=5\" target=\"_blank\">혁신당 신장식 \"3월까지 당명 바꾸고 제2 창당‥호남 민심 반영\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MBC 뉴스</font>",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBabEIwVU8xVUxraTVwcWNxWThselh0cEVRVUxEbXBoSTFCY0pydnVSb0s2T0J3MnJGLXRFYno1VktNSnoxaUhkMXNVLVZWSU9oRE9MZkFEeVdyRFJOUEpyRUJySzRZNDliUEpISWxhVlBDazBkTG1scFJR0gF6QVVfeXFMUDRNWTBUeTVHa3FHNmU3dE9rRXU5YTJCWnJEVTEzd2Z5Nm12NGhDTVBScnhkdU9rV2pFb2xfTk12bDI0N1hsNklzYUVtX25MY0k3aDJRWGRTUG93M0tmNmlGdFl5bmpabUpCdExQRkJzd25ja1hHNzBBQWc?oc=5",
+        "pubDate": "Fri, 01 Jan 2027 08:57:16 GMT",
+        "source": "MBC 뉴스",
+        "ageHours": 7.7
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "851d617f7e6f6c370f57f396589b725485d16507f0a5064e971b83b0d8f58f97",
+        "targetId": "shin_jangsik",
+        "targetName": "신장식",
+        "targetTitle": "조국혁신당 원내대변인",
+        "title": "망월동·봉하 찾은 신장식 조국혁신당 대표 \"제2창당으로 답하겠다\" - OhmyNews",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZSVo0dHhKRXprRTc5SkJpc29vcGM0dWpMQTVLbkpfMmNUd3g2bVZOSkVZSDZFYVZiVXhRX2I2NEhiWnhWU09rc3Zhd0h3T0ZQdGw2M0hkcG1kMXVoMDRSZHpPU2lFVDdmWU9ZdDZGMFliVXFpVjBr0gF0QVVfeXFMTWhfcUpRZDhmZlVWUEIxNGlpYXEtME5rQnk2LWJoaHBULTZoWnZRemp1S19WR19TUWhHUHd6dHhackpaMkFsSVFib0dhZ0t2eG5JMGp5Wlc2TUR6cnFMN09qVl9vSURRR2hsVWNQeWk3VU1OZUM?oc=5\" target=\"_blank\">망월동·봉하 찾은 신장식 조국혁신당 대표 \"제2창당으로 답하겠다\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OhmyNews</font>",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZSVo0dHhKRXprRTc5SkJpc29vcGM0dWpMQTVLbkpfMmNUd3g2bVZOSkVZSDZFYVZiVXhRX2I2NEhiWnhWU09rc3Zhd0h3T0ZQdGw2M0hkcG1kMXVoMDRSZHpPU2lFVDdmWU9ZdDZGMFliVXFpVjBr0gF0QVVfeXFMTWhfcUpRZDhmZlVWUEIxNGlpYXEtME5rQnk2LWJoaHBULTZoWnZRemp1S19WR19TUWhHUHd6dHhackpaMkFsSVFib0dhZ0t2eG5JMGp5Wlc2TUR6cnFMN09qVl9vSURRR2hsVWNQeWk3VU1OZUM?oc=5",
+        "pubDate": "Fri, 01 Jan 2027 10:13:00 GMT",
+        "source": "OhmyNews",
+        "ageHours": 6.5
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "119ad889878e222a6b00c397c37a732ef99d0b889c99ac0616aeacbb2836f9d0",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump in New Year’s Eve message: ‘We are just getting started’ - The Hill",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPNlhpR2plX2QzdFR2LW1GQmE1Z3VPNkFNNWJCMm1zTTR5ZnVjYUFRc1BLLXdnMW82S0dmTEdnSnFhclVDblRDRXAyY2xvMnFhZmtCSy0xdU5XOUJycFRSNWZYeDNZSW80LTdmdUFNNk5uQ3JIaXU0RTgtbnlLbTN2MWE2akFIOFNCQkR0QkVkUjbSAZYBQVVfeXFMTW1kZE1QejFsdmdoZVdLcU8yZFZnakJXcVNkRmZKaEo3dmZqZnI3aHlCaWJNOWZJay1TYkVoU1M1QnNkOEVZSWpWYTFKbTNvS21wUnVsTVFrUDFVbzNacGx5NXVJNzFBcEozZE5CbXNpUmZWQllKd3ZWTTl1cXk5YVlodGd3MFF4a0pyWURQYVlRLTdCbnJn?oc=5\" target=\"_blank\">Trump in New Year’s Eve message: ‘We are just getting started’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Hill</font>",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNlhpR2plX2QzdFR2LW1GQmE1Z3VPNkFNNWJCMm1zTTR5ZnVjYUFRc1BLLXdnMW82S0dmTEdnSnFhclVDblRDRXAyY2xvMnFhZmtCSy0xdU5XOUJycFRSNWZYeDNZSW80LTdmdUFNNk5uQ3JIaXU0RTgtbnlLbTN2MWE2akFIOFNCQkR0QkVkUjbSAZYBQVVfeXFMTW1kZE1QejFsdmdoZVdLcU8yZFZnakJXcVNkRmZKaEo3dmZqZnI3aHlCaWJNOWZJay1TYkVoU1M1QnNkOEVZSWpWYTFKbTNvS21wUnVsTVFrUDFVbzNacGx5NXVJNzFBcEozZE5CbXNpUmZWQllKd3ZWTTl1cXk5YVlodGd3MFF4a0pyWURQYVlRLTdCbnJn?oc=5",
+        "pubDate": "Fri, 01 Jan 2027 12:50:00 GMT",
+        "source": "The Hill",
+        "ageHours": 3.9
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "9c3a5eae8ab97a4b0a88c74ecb1a1e1d3bfb0a906be39d00ee7eb163af3f15f0",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump Calls for Republicans and Democrats to Unite in Upbeat Truth Social Post: ‘Records Will be Broken’ - Mediaite",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxQX0RYYl9NVkt2Y0cwT21GaHJDSkMxMTU2NUo4OUxaNjJpNFJvZVBuTmtoeUg0M2I3WVVHVDhuVEVRMWdkczBud1gzTWpDWTU0cjhMWXotRmdCaktKUHYtYVh5LWJudjV6dTJhR19leXBQQXBsb294M2ZqMnh3ZkZTVVE0dWNESzlEand0SzlHOUdKRWlQMlRJbURzaHpfWkJub2Z6c1FuMTlSQy1NcDJYay1mWFBScFl2M2NkV2gxd2lpb0lZOWFmUU9HYVZhV0dnZjVYeDd5VTJYUQ?oc=5\" target=\"_blank\">Trump Calls for Republicans and Democrats to Unite in Upbeat Truth Social Post: ‘Records Will be Broken’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mediaite</font>",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQX0RYYl9NVkt2Y0cwT21GaHJDSkMxMTU2NUo4OUxaNjJpNFJvZVBuTmtoeUg0M2I3WVVHVDhuVEVRMWdkczBud1gzTWpDWTU0cjhMWXotRmdCaktKUHYtYVh5LWJudjV6dTJhR19leXBQQXBsb294M2ZqMnh3ZkZTVVE0dWNESzlEand0SzlHOUdKRWlQMlRJbURzaHpfWkJub2Z6c1FuMTlSQy1NcDJYay1mWFBScFl2M2NkV2gxd2lpb0lZOWFmUU9HYVZhV0dnZjVYeDd5VTJYUQ?oc=5",
+        "pubDate": "Fri, 01 Jan 2027 15:31:00 GMT",
+        "source": "Mediaite",
+        "ageHours": 1.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "0be5dc7046ea6ef6d0641b67b5bd6cca5f7121b155b0ac115a11984927ed7cd3",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump’s Truth Social grift is also unconstitutional - New York Daily News",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOLXlHZ0x2R0FRSzZ3OS04T1Izc0xUNmVRcEJEYUN6cWVQWHI5eU5md0hVSExSN0RFTmQ3eFZlZzc0NnkyOHFEdXNTNUp4T0VzVXd1SF96Z0ZaTXAyWHN2ZndBOS1nQ0RjaFJMSlV1SFFpYTRXZTk3VGNRYm82am5aSmo1Q0lZTmFVRGg0YW0tWEkycVAy?oc=5\" target=\"_blank\">Trump’s Truth Social grift is also unconstitutional</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">New York Daily News</font>",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLXlHZ0x2R0FRSzZ3OS04T1Izc0xUNmVRcEJEYUN6cWVQWHI5eU5md0hVSExSN0RFTmQ3eFZlZzc0NnkyOHFEdXNTNUp4T0VzVXd1SF96Z0ZaTXAyWHN2ZndBOS1nQ0RjaFJMSlV1SFFpYTRXZTk3VGNRYm82am5aSmo1Q0lZTmFVRGg0YW0tWEkycVAy?oc=5",
+        "pubDate": "Fri, 01 Jan 2027 09:00:38 GMT",
+        "source": "New York Daily News",
+        "ageHours": 7.7
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "df633e0609a85acd8f6c869a450493d89a6235182a9e61cc2b4da0c108d592de",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Judge Says Paid Early Access to Trump’s Truth Social Posts Is Likely Unconstitutional - immigration-analytics.com",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQTUFhM2ZncnlMNGZ4a000eks5ZnNENDNYdkEwenQ3b0JaN0RRSmtOQkt0ZjUzWWpaeG0zeVBXbE1pV255YTVVZmpERzJSMndlX2pEZ0ZnM2hsdlc0YkJlRE1iNEdLbmhLcFRKZlJ5SExzc1BPWG1SVEhOeUVjUEE5Nmg0VzA5MjEyM21GUXo4cG0xMl90MEJGZnpWT0FWaWM?oc=5\" target=\"_blank\">Judge Says Paid Early Access to Trump’s Truth Social Posts Is Likely Unconstitutional</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">immigration-analytics.com</font>",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTUFhM2ZncnlMNGZ4a000eks5ZnNENDNYdkEwenQ3b0JaN0RRSmtOQkt0ZjUzWWpaeG0zeVBXbE1pV255YTVVZmpERzJSMndlX2pEZ0ZnM2hsdlc0YkJlRE1iNEdLbmhLcFRKZlJ5SExzc1BPWG1SVEhOeUVjUEE5Nmg0VzA5MjEyM21GUXo4cG0xMl90MEJGZnpWT0FWaWM?oc=5",
+        "pubDate": "Fri, 01 Jan 2027 06:29:02 GMT",
+        "source": "immigration-analytics.com",
+        "ageHours": 10.2
+      },
+      "delivered": [],
+      "archived": false
+    },
+    {
+      "post": {
+        "id": "66502e28d29905595782c7b0e3abcb8d8a8d7b2c14d868ee368622ed19b9ef75",
+        "targetId": "donald_trump",
+        "targetName": "도널드 트럼프 (Donald Trump)",
+        "targetTitle": "미국 대통령",
+        "title": "Trump arch needed to protect US capital from attack: Justice Dept - AFP.com",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE9iWnNjZEI3UXJUcXpOV3Jobm9sX1dKR3NZOGloZjRob1B0cWdZYlZrRDM2Vkc5YVZ0U0EwU0xBQnFkUmk0VWJ4VVJ3WQ?oc=5\" target=\"_blank\">Trump arch needed to protect US capital from attack: Justice Dept</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AFP.com</font>",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9iWnNjZEI3UXJUcXpOV3Jobm9sX1dKR3NZOGloZjRob1B0cWdZYlZrRDM2Vkc5YVZ0U0EwU0xBQnFkUmk0VWJ4VVJ3WQ?oc=5",
+        "pubDate": "Fri, 01 Jan 2027 12:59:53 GMT",
+        "source": "AFP.com",
+        "ageHours": 3.7
+      },
+      "delivered": [],
+      "archived": false
     }
   ],
   "lastAdminNewsDelivery": {
-    "postId": "092749f62b80c570a7285dc964e9c01d0a33302c3f4a9aeda7a0c61cc285c986",
-    "title": "한준호 임명에 조국혁신당 “국민 눈높이 못 미쳐…깊은 우려” - 동아일보",
+    "postId": "75aea25d1f83201b6a07f3dfb8a9ecefa6770ee35b331e29e4b14fff302f3051",
+    "title": "한준호 임명에…국힘 \"막가파 정권\", 조국혁신당도 \"국민 눈높이 못미쳐\" - 프레시안",
     "bot": "jongsuk_pol_bot",
-    "runId": "53111514988",
-    "sentAt": "2027-01-01T08:13:21.338Z"
+    "runId": "53167531173",
+    "sentAt": "2027-01-01T16:41:27.971Z"
   }
 }
