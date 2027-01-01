@@ -651,3 +651,42 @@
 
 ---
 
+## [검색 후보] 조국 (직함 확인 필요)
+**기사 제목:** 민주당, '한준호 청문보고서' 채택 강행…국민의힘·조국혁신당은 "임명 반대" 등 [12/14(월) 데일리안 퇴근길뉴스] - 데일리안
+
+- **수집일**: 2027-01-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 민주당, '한준호 청문보고서' 채택 강행…국민의힘·조국혁신당은 "임명 반대" 등
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiowJBVV95cUxQWjB6MUFmWE5oaVFwUy05Tm5IOHVmUGR6OWVCcC1ldGQweUMyRHcxTXN5M0V2ZU9nMzlyUEF4N2o0WWFZeVp6cm1UT0xNQXZVV25tNm9KZ0JCNFVMWmhRTDd4ektwbTJyNEFSZnI0SVhCS09TYmNmLVV0M2Z0alBLZTVzRDJnRzN6M3dNWGZGX3FLZHBCaTVxY0kwWFdEeDJzYTdVR0txVlpkMXZkSFNlc0E5eGpPSF8tOVhFT2NBWXBlajBsWk5ueFNxQllYdUNOa1VwQmtoanNHYnFGRFRyQzdXOHBleGx6T2IzSnYtTUFmRUhicTl4WjFSeW9sdmNwbUx0dHQyS3BUcjRtNkRxSWFiTGlwWU9CSVJSekxaS1BwQWc?oc=5)
+
+---
+
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** 신장식 “이 대통령 한준호 임명, ‘떠들어라 기차는 간다’고 국민들 생각” - 주간경향
+
+- **수집일**: 2027-01-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 신장식 “이 대통령 한준호 임명, ‘떠들어라 기차는 간다’고 국민들 생각”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPNVNlMUdzYWFObEI3OHY0OVFKWGFwT2t3akJKT2RlS25xOFFyRHVzZjBpc2dGWEd6V2N1b043S1llYlFRRWs0RU5WNDNKS2pBV3hzVnM1X2ZSRG03Y1E?oc=5)
+
+---
+
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** 최고위원회의 입장하는 신장식 대표 - 연합뉴스
+
+- **수집일**: 2027-01-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 최고위원회의 입장하는 신장식 대표
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCektoWndwNVdfMkVEYkNmbUlTYmtlZF8wa0RDampDTFhiT0RRSVIzZ0hYZC0xR1lmbWxGUUpZOHJod2YzNkVyc0pQN0wwTkZ3WnRvajNrZGhXajTSAWBBVV95cUxNNS1aWFdyYVE1V0xJZ1ZTWF9lSVdoMFBGX3dWMUFXcy1SSFZ5ZTdoUEJzam5iZEVGZU5JYTI5SFNxVE16UVFyQTd2ZkdsVnF1U3JXTFFWaHNLbmtldllYcTE?oc=5)
+
+---
+
