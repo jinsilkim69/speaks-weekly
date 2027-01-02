@@ -729,3 +729,42 @@
 
 ---
 
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump Starts Summit With Baffling Pre-Dawn Post - The Daily Beast
+
+- **수집일**: 2027-01-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump Starts Summit With Baffling Pre-Dawn Post
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMivwFBVV95cUxPb3RicEJ1bzg2eG94Qm5QNkJjZFI4MERhRzJXbnVrcmttVzh3SmJybzhFZXpzX1hsbHNwV2cwWXJ2Zll2WUNlSWhHN2tfMHNodkdpY2dGNE14Vk1Sd2Q4T0hKdjA2dEUzX1lxYkZLX3JvZDRXQmZKY2FXT2VRNXRfZGpWUEJxNG90a25vNWZnMTAxSnRmTndDbTVJa2tudHBpcDJHOXZORXYzUlR0MlV5T2JKc0tlVEcycTV0WFlDOA?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump fires back against plan to strip Andrew Jackson’s name from park that houses Obama Presidential Center - LiveNOW from FOX
+
+- **수집일**: 2027-01-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump fires back against plan to strip Andrew Jackson’s name from park that houses Obama Presidential Center
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiywFBVV95cUxQMVlFN1hrYzk4S2lFRjNPNm9jcHVCRUY4S1dYUGh3bjZadnFCLVljOXpzZXV6cnB2VERxNzFsMTdPWGh2NkoyaklBdTZ2MnpBZGRRRVFpR1NkRFRFZU83NzZ6ZmJBeXBiQjRsS2p1WUJNNm5BNW9ha1ctVGtpTHAyVkNZZUtpd2dXdE5xUkpqOUdFRkV5MnBIVjd2ZEVBTkc2aG03S3NXNEhTa0NzUzgwbFEtNDN6ZEY3eXhsaXBHOWJ6aDU3NVFwNFhXb9IB0AFBVV95cUxPZjhRN3hDQXFLQXo5VGZ5UU1uUDd2TFFfNTAtTmtkMVlEMDRjUEFIQ3lLaWF1d3lSMWstRkNZNkxGR2JlY0lLX3JMZndyQmVZemZ5NXhidlFNWTFfMUVRcEVjZGRRTXhrSFJNYl9XcUNDTW5Nd2FicDFjYzdSd3hFSjZDY3RvcjB3dEFmeFV4dzB5azNTSU5WWWsyRF9laWNIVEsyeTRHVXdKeFVQZ2c5Ykx3QlpydFNVX0cyT3pXQWpPdHV2eTFUQkFXeFh0M0Nm?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump Media & Technology Group Corp. (DJT) Stock Price, News, Quote & History - Yahoo! Finance Canada
+
+- **수집일**: 2027-01-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump Media & Technology Group Corp. (DJT) Stock Price, News, Quote & History
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1QelBrZFExLUtrMFhUa3ZRTUNHeGdISDc4bmNicFZXUVJtMlJucDI1T3VveFJpelYzTlpMVV9XbDFfdFQ2Mkc4QTJxZS1VdHZi?oc=5)
+
+---
+
