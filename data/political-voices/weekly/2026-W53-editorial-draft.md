@@ -690,3 +690,42 @@
 
 ---
 
+## [검색 후보] 신장식 (직함 확인 필요)
+**기사 제목:** 조국혁신당 신장식 대표 “조희대 탄핵은 끝이 아닌 사법개혁의 출발” - THE NEWS
+
+- **수집일**: 2027-01-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] 조국혁신당 신장식 대표 “조희대 탄핵은 끝이 아닌 사법개혁의 출발”
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMia0FVX3lxTFB4LVNKSGd0dC1VdzBGdFFDS1pQRUR3cFZoRVY3SXhyLTZOOUJvNF9yUnc0bHRiSlQ1YW1mMFRwcHkzTXZ1NWNra01qaXN0YUhQTHl2dTNLLTgzektBa3BVQXQ5Q0stTWtxS2JB0gFvQVVfeXFMUGh4Sm5raW1lVlJHRTBNcUhfMEFvMHVicmRtZjRkalJSaS1MMl9lNXQwX0FRWEZDamlFTUtIalFHWnNkV1Z4ZzZlZHdUbnk5WTJLOWtWNDJURFowN3RnRlp4WENTdFFpeXNVNmVLQlZV?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Trump Media & Technology Group Corp. (DJT) stock price, news, quote and history - Yahoo Finance Singapore
+
+- **수집일**: 2027-01-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Trump Media & Technology Group Corp. (DJT) stock price, news, quote and history
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QT2xMRHdSM0dHTi1SNVUwX05sOWpfYUlhcXFOWDNtQmZaa0JQWXhyWGVCSml1c3p3dkEtUUhWSUtYeTZ2U051c01HbTlPZGhy?oc=5)
+
+---
+
+## [검색 후보] 도널드 트럼프 (Donald Trump) (직함 확인 필요)
+**기사 제목:** Carney heads to Mar-a-Lago, where Trump first floated a 51st state - Politico
+
+- **수집일**: 2027-01-02 (발언일 별도 확인)
+- **쟁점 맥락**: *“추가 출처 및 맥락 확인 필요”*
+- **심층 해설**:
+  1. 📰 [검색 후보] Carney heads to Mar-a-Lago, where Trump first floated a 51st state
+  1. 🔎 발언 원문·작성일과 당시 직함 확인 필요
+  1. ⚠️ 뉴스 제목만으로 실제 SNS 발언을 확정하지 않음
+- **팩트체크 출처**: [원문 기사/기록](https://news.google.com/rss/articles/CBMifkFVX3lxTFBwLUdzY084MTRfREJsRll6Wk1rb0NWMmhLNGxDVmtRU0tXVFFsYlpmTFhyc09JRTRsYWFUUGE1Q1o3aEVORDUwSnZxWU9kWnl1bDQtOFlpSGNLc0IzbWxXaFF3Uk1raHNNQXRNeFVOa0VJdHV2bE1FZktfUU9uZw?oc=5)
+
+---
+
